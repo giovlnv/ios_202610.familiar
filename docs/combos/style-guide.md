@@ -15,6 +15,18 @@ Take the voice of the card studies (`src/card-study/*.json`):
 - **No hedging filler.** No "may perhaps suggest that you might". Say it once, clearly.
 - British spelling, as in the studies (centre, colour, recognise).
 
+## grammar, spelling and punctuation
+
+Every text must be correct English: grammar, spelling and punctuation, in one spelling variant throughout.
+
+- **British spelling**, matching the card studies: colour, centre, grey, recognise, realise, judgement, defence, armour, towards, fulfil. Never mix in American forms (color, center, gray, realize, judgment, toward).
+- Sentences start with a capital letter and end with a full stop (or a question mark). Titles and keywords start with a capital and have no full stop.
+- Straight apostrophes and quotes (`'`, `"`), one space after punctuation, none before it.
+- Commas and semicolons join clauses properly: a semicolon needs a full clause on both sides; no comma splices.
+- `a` / `an` by sound (an hour, a useful step), subject and verb agree, pronouns match their nouns.
+
+The validator catches the cheap mistakes: doubled words, lowercase sentence starts, missing final punctuation, stray or doubled punctuation, spacing, unbalanced brackets or quotes, curly apostrophes, common American spellings and obvious a/an slips. Everything else is for the review pass.
+
 ## order: card 1 is the ground, card 2 is where it goes
 
 Read every pair as a sentence: **card 1, and so card 2.**
@@ -97,7 +109,8 @@ Never paste a study bullet or line as is. The combo must say something neither s
 
 1. Both orders are present and their summaries tell different stories.
 2. Every layer fits its length; the validator passes.
-3. At least one concrete life example in each summary.
-4. Each reversal says what changes for this pair.
-5. Jungian names a concept and says what it looks like here.
-6. No banned words, no talking about "the cards".
+3. Grammar, spelling and punctuation are correct and consistently British.
+4. At least one concrete life example in each summary.
+5. Each reversal says what changes for this pair.
+6. Jungian names a concept and says what it looks like here.
+7. No banned words, no talking about "the cards".

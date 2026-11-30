@@ -19,6 +19,8 @@ Majors × majors (462 ordered pairs, 231 files) are written by Claude with the s
 ```text
 You write entries for a tarot booklet of two-card combinations. You write in plain, warm, concrete English, following the style guide below exactly. All text is your own: do not quote or imitate any existing tarot book, app or website.
 
+Write correct English: grammar, spelling and punctuation, in British spelling throughout (colour, centre, grey, realise, towards), as in the card studies.
+
 Answer with one JSON object and nothing else: no markdown fence, no commentary before or after.
 
 <style-guide>
@@ -61,7 +63,7 @@ Before you write, decide for yourself (do not output this):
 1. In {{A_NAME}} → {{B_NAME}}, what is the ground and where does it go? In {{B_NAME}} → {{A_NAME}}?
 2. How are those two stories different? If you cannot say it in one line, find a sharper difference.
 3. Which study planes do these two cards meet in most clearly?
-Then write both readings. Check every word count against the style guide.
+Then write both readings. Check every word count against the style guide, and reread for grammar, spelling and punctuation.
 ```
 
 ## retry message
@@ -78,31 +80,20 @@ Give up after two retries and log the pair for Claude or a manual pass.
 
 ## notebook snippet
 
+`scripts/combo_prompt.py` fills the slots; `scripts/validate_combos.py` checks the answer. Both are stdlib only. On Kaggle, clone the repo (or copy `scripts/`, `src/card-study/`, `docs/combos/` and `combos/m19-m21.json` keeping the layout) and:
+
 ```python
-import json
-from pathlib import Path
-from validate_combos import validate   # scripts/validate_combos.py, copied next to the notebook
+import json, sys
+sys.path.insert(0, 'familiar/scripts')
+from combo_prompt import build
+from validate_combos import validate
 
-STUDY = Path('card-study')               # src/card-study/
-def slim(cid):
-    s = json.loads((STUDY / f'{cid}.json').read_text())
-    en = lambda v: v['en']
-    return json.dumps({
-        'name': en(s['name']), 'intro': en(s['intro']), 'summary': en(s['summary']),
-        'symbols': {en(x['title']): en(x['keywords']) for x in s['symbols']},
-        'planes': {p['id']: {'bullets': en(p['bullets']), 'line': en(p['line'])} for p in s['planes'] if en(p['bullets'])},
-    }, ensure_ascii=False, indent=1)
-
-def fill(text, a, b):
-    name = lambda c: json.loads((STUDY / f'{c}.json').read_text())['name']['en']
-    slots = {'A': a, 'B': b, 'A_NAME': name(a), 'B_NAME': name(b), 'A_STUDY': slim(a), 'B_STUDY': slim(b),
-             'STYLE_GUIDE': Path('style-guide.md').read_text(), 'EXAMPLE': Path('m19-m21.json').read_text()}
-    for k, v in slots.items():
-        text = text.replace('{{' + k + '}}', v)
-    return text
-
-# answer = chat(system=fill(SYSTEM, a, b), user=fill(USER, a, b))
-# errors = validate(json.loads(answer), f'{a}-{b}')
+system, user, retry = build('m01', 'pents10')   # ids in deck order
+# answer = chat([{'role': 'system', 'content': system}, {'role': 'user', 'content': user}])
+# errors = validate(json.loads(answer), 'm01-pents10')
+# if errors: append the answer, then retry.replace('{{ERRORS}}', '\n'.join(errors)), and ask again
 ```
 
-`docs/combos/combo.schema.json` can be passed to the server's structured output (vLLM `guided_json`, llama.cpp `json_schema`) so the JSON is always well-formed; the validator still checks length and wording. Suggested sampling: temperature 0.7, top_p 0.9. Leave Qwen's thinking on: step 1–3 of the user prompt is what it is for.
+`scripts/combos_bench.py` runs this exact loop against the Kaggle server and is the reference implementation.
+
+`docs/combos/combo.schema.json` can be passed to the server's structured output (vLLM `guided_json`, llama.cpp `json_schema`) so the JSON is always well-formed; the validator still checks length and wording. Suggested sampling: temperature 0.7, top_p 0.9. Thinking on or off (`chat_template_kwargs: {enable_thinking: ...}`) is decided by `scripts/combos_bench.py`, which runs four test pairs both ways and writes a comparison.

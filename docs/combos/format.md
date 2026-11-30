@@ -46,4 +46,37 @@ const file: ComboFile = load(pairKey(a, b));   // "m19-m21"
 const reading = readingOf(file, a);            // the order the cards came out in
 ```
 
-11–22 MB of JSON is too much to put in the JS bundle (every OTA update would ship it, and the card-study style static `import` would load all of it at startup). Proposal: a script packs `combos/*.json` into one `combos.zip`, published as a GitHub release asset like the RWS deck; the app downloads it the first time the booklet is opened, unzips it with `fflate` (already a dependency) into the document directory, and reads one small file per lookup. New text means a new release asset and a version bump in the app, not an app update.
+## delivery: one first-open download with the card photos (decided)
+
+11–22 MB of JSON stays out of the JS bundle (every OTA update would ship it, and a static `import` like the card study's would load all of it at startup). It comes down **together with the card photos, in one first-open download**. Design note only; nothing below is built yet.
+
+**Today.** `downloadRws()` in `src/decks.ts` fetches the 78 RWS photos one by one from the `deck-rws` release (~15.5 MB) into `Documents/decks/rws/`, and only when the user taps "Get Rider-Waite-Smith" in Settings. Until then the card study shows the photos straight from the release URL (`rwsUri` in `src/cardStudy.ts`).
+
+**Proposed.**
+
+1. `scripts/pack_combos.py` zips `combos/*.json` (minified) into `combos-<n>.zip` and uploads it to a `combos` release next to `deck-rws`. ~4 MB in English, ~8.5 MB with Portuguese.
+2. `src/decks.ts` gets one entry point for the first-open step, which `downloadRws` folds into:
+
+   ```ts
+   export const COMBOS_VERSION = 1;               // bump + OTA = new text, no reinstall
+   export async function downloadStarter(onProgress: (done: number, total: number) => void) {
+     const total = CARDS.length + 1;
+     await downloadRws((n) => onProgress(n, total));                     // the 78 photos, as now
+     await downloadCombos(); onProgress(total, total);                   // one zip
+   }
+   async function downloadCombos() {
+     const tmp = new File(Paths.cache, 'combos.zip');                    // same pattern as importDeckFromUrl
+     await File.downloadFileAsync(`${COMBOS_URL}/combos-${COMBOS_VERSION}.zip`, tmp, { idempotent: true });
+     const dir = new Directory(Paths.document, 'combos');               // replaced as a whole
+     if (dir.exists) dir.delete();
+     dir.create();
+     for (const [name, data] of Object.entries(unzipSync(await tmp.bytes()))) new File(dir, name).write(data);
+     new File(dir, 'version.txt').write(String(COMBOS_VERSION));
+     tmp.delete();
+   }
+   ```
+3. A first-open screen (or a sheet on first launch) runs `downloadStarter` with one progress bar: "Downloading cards and combinations…". The Settings button stays for re-downloading. Already-present photos are skipped, so for people who already have RWS the step is just the zip.
+4. Lookup: read `Documents/combos/<pairKey(a, b)>.json` with `File.textSync()`, parse it, then `readingOf(file, a)`.
+5. Updates: on launch, if `combos/version.txt` is lower than `COMBOS_VERSION`, fetch the new zip in the background and swap the folder. The photos are not downloaded again.
+
+Photos and combos stay **two assets fetched in one step**, not one zip: a text fix then costs ~4 MB instead of ~20 MB, and the photos keep their current per-file download (resumable, and the card study can keep using the release URLs as a fallback). If you would rather have literally one file, `pack_combos.py` can put `rws/*.jpg` in the same zip and `downloadStarter` unzips both folders; the only cost is re-downloading the photos with every text update.

@@ -31,6 +31,13 @@ BANNED = [
     'this combination', 'these cards', 'this pairing', 'powerful energy', 'energies', 'divine timing', 'shadow work',
     'deeply', 'profound', 'journey', 'in conclusion', 'a reminder', 'serves as',
 ]
+# The card studies use British spelling; flag American variants so a file never mixes the two.
+AMERICAN = re.compile(
+    r'\b(colors?|colored|colorful|centers?|centered|gray(ish)?|behaviors?|favors?|favorite|honors?|armor|humor'
+    r'|labor|neighbors?|rumors?|vigor|endeavor|judgment|defense|offense|analyz\w*|paralyz\w*|fulfill(s|ment)?|traveled|traveling'
+    r'|canceled|modeling|toward|skeptic\w*|catalog|dialog|jewelry|mold|plow|aging)\b'
+    r'|\b(?!(?:size|prize|seize|capsize|maize)\w*\b)\w{2,}iz(e|es|ed|ing|ation|ations)\b')
+A_AN = re.compile(r"\ba (?!one|once|uni|use|usu|eu|ute)[aeiou]\w*|\ban (?!hour|honest|heir|hono)[b-df-hj-np-tv-z]\w*", re.I)
 READING_KEYS = {'first', 'second', 'title', 'keywords', 'summary', 'negative', 'advice', 'reversed', 'jungian'}
 FILE_KEYS = {'pair', 'by', 'reviewed', 'readings'}
 
@@ -58,6 +65,30 @@ def prose(s, layer, path, errs):
     if slo and not slo <= sentences(s) <= shi:
         errs.append(f'{path}: {sentences(s)} sentences, want {slo}-{shi}')
     banned(s, path, errs)
+    mechanics(s, path, errs, sentence=layer != 'title')
+
+
+def mechanics(s, path, errs, sentence=True):
+    checks = [
+        (s != s.strip() or '  ' in s, 'extra whitespace'),
+        (not s[:1].isupper(), 'starts lowercase'),
+        (sentence and not s.rstrip().endswith(('.', '?')), 'missing final punctuation'),
+        (not sentence and s.rstrip().endswith('.'), 'ends with a period'),
+        (re.search(r'[.?]\s+[a-z]', s), 'sentence starts lowercase'),
+        (re.search(r'\s[,.;:?]', s), 'space before punctuation'),
+        (re.search(r'[,;:?](?=[A-Za-z])|\.(?=[A-Za-z]{2})', s), 'missing space after punctuation'),
+        (re.search(r'[,;:.?]{2}', s), 'doubled punctuation'),
+        (s.count('(') != s.count(')') or s.count('"') % 2, 'unbalanced brackets or quotes'),
+        ('’' in s or '‘' in s, 'curly apostrophe (use straight)'),
+    ]
+    errs.extend(f'{path}: {msg}' for bad, msg in checks if bad)
+    if m := re.search(r'\b(\w+)\s+\1\b', s, re.I):
+        if m[1].lower() not in ('that', 'had'):
+            errs.append(f'{path}: doubled word "{m[0]}"')
+    if m := AMERICAN.search(s):
+        errs.append(f'{path}: American spelling "{m[0]}" (use British, as in the card studies)')
+    if m := A_AN.search(s):
+        errs.append(f'{path}: check a/an in "{m[0]}"')
 
 
 def banned(s, path, errs):
@@ -86,6 +117,7 @@ def reading(r, a, b, path, errs):
             if words(k) > maxw or k.endswith('.'):
                 errs.append(f'{path}.keywords: "{k}" too long or ends with a period')
             banned(k, f'{path}.keywords', errs)
+            mechanics(k, f'{path}.keywords', errs, sentence=False)
     rev = r.get('reversed')
     if not isinstance(rev, dict) or set(rev) != {'first', 'second', 'both'}:
         errs.append(f'{path}.reversed: want first, second, both')
