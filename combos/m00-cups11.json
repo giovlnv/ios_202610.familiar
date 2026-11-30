@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "cups11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "cups11",
+      "title": {
+        "en": "A leap into soft waters"
+      },
+      "keywords": {
+        "en": [
+          "Curiosity over caution",
+          "Dreaming with eyes open",
+          "Innocence meets imagination",
+          "The heart's first message"
+        ]
+      },
+      "summary": {
+        "en": "You stand at the edge of something new and choose to trust your instincts rather than check the ground first. That openness leads straight into a quiet moment of imagination, where a creative idea or a tender feeling rises from the cup. You do not need a grand plan to start; you only need the willingness to wonder what comes next."
+      },
+      "negative": {
+        "en": "The leap can turn into drifting if the imagination stays too thin. You may chase every passing whim and miss the chance to actually say what your heart wants."
+      },
+      "advice": {
+        "en": "Follow the curiosity, but name the feeling once it arrives. Write it down or speak it to a friend so the message does not dry out."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hesitate at the edge, so the new start feels delayed or timid. The creative message is there, but you hold back from receiving it; wait for the courage to step in."
+        },
+        "second": {
+          "en": "The leap happens, but the imagination turns inward or becomes a fantasy. You move without looking, and the inspiration stays private, unshared and unformed."
+        },
+        "both": {
+          "en": "The start is stalled and the creative flow is blocked. This is a pause before the first note is played; rest until the urge to begin feels clear rather than forced."
+        }
+      },
+      "jungian": {
+        "en": "The dynamic between these two figures shows the ego, the conscious self, stepping out of its safe routines to meet the anima, the inner feminine principle of feeling and imagination. The Fool's openness allows the Page's intuitive message to land, creating a dialogue between action and emotion. The shadow here is the puer, the eternal boy who loves the fantasy of the idea but refuses to stay and tend to it."
+      }
+    },
+    {
+      "first": "cups11",
+      "second": "m00",
+      "title": {
+        "en": "The message calls you out"
+      },
+      "keywords": {
+        "en": [
+          "Inspiration breaking routine",
+          "Following a hunch",
+          "The heart leads the way",
+          "Playful beginnings"
+        ]
+      },
+      "summary": {
+        "en": "A quiet intuition or a creative spark arrives first: a sudden sense of what to say, a drawing that needs finishing, a gentle pull towards someone. That inner nudge invites you to drop your careful plans and step out into the unknown with a light heart. The message becomes the map, and you follow it without needing to know where it ends."
+      },
+      "negative": {
+        "en": "You may chase the feeling without grounding it, leaving a trail of unfinished sketches or unreturned calls. The risk is mistaking a passing mood for a life direction."
+      },
+      "advice": {
+        "en": "Take the hunch, but check it against your daily life. Do one small thing this week that honours the feeling, rather than waiting for a perfect moment."
+      },
+      "reversed": {
+        "first": {
+          "en": "The intuition is muffled or ignored, so the new start lacks its spark. You stay in your routine while the creative message floats just out of reach; listen closer."
+        },
+        "second": {
+          "en": "The message arrives, but you hold back from the leap. Fear of looking foolish keeps you on the shore, so the new beginning remains half-formed and untested."
+        },
+        "both": {
+          "en": "Neither the inspiration nor the leap is fully available. You are stuck in a loop of waiting for a sign that never comes; make a small, silly choice today to break the pattern."
+        }
+      },
+      "jungian": {
+        "en": "Here the anima, the inner voice of feeling, initiates the movement that the ego must then follow. The Page's message is a gift from the unconscious, asking the conscious mind to trust its own intuition rather than its logic. The shadow is the senex, the old man inside who demands a clear plan before he will allow himself to feel, turning the fresh start into a heavy duty."
+      }
+    }
+  ]
+}

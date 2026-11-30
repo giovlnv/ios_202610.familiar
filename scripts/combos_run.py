@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'combos'
 LOG = Path.home() / 'combos-runs/full.jsonl'
 RETRIES, MAX_OPENING, BATCH = 2, 3, 20
-REMINDER = ('Hard rules, checked automatically: never write "not just", "journey", "this pairing", "this combination", '
+REMINDER = ('Hard rules, checked automatically: never write "not just", "journey", "this pairing", "this combination", "these cards", "remember that", '
             '"embrace" or "navigate"; advice and negative are at most 2 sentences each; jungian is 2-4 sentences; '
             'British spelling (towards, judgement, centre, -ise).')
 BRITISH = {r'\btoward\b': 'towards', r'\bjudgment': 'judgement', r'\bcenter': 'centre', r'\btraveling': 'travelling',
@@ -42,7 +42,18 @@ def british(t):
     return t
 
 
+def wrap(v):
+    return {'en': v} if isinstance(v, (str, list)) else v
+
+
 def normalise(data):
+    for r in data.get('readings', []) if isinstance(data.get('readings'), list) else []:
+        if isinstance(r, dict):
+            for k in ('title', 'keywords', 'summary', 'negative', 'advice', 'jungian'):
+                if k in r:
+                    r[k] = wrap(r[k])
+            if isinstance(r.get('reversed'), dict):
+                r['reversed'] = {k: wrap(v) for k, v in r['reversed'].items()}
     return json.loads(british(json.dumps(data, ensure_ascii=False)))
 
 
