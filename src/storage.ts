@@ -6,6 +6,7 @@ import { Mark } from './marks';
 import { remapAll } from './remap';
 import { loadStudy, updateStudy } from './study';
 import { Book, Consult, Note, Progress } from './types';
+import { isPublic } from './variant';
 
 const root = () => {
   const d = new Directory(Paths.document, 'books');
@@ -44,9 +45,13 @@ export function getBook(folder: string): LibraryItem | null {
 
 /** calliope's copy of a track, only once this book.json is calliope's (a GitHub-era split doesn't match its audio) */
 export const remoteAudio = (folder: string, name: string) => {
-  const id = readJson<Book | null>(new File(root(), folder, 'book.json'), null)?.calibre_id;
-  return id ? audioUrl(id, name) : null;
+  const b = readJson<Book | null>(new File(root(), folder, 'book.json'), null);
+  const n = b?.sections.findIndex((x) => x.audio === name) ?? -1;
+  return b?.calibre_id && n >= 0 ? audioUrl(b.calibre_id, n + 1) : null;
 };
+
+/** the personal build plays calliope's audio only (Mars 2026-11-30): GitHub-era books without it are text only */
+export const playable = (book: Book) => isPublic || !!book.calibre_id || !!(book as { phone?: boolean }).phone;
 
 export function audioSource(folder: string, name: string) {
   const f = new File(root(), folder, name);
@@ -74,7 +79,7 @@ export async function canStream(folder: string, book: Book) {
   if (!first || !book.calibre_id) return false;
   const src = remoteAudio(folder, first.audio);
   if (!src) return false;
-  const r = await fetch(src.uri, { method: 'HEAD', headers: src.headers }).catch(() => null);
+  const r = await fetch(src.uri, { headers: { ...src.headers, Range: 'bytes=0-0' } }).catch(() => null);
   return !!r?.ok;
 }
 

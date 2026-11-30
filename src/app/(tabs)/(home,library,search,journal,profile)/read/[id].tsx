@@ -1,11 +1,11 @@
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, Alert, FlatList, Image, Modal, ScrollView, Text, useWindowDimensions, View } from 'react-native';
+import { ActivityIndicator, Alert, AppState, FlatList, Image, Modal, ScrollView, Text, useWindowDimensions, View } from 'react-native';
 import { Pressable } from '../../../../components/Pressable';
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import * as DocumentPicker from 'expo-document-picker';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { getBook } from '../../../../storage';
-import { buildReader, Chapter, fetchSource, getPos, imageUri, keepSource, loadReader, ReaderBook, setPos, sourceFile } from '../../../../reader';
+import { buildReader, Chapter, fetchSource, getPos, imageUri, keepSource, loadReader, ReaderBook, remotePos, setPos, sharePos, sourceFile } from '../../../../reader';
 import { HIGHLIGHTS, highlightBg, HighlightColour, loadMarks, Mark, setHighlight, toggleBookmark } from '../../../../marks';
 import PdfBook from '../../../../components/PdfBook';
 import { CardEditor } from '../../../../components/StudyEditors';
@@ -114,6 +114,29 @@ export default function Reader() {
       setBusy(null);
     }
   }, [id, item]);
+
+  useEffect(() => {
+    if (!rb || chapter !== undefined) return;
+    let live = true;
+    remotePos(id).then((p) => {
+      if (!live || !p) return;
+      setPage(p.chapter);
+      setTarget({ ci: p.chapter, bi: p.block });
+      setJump((j) => ({ ci: p.chapter, bi: p.block, n: j.n + 1 }));
+      list.current?.scrollToIndex({ index: Math.min(p.chapter, rb.chapters.length - 1), animated: false });
+    });
+    return () => {
+      live = false;
+    };
+  }, [id, rb, chapter]);
+
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (a) => a !== 'active' && sharePos());
+    return () => {
+      sub.remove();
+      sharePos();
+    };
+  }, []);
 
   useEffect(() => {
     if (rb || !src?.name.endsWith('.epub')) return;

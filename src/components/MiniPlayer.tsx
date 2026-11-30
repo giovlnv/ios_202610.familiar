@@ -1,5 +1,4 @@
 import { t as tr } from '../i18n';
-import { useMemo } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 import { Pressable } from './Pressable';
 import { Marquee } from './Marquee';
@@ -7,21 +6,12 @@ import { router } from 'expo-router';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { usePlayback } from '../playback';
 import { c, themed } from '../theme';
-import { explainStart, explanationsOn, useExplanations } from '../explanations';
 
 export default function MiniPlayer() {
   const { item, sec, t, status, toggle, skip, stop, setMiniH, preparing } = usePlayback();
   const section = item?.book.sections[sec];
-  useExplanations();
-  const endT = (item && !explanationsOn(item.folder) && explainStart(section)) || status.duration || 0;
-  const para = useMemo(() => {
-    const ps = section?.paras ?? [];
-    let i = 0;
-    while (i + 1 < ps.length && ps[i + 1].start <= t + 0.05) i++;
-    return ps[i];
-  }, [section, t]);
+  const endT = status.duration || 0;
   if (!item || !section) return null;
-  const explain = para?.kind.startsWith('explain');
   const open = () => router.push({ pathname: '/player/[id]', params: { id: item.folder } });
   return (
     <View style={s.card} onLayout={(e) => setMiniH(e.nativeEvent.layout.height + 16)}>
@@ -31,7 +21,7 @@ export default function MiniPlayer() {
       <View style={s.row}>
         <Pressable style={{ flex: 1 }} onPress={open}>
           <Marquee style={s.title}>{section.title}</Marquee>
-          <Text style={s.kind}>{explain ? tr("Explanation") : tr("Reading")}</Text>
+          <Text style={s.kind}>{tr("Reading")}</Text>
         </Pressable>
         <Pressable accessibilityRole="button" accessibilityLabel={tr("Back 15 seconds")} onPress={() => skip(-15)} hitSlop={8}>
           <Ionicons name="arrow-undo" size={22} color={c.text} />

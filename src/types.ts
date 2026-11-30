@@ -1,6 +1,6 @@
 export type ParaKind = 'title' | 'head' | 'book' | 'explainhead' | 'explain';
 
-export type Para = { kind: ParaKind; text: string; start: number; end: number; page?: number };
+export type Para = { kind: ParaKind; text: string; start: number; end: number; page?: number; xpointer?: string };
 
 export type Section = { id: string; title: string; summary?: string; audio: string; duration: number; paras: Para[]; explain?: string[] };
 
@@ -17,7 +17,8 @@ export type Note = {
   created: number;
 };
 
-export type Progress = { section: number; time: number; done?: string[] };
+/** at: when this spot was taken (ms), for the most-recent-wins sync with calliope */
+export type Progress = { section: number; time: number; done?: string[]; at?: number };
 
 export type Consult = {
   id: number;
