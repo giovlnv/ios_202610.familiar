@@ -5,6 +5,7 @@ python3 scripts/combos_run.py <base_url> [limit]
 import collections
 import itertools
 import json
+import re
 import subprocess
 import sys
 import time
@@ -19,6 +20,30 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'combos'
 LOG = Path.home() / 'combos-runs/full.jsonl'
 RETRIES, MAX_OPENING, BATCH = 2, 3, 20
+REMINDER = ('Hard rules, checked automatically: never write "not just", "journey", "this pairing", "this combination", '
+            '"embrace" or "navigate"; advice and negative are at most 2 sentences each; jungian is 2-4 sentences; '
+            'British spelling (towards, judgement, centre, -ise).')
+BRITISH = {r'\btoward\b': 'towards', r'\bjudgment': 'judgement', r'\bcenter': 'centre', r'\btraveling': 'travelling',
+           r'\btraveled': 'travelled', r'\bcolor': 'colour', r'\bbehavior': 'behaviour', r'\bfavor': 'favour',
+           r'\bhonor': 'honour', r'\bgray\b': 'grey', r'\b(\w+)iz(e|es|ed|ing|ation)\b': r'\1is\2',
+           '\u2019': "'", '\u2018': "'"}
+KEEP_IZE = ('size', 'prize', 'seize', 'capsize', 'citizen')
+
+
+def british(t):
+    def fix(m, rep):
+        w = m.group(0)
+        if w.lower().startswith(KEEP_IZE):
+            return w
+        out = m.expand(rep)
+        return out[:1].upper() + out[1:] if w[:1].isupper() else out
+    for pat, rep in BRITISH.items():
+        t = re.sub(pat, lambda m, rep=rep: fix(m, rep), t, flags=re.I)
+    return t
+
+
+def normalise(data):
+    return json.loads(british(json.dumps(data, ensure_ascii=False)))
 
 
 def opening(r):
@@ -43,11 +68,13 @@ def write_pair(url, key, a, b, openings):
     overused = [o for o, n in openings.items() if n >= MAX_OPENING - 1]
     if overused:
         user += '\n\nDo not start a summary with any of: ' + '; '.join(f'"{o}…"' for o in overused)
+    user += '\n\n' + REMINDER
     messages = [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}]
     for attempt in range(1 + RETRIES):
         content, _, _ = chat(url, key, messages, False)
         data, err = parse(content)
         if data is not None:
+            data = normalise(data)
             data['by'], data['reviewed'] = 'qwen', False
         errors = [err] if err else validate(data, f'{a}-{b}')
         if not errors:
