@@ -19,7 +19,7 @@ from validate_combos import CARDS, validate
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'combos'
 LOG = Path.home() / 'combos-runs/full.jsonl'
-RETRIES, MAX_OPENING, BATCH = 2, 3, 20
+RETRIES, MAX_OPENING, BATCH = 2, 8, 20
 REMINDER = ('Hard rules, checked automatically: never write "not just", "journey", "this pairing", "this combination", "these cards", "remember that", '
             '"embrace" or "navigate"; advice and negative are at most 2 sentences each; jungian is 2-4 sentences; '
             'British spelling (towards, judgement, centre, -ise).')

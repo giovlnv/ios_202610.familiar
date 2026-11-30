@@ -117,5 +117,5 @@ Never paste a study bullet or line as is. The combo must say something neither s
 
 ## added 30/11/2026 (after the kaggle test batch)
 - Name only the two cards of the pair. Mentioning any other card (even as a comparison) fails validation.
-- Vary the first words of every summary. Openings like "You have built…" or "You have been…" are overused; the runner rejects an opening already used three times.
+- Vary the first words of every summary. Openings like "You have built…" or "You have been…" are overused; the runner rejects a summary opening already used eight times across the qwen files (5,500+ summaries).
 - "journey" stays banned, except Jung's own term "night sea journey".

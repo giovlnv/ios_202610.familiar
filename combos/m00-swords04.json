@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "swords04",
+      "title": {
+        "en": "The leap lands in quiet"
+      },
+      "keywords": {
+        "en": [
+          "Rest after the risk",
+          "Recovery from the start",
+          "Stillness in the unknown",
+          "Pausing at the edge"
+        ]
+      },
+      "summary": {
+        "en": "A leap into the unknown brings a rush of energy that soon demands a pause. You might start a new project or move house, only to find yourself needing a few days in a quiet room to recover. The instinct to move is followed by the body's need to settle and breathe."
+      },
+      "negative": {
+        "en": "The rest can feel like running away. You may use sleep or isolation to avoid the work the new situation actually requires, hiding in the quiet until the moment passes."
+      },
+      "advice": {
+        "en": "Allow yourself a proper pause. Sleep, take a long walk, or sit in silence to process what has happened, rather than rushing back into the fray."
+      },
+      "reversed": {
+        "first": {
+          "en": "The leap is held back or done without full trust, so the rest feels like stagnation. You are not really resting; you are waiting in limbo, afraid to move forward or back."
+        },
+        "second": {
+          "en": "The rest arrives, but it is restless. Your body is still, but your mind is racing with the risks you took; you are awake in the dark, replay the events."
+        },
+        "both": {
+          "en": "Neither the leap nor the rest is happening properly. You are stuck in a low-grade anxiety, neither starting nor recovering. A small, deliberate step out of the house is needed to break the loop."
+        }
+      },
+      "jungian": {
+        "en": "The Fool represents the ego's first encounter with the vastness of the unconscious, a spontaneous entry into the unknown. The Four of Swords shows the psyche's need to withdraw libido, pulling energy back from the world to integrate that new experience. The gift is integration through rest; the shadow is the puer aeternus, the eternal child who refuses to grow up and stay in the world of responsibilities."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "m00",
+      "title": {
+        "en": "Rest ending in a leap"
+      },
+      "keywords": {
+        "en": [
+          "Waking to start",
+          "Recovery leading to risk",
+          "Quiet before the leap",
+          "Energy returning to the body"
+        ]
+      },
+      "summary": {
+        "en": "Recovery from a long period of stress clears the fog. After a break from work or a quiet month following a break-up, the stillness does its work. Suddenly, the energy returns, and you feel ready to step off the edge again, trusting that the new path will be easier this time."
+      },
+      "negative": {
+        "en": "You may mistake the return of energy for a return of wisdom. The rest gave you strength, not clarity, so the leap might be into the same old trouble."
+      },
+      "advice": {
+        "en": "Check your footing before you move. Use the clarity that comes after the rest to see the cliff edge clearly, rather than leaping on habit alone."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rest is incomplete or interrupted, so the leap is shaky. You are forced back into the world before you are ready, acting on half-formed instincts rather than true vitality."
+        },
+        "second": {
+          "en": "The rest ends, but the leap is hesitant. You feel the pull to start, but the fear of the unknown holds you back; you are awake, but not yet willing to move."
+        },
+        "both": {
+          "en": "The rest is stale and the leap is blocked. You are in a state of suspended animation, neither healing nor starting. A small, concrete action, like making a phone call, can unstick the energy."
+        }
+      },
+      "jungian": {
+        "en": "Here the Four of Swords is the necessary retreat of the ego to gather strength, a withdrawal into the inner world. The Fool is the subsequent eruption of that energy back into life, the re-engagement with the outer world. This is the cycle of individuation: withdrawal to integrate, then outward movement to express. The shadow is the senex, the old man who stays in the quiet tomb too long, refusing to face life again."
+      }
+    }
+  ]
+}
