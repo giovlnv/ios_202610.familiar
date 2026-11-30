@@ -1,15 +1,18 @@
 import { createContext, ReactNode, useContext, useEffect, useRef, useState } from 'react';
 import { AudioPlayer, AudioStatus, setAudioModeAsync, useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import { retireGithubLeftovers } from './retired';
-import { audioSource, clearOldExplanationAudio, LibraryItem, loadProgress, refreshStreamingBooks, saveProgress } from './storage';
+import { AppState } from 'react-native';
+import { remoteListen } from './calliope';
+import { newest, stamp } from './positions';
+import { flush, share } from './shared';
+import { audioSource, clearOldExplanationAudio, LibraryItem, loadProgress, playable, refreshStreamingBooks, saveProgress } from './storage';
 import { write } from './theme';
 import { addListening } from './tracker';
-import { explainStart, explanationsOn, useExplanations } from './explanations';
 import { isPhoneBook, liveFor, needsVoice, onVoicer, prepareBook, snapshot, want } from './voicer';
 import VoicerHost from './components/VoicerHost';
 
-export type SleepKind = 'off' | 'section' | 'explain' | number;
-type Sleep = { kind: 'min'; until: number } | { kind: 'section' } | { kind: 'explain'; sec: number; end: number } | null;
+export type SleepKind = 'off' | 'section' | number;
+type Sleep = { kind: 'min'; until: number } | { kind: 'section' } | null;
 
 type Playback = {
   item: LibraryItem | null;
@@ -56,17 +59,45 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
   const pending = useRef<{ time: number; play: boolean } | null>(null);
   const t = status.currentTime ?? 0;
   const section = item?.book.sections[sec];
-  useExplanations();
-  const skipFrom = item && !explanationsOn(item.folder) ? explainStart(section) : undefined;
-  const skipped = useRef('');
   const liveDur = useRef<number | null>(null);
   const [liveLen, setLiveLen] = useState<number | null>(null);
   const setLive = (v: number | null) => ((liveDur.current = v), setLiveLen(v));
   const waiting = useRef(false);
   const [, bump] = useState(0);
 
-  const save = (i: number, time: number) =>
-    item && saveProgress(item.folder, { section: i, time, done: [...done.current] });
+  const unsent = useRef(0);
+  const lastSent = useRef(0);
+  const shared = useRef<{ folder: string; i: number; time: number } | null>(null);
+  /** keeps the spot (restamped only when it moved) and shares it with Calliope every 15 s, or now when forced */
+  const save = (i: number, time: number, force = false) => {
+    if (!item) return;
+    const old = loadProgress(item.folder);
+    const at = old.section !== i || Math.abs(old.time - time) >= 2 || !old.at ? Date.now() : old.at;
+    saveProgress(item.folder, { section: i, time, done: [...done.current], at });
+    const id = item.book.calibre_id;
+    const was = shared.current;
+    const moved = !was || was.folder !== item.folder || was.i !== i || Math.abs(was.time - time) >= 2;
+    if (!id || !(moved || unsent.current >= 1) || (!force && Date.now() - lastSent.current < 15000)) return;
+    lastSent.current = Date.now();
+    shared.current = { folder: item.folder, i, time };
+    share({ kind: 'listen', id, track: i + 1, seconds: Math.round(time), listened: Math.round(unsent.current), at });
+    unsent.current = 0;
+  };
+
+  /** a newer spot from Calliope or the Kindle replaces this phone's */
+  const catchUp = (it: LibraryItem) => {
+    const id = it.book.calibre_id;
+    if (!id) return;
+    remoteListen(id).then((r) => {
+      if (!r || live.current.item?.folder !== it.folder) return;
+      const local = loadProgress(it.folder);
+      const remote = { section: r.track - 1, time: r.seconds, at: stamp(r.updated) };
+      if (remote.section >= it.book.sections.length || newest({ ...local, at: local.at ?? 0 }, remote) !== remote) return;
+      saveProgress(it.folder, { ...local, section: remote.section, time: remote.time, at: remote.at });
+      shared.current = { folder: it.folder, i: remote.section, time: remote.time };
+      live.current.adopt(remote.section, remote.time);
+    }, () => {});
+  };
 
   useEffect(() => {
     setAudioModeAsync({ playsInSilentMode: true, shouldPlayInBackground: true, interruptionMode: 'doNotMix' });
@@ -123,12 +154,13 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
   }, [item, sec]);
 
   const open = (next: LibraryItem, start?: number, play = false) => {
+    if (!playable(next.book)) return;
     if (item?.folder === next.folder) {
       if (start !== undefined && start !== sec) goTo(start, 0, play || status.playing);
       else if (play && !status.playing) player.play();
       return;
     }
-    if (item) save(sec, t);
+    if (item) save(sec, t, true);
     flushHeard();
     player.pause();
     const p = loadProgress(next.folder);
@@ -138,6 +170,7 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
     setSec(s);
     setItem(next);
     write('last-book.txt', next.folder);
+    if (start === undefined) catchUp(next);
   };
 
   const goTo = (i: number, time: number, play = status.playing) => {
@@ -146,7 +179,7 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
       if (play) player.play();
     } else {
       pending.current = { time, play };
-      save(i, time);
+      save(i, time, true);
       setSec(i);
     }
   };
@@ -179,7 +212,7 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
     const stopHere = sleep && sleep.kind !== 'min';
     if (stopHere) queueMicrotask(() => setSleepState(null));
     if (sec < item.book.sections.length - 1) goTo(sec + 1, 0, !stopHere);
-    else save(sec, 0);
+    else save(sec, 0, true);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [status.didJustFinish]);
 
@@ -196,28 +229,13 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
       if (left <= 0) fallAsleep();
       else setVolume(player, left < 10 ? Math.max(0.05, left / 10) : 1);
     }
-    if (sleep.kind === 'explain' && (sleep.sec !== sec || t >= sleep.end)) fallAsleep();
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [now, t, sleep]);
-
-  /** End of the explanation the listener is in, or the next one in this section; undefined if none is left. */
-  const explanationEnd = () => {
-    const paras = section?.paras ?? [];
-    const isExp = (k: string) => k === 'explain' || k === 'explainhead';
-    let i = paras.findIndex((p) => isExp(p.kind) && p.end > t);
-    if (i < 0) return undefined;
-    while (i + 1 < paras.length && isExp(paras[i + 1].kind)) i++;
-    return paras[i].end;
-  };
 
   const setSleep = (k: SleepKind) => {
     setVolume(player, 1);
     if (k === 'off') return setSleepState(null);
     if (k === 'section') return setSleepState({ kind: 'section' });
-    if (k === 'explain') {
-      const end = explanationEnd();
-      return setSleepState(end === undefined ? { kind: 'section' } : { kind: 'explain', sec, end });
-    }
     setNow(Date.now());
     setSleepState({ kind: 'min', until: Date.now() + k * 60000 });
   };
@@ -225,31 +243,9 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
   const sleepLeft =
     sleep?.kind === 'min'
       ? Math.max(0, Math.round((sleep.until - now) / 1000))
-      : sleep?.kind === 'explain'
-        ? Math.max(0, Math.round((sleep.end - t) / rate))
-        : sleep?.kind === 'section'
-          ? Math.max(0, Math.round(((status.duration || 0) - t) / rate))
-          : null;
-
-  useEffect(() => {
-    if (skipFrom !== undefined && t < skipFrom - 1) skipped.current = '';
-    if (skipFrom === undefined || !item || !section || !status.playing || t < skipFrom - 0.05) return;
-    const key = `${item.folder}/${sec}`;
-    if (skipped.current === key) return;
-    skipped.current = key;
-    done.current.add(section.id);
-    const stopHere = sleep && sleep.kind !== 'min';
-    if (stopHere) queueMicrotask(() => setSleepState(null));
-    if (sec < item.book.sections.length - 1) goTo(sec + 1, 0, !stopHere);
-    else {
-      player.pause();
-      save(sec, skipFrom);
-    }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [t, skipFrom]);
-  useEffect(() => {
-    skipped.current = '';
-  }, [sec, item]);
+      : sleep?.kind === 'section'
+        ? Math.max(0, Math.round(((status.duration || 0) - t) / rate))
+        : null;
 
   const lastSave = useRef(0);
   const prevT = useRef(0);
@@ -261,7 +257,10 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const dt = t - prevT.current;
     prevT.current = t;
-    if (status.playing && dt > 0 && dt < 3) heard.current += dt / rate;
+    if (status.playing && dt > 0 && dt < 3) {
+      heard.current += dt / rate;
+      unsent.current += dt / rate;
+    }
     if (heard.current > 30) flushHeard();
     if (liveDur.current) tryLive();
     if (Math.abs(t - lastSave.current) > 5) {
@@ -272,9 +271,34 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
   }, [t]);
 
   useEffect(() => {
-    if (!status.playing) flushHeard();
+    if (status.playing) return;
+    flushHeard();
+    if (item && status.isLoaded) save(sec, t, true);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [status.playing]);
+
+  const live = useRef({ item, adopt: (_i: number, _t: number) => {}, settle: () => {} });
+  useEffect(() => {
+    live.current = {
+      item,
+      adopt: (i, time) => {
+        if (i === sec && pending.current) pending.current.time = time;
+        else goTo(i, time, status.playing || !!pending.current?.play);
+      },
+      settle: () => {
+        if (!item) return;
+        save(sec, t, true);
+        if (!status.playing) catchUp(item);
+      },
+    };
+  });
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (a) => {
+      if (a === 'active') void flush();
+      if (a === 'background' || a === 'active') live.current.settle();
+    });
+    return () => sub.remove();
+  }, []);
 
   const value: Playback = {
     item,
@@ -305,7 +329,7 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
       setSleepState(null);
       setVolume(player, 1);
       flushHeard();
-      save(sec, t);
+      save(sec, t, true);
       player.pause();
       player.setActiveForLockScreen(false);
       setItem(null);

@@ -34,7 +34,7 @@ The mascot is the point of view: *becoming familiar* is learning. Your familiar 
 
 | | |
 |---|---|
-| 🎧 **Audiobooks** | Voiced on the iPhone (Kokoro) while you listen, or on ares (calliope, personal build); follow-along text, card view, text style, speed, sleep timer, lock screen; own-key cloud voices (Gemini, ElevenLabs) |
+| 🎧 **Audiobooks** | Voiced on the iPhone (Kokoro) while you listen, or on ares (personal build: the same calliope audio as the Calliope app, with listening and reading progress shared with Calliope and the Kindle, most recent wins); follow-along text, card view, text style, speed, sleep timer, lock screen; own-key cloud voices (Gemini, ElevenLabs) |
 | 📖 **Your own books** | DRM-free EPUB, text or scanned PDF (text recognition on the phone), MP3/M4A/M4B audiobooks with chapters; "Open in Familiar" from other apps |
 | 📄 **Reader** | Real pages for EPUB (or scroll), PDF pages linked to the audio, Listen from here, follows the audio, search, bookmarks and highlights |
 | 🃏 **Paths** | Tarot, Lenormand (Grand Tableau, combinations), astrology (birth chart list, today's sky), numerology (Pythagorean, Chaldean, Cabalística), systems of your own |

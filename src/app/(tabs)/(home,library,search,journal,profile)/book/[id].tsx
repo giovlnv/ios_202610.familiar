@@ -5,7 +5,7 @@ import { FlatList, Text, View } from 'react-native';
 import { Pressable } from '../../../../components/Pressable';
 import { router, Stack, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { getBook, loadConsults, loadNotes, loadProgress } from '../../../../storage';
+import { getBook, loadConsults, loadNotes, loadProgress, playable } from '../../../../storage';
 import { fmtHours, fmtTime } from '../../../../format';
 import { Consult, Note, Progress } from '../../../../types';
 import { c, F, themed } from '../../../../theme';
@@ -50,7 +50,7 @@ export default function BookPage() {
               {book.sections.length}{' '}{tr("sections ·")}{' '}{fmtHours(total)} · {done.size}{' '}{tr("finished ·")}{' '}{notes.length}{' '}{tr("notes ·")}{' '}{consults.length} consults
             </Text>
             <Pressable style={s.btn} onPress={() => open()}>
-              <Text style={s.btnText}>{progress.time || progress.section ? tr("Continue") : tr("Start listening")}</Text>
+              <Text style={s.btnText}>{!playable(book) ? tr("Read") : progress.time || progress.section ? tr("Continue") : tr("Start listening")}</Text>
               {current && (progress.time > 0 || progress.section > 0) && (
                 <Text style={s.btnSub} numberOfLines={1}>
                   {current.title} · {fmtTime(progress.time)}

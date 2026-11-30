@@ -43,16 +43,6 @@ import TextStyleSheet from "./TextStyleSheet";
 import ExplainSheet, { ExplainTarget } from "./ExplainSheet";
 import { toast } from "./Toast";
 import { loadExplained, markExplainedNoted, saveExplained } from "../explain";
-import {
-  allExplanationsOn,
-  bookOverride,
-  explainStart,
-  explanationsOn,
-  isExplain,
-  setAllExplanations,
-  setBookExplanations,
-  useExplanations,
-} from "../explanations";
 import { bodyText, lineHeight, TextStyle, useTextStyle } from "../textStyle";
 import { Link, loadLinks, sectionCard, setLink } from "../sectionCards";
 import { bookPaths, bookSystem } from "../journal";
@@ -122,8 +112,6 @@ export default function Player({
   const [cardInfo, setCardInfo] = useState<string | null>(null);
   const [stage, setStage] = useState({ w: 0, h: 0 });
   const ts = useTextStyle();
-  useExplanations();
-  const expOn = explanationsOn(folder);
   const [styling, setStyling] = useState(false);
   const lineH = lineHeight(ts);
   const lines = Math.max(2, Math.min(3, Math.floor((stage.h * 0.3 - 20) / lineH)));
@@ -140,25 +128,7 @@ export default function Player({
   const [flash, setFlash] = useState<CardDraft | null>(null);
   const list = useRef<FlatList<Para>>(null);
   const section = book.sections[sec];
-  const endT = (!expOn && explainStart(section)) || status.duration || 0;
-  const shownDuration = (x: typeof section) => (!expOn && explainStart(x)) || x.duration;
-  const explainMenu = () =>
-    fromMenu(() =>
-      Alert.alert(
-        tr("Explanations"),
-        bookOverride(folder) === undefined
-          ? tr("{0} for all books.", { 0: allExplanationsOn() ? "On" : "Off" })
-          : tr("{0} for this book (all books: {1}).", { 0: expOn ? "On" : "Off", 1: allExplanationsOn() ? "on" : "off" }),
-        [
-          { text: allExplanationsOn() ? tr("Turn off for all books") : tr("Turn on for all books"), onPress: () => setAllExplanations(!allExplanationsOn()) },
-          { text: expOn ? tr("Turn off for this book only") : tr("Turn on for this book only"), onPress: () => setBookExplanations(folder, !expOn) },
-          ...(bookOverride(folder) !== undefined
-            ? [{ text: tr("This book follows all books"), onPress: () => setBookExplanations(folder, undefined) }]
-            : []),
-          { text: tr("Cancel"), style: "cancel" as const },
-        ],
-      ),
-    );
+  const endT = status.duration || 0;
   const sys = useMemo(() => bookSystem(folder), [folder]);
   const card = sectionCard(links, section, sys);
   const link = (l: Link | undefined) => setLinks(setLink(folder, section.id, l));
@@ -403,7 +373,7 @@ export default function Player({
                   {card.reversed ? tr(" · reversed") : ""}
                 </Text>
               </Pressable>
-              <Passage para={!expOn && isExplain(section.paras[current]?.kind ?? "") ? undefined : section.paras[current]} t={t} ts={ts} height={passageH} rtl={rtl} />
+              <Passage para={section.paras[current]} t={t} ts={ts} height={passageH} rtl={rtl} />
             </View>
           ) : (
             <View style={{ alignItems: "center", gap: 14 }}>
@@ -433,7 +403,7 @@ export default function Player({
             )
           }
           contentContainerStyle={{ paddingBottom: 200 }}
-          renderItem={({ item: p, index }) => !expOn && isExplain(p.kind) ? null : (
+          renderItem={({ item: p, index }) => (
             <Pressable
               onPress={() => goTo(sec, p.start + 0.01)}
               onLongPress={() => paraActions(index, p.start)}
@@ -537,13 +507,9 @@ export default function Player({
               [45, "45 minutes"],
               [60, "1 hour"],
               ["section", "End of this section"],
-              ["explain", "End of the explanation"],
             ] as [SleepKind, string][]
-          ).filter(([k]) => expOn || k !== "explain").map(([k, label]) => {
-            const on =
-              (k === "off" && !sleep) ||
-              (k === "section" && sleep?.kind === "section") ||
-              (k === "explain" && sleep?.kind === "explain");
+          ).map(([k, label]) => {
+            const on = (k === "off" && !sleep) || (k === "section" && sleep?.kind === "section");
             return (
               <Pressable key={String(k)} style={s.sleepRow} onPress={() => (setSleep(k), setSleepOpen(false))}>
                 <Text style={[s.menuText, on && { color: c.gold, fontWeight: "700" }]}>{label}</Text>
@@ -576,21 +542,15 @@ export default function Player({
           <MenuRow
             icon={sleep ? "moon" : "moon-outline"}
             label={tr("Sleep timer")}
-            value={sleep ? (sleepLeft !== null ? fmtLeft(sleepLeft) : sleep.kind === "section" ? "End of section" : "End of explanation") : "Off"}
+            value={sleep ? (sleepLeft !== null ? fmtLeft(sleepLeft) : "End of section") : "Off"}
             onPress={() => fromMenu(() => setSleepOpen(true))}
           />
-          {!isPublic && <><MenuRow
-            icon="bulb-outline"
-            label={tr("Explanations")}
-            value={`${expOn ? "On" : "Off"}${bookOverride(folder) !== undefined ? " · this book" : ""}`}
-            onPress={explainMenu}
-          />
-          <MenuRow
+          {!isPublic && <MenuRow
             icon="bulb-outline"
             label={tr("Explain this section")}
             value={explained[section.id]?.section || section.explain?.length ? "Saved" : undefined}
             onPress={() => fromMenu(explainSection)}
-          /></>}
+          />}
           <MenuRow icon="text-outline" label={tr("Text size and style")} onPress={() => fromMenu(() => setStyling(true))} />
           <MenuRow icon="create-outline" label={tr("Add a note here")} onPress={() => fromMenu(() => newNote(current, t))} />
           {!isPublic && <MenuRow icon="sparkles-outline" label={tr("Ask Claude about this")} color={c.claude} onPress={() => fromMenu(() => startAsk(current, t))} />}
@@ -622,7 +582,7 @@ export default function Player({
                   const k = sectionCard(links, x, sys);
                   return k ? <CardImage id={k.card} reversed={k.reversed} width={22} /> : null;
                 })()}
-                <Text style={s.time}>{fmt(shownDuration(x))}</Text>
+                <Text style={s.time}>{fmt(x.duration)}</Text>
               </Pressable>
             )}
           />
@@ -847,11 +807,7 @@ const styleFor = (p: Para, t: TextStyle) => {
     ? [s.kTitle, at(t.size + 5)]
     : p.kind === "head"
       ? [s.kHead, at(t.size - 2)]
-      : p.kind === "explainhead"
-        ? [s.kExplainHead, at(t.size - 2)]
-        : p.kind === "explain"
-          ? s.kExplain
-          : null;
+      : null;
 };
 
 function Passage({ para, t, ts, height, rtl }: { para?: Para; t: number; ts: TextStyle; height: number; rtl: boolean }) {
@@ -988,12 +944,6 @@ const s = themed(() => ({
     fontWeight: "700",
     color: c.gold,
   },
-  kExplainHead: {
-    fontSize: 15,
-    fontWeight: "700",
-    color: c.explain,
-  },
-  kExplain: { color: c.explain },
   follow: {
     position: "absolute",
     bottom: 12,

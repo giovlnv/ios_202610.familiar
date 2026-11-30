@@ -30,8 +30,8 @@ const timed = (ms: number) => {
 
 const auth = () => (ares ? { Authorization: `Bearer ${ares.token}` } : undefined);
 
-export const audioUrl = (id: number, name: string) =>
-  ares ? { uri: `${ares.url}/familiar/books/${id}/audio/${encodeURIComponent(name)}`, headers: auth() } : null;
+/** the same audio file Calliope plays: section n of calliope's book.json is audiobook track n */
+export const audioUrl = (id: number, track: number) => (ares ? { uri: `${ares.url}/audiobooks/${id}/tracks/${track}`, headers: auth() } : null);
 
 export const originalUrl = (id: number) => (ares ? { uri: `${ares.url}/read/calliope/${id}/file`, headers: auth() } : null);
 
@@ -54,4 +54,32 @@ export async function bookJsonText(id: number): Promise<string | null> {
   if (r.status === 404) return null;
   if (!r.ok) throw new Error(`ares ${r.status}`);
   return r.text();
+}
+
+export type Resume = { track: number; seconds: number; source: string; updated?: string | null };
+type Kosync = { progress?: string | null; updated?: string | null };
+
+/** the shared listening spot (kosync: Calliope, the Kindle, this app), or null when nobody has started the book */
+export async function remoteListen(id: number): Promise<Resume | null> {
+  const r = await get(`/audiobooks/${id}`, 10000);
+  if (!r.ok) throw new Error(`ares ${r.status}`);
+  const resume: Resume | null = (await r.json()).resume;
+  return resume && resume.source !== 'start' ? resume : null;
+}
+
+/** the shared reading spot: kosync's, or the phone spot ares keeps while the Kindle doesn't have the book */
+export async function remoteRead(id: number): Promise<{ xpointer: string; updated?: string | null } | null> {
+  const r = await get(`/read/calliope/${id}`, 20000);
+  if (!r.ok) throw new Error(`ares ${r.status}`);
+  const j: { kosync?: Kosync | null; phone?: Kosync | null } = await r.json();
+  const k = [j.kosync, j.phone].filter((x): x is Kosync => !!x?.progress?.startsWith('/body')).sort((a, b) => (b.updated ?? '').localeCompare(a.updated ?? ''))[0];
+  return k ? { xpointer: k.progress!, updated: k.updated } : null;
+}
+
+/** a PUT to ares: throws on network trouble (try again later), returns the status otherwise */
+export async function put(path: string, body: unknown) {
+  if (!ares) await loadConnection();
+  if (!ares) throw new Error('no ares connection');
+  const r = await fetch(`${ares.url}${path}`, { method: 'PUT', headers: { ...auth(), 'content-type': 'application/json' }, body: JSON.stringify(body), signal: timed(15000) });
+  return r.status;
 }
