@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "swords05",
+      "title": {
+        "en": "Will meets hollow victory"
+      },
+      "keywords": {
+        "en": [
+          "Skill used for a win",
+          "The cost of winning",
+          "Victory without warmth",
+          "Using people as tools"
+        ]
+      },
+      "summary": {
+        "en": "You hold the tools and the focus to make things happen, and you use them to take what you want. The Magician's power flows into the Five of Swords, creating a win that feels sharp and solitary. You might secure the promotion, but the colleague who loses their job walks away humiliated; the relationship ends, but you feel like the clever one who got away."
+      },
+      "negative": {
+        "en": "Success becomes a transaction. You may use your charm or intellect to manipulate the outcome, leaving others with nothing and yourself with a victory that tastes like ash."
+      },
+      "advice": {
+        "en": "Check your motive before you act. Ask yourself if you want the win, or if you want to make the other person look small."
+      },
+      "reversed": {
+        "first": {
+          "en": "The power is there, but it is stuck inside. You know what you want and you have the plan, yet you hesitate, perhaps fearing that using your skill will hurt someone you care about."
+        },
+        "second": {
+          "en": "The energy is real, but the win feels cheap. You push through and succeed, but the other side is left bitter; the victory is hollow and the cost is higher than the prize."
+        },
+        "both": {
+          "en": "The will is blocked and the victory is unearned. You might be playing small to avoid conflict, or you may have won a battle but lost the war; neither state feels like true success."
+        }
+      },
+      "jungian": {
+        "en": "The Magician represents the ego asserting its will upon the world, while the Five of Swords reveals the shadow of that assertion: the selfish, manipulative side that wins at any cost. This is the trickster archetype, using wit and power to secure a place at the table, often by trampling the feelings of others. The gift is the ability to shape reality; the shadow is the belief that you are the only one who matters in the scene."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m01",
+      "title": {
+        "en": "The lesson that fuels action"
+      },
+      "keywords": {
+        "en": [
+          "Learning from a loss",
+          "Winning the next round",
+          "Turning defeat into skill",
+          "Cleverness after the fall"
+        ]
+      },
+      "summary": {
+        "en": "A recent defeat or a moment of humiliation has left you bruised, but it has also given you information. The Five of Swords' backward glance turns into the Magician's raised wand: you see exactly where you went wrong, and now you have the tools to do it differently. The office politics that broke you become the strategy you use to rise again."
+      },
+      "negative": {
+        "en": "You become obsessed with the loss, using your newfound skill only to get revenge or to ensure you never feel vulnerable again. The win is personal, not professional."
+      },
+      "advice": {
+        "en": "Take the lesson and put it to work. Identify one thing you can control now, and use your resources to change the outcome without repeating the old fight."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat was smaller than it felt, or you are still dwelling on it. You have the skills to fix it, but you are stuck in the shame of the past; look forward to see the tools you already own."
+        },
+        "second": {
+          "en": "The lesson is learned, but the action is blocked. You know what to do and you have the ability, yet something holds you back from using it; trust the skill you have gained."
+        },
+        "both": {
+          "en": "The loss is unprocessed and the power is unavailable. You feel stuck between the sting of the defeat and the fear of trying again; rest until you are ready to use your skills again."
+        }
+      },
+      "jungian": {
+        "en": "Here the persona, the public face, is cracked by the Five of Swords, forcing the ego to confront its own limitations. The Magician that follows is the individuation process: the psyche gathers its scattered strengths and rebuilds a more authentic sense of self. The shadow is the pride that refuses to learn; the gift is the wisdom that comes only after the fall."
+      }
+    }
+  ]
+}

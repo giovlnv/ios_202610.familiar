@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "swords10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "swords10",
+      "title": {
+        "en": "Will that breaks the pattern"
+      },
+      "keywords": {
+        "en": [
+          "Decisive ending",
+          "Cutting the knot",
+          "Ending by design",
+          "Using skill to finish"
+        ]
+      },
+      "summary": {
+        "en": "You use your skill and focus to cut a situation short. The project you have been dragging on gets closed, or you decide to leave a job that no longer suits you. Your clear will brings a sudden, sharp ending, leaving you lying in the quiet aftermath of the decision."
+      },
+      "negative": {
+        "en": "You may be too clever for your own good, ending things with a flourish that leaves others confused. The focus on your own power can blind you to the genuine exhaustion you are ignoring."
+      },
+      "advice": {
+        "en": "Make the decision now. Use your resources to finish the task properly and walk away while you still have the energy."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your will is blocked, so the ending feels like a failure rather than a choice. You lack the spark to close the chapter, and the situation drags on until you are simply pinned down by circumstances."
+        },
+        "second": {
+          "en": "The ending arrives, but you lack the will to shape it. You are left with the result of a decision you did not make, lying under the weight of someone else's conclusion."
+        },
+        "both": {
+          "en": "Neither the skill nor the ending is available. You are stuck in a loop of low energy and unresolved closure, waiting for a break that is not coming."
+        }
+      },
+      "jungian": {
+        "en": "The ego, represented by the Magician's conscious will, steps in to end a complex that has run its course. The Ten of Swords shows the destruction of an old mental model or persona that no longer serves the psyche. This is a deliberate individuation moment: you cut the cord to the past to allow the Self to emerge from the rubble."
+      }
+    },
+    {
+      "first": "swords10",
+      "second": "m01",
+      "title": {
+        "en": "Rising to build again"
+      },
+      "keywords": {
+        "en": [
+          "Recovery through action",
+          "Pain into purpose",
+          "New tools after loss",
+          "Starting with what remains"
+        ]
+      },
+      "summary": {
+        "en": "The worst is over, and the pain is sharp but clear. You stand up from the ground, shake off the dust, and begin to use what you have left. The skills and tools that survived the collapse become the foundation for a new, more focused effort."
+      },
+      "negative": {
+        "en": "You may feel so depleted that you cannot quite find the spark. The energy is there, but the body and mind are still recovering, leading to slow, cautious starts."
+      },
+      "advice": {
+        "en": "Take stock of what is still in your hands. Use one small tool today to begin rebuilding, without expecting immediate success."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ending is private or less dramatic than it feels, yet you are still stuck in the pain. You have not quite accepted the new day, so the will to act remains dormant."
+        },
+        "second": {
+          "en": "You stand up, but the energy is weak or misdirected. You try to act before you are ready, using your skills in the wrong direction because you are still reeling from the loss."
+        },
+        "both": {
+          "en": "The ending is unclear and the energy is low. You are in a limbo between the pain and the action, waiting for clarity before you can move."
+        }
+      },
+      "jungian": {
+        "en": "The Ten of Swords represents the death of the old persona, the public face we presented to the world, while the Magician is the emergence of the ego as a conscious agent. The painful ending clears the space for the persona to be shed, allowing the individual to rebuild their identity from a more authentic centre. This is the transition from victimhood to agency."
+      }
+    }
+  ]
+}
