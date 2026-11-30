@@ -7,7 +7,7 @@ Slots:
 | slot | filled with |
 |---|---|
 | `{{STYLE_GUIDE}}` | `docs/combos/style-guide.md`, whole file |
-| `{{EXAMPLE}}` | `combos/m19-m21.json`, whole file (the reference pair) |
+| `{{EXAMPLE}}` | `combos/m19-m21.json`, `m15-m16.json`, `wands10-pents04.json`, whole files (reference pairs) |
 | `{{A}}`, `{{B}}` | card ids in deck order (`A-B` is the file name) |
 | `{{A_NAME}}`, `{{B_NAME}}` | english names from the studies (`name.en`) |
 | `{{A_STUDY}}`, `{{B_STUDY}}` | each study slimmed to english (snippet below) |
@@ -28,7 +28,7 @@ Answer with one JSON object and nothing else: no markdown fence, no commentary b
 </style-guide>
 
 <example>
-This is a finished file for The Sun (m19) and The World (m21). Match its length, tone and structure. Do not reuse its sentences.
+These are finished files (The Sun + The World, The Devil + The Tower, Ten of Wands + Four of Pentacles). Match their length, tone, concreteness and structure. Do not reuse their sentences or examples. Name only the two cards of your pair: never mention any other card.
 {{EXAMPLE}}
 </example>
 ```

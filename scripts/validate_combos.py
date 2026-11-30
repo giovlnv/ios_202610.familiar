@@ -12,6 +12,27 @@ from pathlib import Path
 RANKS = range(1, 15)
 CARDS = [f'm{i:02d}' for i in range(22)] + [f'{s}{r:02d}' for s in ('wands', 'cups', 'swords', 'pents') for r in RANKS]
 ORDER = {c: i for i, c in enumerate(CARDS)}
+MAJORS = ['Fool', 'Magician', 'High Priestess', 'Empress', 'Emperor', 'Hierophant', 'Lovers', 'Chariot', 'Strength',
+          'Hermit', 'Wheel of Fortune', 'Justice', 'Hanged Man', 'Death', 'Temperance', 'Devil', 'Tower', 'Star', 'Moon',
+          'Sun', 'Judgement', 'World']
+RANK_NAMES = ['Ace', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Page', 'Knight', 'Queen', 'King']
+SUIT_NAMES = {'wands': 'Wands', 'cups': 'Cups', 'swords': 'Swords', 'pents': 'Pentacles'}
+
+
+def card_name(c):
+    if c.startswith('m'):
+        return MAJORS[int(c[1:])]
+    return f"{RANK_NAMES[int(c[-2:]) - 1]} of {SUIT_NAMES[c[:-2]]}"
+
+
+def name_pattern(c):
+    n = card_name(c)
+    if not c.startswith('m'):
+        return re.compile(rf'\b{n}\b', re.I)
+    return re.compile(rf'\b[Tt]he {n}\b|(?<=[a-z,;:] ){n}\b')
+
+
+NAME_RE = {c: name_pattern(c) for c in CARDS}
 
 # layer: (min words, max words, min sentences, max sentences)
 LIMITS = {
@@ -92,7 +113,7 @@ def mechanics(s, path, errs, sentence=True):
 
 
 def banned(s, path, errs):
-    low = s.lower()
+    low = s.lower().replace('night sea journey', 'night sea voyage')
     for b in BANNED:
         if re.search(rf'(?<!\w){re.escape(b)}(?!\w)' if b[0].isalnum() else re.escape(b), low):
             errs.append(f'{path}: banned "{b}"')
@@ -148,6 +169,9 @@ def validate(data, name=None):
     rs = data.get('readings')
     if not isinstance(rs, list) or len(rs) != 2:
         return errs + ['readings: want exactly two (a then b, b then a)']
+    for c in CARDS:
+        if c not in (a, b) and NAME_RE[c].search(json.dumps(rs, ensure_ascii=False)):
+            errs.append(f'readings: name only the two cards; found {card_name(c)}')
     reading(rs[0], a, b, 'readings[0]', errs)
     reading(rs[1], b, a, 'readings[1]', errs)
     try:

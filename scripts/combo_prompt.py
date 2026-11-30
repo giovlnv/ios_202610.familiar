@@ -29,6 +29,9 @@ def slim(cid, root=ROOT):
     }, ensure_ascii=False, indent=1)
 
 
+EXAMPLES = ('m19-m21', 'm15-m16', 'wands10-pents04')
+
+
 def fill(text, slots):
     return re.sub(r'\{\{(\w+)\}\}', lambda m: slots.get(m[1], m[0]), text)
 
@@ -40,6 +43,6 @@ def build(a, b, root=ROOT):
         'A': a, 'B': b, 'A_NAME': study(a, root)['name']['en'], 'B_NAME': study(b, root)['name']['en'],
         'A_STUDY': slim(a, root), 'B_STUDY': slim(b, root),
         'STYLE_GUIDE': (root / 'docs/combos/style-guide.md').read_text(),
-        'EXAMPLE': (root / 'combos/m19-m21.json').read_text(),
+        'EXAMPLE': '\n\n'.join((root / 'combos' / f'{e}.json').read_text() for e in EXAMPLES),
     }
     return fill(system, slots), fill(user, slots), retry
