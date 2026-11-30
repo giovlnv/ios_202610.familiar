@@ -23,13 +23,23 @@ MAX_TOKENS = 16000
 
 def chat(url, key, messages, thinking):
     body = {'model': MODEL, 'messages': messages, 'temperature': 0.7, 'top_p': 0.9, 'max_tokens': MAX_TOKENS,
-            'chat_template_kwargs': {'enable_thinking': thinking}}
+            'chat_template_kwargs': {'enable_thinking': thinking},
+            'stream': True, 'stream_options': {'include_usage': True}}
     req = urllib.request.Request(f'{url.rstrip("/")}/chat/completions', json.dumps(body).encode(),
                                  {'Content-Type': 'application/json', 'Authorization': f'Bearer {key}'})
+    content, reasoning, usage = [], [], {}
     with urllib.request.urlopen(req, timeout=1800) as r:
-        out = json.load(r)
-    msg = out['choices'][0]['message']
-    return msg.get('content') or '', msg.get('reasoning_content') or '', out.get('usage', {})
+        for line in r:
+            line = line.decode().strip()
+            if not line.startswith('data:') or line == 'data: [DONE]':
+                continue
+            chunk = json.loads(line[5:])
+            usage = chunk.get('usage') or usage
+            for c in chunk.get('choices', []):
+                d = c.get('delta', {})
+                content.append(d.get('content') or '')
+                reasoning.append(d.get('reasoning_content') or '')
+    return ''.join(content), ''.join(reasoning), usage
 
 
 def parse(content):

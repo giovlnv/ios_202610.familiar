@@ -31,8 +31,13 @@ test('bench runs both modes against a mocked server, retries, and writes a summa
       const retrying = r.messages.length > 2;
       let content = a === 'm01' && !retrying ? '{"pair": broken' : fileFor(a, b);
       if (r.chat_template_kwargs.enable_thinking) content = `<think>ground first, then direction</think>\n${content}`;
-      res.setHeader('Content-Type', 'application/json');
-      res.end(JSON.stringify({ choices: [{ message: { content } }], usage: { prompt_tokens: 5000, completion_tokens: 1200 } }));
+      res.setHeader('Content-Type', 'text/event-stream');
+      const half = Math.floor(content.length / 2);
+      for (const part of [content.slice(0, half), content.slice(half)]) {
+        res.write(`data: ${JSON.stringify({ choices: [{ delta: { content: part } }] })}\n\n`);
+      }
+      res.write(`data: ${JSON.stringify({ choices: [], usage: { prompt_tokens: 5000, completion_tokens: 1200 } })}\n\n`);
+      res.end('data: [DONE]\n\n');
     });
   });
   await new Promise((ok) => server.listen(0, ok));
