@@ -70,6 +70,7 @@ def write_pair(url, key, a, b, openings):
         user += '\n\nDo not start a summary with any of: ' + '; '.join(f'"{o}…"' for o in overused)
     user += '\n\n' + REMINDER
     messages = [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}]
+    seen = []
     for attempt in range(1 + RETRIES):
         content, _, _ = chat(url, key, messages, False)
         data, err = parse(content)
@@ -81,10 +82,11 @@ def write_pair(url, key, a, b, openings):
             errors = [f'summary starts with "{opening(r)}…", already used {openings[opening(r)]} times: start differently'
                       for r in data['readings'] if openings[opening(r)] >= MAX_OPENING]
         if not errors:
-            return data, attempt + 1, []
+            return data, attempt + 1, seen
+        seen += errors
         messages += [{'role': 'assistant', 'content': content},
                      {'role': 'user', 'content': retry.replace('{{ERRORS}}', '\n'.join(f'- {e}' for e in errors))}]
-    return None, 1 + RETRIES, errors
+    return None, 1 + RETRIES, seen
 
 
 def main():
@@ -93,7 +95,7 @@ def main():
     LOG.parent.mkdir(exist_ok=True)
     openings = collections.Counter(opening(r) for f in OUT.glob('*.json')
                                    if (d := json.loads(f.read_text())).get('by') == 'qwen' for r in d['readings'])
-    failed = {json.loads(l)['pair'] for l in LOG.read_text().splitlines() if '"failed"' in l} if LOG.exists() else set()
+    failed = {r['pair'] for l in LOG.read_text().splitlines() if (r := json.loads(l)).get('failed')} if LOG.exists() else set()
     todo = [(a, b) for a, b in itertools.combinations(CARDS, 2)
             if not (OUT / f'{a}-{b}.json').exists() and f'{a}-{b}' not in failed][:limit]
     print(f'{len(todo)} pairs to write', flush=True)
@@ -111,13 +113,13 @@ def main():
                 break
             time.sleep(60)
             continue
-        row = {'pair': f'{a}-{b}', 'tries': tries, 'seconds': round(time.monotonic() - t0, 1)}
+        row = {'pair': f'{a}-{b}', 'tries': tries, 'seconds': round(time.monotonic() - t0, 1), 'errors': errors}
         if data:
             (OUT / f'{a}-{b}.json').write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
             openings.update(opening(r) for r in data['readings'])
             pending.append(f'combos/{a}-{b}.json')
         else:
-            row |= {'failed': True, 'errors': errors}
+            row['failed'] = True
         with LOG.open('a') as f:
             f.write(json.dumps(row) + '\n')
         print(f"[{i}/{len(todo)}] {a}-{b} {row['seconds']}s {tries} tries {'FAIL' if not data else 'ok'}", flush=True)
