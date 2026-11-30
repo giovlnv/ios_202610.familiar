@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "cups04",
+      "title": {
+        "en": "Will that hits a wall"
+      },
+      "keywords": {
+        "en": [
+          "Action meeting apathy",
+          "Resources waiting to be used",
+          "The spark that falls flat",
+          "Willpower turning inward"
+        ]
+      },
+      "summary": {
+        "en": "The tools are on the table and the will is ready, but the enthusiasm has gone missing. The project in front of you has the right materials, yet you sit and stare at it. Willpower meets the folded arms of the Four of Cups: you are capable, but you simply do not want to move."
+      },
+      "negative": {
+        "en": "You possess the talent or the money but refuse to spend it. The risk is wasting potential on a whim, or letting the energy drain away into a private sulk."
+      },
+      "advice": {
+        "en": "Name the feeling blocking you. Pick one small tool from the table and use it for ten minutes, even if you feel like doing nothing."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive is there but stuck inside. You feel the urge to act but it turns into restless energy or manipulation, like a trick performed for no audience. The spark is there, but it has nowhere to land."
+        },
+        "second": {
+          "en": "The apathy is held back, and you are forced to accept the offer. You might take the job or the partner not because you want to, but because you feel you must. The cup is taken, but the heart is still folded."
+        },
+        "both": {
+          "en": "Neither the will nor the desire is available for now. You are stalled, watching the world go by while your own resources sit unused. Wait until the internal fog lifts before you try to move."
+        }
+      },
+      "jungian": {
+        "en": "This is the ego, armed with its tools, facing the shadow of its own inertia. Jung described the persona as the mask we wear for the world, and here the Magician's mask is polished but the person behind it is sulking in the tree. The gift is the awareness that the power to create is yours; the shadow is the refusal to use it, leaving the psyche in a state of suspended animation."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "m01",
+      "title": {
+        "en": "Seeing the fourth cup"
+      },
+      "keywords": {
+        "en": [
+          "Waking up to opportunity",
+          "Apathy breaking into action",
+          "The hand from the cloud",
+          "Willpower rekindled"
+        ]
+      },
+      "summary": {
+        "en": "Sitting under the tree, bored with what you already have, a hand offers you something new. The pause ends and the will returns. You take the fourth cup, and suddenly the project, the partner, or the idea has shape and direction again."
+      },
+      "negative": {
+        "en": "The new spark is impulsive. You grab the opportunity to escape the boredom rather than because it fits, and you may rush in without checking the tools you actually need."
+      },
+      "advice": {
+        "en": "Look up from your three cups. Accept the new offer, then pause to check if you have the means to handle it before you start."
+      },
+      "reversed": {
+        "first": {
+          "en": "The boredom is deeper, and the offer is missed or ignored. You stay in the chair, refusing to look at what is being handed to you. The willpower that follows is forced, not chosen."
+        },
+        "second": {
+          "en": "The offer comes, but you take it with hesitation. You grab the cup but your arms remain tight, unsure if you are ready to use it. The action is taken, but the confidence is shaky."
+        },
+        "both": {
+          "en": "You are stuck in the old boredom, and the new opportunity is also blurred or delayed. It is a time to rest and reflect rather than act; the will is not yet clear enough to guide you."
+        }
+      },
+      "jungian": {
+        "en": "Here the psyche moves from the introverted state of the Four of Cups towards the outward expression of the Magician. Jung saw the divine child as the spark of new life, and the fourth cup is that moment of grace when the unconscious offers a new direction. The gift is the renewal of the will, guided by a larger force; the shadow is the ego claiming the new cup as its own victory too quickly."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "wands05",
+      "title": {
+        "en": "Will tested in the fray"
+      },
+      "keywords": {
+        "en": [
+          "Skill facing resistance",
+          "Creation through friction",
+          "Testing your tools",
+          "Action under pressure"
+        ]
+      },
+      "summary": {
+        "en": "You have the talent and the tools, but the world is already moving around you. You step onto a busy site where everyone is shouting their idea, and you must use your skills to hold your ground. The friction is not a block; it is the heat that forges your intention into something real."
+      },
+      "negative": {
+        "en": "Your skill can become a weapon used only to win the argument. You may treat every interaction as a contest where you must prove you are the smartest or the fastest, tiring yourself out with unnecessary rivalry."
+      },
+      "advice": {
+        "en": "Use your tools to play the game, not to dominate it. Let the clash of ideas sharpen your own plan rather than confusing it."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel the spark of inspiration, but it gets stuck inside. The world seems noisy and demanding, so you withdraw rather than engage, and your potential stays a secret."
+        },
+        "second": {
+          "en": "The energy is real, but the contest is messy. You have the skills, yet the competition feels chaotic and unfair, leaving you unsure if your effort is making any difference."
+        },
+        "both": {
+          "en": "The talent is there but hidden, and the competition is dull or petty. You are waiting for a sign to start, or you are too busy avoiding the fray to make a move."
+        }
+      },
+      "jungian": {
+        "en": "This is the ego, the conscious self, entering the arena of the collective to assert its place. Jung saw individuation as the process of becoming distinct from the herd, and here the Magician uses his will to carve out a unique shape through the friction of others. The shadow is the trickster, the part of the ego that uses charm and skill to manipulate the game rather than play it honestly."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "m01",
+      "title": {
+        "en": "Finding focus through the fight"
+      },
+      "keywords": {
+        "en": [
+          "Clarity after the noise",
+          "Winnowed will",
+          "The winner steps forward",
+          "Order from chaos"
+        ]
+      },
+      "summary": {
+        "en": "The noise comes first: a crowded room, a scramble for resources, a dozen half-formed ideas. In that chaos you learn what you actually want. The clash sorts the signal from the noise, and you emerge with a clear purpose and the tools to execute it."
+      },
+      "negative": {
+        "en": "You may mistake winning the argument for finding your purpose. The focus that follows can be narrow, built only on what defeated the others rather than what truly matters."
+      },
+      "advice": {
+        "en": "Join the fray to find your edge. Let the competition show you where your strengths lie, then step aside to use them with intention."
+      },
+      "reversed": {
+        "first": {
+          "en": "The contest is internal or private. You are fighting your own doubts and competing with yourself, so the clarity you seek stays hidden from the world."
+        },
+        "second": {
+          "en": "The contest ends, but the focus is weak. You have won the day, but the tools you used feel clumsy or incomplete, leaving you unsure of your next move."
+        },
+        "both": {
+          "en": "The noise is muffled and the will is stalled. You are avoiding the competition or the tools are not quite ready; the clarity will not come until you engage with the resistance."
+        }
+      },
+      "jungian": {
+        "en": "The five youths represent the fragmented aspects of the psyche, each pulling in a different direction. Through their contest, the ego begins to integrate these forces, moving from the chaos of the unconscious towards the structured will of the Magician. This is the transcendent function at work: the clash of opposites producing a new, more conscious direction."
+      }
+    }
+  ]
+}

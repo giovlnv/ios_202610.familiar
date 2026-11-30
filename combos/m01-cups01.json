@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "cups01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "cups01",
+      "title": {
+        "en": "Will meets the heart"
+      },
+      "keywords": {
+        "en": [
+          "Directed emotion",
+          "Making love happen",
+          "Focus and feeling",
+          "Shaping the gift"
+        ]
+      },
+      "summary": {
+        "en": "The Magician's focus and energy are ready to make a start, and what you are aiming for is emotional. You channel that creative power towards a new relationship, a new way of feeling, or a project that needs your whole heart. The will gives shape to the Ace of Cups' overflowing joy."
+      },
+      "negative": {
+        "en": "Your will can turn the heart into a tool. You may push for a feeling that should be received, or use charm to get what you want rather than letting it come naturally."
+      },
+      "advice": {
+        "en": "Use your focus to clear the path for feeling. Take the first concrete step towards the person or the change, but keep your heart open to how it actually arrives."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your focus is scattered or your charm feels forced. You want the emotional start, but you are not directing your energy well; the cup stays half-empty because you are looking elsewhere."
+        },
+        "second": {
+          "en": "The energy is there, but the emotional connection is blocked or delayed. You are ready to act, yet the feeling does not flow; check whether your will is too rigid for this tender beginning."
+        },
+        "both": {
+          "en": "Both your direction and your feeling are stuck. You are waiting for inspiration to move, but the will is asleep. Do one small thing to wake up your purpose, and let the emotion follow."
+        }
+      },
+      "jungian": {
+        "en": "Here the ego, guided by the persona, reaches out to claim the emotional gift. Jung saw the persona as the public face we wear, and the Magician is the master of that face. The shadow is the trickster, the charm used to manipulate feeling rather than share it. Individuation happens when the will serves the true heart, not the role."
+      }
+    },
+    {
+      "first": "cups01",
+      "second": "m01",
+      "title": {
+        "en": "The heart takes the lead"
+      },
+      "keywords": {
+        "en": [
+          "Inspired by feeling",
+          "Love as the spark",
+          "Following the heart",
+          "Joy that acts"
+        ]
+      },
+      "summary": {
+        "en": "A sudden feeling opens the door: a new love, a creative spark, a sense that life is good. Because this emotion is so strong, it drives you to act. You do not plan the next move; you simply follow where the heart pulls you, and your will becomes the servant of that joy."
+      },
+      "negative": {
+        "en": "You may act on impulse without considering the practical side. The feeling is real, but if you do not ground it, the action may be shallow or short-lived."
+      },
+      "advice": {
+        "en": "Let the feeling be your compass, but use your hands to build what it shows. Take one practical step today that honours that new emotion."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling is inward or denied. You sense the new beginning, but you keep it private or doubt your capacity to act on it; the cup is full but you do not drink."
+        },
+        "second": {
+          "en": "The feeling arrives, but you struggle to direct it. Your will is distracted or tired, so the inspiration does not turn into action; rest until your focus returns."
+        },
+        "both": {
+          "en": "The emotion is muted and the will is idle. You are waiting for a sign that does not come. Give yourself permission to feel what is there, and move towards it."
+        }
+      },
+      "jungian": {
+        "en": "This is the anima, the inner feminine, leading the ego towards a new way of being. Jung described the anima as the bridge to the unconscious, bringing feelings that the rational mind lacks. The gift is vitality and connection; the shadow is the puer, the spirit of youth who acts on every whim without staying long enough to build."
+      }
+    }
+  ]
+}
