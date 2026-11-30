@@ -10,6 +10,7 @@ import { load, Tracker } from '../tracker';
 import { Cover, fmtDate, Stars } from '../components/ui';
 import { c, themed } from '../theme';
 import EmptyState from './EmptyState';
+import { Marquee } from './Marquee';
 
 export default function DiaryList({ header }: { header?: ReactElement }) {
   const pad = usePad();
@@ -50,12 +51,8 @@ export default function DiaryList({ header }: { header?: ReactElement }) {
             <Text style={s.day}>{new Date(`${l.date}T12:00:00`).getDate()}</Text>
             <Cover book={b} width={40} />
             <View style={{ flex: 1 }}>
-              <Text style={s.title} numberOfLines={1}>
-                {b.title}
-              </Text>
-              <Text style={s.author} numberOfLines={1}>
-                {b.authors.join(', ')}
-              </Text>
+              <Marquee style={s.title}>{b.title}</Marquee>
+              <Marquee style={s.author}>{b.authors.join(', ')}</Marquee>
             </View>
             <View style={{ alignItems: 'flex-end', gap: 4 }}>
               <Stars value={l.rating} size={12} />

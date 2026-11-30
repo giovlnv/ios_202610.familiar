@@ -18,6 +18,7 @@ import { usePlayback } from '../../../../playback';
 import { t as tr, errorText } from '../../../../i18n';
 import { c, F, themed } from '../../../../theme';
 import { Btn } from '../../../../components/settings-ui';
+import { Marquee } from '../../../../components/Marquee';
 
 const Page = memo(function Page({
   ch,
@@ -312,7 +313,7 @@ export default function Reader() {
                   setPos(id, index, 0);
                 }}
               >
-                <Text style={[s.tocText, index === page && { color: c.gold }]}>{ch.title}</Text>
+                <Marquee style={[s.tocText, index === page && { color: c.gold }]}>{ch.title}</Marquee>
               </Pressable>
             )}
           />

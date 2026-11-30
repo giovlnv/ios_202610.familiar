@@ -63,6 +63,7 @@ import { FamiliarArt } from "./Familiar";
 import { familiarFor } from "../familiar";
 import { load as loadTracker } from "../tracker";
 import { isRtl } from "../languages";
+import { Marquee } from "./Marquee";
 
 const fmt = (t: number) => {
   const h = Math.floor(t / 3600);
@@ -371,11 +372,11 @@ export default function Player({
       <Pressable onPress={() => setPanel("chapters")} style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
         <FamiliarArt familiar={familiar} pose={status.playing ? "reading" : "idle"} size={52} />
         <View style={{ flex: 1 }}>
-          <Text style={s.book}>{book.title}</Text>
-          <Text style={s.sec}>
-            {section.title}{" "}
+          <Marquee style={s.book} containerStyle={{ marginTop: 4 }}>{book.title}</Marquee>
+          <View style={{ flexDirection: "row", alignItems: "center", gap: 6, marginBottom: 10 }}>
+            <Marquee style={s.secLine} containerStyle={{ flexShrink: 1 }}>{section.title}</Marquee>
             <Ionicons name="chevron-down" size={16} color={c.dim} />
-          </Text>
+          </View>
         </View>
         {showText && card && (
           <Pressable onPress={toggleText} accessibilityLabel={tr("Show {0}", { 0: cardName(card.card) })}>
@@ -969,8 +970,8 @@ const s = themed(() => ({
   topRight: { flexDirection: "row", gap: 18 },
   link: { color: c.gold, fontSize: 17 },
   h2: { color: c.text, fontSize: 22, fontFamily: F.heading },
-  book: { color: c.dim, fontSize: 13, marginTop: 4 },
-  sec: { color: c.text, fontSize: 22, fontWeight: "700", marginBottom: 10 },
+  book: { color: c.dim, fontSize: 13 },
+  secLine: { color: c.text, fontSize: 22, fontWeight: "700" },
   para: {
     paddingVertical: 8,
     paddingHorizontal: 10,

@@ -9,6 +9,7 @@ import { getBook, loadConsults, loadNotes, loadProgress } from '../../../../stor
 import { fmtHours, fmtTime } from '../../../../format';
 import { Consult, Note, Progress } from '../../../../types';
 import { c, F, themed } from '../../../../theme';
+import { Marquee } from '../../../../components/Marquee';
 
 export default function BookPage() {
   const pad = usePad();
@@ -44,7 +45,7 @@ export default function BookPage() {
         contentContainerStyle={{ paddingBottom: 40 + pad }}
         ListHeaderComponent={
           <View style={s.head}>
-            <Text style={s.title}>{book.title}</Text>
+            <Marquee style={s.title}>{book.title}</Marquee>
             <Text style={s.meta}>
               {book.sections.length}{' '}{tr("sections ·")}{' '}{fmtHours(total)} · {done.size}{' '}{tr("finished ·")}{' '}{notes.length}{' '}{tr("notes ·")}{' '}{consults.length} consults
             </Text>
@@ -80,9 +81,7 @@ export default function BookPage() {
             <Pressable style={[s.row, index === progress.section && s.rowOn]} onPress={() => open(index)}>
               <View style={s.rowTop}>
                 <Text style={s.num}>{index + 1}</Text>
-                <Text style={[s.secTitle, done.has(x.id) && s.secDone]} numberOfLines={1}>
-                  {x.title}
-                </Text>
+                <Marquee style={[s.secTitle, done.has(x.id) && s.secDone]} containerStyle={{ flex: 1 }}>{x.title}</Marquee>
                 <Text style={s.marks}>
                   {!!k && <Ionicons name="sparkles-outline" size={12} color={c.claude} />}
                   {k ? `${k}  ` : ''}
@@ -121,7 +120,7 @@ const s = themed(() => ({
   rowOn: { backgroundColor: c.raised },
   rowTop: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   num: { fontSize: 15, color: c.dim, width: 24, fontVariant: ['tabular-nums'] },
-  secTitle: { color: c.text, fontSize: 17, flex: 1 },
+  secTitle: { color: c.text, fontSize: 17 },
   secDone: { color: c.dim },
   marks: { color: c.dim, fontSize: 13, fontVariant: ['tabular-nums'] },
   summary: { color: c.dim, fontSize: 15, lineHeight: 20, marginTop: 4, marginLeft: 34 },

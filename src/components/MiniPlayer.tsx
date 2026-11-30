@@ -2,6 +2,7 @@ import { t as tr } from '../i18n';
 import { useMemo } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 import { Pressable } from './Pressable';
+import { Marquee } from './Marquee';
 import { router } from 'expo-router';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { usePlayback } from '../playback';
@@ -29,9 +30,7 @@ export default function MiniPlayer() {
       </View>
       <View style={s.row}>
         <Pressable style={{ flex: 1 }} onPress={open}>
-          <Text style={s.title} numberOfLines={1}>
-            {section.title}
-          </Text>
+          <Marquee style={s.title}>{section.title}</Marquee>
           <Text style={s.kind}>{explain ? tr("Explanation") : tr("Reading")}</Text>
         </Pressable>
         <Pressable accessibilityRole="button" accessibilityLabel={tr("Back 15 seconds")} onPress={() => skip(-15)} hitSlop={8}>
