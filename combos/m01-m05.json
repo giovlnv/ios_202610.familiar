@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "m05"
+  ],
+  "by": "claude",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "m05",
+      "title": {
+        "en": "The self-taught enter the school"
+      },
+      "keywords": {
+        "en": [
+          "Talent asking for a lineage",
+          "Learning the rules you broke",
+          "Passing the craft on",
+          "A diploma for what you knew"
+        ]
+      },
+      "summary": {
+        "en": "You picked up a craft by yourself, by instinct and nerve: coding at night, cutting hair for friends, playing by ear. Now it wants a lineage, so you look for a teacher, a qualification or a community that has done this for generations, or people start asking you to teach. Individual cleverness turns into knowledge that belongs to more than one person."
+      },
+      "negative": {
+        "en": "Joining a tradition can make you doubt everything you learned alone. The risk is swapping your own inventive way for a rulebook, or using the new title to look clever rather than to serve the craft."
+      },
+      "advice": {
+        "en": "Find one person who has practised your skill for decades and ask them a real question. Keep a note of what you do differently, and why."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your own spark is faint, so you lean on the institution to supply it. Courses and certificates pile up while nothing is made; put one lesson into practice before signing up for the next."
+        },
+        "second": {
+          "en": "You have the skill, but the step into a shared tradition is resisted or blocked. Perhaps the school feels stiff or the community unwelcoming; look for a smaller, humbler teacher instead of rejecting teaching altogether."
+        },
+        "both": {
+          "en": "Neither personal drive nor outside guidance is available, and the craft drifts. What unsticks it is a ritual: the same hour, the same place, a practice repeated until it starts to teach you."
+        }
+      },
+      "jungian": {
+        "en": "The inventive beginner meets the wise old man, the archetype of meaning handed down from those who came before. That figure tends to appear when the ego's own resources run out and guidance is needed. Here the clever amateur bows to a lineage and is enlarged by it. The shadow is the persona, the public face, built on titles: credentials worn as a mask over a skill that has stopped growing."
+      }
+    },
+    {
+      "first": "m05",
+      "second": "m01",
+      "title": {
+        "en": "Doctrine becomes your own craft"
+      },
+      "keywords": {
+        "en": [
+          "The key turned by you",
+          "Lessons leaving the classroom",
+          "Tradition used, not obeyed",
+          "Your own method found"
+        ]
+      },
+      "summary": {
+        "en": "Years of learning lie behind you: an apprenticeship, a religious upbringing, a profession with strict methods. The moment has come to stop reciting and start applying. A teacher trained by the book designs her own course, a cook leaves the family recipe and adds a twist, and what was received becomes a tool in your hand."
+      },
+      "negative": {
+        "en": "Freedom from the rulebook can tip into contempt for it. You may throw out what still works, or use the authority of your training to dress up shortcuts as innovation."
+      },
+      "advice": {
+        "en": "List the three things from your training that you still believe in and keep them. Change one practice you only follow out of habit."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition behind you was thin or harsh, so you invent without footing. Much of it is fresh and some of it is reaction; ask what you would keep if nobody had forced it on you."
+        },
+        "second": {
+          "en": "You know the rules well and cannot make them yours. The urge to act on your own judgement is there, but permission keeps being sought from someone above. Nobody is going to give it, so take one decision without asking."
+        },
+        "both": {
+          "en": "Old teaching feels empty and new action feels unauthorised, so you stay in between. Talk with someone who left the same school and kept its best part; seeing it done makes it possible."
+        }
+      },
+      "jungian": {
+        "en": "Individuation, the lifelong process of becoming the person you uniquely are, grows out of the collective rather than against it. The Hierophant is what the collective knows; the Magician is the individual hand that uses it. The shadow is the inflated convert, who, having found a personal method, preaches it as loudly as the old doctrine was once preached at them."
+      }
+    }
+  ]
+}

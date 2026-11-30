@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "m05"
+  ],
+  "by": "claude",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "m05",
+      "title": {
+        "en": "The outsider asks to learn"
+      },
+      "keywords": {
+        "en": [
+          "Curiosity enters the school",
+          "A wanderer kneels to listen",
+          "Naive questions, old answers",
+          "Initiation of a newcomer"
+        ]
+      },
+      "summary": {
+        "en": "You arrive with open hands and no training: joining a choir without reading music, marrying into a family whose customs are strange, starting a trade with its own rituals. The Hierophant offers a tradition that can teach you. Your freshness makes you a good student, and your questions may remind the old hands why the rules exist."
+      },
+      "negative": {
+        "en": "Two risks pull in opposite directions. You may swallow every rule whole, trading freedom for belonging, or mock what you have not yet understood and leave before learning anything."
+      },
+      "advice": {
+        "en": "Find a teacher you respect and ask the questions you think are stupid. Keep a list of what you would do differently, and wait a season before acting on it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The freedom you bring is anxious or reckless, so the tradition becomes either a refuge or a target. Ask what you actually want from the group before joining or rejecting it."
+        },
+        "second": {
+          "en": "You are ready to learn, but the teaching is rigid or hollow. The institution answers with rules where you wanted meaning; take the knowledge and keep the key to meaning in your own hands."
+        },
+        "both": {
+          "en": "No real openness and no living teaching, just habit on both sides. Unstick it by finding one person, inside or outside the tradition, who can explain why it matters to them."
+        }
+      },
+      "jungian": {
+        "en": "The trickster, the rule-breaker who exposes stale order, meets the archetype of the wise teacher. The gift is renewal: a tradition comes alive again when a beginner sincerely asks what it means. The shadow is the pull of the collective, the wish to dissolve into the group's views and hand over responsibility for your own conscience."
+      }
+    },
+    {
+      "first": "m05",
+      "second": "m00",
+      "title": {
+        "en": "Faith that dares to walk out"
+      },
+      "keywords": {
+        "en": [
+          "Rules outgrown",
+          "Keys carried into the open",
+          "Leaving the congregation's shelter",
+          "Belief tested by the road"
+        ]
+      },
+      "summary": {
+        "en": "You were formed by something solid: a religion, a profession with its guild, a family code of how things are done. Now the Fool calls you past the gates, to test what you were taught against your own experience. A trained solicitor who starts teaching yoga, or a believer who travels to see how others pray, carries the old key into new country."
+      },
+      "negative": {
+        "en": "Breaking away can become its own dogma. You may reject everything you learned just to feel free, or wander so far from your roots that you forget what in them was worth keeping."
+      },
+      "advice": {
+        "en": "Name two things from your tradition you want to keep and one you are ready to drop. Then take one step outside its walls and see what holds."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition was imposed or empty, so the leap is a reaction more than a choice. Before running, find out which part of the old teaching you still believe."
+        },
+        "second": {
+          "en": "The call to wander is there, but you hold back for fear of what the group will say. Or you rush out carelessly and burn bridges you will want later; leave slowly and with thanks."
+        },
+        "both": {
+          "en": "Neither belief nor freedom feels real, and you go through the motions. A conversation with someone who left and someone who stayed can show you what each road actually costs."
+        }
+      },
+      "jungian": {
+        "en": "The Hierophant's crossed keys show the outer way; the Fool's open road is the inner one. Jung distinguished the collective conscience, the morality of the group, from a personal one earned through experience; here the second begins to grow out of the first. The shadow is the inflated rebel, an ego that confuses being different with being free."
+      }
+    }
+  ]
+}

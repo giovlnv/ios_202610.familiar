@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "m04"
+  ],
+  "by": "claude",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "m04",
+      "title": {
+        "en": "From workshop to company"
+      },
+      "keywords": {
+        "en": [
+          "Talent seeking a structure",
+          "Rules for your own invention",
+          "Becoming the one in charge",
+          "Skill with a signature"
+        ]
+      },
+      "summary": {
+        "en": "A talent or idea has already proved itself: the furniture you build sells, the freelance clients keep coming back. The next phase calls for structure, authority and boundaries, the dull scaffolding that lets an invention last. You move from making things happen to deciding how they will be run, with accounts, contracts and a clear sense of who decides."
+      },
+      "negative": {
+        "en": "Structure can become a cage for the very skill it was meant to protect. Rules multiply, the maker turns manager, and the inventiveness that started everything is treated as a risk to be controlled."
+      },
+      "advice": {
+        "en": "Set the two or three rules that protect your work, such as prices, hours and what you will not do, and keep the rest flexible."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive behind the project is weak or borrowed, so the structure is built around very little. A beautiful spreadsheet for a business you do not quite want; check the will before adding more order."
+        },
+        "second": {
+          "en": "The idea works, yet you avoid the role of authority. No contracts, no fixed prices, clients who walk over you. Taking the throne feels pompous, but without it your skill is used by others on their terms."
+        },
+        "both": {
+          "en": "The spark is dim and the frame is missing, so everything feels improvised and tiring. Start from the smallest structure possible, a regular hour each morning, and let energy collect inside it."
+        }
+      },
+      "jungian": {
+        "en": "Two faces of the masculine meet here: the puer, the youthful spirit of new beginnings, and the senex, the old man of order and limits. The Magician has the puer's flair; the Emperor asks it to grow up and take responsibility. Health lies in a link between the two. When the senex wins outright, the maker becomes a bureaucrat of their own talent; when the puer refuses, nothing they start can stand."
+      }
+    },
+    {
+      "first": "m04",
+      "second": "m01",
+      "title": {
+        "en": "The throne learns new tricks"
+      },
+      "keywords": {
+        "en": [
+          "Order as a launch pad",
+          "Rules bent for invention",
+          "The master as beginner",
+          "Fresh tools on an old desk"
+        ]
+      },
+      "summary": {
+        "en": "Order is in place: the department you run, the household with its timetable, the savings plan that never misses a month. From that stability comes the freedom to invent. The structure stops being the point and becomes the platform, and you begin to experiment with something new, a side project, a new method, a skill learned from scratch."
+      },
+      "negative": {
+        "en": "Authority can make you a clumsy beginner who will not admit it. You may impose the new idea on others the way you impose rules, or treat experiments as orders that must succeed at once."
+      },
+      "advice": {
+        "en": "Use your stable base to try something where you are not the expert. Give yourself permission to be bad at it for a while."
+      },
+      "reversed": {
+        "first": {
+          "en": "The structure behind you is shaky or rigid, so the new venture starts as an escape from it. Inventiveness born from a crumbling order tends to repeat its problems; mend the base before you build on it."
+        },
+        "second": {
+          "en": "The order holds, but the creative impulse that should follow stays blocked. You have the time, the money and the authority, and still nothing new begins. Ask what the rules have made you afraid to try."
+        },
+        "both": {
+          "en": "Neither control nor creativity is working, and days feel shapeless. What unsticks it is one firm commitment with a playful edge: a fixed weekly hour for something you make purely because you want to."
+        }
+      },
+      "jungian": {
+        "en": "Here the senex hands over to the trickster, the archetype of mischief and invention that breaks fixed patterns so life can move. In a settled life the trickster often shows up as an itch, a sudden urge to rearrange everything. Integrated, it renews the Emperor's world from within. Kept in the shadow, it acts out as rebellion against your own rules, a rule-breaking that solves nothing."
+      }
+    }
+  ]
+}

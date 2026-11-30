@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "m01"
+  ],
+  "by": "claude",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "m01",
+      "title": {
+        "en": "Raw talent picks up the tools"
+      },
+      "keywords": {
+        "en": [
+          "Impulse finding a method",
+          "Beginner's luck put to work",
+          "An open hand meets the wand",
+          "First real attempt"
+        ]
+      },
+      "summary": {
+        "en": "An impulse arrives with no plan behind it: a sketchbook bought on a whim, a recipe tried for friends, an idea for a small online shop. The Magician asks you to sit at the table and use what is already there. Curiosity becomes a first product, a first sale, a thing that exists in the world."
+      },
+      "negative": {
+        "en": "Excitement can pass for ability. You may announce the project before you have learned the craft, or lose interest the moment the work stops feeling like play."
+      },
+      "advice": {
+        "en": "Pick one idea from the pile and give it a concrete first form: a sample, a draft, a price list. Let the tools teach you what instinct cannot."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is missing or held back by caution, so the skill has nothing to serve. You know how to do it but feel no pull; look for the small curiosity you dismissed as silly."
+        },
+        "second": {
+          "en": "The impulse is real, but it never reaches the table. Plans multiply while nothing gets made, or the new venture becomes a clever show for others; make one honest thing before making a pitch."
+        },
+        "both": {
+          "en": "Neither the courage to start nor the will to shape anything is available, and each waits on the other. Break the stalemate with something tiny and finished, like one page or one phone call."
+        }
+      },
+      "jungian": {
+        "en": "The Fool carries the potential still unconscious in his bundle; the Magician is the ego deciding to use it. In Jung's terms this is libido, psychic energy, finding a channel instead of scattering. The risk is the trickster, the side that loves the clever move more than the result, turning a fresh start into sleight of hand."
+      }
+    },
+    {
+      "first": "m01",
+      "second": "m00",
+      "title": {
+        "en": "The expert puts down the wand"
+      },
+      "keywords": {
+        "en": [
+          "Mastery that loosens its grip",
+          "Skill handed over to trust",
+          "Novice again by choice",
+          "Control traded for wonder"
+        ]
+      },
+      "summary": {
+        "en": "Will and know-how are already in place: the career is built, the craft is solid, people come to you for answers. Now life asks you to step off the edge you know, into something where your skills count for little. A senior engineer learning to paint, or a planner taking a trip without an itinerary, finds freedom in not being the one in control."
+      },
+      "negative": {
+        "en": "Control is hard to drop. You may turn the leap into another project to master, or treat the unknown as a stage for your competence and miss what it could teach you."
+      },
+      "advice": {
+        "en": "Choose one area where you are a novice and stay one. Ask questions, make mistakes in front of people, and let results matter less than the experience."
+      },
+      "reversed": {
+        "first": {
+          "en": "The power was never fully owned, so the leap feels like running away from unfinished work. Check whether the new start is a fresh path or a way to avoid finishing what you began."
+        },
+        "second": {
+          "en": "The skill is there, but the freedom turns reckless or frightened. You either jump without looking, trusting your talent to save you, or refuse to jump at all; a measured risk sits between the two."
+        },
+        "both": {
+          "en": "Caught between a power you doubt and a leap you fear, you may keep busy and change nothing. Admit to one person that you do not know, and the pressure to perform begins to ease."
+        }
+      },
+      "jungian": {
+        "en": "Here the ego, which has learned to act, makes room again for the Self, the wider centre of the psyche that it does not command. The Magician's sideways eight returns to the Fool's zero. The ego stays capable but stops believing it is the whole person. Its shadow is the senex, the rigid old master who mistrusts anything he cannot control."
+      }
+    }
+  ]
+}
