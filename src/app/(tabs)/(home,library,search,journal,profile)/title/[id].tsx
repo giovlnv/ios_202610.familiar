@@ -55,6 +55,7 @@ import { FamiliarArt } from "../../../../components/Familiar";
 import { familiarFor, allPaths } from "../../../../familiar";
 import { useStudy } from "../../../../study";
 import { isPublic } from "../../../../variant";
+import { Marquee } from '../../../../components/Marquee';
 
 const STATUSES: Status[] = ["want", "reading", "read", "dnf"];
 
@@ -268,11 +269,11 @@ export default function Title() {
 
       <Pressable style={s.row} onPress={() => setShelving(true)}>
         <Ionicons name="albums-outline" size={18} color={c.gold} />
-        <Text style={s.rowText} numberOfLines={2}>
+        <Marquee style={s.rowText} containerStyle={{ flex: 1 }}>
           {myShelves.length
             ? myShelves.map((sh) => sh.name).join(" · ")
             : tr("Add to shelf")}
-        </Text>
+        </Marquee>
         <Ionicons name="chevron-forward" size={16} color={c.dim} />
       </Pressable>
 
@@ -297,9 +298,9 @@ export default function Title() {
 
       <Pressable style={s.row} onPress={() => setGenring(true)}>
         <Ionicons name="pricetags-outline" size={18} color={c.gold} />
-        <Text style={s.rowText} numberOfLines={2}>
+        <Marquee style={s.rowText} containerStyle={{ flex: 1 }}>
           {b.genres?.length ? b.genres.join(" · ") : tr("Find genres")}
-        </Text>
+        </Marquee>
         <Ionicons name="chevron-forward" size={16} color={c.dim} />
       </Pressable>
       <GenreSheet book={b} visible={genring} onClose={() => (setGenring(false), refresh())} />
@@ -629,7 +630,7 @@ const s = themed(() => ({
     padding: 14,
     marginTop: 12,
   },
-  rowText: { color: c.text, flex: 1, fontSize: 15 },
+  rowText: { color: c.text, fontSize: 15 },
   h2: {
     color: c.text,
     fontSize: 22,

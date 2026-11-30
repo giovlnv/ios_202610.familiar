@@ -30,6 +30,7 @@ import { ShareFrame, useShareCard } from '../../../components/ShareCard';
 import { streaks } from '../../../streaks';
 import { BookletCover } from '../../../components/CardStudy';
 import { intro, lx, studyCount } from '../../../cardStudy';
+import { Marquee } from '../../../components/Marquee';
 
 export default function Home() {
   const pad = usePad();
@@ -327,12 +328,8 @@ export default function Home() {
             >
               <Cover book={b} width={56} />
               <View style={{ flex: 1 }}>
-                <Text style={s.title} numberOfLines={1}>
-                  {b.title}
-                </Text>
-                <Text style={s.dim} numberOfLines={1}>
-                  {audio!.book.sections[p.section]?.title} · {fmtTime(p.time)}
-                </Text>
+                <Marquee style={s.title}>{b.title}</Marquee>
+                <Marquee style={s.dim}>{audio!.book.sections[p.section]?.title} · {fmtTime(p.time)}</Marquee>
                 <View style={s.bar}>
                   <View
                     style={[s.barFill, { width: `${((p.done?.length ?? 0) / audio!.book.sections.length) * 100}%` }]}
@@ -351,9 +348,7 @@ export default function Home() {
           {reading.map((b) => (
             <Pressable key={b.id} onPress={() => openTitle(b.id)} style={{ width: 100 }}>
               <Cover book={b} width={100} />
-              <Text style={s.small} numberOfLines={2}>
-                {b.title}
-              </Text>
+              <Marquee style={s.small}>{b.title}</Marquee>
             </Pressable>
           ))}
         </ScrollView>
@@ -370,9 +365,7 @@ export default function Home() {
             <Pressable key={l.id} style={s.log} onPress={() => openTitle(b.id)}>
               <Cover book={b} width={36} />
               <View style={{ flex: 1 }}>
-                <Text style={s.title} numberOfLines={1}>
-                  {b.title}
-                </Text>
+                <Marquee style={s.title}>{b.title}</Marquee>
                 <Text style={s.dim}>
                   {fmtDate(l.date)}
                   {l.reread ? tr(" · reread") : ''}
