@@ -170,6 +170,7 @@ export const PT: Record<string, string> = {
   "Capricorn Moon asks what you are building.": "A Lua em Capricórnio pergunta o que você está construindo.",
   "Capricorn Moon: climb one step.": "Lua em Capricórnio: suba um degrau.",
   "Card": "Carta",
+  "Card size": "Tamanho da carta",
   "Card for this section": "Carta desta seção",
   "Card image": "Imagem da carta",
   "Card name": "Nome da carta",
@@ -1356,4 +1357,7 @@ export const PT: Record<string, string> = {
   "Species": "Espécie",
   "Shape": "Formato",
   "Add the person’s name to save.": "Para salvar, escreva o nome da pessoa.",
+  "Small": "Pequena",
+  "Medium": "Média",
+  "Large": "Grande",
 };

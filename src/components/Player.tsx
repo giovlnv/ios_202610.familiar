@@ -44,6 +44,7 @@ import ExplainSheet, { ExplainTarget } from "./ExplainSheet";
 import { toast } from "./Toast";
 import { loadExplained, markExplainedNoted, saveExplained } from "../explain";
 import { bodyText, lineHeight, TextStyle, useTextStyle } from "../textStyle";
+import { cardLayout, parseCardSize } from "../cardSize";
 import { Link, loadLinks, sectionCard, setLink } from "../sectionCards";
 import { bookPaths, bookSystem } from "../journal";
 import { CardDraft, isSubject } from "../study";
@@ -113,9 +114,12 @@ export default function Player({
   const [stage, setStage] = useState({ w: 0, h: 0 });
   const ts = useTextStyle();
   const [styling, setStyling] = useState(false);
-  const lineH = lineHeight(ts);
-  const lines = Math.max(2, Math.min(3, Math.floor((stage.h * 0.3 - 20) / lineH)));
-  const passageH = lineH * lines + 20;
+  const [cardSize, setCardSize] = useState(() => parseCardSize(read("player-card.txt")));
+  const pickCardSize = (stop: number) => {
+    write("player-card.txt", String(stop));
+    setCardSize(stop);
+  };
+  const { width: cardW, passageH } = cardLayout(stage.w, stage.h, lineHeight(ts), cardSize);
   const [panel, setPanel] = useState<
     "none" | "chapters" | "notes" | "consults"
   >("none");
@@ -366,7 +370,7 @@ export default function Player({
                 <CardImage
                   id={card.card}
                   reversed={card.reversed}
-                  width={Math.max(70, Math.min(stage.w - 48, (stage.h - 50 - passageH - 10) / 1.72))}
+                  width={cardW}
                 />
                 <Text style={s.cardName}>
                   {cardName(card.card)}
@@ -707,7 +711,12 @@ export default function Player({
         onClose={() => setExplain(null)}
         onSave={(tg, text, quote) => setExplained(saveExplained(folder, tg.section.id, { para: tg.para, quote, text, at: Date.now() }, tg.kind))}
       />
-      <TextStyleSheet visible={styling} sample={section.paras[current]?.text} onClose={() => setStyling(false)} />
+      <TextStyleSheet
+        visible={styling}
+        sample={section.paras[current]?.text}
+        card={{ size: cardSize, onSize: pickCardSize }}
+        onClose={() => setStyling(false)}
+      />
       <CardSheet id={cardInfo} here={folder} onClose={() => setCardInfo(null)} />
       {flash && <CardEditor draft={flash} source={book.title} onClose={() => setFlash(null)} />}
       <AskSheet draft={ask} onCancel={() => setAsk(null)} onSend={sendAsk} />
