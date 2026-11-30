@@ -21,10 +21,10 @@ RETRIES = 2
 MAX_TOKENS = 16000
 
 
-def chat(url, key, messages, thinking):
+def chat(url, key, messages, thinking, extra=None):
     body = {'model': MODEL, 'messages': messages, 'temperature': 0.7, 'top_p': 0.9, 'max_tokens': MAX_TOKENS,
             'chat_template_kwargs': {'enable_thinking': thinking},
-            'stream': True, 'stream_options': {'include_usage': True}}
+            'stream': True, 'stream_options': {'include_usage': True}, **(extra or {})}
     req = urllib.request.Request(f'{url.rstrip("/")}/chat/completions', json.dumps(body).encode(),
                                  {'Content-Type': 'application/json', 'Authorization': f'Bearer {key}'})
     content, reasoning, usage = [], [], {}

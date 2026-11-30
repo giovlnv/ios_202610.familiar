@@ -27,6 +27,9 @@ BRITISH = {r'\btoward\b': 'towards', r'\bjudgment': 'judgement', r'\bcenter': 'c
            r'\btraveled': 'travelled', r'\bcolor': 'colour', r'\bbehavior': 'behaviour', r'\bfavor': 'favour',
            r'\bhonor': 'honour', r'\bgray\b': 'grey', r'\b(\w+)iz(e|es|ed|ing|ation)\b': r'\1is\2',
            '\u2019': "'", '\u2018': "'"}
+BLOCK = ['journey', 'journeys', 'deeply', 'just', 'profound', 'profoundly', 'embrace', 'embraces', 'embracing',
+         'navigate', 'navigating', 'realm', 'tapestry', 'delve', 'pairing', 'transformative', 'manifest', 'ultimately']
+LOGIT_BIAS = {'logit_bias': [[w, False] for b in BLOCK for w in (f' {b}', f' {b.title()}', b.title())]}
 KEEP_IZE = ('size', 'prize', 'seize', 'capsize', 'citizen')
 
 
@@ -83,7 +86,7 @@ def write_pair(url, key, a, b, openings):
     messages = [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}]
     seen = []
     for attempt in range(1 + RETRIES):
-        content, _, _ = chat(url, key, messages, False)
+        content, _, _ = chat(url, key, messages, False, LOGIT_BIAS)
         data, err = parse(content)
         if data is not None:
             data = normalise(data)
