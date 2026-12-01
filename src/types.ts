@@ -2,7 +2,7 @@ export type ParaKind = 'title' | 'head' | 'book' | 'explainhead' | 'explain';
 
 export type Para = { kind: ParaKind; text: string; start: number; end: number; page?: number; xpointer?: string };
 
-export type Section = { id: string; title: string; summary?: string; audio: string; duration: number; paras: Para[]; explain?: string[] };
+export type Section = { id: string; title: string; summary?: string; audio: string; duration: number; paras: Para[] };
 
 /** calibre_id: set on books from calliope (Kokoro audio on ares); GitHub-era books lack it */
 export type Book = { title: string; sections: Section[]; calibre_id?: number };

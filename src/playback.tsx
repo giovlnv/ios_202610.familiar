@@ -5,7 +5,7 @@ import { AppState } from 'react-native';
 import { remoteListen } from './calliope';
 import { newest, stamp } from './positions';
 import { flush, share } from './shared';
-import { audioSource, clearOldExplanationAudio, LibraryItem, loadProgress, playable, refreshStreamingBooks, saveProgress } from './storage';
+import { audioSource, cleanupOnce, LibraryItem, loadProgress, playable, refreshStreamingBooks, saveProgress } from './storage';
 import { write } from './theme';
 import { addListening } from './tracker';
 import { isPhoneBook, liveFor, needsVoice, onVoicer, prepareBook, snapshot, want } from './voicer';
@@ -101,9 +101,9 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     setAudioModeAsync({ playsInSilentMode: true, shouldPlayInBackground: true, interruptionMode: 'doNotMix' });
+    cleanupOnce();
     refreshStreamingBooks().catch(() => {});
     void retireGithubLeftovers();
-    clearOldExplanationAudio();
   }, []);
 
   const tryLive = () => {

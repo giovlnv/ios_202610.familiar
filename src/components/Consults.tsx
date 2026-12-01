@@ -23,7 +23,6 @@ import { fmtTime } from '../format';
 import { toast } from './Toast';
 import { c, F, themed } from '../theme';
 import EmptyState from './EmptyState';
-import type { Saved, Store } from '../explain';
 
 export type AskDraft = { section: string; para: number; time: number; quote: string; parent?: Consult };
 
@@ -105,9 +104,6 @@ export function ConsultList({
   onDelete,
   onSaveNote,
   onExport,
-  explained,
-  onJumpExplained,
-  onSaveExplainedNote,
 }: {
   visible: boolean;
   book: Book;
@@ -120,20 +116,9 @@ export function ConsultList({
   onDelete: (cst: Consult) => void;
   onSaveNote: (cst: Consult, keep: boolean) => void;
   onExport: () => void;
-  explained: Store;
-  onJumpExplained: (section: string, item: Saved) => void;
-  onSaveExplainedNote: (section: string, item: Saved) => void;
 }) {
-  const [tab, setTab] = useState<'consults' | 'explained'>('consults');
   const [filter, setFilter] = useState<'all' | 'asked' | 'answered'>('all');
-  const explainedList = Object.entries(explained)
-    .flatMap(([section, v]) => [
-      ...(v.section ? [{ section, item: v.section, whole: true }] : []),
-      ...(v.passages ?? []).map((item) => ({ section, item, whole: false })),
-    ])
-    .sort((a, b) => b.item.at - a.item.at);
   const [open, setOpen] = useState<number | null>(null);
-  const [openEx, setOpenEx] = useState<string | null>(null);
   const data = [...consults].filter((x) => filter === 'all' || x.status === filter).sort((a, b) => b.id - a.id);
 
   const paste = async (cst: Consult) => {
@@ -148,11 +133,11 @@ export function ConsultList({
       <SafeAreaView style={s.wrap} edges={['bottom']}>
         <View style={s.top}>
           <Text accessibilityRole="header" style={s.h2}>
-            <Ionicons name={tab === 'consults' ? 'sparkles-outline' : 'bulb-outline'} size={20} color={c.claude} />{' '}
-            {tab === 'consults' ? tr("Claude consults") : tr("Explanations")}
+            <Ionicons name="sparkles-outline" size={20} color={c.claude} />{' '}
+            {tr("Claude consults")}
           </Text>
           <View style={s.topRight}>
-            {tab === 'consults' && !!consults.length && (
+            {!!consults.length && (
               <Pressable onPress={onExport} hitSlop={8}>
                 <Text style={s.link}>{tr("Export")}</Text>
               </Pressable>
@@ -162,54 +147,6 @@ export function ConsultList({
             </Pressable>
           </View>
         </View>
-        <View style={s.filters}>
-          {(['consults', 'explained'] as const).map((t) => (
-            <Pressable key={t} accessibilityState={{ selected: tab === t }} onPress={() => setTab(t)} style={[s.chip, tab === t && s.chipOn]}>
-              <Text style={[s.chipText, tab === t && s.chipTextOn]}>
-                {t === 'consults' ? tr("Consults ({0})", { 0: consults.length }) : tr("Explanations ({0})", { 0: explainedList.length })}
-              </Text>
-            </Pressable>
-          ))}
-        </View>
-        {tab === 'explained' ? (
-          <FlatList
-            data={explainedList}
-            keyExtractor={(x) => `${x.section}-${x.item.at}`}
-            contentContainerStyle={{ paddingBottom: 40 }}
-            ListEmptyComponent={<EmptyState text={tr("Explanations you save while listening appear here.")} />}
-            renderItem={({ item: { section, item, whole } }) => {
-              const sec = book.sections.find((y) => y.id === section);
-              const key = `${section}-${item.at}`;
-              const expanded = openEx === key;
-              return (
-                <Pressable style={s.card} onPress={() => setOpenEx(expanded ? null : key)}>
-                  <Text style={s.meta}>
-                    {sec?.title} · {whole ? tr("whole section") : 'passage'}
-                  </Text>
-                  {!!item.quote && (
-                    <Text style={s.quote} numberOfLines={expanded ? undefined : 2}>
-                      “{item.quote}”
-                    </Text>
-                  )}
-                  <Text style={s.answer} numberOfLines={expanded ? undefined : 3} selectable={expanded}>
-                    {item.text}
-                  </Text>
-                  {expanded && (
-                    <View style={[s.actions, { marginTop: 8 }]}>
-                      {item.noted ? (
-                        <Text style={{ color: c.dim, alignSelf: 'center' }}>{tr("Saved as note")}</Text>
-                      ) : (
-                        <Btn label={tr("Save as note")} primary onPress={() => onSaveExplainedNote(section, item)} />
-                      )}
-                      <Btn label={tr("Go to passage")} onPress={() => onJumpExplained(section, item)} />
-                    </View>
-                  )}
-                </Pressable>
-              );
-            }}
-          />
-        ) : (
-          <>
         <View style={s.filters}>
           {(['all', 'asked', 'answered'] as const).map((f) => (
             <Pressable key={f} onPress={() => setFilter(f)} style={[s.chip, filter === f && s.chipOn]}>
@@ -286,8 +223,6 @@ export function ConsultList({
             );
           }}
         />
-          </>
-        )}
       </SafeAreaView>
     </Modal>
   );

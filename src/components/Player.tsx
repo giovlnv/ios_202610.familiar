@@ -40,9 +40,6 @@ import { CardImage, CardPicker } from "./Cards";
 import CardSheet from "./CardSheet";
 import { cardName, reversible } from "../decks";
 import TextStyleSheet from "./TextStyleSheet";
-import ExplainSheet, { ExplainTarget } from "./ExplainSheet";
-import { toast } from "./Toast";
-import { loadExplained, markExplainedNoted, saveExplained } from "../explain";
 import { bodyText, lineHeight, TextStyle, useTextStyle } from "../textStyle";
 import { cardLayout, parseCardSize } from "../cardSize";
 import { Link, loadLinks, sectionCard, setLink } from "../sectionCards";
@@ -107,8 +104,6 @@ export default function Player({
     setFollow(true);
   };
   const [links, setLinks] = useState(() => loadLinks(folder));
-  const [explained, setExplained] = useState(() => loadExplained(folder));
-  const [explain, setExplain] = useState<ExplainTarget | null>(null);
   const [picking, setPicking] = useState(false);
   const [cardInfo, setCardInfo] = useState<string | null>(null);
   const [stage, setStage] = useState({ w: 0, h: 0 });
@@ -261,17 +256,6 @@ export default function Player({
     if (await Sharing.isAvailableAsync())
       await Sharing.shareAsync(uri, { UTI: "public.plain-text" });
   };
-  const explainPassage = (index: number) =>
-    setExplain({
-      kind: "passage",
-      section,
-      para: index,
-      text: section.paras[index]?.text,
-      card: card?.card,
-      saved: explained[section.id]?.passages?.filter((x) => x.para === index).pop(),
-    });
-  const explainSection = () =>
-    setExplain({ kind: "section", section, card: card?.card, saved: explained[section.id]?.section, builtIn: section.explain });
   const highlight = (index: number) =>
     Alert.alert(tr("Highlight"), undefined, [
       ...HIGHLIGHTS.map((h) => ({ text: tr(h.name), onPress: () => setMarks(setHighlight(folder, { section: section.id, para: index, quote: quoteOf(index) }, h.id)) })),
@@ -282,7 +266,6 @@ export default function Player({
     Alert.alert(tr("This passage"), undefined, [
       { text: tr("Highlight…"), onPress: () => highlight(index) },
       { text: bm.has(index) ? tr("Remove bookmark") : tr("Bookmark here"), onPress: () => setMarks(toggleBookmark(folder, { section: section.id, para: index, quote: quoteOf(index) })) },
-      ...(isPublic ? [] : [{ text: tr("Explain this passage"), onPress: () => explainPassage(index) }]),
       { text: tr("Add note"), onPress: () => newNote(index, time) },
       { text: tr("Make a flashcard"), onPress: () => setFlash({ subject: bookPaths(folder).find(isSubject), back: section.paras[index]?.text ?? '', book: folder, section: section.id, para: index }) },
       ...(isPublic ? [] : [{ text: tr("Ask Claude"), onPress: () => startAsk(index, time) }]),
@@ -299,7 +282,6 @@ export default function Player({
 
   const hl = new Map(marks.filter((m) => m.kind === 'highlight' && m.section === section.id).map((m) => [m.para!, m.colour]));
   const bm = new Set(marks.filter((m) => m.kind === 'bookmark' && m.section === section.id).map((m) => m.para!));
-  const lit = useMemo(() => new Set((explained[section.id]?.passages ?? []).map((x) => x.para)), [explained, section]);
 
   const noted = useMemo(
     () =>
@@ -426,9 +408,8 @@ export default function Player({
                 {noted.has(index) && (
                   <Ionicons name="create-outline" size={15} color={c.gold} />
                 )}
-                {lit.has(index) && <Ionicons name="bulb-outline" size={15} color={c.explain} />}
                 {bm.has(index) && <Ionicons name="bookmark" size={15} color={c.gold} />}
-                {(asked.has(index) || noted.has(index) || lit.has(index) || bm.has(index)) && " "}
+                {(asked.has(index) || noted.has(index) || bm.has(index)) && " "}
                 {p.text}
               </Text>
             </Pressable>
@@ -549,12 +530,6 @@ export default function Player({
             value={sleep ? (sleepLeft !== null ? fmtLeft(sleepLeft) : "End of section") : "Off"}
             onPress={() => fromMenu(() => setSleepOpen(true))}
           />
-          {!isPublic && <MenuRow
-            icon="bulb-outline"
-            label={tr("Explain this section")}
-            value={explained[section.id]?.section || section.explain?.length ? "Saved" : undefined}
-            onPress={() => fromMenu(explainSection)}
-          />}
           <MenuRow icon="text-outline" label={tr("Text size and style")} onPress={() => fromMenu(() => setStyling(true))} />
           <MenuRow icon="create-outline" label={tr("Add a note here")} onPress={() => fromMenu(() => newNote(current, t))} />
           {!isPublic && <MenuRow icon="sparkles-outline" label={tr("Ask Claude about this")} color={c.claude} onPress={() => fromMenu(() => startAsk(current, t))} />}
@@ -705,12 +680,6 @@ export default function Player({
         onClose={() => setPicking(false)}
         onPick={(id, reversed) => link({ card: id, reversed })}
       />
-      <ExplainSheet
-        target={explain}
-        book={book}
-        onClose={() => setExplain(null)}
-        onSave={(tg, text, quote) => setExplained(saveExplained(folder, tg.section.id, { para: tg.para, quote, text, at: Date.now() }, tg.kind))}
-      />
       <TextStyleSheet
         visible={styling}
         sample={section.paras[current]?.text}
@@ -780,31 +749,6 @@ export default function Player({
           );
         }}
         onExport={exportConsults}
-        explained={explained}
-        onJumpExplained={(id, x) => {
-          const i = book.sections.findIndex((y) => y.id === id);
-          goTo(i, x.para !== undefined ? (book.sections[i]?.paras[x.para]?.start ?? 0) : 0);
-          setPanel("none");
-        }}
-        onSaveExplainedNote={(id, x) => {
-          const sec = book.sections.find((y) => y.id === id);
-          const next = [
-            ...notes,
-            {
-              id: String(Date.now()),
-              section: id,
-              time: x.para !== undefined ? (sec?.paras[x.para]?.start ?? 0) : 0,
-              para: x.para ?? 0,
-              quote: x.quote ?? sec?.title ?? "",
-              text: tr("Explanation: {0}", { 0: x.text }),
-              created: Date.now(),
-            },
-          ];
-          setNotes(next);
-          saveNotes(folder, next);
-          setExplained(markExplainedNoted(folder, id, x.at));
-          toast("Saved as note");
-        }}
       />
     </SafeAreaView>
   );
