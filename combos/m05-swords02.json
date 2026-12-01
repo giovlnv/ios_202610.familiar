@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "swords02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "swords02",
+      "title": {
+        "en": "Tradition holding the line"
+      },
+      "keywords": {
+        "en": [
+          "Faith as a shield",
+          "Custom keeping you steady",
+          "Rules against the storm",
+          "Doctrinal defence"
+        ]
+      },
+      "summary": {
+        "en": "You lean on the structure you have learned: the rituals, the rules, the community that tells you who you are. When the world gets loud, you fold your arms and close your eyes to the noise, trusting that the old ways will keep you safe. It is a quiet, firm boundary built from habit and shared belief, not from doubt."
+      },
+      "negative": {
+        "en": "The structure becomes a cage you refuse to leave. You may use tradition to block out your own needs, treating the rules as a wall rather than a path."
+      },
+      "advice": {
+        "en": "Check if the boundary protects you or imprisons you. Ask what the tradition is actually holding back before you let it stand."
+      },
+      "reversed": {
+        "first": {
+          "en": "The structure is shaky, so the defence feels desperate. You cling to the old ways because you cannot face the uncertainty outside, but the comfort is thin and the wall is starting to crack."
+        },
+        "second": {
+          "en": "The tradition is real, but you keep it private. You hold the line in your head or in a small circle, rather than sharing it openly; the defence works, but it isolates you from the wider community."
+        },
+        "both": {
+          "en": "The authority is out of reach and the boundary is too tight. You feel stuck between a dogma you do not trust and a defence that keeps you small. Step out of the circle to find a ground that feels like your own."
+        }
+      },
+      "jungian": {
+        "en": "The Hierophant represents the persona, the social mask and the role we play within a group, while the Two of Swords is the ego's defence against the unknown. Here the persona becomes a shield, a way to keep the messy, emotional sea from washing over the tidy land of convention. The shadow is the fear that without the rigid role, the self would dissolve; the gift is a stable identity, the cost is a life lived behind glass."
+      }
+    },
+    {
+      "first": "swords02",
+      "second": "m05",
+      "title": {
+        "en": "Choosing the old rule"
+      },
+      "keywords": {
+        "en": [
+          "Decision to conform",
+          "Blindfold coming off",
+          "Choosing the familiar",
+          "Settling into custom"
+        ]
+      },
+      "summary": {
+        "en": "The stalemate breaks when you decide to trust the group over your own head. After weighing the options, you take off the blindfold and step into the ritual, the marriage, or the established job. The tension leaves your shoulders because you have handed your judgement to the authority you respect."
+      },
+      "negative": {
+        "en": "You choose the rule to escape the burden of choice. The comfort of belonging can be bought at the price of your own intuition, leaving you obedient but unsure."
+      },
+      "advice": {
+        "en": "Make the choice and commit to it fully. Do not keep one foot out of the door, looking back at the options you left behind."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stalemate is held off, but the decision is delayed. You are close to choosing the traditional path, but something keeps you in the waiting room; the defence becomes a stall tactic."
+        },
+        "second": {
+          "en": "You choose the rule, but it does not fit. The structure feels like a costume you cannot wear comfortably; the comfort of conformity is absent, and you are left in a rigid role that feels wrong."
+        },
+        "both": {
+          "en": "The choice is stalled and the rule feels hollow. You are caught between refusing to decide and accepting a tradition that offers no real comfort. Look at what you are actually afraid of losing by stepping into the role."
+        }
+      },
+      "jungian": {
+        "en": "The Two of Swords shows the tension of the ego facing the unconscious sea, while the Hierophant is the collective unconscious, the shared beliefs of the culture. Here the ego resolves its anxiety by merging with the collective, submitting to the teacher or the ritual to find a place. The gift is belonging and a clear identity; the shadow is the loss of the individual voice, the self becoming a mere reflection of the group."
+      }
+    }
+  ]
+}

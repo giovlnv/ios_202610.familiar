@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "swords08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "swords08",
+      "title": {
+        "en": "The rule that imprisons"
+      },
+      "keywords": {
+        "en": [
+          "Dogma as a cage",
+          "Tradition becoming a wall",
+          "Learning the wrong lesson",
+          "Silence by decree"
+        ]
+      },
+      "summary": {
+        "en": "You follow a rule, a job description or a family expectation until it stops fitting and starts binding. The structure meant to hold you becomes the walls of a cell. You stand in the mud of a role you no longer understand, blindfolded by the authority that told you to kneel."
+      },
+      "negative": {
+        "en": "Conformity hardens into petrification. You stay in the job or the marriage because it is the proper thing to do, while your mind quietly convinces you that you have no other way out."
+      },
+      "advice": {
+        "en": "Ask one question that the rule does not answer. Use your own judgement to see if the tradition serves you or if you are serving it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition is there, but you are not quite inside it. You feel the weight of the expectations without the comfort of the community, which leaves you isolated and unsure of your own footing."
+        },
+        "second": {
+          "en": "The confinement is real, but the authority behind it is shaky. You feel stuck in a situation where the rules have lost their meaning, leaving you in a grey area without clear guidance."
+        },
+        "both": {
+          "en": "The rule and the cage are both out of alignment. You are waiting for permission to move from a source that has no power left, or holding to a structure that no longer exists."
+        }
+      },
+      "jungian": {
+        "en": "This is the persona hardening into a mask that fuses to the face. Jung warned that the public role can become a prison if the ego identifies with it completely, losing touch with the living self underneath. The gift is the structure itself, which gives the persona a shape; the shadow is the refusal to take it off, even when it chokes you."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "m05",
+      "title": {
+        "en": "Finding the key in the crowd"
+      },
+      "keywords": {
+        "en": [
+          "Breaking out towards order",
+          "Confusion seeking a map",
+          "Leaving the mud for the temple",
+          "Learning to stand"
+        ]
+      },
+      "summary": {
+        "en": "The blindfold comes off and you realise the swords did not lock you in. In the search for a way forward, you turn to a teacher, a course or a familiar ritual. You step out of the isolation and into a place where someone has already drawn the map for you."
+      },
+      "negative": {
+        "en": "You may seek the map too quickly to avoid the discomfort of the open field. The guidance comes, but it might be a new set of rules that you will outgrow in a year."
+      },
+      "advice": {
+        "en": "Take the class or join the group that offers the structure you need. Let their certainty hold you for a while until you can walk on your own."
+      },
+      "reversed": {
+        "first": {
+          "en": "The confusion is private, but you still turn to the wrong guide. You seek a teacher who cannot see you, or a system that does not match your situation, leaving you more lost than before."
+        },
+        "second": {
+          "en": "You leave the confusion, but the structure you find is loose. The guidance is there, but it is flexible or fading, offering support without the firmness you hoped for."
+        },
+        "both": {
+          "en": "The confusion and the guidance are both turned inward. You are looking for answers inside your own head rather than in the world, or holding to a belief that no one else can see."
+        }
+      },
+      "jungian": {
+        "en": "This is the ego seeking the transcendent function through the authority of the collective. When the personal mind is stuck, the psyche looks to the archetype of the wise old man or the institution to provide the missing link. The shadow is the senex, the rigid father figure who demands obedience in exchange for safety, turning freedom into a managed route."
+      }
+    }
+  ]
+}
