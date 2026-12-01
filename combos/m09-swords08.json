@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "swords08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "swords08",
+      "title": {
+        "en": "The quiet that becomes a cage"
+      },
+      "keywords": {
+        "en": [
+          "Withdrawal turning inward",
+          "Insight becoming isolation",
+          "Solitude as confinement",
+          "Looking deep, seeing less"
+        ]
+      },
+      "summary": {
+        "en": "You step away from the noise to find clarity, but the silence grows heavy. The lantern reveals your own doubts rather than an answer, and the world outside the window feels like a wall. What began as a wise retreat becomes a prison of overthinking where you cannot see the way out."
+      },
+      "negative": {
+        "en": "You use solitude to hide from a problem that needs action. The more you reflect, the more you convince yourself you are powerless, and the safe space becomes a cold room."
+      },
+      "advice": {
+        "en": "Check if you are withdrawing or hiding. Set a time limit for your reflection and take one small step outside before the walls close in."
+      },
+      "reversed": {
+        "first": {
+          "en": "The retreat is stuck or half-hearted, so the isolation feels forced rather than chosen. You are in the quiet but not finding the light, trapped in a loop of worry."
+        },
+        "second": {
+          "en": "The insight arrives, but it feels like a verdict against you. You see the truth, but it locks you into a feeling of helplessness that you cannot shake."
+        },
+        "both": {
+          "en": "Both the withdrawal and the confinement are blocked. You feel alone in a crowd and unable to think clearly; the light is dim and the blindfold is thick."
+        }
+      },
+      "jungian": {
+        "en": "The Hermit represents the introversion of libido, where energy turns inward towards the psyche. Here that inward turn meets the shadow, the repressed part of the self that feels weak and trapped. The lantern reveals the shadow's fear of irrelevance, creating a mental prison where the ego believes it cannot act."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "m09",
+      "title": {
+        "en": "Breaking out into the silence"
+      },
+      "keywords": {
+        "en": [
+          "Confusion seeking clarity",
+          "Release into solitude",
+          "Freedom from the noise",
+          "Removing the blindfold"
+        ]
+      },
+      "summary": {
+        "en": "The confusion of feeling trapped gives way to a deliberate withdrawal. You take off the blindfold, realise the barriers were ideas, and step into the quiet to sort things out. The isolation is no longer a cage but a sanctuary where you can finally see the path ahead."
+      },
+      "negative": {
+        "en": "The retreat becomes an escape from the very life you are trying to free yourself in. You gain clarity but lose your connection to the people who could help."
+      },
+      "advice": {
+        "en": "Name the thought that is holding you back, then walk away from the situation. Use the quiet to plan your next move, not to hide from it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling of being trapped is internal, and the withdrawal is too late or too long. You are already alone, but still confused about why you got here."
+        },
+        "second": {
+          "en": "You seek clarity, but the light is faint or distant. The solitude does not bring the insight you need, leaving you in a grey space between confusion and understanding."
+        },
+        "both": {
+          "en": "Neither the trap nor the escape is fully felt. You are in a limbo of half-thoughts and half-steps; you need to commit to either the work or the rest."
+        }
+      },
+      "jungian": {
+        "en": "This order shows the transition from the persona, the public face that feels constrained, to the Self, the inner centre. Removing the blindfold is an act of individuation, where you stop playing the role of the victim and start looking inward. The shadow is the fear that without the crowd you do not exist."
+      }
+    }
+  ]
+}
