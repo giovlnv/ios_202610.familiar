@@ -24,7 +24,7 @@ A study companion on iPhone for tarot, Lenormand, astrology, numerology, systems
 Studying means reading dense books, connecting symbols and practising. Familiar puts that into one app:
 
 1. **Listen and read**: a book is read aloud with the text following along, or read on real pages with "Listen from here".
-2. **Think out loud**: notes tied to the exact passage, highlights and bookmarks, explanations on demand.
+2. **Think out loud**: notes tied to the exact passage, highlights and bookmarks, questions to Claude.
 3. **Practise**: log readings in the Journal (tarot, Lenormand, your own decks), or keep notes and flashcards for a study subject.
 4. **Keep track**: statuses, ratings, stats, streaks and a year in review.
 
@@ -39,7 +39,7 @@ The mascot is the point of view: *becoming familiar* is learning. Your familiar 
 | 📄 **Reader** | Real pages for EPUB (or scroll), PDF pages linked to the audio, Listen from here, follows the audio, search, bookmarks and highlights |
 | 🃏 **Paths** | Tarot, Lenormand (Grand Tableau, combinations), astrology (birth chart list, today's sky), numerology (Pythagorean, Chaldean, Cabalística), systems of your own |
 | 🗂️ **Study subjects** | Name any subject; notes and flashcards in the Journal; simple or spaced review; flashcards from passages, highlights and notes |
-| 📝 **Notes, consults, explanations** | Notes keep the time and the passage; Ask Claude consults and explanations on demand (personal build) |
+| 📝 **Notes and consults** | Notes keep the time and the passage; Ask Claude consults (personal build) |
 | 📚 **Tracker** | Statuses, half-star ratings, relistens, diary, shelves, Top 4, ranked lists, genres, stats, streaks, year in review, share images |
 | 🐈‍⬛ **Familiars** | Cat (6 coats, 2 builds, stripe and mark colours), bat, crow, spider; idle, reading, sleeping and walking poses; blinking, tail swish, petting with haptics; link a familiar to a path |
 | 🌗 **Look** | Plum and gold plus four element themes, dark and light; six app icons; home-screen widget; Siri shortcuts; English and Portuguese |

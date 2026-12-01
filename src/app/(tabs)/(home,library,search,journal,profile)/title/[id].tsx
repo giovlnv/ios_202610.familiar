@@ -19,7 +19,7 @@ import {
   useLocalSearchParams,
 } from "expo-router";
 import Ionicons from "@expo/vector-icons/Ionicons";
-import { bookSizes, canStream, deleteBook, downloadAudio, estimateAudio, freeSpace, getBook, loadConsults, loadNotes, loadProgress, mb, refreshStreamingBooks, removeAudio } from "../../../../storage";
+import { bookSizes, canStream, deleteBook, downloadAudio, estimateAudio, freeSpace, getBook, loadConsults, loadNotes, loadProgress, mb, playable, refreshStreamingBooks, removeAudio } from "../../../../storage";
 import {
   addLog,
   patchList,
@@ -155,6 +155,8 @@ export default function Title() {
                                 },
                               },
                             ]
+                          : !playable(item.book)
+                          ? []
                           : [
                               {
                                 text: tr("Download audio for offline (~{0})", { 0: mb(estimateAudio(item.book)) }),

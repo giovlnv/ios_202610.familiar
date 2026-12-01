@@ -13,7 +13,7 @@ Last revised: 21 Oct 2026 · app 1.7.0 · two builds from one code base: **perso
 - Marquee titles (2026-11-30): long titles in the player, mini player and lists stay on one line and scroll when they don't fit (ellipsis with Reduce Motion)
 - Audiobook player: follow-along text, notes, speed menu, 15 s skips, mini player, sleep timer, lock screen, text style, card view per section
 - Voices made on the iPhone (Kokoro) or on ares (calliope, since 2026-11-20; the GitHub library is retired); streaming or downloaded audio; own-key cloud voices (Gemini, ElevenLabs); Arabic with the iPhone voice
-- Explanations on demand, Listen off by default; saved explanations; Ask Claude consults (personal build)
+- Ask Claude consults (personal build); explanations removed 2026-11-30 (#17)
 
 **Books**
 - Add books through the library pipeline (split review, cancel), or import your own: DRM-free EPUB, text and scanned PDF, MP3/M4A/M4B audiobooks with chapters, "Open in Familiar"
