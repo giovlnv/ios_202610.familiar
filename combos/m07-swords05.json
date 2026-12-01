@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "swords05",
+      "title": {
+        "en": "Victory at a bitter cost"
+      },
+      "keywords": {
+        "en": [
+          "Willful triumph",
+          "Defeating the rivals",
+          "Winning the argument",
+          "Empty victory"
+        ]
+      },
+      "summary": {
+        "en": "You decide to win, and you drive straight for it. The Chariot gives you the focus to push through the opposition, but the Five of Swords shows what you leave behind: bruised egos, a partner who walks away, a colleague who will remember the slight. You get the promotion, but the team is exhausted and quietly resentful."
+      },
+      "negative": {
+        "en": "You may mistake being right for being right with people. The victory feels hollow because you pushed too hard, ignoring the human cost of the win."
+      },
+      "advice": {
+        "en": "Check who is walking away before you close the door. Decide if the prize is worth the resentment you are creating."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive is there, but it is misdirected. You are fighting a battle you do not need to win, or you are pushing a team that is already tired. The defeat comes from exhaustion, not lack of will."
+        },
+        "second": {
+          "en": "The victory is achieved, but it is held together by force. You have won the argument, but the other person is seething. The hollow feeling follows you home."
+        },
+        "both": {
+          "en": "The drive is blocked and the conflict is unresolved. You are stuck in a loop of petty disputes, unable to move forward or let go. Rest your energy instead of forcing the issue."
+        }
+      },
+      "jungian": {
+        "en": "The Chariot represents the ego asserting its will, and the Five of Swords reveals the shadow of that assertion: the ruthless victor who tramples others to feel powerful. This is the senex archetype, the old man who demands order and obedience, often at the expense of connection. The gift is clarity of purpose; the shadow is isolation, because the ego that wins every battle often finds itself standing alone."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m07",
+      "title": {
+        "en": "Rising from the ruins"
+      },
+      "keywords": {
+        "en": [
+          "Learning from defeat",
+          "Turning the page",
+          "New direction",
+          "Healing the wound"
+        ]
+      },
+      "summary": {
+        "en": "You have lost the fight, or won a battle that feels like a loss, but the humiliation stings and you do not stay on the ground. The Five of Swords clears the air, and the Chariot steps in with a new plan. You take the lesson, turn the chariot around, and drive towards a future where you are not the victim of the last conflict."
+      },
+      "negative": {
+        "en": "You may rush into movement to avoid feeling the sting of defeat. The drive becomes a flight, and you carry the old wound into the new direction without healing it."
+      },
+      "advice": {
+        "en": "Sit with the loss for a moment. Acknowledge the humiliation, then use that energy to steer yourself towards a better outcome next time."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat is private, or you are still processing it. You have not yet accepted the lesson, so the old pattern keeps repeating. Look at the backward glance: what did you miss?"
+        },
+        "second": {
+          "en": "You try to move forward, but the defeat holds you back. The Chariot is stalled because the ego is still bruised. Heal the wound before you try to drive again."
+        },
+        "both": {
+          "en": "Neither the lesson nor the movement is available. You are stuck in the aftermath, replay the defeat in your head. Wait for the sting to fade before you decide where to go."
+        }
+      },
+      "jungian": {
+        "en": "Here the persona, the public face, is bruised by the defeat, and the psyche must retreat to recover. The Five of Swords is the nigredo, the dark night of the soul where the ego is humbled. The Chariot then represents the transcendent function, the psyche finding a new way forward that integrates the loss. The shadow is the refusal to accept the defeat, which keeps the ego trapped in a cycle of petty victories."
+      }
+    }
+  ]
+}
