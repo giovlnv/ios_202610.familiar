@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "swords10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "swords10",
+      "title": {
+        "en": "Willful victory that breaks the back"
+      },
+      "keywords": {
+        "en": [
+          "Forced forward motion",
+          "Victory at a cost",
+          "Willpower grinding down",
+          "Crushing under ambition"
+        ]
+      },
+      "summary": {
+        "en": "You drive hard towards a goal, steering with iron will until the body and mind give way. The victory is achieved, but the effort was too much; the finish line feels like the lowest point, with swords in the back and the day breaking on a ruined body. You move on, but you are left lying in the wreckage of your own success."
+      },
+      "negative": {
+        "en": "Will becomes rigidity. You keep driving when you should stop, mistaking exhaustion for necessity, until the strain snaps something essential."
+      },
+      "advice": {
+        "en": "Check the cost of the win. Accept that the old way of pushing is broken and let the new day begin without forcing it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The will is blocked or misdirected, yet the collapse still happens. You feel the end coming while stuck in the chariot, unable to steer away from the pain."
+        },
+        "second": {
+          "en": "The collapse happens, but the recovery is stalled. You lie there with the swords in your back, refusing to see the sunrise or get up."
+        },
+        "both": {
+          "en": "Neither the drive nor the release is working. You are stuck in the pain of the ending without the energy to move or the clarity to rest."
+        }
+      },
+      "jungian": {
+        "en": "Here the ego, or the conscious self, pushes so hard towards its goal that it crushes the body and the instinctual side of the psyche. The chariot is the persona, the polished public self, and the swords are the unconscious content that has been ignored until it strikes back. The gift is the necessary defeat of the ego's pride; the shadow is the senex, the rigid old man, who refuses to yield until he is broken."
+      }
+    },
+    {
+      "first": "swords10",
+      "second": "m07",
+      "title": {
+        "en": "Rising from the broken back"
+      },
+      "keywords": {
+        "en": [
+          "Recovery through force",
+          "Pain turning to drive",
+          "Getting back in the seat",
+          "Will after defeat"
+        ]
+      },
+      "summary": {
+        "en": "The end has arrived: the job is gone, the relationship is over, the old identity lies in ten pieces. But the sun is already up, and the pain clears the mind. You stand up, brush off the dust, and take the reins with a new, sharper will, driving towards a future that no longer holds you back."
+      },
+      "negative": {
+        "en": "You rise too quickly, using will to cover the wound. The drive becomes frantic, a way to avoid feeling the full weight of what was lost."
+      },
+      "advice": {
+        "en": "Let the pain finish before you move. Use the clarity of the end to choose a direction that truly fits, not the one you used before."
+      },
+      "reversed": {
+        "first": {
+          "en": "The end is private or delayed, and the drive is scattered. You feel the sting but cannot yet form a clear direction to move towards."
+        },
+        "second": {
+          "en": "The recovery is shaky; you try to drive, but the reins slip. The victory feels hollow because the wound has not fully closed."
+        },
+        "both": {
+          "en": "The ending and the recovery are both stuck. You are lying in the pain without the energy to rise, or rising without knowing where to go."
+        }
+      },
+      "jungian": {
+        "en": "This order shows the death of the persona, the mask you wore for the world, and the birth of a new ego strength. The swords are the old judgements and idols that must fall so the divine child, the new possibility, can appear. The gift is resilience, the ability to turn defeat into direction; the shadow is the trickster, who moves quickly but lacks the depth to stay the course."
+      }
+    }
+  ]
+}
