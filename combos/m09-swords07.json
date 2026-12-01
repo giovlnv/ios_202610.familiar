@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "swords07",
+      "title": {
+        "en": "Wisdom that slips away"
+      },
+      "keywords": {
+        "en": [
+          "Quiet knowledge taken",
+          "The expert who vanishes",
+          "Insight as a strategy",
+          "Withdrawing to outmanoeuvre"
+        ]
+      },
+      "summary": {
+        "en": "The lantern is lit and the path is clear, but instead of guiding others or staying to teach, you pack your things and slip out. The knowledge becomes a private strategy, a way to secure your position before anyone else notices the opening. You leave the hill with the answers but without the community."
+      },
+      "negative": {
+        "en": "The insight turns into a secret kept for power. You may use your hard-won clarity to outmanoeuvre people rather than to connect, leaving them wondering where the expert went."
+      },
+      "advice": {
+        "en": "Decide if you are gathering information to leave or to help. If you stay, share the map; if you go, do it with a clear purpose, not a fear of being seen."
+      },
+      "reversed": {
+        "first": {
+          "en": "The withdrawal is shallow and the strategy is thin. You step away to avoid a confrontation you think you can win, but the silence is mostly empty rather than wise."
+        },
+        "second": {
+          "en": "The quiet work is real, but the exit is messy. You have the answers, yet you rush out without finishing the job, leaving the two swords of doubt stuck in the ground."
+        },
+        "both": {
+          "en": "Neither the depth nor the strategy is available. You feel the need to escape but lack the plan to do it well; stay put and think until the fog lifts."
+        }
+      },
+      "jungian": {
+        "en": "The Hermit is the old man, the senex, representing order and accumulated wisdom, while the Seven of Swords is the trickster, representing cunning and evasion. Here the senex adopts the mask of the trickster, using his authority to disappear rather than to illuminate. The shadow is the fear that once you are seen, you will be expected to stay and serve; the individuation lies in choosing whether to be the guide or the ghost."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m09",
+      "title": {
+        "en": "Stealing back into silence"
+      },
+      "keywords": {
+        "en": [
+          "Escape into solitude",
+          "The plan to disappear",
+          "Strategic isolation",
+          "Leaving the camp alone"
+        ]
+      },
+      "summary": {
+        "en": "A scheme or a bold move goes off, and the reward is a need to be alone. You grab what you can carry and retreat to the hill to process the victory or the fallout. The camp is behind you now; the lantern is lit to check if you took everything you needed."
+      },
+      "negative": {
+        "en": "The retreat becomes a permanent hiding place. You use solitude as a shield against the consequences of your actions, refusing to face the people you left behind."
+      },
+      "advice": {
+        "en": "Use the quiet to verify your loot, not to run forever. Count what you have taken, check if it holds up, and then decide if you are ready to walk back down."
+      },
+      "reversed": {
+        "first": {
+          "en": "The escape is delayed or the plan is found out. You are caught tiptoe-ing and must now face the camp with your hands full, unable to make a clean break."
+        },
+        "second": {
+          "en": "You return to the quiet, but the isolation feels heavy. The strategy worked, but the silence is lonely rather than wise; you may have taken more than you can carry."
+        },
+        "both": {
+          "en": "The move is stalled and the retreat is blocked. You are stuck between the noise of the camp and the cold of the hill; wait for a clearer sign before moving."
+        }
+      },
+      "jungian": {
+        "en": "This order shows the ego, represented by the cunning thief, retreating into the Self, the inner centre of the Hermit. It is a necessary withdrawal after a mental or emotional exertion, a time to integrate the gains. However, the shadow is the puer, the eternal child who wants the thrill of the heist but not the responsibility of the wisdom; the individuation requires staying in the cold until the light makes sense."
+      }
+    }
+  ]
+}

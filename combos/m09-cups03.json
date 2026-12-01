@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "cups03",
+      "title": {
+        "en": "The lantern finds the table"
+      },
+      "keywords": {
+        "en": [
+          "Solitude that warms others",
+          "Wisdom shared at the table",
+          "Guidance in the group",
+          "A friend who listens"
+        ]
+      },
+      "summary": {
+        "en": "You have stepped away from the noise to find your own light, and now you bring that clarity into the circle. The quiet insight you gathered in the cold air becomes the steady presence that holds the group together at the pub or the kitchen table. You offer your perspective without taking over, and the toast tastes sweeter because you are fully there."
+      },
+      "negative": {
+        "en": "The gift of wisdom turns into a lecture. You may stay on the edge of the circle, observing rather than joining, and let your sense of being apart make you superior to the people you are with."
+      },
+      "advice": {
+        "en": "Bring your lantern into the room. Share what you have learned with the people you trust, and let them celebrate the part of you that is ready to return."
+      },
+      "reversed": {
+        "first": {
+          "en": "The withdrawal feels like hiding rather than gathering strength. You join the celebration but your mind is elsewhere, and the group senses a distance that dampens the mood."
+        },
+        "second": {
+          "en": "The clarity is there, but the social energy is thin. You find the gathering exhausting or superficial, and prefer to leave early rather than force a connection you cannot feel."
+        },
+        "both": {
+          "en": "The need for space and the need for company are both muted. You drift through a celebration feeling slightly out of step, neither fully alone nor truly together; take a moment to step back before you leave."
+        }
+      },
+      "jungian": {
+        "en": "The Hermit represents the introverted ego finding its centre, while the Three of Cups shows the feeling function opening up to the collective. This order suggests that true individuation includes the capacity to belong; you do not have to abandon your inner light to join the dance. The shadow here is the hermit who mistakes distance for depth, refusing to let the persona soften for the sake of friendship."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "m09",
+      "title": {
+        "en": "The party fades to silence"
+      },
+      "keywords": {
+        "en": [
+          "Joy turning inward",
+          "The morning after the toast",
+          "Stepping away from the crowd",
+          "Clarity in the quiet"
+        ]
+      },
+      "summary": {
+        "en": "The celebration ends and the voices fade, leaving you with the clarity that only comes when the music stops. The shared joy of the evening gives way to a private need for space, as you withdraw to process what was shared or simply to recharge your own lamp. The group disperses, and you are left with the honest stillness of your own company."
+      },
+      "negative": {
+        "en": "The withdrawal feels like a retreat from responsibility or a cold reaction to the warmth you once enjoyed. You may use solitude to avoid the messy reality of your relationships, preferring the safety of your own light to the friction of the crowd."
+      },
+      "advice": {
+        "en": "Allow yourself to leave when the energy runs out. Do not stay in the crowd out of habit; give yourself permission to go home and sit with your thoughts."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration feels hollow or forced, and that emptiness pushes you towards the lamp. You leave the party not because you have found wisdom, but because you are tired of pretending to belong."
+        },
+        "second": {
+          "en": "You step away, but the silence is restless rather than wise. The withdrawal becomes isolation, and you pace the room waiting for something to happen instead of listening to what is already there."
+        },
+        "both": {
+          "en": "Neither the joy nor the wisdom is fully accessible. The party was a blur, and the quiet that follows is empty; use this time to rest without expecting a revelation to arrive."
+        }
+      },
+      "jungian": {
+        "en": "This is the moment where the collective feeling tone recedes and the ego turns its attention inward, a necessary step in the nigredo where the bright colour of the group fades to grey. The Three of Cups swallows the individual in its circle, and the Hermit pulls the thread back to reveal the self underneath. The danger is that the retreat becomes an escape from the world rather than a meeting with the self."
+      }
+    }
+  ]
+}

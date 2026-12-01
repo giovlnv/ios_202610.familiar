@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "pents06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "pents06",
+      "title": {
+        "en": "Wisdom offered as a gift"
+      },
+      "keywords": {
+        "en": [
+          "Guidance given clearly",
+          "Sharing what you have learned",
+          "A mentor's steady hand",
+          "Light passed on"
+        ]
+      },
+      "summary": {
+        "en": "Time spent in the cold looking for what matters now turns into a gift for others. The advice you needed becomes the steady hand you offer: a clear answer for a colleague, a light for a friend. Your solitude was the preparation for this moment of balance."
+      },
+      "negative": {
+        "en": "The guide can become the teacher who thinks they know best, dispensering wisdom from a height. You may offer answers that are true for you but heavy for the person standing below."
+      },
+      "advice": {
+        "en": "Share your insight without keeping it in reserve. Speak plainly, give what fits, and do not expect thanks."
+      },
+      "reversed": {
+        "first": {
+          "en": "You withdraw to find the answer, but the advice you carry feels too personal or too strange to share. The wisdom stays locked in the lantern until you decide who it is for."
+        },
+        "second": {
+          "en": "The isolation ends, but the exchange feels one-sided. You step out into the light only to find others asking for more than you can give, or giving without receiving the return you hoped for."
+        },
+        "both": {
+          "en": "The search for truth and the offering of it are both stalled. You may feel isolated in your knowledge, or unsure if your gift is welcome. Rest in the uncertainty until the scales balance naturally."
+        }
+      },
+      "jungian": {
+        "en": "This is the senex offering his wisdom to the community, but it risks becoming the tyrant who rules through knowledge rather than connection. The shadow is the isolation that makes the giver feel superior to those who still need the map. True individuation here means sharing the light without demanding that others walk the same path you chose."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "m09",
+      "title": {
+        "en": "Receiving, then stepping back"
+      },
+      "keywords": {
+        "en": [
+          "Grace that leads to silence",
+          "Gratitude turning inward",
+          "Learning by being helped",
+          "The quiet after the gift"
+        ]
+      },
+      "summary": {
+        "en": "You receive help when you need it most: a loan that saves the business, a friend who sees the truth of your situation. Having been seen and supported, you now need to stand on your own two feet. The debt is paid not in money, but in the quiet work of integrating that support."
+      },
+      "negative": {
+        "en": "You may feel small beneath the weight of the help, or resent the hand that reaches down. The subsequent withdrawal can look like ingratitude if you do not explain why you need to be alone."
+      },
+      "advice": {
+        "en": "Accept the help fully, then step back to process it alone. Do not rush to repay; let the lesson settle first."
+      },
+      "reversed": {
+        "first": {
+          "en": "The help is there, but you hesitate to take it, fearing it will cost you your independence. You stay on the edge of the circle, watching others exchange, until you realise you need the light too."
+        },
+        "second": {
+          "en": "You receive, but then retreat too quickly, shutting out the world to avoid owing anything. The solitude becomes a wall rather than a space for reflection."
+        },
+        "both": {
+          "en": "The exchange is blocked and the retreat is ungrounded. You may feel you have nothing to give and too much to withdraw with. Start small: accept one small kindness, then sit with it."
+        }
+      },
+      "jungian": {
+        "en": "The anima or animus appears here as the gentle hand that offers the missing piece, breaking the ego's stubborn isolation. By receiving, you acknowledge your dependence, which is the first step towards a wholeness that includes others. The shadow is the puer who wants the gift without the work, or the senex who refuses to be helped because it feels like falling."
+      }
+    }
+  ]
+}

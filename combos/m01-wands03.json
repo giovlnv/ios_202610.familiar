@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "wands03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "wands03",
+      "title": {
+        "en": "Will that sets sail"
+      },
+      "keywords": {
+        "en": [
+          "Action turning into vision",
+          "Conscious expansion",
+          "The first ship leaving the dock",
+          "Focusing energy outward"
+        ]
+      },
+      "summary": {
+        "en": "You gather your tools and your focus, and then you look past them. The Magician's sharp will channels into the Three of Wands' long view, turning a local effort into a wider venture. You send your work out into the world and wait for the return."
+      },
+      "negative": {
+        "en": "The vision drifts away from the work. You become a showman of potential, launching projects that never quite arrive or relying on the idea of success rather than the delivery."
+      },
+      "advice": {
+        "en": "Cast your net with clear intent. Decide what you are sending out, and trust the process while you prepare for what comes back."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your will is scattered or blocked, so the expansion feels premature. You look for horizons before you have the tools to reach them; ground your ambition in what is actually in your hands."
+        },
+        "second": {
+          "en": "The focus is strong, but the return is delayed. You have launched the project, yet the ships are stuck in harbour; patience is needed before the expansion can take hold."
+        },
+        "both": {
+          "en": "Neither the will nor the expansion is moving freely. You feel stuck in the middle, unable to start or unable to see the result. Reassess your resources and your timeline before forcing the next step."
+        }
+      },
+      "jungian": {
+        "en": "Here the ego (the Magician) takes conscious command of the psychic energy and directs it towards the horizon of the unknown. This is the active phase of individuation, where the persona learns to steer rather than react. The shadow is the trickster ego that confuses its own cleverness with genuine growth, launching empty shells."
+      }
+    },
+    {
+      "first": "wands03",
+      "second": "m01",
+      "title": {
+        "en": "Vision finds its hands"
+      },
+      "keywords": {
+        "en": [
+          "Planning made real",
+          "From distance to detail",
+          "The return of the ships",
+          "Turning prospect into profit"
+        ]
+      },
+      "summary": {
+        "en": "You have seen the bigger picture and watched the possibilities arrive, and now you must get to work. The Three of Wands' broad vision meets the Magician's practical skill, turning a distant goal into a concrete plan. You pick up the tools and build what you have been waiting for."
+      },
+      "negative": {
+        "en": "The vision shrinks into a routine task. You lose the excitement of the wider world by focusing too hard on the mechanics, or you use your skill to tighten control rather than to create."
+      },
+      "advice": {
+        "en": "Bring the horizon down to your table. List the exact steps needed to turn your plan into reality, and start with the first one today."
+      },
+      "reversed": {
+        "first": {
+          "en": "The vision is private or untested, and the skill is applied without a clear target. You have the tools but no direction; take a moment to look up from your work and see where you are going."
+        },
+        "second": {
+          "en": "The ships arrive, but the skill to handle them is lacking or misdirected. You have the opportunity, but you struggle to execute; focus on mastering the craft before expanding further."
+        },
+        "both": {
+          "en": "The vision is clouded and the action is hesitant. You are waiting for something to happen while your tools sit unused. Clear your mind of the noise and pick one tangible thing to do."
+        }
+      },
+      "jungian": {
+        "en": "The unconscious drives (the ships) have surfaced, and the ego must now integrate them through conscious action. This is the transcendent function at work, bridging the gap between what was wanted and what is made. The shadow is the senex who hoards the vision, refusing to risk it in the messy reality of creation."
+      }
+    }
+  ]
+}

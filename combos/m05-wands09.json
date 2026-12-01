@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "wands09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "wands09",
+      "title": {
+        "en": "Tradition as a shield"
+      },
+      "keywords": {
+        "en": [
+          "Faith that defends",
+          "Rules for protection",
+          "Guarded by custom",
+          "Belong as armour"
+        ]
+      },
+      "summary": {
+        "en": "You hold to the familiar as a way to stay safe. The rituals of your job, the habits of your home, or the dogmas of your community become the wall that keeps the unknown out. It feels like stability, but you are standing behind the fence, waiting for the next challenge to arrive."
+      },
+      "negative": {
+        "en": "Conformity becomes a defensive posture. You obey the rules not because you believe in them, but because they keep you from having to face anything new or risky."
+      },
+      "advice": {
+        "en": "Ask if the structure supports you or shelters you. Lower the wand once, and see if the ground still holds without the ritual."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition is there, but it is slipping, and you feel exposed. You cling to the habit out of fear rather than faith, waiting for the roof to leak."
+        },
+        "second": {
+          "en": "The structure holds, but your guard is turned inward. You follow the rule privately, using it to keep your own doubts at bay rather than to connect with others."
+        },
+        "both": {
+          "en": "The old ways feel hollow, and you are too tired to fight for a new meaning. Rest is needed before you can decide whether to stay inside the fence or walk away."
+        }
+      },
+      "jungian": {
+        "en": "The persona is the public face we wear to belong, and here it becomes a literal wall. Jung saw the persona as a compromise between the individual and society, but its shadow is the mask that fuses to the face. The gift is a shared identity that gives you a place to stand; the risk is mistaking the uniform for your own soul."
+      }
+    },
+    {
+      "first": "wands09",
+      "second": "m05",
+      "title": {
+        "en": "Finding the gate after the fight"
+      },
+      "keywords": {
+        "en": [
+          "Exhaustion seeking a home",
+          "Guarded heart opens up",
+          "Learning to belong",
+          "Rest behind the pillars"
+        ]
+      },
+      "summary": {
+        "en": "After the long battle, the tension finally breaks and you look for a place to rest. The weary fighter steps through the gate, seeking the counsel of a teacher or the comfort of a shared meal. You lay down the wand and let someone else hold the key for a while."
+      },
+      "negative": {
+        "en": "You may surrender too quickly, handing over your hard-won strength to the first authority that offers a warm chair. The risk is trading one fight for a quiet dependence."
+      },
+      "advice": {
+        "en": "Take the break, but keep your eyes open. Choose the guide or the group that honours your scars rather than trying to hide them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fight was private, but you seek a public teacher to make sense of it. The guidance comes, but you must decide if you are listening to learn or simply to be told what to do."
+        },
+        "second": {
+          "en": "You seek the gate, but the door is closed or the guide is distant. The structure is there, but it does not yet feel like a home; keep your guard up while you wait."
+        },
+        "both": {
+          "en": "The exhaustion and the search for meaning are both internal. You are tired of fighting alone but not yet ready to trust the community. Sit with the uncertainty until the path becomes clear."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the archetype of the old man, represents order and authority, and here he offers a resting place to the weary ego. Jung viewed the meeting with the wise old man as a moment of guidance that helps the psyche find its direction. The shadow is the puer, the eternal rebel who refuses the structure even when tired; this pair invites the balance between the two."
+      }
+    }
+  ]
+}

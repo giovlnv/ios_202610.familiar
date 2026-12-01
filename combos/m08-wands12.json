@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m08",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m08",
+      "second": "wands12",
+      "title": {
+        "en": "Courage that keeps moving"
+      },
+      "keywords": {
+        "en": [
+          "Passion guided by presence",
+          "Impulse tamed into purpose",
+          "Gentle momentum",
+          "Instincts in motion"
+        ]
+      },
+      "summary": {
+        "en": "You have found a quiet centre within yourself, and that steadiness gives you the confidence to move forward. The fire in your belly is no longer a wild urge but a steady drive towards a goal you care about. You step into the world with energy and a clear sense of direction."
+      },
+      "negative": {
+        "en": "The gentleness can turn into passivity if the purpose is not clear. You may sit with your feelings instead of acting on them, letting the moment pass without taking the step."
+      },
+      "advice": {
+        "en": "Trust your inner calm and let it guide your next move. Take one bold step towards what you want, using your steady energy rather than rushing in blindly."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your inner strength is blocked or felt as weakness. You may feel too timid to act, or your confidence is shaky and you hesitate when the moment calls for movement."
+        },
+        "second": {
+          "en": "The inner peace is there, but the outward action is scattered. You feel ready to go, but your energy is too diffuse to commit to a single path or project."
+        },
+        "both": {
+          "en": "Both the inner calm and the outward drive are held back. You feel stuck between wanting to move and lacking the courage to start; a small, deliberate action can break the stillness."
+        }
+      },
+      "jungian": {
+        "en": "This is the ego integrating the shadow of raw instinct, taming the beast so it can pull the chariot forward. Jung saw this as the transcendent function, where opposites are joined to create a new direction. The gift is a whole person moving with purpose; the shadow is the senex who controls so tightly that the fire dies."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m08",
+      "title": {
+        "en": "The rush settles into strength"
+      },
+      "keywords": {
+        "en": [
+          "Haste finding its centre",
+          "Action cooled by wisdom",
+          "The rider becomes the master",
+          "Rest after the race"
+        ]
+      },
+      "summary": {
+        "en": "The burst of energy comes first: a sudden idea, a trip, a burst of activity. After the rush, you find yourself needing to ground that fire. You learn to hold the reins, turning a frantic pace into a steady, powerful presence that can endure."
+      },
+      "negative": {
+        "en": "The rush can burn out before the grounding happens. You may exhaust yourself trying to force a calm that feels forced, or reject the energy too quickly."
+      },
+      "advice": {
+        "en": "Pause after the burst. Breathe and listen to your body, letting the initial excitement settle into a sustainable strength you can rely on."
+      },
+      "reversed": {
+        "first": {
+          "en": "The energy is stuck or delayed, leaving you restless without the release of action. You feel the urge to move but cannot quite get going, and the tension builds up inside."
+        },
+        "second": {
+          "en": "The ground is shaky, and the move feels unsteady. You try to act with confidence, but your inner doubt makes the step feel heavy or uncertain."
+        },
+        "both": {
+          "en": "The action is stalled and the inner strength is unavailable. You feel stuck and lacking in confidence; a small, gentle move towards what you want can start the flow again."
+        }
+      },
+      "jungian": {
+        "en": "Here the anima or animus brings a cooling wisdom to the fiery ego, teaching it to pause and reflect. Jung saw this as the introversion of libido, where energy turns inward to find its source. The gift is a more mature, enduring self; the shadow is the puer who cannot stay long enough to do the work."
+      }
+    }
+  ]
+}

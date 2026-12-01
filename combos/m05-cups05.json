@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "cups05",
+      "title": {
+        "en": "Tradition meets a quiet grief"
+      },
+      "keywords": {
+        "en": [
+          "Ritual to mark the loss",
+          "Community holding the sorrow",
+          "Shared faith in the dark",
+          "Structure for the heartbreak"
+        ]
+      },
+      "summary": {
+        "en": "You turn to the familiar ways of your family or community when the grief hits. The funeral, the wedding, the shared meal become a container for the shock, letting the structure of the ritual hold you while you weep. The Hierophant's stable ground becomes the place where the Five of Cups' loss is finally named and witnessed."
+      },
+      "negative": {
+        "en": "The ritual can become a performance, a mask of propriety that keeps you from feeling the raw edge of the loss. You may stay in the crowd to avoid the silence where the real sorrow lives."
+      },
+      "advice": {
+        "en": "Lean on the people who have been there before. Let the shared words of the ritual do the work of holding you while you turn towards what remains."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition feels hollow or out of place, so the grief has no container. You find the usual comfort of the community insufficient, and the loss feels more isolated and strange."
+        },
+        "second": {
+          "en": "The loss happens, and you seek a new, less rigid way to make sense of it. The old comfort of the group does not fit the new shape of your pain."
+        },
+        "both": {
+          "en": "The structure is loosened and the grief is private. You need a personal way to mourn that does not rely on the old rules or the crowd."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the public face you show the world, meets the shadow, the hidden pain you keep inside. The ritual is the persona acting out its duty, but the Five of Cups is the shadow crying out for attention. Individuation here means letting the public mask slip enough to let the private grief be seen, without losing the grounding of the community."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "m05",
+      "title": {
+        "en": "Turning back to the old ways"
+      },
+      "keywords": {
+        "en": [
+          "Grief seeking a home",
+          "Returning to the roots",
+          "Finding comfort in the known",
+          "Mourning with a guide"
+        ]
+      },
+      "summary": {
+        "en": "After the shock and the staring at the spilled cups, you turn back to what you know. The loss has shaken your confidence, so you seek the teacher, the priest, or the elder to tell you how to carry this. The bridge to the castle becomes a path back into the familiar rhythm of the community."
+      },
+      "negative": {
+        "en": "You retreat into dogma to avoid the feeling, letting someone else tell you how to mourn. The comfort is real, but it keeps you in the past rather than moving you towards the future."
+      },
+      "advice": {
+        "en": "Accept the help of the guide without surrender your own voice. Let the tradition be a shelter while you recover, but keep walking towards the castle."
+      },
+      "reversed": {
+        "first": {
+          "en": "The loss is still raw, but the comfort you seek is delayed or denied. You look for the old ways but find them unavailable or unhelpful in your current state."
+        },
+        "second": {
+          "en": "You look for guidance, but the structure is unstable or the teacher is out of reach. The bridge feels too far to cross while the grief is still fresh."
+        },
+        "both": {
+          "en": "The grief is private and the old ways are out of reach. You are left to find a new meaning without the usual guides or rituals to hold you."
+        }
+      },
+      "jungian": {
+        "en": "The ego, stripped of its usual confidence by the loss, turns to the senex, the wise old man or the structure of authority, for stability. This is a natural defence, but it can become a regression if you let the authority live your life for you. The gift is the sense of belonging; the risk is forgetting that the key to meaning was in your own hands all along."
+      }
+    }
+  ]
+}

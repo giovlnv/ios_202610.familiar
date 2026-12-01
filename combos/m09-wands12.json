@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "wands12",
+      "title": {
+        "en": "Light guiding the rush"
+      },
+      "keywords": {
+        "en": [
+          "Purposeful departure",
+          "Wisdom in motion",
+          "Lantern on the road",
+          "Focused fire"
+        ]
+      },
+      "summary": {
+        "en": "Time spent looking inward now points towards action. The quiet clarity you found in the study or the garden becomes a clear direction for the next chapter. You leave the house or the desk with a plan, carrying that steady awareness into the world."
+      },
+      "negative": {
+        "en": "The insight may feel small compared to the big world outside, leading to hesitation. You might treat your own advice as a burden that slows you down, or rush out without truly checking the map."
+      },
+      "advice": {
+        "en": "Trust what you learned. Take the first step today, and let your past reflection guide your pace."
+      },
+      "reversed": {
+        "first": {
+          "en": "You withdraw from the world, but the energy inside is restless and confused. The retreat becomes a delay rather than a pause; you are hiding from the very decision you need to make."
+        },
+        "second": {
+          "en": "The insight is delayed, but the urge to act is strong. You might charge forward into a new job or relationship without fully understanding why you are doing it."
+        },
+        "both": {
+          "en": "Neither the clarity nor the momentum is available. You are stuck in a loop of thinking about what to do without doing it, or running in circles without a destination."
+        }
+      },
+      "jungian": {
+        "en": "Here the persona, the public face, is guided by the Self, the inner centre of the psyche. The lantern represents the Self's light, illuminates the path for the ego's actions. This is the transcendent function at work, where the conscious will (Knight) is aligned with unconscious wisdom (Hermit). The shadow is the ego believing it knows the way without the light."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m09",
+      "title": {
+        "en": "Action leading to solitude"
+      },
+      "keywords": {
+        "en": [
+          "Burnout after the burst",
+          "Retreat after the rush",
+          "Silence following noise",
+          "Cooler heads prevail"
+        ]
+      },
+      "summary": {
+        "en": "The rush comes first: the big project, the move, the sudden trip that uses up all your fuel. When the adrenaline fades, you find yourself needing to be alone to make sense of it. You step back from the noise of life to rest, reflect, and let the dust settle before the next move."
+      },
+      "negative": {
+        "en": "The withdrawal might be a way of avoiding the next challenge, a retreat into isolation that feels like safety but is really fear. You could be too tired to notice what is happening around you."
+      },
+      "advice": {
+        "en": "Allow yourself to disconnect completely. Use this time to review what happened, rather than forcing yourself back into the world too soon."
+      },
+      "reversed": {
+        "first": {
+          "en": "The action is held back, perhaps by fear or lack of direction, and you retreat into a private worry. You are stuck inside your head, unable to act or to find real peace."
+        },
+        "second": {
+          "en": "You act, but the retreat comes slowly or reluctantly. You might stay in a social situation or a job long after the energy has gone, waiting for a signal to leave that does not come."
+        },
+        "both": {
+          "en": "The action is stalled and the retreat is private. You are in a state of suspended animation, waiting for something to happen but doing nothing to make it so."
+        }
+      },
+      "jungian": {
+        "en": "This is the introversion of libido, where the psychic energy turns inward after a period of extraversion. The Knight's fire is spent, and the psyche seeks the wholeness of the Hermit's mountain. This is a necessary phase of integration, where the ego accepts its limits. The shadow is the senex, the old man who becomes rigid and withdrawn, refusing to engage with life again."
+      }
+    }
+  ]
+}

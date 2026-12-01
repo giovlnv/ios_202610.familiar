@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "m11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "m11",
+      "title": {
+        "en": "Fortune sends its invoice"
+      },
+      "keywords": {
+        "en": [
+          "A windfall meets the tax return",
+          "Luck that must be counted",
+          "Your share of the turn",
+          "Chance followed by reckoning"
+        ]
+      },
+      "summary": {
+        "en": "The wheel has turned in your life: a sudden bonus, a promotion nobody expected, a breakup that seemed to come out of nowhere. Justice now asks what part was yours. The windfall brings a tax bill and choices about fairness, the breakup asks for an honest look at what you did, and luck becomes something you have to answer for."
+      },
+      "negative": {
+        "en": "It is tempting to credit yourself for the good turns and blame fate for the bad ones. That split makes the reckoning harsher, because the accounts never quite balance."
+      },
+      "advice": {
+        "en": "Take one recent change, good or bad, and write two columns: what happened to you and what you did. Act on the second column."
+      },
+      "reversed": {
+        "first": {
+          "en": "The turn behind you is being resisted, so the accounting feels like punishment. Accept that something has changed before you decide what you owe or are owed."
+        },
+        "second": {
+          "en": "Fortune has moved, but the reckoning is avoided or slanted. Bills stay unopened and stories stay one-sided; ask someone neutral to look at the numbers or the story with you."
+        },
+        "both": {
+          "en": "Change and accountability are both stuck, and life feels unfair and static. Take responsibility for one small thing you can actually settle, and the sense of a moving wheel returns."
+        }
+      },
+      "jungian": {
+        "en": "Projection means seeing in the outside world something that belongs to us, and blaming fate is a common form of it. The wheel turns, and Justice hands back the part of the story you placed on luck or on other people. The gift is a more honest relationship with your own choices. The shadow is the complaint that everyone treats you badly, which keeps you a passenger."
+      }
+    },
+    {
+      "first": "m11",
+      "second": "m10",
+      "title": {
+        "en": "The honest word turns the wheel"
+      },
+      "keywords": {
+        "en": [
+          "Truth that starts things moving",
+          "Paying a debt, changing luck",
+          "Owning your part first",
+          "A fair choice opens the cycle"
+        ]
+      },
+      "summary": {
+        "en": "Honesty came first: you admitted a mistake to your manager, made an overdue apology to a neighbour, accepted your part in a family quarrel. That honesty now sets the wheel in motion. Doors that were stuck begin to open, offers arrive, people warm again, and things you could not force start to change on their own."
+      },
+      "negative": {
+        "en": "You may expect a reward for being fair. If the wheel turns in a direction you did not hope for, the temptation is to feel cheated and undo the honesty that started the movement."
+      },
+      "advice": {
+        "en": "Make one more honest settlement and then let go of the outcome. Watch for changes in the coming weeks without trying to steer each one."
+      },
+      "reversed": {
+        "first": {
+          "en": "The reckoning behind you was not fully honest, and the change that follows carries that flaw. Go back to the point you glossed over; the turn will be cleaner for it."
+        },
+        "second": {
+          "en": "The truth is told, but nothing seems to move. The wheel turns slowly sometimes; keep acting on what you understood, and look for small shifts rather than a big change."
+        },
+        "both": {
+          "en": "Honesty and change are both on hold, and you wait for fairness from outside. Start with the truth you owe yourself; once that is clear, the next move usually suggests itself."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, the side of ourselves we would rather not see, often holds the reason things are stuck. Owning a mistake brings a piece of it into consciousness, and the energy spent hiding it is released. Here that freed energy shows up as movement in the outer world. The risk is a new mask of righteousness, being proud of having been honest."
+      }
+    }
+  ]
+}

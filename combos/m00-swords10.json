@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "swords10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "swords10",
+      "title": {
+        "en": "The leap that breaks the back"
+      },
+      "keywords": {
+        "en": [
+          "Leap into total failure",
+          "Faith meeting finality",
+          "Trust without a net",
+          "Ending through impulse"
+        ]
+      },
+      "summary": {
+        "en": "You throw yourself into the unknown with total trust, but the landing is hard and final. The impulsive start leads to a sudden, painful ending: a business venture that crashes on day one, a move to a new city that leaves you stranded. The lightness of the beginning turns into the weight of the swords in your back."
+      },
+      "negative": {
+        "en": "You confuse courage with carelessness, leaping before you look. The risk is a naive trust that meets a harsh reality, leaving you exhausted by the consequences of your own haste."
+      },
+      "advice": {
+        "en": "Check the ground before you step. Take a moment to see where the cliff actually ends, so the leap is a choice rather than a stumble."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hesitate at the edge, afraid to leap, but the ending still comes. The delay only makes the eventual fall heavier; the swords are there whether you move or not."
+        },
+        "second": {
+          "en": "The leap happens, but the ending is held back. You avoid the final crash through luck or distraction, yet the pain remains unprocessed and the cycle stays open."
+        },
+        "both": {
+          "en": "The start is blocked and the end is stalled, leaving you in a state of suspended tension. Neither the courage to begin nor the acceptance to finish is available right now."
+        }
+      },
+      "jungian": {
+        "en": "Here the divine child, the spark of new potential, crashes into the shadow of the old structure. The shadow is the rigid ego that cannot tolerate the unknown and collapses under the weight of its own expectations. Individuation requires accepting the fall as part of the process, rather than seeing the swords as a punishment for being young."
+      }
+    },
+    {
+      "first": "swords10",
+      "second": "m00",
+      "title": {
+        "en": "Pain clearing the path forward"
+      },
+      "keywords": {
+        "en": [
+          "Rock bottom becoming free",
+          "Relief after the crash",
+          "Zero point optimism",
+          "No more to lose"
+        ]
+      },
+      "summary": {
+        "en": "The worst has happened: the job is gone, the relationship is dead, the plan has failed. But with nothing left to lose, the fear vanishes and a strange lightness returns. You get up from the ground and walk towards the horizon, ready to start again with nothing but your instinct."
+      },
+      "negative": {
+        "en": "You may mistake exhaustion for enlightenment, jumping into the next thing without healing. The risk is a rebound that repeats the same pattern because the wound is still open."
+      },
+      "advice": {
+        "en": "Let the pain finish before you move. Rest until the swords stop hurting, then take one small step towards something new simply because it feels alive."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ending is private or less final than it looks, so the freedom is delayed. You are still lying down, picking the swords out one by one, unable to see the sunrise."
+        },
+        "second": {
+          "en": "The crash is over, but the leap is timid. You start again but carry the fear of the fall, so the new beginning is cautious rather than free."
+        },
+        "both": {
+          "en": "The end is stuck and the start is hidden. You are neither grieving the loss nor ready to begin. One honest look at what broke is what lets the light back in."
+        }
+      },
+      "jungian": {
+        "en": "The ten swords represent the ego's total defeat, the collapse of the persona that kept you safe. In this fall, the divine child appears not as a beginning, but as the Self reborn from the debris. The gift is the return to innocence, the ability to see the world without the baggage of past judgements."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "pents11",
+      "title": {
+        "en": "Will focused on a new skill"
+      },
+      "keywords": {
+        "en": [
+          "Direction towards study",
+          "Victory through practice",
+          "Steering your own learning",
+          "Disciplined curiosity"
+        ]
+      },
+      "summary": {
+        "en": "You have made a decision and now you apply yourself to the details. The Chariot's determination moves into the Page of Pentacles' patient study, so a new qualification, a trade, or a technical project takes shape. Your will directs your focus, turning the excitement of a new discovery into a steady, practical routine."
+      },
+      "negative": {
+        "en": "You may push yourself too hard to master the details, treating the learning process like a race. The rigidity of the Chariot can make the gentle curiosity of the Page feel like a chore, leading to burnout before the skill is truly understood."
+      },
+      "advice": {
+        "en": "Keep your eyes on the goal, but let the daily practice be a discovery. Take one small step towards your study today, and treat it as a chance to learn rather than a test to pass."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your direction is unclear, so the study feels scattered. You start learning but lack the focus to finish; the skill remains a half-formed idea because you have not yet decided where to steer."
+        },
+        "second": {
+          "en": "You have the will to move, but the practical details are delayed or ignored. The new opportunity arrives, but you are not ready to handle it, so the momentum stalls before it can take root."
+        },
+        "both": {
+          "en": "The drive and the study are both stuck in your head. You want the result but are avoiding the work, or the work feels too heavy to begin. Write down exactly what you need to learn, and do one small thing to start."
+        }
+      },
+      "jungian": {
+        "en": "Here the ego, represented by the Chariot, takes charge of the unconscious potential symbolised by the Page. This is the process of individuation in action: the conscious will directing the raw, nascent talents of the psyche towards a concrete form. The shadow is the senex, the rigid authority that demands immediate results from the immature, treating the gift as a tool to be used rather than a part of the self to be nurtured."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m07",
+      "title": {
+        "en": "Curiosity steers the course"
+      },
+      "keywords": {
+        "en": [
+          "Discovery leading to control",
+          "Learning to take the wheel",
+          "Playful direction",
+          "Practical ambition"
+        ]
+      },
+      "summary": {
+        "en": "A sudden interest in a subject, a new tool, or a practical problem catches your attention. The Page of Pentacles' fascination grows into the Chariot's need to take charge of it. You move from being a student to being the driver, applying what you have learned to steer your life in a new, confident direction."
+      },
+      "negative": {
+        "en": "You may become so absorbed in the details that you lose sight of the broader direction. The excitement of the new can turn into a narrow focus, where you drive hard towards a goal you have chosen on a whim."
+      },
+      "advice": {
+        "en": "Follow your curiosity, but set a destination. Use the new information you have gathered to make a clear decision, and take the wheel before the opportunity passes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The discovery is there, but it feels small or insignificant, so you hesitate to move. You have the talent, but you lack the confidence to drive it forward; wait until the value becomes clear before you commit."
+        },
+        "second": {
+          "en": "You take control, but the underlying knowledge is shaky. You may be driving a car you do not fully understand, risking a breakdown because the practical foundation is not yet solid."
+        },
+        "both": {
+          "en": "The learning is incomplete and the drive is misdirected. You are moving, but in the wrong direction or with the wrong tools. Stop and review what you actually know before you push forward."
+        }
+      },
+      "jungian": {
+        "en": "The Page of Pentacles represents the divine child, the new possibility that emerges from the unconscious, and the Chariot is the mature ego that must learn to carry it. This is the integration of the persona, the public face of competence, with the genuine, often fragile, talent within. The shadow is the puer, the eternal student who loves the idea of the skill but refuses to grow up and take the responsibility of driving it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "pents08",
+      "title": {
+        "en": "The leap into the workshop"
+      },
+      "keywords": {
+        "en": [
+          "Starting with instinct",
+          "Learning by doing",
+          "Craft from chaos",
+          "Curiosity taking shape"
+        ]
+      },
+      "summary": {
+        "en": "You begin a new phase on a hunch, without a clear map. The energy of the open road turns into the focused rhythm of the workbench, where learning happens piece by piece. That initial trust in life becomes the discipline to master a new skill."
+      },
+      "negative": {
+        "en": "The spark may fade if the work feels too heavy. You might struggle to turn broad curiosity into steady practice, leaving the new venture half-finished."
+      },
+      "advice": {
+        "en": "Trust your first step and commit to the daily drill. Show up for the small task today, even when you do not yet see the whole picture."
+      },
+      "reversed": {
+        "first": {
+          "en": "The start is delayed by fear or hesitation. You stand at the edge but do not step, so the learning process never truly begins; take the risk now rather than waiting for perfect conditions."
+        },
+        "second": {
+          "en": "The learning is there, but it lacks the original spark. You go through the motions of the craft without the initial joy or curiosity that started it; find the playfulness again."
+        },
+        "both": {
+          "en": "Both the start and the work feel blocked. You are unsure of the direction and reluctant to put in the hours; rest briefly to reconnect with your genuine interest before moving forward."
+        }
+      },
+      "jungian": {
+        "en": "The divine child, Jung's symbol for the Self and new possibility, enters the world through the persona of the diligent apprentice. Here the psyche moves from potential into actualisation, finding form in the material world. The shadow is the puer aeternus, the eternal youth who loves the idea of the skill but hates the repetition required to earn it."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m00",
+      "title": {
+        "en": "Breaking free from the routine"
+      },
+      "keywords": {
+        "en": [
+          "Routine giving way to risk",
+          "Master stepping into unknown",
+          "Skill used for a leap",
+          "Freedom after discipline"
+        ]
+      },
+      "summary": {
+        "en": "You have spent time building competence, and the routine now feels like a cage. The accumulated skill gives you the confidence to jump into a new venture or a relationship you could not have touched before. Mastery becomes the springboard for a fresh, unscripted beginning."
+      },
+      "negative": {
+        "en": "You may leave a good position too soon, chasing novelty before you are ready. The discipline that served you well becomes a habit you are eager to escape, even where it is needed."
+      },
+      "advice": {
+        "en": "Use your hard-won confidence to take the leap. Step out of the workshop and into the unknown, trusting that your training will hold you up."
+      },
+      "reversed": {
+        "first": {
+          "en": "The work feels stagnant or empty, pushing you towards a sudden exit. You quit before the skill is fully integrated; ensure you are running towards something new, not away from boredom."
+        },
+        "second": {
+          "en": "The leap is made, but you lack the grounding to sustain it. You start something bold but forget the daily practice required to keep it going; balance the excitement with routine."
+        },
+        "both": {
+          "en": "Neither the routine nor the leap feels right. You are stuck in a loop of dissatisfaction and half-hearted starts; pause to decide if you need to rest in the work or leave it entirely."
+        }
+      },
+      "jungian": {
+        "en": "This is the hero returning from the inner world of mastery to face the unknown again. The persona, once the reliable craftsman, must now shed its fixed form to allow the divine child to appear. The shadow here is the senex, the rigid old man who believes he has already seen everything and resists the vulnerability of starting over."
+      }
+    }
+  ]
+}

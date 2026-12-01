@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m08",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m08",
+      "second": "wands05",
+      "title": {
+        "en": "Gentle hands in the fray"
+      },
+      "keywords": {
+        "en": [
+          "Calm within the clash",
+          "Play guided by courage",
+          "Softening the competition",
+          "Instincts in play"
+        ]
+      },
+      "summary": {
+        "en": "You have found a steady inner centre, and that calm spills into the chaos outside. The noisy office debate or the messy family dispute stops feeling like a threat and becomes a lively exchange. Your steady presence makes the friction productive rather than destructive."
+      },
+      "negative": {
+        "en": "You may try to smooth over every rough edge until the energy loses its spark. Being too gentle can look like avoiding the conflict altogether, leaving the other side frustrated by your lack of engagement."
+      },
+      "advice": {
+        "en": "Step into the noise with a relaxed posture. Let the disagreement happen around you without trying to control it; your quiet confidence is enough to hold the space."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your inner calm is slipping, and the external friction starts to get under your skin. You feel the urge to either shut down or snap back at the competition."
+        },
+        "second": {
+          "en": "The internal courage is there, but the outside world feels like a chaotic brawl. You have the strength to handle it, yet the endless noise makes it hard to find your footing."
+        },
+        "both": {
+          "en": "Both the inner stillness and the outer playfulness are blocked. The contest feels heavy and personal, and your usual grace has vanished into a defensive crouch."
+        }
+      },
+      "jungian": {
+        "en": "The lion represents the instincts, the raw biological drive that the ego must integrate. Here the ego meets the world not with aggression but with a playful acceptance of that drive. The shadow is the instinct turned against itself: when the calm mask cracks, the suppressed anger erupts with disproportionate force."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "m08",
+      "title": {
+        "en": "The fight settles into grace"
+      },
+      "keywords": {
+        "en": [
+          "Calm after the contest",
+          "Rest after the scramble",
+          "Conflict finding its centre",
+          "Maturity through friction"
+        ]
+      },
+      "summary": {
+        "en": "The noise of the struggle finally fades, leaving you with a clear sense of where you stand. After the long weekend tournament or the heated project pitch, the exhaustion turns into a quiet pride. You stop proving yourself and simply rest in the knowledge that you held your ground."
+      },
+      "negative": {
+        "en": "The sudden quiet can feel like defeat if you are not ready to let go of the fight. You may cling to the adrenaline or the argument long after the other side has moved on."
+      },
+      "advice": {
+        "en": "Take a moment to breathe and acknowledge the effort without dwelling on the outcome. Let the energy settle in your body before the next challenge begins."
+      },
+      "reversed": {
+        "first": {
+          "en": "The struggle is still happening, but you are too tired to find the grace to end it. The contest drags on, and the inner peace feels like a distant memory."
+        },
+        "second": {
+          "en": "The external fight is over, but the inner tension remains. You have stopped the noise outside, yet the lion inside is still pacing and waiting."
+        },
+        "both": {
+          "en": "The struggle is stalled and the inner peace is out of reach. You are caught in a loop of minor squabbles that never quite resolve, draining your vitality."
+        }
+      },
+      "jungian": {
+        "en": "This is the hero's return, carrying the boon of experience back to the centre. The friction of the world tests the persona until the ego realises it does not need to fight to exist. The shadow is the senex, the rigid old man who mistakes the end of the fight for the end of the game."
+      }
+    }
+  ]
+}

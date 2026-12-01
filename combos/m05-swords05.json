@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "swords05",
+      "title": {
+        "en": "The rule broken by pride"
+      },
+      "keywords": {
+        "en": [
+          "Dogma turned to dispute",
+          "Authority facing defeat",
+          "Teaching the hard way",
+          "Tradition in the crossfire"
+        ]
+      },
+      "summary": {
+        "en": "You stand inside a structure of rules, whether it is a workplace hierarchy or a family tradition, and you decide to assert your own authority. You challenge the teacher, the boss, or the elder, and you win the argument, but the victory is hollow. The community you relied on turns against you, leaving you the master of a field you no longer fit into."
+      },
+      "negative": {
+        "en": "Insisting on being right damages the relationships that hold you. You may win the promotion or the row, only to find yourself isolated because you trampled the people who supported your rise."
+      },
+      "advice": {
+        "en": "Check whether the battle is worth the loss of goodwill. Ask yourself if you are defending a principle or simply your ego, and choose your ground carefully."
+      },
+      "reversed": {
+        "first": {
+          "en": "The structure is loose, so your challenge feels less like a rebellion and more like a complaint. You argue about a rule that no one really follows, gaining little respect for the fuss."
+        },
+        "second": {
+          "en": "The challenge happens, but you are the one who walks away defeated. The institution or teacher was stronger than you expected, and you are left with the humiliation of being corrected in public."
+        },
+        "both": {
+          "en": "The tradition is stuck and the dispute is unresolved. You are trapped between a rigid system and a personal grievance that has nowhere to go. Step back from the argument to see the pattern."
+        }
+      },
+      "jungian": {
+        "en": "The Hierophant represents the persona, the social mask and the accepted role, while the Five of Swords shows the ego's aggressive defence of that mask. When the persona is threatened, the ego strikes out, creating a conflict where everyone loses. The shadow here is the arrogance of thinking your personal truth is more valuable than the shared agreement that keeps the group together."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m05",
+      "title": {
+        "en": "Learning from the loss"
+      },
+      "keywords": {
+        "en": [
+          "Defeat finding its teacher",
+          "Humility in the classroom",
+          "Pride giving way to wisdom",
+          "The lesson after the fight"
+        ]
+      },
+      "summary": {
+        "en": "You take a defeat: a failed project, a harsh critique, or a public loss of face. Instead of blaming the outcome, you turn to a mentor or a structured course to understand what went wrong. The humiliation becomes the tuition fee for a real education, and you rebuild your competence with a clearer head."
+      },
+      "negative": {
+        "en": "You may swallow your pride to please the teacher, becoming a sheep rather than a shepherd. You learn the rules but lose your own voice, accepting the authority without questioning its value."
+      },
+      "advice": {
+        "en": "Find a guide who will tell you the truth, not what you want to hear. Use the defeat as data, not as a wound, and study the mechanics of your failure."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat is private, but you refuse to learn from it. You carry the sting of loss without seeking the mentorship that could turn it into skill, remaining stuck in the same error."
+        },
+        "second": {
+          "en": "You seek the teacher, but the lesson is blocked or misapplied. The structure feels arbitrary, and you pick up the rules without understanding the spirit behind them, so the education feels empty."
+        },
+        "both": {
+          "en": "The loss and the learning are both stalled. You are too proud to ask for help, and too confused to figure it out alone. A small conversation with a trusted elder can break the logjam."
+        }
+      },
+      "jungian": {
+        "en": "This order shows the ego submitting to the process of individuation through the archetype of the wise old man or woman. The defeat forces the persona to crack, allowing the deeper self to receive instruction. The gift is the integration of experience into wisdom; the shadow is the senex, the rigid authority that demands obedience rather than fostering growth."
+      }
+    }
+  ]
+}

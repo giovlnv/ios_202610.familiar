@@ -86,10 +86,11 @@ npm install
 npx expo start      # dev server
 npx tsc --noEmit    # typecheck
 npx expo lint       # lint
-node --test scripts/   # unit tests (remap)
+node --test scripts/   # unit tests (remap, combos validator)
 ```
 
 - Card studies live in `src/card-study/` (one JSON per card); after adding or editing one run `python3 scripts/sync_card_study.py`. The printable booklet: `python3 scripts/card-study/build_booklet.py` (needs `pypdf` and `google-chrome`; art and fonts next to it).
+- Card combinations (draft, issue #9) live in `combos/` (one JSON per unordered pair); format, style guide and LLM prompt in `docs/combos/`. Check them with `python3 scripts/validate_combos.py`; `python3 scripts/combos_bench.py <url>` compares Qwen thinking on/off on the Kaggle server.
 
 - Add packages with `npx expo install`. `ios/` and `android/` are generated: configure native behaviour in `app.json` and config plugins.
 - Check the versioned Expo docs before touching Expo APIs (see [AGENTS.md](AGENTS.md)).

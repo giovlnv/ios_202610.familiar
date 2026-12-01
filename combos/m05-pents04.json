@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents04",
+      "title": {
+        "en": "The rules that keep you safe"
+      },
+      "keywords": {
+        "en": [
+          "Tradition as a shield",
+          "Institutional security",
+          "Learning to hold on",
+          "Structure in the heart"
+        ]
+      },
+      "summary": {
+        "en": "You look to the established order for a place to stand, and the result is a firm grip on what you have found. The structure of the church, the school or the company becomes the container for your life. You follow the routine, keep the position and guard the title because the outside world feels too loose."
+      },
+      "negative": {
+        "en": "The rules become a cage you cannot see. You follow the script because it is easier than thinking, and the security turns into a fear of losing your place in the queue."
+      },
+      "advice": {
+        "en": "Check if you are holding the structure or if it is holding you. Ask which traditions serve your life and which are only there because they have always been there."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition is there, but the grip is loose. You feel the pull of the routine without believing in it, so the security feels thin and you look for a way out."
+        },
+        "second": {
+          "en": "You seek guidance, but the structure comes with a price. You may have to give up your personal comfort or your own money to stay inside the group, and the cost feels high."
+        },
+        "both": {
+          "en": "The authority and the security are both stuck. You feel the weight of the rules and the fear of losing what you have, but you cannot quite let go or fully commit. Take a small step outside the routine to see what you really want."
+        }
+      },
+      "jungian": {
+        "en": "The persona is the public face you wear for the group, and here it becomes a fortress. You identify so closely with the role of the faithful member or the loyal employee that the mask feels like skin. The shadow is the fear that without the title and the routine you would have no shape at all."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "m05",
+      "title": {
+        "en": "Security found in the system"
+      },
+      "keywords": {
+        "en": [
+          "Clingy need for approval",
+          "Buying your place",
+          "Structure after isolation",
+          "Trading freedom for safety"
+        ]
+      },
+      "summary": {
+        "en": "Guarded and tight with your own resources, you feel the world is too uncertain to trust. The need for safety leads you towards a system, a marriage or a guild that promises to hold what you cannot keep alone. You trade some of your independence for the comfort of a shared roof and a set of clear rules."
+      },
+      "negative": {
+        "en": "The safety comes at the cost of your voice. You may find yourself doing exactly what is expected, not because it fits, but because you are afraid of being left outside the gate again."
+      },
+      "advice": {
+        "en": "Join the group but keep your keys. Take the support and the structure, but do not hand over your ability to think and feel for yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your grip on your own resources is slipping, and you reach for the system too quickly. You may join a group out of desperation rather than choice, which makes the rules feel heavier."
+        },
+        "second": {
+          "en": "You hold on tight, but the tradition you join does not fit. You follow the rules and pay the dues, but the comfort never comes because the structure was never yours to begin with."
+        },
+        "both": {
+          "en": "The tight grip and the rigid structure feed each other. You are isolated and clinging, yet you follow the rules without questioning them. Loosen your hold on the outcome to see if the system is actually helping."
+        }
+      },
+      "jungian": {
+        "en": "The ego is defending its borders against the flux of the world, and the Hierophant offers a mandala, a symbol of order, to lean against. This is the senex archetype, the old man who wants stability and permanence, offering the group as a container for the self. The danger is that the container becomes a tomb, and the self shrinks to fit the box."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents08",
+      "title": {
+        "en": "Tradition in the making"
+      },
+      "keywords": {
+        "en": [
+          "Apprentice to the master",
+          "Discipline within the rules",
+          "Learning the old ways",
+          "Skill as devotion"
+        ]
+      },
+      "summary": {
+        "en": "You accept a system, a curriculum, or a set of values that has stood the test of time. The discipline follows naturally: the evening shift at the workshop, the daily language lessons, the strict rehearsal schedule. The structure gives your effort shape, and your competence grows through steady, repetitive practice."
+      },
+      "negative": {
+        "en": "You may confuse obedience with understanding, doing exactly what you are told without asking why. The work becomes a ritual performed by rote, and you stop looking for your own voice within the rules."
+      },
+      "advice": {
+        "en": "Master the basics before you try to break them. Find the teacher or the manual, and let the routine build your skill until you can trust your own hands."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition feels outdated or rigid, making the daily practice feel like a chore. You follow the rules out of habit rather than belief, and the work loses its meaning."
+        },
+        "second": {
+          "en": "The learning is real, but it lacks a clear guide. You pick up skills in isolation, without a teacher or a system to check your progress, leaving you unsure if you are on the right path."
+        },
+        "both": {
+          "en": "The rules feel heavy and the effort feels aimless. You are working hard without a clear purpose or a mentor to point the way. Step back to see if the tradition still fits your life."
+        }
+      },
+      "jungian": {
+        "en": "The persona is the social role you play, and here it is the dutiful apprentice who earns their place through conformity. The ego finds security in the collective standards, learning to channel its energy into a recognised craft. The shadow is the hidden resentment against authority, the part of you that wants to strike the chisel in a different direction but fears the master's disapproval."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m05",
+      "title": {
+        "en": "Skill finding its place"
+      },
+      "keywords": {
+        "en": [
+          "Craftsmanship gaining recognition",
+          "Learning the master's code",
+          "Vocational initiation",
+          "Mastery meets tradition"
+        ]
+      },
+      "summary": {
+        "en": "Years of quiet practice lead to a moment of recognition: you are invited to join the guild, appointed to a senior role, or married into a family business. The skill you honed in the workshop now meets a larger structure that validates your effort. Your individual competence becomes part of a lasting legacy."
+      },
+      "negative": {
+        "en": "You may cling to your title or your rank as proof of your worth, fearing that without the label you are nothing. The tradition can become a cage if you value the status more than the work itself."
+      },
+      "advice": {
+        "en": "Let your work speak for itself until it is time to step into the light. Accept the mentorship or the alliance, and use the stability to deepen your craft."
+      },
+      "reversed": {
+        "first": {
+          "en": "The skill is there, but the recognition is delayed or denied. You feel overlooked by the institution, wondering if your hard work will ever be officially acknowledged."
+        },
+        "second": {
+          "en": "You seek a teacher or a system, but you are not ready to commit to the discipline. The apprenticeship feels like a compromise, and you wonder if you truly belong in this tradition."
+        },
+        "both": {
+          "en": "Neither the work nor the recognition feels secure. You are drifting between your own practice and the expectations of others. Decide what you actually want to build before you seek approval."
+        }
+      },
+      "jungian": {
+        "en": "This is the hero's return, bringing the hard-won skill back to the community to claim its place. The ego integrates the persona, moving from the solitary worker to the recognised master within the collective. The shadow is the senex, the rigid authority who uses the tradition to keep you small, mistaking the map for the territory."
+      }
+    }
+  ]
+}

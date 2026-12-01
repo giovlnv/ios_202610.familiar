@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents03",
+      "title": {
+        "en": "Tradition put into stone"
+      },
+      "keywords": {
+        "en": [
+          "Learning a trade",
+          "Apprenticeship in practice",
+          "Skills that honour the past",
+          "Mastered craft"
+        ]
+      },
+      "summary": {
+        "en": "You look to the established ways for guidance, and find your place within them. A training course, an apprenticeship, or a role in a well-structured team becomes the vessel for your talent. You learn the rules of the guild and then apply them to build something real and lasting."
+      },
+      "negative": {
+        "en": "Following the rulebook so closely that you stop seeing the work itself. You may copy the style of your teacher without adding your own hand, or let the institution dictate the shape of your life."
+      },
+      "advice": {
+        "en": "Find a mentor who values your skill, not your obedience. Ask questions during the training, and use the established methods to create something that is truly yours."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition you rely on feels out of date or rigid. You enter the training or the team but feel disconnected from the values; the skills are there, but the purpose is missing."
+        },
+        "second": {
+          "en": "You seek structure, but the work itself is disorganised or mediocre. The plans are drawn up, yet the execution lacks the care or talent required; the foundation is shaky."
+        },
+        "both": {
+          "en": "The guidance is stale and the craft is unrefined. You are stuck in a role where no one checks your work and you do not check your own. Step out of the routine and assess what you actually know."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the public face we wear for society, finds its most durable form in skilled work and social roles. Here the ego learns its place in the tribe through the hierarchy of master and apprentice. The shadow is the conformity that comes with it: the fear that without the title or the guild you are nobody. Individuation happens when you wear the role without being worn by it."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m05",
+      "title": {
+        "en": "Craft that becomes a creed"
+      },
+      "keywords": {
+        "en": [
+          "Work as ritual",
+          "Mastery that teaches",
+          "Building a legacy",
+          "Skill with spiritual weight"
+        ]
+      },
+      "summary": {
+        "en": "You build something well in collaboration, and the process reveals a deeper meaning. The work becomes a practice, a vocation that connects you to a wider community or a timeless truth. What began as a project turns into a tradition you now help to sustain."
+      },
+      "negative": {
+        "en": "Turning your skill into a dogma, insisting your way is the only right way. The work becomes so serious that you lose the joy of making, and you become the gatekeeper rather than the creator."
+      },
+      "advice": {
+        "en": "Finish the work with care and share it with those who value it. Let your competence speak for itself, and allow the meaning to emerge naturally from the craft."
+      },
+      "reversed": {
+        "first": {
+          "en": "The work is done, but it lacks a larger purpose or a community to receive it. You have the skill, but no structure to give it shape; the talent feels isolated and unused."
+        },
+        "second": {
+          "en": "You seek a framework for your work, but the structure feels imposed or hollow. The collaboration is there, but the shared values are missing; you are building without a foundation."
+        },
+        "both": {
+          "en": "The work and the meaning are both out of reach. You are going through the motions without skill or spirit. Stop trying to force a legacy and focus on the next small, honest step."
+        }
+      },
+      "jungian": {
+        "en": "Here the transcendent function appears through the union of spirit and matter in conscious work. By shaping the stone, the psyche makes the unconscious visible and tangible, creating a symbol that holds both skill and meaning. The danger is the senex, the old man who turns the living work into a rigid monument. True growth happens when the work remains alive and open to change."
+      }
+    }
+  ]
+}

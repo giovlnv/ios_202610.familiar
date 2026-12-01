@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "swords11",
+      "title": {
+        "en": "Will sharpened into words"
+      },
+      "keywords": {
+        "en": [
+          "Focused intent",
+          "Clear communication",
+          "Mind ready to act",
+          "Truth with purpose"
+        ]
+      },
+      "summary": {
+        "en": "The Magician's energy focuses into the Page of Swords's need to speak the truth, whether that means delivering a difficult message or explaining a new idea. You have the tools and the will, and now they turn into sharp, clear communication. You move from potential into a specific, cutting clarity."
+      },
+      "negative": {
+        "en": "The will can become a blade that cuts too quickly. You may use your clarity to dominate a conversation or to make a point rather than to connect."
+      },
+      "advice": {
+        "en": "Speak your truth with precision. Use your skills to explain what you mean, clearly and without unnecessary emotion."
+      },
+      "reversed": {
+        "first": {
+          "en": "The power is there, but the message is blocked or misunderstood. You have the will to act, but the words get stuck or come out sharp without the intended meaning."
+        },
+        "second": {
+          "en": "Your intent is clear, but the delivery is scattered or overly critical. The Page's curiosity becomes nitpicking, and your will loses its focus in a flurry of words."
+        },
+        "both": {
+          "en": "Both the power and the clarity are out of reach. You feel the pressure to speak but lack the words, or you speak but say nothing real. Pause and find your centre."
+        }
+      },
+      "jungian": {
+        "en": "The Magician represents the ego's conscious will, while the Page of Swords embodies the thinking function in its most active, analytical form. Together they show the ego taking charge of the mind, directing intellect towards a specific goal. The shadow here is the trickster, the ego using cleverness to manipulate perception rather than reveal truth."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m01",
+      "title": {
+        "en": "Curiosity finds its hands"
+      },
+      "keywords": {
+        "en": [
+          "Idea becomes action",
+          "Observation turns to skill",
+          "Mental spark to material form",
+          "Learning by doing"
+        ]
+      },
+      "summary": {
+        "en": "An idea or observation comes first: a sudden insight, a question that needs answering, a new way of seeing. The Page of Swords's curiosity then finds the hands and tools to make it real, turning that mental spark into a tangible result. You stop watching and start building."
+      },
+      "negative": {
+        "en": "You have the idea but lack the patience to build it. The mind races ahead of the hands, leaving a trail of unfinished projects and half-formed plans."
+      },
+      "advice": {
+        "en": "Take one small step to materialise your latest thought. Use your hands to test the idea, rather than keeping it safe in your head."
+      },
+      "reversed": {
+        "first": {
+          "en": "The insight is delayed or private, so the action feels forced. You try to act without full clarity, or the curiosity turns inward and becomes overthinking."
+        },
+        "second": {
+          "en": "You have the idea, but the tools are lacking or misused. The Magician's power is scattered, and your curiosity leads you to dabble without mastery."
+        },
+        "both": {
+          "en": "Neither the clarity nor the action is available. You are stuck in a loop of thinking about doing, without the will to start. Ground yourself in one simple task."
+        }
+      },
+      "jungian": {
+        "en": "The Page of Swords represents the anima or animus as the messenger of the unconscious, bringing a new idea to the conscious ego. The Magician then integrates this new content, using the persona's skills to shape it into reality. This is the transcendent function at work, where a new attitude emerges from the meeting of mind and will."
+      }
+    }
+  ]
+}

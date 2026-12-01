@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "cups07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "cups07",
+      "title": {
+        "en": "Will driving through the fog"
+      },
+      "keywords": {
+        "en": [
+          "Force meeting fantasy",
+          "Steering towards illusion",
+          "Victory with unclear goals",
+          "Action without a map"
+        ]
+      },
+      "summary": {
+        "en": "Momentum carries you forward, but the destination remains a cloud of options. You drive the chariot with iron will, yet the road splits into seven different visions, none of which are real yet. The risk is moving fast towards a prize you have not fully examined, like chasing a promotion that turns out to be a trap."
+      },
+      "negative": {
+        "en": "Blind speed. You may ignore the warning signs in the cups because you are focused on the forward motion, ending up with a victory that feels hollow."
+      },
+      "advice": {
+        "en": "Pause at the first fork. Ask which cup holds something you actually want to touch, not something that looks impressive from the driver's seat."
+      },
+      "reversed": {
+        "first": {
+          "en": "The will is stuck inside, unable to choose a path. You have the energy to move but feel paralysed by the number of possibilities, so the chariot stands still."
+        },
+        "second": {
+          "en": "The vision is clear, but your drive is blocked. You see the goal perfectly, yet something inside holds you back from claiming it; the illusion is that you cannot act."
+        },
+        "both": {
+          "en": "The energy is low and the choices are confusing. You are drifting between options without the strength to pick one; wait for a clearer signal before moving."
+        }
+      },
+      "jungian": {
+        "en": "This is the ego, the charioteer, trying to master the contents of the unconscious, represented by the floating cups. Jung saw the unconscious as a source of both wisdom and confusion; the chariot imposes order, but the cups show that not everything can be controlled. The challenge is to let the ego lead without denying the mystery of what lies ahead, avoiding the shadow of rigid control over a fluid reality."
+      }
+    },
+    {
+      "first": "cups07",
+      "second": "m07",
+      "title": {
+        "en": "Choosing a dream to chase"
+      },
+      "keywords": {
+        "en": [
+          "Fantasy gaining direction",
+          "From daydream to drive",
+          "Clarity after confusion",
+          "Picking one path"
+        ]
+      },
+      "summary": {
+        "en": "The confusion lifts and you decide which dream is worth the effort. A specific vision, perhaps a new career or a relationship, stops being a vague hope and becomes a target. You take the reins with that clarity, steering your life towards the one cup that actually matters."
+      },
+      "negative": {
+        "en": "You may lock onto the first shiny object in the cloud, mistaking a passing fancy for your true north. The drive then becomes rigid, ignoring other valid paths."
+      },
+      "advice": {
+        "en": "Pick one cup and ground it. Write down exactly what it looks like in practice, then set the chariot in that direction without looking back at the others."
+      },
+      "reversed": {
+        "first": {
+          "en": "A specific dream is rejected or delayed, leaving you without a clear target. The energy is there, but you are unsure which way to turn; try listing your actual desires before moving."
+        },
+        "second": {
+          "en": "You have chosen a path, but the drive is weak or misdirected. You move towards the goal, but the will is not quite strong enough to sustain the effort; find your motivation."
+        },
+        "both": {
+          "en": "The choice is unclear and the drive is low. You are stuck in a loop of wanting and waiting; name one small desire and take a single step towards it to break the stall."
+        }
+      },
+      "jungian": {
+        "en": "Here the contents of the unconscious are integrated by the ego, turning fantasy into intention. Jung viewed the process of individuation as a dialogue between the conscious will and the unconscious images; the chariot represents the ego's ability to give form to these dreams. The gift is that a vision becomes real through action, but the shadow is the puer, the eternal youth who chases every shiny thing without ever settling."
+      }
+    }
+  ]
+}

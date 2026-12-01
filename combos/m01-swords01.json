@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "swords01",
+      "title": {
+        "en": "Will sharpened to a point"
+      },
+      "keywords": {
+        "en": [
+          "Focused intent",
+          "Clear action",
+          "Cutting through noise",
+          "Mental precision"
+        ]
+      },
+      "summary": {
+        "en": "You possess the energy and the tools to start, and now your mind focuses it into a single, sharp aim. The scattered spark of a new idea becomes a clear decision, like choosing one project and ignoring the rest. Action follows clarity, and the path ahead is cut clean and straight."
+      },
+      "negative": {
+        "en": "Will without wisdom can cut too deep. You may use your force to overpower others or your own doubts, treating life as a battle to be won rather than a craft to be practised."
+      },
+      "advice": {
+        "en": "Decide what matters most today and cut away the rest. State your aim clearly and act with it, without overthinking the details."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your energy is there but scattered, so the clarity you need stays out of reach. You feel ready to start but cannot pick a direction; wait for the fog to lift before you spend your force."
+        },
+        "second": {
+          "en": "The will is strong, but the decision is cloudy. You push forward with determination but without a clear target, which wastes effort and leaves you unsure of the result."
+        },
+        "both": {
+          "en": "Neither the drive nor the clarity is available right now. You are stuck in hesitation, afraid to act without being sure. Rest until the mind settles and the energy returns."
+        }
+      },
+      "jungian": {
+        "en": "The Magician represents the ego's active will, the conscious self taking charge of the material world, while the Ace of Swords brings the intellect as a tool of differentiation. Here the ego uses reason to carve out its identity, separating itself from the undifferentiated mass. The shadow is the rigid intellect that cuts away feeling in the pursuit of truth, leaving the persona cold and unyield."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "m01",
+      "title": {
+        "en": "Clarity leading to creation"
+      },
+      "keywords": {
+        "en": [
+          "Truth into form",
+          "Insight made real",
+          "Thinking then doing",
+          "Vision turned to work"
+        ]
+      },
+      "summary": {
+        "en": "A sudden insight breaks the confusion: you see the problem clearly or realise exactly what you want. That moment of mental clarity becomes the blueprint for action, and you start to build. The idea is no longer abstract; it is a plan you can touch and shape."
+      },
+      "negative": {
+        "en": "The insight may be too sharp for your current resources. You might see the perfect version of the work and become frustrated with the messy first steps, or spend more time thinking than doing."
+      },
+      "advice": {
+        "en": "Write down the truth you have seen and make one small step towards it. Do not wait for perfect conditions; use what you have to begin."
+      },
+      "reversed": {
+        "first": {
+          "en": "The insight is there but stays inside your head. You understand what needs to be done but cannot find the energy to start; the gap between knowing and doing feels wide."
+        },
+        "second": {
+          "en": "You try to act on the insight, but the will is weak. Your efforts lack the force to bring the idea to life, so the project stalls at the first hurdle."
+        },
+        "both": {
+          "en": "The mind is confused and the energy is low. You are overthinking without acting, or acting without understanding. Stop trying to force it and rest until the picture clears."
+        }
+      },
+      "jungian": {
+        "en": "The Ace of Swords represents the function of thinking, the mind's capacity to distinguish and define, while the Magician embodies the will to integrate that thinking into the world. This order shows the transcendent function at work: the mind's clarity is given form by the will, creating a new reality. The shadow is the intellectual who lives in the head, unable to ground their insights in the body or the material world."
+      }
+    }
+  ]
+}

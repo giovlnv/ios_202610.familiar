@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "swords14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "swords14",
+      "title": {
+        "en": "Tradition sharpened to truth"
+      },
+      "keywords": {
+        "en": [
+          "Rules put to the test",
+          "Institutional authority questioned",
+          "Dogma meeting logic",
+          "Learning to lead"
+        ]
+      },
+      "summary": {
+        "en": "You have learned the rules and accepted the structure, and now you are ready to apply your own judgement. The familiar path becomes a place to exercise authority, as when a new manager enforces the company code or a student teacher breaks from the textbook to speak plainly. The structure holds, but it is no longer a blindfold."
+      },
+      "negative": {
+        "en": "You may use the title to silence the argument rather than listen to it. Authority can become a wall, and the tradition is defended as a weapon rather than a foundation."
+      },
+      "advice": {
+        "en": "State the rule, then explain why it matters to the person standing in front of you. Use the structure to support the truth, not to hide behind it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rules feel outdated, and you are ready to question them, but the authority is not quite ready to let go. It is a clash of generations in the office or at the family table; the ground is shifting beneath your feet."
+        },
+        "second": {
+          "en": "You have the foundation, but your judgement is clouded or too rigid. You enforce the letter of the law while missing the spirit of the matter; the structure becomes a cage for everyone involved."
+        },
+        "both": {
+          "en": "Neither the tradition nor the logic is working for you. You are stuck in a system that makes no sense and a mind that refuses to look for a new way. Step back and decide which rule you are actually willing to live by."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the public face you wear for the institution, meets the persona's shadow, the cold intellect that cuts away feeling. Here the ego takes on the role of the judge, seeking to bring order to the world through clear thinking. The gift is clarity; the shadow is the arrogance of the mind that believes reason alone is enough to solve the human heart."
+      }
+    },
+    {
+      "first": "swords14",
+      "second": "m05",
+      "title": {
+        "en": "The verdict finds its home"
+      },
+      "keywords": {
+        "en": [
+          "Logic seeking belonging",
+          "Judgement becoming tradition",
+          "Order from clear thought",
+          "Wisdom settling down"
+        ]
+      },
+      "summary": {
+        "en": "You have reached a clear decision or a sharp insight, and now you look for a way to make it last. The solitary truth is brought into the circle, as when you share a hard-won lesson with a mentor or join a group that values your specific expertise. The cutting edge of the sword is sheathed in something that endures."
+      },
+      "negative": {
+        "en": "The insight becomes a dogma you refuse to revisit. You bring your sharp logic into a warm room and demand everyone agree, turning a personal truth into a rigid rule for others to follow."
+      },
+      "advice": {
+        "en": "Find the community that matches your mind. Share your clear thinking in a space where it can be tested and used, rather than keeping it locked in your own head."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your judgement is sharp, but you cannot find a place for it. You feel like an outsider in your own life, or your logic is dismissed by the group you want to join; wait for the right circle."
+        },
+        "second": {
+          "en": "You seek structure, but the authority you find is hollow or out of touch. The institution cannot hold your complex truth; you may have to teach your own way rather than learn theirs."
+        },
+        "both": {
+          "en": "You have the logic, but no one to hear it, and the structure feels empty. It is a time to write down what you know and keep it safe until the right moment to share it arrives."
+        }
+      },
+      "jungian": {
+        "en": "The intellect, one of Jung's four functions, seeks the container of the Self, the whole personality. Here the clear mind looks for a home, moving from the isolated thinker to the teacher who passes on the wisdom. The shadow is the senex, the old man who clings to the past, mistaking his own rigid habits for the universal truth."
+      }
+    }
+  ]
+}

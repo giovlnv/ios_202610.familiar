@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "pents03",
+      "title": {
+        "en": "Will shaping skilled hands"
+      },
+      "keywords": {
+        "en": [
+          "Intent turning into craft",
+          "Solo spark, team finish",
+          "Purposeful work",
+          "The architect's first stone"
+        ]
+      },
+      "summary": {
+        "en": "You have a clear idea and the will to make it real, and that energy now seeks the discipline of craft. A solo inspiration finds its shape in collaboration, as when an architect hires skilled builders to raise the walls. Your vision becomes a tangible project through focused effort and shared expertise."
+      },
+      "negative": {
+        "en": "Will without craft can lead to a grand design that falls apart because no one knows how to lay the bricks. You may impose your vision too rigidley, ignoring the practical needs of the work or the people doing it."
+      },
+      "advice": {
+        "en": "Bring your vision to a table where others can add their skill. Define the goal clearly, then listen to the builder who knows how to get it done."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive is there but blocked, so the collaboration starts without a clear direction. You may be working with others but feeling disconnected from the purpose of the task."
+        },
+        "second": {
+          "en": "The skill is present, but the will behind it is delayed or turned inward. You have the tools but are hesitant to commit to the shared project, perhaps fearing your idea is not strong enough."
+        },
+        "both": {
+          "en": "Neither the direction nor the execution feels fully alive. The project is stalled in a loop of vague ideas and uncommitted effort; a clear conversation about roles and goals is needed to restart the engine."
+        }
+      },
+      "jungian": {
+        "en": "The Magician represents the conscious ego taking command, while the Three of Pentacles shows the ego integrating with the collective through work. This is the individuation process moving from a solitary act of will into a social reality where the self is defined by what it contributes. The shadow is the trickster ego that uses the group for its own display rather than building something lasting."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m01",
+      "title": {
+        "en": "Craft finding its spark"
+      },
+      "keywords": {
+        "en": [
+          "Routine meeting inspiration",
+          "Skill raised to art",
+          "Teamwork sparking genius",
+          "The craftsman's breakthrough"
+        ]
+      },
+      "summary": {
+        "en": "You are deep in the work: the daily practice, the meetings, the steady building of something with others. Then a sudden clarity arrives, and the routine becomes art. What was a job turns into a vocation, as when a competent designer suddenly sees the perfect solution that makes the whole project sing."
+      },
+      "negative": {
+        "en": "The spark may feel like a disruption to the stable rhythm you have built. You might chase the new idea and neglect the practical details that keep the project standing."
+      },
+      "advice": {
+        "en": "Use the moment of clarity to refine the work, not to abandon it. Apply your fresh insight to the existing structure, and share that breakthrough with your team immediately."
+      },
+      "reversed": {
+        "first": {
+          "en": "The skill is there, but the inner drive is missing, making the work feel like a chore. You are going through the motions with others, waiting for a spark that has not yet arrived."
+        },
+        "second": {
+          "en": "The inspiration comes, but it is blocked or turned inward, so you cannot share it with the team. You have the vision but lack the confidence or the channel to make it real with others."
+        },
+        "both": {
+          "en": "The routine is dull and the inspiration is stuck inside you. You need to break the habit of solitary thinking and bring your inner vision out into the open for others to see and use."
+        }
+      },
+      "jungian": {
+        "en": "The Three of Pentacles is the persona at work, the self in its social role, and the Magician is the moment the Self breaks through that role with raw creative power. This order shows the psyche waking up within the routine, where the collective effort becomes a vessel for individual expression. The gift is that work becomes meaningful; the shadow is the ego inflaton that believes the spark belongs only to them."
+      }
+    }
+  ]
+}
