@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "wands02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "wands02",
+      "title": {
+        "en": "Fate hands you the map"
+      },
+      "keywords": {
+        "en": [
+          "Opportunity arriving",
+          "Luck meeting choice",
+          "A sudden opening",
+          "Steering the turning wheel"
+        ]
+      },
+      "summary": {
+        "en": "A shift in your circumstances lands at your feet, offering a clear path forward. The job offer you did not apply for, the partner who walks into your usual café, or a market change that favours your skills. You take the reins, deciding whether to stay safe or sail into the unknown."
+      },
+      "negative": {
+        "en": "You may treat the turn of the wheel as a guarantee and act without thinking. If you wait for the perfect moment to arrive rather than shaping it, the momentum passes you by."
+      },
+      "advice": {
+        "en": "Take the offer or the chance. Look at the horizon, pick a direction, and commit fully rather than holding back."
+      },
+      "reversed": {
+        "first": {
+          "en": "The opportunity arrives, but you keep it small. You are bored by the luck that comes easily, or you fear it will not last, so you hesitate while the moment cools."
+        },
+        "second": {
+          "en": "The shift happens, but you do not grasp it. You stand on your own rampart while life moves on without you, watching a change that could have been yours."
+        },
+        "both": {
+          "en": "Change is stalled and your choice is blocked. You are waiting for a sign that is not coming, or you are too afraid to move. Do one small thing to break the loop."
+        }
+      },
+      "jungian": {
+        "en": "The persona here is the successful manager or the lucky winner, standing on a high vantage point. Jung saw the ego as the centre of consciousness, and this pair shows the ego stepping into the flow of the collective fate. The shadow is the fear that without control you are merely drifting; the gift is learning that you can steer even when the road turns."
+      }
+    },
+    {
+      "first": "wands02",
+      "second": "m10",
+      "title": {
+        "en": "The world turns on your choice"
+      },
+      "keywords": {
+        "en": [
+          "Planning meets chance",
+          "Ambition meeting the turn",
+          "The gamble taken",
+          "Destiny responding to will"
+        ]
+      },
+      "summary": {
+        "en": "You planned a big move for months, and then the external world shifts to meet you. A policy change, a sudden opening in a new city, or a relationship that deepens faster than expected. Your decision to act meets the turning wheel, and the result is a major change in your trajectory."
+      },
+      "negative": {
+        "en": "You may try to force the wheel to turn exactly how you planned. When the change is too fast or too large, your carefully laid plans can feel like they are slipping away."
+      },
+      "advice": {
+        "en": "Make your choice, then adapt. Trust that your plan is flexible enough to handle a twist of fate."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your plans feel stuck, and the world seems to ignore them. You are waiting for a shift that has not yet arrived, so you delay the decision you know is needed."
+        },
+        "second": {
+          "en": "You decide to move, but the timing is off. The world is not ready for your step, or the circumstances are shifting beneath your feet. Wait for the wheel to stabilise."
+        },
+        "both": {
+          "en": "Internal doubt and external chaos feed each other. You are not sure what you want, and the world is not giving you a clear sign. Stand still for a moment and breathe."
+        }
+      },
+      "jungian": {
+        "en": "This is the ego asserting its will against the unconscious tide. Jung spoke of the transcendent function, the mind's ability to hold two opposites and find a new path. Here, your conscious ambition meets the random turn of fate, creating a new direction that neither could have found alone. The risk is inflation, where you believe your plan alone controls the universe."
+      }
+    }
+  ]
+}
