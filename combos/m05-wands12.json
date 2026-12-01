@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "wands12",
+      "title": {
+        "en": "Tradition that sets out"
+      },
+      "keywords": {
+        "en": [
+          "Faith in motion",
+          "Ritual becoming adventure",
+          "Teaching that leads",
+          "The path of the student"
+        ]
+      },
+      "summary": {
+        "en": "A firm foundation supports the next step: the skills you learned, the values you hold, the community you belong to. That stability gives you the courage to step away from the group and act on your own beliefs. The result is a clear mission rather than a restless search, turning shared wisdom into a personal quest."
+      },
+      "negative": {
+        "en": "Your confidence in the rule can turn into rigidity when the road gets messy. You may rush out to prove you are right, treating the outside world as a place to conquer rather than a place to learn."
+      },
+      "advice": {
+        "en": "Pack your values but leave room for the unknown. Let your training be the compass, not the cage, and stay open when the path changes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The training is stuck inside you, or you are ignoring it. You feel restless and ready to run, but without the structure to guide the energy, you are likely to scatter or repeat old mistakes."
+        },
+        "second": {
+          "en": "The move happens, but the tradition behind it is shaky. You are acting on a belief you have not truly tested, which makes the action feel hollow or impulsive rather than grounded."
+        },
+        "both": {
+          "en": "The old ways feel out of date and the new action feels directionless. You are stuck between refusing to learn and refusing to apply what you know; choose one clear step before the next."
+        }
+      },
+      "jungian": {
+        "en": "The Hierophant represents the persona, the public role and the social mask we wear to fit in, while the Knight is the instinctual drive of the libido seeking expression. Here the persona gets moving, which is healthy when the mask is chosen. The risk is the ego becoming inflated, believing the public role is the whole truth, and rushing headlong into the world without checking the shadow."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m05",
+      "title": {
+        "en": "Restlessness finding a home"
+      },
+      "keywords": {
+        "en": [
+          "Chaos settling into order",
+          "Adventurer becoming the master",
+          "Energy finding its channel",
+          "Passion with a plan"
+        ]
+      },
+      "summary": {
+        "en": "Impulse has been driving the pace, chasing the next thrill or the next idea. After the dust settles, you realise that the fire needs a hearth to burn properly. You find a teacher, join a guild, or commit to a specific discipline, turning your scattered energy into a lasting craft."
+      },
+      "negative": {
+        "en": "The spark of adventure is extinguished by routine. You may settle into a structure that feels safe but stops you from growing, or you may cling to a tradition simply because it is familiar."
+      },
+      "advice": {
+        "en": "Find the discipline that matches your fire. Do not let comfort be the goal; let structure be the tool that keeps you moving forward."
+      },
+      "reversed": {
+        "first": {
+          "en": "The impulse was blocked or turned inward. You have the energy to move but are holding it back, perhaps waiting for permission or fearing the commitment that action requires."
+        },
+        "second": {
+          "en": "The move happens, but the structure you find is flawed or temporary. You are looking for a home but only finding a temporary shelter; look for what lasts, not what is convenient."
+        },
+        "both": {
+          "en": "The restless energy is stalled and the structure is out of reach. You are waiting for a sign or a teacher who will make the decision for you; take a small step without waiting for permission."
+        }
+      },
+      "jungian": {
+        "en": "This is the integration of the instinctual drive with the transcendent function, which bridges the conscious and unconscious. The Knight's fire provides the energy, while the Hierophant provides the symbolic container. Individuation here means finding a personal meaning for your actions, rather than simply following the crowd or acting on impulse."
+      }
+    }
+  ]
+}

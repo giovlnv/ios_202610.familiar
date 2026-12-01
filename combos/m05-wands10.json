@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "wands10",
+      "title": {
+        "en": "The weight of duty"
+      },
+      "keywords": {
+        "en": [
+          "Duty that binds",
+          "Tradition as a load",
+          "Carrying the family name",
+          "Obedience in the back"
+        ]
+      },
+      "summary": {
+        "en": "You take on the role because it is expected, and the expectation becomes a physical weight. The rules of the family, the school or the office settle on your shoulders: a pension fund managed for decades, a marriage kept for appearances, a degree that costs your health. You carry the bundle because it is yours by right, and you are too polite to put it down."
+      },
+      "negative": {
+        "en": "Conformity becomes a cage. You follow the ritual and the routine until you cannot see past them, and your spine aches from a burden that no longer serves you."
+      },
+      "advice": {
+        "en": "Ask who you are serving: the tradition or your own life. Put down one stick that you hold only because everyone else expects you to."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rules are there, but you are refusing to learn them, or the teaching feels hollow. The weight comes from trying to carry a role without understanding the lesson behind it."
+        },
+        "second": {
+          "en": "The burden is real, but the structure that should support it is cracked. You are doing the work while the institution fails to back you up, leaving you exhausted and unsupported."
+        },
+        "both": {
+          "en": "The tradition is out of step and the load is too heavy to bear alone. It is a pause where you drop the old expectations and look for a lighter way to carry what matters."
+        }
+      },
+      "jungian": {
+        "en": "The Hierophant represents the persona, the public mask and social role, while the Ten of Wands shows the ego's heavy investment in maintaining that role. Jung saw the persona as a necessary compromise with the world, but the shadow appears when you identify completely with the mask and lose sight of the person underneath. Individuation here means realising that the role is something you wear, not something you are."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "m05",
+      "title": {
+        "en": "Finding the rule behind the load"
+      },
+      "keywords": {
+        "en": [
+          "Mean-making from the grind",
+          "Structure for the weary",
+          "A teacher for the tired",
+          "Order from the chaos"
+        ]
+      },
+      "summary": {
+        "en": "Bent double under the pressure of work, bills and family demands, you need a way out that does not involve dropping everything. A mentor steps in, a course of study begins, or a community offers a clear path forward. The structure gives you a place to rest your load and a reason to carry it again."
+      },
+      "negative": {
+        "en": "The solution can become a new trap. You may trade one heavy load for another simply because it comes with a certificate or a title."
+      },
+      "advice": {
+        "en": "Seek the teacher who can help you sort the bundle. Learn the rules so you can choose which ones to keep and which to leave behind."
+      },
+      "reversed": {
+        "first": {
+          "en": "The exhaustion comes first, but the structure you find is not quite right. You look for guidance but find only more rules, which adds to the weight instead of taking it off."
+        },
+        "second": {
+          "en": "You carry the load, but the help you need is delayed or hidden. The teacher is there, but you are too tired to see the key they are offering."
+        },
+        "both": {
+          "en": "The grind and the guidance are both out of reach. You are carrying the weight in isolation, waiting for a structure that has not yet arrived. Rest before you look for answers."
+        }
+      },
+      "jungian": {
+        "en": "This is the ego's return to the collective, seeking the mandala to restore order after the chaos of overload. Jung viewed the search for meaning as a movement towards the Self, the centre of the psyche. Here the burden becomes the path to that centre, but the shadow is the senex, the rigid old man who offers order at the cost of your vitality."
+      }
+    }
+  ]
+}
