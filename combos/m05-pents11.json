@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents11",
+      "title": {
+        "en": "Learning the trade of faith"
+      },
+      "keywords": {
+        "en": [
+          "Apprentice to the sacred",
+          "Practical application of tradition",
+          "Study as devotion",
+          "Grounded belief"
+        ]
+      },
+      "summary": {
+        "en": "You enter a classroom or a house of worship to learn the rules that hold the community together. The Hierophant offers the structure, and the Page of Pentacles picks up the tools with quiet focus. You study the texts, learn the rituals, and begin to see how your own talent fits inside a larger design."
+      },
+      "negative": {
+        "en": "You may follow the routine so carefully that you forget why you started. Tradition can become a cage if you treat the rule as the only truth and stop asking what it means for your own life."
+      },
+      "advice": {
+        "en": "Attend the session and take notes. Treat the learning as a serious craft, not a performance, and look for the practical use of what you are taught."
+      },
+      "reversed": {
+        "first": {
+          "en": "The structure is there, but you feel disconnected from it, or the teacher is out of touch. You study the material but cannot find the spark, so the lessons feel like empty routines."
+        },
+        "second": {
+          "en": "The tradition is solid, but your interest in it is delayed or shallow. You are drawn to the idea of learning but keep putting the work off; you need a reason to commit."
+        },
+        "both": {
+          "en": "The teaching is unclear and your attention is scattered. You are stuck between wanting to belong and not seeing the point; wait until a teacher or topic truly clicks before you invest."
+        }
+      },
+      "jungian": {
+        "en": "The Hierophant represents the persona and the collective consciousness, the set of symbols a society uses to make sense of the world. The Page is the divine child, the Self appearing as a new, specific possibility. Here, the ego learns to carry the collective symbols in a way that feels personal and alive, integrating the outer world into the inner development."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m05",
+      "title": {
+        "en": "A talent finds its teacher"
+      },
+      "keywords": {
+        "en": [
+          "Curiosity seeking structure",
+          "The gift needs a guide",
+          "Apprenticeship to the self",
+          "Skill becoming wisdom"
+        ]
+      },
+      "summary": {
+        "en": "A new talent or idea feels bright and full of promise, yet it lacks shape. You seek out a mentor, a course, or a tradition to help you understand it. The Page offers the raw material, and the Hierophant provides the discipline to turn it into something lasting."
+      },
+      "negative": {
+        "en": "You may respect the authority too much and lose your own voice. The mentor can become a gatekeeper, and you might stay in the role of student long after it is time to graduate."
+      },
+      "advice": {
+        "en": "Find a guide who respects your specific gift. Use the structure they offer to sharpen your skill, not to hide it away."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your talent is real, but you are not looking for guidance, or you are looking in the wrong place. You try to teach yourself, missing the nuance that a good teacher would spot."
+        },
+        "second": {
+          "en": "You find the teacher, but the fit is wrong. The tradition feels too rigid for your unique gift, or the mentor is not listening to what you actually need."
+        },
+        "both": {
+          "en": "The potential is there, but the guidance is stalled or misdirected. You are not ready to commit to a path, or the path does not suit you; take stock of what you actually want to learn."
+        }
+      },
+      "jungian": {
+        "en": "The Page shows the ego's fascination with its own emerging capacities, the raw energy of the persona. The Hierophant is the transcendent function, the bridge that gives that energy a form it can live in. This is the moment the wild spark of the Self is caught by the net of tradition, allowing it to become a stable part of the personality."
+      }
+    }
+  ]
+}
