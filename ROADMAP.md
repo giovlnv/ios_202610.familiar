@@ -13,7 +13,7 @@ Last revised: 21 Oct 2026 · app 1.7.0 · two builds from one code base: **perso
 - Marquee titles (2026-11-30): long titles in the player, mini player and lists stay on one line and scroll when they don't fit (ellipsis with Reduce Motion)
 - Audiobook player: follow-along text, notes, speed menu, 15 s skips, mini player, sleep timer, lock screen, text style, card view per section
 - Voices made on the iPhone (Kokoro) or on ares (calliope, since 2026-11-20; the GitHub library is retired); streaming or downloaded audio; own-key cloud voices (Gemini, ElevenLabs); Arabic with the iPhone voice
-- Ask Claude consults (personal build); explanations removed 2026-11-30 (#17)
+- Ask Claude consults (personal build); explanations removed 2026-11-30 (#17), for good in both builds (2026-12-01)
 
 **Books**
 - Add books through the library pipeline (split review, cancel), or import your own: DRM-free EPUB, text and scanned PDF, MP3/M4A/M4B audiobooks with chapters, "Open in Familiar"
@@ -44,23 +44,22 @@ Last revised: 21 Oct 2026 · app 1.7.0 · two builds from one code base: **perso
 1. Test 1.7.0 on the iPhone
 
 **Public version**
-2. AI provider + small server for on-demand explanations and credits
-3. Free and paid tiers with StoreKit
-4. Privacy policy online (English and Portuguese)
-5. TestFlight → App Store
-6. Accounts + sync, then Android
+2. Free and paid tiers with StoreKit
+3. Privacy policy online (English and Portuguese)
+4. TestFlight → App Store
+5. Accounts + sync, then Android
 
 **Design (with the illustrator)**
-7. Expressions (angry, silly, happy)
-8. Element vial redesign
-9. More poses and per-path props
-10. Study subject emblem
-11. Wordmark fine-tuning
-12. Later for the public build: petting sounds, paid familiars (owl, toad, snake), accessories
+6. Expressions (angry, silly, happy)
+7. Element vial redesign
+8. More poses and per-path props
+9. Study subject emblem
+10. Wordmark fine-tuning
+11. Later for the public build: petting sounds, paid familiars (owl, toad, snake), accessories
 
 **Only when a book needs it**
-13. Western "Kabbalah 22" numerology, Hebrew gematria
-14. Meanings for Lenormand, astrology and numerology from books
+12. Western "Kabbalah 22" numerology, Hebrew gematria
+13. Meanings for Lenormand, astrology and numerology from books
 
 ---
 
