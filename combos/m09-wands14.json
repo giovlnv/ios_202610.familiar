@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "wands14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "wands14",
+      "title": {
+        "en": "Wisdom that leads the charge"
+      },
+      "keywords": {
+        "en": [
+          "Quiet authority",
+          "Guided ambition",
+          "Purposeful action",
+          "The lantern in hand"
+        ]
+      },
+      "summary": {
+        "en": "You have stepped back to find your bearings, and now you step forward with clarity. The Hermit's lantern shows you exactly what needs doing, so the King of Wands takes the lead with steady fire. You run the project, guide the team, or start the business with a calm, focused will."
+      },
+      "negative": {
+        "en": "The quiet mind can become distant, and the leader can seem cold. You may give orders based on your own private standards without checking if others share them."
+      },
+      "advice": {
+        "en": "Bring your plan out into the open. Share the vision with your team so they can follow your lead without guessing."
+      },
+      "reversed": {
+        "first": {
+          "en": "The withdrawal is stuck or hidden, so the leadership feels ungrounded. You issue commands from a place of fear or confusion, and your team lacks the clear direction you need to give."
+        },
+        "second": {
+          "en": "The insight is there, but the action is delayed or held back. You know the right path, yet impatience or a fear of exposure keeps you sitting on the rise."
+        },
+        "both": {
+          "en": "Both the inner search and the outer action are stalled. You are hovering, neither learning nor leading. Step out of the fog and take one small, visible step."
+        }
+      },
+      "jungian": {
+        "en": "The Hermit represents the introverted function of intuition, turning inward to find the archetype of the Self. The King of Wands is the ego asserting itself in the world, ready to act on that inner truth. Individuation happens when the ego stops guessing and starts leading according to the inner light, rather than the persona's expectations."
+      }
+    },
+    {
+      "first": "wands14",
+      "second": "m09",
+      "title": {
+        "en": "The fire cools to focus"
+      },
+      "keywords": {
+        "en": [
+          "Rest after ruling",
+          "Checking the flame",
+          "Solitude for the strong",
+          "Wisdom gained from action"
+        ]
+      },
+      "summary": {
+        "en": "The rush of the meeting, the launch of the product, or the end of a busy term leaves you drained. In the quiet that follows, you withdraw to check what actually worked and what was merely noise. The King's fire cools into the Hermit's clear, steady light."
+      },
+      "negative": {
+        "en": "You may retreat to avoid the next challenge rather than to reflect. The fire dies out, and the leadership role goes to someone more eager to keep the noise going."
+      },
+      "advice": {
+        "en": "Take a proper break. Spend an evening alone with a journal or a cup of tea, and let the noise of the day settle before you decide your next move."
+      },
+      "reversed": {
+        "first": {
+          "en": "The action is blocked or delayed, and you retreat out of frustration rather than wisdom. You are hiding from the work rather than studying it."
+        },
+        "second": {
+          "en": "You withdraw, but the fire is still burning inside, restless and unresolved. The silence feels heavy because you have not finished what you started."
+        },
+        "both": {
+          "en": "The energy is stuck in a loop of inaction and internalising. You are too tired to lead and too restless to rest. Do one small thing to break the pattern."
+        }
+      },
+      "jungian": {
+        "en": "The King of Wands is the ego at its most active, projecting will into the world. The Hermit is the introversion of libido, drawing that energy back into the centre. This is the necessary balance of the transcendent function: you cannot sustain the outward projection without periodically withdrawing to renew the inner source."
+      }
+    }
+  ]
+}
