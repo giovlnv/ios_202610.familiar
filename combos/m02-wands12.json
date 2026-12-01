@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m02",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m02",
+      "second": "wands12",
+      "title": {
+        "en": "Intuition setting out"
+      },
+      "keywords": {
+        "en": [
+          "Trusting the inner pull",
+          "Act on a hunch",
+          "Quiet knowing, loud action",
+          "Moving by instinct"
+        ]
+      },
+      "summary": {
+        "en": "You have listened to the quiet voice inside and now the impulse is to move. The answer you needed appears as a sudden urge to book the ticket, sign the lease, or walk away from the comfortable job. Stillness gives way to fire, and the inner vision takes physical shape."
+      },
+      "negative": {
+        "en": "The urge may be impulsive rather than wise. You might treat a fleeting feeling as a grand decree and rush headlong into a situation without checking the ground."
+      },
+      "advice": {
+        "en": "Check the feeling against your values before you leap. If it holds steady after a moment of silence, let it drive your next step."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel the pull but hesitate, so the energy turns inward. The intuition is there, but fear or overthinking keeps you rooted; the action happens late or is missed entirely."
+        },
+        "second": {
+          "en": "The intuition is clear, but the action that follows is scattered. You start three projects based on hunches and finish none; the fire burns without direction."
+        },
+        "both": {
+          "en": "Neither the insight nor the movement is fully available. You drift, feeling something is off but unsure what to do about it. Rest and let the picture form before you commit."
+        }
+      },
+      "jungian": {
+        "en": "The High Priestess represents the unconscious, the deep well of psychic content, while the Knight of Wands is the ego's will asserting itself in the outer world. This sequence shows the ego correctly tapping into the unconscious to find motivation, a moment of alignment where the persona acts in accordance with the deeper self. The shadow here is the trickster, where the unconscious provides a whim and the ego mistakes it for a calling, leading to impulsive behaviour."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m02",
+      "title": {
+        "en": "Action cooling into knowing"
+      },
+      "keywords": {
+        "en": [
+          "Pause after the rush",
+          "Silence following noise",
+          "Restoring the centre",
+          "Learning from the ride"
+        ]
+      },
+      "summary": {
+        "en": "The burst of energy has spent itself: the trip is over, the presentation is done, the argument is finished. In the quiet that follows, you realise that the noise was covering up a deeper truth. You withdraw to reflect, letting the experience settle into wisdom rather than chasing the next high."
+      },
+      "negative": {
+        "en": "The withdrawal can feel like defeat or exhaustion. You may retreat too quickly to avoid facing the consequences of your haste, using silence to hide what you have done."
+      },
+      "advice": {
+        "en": "Sit with what you have done without judging it. Use the quiet to integrate the lesson so the next burst of energy is sharper and more directed."
+      },
+      "reversed": {
+        "first": {
+          "en": "The action was smaller than expected, but the need to reflect remains. You are looking inward while the world expects you to keep going; take the time you need to process."
+        },
+        "second": {
+          "en": "You seek clarity, but the mind is too restless to find it. The Knight's fire is still burning underneath, making it hard to access the Priestess's stillness."
+        },
+        "both": {
+          "en": "The action is stalled and the reflection is shallow. You are stuck in a loop of doing without meaning and thinking without moving. Pick one small thing to finish to break the cycle."
+        }
+      },
+      "jungian": {
+        "en": "Here the ego (Knight) returns from its adventure to the Self (Priestess) for integration. Jung called this the process of individuation, where outer experiences are inwardised to expand the personality. The shadow is the senex, the old man who becomes too rigid in his wisdom, mistaking the pause for the final destination and refusing to re-engage with the world."
+      }
+    }
+  ]
+}
