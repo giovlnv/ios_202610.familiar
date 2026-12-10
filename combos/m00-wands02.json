@@ -4,7 +4,7 @@
     "wands02"
   ],
   "by": "qwen",
-  "reviewed": false,
+  "reviewed": true,
   "readings": [
     {
       "first": "m00",
@@ -16,70 +16,70 @@
         "en": [
           "Impulse finding direction",
           "Curiosity turning into plans",
-          "Starting with eyes open",
-          "First choice of a new life"
+          "The world in your hands",
+          "First real choice"
         ]
       },
       "summary": {
-        "en": "You step forward without a guarantee, and the first result is a clear view of what lies ahead. The impulse to begin matures into a decision: which path to take, which project to fund, which road to travel. You are no longer just walking; you are choosing your destination."
+        "en": "You set out without guarantees, and once you are out there the options come into view. A gap year turns into weighing two job offers abroad, or a hobby becomes a choice about where to take it. You are no longer just wandering; you are deciding where to go."
       },
       "negative": {
-        "en": "The excitement of the new can make you overestimate your reach. You may stare at the horizon for too long, turning the initial thrill into a paralysis of planning, leaving the first step unmade."
+        "en": "Looking at the map can replace walking. You risk standing at the window for months, planning routes and taking none."
       },
       "advice": {
-        "en": "Use your first days to gather information, not to delay. Look at the map, pick the route, and take one concrete step before the novelty fades."
+        "en": "Gather the facts for a week, then pick one direction and take a concrete step in it."
       },
       "reversed": {
         "first": {
-          "en": "The start is hesitant. You feel the pull to go but stay put, perhaps because the unknown feels heavier than the familiar. Wait for the instinct to sharpen before you commit to a direction."
+          "en": "You feel the pull to go but stay put, weighing everything. Plans are easier once you are moving; take a small first step."
         },
         "second": {
-          "en": "You have begun, but the planning feels small and confined. Your vision is real, yet you are too cautious to let it grow; keep the leap in mind even if the steps are small."
+          "en": "You have begun, but your plans stay small and cautious. Let the vision grow a little; the courage that got you started can carry more."
         },
         "both": {
-          "en": "The beginning is stalled and the choice is delayed. You are neither moving forward nor staying put comfortably. Trust your instinct again and pick a direction, even a small one, to break the standstill."
+          "en": "You are neither moving forward nor comfortable staying. Pick a direction, even a small one, to break the standstill."
         }
       },
       "jungian": {
-        "en": "The Fool is the puer aeternus, the eternal child, stepping into the world of forms. The Two of Wands is the ego claiming its place within that world, measuring its power. Individuation here is the shift from pure potential to conscious choice: the child learns that every step closes other paths. The shadow is the puer who never grows up, always watching the world from a distance without ever entering it."
+        "en": "The puer aeternus, the eternal youth who loves possibility, faces the first adult task: choosing, which means closing some doors. The gift is a future taken in hand. The shadow is keeping every option open forever, watching the world from the battlements without ever entering it."
       }
     },
     {
       "first": "wands02",
       "second": "m00",
       "title": {
-        "en": "Breaking out of the castle"
+        "en": "Leaving the castle wall"
       },
       "keywords": {
         "en": [
+          "Plans dropped for adventure",
           "Leaving the known world",
-          "Trapped success set free",
-          "Walking away from the plan",
+          "Success that feels small",
           "The map becomes a toy"
         ]
       },
       "summary": {
-        "en": "You have looked at the world from a safe height and found it wanting. The plan feels too small for your spirit, so you leave the castle wall behind. It is a deliberate step into uncertainty, trading security for the chance to feel alive again."
+        "en": "You have done the planning: the career mapped out, the house bought, the next five years in view. Looking out from that safe height, the plan suddenly feels too small. You leave the well-made route for something unplanned, a move, a sabbatical, a new field."
       },
       "negative": {
-        "en": "Running away can look like adventure but lack direction. You may abandon a good opportunity simply because it no longer feels exciting, leaving yourself without a new base."
+        "en": "Running away can look like adventure. You risk abandoning a good opportunity simply because it no longer thrills you."
       },
       "advice": {
-        "en": "Step away from the desk and the view. Do something unpredictable this week, not because it is the smart move, but because it feels like a breath of fresh air."
+        "en": "Keep the plan in a drawer, not the bin. Do something unpredictable this week and see how it feels."
       },
       "reversed": {
         "first": {
-          "en": "You feel the urge to leave but stay locked in your routine. The boredom is real, yet the fear of the unknown keeps you on the rampart; look for small risks within your safety zone."
+          "en": "The urge to leave is real but you stay on the wall, unsure. Look for a small risk within your safe zone to test it."
         },
         "second": {
-          "en": "The departure happens, but it feels unplanned or desperate. You leap without looking, and the freedom is a bit chaotic; allow yourself to stumble as you find your footing."
+          "en": "You leave, but without any plan at all, and it feels chaotic. Allow yourself to stumble, and borrow a little structure from the old life."
         },
         "both": {
-          "en": "The castle feels too tight and the outside feels too vague. You are caught between staying and going. Take a small risk today, just to remind yourself that you can move."
+          "en": "Inside feels too tight and outside too vague. Take one small risk today, just to remind yourself that you can move."
         }
       },
       "jungian": {
-        "en": "The Two of Wands is the senex, the wise ruler who builds walls to protect his territory. The Fool is the trickster who breaks the rules and laughs at the boundaries. This order is the transcendent function at work: the structure of the ego is challenged by the instinct, forcing a renewal. The gift is liberation from a self-made prison; the shadow is the senex who refuses to let go of control."
+        "en": "Enantiodromia, Jung's word for the swing of one attitude into its opposite, shows here as the careful planner who suddenly needs to wander. The gift is freedom from a self-made cage. The shadow is the swing itself: going from total control to none, and calling it freedom."
       }
     }
   ]
