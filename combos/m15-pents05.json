@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "pents05",
+      "title": {
+        "en": "The habit that costs the coat"
+      },
+      "keywords": {
+        "en": [
+          "Secret spending, empty fridge",
+          "Pride locks the door",
+          "Dependence leads to the cold",
+          "Help is closer than it looks"
+        ]
+      },
+      "summary": {
+        "en": "A dependency has quietly eaten the reserves: the betting app, the friend you keep bailing out, the shopping that soothes on a bad day. One month the rent is short and you are outside in the cold, too ashamed to say how it happened. The light from a neighbour's window is right there, but asking feels impossible."
+      },
+      "negative": {
+        "en": "Shame keeps the habit and the hardship sealed together. You would rather struggle alone than admit what drained the account, so the hole grows deeper in silence."
+      },
+      "advice": {
+        "en": "Tell one person the whole story, numbers included. Then take the practical help they offer, a debt adviser, a lift, a meal, without arguing that you do not deserve it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The habit is hidden even from you, so the hardship seems to come from nowhere. Tracing where the money or the time actually went shows you what the cold is made of."
+        },
+        "second": {
+          "en": "The habit has cost you, but the loss stays mostly private: a lean month, a worn-out feeling. You can still turn it round before it becomes a crisis anyone else sees."
+        },
+        "both": {
+          "en": "The pull is fading and the lack is easing, yet you stay braced for the worst. Let one good week count; a small celebration teaches the body that the winter is over."
+        }
+      },
+      "jungian": {
+        "en": "Shadow material that is never faced tends to arrive as fate. The person who would not look at the craving finds it again as an empty purse and a cold doorstep. Shame is the guard here: it insists the outcast must stay outside. Grace starts when they knock on the lit door and let someone see them."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m15",
+      "title": {
+        "en": "Hardship that sells you cheap"
+      },
+      "keywords": {
+        "en": [
+          "Desperate bargains",
+          "Relief that turns into a trap",
+          "Need opens the door",
+          "Survival mode as a cage"
+        ]
+      },
+      "summary": {
+        "en": "The loss comes first: redundancy, a breakup that takes half the furniture, a long illness that eats the savings. From inside that cold, any warmth looks good, and you sign up for the payday loan, the job with the bullying manager, the person who comforts you on their terms. Need, not desire, writes the deal."
+      },
+      "negative": {
+        "en": "Short-term relief hides long-term cost. The thing that rescued you in a bad month quietly becomes the thing you cannot leave once the month is over."
+      },
+      "advice": {
+        "en": "Before you accept any rescue this week, read the terms twice and ask what it will cost in a year. Look for help from people or services that want nothing back."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is felt more inside than in the bank: a sense of not being enough. That inner poverty, more than any real lack, is what makes the bad bargain tempting."
+        },
+        "second": {
+          "en": "You are struggling, but the pull towards a quick fix stays weak. You notice the tempting offer and walk past it, which keeps the hard time from turning into a trap."
+        },
+        "both": {
+          "en": "For now the lack is bearable and the temptation weak. Use the lull to build a small cushion and a list of honest people to call before the next cold spell."
+        }
+      },
+      "jungian": {
+        "en": "The ego in survival mode narrows its sight to the next meal, and in that narrowing the shadow's offers look like kindness. This is how a frightened person ends up in a bargain they would never make in daylight. Their task is to widen the view again. With food and warmth secured, they can choose freely."
+      }
+    }
+  ]
+}

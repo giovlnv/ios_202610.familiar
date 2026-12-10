@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "pents12",
+      "title": {
+        "en": "A dependence turned into routine"
+      },
+      "keywords": {
+        "en": [
+          "The chain made dependable",
+          "Habit with a timetable",
+          "Slow, steady compromise",
+          "Plodding past the problem"
+        ]
+      },
+      "summary": {
+        "en": "You know something holds you, the salary you cannot live without, the partner who keeps you calm and small, the cigarette with every coffee. Instead of changing it, you build your days around it, steady and predictable. The routine makes the dependence feel almost respectable, and the years pass in a reliable rhythm."
+      },
+      "negative": {
+        "en": "Reliability becomes the excuse. Because you show up every day and keep everything running, no one questions the chain, least of all you."
+      },
+      "advice": {
+        "en": "Pick one fixed point in your routine where the habit lives. Change only that one slot this week, and keep the rest of your steady rhythm."
+      },
+      "reversed": {
+        "first": {
+          "en": "The chain is hidden, so the routine looks like plain diligence. You feel tired in a way rest does not fix; that tiredness is a clue worth following."
+        },
+        "second": {
+          "en": "You know the chain, but the steady effort to manage it falters. Some weeks you keep the routine, some weeks you let the habit run wild. Consistency is the missing piece."
+        },
+        "both": {
+          "en": "The hold is loose and the routine is slack. That leaves room for a slow, practical plan: one change a month, written down, checked off."
+        }
+      },
+      "jungian": {
+        "en": "The plodding rider has a gift for patience, and here patience is used to make peace with a cage. Jung saw the shadow as everything we would rather not change in ourselves. This person gets so good at carrying the weight that they forget it is optional. Setting it down can be done as steadily as it was picked up."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m15",
+      "title": {
+        "en": "Steady work reveals the leash"
+      },
+      "keywords": {
+        "en": [
+          "Duty exposes the dependence",
+          "Slow realisation",
+          "Loyalty that has a cost",
+          "Seeing why you stay"
+        ]
+      },
+      "summary": {
+        "en": "Year after year you have done the sensible thing: worked the same shift, paid into the pension, stayed loyal to the team. One ordinary morning the steadiness shows you its other face. You realise you stay not from choice but from fear of the unknown, and the mortgage, the boss, the routine look different."
+      },
+      "negative": {
+        "en": "Seeing the chain does not loosen it straight away. You grumble about it for years and keep plodding, and the resentment leaks into your work and your home."
+      },
+      "advice": {
+        "en": "Write down three things you would do if the fear of losing security were gone. Choose the smallest one and start it without leaving anything."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine has already slipped, through laziness or exhaustion, so the realisation feels like a judgement. Rest first, then look at what you depend on."
+        },
+        "second": {
+          "en": "The steady work is real, and the sense of being trapped stays mild. You see the pattern early and can make changes gradually, the way you do everything else."
+        },
+        "both": {
+          "en": "Your diligence is fading and the sense of being bound is fading too. Use this quiet season to ask what you would actually like to work towards."
+        }
+      },
+      "jungian": {
+        "en": "A slow, earthy temperament rarely questions its habits until they become impossible to ignore. When it does, the shadow appears not as drama but as quiet recognition: I stay because I am afraid. The gift is honesty arrived at without crisis. The task is to move on it at the same patient pace."
+      }
+    }
+  ]
+}

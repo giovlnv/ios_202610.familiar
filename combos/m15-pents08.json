@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "pents08",
+      "title": {
+        "en": "Grinding to keep the fear quiet"
+      },
+      "keywords": {
+        "en": [
+          "Overwork as anaesthetic",
+          "The bench as a hiding place",
+          "Busy hands, restless mind",
+          "Repetition without love"
+        ]
+      },
+      "summary": {
+        "en": "A fear or a craving sits underneath, and you answer it by working. You take every extra shift at the bakery, polish code no one will read, sand the same table leg twice. The hours pile up and the skill grows, but the real point of the work is that it keeps you from feeling anything else."
+      },
+      "negative": {
+        "en": "Diligence becomes the drug. You call it discipline while the body tires and the people at home learn to stop waiting for you at dinner."
+      },
+      "advice": {
+        "en": "Set an end time for work on three evenings this week and keep it. Use the first quiet hour to notice what the busyness was covering up."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fear is kept out of sight even from you, so the overwork looks like simple ambition. A colleague's offhand comment about your hours could be the first honest mirror."
+        },
+        "second": {
+          "en": "The drive to escape is there, but the work itself will not settle. You start courses and projects and drop them, so the craving has no steady outlet and comes back stronger."
+        },
+        "both": {
+          "en": "The fear is quiet and the work is slack, leaving a strange pause. Spend it learning something purely for pleasure; work you love is the best answer to work used as a drug."
+        }
+      },
+      "jungian": {
+        "en": "Libido, in Jung's sense of general psychic drive, will always find a channel; here it pours into labour because it cannot go where it wants. The apprentice at the bench is really someone hiding from an appetite. The task is to let the work become chosen again rather than compelled. Then the craft can feed them."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m15",
+      "title": {
+        "en": "Mastery that narrows the world"
+      },
+      "keywords": {
+        "en": [
+          "Skill becomes the only self",
+          "A workshop without windows",
+          "Perfectionism tightens",
+          "Craft that forgets the craftsman"
+        ]
+      },
+      "summary": {
+        "en": "You have put in the years, at the violin, the accounts, the surgical rota, and the skill is real. Slowly the practice becomes the whole of life: friends fade, holidays feel like waste, and any mistake feels like ruin. The thing you loved learning now holds you like an obligation you cannot put down."
+      },
+      "negative": {
+        "en": "Perfectionism turns into a quiet compulsion. You redo good work, refuse rest, and judge yourself so harshly that the joy which first drew you to the craft goes missing."
+      },
+      "advice": {
+        "en": "Finish one piece of work at good enough and hand it over without a last check. Then take a whole day off and tell someone what you did with it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The practice is uneven, so the compulsion attaches to the gaps: you blame yourself for every skipped session and lose sleep over lessons missed rather than learned."
+        },
+        "second": {
+          "en": "The skill is solid, and the grip of perfectionism stays mild. You notice when the work starts to crowd out life and can step back before it closes in."
+        },
+        "both": {
+          "en": "The routine is loose and the pressure is low. Go back to the beginner's pleasure of the craft, play the piece badly, draw for fun, and let that set the tone."
+        }
+      },
+      "jungian": {
+        "en": "When one function of the psyche grows at the expense of all the others, Jung said the neglected sides start pulling from below. The careful craftsperson who lives only through sensation and precision finds feeling and play returning as restlessness or obsession. Integration means letting the hands rest so the rest of the person can speak."
+      }
+    }
+  ]
+}

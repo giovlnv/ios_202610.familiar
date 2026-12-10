@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "wands02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "wands02",
+      "title": {
+        "en": "Forced to choose a road"
+      },
+      "keywords": {
+        "en": [
+          "The plan breaks, the map opens",
+          "Decisions after a shock",
+          "Standing in the ruins, choosing",
+          "No more waiting"
+        ]
+      },
+      "summary": {
+        "en": "The ground goes from under you: the contract is cancelled, the partner moves out, the visa is refused. Where there was one fixed plan there are now several open roads, and none of them is safe. Out of the shock comes a hard question you had been avoiding, where you actually want to go from here."
+      },
+      "negative": {
+        "en": "Panic chooses for you. You grab the first offer that looks solid because the uncertainty is unbearable, and later realise you swapped one wall for another."
+      },
+      "advice": {
+        "en": "List three real options, however unlikely. Spend one day finding out more about each before you commit to any of them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The upheaval stays inside: a sudden loss of faith in your plans with no outward event. The decision still needs making, but you have more time than it feels like."
+        },
+        "second": {
+          "en": "The collapse is clear, but you cannot bring yourself to choose. You stand at the edge with the map in hand, waiting for certainty that will not come."
+        },
+        "both": {
+          "en": "The shake-up has not fully happened and the choice is postponed. Small decisions build the muscle for big ones; make three this week and stick to them."
+        }
+      },
+      "jungian": {
+        "en": "The ego likes to believe it chose its life. When events take the choice away and then hand back a blank map, a person meets the limits of control and the reality of freedom at once. Jung saw this as a call to consult the Self rather than old habits. The shadow is choosing in fear."
+      }
+    },
+    {
+      "first": "wands02",
+      "second": "m16",
+      "title": {
+        "en": "Success built on a crack"
+      },
+      "keywords": {
+        "en": [
+          "The view from the top shakes",
+          "Certainty overturned",
+          "Ambition meets reality",
+          "The plan falls apart"
+        ]
+      },
+      "summary": {
+        "en": "You have worked hard to get here, the promotion, the property, the business in its fifth good year, and you stand looking out at the next move. Then a hidden fault gives way: a key client leaves, a partner betrays you, the market turns. The command you felt was real, but the foundation had a crack you never checked."
+      },
+      "negative": {
+        "en": "Pride makes the fall worse. You refuse to admit the plan failed and pour more into propping it up, losing what could still have been saved."
+      },
+      "advice": {
+        "en": "Look calmly at what broke and why. Keep what was sound in the plan, let go of what was built on wishful thinking, and start the next step smaller."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ambition is uncertain from the start, so the collapse confirms a fear rather than ending a dream. Use it to ask what you actually want to build."
+        },
+        "second": {
+          "en": "The plans are solid, and the shock arrives gently: a delay, a warning, a near miss. Take it seriously now and the larger fall can be avoided."
+        },
+        "both": {
+          "en": "Your plans are vague and the crisis is held off for now. Use the time to check the foundations: contracts, savings, the people you rely on."
+        }
+      },
+      "jungian": {
+        "en": "Those who stand above their world, surveying it like a fortress, can fall into inflation, the ego swelling beyond its real size. A sudden collapse returns them to scale. It is humbling, and it is also how a person meets the larger Self that never needed the fortress."
+      }
+    }
+  ]
+}
