@@ -71,6 +71,10 @@ Two ways in:
 - **Design**: Figma (design system, screens, brand) and a Claude design canvas for the mascot drawings
 - **Data**: local files on the device · backups to ares (the calliope api, `PUT/GET /familiar/backup`, 30 daily copies) · calliope api for books and audio · Open Library · Open-Meteo geocoding
 
+## Privacy
+
+Privacy policy of the public (App Store) build: [English](https://giovlnv.github.io/ios_202610.familiar/privacy/) · [Português](https://giovlnv.github.io/ios_202610.familiar/privacy/pt-br/) ([notes](docs/privacy.md)).
+
 ## Installing (no App Store, no Mac)
 
 [`build-ios.yml`](.github/workflows/build-ios.yml) builds the app on GitHub's macOS runners when it is run by hand on `main` (or on a `v*` tag) and publishes `Familiar.ipa` under **Releases → latest**. Runs on other branches keep the `.ipa` as a workflow artifact. Input `variant`: `personal` (default) or `public`.
