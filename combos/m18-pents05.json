@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents05",
+      "title": {
+        "en": "Fear leaving you in the cold"
+      },
+      "keywords": {
+        "en": [
+          "Anxiety that isolates",
+          "Mood pulling you away",
+          "Nightmare that drains",
+          "Shivering in the dark"
+        ]
+      },
+      "summary": {
+        "en": "A wave of anxiety or a strange dream unsettles you, and the response is to withdraw. You feel exposed, so you retreat into your own confusion, missing the help that is right outside the door. The cold of isolation grows because you cannot tell if you are safe or in danger."
+      },
+      "negative": {
+        "en": "Paralysis by overthinking. You stay in bed or on the sofa, waiting for the feeling to pass, while the rent bill or the illness goes unattended."
+      },
+      "advice": {
+        "en": "Step outside the head and into the room. Check the lock, make the phone call, or ask for a ride; concrete action is the only way through the fog."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fear is private, but the hardship is visible. You mask the anxiety with a steady face while the cold wind bites, trying to hide the fact that you are struggling."
+        },
+        "second": {
+          "en": "The hardship arrives, but the fear is delayed or misdirected. You endure the loss without the expected panic, perhaps because the shock has numbed you to the situation."
+        },
+        "both": {
+          "en": "Neither the inner fear nor the outer need is being met. You drift in a grey haze, too tired to feel properly or to act; a small, practical step is needed to break the spell."
+        }
+      },
+      "jungian": {
+        "en": "The Moon draws up the shadow, the hidden parts of the psyche, and the Five of Pentacles shows where that shadow lands: in the body, in poverty, in the feeling of being cut off from the tribe. Jung saw depression as introversion, where energy flows inward; here the flow is so strong it feels like exile. The gift is that the shadow holds the instinct for survival; the shadow side is the ego taking that isolation as a permanent state."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m18",
+      "title": {
+        "en": "Hardship that stirs the depths"
+      },
+      "keywords": {
+        "en": [
+          "Poverty opening the gates",
+          "Loss revealing the unseen",
+          "Cold making you dream",
+          "Survival as intuition"
+        ]
+      },
+      "summary": {
+        "en": "A real loss happens: the redundancy, the diagnosis, the money runs out. Stripped of your usual comforts, the surface noise stops and the deeper currents rise. You begin to see patterns you missed before, or old fears surface, turning a material crisis into a moment of deep, unsettling clarity."
+      },
+      "negative": {
+        "en": "The lack triggers a spiral. You cannot find the light in the window because you are too busy shivering, and the uncertainty makes every shadow look like a threat."
+      },
+      "advice": {
+        "en": "Sit with the discomfort instead of running from it. Write down what you are seeing in the dark; the clarity you need is waiting behind the fear."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is minor or internal, yet it opens the floodgates of emotion. A small slight or a minor ache brings up a tide of anxiety; recognise that the reaction is larger than the event."
+        },
+        "second": {
+          "en": "The crisis is clear, but the intuition is blocked or muddy. You know you need help but cannot see the way forward; the fog is thick, and you need someone else to point out the lit window."
+        },
+        "both": {
+          "en": "The lack and the confusion are both kept inside. You are cold and unsure, drifting without a map; a conversation with a trusted friend can bring enough light to see the path."
+        }
+      },
+      "jungian": {
+        "en": "The Five of Pentacles is the material world stripping away the persona, the public face of competence. When that falls, the Moon brings the personal unconscious to the surface, revealing the anima or animus in its wild, instinctual form. This is the nigredo, the darkening of the spirit that is necessary for renewal. The danger is getting lost in the chaos; the gift is the raw truth that only appears when the lights go out."
+      }
+    }
+  ]
+}

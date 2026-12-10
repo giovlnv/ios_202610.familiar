@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "swords11",
+      "title": {
+        "en": "The mind that watches the dark"
+      },
+      "keywords": {
+        "en": [
+          "Curiosity in the shadows",
+          "Alertness to the unseen",
+          "Watching the wave rise",
+          "Sensory hyper-awareness"
+        ]
+      },
+      "summary": {
+        "en": "The night is already here, full of old fears and swirling emotions, and you stand on the hill looking down at it. The Moon stirs what is hidden, and the Page of Swords watches every shift in the clouds. You feel the current and keep your eyes open, ready to spot the crayfish leaving the water before it disappears."
+      },
+      "negative": {
+        "en": "Vigilance can turn into paranoia. You might read the shadows as threats, staying so alert to the slightest mood change that you miss the big picture."
+      },
+      "advice": {
+        "en": "Trust your instincts but keep your feet on the ground. Name what you see in the dark without jumping to conclusions."
+      },
+      "reversed": {
+        "first": {
+          "en": "The emotions are there but they feel muffled or confused. You are watching but cannot quite see what is happening, leaving you in a fog of vague anxiety."
+        },
+        "second": {
+          "en": "The dark is here, but your guard is down. You are too tired to watch the shadows, so you let the old fears slip in unnoticed."
+        },
+        "both": {
+          "en": "Neither the feeling nor the focus is available. You are disconnected from your intuition and your mind is scattered. Rest until the fog lifts."
+        }
+      },
+      "jungian": {
+        "en": "The Moon brings up the shadow, the unconscious material that the ego does not yet know, and the Page of Swords is the curious intellect trying to make sense of it. This is the start of integration: the mind turning towards the dark instead of running from it. The gift is awareness; the risk is that the ego becomes so absorbed in watching the shadow that it forgets to live."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m18",
+      "title": {
+        "en": "The wind that brings the tide"
+      },
+      "keywords": {
+        "en": [
+          "Alertness turning to unease",
+          "Clarity revealing the hidden",
+          "Watching the illusion form",
+          "Mind sensing the drift"
+        ]
+      },
+      "summary": {
+        "en": "A sharp mind watches the world from a distance, but the air grows heavy and the light fades. The Page of Swords sees something shifting in the clouds, and soon the Moon's strange dreams and old fears take over. What began as clear observation becomes a deep, emotional dive into the unknown."
+      },
+      "negative": {
+        "en": "The mind can be overwhelmed by what it senses. You might catch a mood or a fear and let it pull you under, losing your footing in the daylight world."
+      },
+      "advice": {
+        "en": "Stay on the hill as long as you can. Keep a journal to ground your thoughts before the tide pulls you out to sea."
+      },
+      "reversed": {
+        "first": {
+          "en": "The alertness is dull or scattered. You are looking but missing the signs, so when the Moon's influence arrives, you are caught off guard."
+        },
+        "second": {
+          "en": "The mind stays sharp, but the emotions feel distant or unreal. You are watching the dream from the outside, unable to connect with what you are seeing."
+        },
+        "both": {
+          "en": "The mind is restless but unfocused, and the emotions are stuck. You are caught between watching and feeling, unable to make a move."
+        }
+      },
+      "jungian": {
+        "en": "The Page of Swords represents the thinking function trying to hold its ground, while the Moon is the feeling function rising from the unconscious. Here the intellect meets its limit, as the dark emotions cannot be fully grasped by logic alone. The gift is that the mind learns to listen to the night; the shadow is the ego's fear of losing control to the flood."
+      }
+    }
+  ]
+}
