@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "wands10",
+      "title": {
+        "en": "Surrender becomes the load"
+      },
+      "keywords": {
+        "en": [
+          "Passive endurance",
+          "Waiting with weight",
+          "The pause that drags",
+          "Sacrifice without release"
+        ]
+      },
+      "summary": {
+        "en": "You choose to pause and look from another angle, but the practical world keeps growing heavier. You accept the situation with a calm face while the bills pile up and the responsibilities multiply behind you. The suspension lasts longer than intended, turning a wise delay into a burden you simply carry through."
+      },
+      "negative": {
+        "en": "You mistake waiting for wisdom. The pause becomes a permanent state, and the load you are meant to eventually put down feels like your permanent home."
+      },
+      "advice": {
+        "en": "Keep the insight but check the clock. Decide how long the suspension will last before the weight becomes too much to bear."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pause is resisted, creating inner friction while the external load stays heavy. You feel the need to surrender but fight it, so you carry the burden with resentment and no new perspective."
+        },
+        "second": {
+          "en": "The perspective shifts, but the load becomes unstable or hidden. You see the situation clearly, yet you cannot quite let go of the task at hand, or the weight is not what it seems."
+        },
+        "both": {
+          "en": "The insight is blocked and the burden feels stuck. You are waiting in limbo without the peace of acceptance, and the weight drags you down without leading anywhere."
+        }
+      },
+      "jungian": {
+        "en": "This is the ego choosing the path of least resistance to avoid the confrontation with the shadow. The Hanged Man's suspension becomes a defence mechanism, a way to avoid the messy work of the world. The shadow is the unacknowledged responsibility that grows in the dark, demanding to be carried until the pause is no longer enough."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "m12",
+      "title": {
+        "en": "The weight that forces a turn"
+      },
+      "keywords": {
+        "en": [
+          "Overload leading to pause",
+          "Breaking point as clarity",
+          "The burden that bends you",
+          "Rest as relief"
+        ]
+      },
+      "summary": {
+        "en": "The bundle of responsibilities has grown so heavy that the body or the schedule finally forces a stop. The exhaustion drives you to a suspension where you must look at what you are holding. This is not a chosen pause; it is the collapse that makes you see the load from a new angle."
+      },
+      "negative": {
+        "en": "The pause comes from breaking, not choosing. You may use the suspension to avoid the decision of what to put down, hiding behind the tiredness."
+      },
+      "advice": {
+        "en": "Let the break happen. Use the forced pause to sort the bundle: put down what is not yours to carry and keep only what matters."
+      },
+      "reversed": {
+        "first": {
+          "en": "The load is smaller than it feels, or you are carrying it with less effort than expected. The pause comes too late, or the exhaustion is more mental than physical."
+        },
+        "second": {
+          "en": "The pause arrives, but the release is delayed or incomplete. You stop moving but still feel the weight on your back, unable to fully surrender to the rest you need."
+        },
+        "both": {
+          "en": "The burden is internalised and the pause is unproductive. You feel heavy and stuck, waiting for relief that does not come because you are still holding on."
+        }
+      },
+      "jungian": {
+        "en": "The psyche uses the body to force a recognition of the persona. The persona, the public face of competence, has carried too many wands to impress the world; the exhaustion is the Self demanding a return to centre. The gift is that the collapse forces a new perspective, but the shadow is the martyr who prefers the pain to the vulnerability of letting go."
+      }
+    }
+  ]
+}
