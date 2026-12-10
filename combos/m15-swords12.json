@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "swords12",
+      "title": {
+        "en": "The grudge goes on the attack"
+      },
+      "keywords": {
+        "en": [
+          "Resentment finding a target",
+          "Obsession turned to assault",
+          "The angry email sent",
+          "No pause before the charge"
+        ]
+      },
+      "summary": {
+        "en": "A grudge against a colleague or a sibling has been feeding on you for months, replayed in the shower and on the bus. One day it bursts out as a charge: a long angry email, a public argument, a post you cannot take back. The obsession has found its weapon, and it does not stop to aim."
+      },
+      "negative": {
+        "en": "Mistaking compulsion for courage. The confrontation feels righteous while it happens, but it serves the grudge, not the issue, and leaves you with damage to repair."
+      },
+      "advice": {
+        "en": "Write the angry message and do not send it for a day. Then decide what you actually want from the other person and ask for that, plainly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The resentment has mostly burnt out, yet you still charge out of habit and reputation. People expect a fight from you, and you oblige, though your heart is no longer in it."
+        },
+        "second": {
+          "en": "The grudge is strong but the attack stays inside, as sarcasm, cold silences or fights you rehearse alone. It costs you sleep and solves nothing."
+        },
+        "both": {
+          "en": "The resentment and the urge to fight have both cooled, leaving an awkward truce. One calm, specific conversation would end it properly rather than leaving it to fester."
+        }
+      },
+      "jungian": {
+        "en": "The hero is the inner figure who charges at whatever blocks the way, and he is useful. When a grudge steers him, he becomes a tool of the shadow, the side of you that wants to hurt, now dressed as justice. The gift is real courage to speak. The shadow side is cruelty you can call principle."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m15",
+      "title": {
+        "en": "Hooked on the fight"
+      },
+      "keywords": {
+        "en": [
+          "Drive that cannot stop",
+          "Winning as a craving",
+          "Adrenaline over outcome",
+          "Conflict as identity"
+        ]
+      },
+      "summary": {
+        "en": "You throw yourself into a cause or an argument with full force, maybe a dispute with your landlord or a debate in a group chat. Winning feels so good that you cannot let it drop, and the fight starts to run your days. What began as standing up for something turns into needing the fight itself."
+      },
+      "negative": {
+        "en": "Prolonging a conflict long after the point is made, because the rush is what you are after. Friends grow tired, and the original goal gets lost."
+      },
+      "advice": {
+        "en": "Decide in advance what a win would actually look like, and stop when you reach it. Keep one evening a week beyond the fight's reach."
+      },
+      "reversed": {
+        "first": {
+          "en": "The charge never really happened; you held back and stewed. Now the unspent anger hooks you instead, and the dispute lives in your head every night."
+        },
+        "second": {
+          "en": "You fight hard and then drop it once the point is made. The drive does not curdle into need, and you walk away with time and temper left for other things."
+        },
+        "both": {
+          "en": "The urge to charge and the craving for the fight have both died down. That is a good moment to settle the dispute on paper, while nobody is heated."
+        }
+      },
+      "jungian": {
+        "en": "Inflation is what happens when the ego identifies with an archetype and swells beyond its size. The person who wins one argument and starts seeing themselves as the righteous warrior is inflated. The gift is a drive that defends what matters. The shadow is needing enemies to stay big."
+      }
+    }
+  ]
+}

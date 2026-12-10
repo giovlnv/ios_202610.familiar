@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "wands05",
+      "title": {
+        "en": "Old envy picks a fight"
+      },
+      "keywords": {
+        "en": [
+          "Jealousy finding a target",
+          "Rivalry with a grudge",
+          "Hidden want in the open",
+          "Fighting to hurt"
+        ]
+      },
+      "summary": {
+        "en": "An envy you never admitted sits underneath: you wanted the job your colleague got, or the credit your bandmate takes. It stops staying quiet and turns into friction, sharp comments in meetings, small wins scored for their own sake. The contest feels lively, but it is fed by a want you still have not owned."
+      },
+      "negative": {
+        "en": "Letting the rivalry become a way to punish someone for what you envy. The rules slip, the jokes turn mean, and the fight costs you allies you need."
+      },
+      "advice": {
+        "en": "Say to yourself what you actually want, the role, the credit, the money. Then compete for that openly instead of chipping at the person who has it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The envy is fading or you have faced it, so the contest gets cleaner. You still argue hard in the meeting, but about the work, and people start to enjoy sparring with you."
+        },
+        "second": {
+          "en": "The friction stays inside you. You never say anything sharp, but you replay the arguments at night and win them in your head, which keeps the grudge warm and the real issue untouched."
+        },
+        "both": {
+          "en": "The want is buried and the fight is silent, so nothing moves. One honest conversation about what you were hoping for would let both of you stop circling."
+        }
+      },
+      "jungian": {
+        "en": "Envy is one of the shadow's favourite contents, the things we refuse to see in ourselves. When it is denied, it gets projected: the colleague becomes the problem rather than your own hunger. The gift is a clear map of what you want. The shadow side is a feud that lets you avoid wanting it out loud."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "m15",
+      "title": {
+        "en": "Friendly rivalry becomes a fixation"
+      },
+      "keywords": {
+        "en": [
+          "Play turning compulsive",
+          "Scoreboard as master",
+          "Cannot leave the contest",
+          "Competition with a hook"
+        ]
+      },
+      "summary": {
+        "en": "It starts as healthy friction: a running club where everyone pushes each other, a price war you entered to stay in business. Over months the game takes hold of you. You check the rankings at midnight, train through every injury warning, cut prices you cannot afford, because losing has started to feel unbearable."
+      },
+      "negative": {
+        "en": "Staying in a contest long after it stopped being fun or useful. The fight to win quietly becomes a fight not to lose face."
+      },
+      "advice": {
+        "en": "Set a limit before you start the next round: a number of hours, a lowest price, a date to review. Keep it even when someone else crosses theirs."
+      },
+      "reversed": {
+        "first": {
+          "en": "The competition never really got going, yet the pull is there anyway. You fixate on a rival who barely knows you exist, and the obsession grows without even the fun of a real match."
+        },
+        "second": {
+          "en": "The pull towards obsession is weaker than it looks. You notice the late-night checking and laugh at it, and the contest goes back to being something you choose to play."
+        },
+        "both": {
+          "en": "The rivalry has gone flat and the fixation has nowhere to land, which can leave you restless. Find a new game you play for the pleasure of it, with stakes you can afford to lose."
+        }
+      },
+      "jungian": {
+        "en": "Enantiodromia, Jung's word for a thing turning into its opposite when pushed too far, names what happens here. Play pushed far enough becomes compulsion, the free contest a chain. The gift is the vitality of real competition. The shadow is the moment the scoreboard starts deciding how you feel about yourself."
+      }
+    }
+  ]
+}

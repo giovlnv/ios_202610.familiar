@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "swords09",
+      "title": {
+        "en": "What you cling to wakes you"
+      },
+      "keywords": {
+        "en": [
+          "Attachment paid for in sleep",
+          "Night replays of the day",
+          "Approval you cannot drop",
+          "Dread behind the dependence"
+        ]
+      },
+      "summary": {
+        "en": "You keep going back to a friend who belittles you, because their approval feels necessary. During the day you play it down, but at three in the morning your mind replays every remark and every time you said nothing. The bond you defend by day is what keeps you awake at night."
+      },
+      "negative": {
+        "en": "Treating the sleepless nights as the problem and fixing them with podcasts or more reassurance, while the bond that causes them goes untouched."
+      },
+      "advice": {
+        "en": "Write down what kept you awake, then read it again in daylight. Ask what you would lose if you needed this person's approval a little less."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hold of the friendship is weakening, and the night worry is what letting go feels like from the inside. The fear is about the empty space, not about any real danger."
+        },
+        "second": {
+          "en": "The dependence is unchanged, but the night dread lifts or gets pushed out of view. The relief is welcome, though without the worry you lose the signal that something needs to change."
+        },
+        "both": {
+          "en": "The attachment loosens and the worst nights pass, yet you have not said anything aloud. Telling another friend what has been going on turns a private ache into something you can work on."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the unconscious as compensating for what the conscious mind refuses to look at. By day you defend the friendship; at night the other side of the ledger arrives, with all the remarks you swallowed. The gift is an honesty you could not manage awake. The shadow is letting the night keep the truth while the day keeps the habit."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m15",
+      "title": {
+        "en": "Dread looks for something to hold"
+      },
+      "keywords": {
+        "en": [
+          "Panic seeking reassurance",
+          "Soothing that becomes need",
+          "Exam nights, then habits",
+          "Worry handing over control"
+        ]
+      },
+      "summary": {
+        "en": "Exam season brings nights of lying awake, sure you will fail. To quiet the dread you start leaning on something: a group chat that answers at any hour, a partner you text for reassurance, coffee after coffee. By the time the exams end, the soothing has become a need of its own."
+      },
+      "negative": {
+        "en": "Letting anxiety pick your attachments. Whatever calmed you at your lowest point starts to feel indispensable, and you defend it long after the crisis has passed."
+      },
+      "advice": {
+        "en": "Notice what you grab when the worry peaks and put a small limit on it now, while that is still easy. Give the worry itself sleep, daylight and a walk."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worst of the anxiety is already easing, but the reassurance habit carries on by itself. You no longer need it; you just have not noticed yet."
+        },
+        "second": {
+          "en": "You are anxious but refuse to lean on anything, gritting it out alone. That keeps you free of new habits, though it makes the nights longer than they need to be."
+        },
+        "both": {
+          "en": "The panic and the clinging both go quiet, and you assume the episode is over. Check what is left: one honest conversation about how bad it got closes it properly."
+        }
+      },
+      "jungian": {
+        "en": "In a crisis the psyche looks for a centre, and when it cannot find one inside, it projects it onto a person, a drink or a screen. The reassurance then feels like safety itself. The gift is learning what steadies you. The shadow is giving that thing the authority that belongs to the Self, Jung's name for the whole personality and its own centre."
+      }
+    }
+  ]
+}

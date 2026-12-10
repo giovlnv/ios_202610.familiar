@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "wands02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "wands02",
+      "title": {
+        "en": "Success built on wanting approval"
+      },
+      "keywords": {
+        "en": [
+          "Ambition fed by approval",
+          "Good at the wrong thing",
+          "A choice that feels fixed",
+          "Status as the chain"
+        ]
+      },
+      "summary": {
+        "en": "You chose your degree for the status it brings and your family's pride, not because you love it. Now you are good at it and offered the next step, a master's or a graduate post, and you stand weighing it. Your skill has become a wall around a life you never quite chose."
+      },
+      "negative": {
+        "en": "Taking the next step because stopping would disappoint people, and adding another layer to the wall. The longer you stay, the more it seems to cost to choose otherwise."
+      },
+      "advice": {
+        "en": "List what you would keep doing if no one ever saw the results. Choose the next step by that list, even if the step is small."
+      },
+      "reversed": {
+        "first": {
+          "en": "The need for approval has loosened, so the choice in front of you feels freer than you expected. You can weigh the offer on its merits."
+        },
+        "second": {
+          "en": "The pull of status is strong, but you cannot decide, caught between staying and trying something else. Indecision keeps both options open and neither alive."
+        },
+        "both": {
+          "en": "The craving for approval and the urge to choose have both gone quiet. Talk to someone who works in the field you secretly want; one real conversation shows whether it is a dream or a plan."
+        }
+      },
+      "jungian": {
+        "en": "Individuation is the slow work of becoming who you are rather than who you were expected to be. A degree chosen for a family's pride is a life lived for the collective, and success only thickens it. The gift is a skill you can carry anywhere. The shadow is the fear that without the approval there would be nobody there."
+      }
+    },
+    {
+      "first": "wands02",
+      "second": "m15",
+      "title": {
+        "en": "Holding on to what you built"
+      },
+      "keywords": {
+        "en": [
+          "Control after success",
+          "Guarding instead of growing",
+          "Cannot delegate, cannot rest",
+          "Mastery becoming a cage"
+        ]
+      },
+      "summary": {
+        "en": "Something of your own is already built, a small business or the organising role in a busy friend group, and you stand on top of it deciding what comes next. Instead of choosing, you start guarding it: checking every detail, keeping every decision, unable to hand over or switch off. What you mastered now holds you in place."
+      },
+      "negative": {
+        "en": "Confusing vigilance with leadership. You refuse help, sleep badly and turn down chances to grow, all to protect a position no one is attacking."
+      },
+      "advice": {
+        "en": "Hand one real task to someone else this week and do not check it until it is done. Then decide which direction you actually want to grow in."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never quite made the choice, so the grip comes from doubt rather than pride. You hold on because letting go would mean deciding."
+        },
+        "second": {
+          "en": "You notice the urge to control and loosen it before it sets. Handing things over feels uncomfortable at first but gives you back time to plan."
+        },
+        "both": {
+          "en": "The ambition and the grip have both slackened, and things run on autopilot. Choose one thing to build next, so the gains are not simply guarded until they decay."
+        }
+      },
+      "jungian": {
+        "en": "The senex is the archetype of order and age, the part that builds and then keeps. Its rigid side shows when an achievement starts to own its maker and every change looks like a threat. The gift is discipline and staying power. The shadow is the fear of loss dressed up as responsibility."
+      }
+    }
+  ]
+}

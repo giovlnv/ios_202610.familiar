@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "swords05",
+      "title": {
+        "en": "Winning what you crave"
+      },
+      "keywords": {
+        "en": [
+          "The grudge over the fence",
+          "A fight that feeds the need",
+          "Victory with few friends",
+          "Being right at any cost"
+        ]
+      },
+      "summary": {
+        "en": "A hunger for control or for being right has been feeding on you: a grudge against a neighbour, a rivalry with a sister over your late father's house. It drives you into a fight you win: the boundary dispute, the bigger share, the last word. You walk away holding the prize and very few friends."
+      },
+      "negative": {
+        "en": "The win becomes the next fix. You start looking for fights, because beating someone is the only time the old hunger goes quiet."
+      },
+      "advice": {
+        "en": "Ask what the victory actually gives you. Offer the other side something, even small, before the bitterness sets."
+      },
+      "reversed": {
+        "first": {
+          "en": "The obsession has faded, yet you still fight out of habit. Without the hunger behind it, the conflict loses its point, and stepping back gets easier."
+        },
+        "second": {
+          "en": "The conflict is over but you keep replaying it, who said what and what you should have said. The grudge lives on in your head long after the fight."
+        },
+        "both": {
+          "en": "The grudge and the hunger behind it both go underground: polite nods over the fence, resentment inside. A short, honest conversation would do more than another year of cold silence."
+        }
+      },
+      "jungian": {
+        "en": "Projecting the shadow means seeing your own unwanted traits in an enemy. The neighbour or sister becomes the greedy, petty one, which lets you fight them instead of the greed in yourself. You may win the fight and still be left alone with the very trait you were fighting."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m15",
+      "title": {
+        "en": "Nursing the defeat"
+      },
+      "keywords": {
+        "en": [
+          "The row that will not end",
+          "Grievance as comfort",
+          "Rereading old messages",
+          "Losing, then clinging"
+        ]
+      },
+      "summary": {
+        "en": "You lost a fight that mattered: a dispute with your boss that ended in redundancy, a family row that ended in silence. The humiliation does not leave, so you start to soothe it with online arguments late at night, a drink before calling home, rereading the old messages. Defeat turns into a habit of nursing it."
+      },
+      "negative": {
+        "en": "Bitterness becomes the comfort. You get attached to the story of how you were wronged and refuse anything that would loosen it."
+      },
+      "advice": {
+        "en": "Write down what the defeat taught you in three lines. Then delete the old messages or put them out of reach."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fight is past and you have started to make peace with it, yet the coping habit stayed behind. Drop the habit now that the wound no longer needs it."
+        },
+        "second": {
+          "en": "The grievance asks to be nursed, but it does not take hold. You notice the late-night arguments starting and close the laptop sooner."
+        },
+        "both": {
+          "en": "The defeat is unspoken and the coping is secret, so the hurt goes stale. Telling one person the whole story, without polishing it, lets it finally be over."
+        }
+      },
+      "jungian": {
+        "en": "A complex is a knot of feeling around an old wound that switches on whenever it is touched. A public defeat can tie one, and soothing it with a habit keeps it tight. The gift is honest knowledge of where you are hurt. The shadow is building your identity around the loss and quietly needing it to stay."
+      }
+    }
+  ]
+}

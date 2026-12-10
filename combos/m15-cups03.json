@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "cups03",
+      "title": {
+        "en": "Friends after the habit"
+      },
+      "keywords": {
+        "en": [
+          "Company beats willpower",
+          "Back in the circle",
+          "Evenings given new use",
+          "Belonging without secrecy"
+        ]
+      },
+      "summary": {
+        "en": "A habit has kept you apart for a while: betting online at night, or a relationship that wanted you all to itself. When it eases, friends come back into view, and you turn up at the barbecue, the choir, the five-a-side match. Company does what willpower could not, giving you something better to do with the evening."
+      },
+      "negative": {
+        "en": "The group can become the new crutch. If every gathering ends in drinks, the old dependency comes back in friendlier clothes."
+      },
+      "advice": {
+        "en": "Accept the invitations, and choose at least one gathering a week that does not revolve around drink or spending."
+      },
+      "reversed": {
+        "first": {
+          "en": "Weaker than before, the old habit is still hidden from friends. You show up and laugh, then go home to it, and the gap between the two lives widens."
+        },
+        "second": {
+          "en": "You step away from the old dependency, but the circle you hoped would catch you does not show up. Friends are busy or cliquey, so build one friendship slowly rather than waiting for a group."
+        },
+        "both": {
+          "en": "The craving lingers in private and social life stays thin, so evenings are long and quiet. Join one regular activity with a fixed time; routine company is easier to keep than invitations."
+        }
+      },
+      "jungian": {
+        "en": "Introversion of libido, psychic drive turned inward and away from the world, is what a dependency does: it takes the evening and the attention for itself. When the grip loosens, the drive flows back outward to friends and shared pleasure. Belonging then costs no secrecy, as long as the crowd does not become a way to avoid ever being alone with yourself."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "m15",
+      "title": {
+        "en": "The party sets the terms"
+      },
+      "keywords": {
+        "en": [
+          "Fun that sends the bill",
+          "Saying no feels like leaving",
+          "Loyalty as pressure",
+          "Friday drinks every Friday"
+        ]
+      },
+      "summary": {
+        "en": "It starts with good times: a tight group from work, Friday drinks, a hen weekend everyone still talks about. Gradually the fun sets terms. You stay out later than you want, spend money you had put aside and laugh at jokes you dislike, because saying no feels like leaving the group."
+      },
+      "negative": {
+        "en": "Belonging becomes a debt you keep paying. You lose track of what you actually enjoy and call it loyalty."
+      },
+      "advice": {
+        "en": "Leave the next gathering at the hour you choose, and watch who respects that. Keep close the friends who do."
+      },
+      "reversed": {
+        "first": {
+          "en": "The circle was never quite as warm as it looked, more façade than friendship, and the pressure grows from that. Notice which friend you would still see if the drinks stopped."
+        },
+        "second": {
+          "en": "The fun is real and the pull to overdo it is there, but you see it. You start leaving earlier and the group mostly shrugs, which shows the hold was lighter than you feared."
+        },
+        "both": {
+          "en": "The friendships have cooled and the habits linger, so you meet out of routine and leave feeling flat. Suggest something different for once, a walk or a meal at home, and see who comes."
+        }
+      },
+      "jungian": {
+        "en": "Participation mystique, Jung's phrase for merging with a group until you lose your own outline, is the slide described here. The warmth of the circle is real, which is exactly why it is easy to dissolve into it. What gets lost is your own self, given up a little each Friday to stay included."
+      }
+    }
+  ]
+}

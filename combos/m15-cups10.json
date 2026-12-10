@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "cups10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "cups10",
+      "title": {
+        "en": "The secret spoken at home"
+      },
+      "keywords": {
+        "en": [
+          "Tiptoeing ends",
+          "A family that survives honesty",
+          "Warmth with room for moods",
+          "The kitchen-table talk"
+        ]
+      },
+      "summary": {
+        "en": "An old secret has shaped your home for years: a parent's drinking, money owed to a relative, a sibling everyone tiptoes around. When it is finally said at the kitchen table, the family does not fall apart. The tiptoeing stops, and a plainer warmth becomes possible, with room for everyone's moods instead of a pretend harmony."
+      },
+      "negative": {
+        "en": "The relief can tempt everyone to declare the matter closed too soon, papering over it with a perfect Christmas instead of real change."
+      },
+      "advice": {
+        "en": "Keep talking after the first honest conversation. Agree one practical change at home and check on it together in a month."
+      },
+      "reversed": {
+        "first": {
+          "en": "The secret has less power but is still partly private, so the family warmth has a held breath in it. One more honest conversation would let everyone relax."
+        },
+        "second": {
+          "en": "The truth is out, but the family rushes to restore the happy picture. Harmony becomes a rule, and anyone who raises the subject again is treated as spoiling things."
+        },
+        "both": {
+          "en": "The secret stays buried and the home runs on politeness. Start with the relative you trust most; one ally makes the next conversation possible."
+        }
+      },
+      "jungian": {
+        "en": "Every family carries a collective shadow, the things nobody says that still shape how everyone behaves. Once that shadow is spoken, the household can hold real feeling instead of performing it. The gift is a home where moods are allowed. The shadow side is nostalgia for the old silence, which felt safer because it asked nothing of anyone."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "m15",
+      "title": {
+        "en": "The perfect home closes in"
+      },
+      "keywords": {
+        "en": [
+          "Harmony as a duty",
+          "Wishes left unsaid",
+          "Smiling in every photo",
+          "Belonging that binds"
+        ]
+      },
+      "summary": {
+        "en": "The picture is complete: a partner, children, a house with a garden, Sunday lunch with the in-laws. Keeping it complete becomes the task. You stop mentioning your own wishes, the course you wanted, the friend your partner dislikes, because nothing must disturb the harmony, and slowly the happy home becomes a place where you cannot breathe."
+      },
+      "negative": {
+        "en": "You defend the image of the family against your own feelings and grow resentful while smiling in every photo."
+      },
+      "advice": {
+        "en": "Bring one real wish to the table this week and let the family respond to it. Harmony that cannot hold a wish is fragile."
+      },
+      "reversed": {
+        "first": {
+          "en": "The happiness at the start was partly pretend, a romance you wanted to believe in, and the binding comes from protecting it."
+        },
+        "second": {
+          "en": "The home is warm and the pull to conform is felt, but you resist it gently. You keep your own friends and evenings, and the family adapts."
+        },
+        "both": {
+          "en": "The warmth has cooled and the obligations remain, unspoken. Suggest one change to the family routine; small shifts show whether the bond can bend."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother is the archetype of nurture, and also of the devouring care that keeps everyone close. A family that must stay perfect slides into that devouring side, holding each member in place for the sake of the whole. Such a home feeds you and keeps you small at the same time."
+      }
+    }
+  ]
+}
