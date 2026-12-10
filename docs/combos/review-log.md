@@ -56,12 +56,13 @@ Batches are runs of ~50 files in file-name order, one reviewer each, then checke
 | 16 | 43 | m14-cups10 … m14-wands12 |
 | 17 | 43 | m14-wands13 … m15-wands14 |
 | 18 | 20 | m15-pents03 … m16-wands12 (the qwen files committed on combos-format by 17:41) |
+| 19 | 20 | m16-cups01 … m16-wands14 (committed on combos-format at 18:00) |
 
 Not reviewed (by claude, not qwen, outside this pass): `cups12-swords14`, `m00-cups01`, `wands10-pents04` (the reference samples).
 
 Since batch 12 the reviewer brief adds two rules, now also in `combos_review_lint.py`:
 
-- **`negative` is full sentences.** Qwen writes ~60% of cautions as verbless gerund fragments ("Turning closeness into a ledger."), and reviewers copied the shape; ~450 were rewritten across batches 07–18 plus a sweep.
+- **`negative` is full sentences.** Qwen writes ~60% of cautions as verbless gerund fragments ("Turning closeness into a ledger."), and reviewers copied the shape; ~490 were rewritten across batches 07–19 plus a sweep.
 - **Reviewers make their own templates.** Rewriting a batch of one major against 44 minors, reviewers fell into "X and Y are both stalled" (62 of 88 `both` in one batch), "The ending…" opening 64 of 172 reversals, "Jung saw" opening ~20 jungian, "The gift is… The shadow is…" closing ~95% of jungian, "Write down" opening advice, "X comes first:" opening summaries. Cap: no first-two-word opener more than 4 times per layer per batch.
 
 ### systematic qwen problems worth fixing in the prompt (`prompt.md`)

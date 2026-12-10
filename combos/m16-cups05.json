@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "cups05",
+      "title": {
+        "en": "Mourning the fallen house"
+      },
+      "keywords": {
+        "en": [
+          "Grief after the shock",
+          "Counting what is gone",
+          "What still stands behind you",
+          "Slow acceptance"
+        ]
+      },
+      "summary": {
+        "en": "The shop your family ran for thirty years closes after one bad winter, and the shock gives way to sadness. You keep going over what went wrong and who could have saved it. What remains, the skills, the loyal customers, the people who still ring you, waits behind you until you are ready to turn round."
+      },
+      "negative": {
+        "en": "Grief that keeps replaying the collapse can turn into blame, of yourself or of others. The past then becomes the place where you live."
+      },
+      "advice": {
+        "en": "Mourn properly, with a ritual or a day set aside, and then list the things the collapse did not take."
+      },
+      "reversed": {
+        "first": {
+          "en": "Instead of a sudden closure there is a slow realisation that something is over. The sadness arrives before the ending is official, and you grieve while still opening the doors each morning."
+        },
+        "second": {
+          "en": "Grief is postponed after the closure. You stay busy and capable, and the sorrow comes out months later over something small, like a song in a supermarket."
+        },
+        "both": {
+          "en": "The ending is unspoken and so is the sadness. Saying the loss out loud, even to yourself on a walk, is what lets both begin to move."
+        }
+      },
+      "jungian": {
+        "en": "The nigredo, the dark first stage of the alchemists' work, is where things fall apart and decay before anything new forms. Jung read it as the psyche's mourning phase. Staying in it long enough brings honesty about what mattered. Refusing to leave it is the trap, when grief becomes loyalty to the past instead of a passage through it."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "m16",
+      "title": {
+        "en": "Grief broken open"
+      },
+      "keywords": {
+        "en": [
+          "Regret that cannot hold",
+          "A forced move out of mourning",
+          "Made to turn round",
+          "Old sorrow cracks"
+        ]
+      },
+      "summary": {
+        "en": "For months after the divorce you have lived among the reminders: the half-empty wardrobe, the photo albums, the habit of setting two plates. Then the house has to be sold quickly, and in a fortnight the shrine is packed into boxes. The shock is hard, but it moves you out of mourning faster than you would have chosen."
+      },
+      "negative": {
+        "en": "A forced change on top of a loss can feel like proof that life is against you. That belief keeps the sorrow alive long after the move."
+      },
+      "advice": {
+        "en": "Keep two or three objects that matter and let the rest go with the sale. Ask a friend to help you pack the hardest room."
+      },
+      "reversed": {
+        "first": {
+          "en": "You had already begun to accept the loss, so the upheaval lands on firmer ground. It still stings, but it finishes a change you had started."
+        },
+        "second": {
+          "en": "The grief continues and the shake-up is held off: the sale falls through, the move is postponed. You stay among the reminders a while longer, and part of you is relieved."
+        },
+        "both": {
+          "en": "The sadness is kept private and the change keeps being delayed. Clear out one drawer of old things this week; small endings make the bigger one easier to face."
+        }
+      },
+      "jungian": {
+        "en": "Mourning can become a complex of its own, a place the ego returns to because it is familiar. When outer events break it, the ego is pushed back into the present against its will. The benefit is that life restarts. The cost is a sense of being robbed twice, which needs its own time to heal."
+      }
+    }
+  ]
+}

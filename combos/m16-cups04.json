@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "cups04",
+      "title": {
+        "en": "Numb in the aftermath"
+      },
+      "keywords": {
+        "en": [
+          "Shock that turns to apathy",
+          "Offers left untouched",
+          "Too tired to choose",
+          "Flatness after the crash"
+        ]
+      },
+      "summary": {
+        "en": "Your contract is cut overnight, and the first week is all adrenaline and phone calls. Then you go flat: job adverts arrive and you scroll past them, a friend offers an introduction and you never reply. After the crash comes a long sulk where help is on the table and you cannot reach for it."
+      },
+      "negative": {
+        "en": "The pause after a blow can harden into a habit of refusing. Good chances pass while you tell yourself you are only resting."
+      },
+      "advice": {
+        "en": "Allow yourself a set period of rest, then answer one offer a week, even if you feel nothing about it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shock is muted, so you do not quite admit how badly things went. The boredom you feel is the disappointment you have not let yourself name."
+        },
+        "second": {
+          "en": "You skip the slump altogether after the contract ends, saying yes to every offer at once. Some of them are wrong for you, and the feelings you did not process catch up later."
+        },
+        "both": {
+          "en": "The upheaval is hidden and the withdrawal goes unnoticed, so the months drift. Tell someone you are not coping as well as you look; that admission makes it easier to pick up the next offer."
+        }
+      },
+      "jungian": {
+        "en": "After a shock the psyche often pulls its interest inwards, what Jung called the introversion of libido. It can look like laziness, and it is partly a needed recovery. Rest is what this phase gives you. Its trap is staying turned inward so long that the outer world stops calling."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "m16",
+      "title": {
+        "en": "Boredom ends in a jolt"
+      },
+      "keywords": {
+        "en": [
+          "Apathy shaken awake",
+          "The ignored offer returns",
+          "Restlessness bursts out",
+          "A rude awakening"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have shrugged at your own life: the same shift pattern, the same takeaway, the invitations you never answer. Then something breaks the routine, your partner announces they need a change, or the office relocates without you. The jolt does what months of brooding could not and forces you to choose."
+      },
+      "negative": {
+        "en": "Shaken out of the rut, you can blame the event instead of the long stillness that came before it. That keeps you from learning why you stopped reaching out."
+      },
+      "advice": {
+        "en": "Ask what you had been ignoring before the jolt, and act on one of those things now that you are awake."
+      },
+      "reversed": {
+        "first": {
+          "en": "You were already starting to stir from the apathy, so the shake-up feels less like a blow and more like a push you half wanted."
+        },
+        "second": {
+          "en": "The rut continues and the shake-up stays inside: restless nights, a short temper, a sense that something has to give. Nothing outside breaks, yet you know the old pattern is finished."
+        },
+        "both": {
+          "en": "The boredom deepens and the break never quite arrives. Make one small change on purpose, a different route or a call returned, rather than waiting for life to force a bigger one."
+        }
+      },
+      "jungian": {
+        "en": "Enantiodromia, Jung's word for something turning into its opposite once it goes far enough, fits this sequence well. Months of stillness build pressure until the stillness flips into upheaval. The upside is that you are finally moving. The downside is treating the jolt as bad luck rather than as the answer to a stagnation you helped create."
+      }
+    }
+  ]
+}

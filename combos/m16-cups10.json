@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "cups10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "cups10",
+      "title": {
+        "en": "Home rebuilt after the storm"
+      },
+      "keywords": {
+        "en": [
+          "Family drawn close",
+          "Harmony after rupture",
+          "A truer home",
+          "What the crisis mended"
+        ]
+      },
+      "summary": {
+        "en": "A long-hidden family secret comes out at a funeral: a half-brother no one ever mentioned. The first days are shock and shouting. Over the following year, though, the family that forms around the truth is warmer than the polished one you had, with new faces at the table and fewer subjects to avoid."
+      },
+      "negative": {
+        "en": "Rushing to make the family happy again can paper over hurts that need time. A forced reunion leaves someone at the table feeling unheard."
+      },
+      "advice": {
+        "en": "Let each person react at their own pace, and invite people in rather than demanding a group reconciliation."
+      },
+      "reversed": {
+        "first": {
+          "en": "The truth comes out in private, between two or three people, rather than as a family scene. Closeness grows in small circles first and takes longer to reach everyone."
+        },
+        "second": {
+          "en": "The secret breaks, and the family responds by pretending nothing changed. Sunday lunch carries on, the new person is never mentioned, and the harmony becomes a performance."
+        },
+        "both": {
+          "en": "The secret stays half-kept and the family stays polite. One person speaking honestly to another, without an audience, is what starts the real repair."
+        }
+      },
+      "jungian": {
+        "en": "Families build a shared mask, a picture of themselves they show the world. When a hidden truth blows that picture apart, the family can either restore the image or become a real group of people. Making room for the newcomer is the gift here. Rebuilding the old façade with the cracks painted over is the trap."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "m16",
+      "title": {
+        "en": "The perfect picture cracks"
+      },
+      "keywords": {
+        "en": [
+          "Harmony under strain",
+          "A family shaken",
+          "An idyll with a fault line",
+          "Too much peace"
+        ]
+      },
+      "summary": {
+        "en": "Your family looks like an advert: grown children who visit, a holiday cottage everyone shares, a group chat full of photos. Under that, one sibling has been quietly lending money to another, and when it comes out at an anniversary dinner, the idyll breaks into sides. The harmony was real, and it was kept by not asking questions."
+      },
+      "negative": {
+        "en": "Each person can rush to defend the old picture instead of hearing what happened. The family then splits over who spoiled the mood rather than over the money."
+      },
+      "advice": {
+        "en": "Separate the facts from the feelings: settle the money in writing, then talk about the hurt in person."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family harmony was already strained, kept up for the grandparents' sake. When the break comes, it is almost a relief, because the pretence can stop."
+        },
+        "second": {
+          "en": "The fault line is felt, but nobody lets it break. The dinner goes on with stiff smiles, and the money question waits for the next gathering."
+        },
+        "both": {
+          "en": "The happiness is acted and the conflict is held in. Talk to the sibling you trust most first; one honest ally makes the bigger conversation possible."
+        }
+      },
+      "jungian": {
+        "en": "Too much harmony can push a family's shadow underground: the envy and rivalry nobody admits. In Jung's view what is pushed down returns, often at the worst moment. When it erupts, the family can learn to hold difference as well as love. The shadow side is blaming whoever said it first."
+      }
+    }
+  ]
+}

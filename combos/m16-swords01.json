@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "swords01",
+      "title": {
+        "en": "Clarity in the aftermath"
+      },
+      "keywords": {
+        "en": [
+          "Shock that clears the head",
+          "Truth cuts through",
+          "A decision after the fall",
+          "Seeing it plainly"
+        ]
+      },
+      "summary": {
+        "en": "You lose the big client who made up half your freelance income, and for a few days you panic. Then the panic clears into a sharp, almost cold understanding: you had been underpricing your work and relying on one customer. With that clarity you rewrite your rates and contact five new people within a week."
+      },
+      "negative": {
+        "en": "Clarity after a blow can turn harsh, aimed at yourself or at whoever you blame. Cutting words feel like truth in the moment and cause damage later."
+      },
+      "advice": {
+        "en": "Put the plain lesson into one sentence and act on it within a few days, while the insight is fresh."
+      },
+      "reversed": {
+        "first": {
+          "en": "Things fall apart slowly and privately, so the insight comes gradually rather than in one flash. You see the truth, but you keep it to yourself for a while."
+        },
+        "second": {
+          "en": "Your thinking goes foggy after the blow. You jump to conclusions, make a rash decision or keep changing your mind, and the clarity you need arrives later."
+        },
+        "both": {
+          "en": "The trouble stays half-hidden and the mind stays muddled. Talk it through with someone outside the situation; their questions will cut through what you cannot."
+        }
+      },
+      "jungian": {
+        "en": "In Jung's model of the psyche, thinking is the function that sorts and decides, and it works best when panic no longer clouds it. A shock can bring that sharpness all at once. Its gift is a decision you can stand behind. Its shadow is cold judgement, the urge to cut away people along with the illusions."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "m16",
+      "title": {
+        "en": "One truth topples the house"
+      },
+      "keywords": {
+        "en": [
+          "A realisation with fallout",
+          "Honesty that breaks things",
+          "The sentence that ends it",
+          "Clarity before collapse"
+        ]
+      },
+      "summary": {
+        "en": "A single clear thought arrives at three in the morning: you do not want to be a lawyer, and you never did. Once you say it, the structure around it falls fast, the training contract, your parents' pride, the flat you chose to be near the firm. The truth was the spark, and the collapse is its consequence."
+      },
+      "negative": {
+        "en": "A truth used as a weapon can bring down more than needs to fall. Said brutally, it hurts people who would have supported you."
+      },
+      "advice": {
+        "en": "Hold the truth steadily and decide what to tell whom; say it clearly but not cruelly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The realisation is half-formed or mixed with self-deception. The change it triggers is real, but it rests on a thought you have not fully tested."
+        },
+        "second": {
+          "en": "You see the truth clearly, but the old life stays standing for now. You keep showing up to it while knowing it is finished, and the gap grows each week."
+        },
+        "both": {
+          "en": "The thought stays fuzzy and the change stays postponed. Write the idea down and read it again in a week; if it still rings true, tell one person."
+        }
+      },
+      "jungian": {
+        "en": "Logos, Jung's name for the principle that separates and names, can cut a life into before and after. One clear sentence does what years of doubt could not. The reward is a life that matches what you know. The shadow is the zeal of the convert, insisting that everyone around you see it too, and right now."
+      }
+    }
+  ]
+}
