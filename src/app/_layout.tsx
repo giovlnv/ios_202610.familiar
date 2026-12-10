@@ -3,6 +3,7 @@ import { Appearance, AppState, View } from "react-native";
 import { router, Stack, usePathname } from "expo-router";
 import * as Updates from "expo-updates";
 import { pushToAres } from "../sync";
+import { firstOpen, syncCombos } from "../comboFiles";
 import { StatusBar } from "expo-status-bar";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { PlaybackProvider } from "../playback";
@@ -46,10 +47,12 @@ export default function RootLayout() {
       } catch {}
     };
     fetchUpdate();
+    firstOpen();
     if (!getOnboarding().done) setTimeout(() => router.push("/onboarding"), 0);
     const sub = AppState.addEventListener("change", (st) => {
       if (st === "active") {
         fetchUpdate();
+        syncCombos();
         const now = Appearance.getColorScheme() === "light" ? "light" : "dark";
         if (mode === "system" && now !== scheme) applyTheme();
       }

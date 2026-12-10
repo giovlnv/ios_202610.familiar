@@ -29,6 +29,7 @@ import MoonIcon from '../../../components/MoonIcon';
 import { ShareFrame, useShareCard } from '../../../components/ShareCard';
 import { streaks } from '../../../streaks';
 import { BookletCover } from '../../../components/CardStudy';
+import { ComboCover } from '../../../components/ComboCover';
 import { intro, lx, studyCount } from '../../../cardStudy';
 import { Marquee } from '../../../components/Marquee';
 
@@ -304,6 +305,14 @@ export default function Home() {
               <Text accessibilityRole="header" style={s.bookletTitle}>{lx(intro.title)}</Text>
               <Text style={s.bookletTag}>{lx(intro.tagline)}</Text>
               <Text style={s.dim}>{tr("{0} of 78 cards", { 0: studyCount() })}</Text>
+            </View>
+            <Ionicons name="chevron-forward" size={18} color={c.dim} />
+          </Pressable>
+          <Pressable style={[s.booklet, { marginTop: 8 }]} onPress={() => router.push('/combos')}>
+            <ComboCover size={110} />
+            <View style={{ flex: 1, gap: 2 }}>
+              <Text accessibilityRole="header" style={s.bookletTitle}>{tr("Card combinations")}</Text>
+              <Text style={s.bookletTag}>{tr("Two cards, in the order they came out")}</Text>
             </View>
             <Ionicons name="chevron-forward" size={18} color={c.dim} />
           </Pressable>
