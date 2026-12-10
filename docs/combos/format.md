@@ -23,6 +23,8 @@ Draft for issue #9. Nothing in the app reads these files yet.
 
 Each reading has `title`, `keywords`, `summary`, `negative`, `advice`, `reversed {first, second, both}` and `jungian`. Every text is `{ "en": "...", "pt"?: "..." }` (keywords: `{ "en": [...], "pt"?: [...] }`), the same `{pt, en}` shape as the card study, with `pt` optional until the translation pass.
 
+**Portuguese is stored inline** (decided for the translation pass): each text gets its `pt` next to its `en` in the same file, not a parallel `combos-pt/` set. The schema, `T`/`tx()` in `src/combos.ts` and `scripts/pack_combos.mjs` already handle it, so the app needs no change: in Portuguese it shows `pt` and falls back to `en` for untranslated files, and one zip carries both languages. How to write it: `docs/combos/style-guide-pt.md`; merge with `scripts/combos_pt_merge.py`, check with `validate_combos.py --require-pt`.
+
 - TypeScript: `ComboFile` / `Reading` in `src/combos.ts`
 - JSON Schema: `docs/combos/combo.schema.json` (shape only; usable for structured output on Kaggle)
 - Validator: `python3 scripts/validate_combos.py [files]` checks shape, ids, file name, word counts and banned phrases. Stdlib only, so it can be copied into the Kaggle notebook and imported (`from validate_combos import validate`).
