@@ -10,7 +10,8 @@
       "first": "m01",
       "second": "m05",
       "title": {
-        "en": "The self-taught enter the school"
+        "en": "The self-taught enter the school",
+        "pt": "Quem aprendeu por conta própria entra na escola"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Learning the rules you broke",
           "Passing the craft on",
           "A diploma for what you knew"
+        ],
+        "pt": [
+          "Talento que pede uma linhagem",
+          "Aprender as regras que você quebrou",
+          "Passar o ofício adiante",
+          "Um diploma para o que você já sabia"
         ]
       },
       "summary": {
-        "en": "You picked up a craft by yourself, by instinct and nerve: coding at night, cutting hair for friends, playing by ear. Now it wants a lineage, so you look for a teacher, a qualification or a community that has done this for generations, or people start asking you to teach. Individual cleverness turns into knowledge that belongs to more than one person."
+        "en": "You picked up a craft by yourself, by instinct and nerve: coding at night, cutting hair for friends, playing by ear. Now it wants a lineage, so you look for a teacher, a qualification or a community that has done this for generations, or people start asking you to teach. Individual cleverness turns into knowledge that belongs to more than one person.",
+        "pt": "Você aprendeu um ofício por conta própria, no instinto e na coragem: programando de madrugada, cortando o cabelo dos amigos, tocando de ouvido. Agora ele pede uma linhagem, e você procura um professor, uma formação ou uma comunidade que faz isso há gerações, ou as pessoas começam a pedir que você ensine. A esperteza individual vira um saber que pertence a mais de uma pessoa."
       },
       "negative": {
-        "en": "Joining a tradition can make you doubt everything you learned alone. The risk is swapping your own inventive way for a rulebook, or using the new title to look clever rather than to serve the craft."
+        "en": "Joining a tradition can make you doubt everything you learned alone. The risk is swapping your own inventive way for a rulebook, or using the new title to look clever rather than to serve the craft.",
+        "pt": "Entrar numa tradição pode fazer você duvidar de tudo o que aprendeu por conta própria. O risco é trocar o seu jeito inventivo por um manual, ou usar o título novo para parecer esperto em vez de servir ao ofício."
       },
       "advice": {
-        "en": "Find one person who has practised your skill for decades and ask them a real question. Keep a note of what you do differently, and why."
+        "en": "Find one person who has practised your skill for decades and ask them a real question. Keep a note of what you do differently, and why.",
+        "pt": "Encontre alguém que pratica a sua habilidade há décadas e faça a essa pessoa uma pergunta de verdade. Anote o que você faz de diferente, e por quê."
       },
       "reversed": {
         "first": {
-          "en": "Your own spark is faint, so you lean on the institution to supply it. Courses and certificates pile up while nothing is made; put one lesson into practice before signing up for the next."
+          "en": "Your own spark is faint, so you lean on the institution to supply it. Courses and certificates pile up while nothing is made; put one lesson into practice before signing up for the next.",
+          "pt": "A sua própria faísca está fraca, e você se apoia na instituição para que ela a forneça. Cursos e certificados se acumulam enquanto nada é feito; ponha uma lição em prática antes de se inscrever na próxima."
         },
         "second": {
-          "en": "You have the skill, but the step into a shared tradition is resisted or blocked. Perhaps the school feels stiff or the community unwelcoming; look for a smaller, humbler teacher instead of rejecting teaching altogether."
+          "en": "You have the skill, but the step into a shared tradition is resisted or blocked. Perhaps the school feels stiff or the community unwelcoming; look for a smaller, humbler teacher instead of rejecting teaching altogether.",
+          "pt": "A habilidade existe, mas o passo para uma tradição compartilhada encontra resistência ou bloqueio. Talvez a escola pareça rígida ou a comunidade pouco acolhedora; procure um mestre menor e mais humilde em vez de recusar todo ensino."
         },
         "both": {
-          "en": "Neither personal drive nor outside guidance is available, and the craft drifts. What unsticks it is a ritual: the same hour, the same place, a practice repeated until it starts to teach you."
+          "en": "Neither personal drive nor outside guidance is available, and the craft drifts. What unsticks it is a ritual: the same hour, the same place, a practice repeated until it starts to teach you.",
+          "pt": "Não há impulso próprio nem orientação de fora, e o ofício fica à deriva. O que destrava é um ritual: a mesma hora, o mesmo lugar, uma prática repetida até começar a ensinar você."
         }
       },
       "jungian": {
-        "en": "The inventive beginner in you meets the wise old man, the archetype of meaning handed down from those who came before. That figure tends to appear when the ego's own resources run out and guidance is needed. Here the clever amateur bows to a lineage and is enlarged by it. The risk is an overgrown persona, the public face, built on titles: credentials worn as a mask over a skill that has stopped growing."
+        "en": "The inventive beginner in you meets the wise old man, the archetype of meaning handed down from those who came before. That figure tends to appear when the ego's own resources run out and guidance is needed. Here the clever amateur bows to a lineage and is enlarged by it. The risk is an overgrown persona, the public face, built on titles: credentials worn as a mask over a skill that has stopped growing.",
+        "pt": "O principiante inventivo em você encontra o velho sábio, o arquétipo do sentido transmitido por quem veio antes. Essa figura costuma aparecer quando os recursos do próprio ego se esgotam e é preciso orientação. Aqui o amador esperto se curva a uma linhagem e cresce com ela. O risco é uma persona, a cara pública, inchada e feita de títulos: credenciais usadas como máscara sobre uma habilidade que parou de crescer."
       }
     },
     {
       "first": "m05",
       "second": "m01",
       "title": {
-        "en": "Doctrine becomes your own craft"
+        "en": "Doctrine becomes your own craft",
+        "pt": "A doutrina vira o seu próprio ofício"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Lessons leaving the classroom",
           "Tradition used, not obeyed",
           "Your own method found"
+        ],
+        "pt": [
+          "A chave girada por você",
+          "Lições que saem da sala de aula",
+          "Tradição usada, não obedecida",
+          "Seu próprio método encontrado"
         ]
       },
       "summary": {
-        "en": "Behind you lie years of learning: an apprenticeship, a religious upbringing, a profession with strict methods. The moment has come to stop reciting and start applying. A teacher trained by the book designs her own course, a cook leaves the family recipe and adds a twist, and what was received becomes a tool in your hand."
+        "en": "Behind you lie years of learning: an apprenticeship, a religious upbringing, a profession with strict methods. The moment has come to stop reciting and start applying. A teacher trained by the book designs her own course, a cook leaves the family recipe and adds a twist, and what was received becomes a tool in your hand.",
+        "pt": "Para trás ficam anos de aprendizado: um estágio de aprendiz, uma criação religiosa, uma profissão de métodos rígidos. Chegou a hora de parar de recitar e começar a aplicar. Uma professora formada pelos livros monta o próprio curso, um cozinheiro sai da receita da família e acrescenta um toque, e o que foi recebido vira ferramenta na sua mão."
       },
       "negative": {
-        "en": "Freedom from the rulebook can tip into contempt for it. You may throw out what still works, or use the authority of your training to dress up shortcuts as innovation."
+        "en": "Freedom from the rulebook can tip into contempt for it. You may throw out what still works, or use the authority of your training to dress up shortcuts as innovation.",
+        "pt": "A liberdade em relação ao manual pode virar desprezo por ele. Talvez você jogue fora o que ainda funciona, ou use a autoridade da sua formação para vestir atalhos de inovação."
       },
       "advice": {
-        "en": "List the three things from your training that you still believe in and keep them. Change one practice you only follow out of habit."
+        "en": "List the three things from your training that you still believe in and keep them. Change one practice you only follow out of habit.",
+        "pt": "Liste as três coisas da sua formação em que você ainda acredita e guarde-as. Mude uma prática que você só segue por hábito."
       },
       "reversed": {
         "first": {
-          "en": "The tradition behind you was thin or harsh, so you invent without footing. Much of it is fresh and some of it is reaction; ask what you would keep if nobody had forced it on you."
+          "en": "The tradition behind you was thin or harsh, so you invent without footing. Much of it is fresh and some of it is reaction; ask what you would keep if nobody had forced it on you.",
+          "pt": "A tradição por trás de você foi rala ou dura, e você inventa sem chão. Muito disso é novo e parte é reação; pergunte o que você manteria se ninguém tivesse imposto aquilo."
         },
         "second": {
-          "en": "You know the rules well and cannot make them yours. The urge to act on your own judgement is there, but permission keeps being sought from someone above. Nobody is going to give it, so take one decision without asking."
+          "en": "You know the rules well and cannot make them yours. The urge to act on your own judgement is there, but permission keeps being sought from someone above. Nobody is going to give it, so take one decision without asking.",
+          "pt": "Você conhece bem as regras e não consegue torná-las suas. A vontade de agir pelo próprio juízo existe, mas você continua pedindo permissão a alguém acima. Ninguém vai dar essa permissão, então tome uma decisão sem perguntar."
         },
         "both": {
-          "en": "Old teaching feels empty and new action feels unauthorised, so you stay in between. Talk with someone who left the same school and kept its best part; seeing it done makes it possible."
+          "en": "Old teaching feels empty and new action feels unauthorised, so you stay in between. Talk with someone who left the same school and kept its best part; seeing it done makes it possible.",
+          "pt": "O ensino antigo parece vazio e a ação nova parece sem autorização, e você fica no meio. Converse com alguém que saiu da mesma escola e guardou o melhor dela; ver alguém fazer torna isso possível."
         }
       },
       "jungian": {
-        "en": "Individuation, the lifelong process of becoming the person you uniquely are, grows out of the collective rather than against it. What you were taught is what the collective knows; your hands now make it individual. The shadow is the inflated convert, who, having found a personal method, preaches it as loudly as the old doctrine was once preached at them."
+        "en": "Individuation, the lifelong process of becoming the person you uniquely are, grows out of the collective rather than against it. What you were taught is what the collective knows; your hands now make it individual. The shadow is the inflated convert, who, having found a personal method, preaches it as loudly as the old doctrine was once preached at them.",
+        "pt": "A individuação, o processo de uma vida inteira de se tornar a pessoa única que você é, cresce a partir do coletivo, não contra ele. O que ensinaram a você é o que o coletivo sabe; agora as suas mãos tornam isso individual. A sombra é o convertido inflado, que, ao achar um método pessoal, prega esse método tão alto quanto a velha doutrina um dia foi pregada a ele."
       }
     }
   ]
