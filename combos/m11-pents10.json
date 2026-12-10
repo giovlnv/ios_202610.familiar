@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "pents10",
+      "title": {
+        "en": "Fairness that builds the home"
+      },
+      "keywords": {
+        "en": [
+          "Settling the family ledger",
+          "Truth as the foundation",
+          "Inheritance sorted out",
+          "Balance in the bloodline"
+        ]
+      },
+      "summary": {
+        "en": "You look closely at what you have inherited: a family business, a shared property, or old habits passed down from parents. The honest reckoning reveals who gets what and where the boundaries lie. Once the accounts are balanced and the truth is spoken, the home settles into a stable, lasting structure."
+      },
+      "negative": {
+        "en": "Fairness can feel like a cold audit. You may argue over the details of a will or a household chore chart until the warmth leaves the room, treating love like a transaction to be balanced rather than a bond to be lived."
+      },
+      "advice": {
+        "en": "Write down the figures or the facts clearly. Share them with everyone involved and agree on a plan that respects each person's share, so the house stands on solid ground."
+      },
+      "reversed": {
+        "first": {
+          "en": "The decision about inheritance or responsibility is delayed or biased. You feel the family is treating you unfairly, but the rigid rules are hiding the real issue; look at your own role in the stalemate before demanding a change."
+        },
+        "second": {
+          "en": "You seek a fair outcome, but the family structure remains fragile. The settlement is reached on paper, yet the old resentments stay unspoken; the home feels secure on the outside but hollow on the inside."
+        },
+        "both": {
+          "en": "Neither the judgement nor the security is clear. The family ledger is a mess and no one wants to look at it. Sit down with a neutral party or a trusted elder to sort the numbers and the feelings together."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the public face of the family, is often maintained by keeping the accounts balanced and the rules strict. Here, the ego must face the shadow of its own rigidity: the belief that if it keeps score, it will be safe. Individuation in this context means dropping the role of the fair judge to become the connected member of the clan."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m11",
+      "title": {
+        "en": "Wealth demands a reckoning"
+      },
+      "keywords": {
+        "en": [
+          "Comfort checked by reality",
+          "The heir's responsibility",
+          "Stability facing judgement",
+          "Legacy put to the test"
+        ]
+      },
+      "summary": {
+        "en": "The security of the home and the wealth of generations are already here, but now you must answer for them. The comfortable routine is interrupted by a need to decide: who takes the business, how the property is shared, or what values are actually being passed on. The verdict may be strict, but it clears the air so the next generation can move forward."
+      },
+      "negative": {
+        "en": "The comfort becomes a trap. You may stay in the family home or business out of duty rather than choice, accepting a verdict that keeps you small but safe, and refusing to pay the price for real freedom."
+      },
+      "advice": {
+        "en": "Accept the terms of the inheritance, whether it is money, a house, or a family trait. Make the hard choice now so you can live with the result without looking back."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family wealth or home life feels stagnant, and the need for a decision is being pushed away. You might avoid the legal or emotional reckoning to keep the peace, but the unresolved issue will keep draining your energy."
+        },
+        "second": {
+          "en": "The stability is there, but the final decision is delayed or unclear. The inheritance is tied up in probate or dispute; wait for the official word rather than spending or moving based on a guess."
+        },
+        "both": {
+          "en": "The security is shaky and the judgement is suspended. You are waiting for a verdict that never comes, living in a house or a situation that feels neither fully yours nor fully out of your hands. Focus on what you can control today."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the old man of structure and law, sits in the centre of the family tree, holding the keys to the castle. Here, the ego must integrate the authority of the past with the need for personal truth. The gift is the stability that allows for growth; the shadow is the tyranny of tradition that demands conformity over individuality."
+      }
+    }
+  ]
+}

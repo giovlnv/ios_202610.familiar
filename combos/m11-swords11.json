@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "swords11",
+      "title": {
+        "en": "Truth sharpened into a question"
+      },
+      "keywords": {
+        "en": [
+          "Fact-based curiosity",
+          "Weighed and watched",
+          "Truth that demands answers",
+          "Judgement taking notes"
+        ]
+      },
+      "summary": {
+        "en": "You have made a choice or faced a consequence, and now you want to understand the mechanics of it. The scales tip towards a need for data, so you start watching, reading, asking questions to map the reality you have entered. Clarity comes from seeing the details without getting lost in them."
+      },
+      "negative": {
+        "en": "The need to know everything can turn into nitpicking. You might treat your own life like a case file, dissected and measured, rather than lived."
+      },
+      "advice": {
+        "en": "Get the facts straight before you react. Write down what you know, separate it from what you feel, and ask one clear question."
+      },
+      "reversed": {
+        "first": {
+          "en": "The verdict is stuck or hidden, so the curiosity turns paranoid. You watch for clues that never quite add up, suspect bias where there is only silence."
+        },
+        "second": {
+          "en": "The truth is there, but the mind is scattered or too sharp. You get the answer but miss the point, or your questions feel like attacks rather than search."
+        },
+        "both": {
+          "en": "The decision is delayed and the observation is cloudy. You are waiting for a sign while reading too much into the noise; stop looking and trust what is already on the table."
+        }
+      },
+      "jungian": {
+        "en": "This pair brings the persona into contact with the thinking function. The persona here is the fair judge, and the thinking function is the young mind seeking truth. Individuation requires that you do not let the persona's rigidity kill the curiosity, nor let the curiosity undermine the necessary verdict. The shadow is the critic who judges life rather than participating in it."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m11",
+      "title": {
+        "en": "The watchful eye meets the scales"
+      },
+      "keywords": {
+        "en": [
+          "Observation leading to verdict",
+          "Cleverness facing consequence",
+          "Data becoming truth",
+          "Vigilance that pays off"
+        ]
+      },
+      "summary": {
+        "en": "Watching from a distance has given you plenty of information, and now the moment arrives where that observation is weighed and a decision is made. The data you collected leads to a clear outcome, perhaps a contract, a legal ruling, or a personal boundary set in stone. Clarity settles into a firm conclusion."
+      },
+      "negative": {
+        "en": "You might be too quick to judge based on partial information. The verdict arrives, but it feels cold, missing the human element that was ignored during the watch."
+      },
+      "advice": {
+        "en": "Use the information you have gathered to make a fair decision now. Do not delay the verdict any longer; act on what you have seen."
+      },
+      "reversed": {
+        "first": {
+          "en": "The observation is delayed or the data is incomplete, so the verdict is provisional. You hold back the decision because you are not sure you have seen enough."
+        },
+        "second": {
+          "en": "The decision is made, but the mind is still running. You get the result but cannot stop analysising it, or the ruling is overturned by new information."
+        },
+        "both": {
+          "en": "The watch is restless and the verdict is stuck. You are overthinking the evidence and delaying the outcome; sometimes the best decision is the one you already have enough information for."
+        }
+      },
+      "jungian": {
+        "en": "Here the trickster meets the judge. The trickster is the curious, restless mind that questions everything, while the judge represents the structure of the super-ego. Individuation happens when the trickster's insight is integrated into the judge's ruling, rather than being dismissed as irrelevant. The shadow is the clever child who refuses to accept the consequences of their own actions."
+      }
+    }
+  ]
+}
