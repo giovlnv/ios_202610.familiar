@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents12",
+      "title": {
+        "en": "The crash, then the steady pace"
+      },
+      "keywords": {
+        "en": [
+          "Sudden loss, slow repair",
+          "Order after the fall",
+          "Plough the new ground",
+          "Practical steps forward"
+        ]
+      },
+      "summary": {
+        "en": "The structure you relied on collapses without warning: a redundancy notice arrives, or a long-held belief about your career shatters. In the silence that follows, you do not panic; you pick up the tools. You return to the daily routine of work, taking one small, tangible step at a time to rebuild what was lost."
+      },
+      "negative": {
+        "en": "You might retreat into a rigid routine to hide the shock, or treat the new job as merely a way to survive. The work is safe, but it lacks the spark that made the old life meaningful."
+      },
+      "advice": {
+        "en": "Focus on the tangible work in front of you. Do the job well, check the accounts, and let the dust settle through action rather than worry."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shock is held back or delayed, but the pressure builds until it bursts. You are clinging to a crumbling foundation, ignoring the cracks until the roof gives way."
+        },
+        "second": {
+          "en": "The collapse happens, but your response is stuck. You are exhausted and unable to find the rhythm to start again; the routine feels heavy and meaningless."
+        },
+        "both": {
+          "en": "The change is stalled and the recovery is blocked. You are standing in the rubble, unsure of what to fix or how to move. Start by clearing one small corner."
+        }
+      },
+      "jungian": {
+        "en": "The Tower represents the sudden eruption of the unconscious, forcing the ego out of its comfortable persona. The Knight of Pentacles is the grounded ego, returning to the material world to re-establish order. Individuation here means accepting the shock as necessary and rebuilding your identity on sturdier, more honest ground."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m16",
+      "title": {
+        "en": "Rigidity meets the lightning"
+      },
+      "keywords": {
+        "en": [
+          "Stagnation broken open",
+          "Routine turned upside down",
+          "The safe life upended",
+          "Sudden change in routine"
+        ]
+      },
+      "summary": {
+        "en": "You have settled into a slow, predictable rhythm: the same commute, the same tasks, the same quiet life. But that very rigidity makes you vulnerable. A sudden event, like a sudden illness or a market crash, shatters the routine, forcing you to abandon the safety you built and start from scratch."
+      },
+      "negative": {
+        "en": "You may have become so attached to your routine that the change feels like a personal attack. Resisting the collapse only makes the fall harder and the recovery longer."
+      },
+      "advice": {
+        "en": "Let go of the plan for today. Accept the disruption as a signal to check what is truly essential and what is merely habit."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are stuck in your routine, but the change is delayed. The tension builds in the background, and you delay facing the inevitable disruption of your comfortable life."
+        },
+        "second": {
+          "en": "The routine breaks, but the collapse is private or internal. You lose your sense of purpose or stability, but the outer world remains unchanged. The shock is felt in your body or mood."
+        },
+        "both": {
+          "en": "Both the routine and the change are held back. You are waiting for a shift that hasn't arrived, or clinging to a structure that is already failing. A small, deliberate break in the pattern can help."
+        }
+      },
+      "jungian": {
+        "en": "The Knight of Pentacles is the senex archetype, the old man of order and control, building a fortress of habit. The Tower is the divine child or the trickster, the chaotic force that smashes that fortress. The shadow is the fear that without the routine, you do not exist; the gift is the freedom to rebuild without the old constraints."
+      }
+    }
+  ]
+}
