@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "swords11",
+      "title": {
+        "en": "Calm mind, steady hand"
+      },
+      "keywords": {
+        "en": [
+          "Measured curiosity",
+          "Blended ideas",
+          "Calm observation",
+          "Clarity in the flow"
+        ]
+      },
+      "summary": {
+        "en": "A quiet centre holds you, and from that balance you turn your attention to what is happening. The steady flow of Temperance gives you the clarity to watch the world without being swept up in it. You see the pattern behind the noise, or you spot a simple solution to a tangled problem."
+      },
+      "negative": {
+        "en": "The calm can become detachment. You might observe the situation from a safe distance without engaging, or you may overthink a situation until the natural flow is lost in analysis."
+      },
+      "advice": {
+        "en": "Use your clear head to check the facts. Ask one simple question that cuts through the noise, then trust your instinct to act."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inner balance is shaky, so your observations feel scattered or critical. You look for clarity but find only sharp edges; take a breath before you speak your mind."
+        },
+        "second": {
+          "en": "The calm holds, but the curiosity is turned inward or becomes nitpicking. You have the peace, yet you focus on small details that do not matter; step back and look at the whole picture."
+        },
+        "both": {
+          "en": "Neither the balance nor the clarity is available. You feel disjointed and hyper-vigilant, watching for trouble that may not be there. Rest your mind before you try to solve anything."
+        }
+      },
+      "jungian": {
+        "en": "Temperance represents the transcendent function, the psyche's ability to hold opposites until a new truth emerges. The Page of Swords is the thinking function, sharp and analytical. Here, thinking serves the whole: you do not analyse to win, you analyse to understand. The shadow is the intellect cutting itself off from feeling, leaving you clever but alone."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m14",
+      "title": {
+        "en": "The idea finds its flow"
+      },
+      "keywords": {
+        "en": [
+          "Sharp insight settling down",
+          "Curiosity finding harmony",
+          "A clear path forward",
+          "Calm after the spark"
+        ]
+      },
+      "summary": {
+        "en": "A sudden thought or observation cuts through the confusion: you realise exactly what needs to change. That spark of clarity does not stay sharp; it blends into a steady plan. The restless energy of the Page settles into the steady work of Temperance, turning a clever idea into something that actually works."
+      },
+      "negative": {
+        "en": "The insight is too fleeting to hold. You have the bright idea but lack the patience to blend it into reality, so it fizzles out before it can be used."
+      },
+      "advice": {
+        "en": "Write down the insight while it is fresh. Then take one small, steady step to test it, rather than trying to build the whole thing at once."
+      },
+      "reversed": {
+        "first": {
+          "en": "The insight is delayed or misunderstood. You sense the truth but cannot quite articulate it; wait for the next clear thought before you act."
+        },
+        "second": {
+          "en": "The idea lands, but the blending is difficult. You try to force the new plan into your routine, and it feels awkward; give it time to settle naturally."
+        },
+        "both": {
+          "en": "The idea and the integration are both stuck. You have the observation but no way to use it, and the routine feels rigid. Move your body to break the mental loop."
+        }
+      },
+      "jungian": {
+        "en": "The Page of Swords is the trickster, the archetype of new information and disruption, while Temperance is the senex, the principle of order and time. Here the trickster's spark is tamed by the senex's patience, creating a workable innovation. The shadow is the senex suppressing the spark, keeping the idea safe but dead."
+      }
+    }
+  ]
+}
