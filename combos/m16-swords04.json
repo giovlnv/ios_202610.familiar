@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "swords04",
+      "title": {
+        "en": "Collapse then quiet"
+      },
+      "keywords": {
+        "en": [
+          "Sudden break followed by rest",
+          "The crash and the pause",
+          "Shelter after the storm",
+          "Recovery from shock"
+        ]
+      },
+      "summary": {
+        "en": "Something falls without warning: a job, a belief, a relationship, or simply your usual routine. The shock is real, but the collapse leaves you in a place where you can finally stop. You retreat to a quiet room, or a quiet mind, to let the dust settle and the adrenaline fade."
+      },
+      "negative": {
+        "en": "The shock may leave you too drained to rest properly. You might stay in the quiet place too long, hiding from the fact that the structure is gone."
+      },
+      "advice": {
+        "en": "Do not rush back out. Give your body and mind permission to lie still and recover before you decide what to build next."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collapse is quieter, perhaps internal, but the retreat comes late. You stay active while the ground shifts beneath you; the real change happens only when you finally sit down."
+        },
+        "second": {
+          "en": "The break happens, but the rest is restless. You lie down yet your mind keeps running, replay the shock; the recovery is delayed until you stop fighting the stillness."
+        },
+        "both": {
+          "en": "The fall is muted and the rest is shallow. Life feels suspended in a grey limbo where nothing has broken but nothing is healing. A small, deliberate pause is needed to wake up."
+        }
+      },
+      "jungian": {
+        "en": "The collapse of the ego's structures is the necessary destruction of the persona, the public face we present to the world. Once that is gone, the psyche retreats to recover its centre, a state of introversion where energy flows inward. This is the beginning of individuation: the self no longer performs, it simply is."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "m16",
+      "title": {
+        "en": "Rest that breaks open"
+      },
+      "keywords": {
+        "en": [
+          "Stillness disrupted",
+          "The pause that ends",
+          "Peace interrupted",
+          "Waking to the fall"
+        ]
+      },
+      "summary": {
+        "en": "The quiet period stretches on, perhaps too long in a comfortable isolation or a mental retreat. Then something shifts: a phone call, a thought, a sudden realisation that the time to stay still is over. The peace is broken, and what was dormant is shaken into a new shape."
+      },
+      "negative": {
+        "en": "The quiet was a way to avoid what needed to be faced. The sudden break feels like an attack when it is actually a release from a stagnation you created."
+      },
+      "advice": {
+        "en": "Accept the interruption as part of the cycle. Do not cling to the stillness if it has become a cage, and let the change move you forward."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rest is delayed or restless, and the break happens while you are still half-awake. You are dragged into the change before you are ready, leaving you confused and ungrounded."
+        },
+        "second": {
+          "en": "The break happens, but the retreat is held off. You stay in the rubble, unable to find the quiet that would help you heal; the shock drags on without a pause."
+        },
+        "both": {
+          "en": "Neither the rest nor the break is fully felt. Life feels stuck in a low-grade tension where you cannot recover and cannot move. One small, clear action is needed to break the loop."
+        }
+      },
+      "jungian": {
+        "en": "The retreat is the psyche's way of gathering itself, but it can become a stagnation if it is not balanced by outward movement. The sudden break is the enantiodromia, the turn into the opposite: the quiet mind eventually bursts with what it has been holding back. This is the transcendent function at work, pushing the psyche towards a new balance."
+      }
+    }
+  ]
+}
