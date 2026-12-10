@@ -209,7 +209,7 @@ def pt_checks(s, path, errs, sentence=True):
         ('{' in s or '}' in s, 'braces (no {a|o|e} variants in combos)'),
     ]
     errs.extend(f'{path}: {msg}' for bad, msg in checks if bad)
-    if m := re.search(r'(?<![\w-])(\w+)\s+\1(?!\w)', s, re.I):  # "Pergunte-se se" is fine
+    if m := re.search(r'(?<![\w-])(?!para para\b)(\w+)\s+\1(?!\w)', s, re.I):  # "Pergunte-se se", "não para para" are fine
         errs.append(f'{path}: doubled word "{m[0]}"')
     if m := PT_NOT_BR.search(s):
         errs.append(f'{path}: "{m[0]}" is not Brazilian Portuguese (or is English)')
