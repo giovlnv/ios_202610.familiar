@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "pents07",
+      "title": {
+        "en": "Count the cost of the chain"
+      },
+      "keywords": {
+        "en": [
+          "Weigh the chain's weight",
+          "Stocktaking in captivity",
+          "Assess the dependency",
+          "Calculations in the dark"
+        ]
+      },
+      "summary": {
+        "en": "You are tied to a habit or a person, and you pause to see what it costs. The appraisal is clear: the dependency brings comfort, but it drains your time and energy. You stand in the cellar with your ledger, deciding whether the comfort is worth the price of your freedom."
+      },
+      "negative": {
+        "en": "You calculate but stay because the numbers are familiar. The appraisal becomes an excuse to remain, treating the chain as a permanent tax rather than a choice."
+      },
+      "advice": {
+        "en": "Name the exact cost: the hours lost, the money spent, the joy traded. Let the true figure decide whether you stay or slip off the chain."
+      },
+      "reversed": {
+        "first": {
+          "en": "The dependency is there, but you are refusing to look at it. You go through the motions of work or the relationship while ignoring the real drain, delaying the moment you have to count."
+        },
+        "second": {
+          "en": "You take stock, but the appraisal is clouded by shame. You see the chain is heavy, yet you cannot see your own part in keeping it on; the numbers are there, but the meaning is hidden."
+        },
+        "both": {
+          "en": "The habit and the assessment are both stuck. You feel the weight but cannot see the cost, and you cannot see the cost so you cannot feel the weight. A clear, honest conversation with a trusted friend can bring the numbers into focus."
+        }
+      },
+      "jungian": {
+        "en": "The Devil represents the shadow, the raw instincts and desires we hide from ourselves, while the Seven of Pentacles is the ego's attempt to manage them through careful work. Here you are trying to apply the persona's logic to the shadow's chaos: counting the hours of distraction as if they were honest labour. Individuation requires admitting that the shadow is not a mistake to be managed, but a force to be integrated."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "m15",
+      "title": {
+        "en": "The fruit reveals the trap"
+      },
+      "keywords": {
+        "en": [
+          "Appraisal turning to addiction",
+          "What you grow holds you",
+          "Harvest becomes a chain",
+          "The comfort of the cage"
+        ]
+      },
+      "summary": {
+        "en": "You have tended your work or your relationship, and the results are undeniable: money, status, a steady partner. Yet in the quiet moment of appraisal, you realise the comfort is a trap. The fruit you grew now binds you to the bush, and you cannot leave because you have invested everything in it."
+      },
+      "negative": {
+        "en": "You stay because of what you have already put in, not because you want to be there. The sunk cost becomes the chain, and you guard a life that no longer serves you."
+      },
+      "advice": {
+        "en": "Ask if the fruit is still sweet, or if you are only guarding the bush. Consider what you would do if you had nothing to lose, and let that answer guide you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The appraisal is delayed or incomplete, so the dependency deepens in the background. You keep working or loving without checking if it is feeding you or draining you."
+        },
+        "second": {
+          "en": "You see the trap, but you are too tired to break it. The chains are loose, but the energy to slip off them is low; rest first, then decide."
+        },
+        "both": {
+          "en": "The assessment is stalled and the bond is stuck. You are neither growing nor breaking free, living in a grey area of half-measures. A small, decisive action, like a single honest conversation, can break the inertia."
+        }
+      },
+      "jungian": {
+        "en": "This is the senex archetype, the old man of structure and accumulation, falling prey to the shadow's raw desire. You have built a world of order and security, but the Devil shows that the very structure has become a prison of your own making. The gift is the awareness that the world you built is not the world you must stay in; the shadow is the fear that without the structure, you are nothing."
+      }
+    }
+  ]
+}

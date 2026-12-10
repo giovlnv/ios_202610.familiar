@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "pents14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "pents14",
+      "title": {
+        "en": "The appetite for security"
+      },
+      "keywords": {
+        "en": [
+          "Greed as comfort",
+          "Material chains",
+          "Wealth to fill the dark",
+          "Stability bought with desire"
+        ]
+      },
+      "summary": {
+        "en": "A hidden craving for safety drives you towards the bank vault. You stack the savings and buy the sturdy house, yet the real need is to stop feeling small. The chain is the belief that you must own more to be whole, so you work harder to keep the cellar door shut."
+      },
+      "negative": {
+        "en": "You confuse the comfort of the cage with freedom. The more you accumulate to quiet the fear, the heavier the responsibility becomes, and the harder it is to let go."
+      },
+      "advice": {
+        "en": "Look at what you are hoarding and ask if it is for life or for fear. Spend something on yourself this week that does not add to your net worth."
+      },
+      "reversed": {
+        "first": {
+          "en": "The craving is there but you are resisting it, so the anxiety leaks out as irritability. You try to ignore the need for security and feel restless in your own home."
+        },
+        "second": {
+          "en": "The security is real, but the satisfaction is thin. You have the money and the house, yet the old emptiness remains; the success feels like a costume."
+        },
+        "both": {
+          "en": "The desire and the reward are both stalled. You are stuck in a loop of wanting and having without feeling it; try a small risk to break the routine."
+        }
+      },
+      "jungian": {
+        "en": "Here the shadow appears as the insatiable ego, terrified of being less than it appears. Jung saw the persona as the mask we wear for the world, and here the mask is the successful provider who must never show lack. The gift is the raw energy of the will to survive; the shadow is the greed that mistakes possession for the Self."
+      }
+    },
+    {
+      "first": "pents14",
+      "second": "m15",
+      "title": {
+        "en": "The golden cage"
+      },
+      "keywords": {
+        "en": [
+          "Comfort becoming a trap",
+          "Lethargy in luxury",
+          "Security as a shackle",
+          "Flesh that holds back"
+        ]
+      },
+      "summary": {
+        "en": "A comfortable routine starts to weigh you down, turning success into a habit you cannot break. The body's desire for ease keeps you in the chair, and the chain is the fear of losing the view. You stay exactly where you are, trading potential for the safety of the known."
+      },
+      "negative": {
+        "en": "Success turns into stagnation. You trade your potential for a comfortable chair and tell yourself it is peace, when it is really a slow surrender to the flesh."
+      },
+      "advice": {
+        "en": "Move your body and change one part of your routine today. Step out of the golden comfort zone before you forget what it feels like to struggle."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stability is shaky, and the fear of loss drives you to cling. You hold on to the job or the relationship too tightly, and the grip shows."
+        },
+        "second": {
+          "en": "The comfort is real, but you are stuck in it. You know you could grow, but the pull of the familiar is too strong to break this week."
+        },
+        "both": {
+          "en": "The comfort and the trap are both active. You are suspended in a state of comfortable waiting; do something physical to remind yourself you are not a statue."
+        }
+      },
+      "jungian": {
+        "en": "This is the senex archetype, the old man who wants order and permanence above all else. Jung saw the senex as the structure that keeps chaos out but also keeps life in. The shadow is the puer, the eternal youth who wants to fly, now trapped by the very weight the senex built. Individuation requires letting the structure breathe."
+      }
+    }
+  ]
+}

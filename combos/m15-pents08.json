@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "pents08",
+      "title": {
+        "en": "Work as a heavy chain"
+      },
+      "keywords": {
+        "en": [
+          "Compulsion in the craft",
+          "Obsessive routine",
+          "Working to survive",
+          "Pentacles as bondage"
+        ]
+      },
+      "summary": {
+        "en": "A dependency has already taken hold, and it channels itself into the daily grind. The routine becomes a way to numb the fear, not a path to mastery. You engrave the same pentacle hour after hour, driven by a need to earn your keep rather than love of the material."
+      },
+      "negative": {
+        "en": "The work feels like a debt that never clears. You stay late, skip holidays, and let the chains tighten, mistaking exhaustion for virtue because the alternative is facing the emptiness behind the desk."
+      },
+      "advice": {
+        "en": "Slip the chain before the hammer strikes. Ask whether you are working because you want to, or because you are afraid to stop."
+      },
+      "reversed": {
+        "first": {
+          "en": "The compulsion is internal, perhaps a fear of scarcity, but the work itself is steady and grounded. You keep the routine, but the chains feel lighter; the habit is holding you together, not breaking you."
+        },
+        "second": {
+          "en": "The drive is there, but the routine is stalled or forced. You go through the motions of engraving, but the pentacles hang lifeless on the post; the work has become a hollow ritual without real meaning."
+        },
+        "both": {
+          "en": "The compulsion and the routine are both stuck. You are grinding away in a loop that leads nowhere, too tired to break free and too anxious to rest. Step back from the bench to see the full shape of the chain."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the public face of competence, can harden into a mask that hides the shadow. Here the craftsman's skill becomes a defence against the raw, instinctual self, a way to stay in the light of productivity. Individuation requires acknowledging the shadow's hunger without letting it dictate every move."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m15",
+      "title": {
+        "en": "The master's hidden trap"
+      },
+      "keywords": {
+        "en": [
+          "Skill revealing the chain",
+          "Routine becoming a cage",
+          "Mastery with a cost",
+          "The devil in the details"
+        ]
+      },
+      "summary": {
+        "en": "A solid routine and earned skill settle in, but the comfort of the bench starts to feel like a cell. The chain slips on slowly: you trade freedom for security, and the world outside the workshop fades. You realise too late that the mastery you sought has become your only world."
+      },
+      "negative": {
+        "en": "Success breeds isolation. You may cling to the familiar weight of your tools and the predictable pattern, refusing to step into the unknown even when your soul is starving for it."
+      },
+      "advice": {
+        "en": "Take the hammer down and look out the window. Use your skill to build a door, not a wall, and step into the dark to see what else you are."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine is still forming, but the pull towards dependency is delayed or hidden. You are learning, but you may not yet see the chains; the trap is set but not yet sprung."
+        },
+        "second": {
+          "en": "The work is done, but the dependency it created is resisted or denied. You want to leave the bench but feel you cannot afford to; the chain is loose, but you are still standing there."
+        },
+        "both": {
+          "en": "The skill and the dependency are both held back. You are not quite a master, nor quite free; the routine is unfinished, and the chains are waiting. Do one thing that is purely for you, not for the work."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the archetype of order and structure, builds the world of the workshop. But when the senex dominates, the puer, the inner child who seeks freedom and play, is chained in the cellar. This order asks you to break the structure you made and let the wilder self breathe."
+      }
+    }
+  ]
+}
