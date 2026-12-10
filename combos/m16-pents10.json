@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents10",
+      "title": {
+        "en": "Shattered foundations, solid ground"
+      },
+      "keywords": {
+        "en": [
+          "Collapse revealing legacy",
+          "Lightning striking the family home",
+          "Truth that protects",
+          "Inheritance after crisis"
+        ]
+      },
+      "summary": {
+        "en": "A sudden break in the family business or a household argument tears down a structure that was built on pride or habit. The lightning hits the roof, but it also clears the rot. What remains is the true inheritance: the bonds and resources that actually matter, not the image of them."
+      },
+      "negative": {
+        "en": "The shock can feel like ruin at first. You might mistake the loss of the old setup for the loss of everything, or cling to the rubble of a tradition that no longer fits."
+      },
+      "advice": {
+        "en": "Wait for the dust to settle before deciding what is broken. Separate the family legacy from the family ego, and keep only what holds weight."
+      },
+      "reversed": {
+        "first": {
+          "en": "The upheaval is held inside the home, a quiet crisis kept from the wider family. You feel the strain but keep the curtains drawn; the legacy is safe but the pressure is building."
+        },
+        "second": {
+          "en": "The collapse happens, but the family support is delayed or hidden. You are left standing in the debris without the security you expected; the foundation is there but you cannot see it yet."
+        },
+        "both": {
+          "en": "The crisis and the comfort are both kept private, perhaps to protect a reputation. The truth is buried under the family name; it takes a brave conversation to bring the real support to light."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the public face of the family or business, is struck by the lightning of the unconscious. Jung saw this as the ego's attempt to maintain a false order when the psyche demands a new one. The Tower is the necessary destruction of that mask, allowing the Self to rest on something more authentic than social standing or inherited status."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m16",
+      "title": {
+        "en": "The roof gives way"
+      },
+      "keywords": {
+        "en": [
+          "Security turned upside down",
+          "Family wealth exposed",
+          "Sudden loss of status",
+          "Legacy under fire"
+        ]
+      },
+      "summary": {
+        "en": "Years of building a comfortable life, a safe house, and a steady career rest on a crack in the foundation. Then the lightning strikes: a legal dispute, a market crash, or a betrayal by a relative. The structure you trusted collapses, and you are left to see what was real and what was only decoration."
+      },
+      "negative": {
+        "en": "The fall is steep and public. You may blame others for the disaster, or feel that your lifetime of work has been wiped out in a single afternoon."
+      },
+      "advice": {
+        "en": "Do not try to rebuild the old house immediately. Stand in the open air and assess the damage; the truth is more valuable than the comfort you lost."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stability was an illusion, and the collapse is overdue. You have been clinging to a family narrative that no longer holds; the crash is actually a relief from the strain of keeping it up."
+        },
+        "second": {
+          "en": "The crisis is real, but the response is held back. You are waiting for the other shoe to drop, or the family is in denial about the damage; the storm is coming but has not hit yet."
+        },
+        "both": {
+          "en": "The comfort is gone and the shock is delayed, leaving you in a limbo of uncertainty. You cannot fully enjoy what you have, nor can you fully face what you lost; clear the air to move forward."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the archetype of structure and tradition, builds the tower, but the shadow is the rigidity that hides the truth. When the house of cards falls, the ego is forced to confront what it has been denying about its own vulnerability. Individuation requires this fall, because the true Self is not built on external security but on inner resilience."
+      }
+    }
+  ]
+}

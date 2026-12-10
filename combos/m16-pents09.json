@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents09",
+      "title": {
+        "en": "The ruin clears for harvest"
+      },
+      "keywords": {
+        "en": [
+          "Sudden release of effort",
+          "Storm revealing true value",
+          "Freedom after collapse",
+          "Solitude as reward"
+        ]
+      },
+      "summary": {
+        "en": "A sudden blow strips away a structure you relied on: a job vanishes, a shared home falls through the floor, or a belief that held you safe shatters. The chaos leaves you alone but unburdened, standing in a garden you can finally tend. The collapse was necessary to stop the slow drain, and now you can harvest what remains."
+      },
+      "negative": {
+        "en": "You may view the loss as a disaster rather than a clearing. The shock leaves you feeling exposed and unsure how to rebuild, mistaking the empty space for failure instead of room to grow."
+      },
+      "advice": {
+        "en": "Do not rush to rebuild the old walls. Sit in the quiet that follows the crash and notice what you actually need to sustain yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collapse is private, a slow leak in the foundation rather than a lightning strike. You feel the instability but keep the facade intact, delaying the harvest until the garden is truly ready."
+        },
+        "second": {
+          "en": "Your careful routine is shaken by a minor, unexpected event. The disruption is small, but it rattles your sense of security and forces you to question your solitary comfort."
+        },
+        "both": {
+          "en": "The external structure is already gone, and your inner sense of security is also stalled. You are waiting for a sign that the ground is safe enough to plant again."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the public face or role you play for safety, is struck by lightning and falls. This is the ego's necessary humbling, clearing the way for the Self, the whole psyche, to emerge. The shadow here is the pride that built the tower in the first place, mistaking isolation for independence. Individuation begins when you stop defending the facade and tend the garden within."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "m16",
+      "title": {
+        "en": "The cost of keeping watch"
+      },
+      "keywords": {
+        "en": [
+          "Discipline pushed to breaking",
+          "Security shattered by pride",
+          "The price of solitude",
+          "Vigilance meets chaos"
+        ]
+      },
+      "summary": {
+        "en": "Years of building a comfortable, self-reliant life have reached a breaking point: the career, the savings, the quiet garden. But the vigilance required to keep it perfect becomes a prison, and the weight snaps. An external shock or a sudden internal realisation breaks the structure, leaving the carefully tended assets scattered in the rubble."
+      },
+      "negative": {
+        "en": "You may have built your life on a fragile ego, mistaking control for safety. When the fall comes, it feels like total ruin because you refused to see the cracks in your foundation."
+      },
+      "advice": {
+        "en": "Accept the fall as a release from the effort of holding everything together. Let the old security break so you can find a sturdier way to stand."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your routine is fraying, but you refuse to let go. You cling to the garden despite the signs that it is no longer nourishing, delaying the inevitable collapse."
+        },
+        "second": {
+          "en": "The collapse is delayed or held at bay by sheer will, but the strain is visible. You are standing in the wreckage, pretending the roof is still intact."
+        },
+        "both": {
+          "en": "The structure is crumbling and your sense of safety is also compromised. The isolation that once felt like freedom now feels like being trapped in a broken room."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the old man of order and control, builds the tower of security, but his rigidity invites the enantiodromia, the turn into its opposite. The discipline that once protected you becomes the very thing that isolates and blinds you. The shadow is the fear that without your carefully curated achievements, you are nothing. The lightning reveals that the Self does not need the fence to be whole."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents07",
+      "title": {
+        "en": "Assess the wreckage"
+      },
+      "keywords": {
+        "en": [
+          "Shock followed by pause",
+          "Clear vision after collapse",
+          "Evaluations from the rubble",
+          "New standards after loss"
+        ]
+      },
+      "summary": {
+        "en": "The sudden collapse clears the clutter, leaving only what remains standing. In the quiet that follows, you stop to assess the damage: the job lost, the house damaged, the belief shattered. You look at the ruins with fresh eyes and decide what to rebuild and what to leave in the dirt."
+      },
+      "negative": {
+        "en": "You may stare at the broken pieces without knowing what to do. The shock wears off, leaving a dull paralysis where you keep checking the damage instead of making a plan."
+      },
+      "advice": {
+        "en": "Stand in the ruins and take stock. Look at what is still useful and what is debris, then choose one small thing to plant in the cleared ground."
+      },
+      "reversed": {
+        "first": {
+          "en": "The upheaval is felt inside, but the structure holds for now. You are assessing a situation that has not yet fully broken, worrying about cracks that may never widen."
+        },
+        "second": {
+          "en": "The collapse happens, but the pause is delayed or restless. You cannot sit still to evaluate; you rush into the next task to avoid looking at what fell."
+        },
+        "both": {
+          "en": "The disruption is muted and the assessment is stuck. Nothing has fully landed, and you are too tired to decide what to keep. Wait for the dust to settle before you start digging."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the public face you present to the world, is often the first thing to fall in a Tower moment. The Seven of Pentacles shows the ego taking stock of what remains once the illusion is gone. This is a moment of individuation, where you stop performing for others and start building a life that matches your true nature. The shadow here is the fear of having nothing left to show, or mistaking the rubble for the end of your worth."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "m16",
+      "title": {
+        "en": "Waiting until the wall gives way"
+      },
+      "keywords": {
+        "en": [
+          "Patience snapping",
+          "Growth interrupted",
+          "Sudden audit of value",
+          "The long wait broken"
+        ]
+      },
+      "summary": {
+        "en": "The garden has grown slowly, and you have watched it with patience. Then the roof caves in, or the market crashes, or the partner leaves without warning. The slow growth is interrupted by a sudden blow that forces you to re-evaluate everything you thought was safe."
+      },
+      "negative": {
+        "en": "You stayed too long in the waiting room. The impatience that built up while you watched the slow growth turns into a shock when the end finally comes, leaving you unready."
+      },
+      "advice": {
+        "en": "Do not wait for the perfect moment to harvest. If the work is done, take it now, before the weather turns or the structure weakens."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are stuck in a loop of assessment, never quite ready to act. The collapse is held off by hesitation, but the pressure builds until the delay itself becomes the disaster."
+        },
+        "second": {
+          "en": "The pause ends in a sudden break, but you are not prepared for the change. You wanted a slow harvest, but the ground gave way, and now you must deal with the shock."
+        },
+        "both": {
+          "en": "The assessment is confused and the collapse is internal. You feel the structure failing but cannot see what to rebuild. Stop looking at the bush and check the foundation."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the archetype of order and patience, meets the sudden force of the unconscious in this pair. The long wait for results represents the ego's desire for control and predictable growth. The Tower is the eruption of that which was ignored, the shadow of impatience breaking through the disciplined facade. Individuation requires you to accept that your careful plans can be overturned, and that true growth often comes from the unexpected ruin."
+      }
+    }
+  ]
+}

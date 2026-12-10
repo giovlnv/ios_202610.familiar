@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents04",
+      "title": {
+        "en": "Cling to the rubble"
+      },
+      "keywords": {
+        "en": [
+          "Shock followed by hoarding",
+          "Security after the fall",
+          "Gripping the last coin",
+          "Refuge in isolation"
+        ]
+      },
+      "summary": {
+        "en": "The sudden event hits first: redundancy, a house fire, or a relationship ending in anger. When the dust settles, the instinct is to clutch whatever survived. You retreat into your home or your savings, keeping the door locked tight against the world until the shock fades."
+      },
+      "negative": {
+        "en": "The safety you seek becomes a cage. You may refuse to look for a new job or let friends in because you are still braced for the next blow, mistaking isolation for peace."
+      },
+      "advice": {
+        "en": "Secure the essentials, then open the door. Share one piece of good news with a friend today to remind yourself that the sky is not falling again."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shock is quieter or kept private, but the need to hold on is strong. You feel the ground shift beneath you and retreat to your corner, guarding your routine against a change you cannot quite name."
+        },
+        "second": {
+          "en": "You hold tight, but the collapse is held off by luck or stubbornness. The structure stands, but you are exhausted from the effort of keeping it upright, and one strong wind could finish the job."
+        },
+        "both": {
+          "en": "The disruption is stalled and the grip is loose. You are neither crashing nor securing, but drifting in a low-level anxiety. Decide on one small thing to stabilise, rather than waiting for the other shoe to drop."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the public face we show the world, is struck by lightning and falls. In response, the ego retreats to the most basic material security, trying to rebuild a sense of self from the ground up. This is the senex archetype hardening its borders after a blow to its authority. The gift is that you learn what truly matters; the shadow is the fear that without your possessions, you are nothing."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "m16",
+      "title": {
+        "en": "The grip breaks"
+      },
+      "keywords": {
+        "en": [
+          "Control lost to chaos",
+          "Structure giving way",
+          "Forced release of wealth",
+          "Pride brought low"
+        ]
+      },
+      "summary": {
+        "en": "Years of holding your ground, guarding the job title and the savings account, end when the lightning strikes. The contract is cancelled or the argument shatters your certainty in a single moment. What you guarded so carefully falls, leaving you exposed on the rock."
+      },
+      "negative": {
+        "en": "The collapse comes because the structure was too rigid. You resisted the natural flow of life until it snapped, and now you face the mess without the cushion you thought you had built."
+      },
+      "advice": {
+        "en": "Stop trying to hold the pieces together. Let the old shape break so you can see what is left, and use it to build something that can bend."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your grip is slipping, but you are resisting the change. You feel the loss coming and tighten your hold, which only makes the eventual fall harder. Loosen your fingers before the object flies out of your hands."
+        },
+        "second": {
+          "en": "The collapse is delayed or contained, but the fear of it is real. You stay in your tower, waiting for the crack that has not yet appeared, unable to enjoy the safety you have already secured."
+        },
+        "both": {
+          "en": "The hold is loose and the collapse is stalled. You are in a state of suspension, neither letting go nor feeling secure. Take a risk with one small thing to shake off the stagnation."
+        }
+      },
+      "jungian": {
+        "en": "The ego identifies with its possessions as if they were its bones, and the Tower is the shock that proves they are not. This is the nigredo of material life, the dark night where the familiar world dissolves. The shadow here is the pride that believes we can control the uncontrollable. Individuation begins when you realise you are the one watching the tower fall, not the tower itself."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents05",
+      "title": {
+        "en": "Sudden ruin in the snow"
+      },
+      "keywords": {
+        "en": [
+          "Collapse into lack",
+          "Loss of status and warmth",
+          "The crash that leaves you cold",
+          "Stranded by the fall"
+        ]
+      },
+      "summary": {
+        "en": "The structure holding your life together comes down all at once. You are left standing in the snow, exposed to the cold with no roof and no status. The sudden shock of the collapse leads directly into the hardship of being without support."
+      },
+      "negative": {
+        "en": "The shock leaves you shivering and unable to think. You may stare at the rubble of your old security and forget to look for the window of help that is right beside you."
+      },
+      "advice": {
+        "en": "Stop looking at the broken pieces. Look up at the lit window nearby, and ask the first person you see for a cup of tea or a spare blanket."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collapse is felt inside but not visible outside. You know the structure is cracking, and the fear of the cold is already making you huddle in isolation, even if nothing has fallen yet."
+        },
+        "second": {
+          "en": "The ruin happens, but the hardship is kept private. You are standing in the snow alone, hiding your lack from the world, refusing to let anyone see that you have fallen."
+        },
+        "both": {
+          "en": "The fall is stalled and the cold is kept inside. You are stuck in the limbo between the crash and the relief, shivering in the dark without a clear path to warmth."
+        }
+      },
+      "jungian": {
+        "en": "The Tower is the ego's persona, the public face of stability, being struck down by the unconscious. The Five of Pentacles shows the ego left standing in the snow, feeling vulnerable and stripped of its role. Individuation begins when you stop trying to rebuild the old tower and start looking for the light that was always there."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m16",
+      "title": {
+        "en": "The cold that finally breaks"
+      },
+      "keywords": {
+        "en": [
+          "Hardship triggering change",
+          "Cold forcing a break",
+          "Refusal to leave the snow",
+          "Shaking off the stagnation"
+        ]
+      },
+      "summary": {
+        "en": "Long suffering in the snow finally becomes too much to bear, and something inside snaps. The discomfort triggers a sudden break, shattering the routine that kept you cold and isolated. What felt like a permanent winter ends in a flash of lightning."
+      },
+      "negative": {
+        "en": "You stay in the cold because it is familiar, waiting for the break to happen to you. When it finally comes, it is messy and violent, leaving you more confused than before."
+      },
+      "advice": {
+        "en": "Stop waiting for the snow to stop. Turn your face towards the light, open the door yourself, and let the change happen on your terms."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is internal and unnoticed. You feel the cold but do not admit it, so the eventual break comes as a surprise rather than a relief."
+        },
+        "second": {
+          "en": "The change happens, but it is delayed or held back. You step out of the snow but hesitate at the threshold, unsure whether to stay in the cold or enter the warmth."
+        },
+        "both": {
+          "en": "The cold is felt and the change is stuck. You are neither leaving the snow nor breaking out of it. One small step towards the light is all that is needed to start the process."
+        }
+      },
+      "jungian": {
+        "en": "The Five of Pentacles represents the ego in its state of lack, cut off from the source of nourishment. The Tower is the moment the unconscious forces a rupture in that state. This is the nigredo, the dark night of the soul, where the old identity dissolves so a new one can emerge from the rubble."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "swords12",
+      "title": {
+        "en": "Clear the way, charge in"
+      },
+      "keywords": {
+        "en": [
+          "Ruins as launchpad",
+          "Sudden clarity in motion",
+          "Leaping from the wreckage",
+          "Riding the shockwave"
+        ]
+      },
+      "summary": {
+        "en": "The collapse hits first: the contract is voided, the argument explodes, the structure fails. The dust has barely settled before you are already on the move. The Knight of Swords turns that shock into momentum, charging towards the new opening with a sharp, focused mind."
+      },
+      "negative": {
+        "en": "You run before you look down. The adrenaline from the crash makes you reckless, cutting through the debris without seeing the jagged edges that still need to be cleared."
+      },
+      "advice": {
+        "en": "Use the shock to fuel a clear decision. Identify the one best path in the wreckage and take it without hesitation, but keep your eyes on the ground."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collapse is internal or delayed, but the charge is frantic. You feel the old structure cracking and rush to escape, perhaps moving too fast for a problem that has not fully broken yet."
+        },
+        "second": {
+          "en": "The crash happens, but the charge is blocked or too blunt. You try to force your way out of a situation that has already fallen, meeting resistance where there should be open space."
+        },
+        "both": {
+          "en": "The fall is stalled and the charge has no direction. You are stuck in the debris, unable to finish the collapse or move forward. Pause and clear the immediate obstacle before making the next move."
+        }
+      },
+      "jungian": {
+        "en": "The ego's old form (the Tower) is shattered by the unconscious (lightning), and the psyche responds with aggressive rationality (the Knight). This is the mind trying to impose order on chaos through sheer force of will. The shadow is the fanatic who charges at every shadow, mistaking speed for progress. True integration requires stopping to see what the ruins reveal."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m16",
+      "title": {
+        "en": "The charge hits the wall"
+      },
+      "keywords": {
+        "en": [
+          "Blind speed meets reality",
+          "Crashing through the illusion",
+          "Impact from a sprint",
+          "Sudden stop at the end"
+        ]
+      },
+      "summary": {
+        "en": "Single-minded focus drives you forward, ignoring the warnings and the terrain. The speed is impressive, but the foundation was weak. You hit the solid wall of truth at full gallop, and the impact shatters the illusion you were riding on."
+      },
+      "negative": {
+        "en": "Impatience destroys what you meant to save. The crash is unnecessary because you refused to slow down, and the damage to your confidence or your body may take time to heal."
+      },
+      "advice": {
+        "en": "Check your speed against the reality in front of you. Pull up the reins before you reach the limit, so the break is a choice rather than a collision."
+      },
+      "reversed": {
+        "first": {
+          "en": "The charge is held back or turned inward, but the crash is inevitable. You are building up pressure in silence, and when it finally breaks, it will be sudden and total."
+        },
+        "second": {
+          "en": "The charge happens, but the collapse is quiet or private. You move forward and find the structure hollow inside; the break is a revelation rather than a disaster."
+        },
+        "both": {
+          "en": "The speed is dull and the break is stuck. You are going through the motions without impact, waiting for a collapse that refuses to happen. Re-evaluate your direction; you may be charging at the wrong thing."
+        }
+      },
+      "jungian": {
+        "en": "The Knight represents the persona, the public face of competence and drive, rushing towards a goal. The Tower is the moment the persona fails to match the inner reality, a nigredo where the old identity is stripped away by force. The gift is the forced return to the Self, but the shadow is the senex who keeps charging even when the path is gone."
+      }
+    }
+  ]
+}
