@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "swords06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "swords06",
+      "title": {
+        "en": "Luck carries you away"
+      },
+      "keywords": {
+        "en": [
+          "Fate takes the helm",
+          "Moving by the current",
+          "Leaving the shore behind",
+          "Quiet arrival"
+        ]
+      },
+      "summary": {
+        "en": "A turn of fortune opens a path you did not choose, and the current takes you towards calmer water. The job moves to a new city, or a chance meeting ends a difficult chapter. The Wheel turns, and the Six of Swords follows, carrying the essential part of you across the distance."
+      },
+      "negative": {
+        "en": "You drift rather than steer. The passage is quiet, but you may feel like a passenger in your own life, leaving without really deciding to go."
+      },
+      "advice": {
+        "en": "Accept the shift without fighting it. Pack what you need, leave the heavy baggage, and trust the water to take you where you are going."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change is stalled, so you stay in the rough water a little longer. You know the turn is coming, but the ferry does not leave; use the delay to check your supplies."
+        },
+        "second": {
+          "en": "You try to move on, but the luck has not turned in your favour. The destination feels distant and the crossing is slower than expected; keep your balance."
+        },
+        "both": {
+          "en": "Neither the turn nor the crossing is moving. You are stuck in the middle of a life phase, waiting for a sign that never arrives. Do one small practical thing to break the stillness."
+        }
+      },
+      "jungian": {
+        "en": "The Wheel represents the archetypal flow of the Self, the great cycle that moves the ego from one stage to the next. The Six of Swords is the ego's acceptance of this movement, a quiet submission to the larger pattern. The gift is peace through surrender; the shadow is the senex who stands on the bank and refuses to board the boat."
+      }
+    },
+    {
+      "first": "swords06",
+      "second": "m10",
+      "title": {
+        "en": "The crossing turns the page"
+      },
+      "keywords": {
+        "en": [
+          "Transition into change",
+          "Leaving to find luck",
+          "New direction, new luck",
+          "The next turn"
+        ]
+      },
+      "summary": {
+        "en": "You have made the quiet crossing, leaving the old house or the old relationship behind. Now that you are on the far shore, the Wheel of Fortune begins to turn, bringing a new job offer, a new friend, or a sudden shift in mood. The move you made sets the stage for the next cycle."
+      },
+      "negative": {
+        "en": "The crossing feels like a delay before the real action. You wait for the luck to arrive, but you may have left your own agency on the far shore."
+      },
+      "advice": {
+        "en": "Stand on the new shore and look around. Notice the signs of the coming turn, and be ready to take the wheel when it appears."
+      },
+      "reversed": {
+        "first": {
+          "en": "The move happens, but you carry your doubts with you. The change is physical, but the luck does not feel like it has arrived yet; be patient."
+        },
+        "second": {
+          "en": "You have arrived, but the Wheel is spinning wildly. New changes come faster than you can adjust; keep your footing and do not overcommit."
+        },
+        "both": {
+          "en": "The crossing is hesitant and the turn is blocked. You are stuck between the old shore and the new, waiting for the current to pick up. Take a step forward anyway."
+        }
+      },
+      "jungian": {
+        "en": "Here the ego completes a stage of individuation by leaving the known world, and the Wheel marks the entry into a new phase of development. The crossing is the conscious decision to move; the Wheel is the unconscious response, the next challenge or opportunity the psyche presents. The shadow is the fear of the unknown that keeps the boat in the shallows."
+      }
+    }
+  ]
+}

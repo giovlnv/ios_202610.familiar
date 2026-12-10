@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "swords07",
+      "title": {
+        "en": "Luck that requires a plan"
+      },
+      "keywords": {
+        "en": [
+          "Timing meets strategy",
+          "Opportunity to steal",
+          "Fate rewards the clever",
+          "Stepping off the wheel"
+        ]
+      },
+      "summary": {
+        "en": "The cycle turns and a gap opens in the pattern. You see a chance to take what you need: a client, a promotion, a quiet exit from a noisy room. The Wheel offers the moment, but you must act with care to make it yours before the next rotation begins."
+      },
+      "negative": {
+        "en": "You may grab the opportunity but leave something important behind in the rush. The grin can turn to panic if you do not check your pockets for what matters."
+      },
+      "advice": {
+        "en": "Watch the pattern, then move when it shifts. Take what you need, but look back to ensure you have not left your conscience or your keys behind."
+      },
+      "reversed": {
+        "first": {
+          "en": "The opportunity arrives, but you are too cautious to take it. You watch the wheel turn and let the chance slip past because the timing feels slightly off."
+        },
+        "second": {
+          "en": "You have the plan ready, but the timing is wrong. Your strategy is sound, yet the world is not moving in the direction you need; wait for the wheel to turn."
+        },
+        "both": {
+          "en": "Neither the opportunity nor the strategy is clear. You feel stuck in a loop, unsure if you should act or wait. Trust that the cycle will right itself without your interference."
+        }
+      },
+      "jungian": {
+        "en": "The Wheel represents the Self, the centre of order and fate, while the Seven of Swords shows the ego acting with cunning to secure its place within that order. This is the trickster archetype stepping onto the stage of destiny, using wit rather than force to align with the greater pattern. The shadow is the fear that without your clever plan, you will be swept away by the turn of the wheel."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m10",
+      "title": {
+        "en": "The escape that changes fate"
+      },
+      "keywords": {
+        "en": [
+          "Breaking the cycle",
+          "Strategy meeting luck",
+          "A lucky break",
+          "Leaving the pattern behind"
+        ]
+      },
+      "summary": {
+        "en": "You slip away from a situation that has held you too long: a job that drains you, a relationship that has run its course. That small act of courage meets a turn of the wheel, and suddenly the path ahead is open. What felt like a secret escape becomes the beginning of a new, unexpected chapter."
+      },
+      "negative": {
+        "en": "The new luck may feel like a fluke. You might worry that you got away with something, or that the old cycle will return to collect what you left behind."
+      },
+      "advice": {
+        "en": "Take the step and trust the timing. Do not look back with fear, but do not assume the past is gone until the wheel has turned at least once more."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are still hiding or planning, but the wheel has already turned. The change is happening without you; you are caught in the old pattern while life moves on."
+        },
+        "second": {
+          "en": "You have escaped, but the change feels unstable or delayed. The new direction is there, yet it lacks the momentum you hoped for; keep your strategy sharp."
+        },
+        "both": {
+          "en": "The escape is stalled and the wheel is stuck. You feel trapped in a loop of planning and waiting. Break the silence and make one small move to restart the cycle."
+        }
+      },
+      "jungian": {
+        "en": "Here the persona, the social mask, slips away and meets the collective fate of the wheel. This is the individuation process where the ego stops performing for others and aligns with its own inner direction. The shadow is the fear of abandonment: that by stepping out of the group pattern, you will be left alone without the protection of the collective wheel."
+      }
+    }
+  ]
+}

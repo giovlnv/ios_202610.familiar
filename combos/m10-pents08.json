@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "pents08",
+      "title": {
+        "en": "Skill meets the turning wheel"
+      },
+      "keywords": {
+        "en": [
+          "Learning through change",
+          "Craft as a compass",
+          "Building in the storm",
+          "Steady hands, shifting ground"
+        ]
+      },
+      "summary": {
+        "en": "Life is changing faster than you can predict, so you turn to your work to find your footing. The routine of the workshop becomes your anchor while the world outside shifts: the project you are polishing is the one thing you can control. You learn the craft to survive the cycle, letting practice ground the chaos."
+      },
+      "negative": {
+        "en": "You bury yourself in the details to avoid the bigger changes happening around you. The work becomes a hiding place rather than a skill, and you miss the turning point because you are looking down at your bench."
+      },
+      "advice": {
+        "en": "Use your daily practice to stay steady while you figure out the new direction. Let your work be the place where you test your skills, not where you hide from the wind."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change is happening, but you are resisting the turn. You stay stuck in an old routine while the world moves on, or you feel that luck is running out and your skills no longer matter."
+        },
+        "second": {
+          "en": "The work itself is blocked or feels pointless. You put in the hours, but the cycle has already turned and your effort no longer lands where it should; the craft feels empty without the right timing."
+        },
+        "both": {
+          "en": "Neither the change nor the work is moving clearly. You are waiting for a sign that never comes, and the routine feels like a cage. Step away from the bench to see where the wheel is actually turning."
+        }
+      },
+      "jungian": {
+        "en": "The Sphinx on the Wheel represents the conscious mind facing the unknown, while the craftsman embodies the persona, the public face built through skill and discipline. Here, the persona is the defence against the chaos of fate: you become the master of your workshop to feel safe in a shifting world. The gift is that the work becomes a way to integrate the unconscious, but the shadow is the ego confusing its professional role with its true self."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m10",
+      "title": {
+        "en": "The finished piece meets the turn"
+      },
+      "keywords": {
+        "en": [
+          "Mastery meets the cycle",
+          "A shift in the craft",
+          "From discipline to luck",
+          "When the routine breaks"
+        ]
+      },
+      "summary": {
+        "en": "Years of careful practice have built a steady rhythm, but now the cycle turns. The market shifts, the client changes, or your own inspiration moves elsewhere, and you must let go of the routine you relied on. The discipline you built does not vanish; it becomes the foundation for whatever comes next."
+      },
+      "negative": {
+        "en": "You cling to the old way of working because the new direction feels like a loss. The refusal to adapt makes your hard-won skill feel like a trap, and you resist the change that could actually help you grow."
+      },
+      "advice": {
+        "en": "Take stock of what you have learned and trust it will serve you in the new phase. Do not fear the shift; let your discipline carry you through the uncertainty."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine is finally broken, but the change is delayed or private. You feel the shift coming, yet your work continues in a slightly different rhythm without the big announcement."
+        },
+        "second": {
+          "en": "The change arrives, but you are unprepared for it. Your skill was too narrow or too rigid, and the new cycle demands something you have not yet learned."
+        },
+        "both": {
+          "en": "The routine is stalled and the change is held back. You are waiting for the old work to finish before you move, but the wheel is already turning. Trust the shift and let the piece go."
+        }
+      },
+      "jungian": {
+        "en": "The craftsman represents the ego's mastery over the material world, while the Wheel signals the intrusion of the unconscious, the great cycle that swallows individual effort. This pair shows the moment the ego meets its limits, a classic confrontation with the senex, the old man who believes order is permanent. The gift is that the ego learns to accept the flow rather than fight it, but the shadow is the fear that without the work, the self has no value."
+      }
+    }
+  ]
+}

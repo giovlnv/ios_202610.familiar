@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "swords01",
+      "title": {
+        "en": "Luck sharpens into truth"
+      },
+      "keywords": {
+        "en": [
+          "Fate handing a blade",
+          "Sudden clarity",
+          "Cutting the cycle",
+          "Truth in the turn"
+        ]
+      },
+      "summary": {
+        "en": "A cycle turns and life hands you a tool to use the change. The shift might be a new job, a sudden move, or an unexpected meeting, and the Ace of Swords gives you the clarity to see what it means. You cut through the confusion that kept you stuck in the old pattern."
+      },
+      "negative": {
+        "en": "The truth can be sharp and cold. You may use that clarity to cut ties too quickly, treating a person or a situation like a problem to be solved rather than a life to be lived."
+      },
+      "advice": {
+        "en": "Take the change and look at it clearly. Name exactly what has shifted, and let that truth guide your next step."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change arrives, but your mind is foggy. You sense the turn but cannot see the way through; the cycle keeps spinning without the clarity needed to break it."
+        },
+        "second": {
+          "en": "The cycle turns, and the clarity that should come is blocked. You have the facts but miss the point, or the insight is delayed until the moment has passed."
+        },
+        "both": {
+          "en": "The turn is stalled and the mind is clouded. You feel the pressure of change but lack the mental sharpness to act. Wait for the fog to lift before you try to cut."
+        }
+      },
+      "jungian": {
+        "en": "The Wheel of Fortune brings the outer movement of fate, while the Ace of Swords represents the ego's intellect seising meaning from the chaos. Jung saw the union of these forces as a moment of individuation, where the conscious mind aligns with the deeper rhythm of the Self. The shadow here is the arrogance of the intellect, assuming that a sharp mind can control the wheel rather than cooperating with it."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "m10",
+      "title": {
+        "en": "A clear cut, then the turn"
+      },
+      "keywords": {
+        "en": [
+          "Decision that triggers change",
+          "Cutting to the chase",
+          "Clarity as catalyst",
+          "Truth sets the wheel in motion"
+        ]
+      },
+      "summary": {
+        "en": "A firm decision changes everything: you quit the job, end the relationship, or move to a new city. That single act of clarity kicks the wheel into motion, and life begins to turn in a new direction. The truth you spoke sets the cycle moving."
+      },
+      "negative": {
+        "en": "You cut the cord and are left drifting. The clarity was real, but it did not account for the larger cycle; you changed your mind but the world has already turned without you."
+      },
+      "advice": {
+        "en": "Let your clear decision be the start, not the end. Trust that the change you initiated will find its own shape."
+      },
+      "reversed": {
+        "first": {
+          "en": "The decision is yours, but it feels forced or incomplete. You try to cut through the situation with force, yet the change it triggers is delayed or goes wrong."
+        },
+        "second": {
+          "en": "The change comes, but your clarity is shaky. You thought you knew what you wanted, but the turn reveals you were wrong; accept that the wheel knows more than your initial thought."
+        },
+        "both": {
+          "en": "The decision is stuck and the turn is stuck. You are holding onto a clear idea that no longer fits the cycle. Let go of the specific outcome and trust the movement itself."
+        }
+      },
+      "jungian": {
+        "en": "Here the intellect, the Ace of Swords, acts as the hero who severs the tie to the past. Jung described the hero's task as cutting through the dragon of the unconscious to bring new consciousness into the world. The wheel then represents the persona, the public face that must adapt to the new reality. The gift is agency; the risk is the ego believing it controls the entire wheel."
+      }
+    }
+  ]
+}

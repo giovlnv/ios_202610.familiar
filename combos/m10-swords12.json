@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "swords12",
+      "title": {
+        "en": "Chance meeting a bold mind"
+      },
+      "keywords": {
+        "en": [
+          "Luck caught in the act",
+          "A sudden idea takes flight",
+          "Fate demands a sprint",
+          "Turning the wheel with speed"
+        ]
+      },
+      "summary": {
+        "en": "Fate opens a door you did not expect, and you walk through it without hesitation. The Knight of Swords seizes the moment with a swift idea, turning luck into action. You might take an unexpected train, accept a sudden job offer, or launch a project because the timing is perfect."
+      },
+      "negative": {
+        "en": "Impulse can masquerade as insight. You may sprint towards an opportunity without checking the ground, leaving a trail of burnt bridges or exhausted colleagues behind you."
+      },
+      "advice": {
+        "en": "Move fast but keep your eyes open. Trust the timing, but verify the details before you commit to the full sprint."
+      },
+      "reversed": {
+        "first": {
+          "en": "The cycle is turning, but the energy feels stuck or delayed. You see the opening but hesitate, or the opportunity arrives in a way you cannot quite grasp yet."
+        },
+        "second": {
+          "en": "The energy is there, but it is too thin. You make the move, yet the results are scattered or the momentum runs out before the finish line."
+        },
+        "both": {
+          "en": "Both the cycle and the drive are held back. You feel the pull of change and the urge to act, but something keeps you in place. Do one small thing today to break the static."
+        }
+      },
+      "jungian": {
+        "en": "The wheel represents the Self, the totality of the psyche moving through time, while the Knight of Swords is the intellect, the persona that seeks to control its path. This order shows the ego trying to steer the great turning of fate with sheer mental force. The risk is that the mind becomes so focused on speed that it misses the deeper rhythm of the cycle."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m10",
+      "title": {
+        "en": "The charge turns the wheel"
+      },
+      "keywords": {
+        "en": [
+          "Willpower shifting the tide",
+          "Action creating the turn",
+          "Breaking the cycle",
+          "Force meeting fate"
+        ]
+      },
+      "summary": {
+        "en": "You decide enough is enough and charge. A bold move, a sudden decision, or a sharp conversation changes the course of events. The Knight of Swords cuts through the routine and forces the Wheel of Fortune to turn, bringing a new phase into being through sheer momentum."
+      },
+      "negative": {
+        "en": "You might force a change that was not ready to happen. The wheel may turn back against you, or the cycle continues anyway, leaving you exhausted from the struggle."
+      },
+      "advice": {
+        "en": "Make your move, but accept the consequences. If the wheel turns against you, do not fight the current; let the change happen."
+      },
+      "reversed": {
+        "first": {
+          "en": "The energy is turned inward or blocked. You want to make a change, but your mind is tangled in doubt or indecision. The cycle waits while you argue with yourself."
+        },
+        "second": {
+          "en": "The change happens, but you resist it. You feel the turn of the wheel but try to hold the ground you charged to protect. It is a struggle between your will and the situation."
+        },
+        "both": {
+          "en": "Both the action and the change are stalled. You feel stuck in a loop, unable to act and unable to accept the flow. Break the stalemate by picking one small detail to change."
+        }
+      },
+      "jungian": {
+        "en": "The Knight of Swords is the hero archetype, the ego charging into the unknown, and the Wheel is the collective unconscious or fate. Here the hero tries to impose his will on the cycle, forcing a new beginning. This is the tension between the personal will and the greater pattern of the psyche."
+      }
+    }
+  ]
+}
