@@ -77,7 +77,7 @@ Two ways in:
 
 Install with **marsign** on ares (`giovlnv/linux_202610.marsign`): it signs the `.ipa` with the free Apple ID, installs it over Wi-Fi and re-signs it every week (`marsign-refresh.timer`). AltStore is no longer used.
 
-Every push to `main` runs [`checks.yml`](.github/workflows/checks.yml) (typecheck, lint with 0 warnings, iOS bundle) and then publishes an over-the-air update ([`ota.yml`](.github/workflows/ota.yml), EAS Update, runtime = app version). Only native changes need a new `.ipa`; they wait on a `reinstall` branch and bump `version` in `app.json`.
+Every push to `main` runs [`checks.yml`](.github/workflows/checks.yml) (typecheck, lint with 0 warnings, tests, iOS bundle). A push that changes what goes into the bundle (`src`, `assets`, `modules`, app config, package files) also publishes an over-the-air update ([`ota.yml`](.github/workflows/ota.yml), EAS Update, runtime = app version) after its own run of the checks; pushes touching only `.github`, `.claude`, `claude/`, docs, scripts, combos or markdown publish nothing. Only native changes need a new `.ipa`; they wait on a `reinstall` branch and bump `version` in `app.json`.
 
 ## Development
 
