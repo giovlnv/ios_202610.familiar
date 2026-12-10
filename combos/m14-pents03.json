@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "pents03",
+      "title": {
+        "en": "Patience that builds a team"
+      },
+      "keywords": {
+        "en": [
+          "Good collaboration grows slowly",
+          "Measure in shared work",
+          "Skills blended well",
+          "Calm leads the project"
+        ]
+      },
+      "summary": {
+        "en": "You are the steady one in any group: you listen, you do not rush, you mix ideas without taking sides. That makes you good at shared work, a kitchen renovation with a builder, a project at work, a choir. Different skills fit together, and the result is better than any one person could make."
+      },
+      "negative": {
+        "en": "Your peacekeeping works so well that nobody hears your own idea. The team uses your calm and forgets your craft."
+      },
+      "advice": {
+        "en": "In the next meeting or joint task, put forward one concrete suggestion of your own."
+      },
+      "reversed": {
+        "first": {
+          "en": "The steadiness is missing, so teamwork turns tense. People talk past each other. Slow the pace and agree on the plan before anyone starts working."
+        },
+        "second": {
+          "en": "You are balanced, but the collaboration falters: poor quality, unclear roles, someone not pulling their weight. Name the problem plainly before smoothing it over."
+        },
+        "both": {
+          "en": "Calm and cooperation both fail, and the shared work stops. Meet face to face, set one small goal together and finish it."
+        }
+      },
+      "jungian": {
+        "en": "Real cooperation asks the ego to share the stage with other people's strengths, a step towards individuation, becoming whole rather than merely impressive. Here inner balance makes that sharing natural. The gift is craft that grows through others. The shadow is the mediator who never gets credit and quietly resents it."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m14",
+      "title": {
+        "en": "Craft that learns balance"
+      },
+      "keywords": {
+        "en": [
+          "Skill meets moderation",
+          "Good work, sustainable pace",
+          "Teamwork finds its rhythm",
+          "Building without burning out"
+        ]
+      },
+      "summary": {
+        "en": "Your work is skilled and in demand: you are good at what you do and others ask for your help on a renovation, a website or a garden. The next step is pacing it, saying how many hours you can give, mixing paid work with rest, letting the team share the load. The work stays good because you stop overdoing it."
+      },
+      "negative": {
+        "en": "Diluting the standard to keep everyone happy. The project ends up average because nobody wanted to argue about quality."
+      },
+      "advice": {
+        "en": "Agree a clear schedule with the people you work with, including your own hours off."
+      },
+      "reversed": {
+        "first": {
+          "en": "The craft is shaky or unrecognised, so there is little to balance yet. Practise the skill first, then worry about pacing it."
+        },
+        "second": {
+          "en": "The work is good, but the pace goes wrong, with too many projects and no gaps. Cancel or postpone one commitment this month."
+        },
+        "both": {
+          "en": "Skill and balance both stall, and work feels like effort without result. Return to the part of the job you liked at the start and do it slowly for a while."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the role we show to the world, often forms around a skill: the reliable builder, the expert. Here that role is asked to soften so a fuller person can live behind it. Work done well and without strain is what this offers. The danger lies in identifying so much with the craft that rest feels like failure."
+      }
+    }
+  ]
+}

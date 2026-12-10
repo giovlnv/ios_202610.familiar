@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "pents08",
+      "title": {
+        "en": "Calm practice becomes craft"
+      },
+      "keywords": {
+        "en": [
+          "Steady repetition, real skill",
+          "Measured effort, quiet mastery",
+          "Practice without strain",
+          "Balance in the workshop"
+        ]
+      },
+      "summary": {
+        "en": "Your pace is balanced: you do not overwork, you rest, you keep a regular rhythm. That makes it possible to practise a skill daily, learning to cook, coding, carpentry, a language, without burning out. Small improvements stack up until you can do it well."
+      },
+      "negative": {
+        "en": "Repeating the same safe routine so calmly that you stop improving. Practice turns into habit without stretch."
+      },
+      "advice": {
+        "en": "Set one small challenge in your daily practice this week, something just beyond what you can already do."
+      },
+      "reversed": {
+        "first": {
+          "en": "Without a steady pace, practice comes in bursts and crashes. Shorter, regular sessions will serve you better than heroic ones."
+        },
+        "second": {
+          "en": "Rested and steady, you still find the craft stalling through boredom or doubt about its use. Remind yourself why you began, or try a new project with the same skill."
+        },
+        "both": {
+          "en": "Pacing and practice both slip, and the skill gathers dust. Set a fifteen-minute daily window and keep it for a fortnight."
+        }
+      },
+      "jungian": {
+        "en": "Craft is one way the ego cooperates with the unconscious: the hands learn what the mind cannot plan. Here a temperate rhythm makes that learning possible. The gift is skill that feels natural. The shadow is hiding in endless practice so you never have to show your work."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m14",
+      "title": {
+        "en": "Hard work learns to rest"
+      },
+      "keywords": {
+        "en": [
+          "Diligence finds its rhythm",
+          "Craft without burnout",
+          "Mastery, then measure",
+          "Working smarter, not longer"
+        ]
+      },
+      "summary": {
+        "en": "You start deep in the work: long hours, overtime, weekends spent on a project or a skill. Life asks you to temper that drive, with real breaks, shorter days, time with people. The quality of the work improves because you are no longer exhausted."
+      },
+      "negative": {
+        "en": "Guilt follows you into rest. Even with a better routine, you sneak back to work in your head every evening."
+      },
+      "advice": {
+        "en": "Set a firm stopping time for work on three days this week and protect it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The work has become compulsive, so balance feels threatening. Ask what you are avoiding by working so much."
+        },
+        "second": {
+          "en": "You keep working hard, but the new rhythm does not stick. Make rest concrete, a booked class, a dinner, something you cannot cancel."
+        },
+        "both": {
+          "en": "Effort and rest both feel off, and you are tired without making progress. Take a few days off before deciding anything about the job or the project."
+        }
+      },
+      "jungian": {
+        "en": "Compulsive work is often the ego trying to earn its worth. Here temperance asks the craftsperson to blend effort with ease, so the work comes from a whole person. What grows here is mastery without burnout. What lurks is the belief that you are only as good as your latest output."
+      }
+    }
+  ]
+}

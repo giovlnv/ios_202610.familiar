@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "wands05",
+      "title": {
+        "en": "Calm walks into a scuffle"
+      },
+      "keywords": {
+        "en": [
+          "Mediator in the crossfire",
+          "Balance meets competition",
+          "Peace tested by rivals",
+          "Keeping cool in the noise"
+        ]
+      },
+      "summary": {
+        "en": "You come in steady and fair, and land in the middle of competition: colleagues fighting for the same promotion, a sports team bickering, siblings arguing about a parent's care. Your calm helps you see each side and find a way through. The scuffle does not vanish, but it becomes more productive."
+      },
+      "negative": {
+        "en": "Trying to keep everyone happy and losing your own position. Your calm makes you the referee instead of a player."
+      },
+      "advice": {
+        "en": "Decide what you want from the situation and say it clearly before you mediate others."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your composure was thin, so the competition drags you in. Step back for a day before getting involved again."
+        },
+        "second": {
+          "en": "Even with your fairness, the rivalry turns petty or nasty. Refuse to join in and focus on your own work."
+        },
+        "both": {
+          "en": "Tension goes underground, and people avoid the issue. Call a meeting to name the problem plainly."
+        }
+      },
+      "jungian": {
+        "en": "The shadow often appears in conflict, as the parts of us we do not want to see. Here a temperate person meets other people's rivalry and their own competitive streak. The gift is the ability to channel conflict into progress. The shadow is pretending you have no stake in the outcome."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "m14",
+      "title": {
+        "en": "Rivalry turns into teamwork"
+      },
+      "keywords": {
+        "en": [
+          "Competition meets moderation",
+          "Conflict finds a rhythm",
+          "From scuffle to cooperation",
+          "Shared goals emerge"
+        ]
+      },
+      "summary": {
+        "en": "The ground is friction: a competitive office, a heated family debate, a team where everyone pulls a different way. Over time the group finds a better balance, roles get clearer, people listen more, and the effort goes into the work instead of the fight. The competition becomes cooperation."
+      },
+      "negative": {
+        "en": "Smoothing over the conflict too soon, before people have said what they mean, so the real disagreements resurface later."
+      },
+      "advice": {
+        "en": "Bring the main people together this week and agree one shared goal."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rivalry hides older resentment, so the cooperation feels fake. Name the old grievance first, then build the teamwork."
+        },
+        "second": {
+          "en": "The conflict is easing, but the new balance is shaky. Keep checking in until it holds."
+        },
+        "both": {
+          "en": "Conflict and cooperation both stall, and the group drifts apart. Organise one simple joint task."
+        }
+      },
+      "jungian": {
+        "en": "A quarrelling group often mirrors a quarrel inside each person, between ambition and belonging. Here a slow, patient mixing turns competing drives into a shared purpose, the way two liquids poured back and forth become one. Teamwork born from friction is the outcome. Fearing all conflict so much that nothing real gets said is the way it fails."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "pents12",
+      "title": {
+        "en": "Patience becomes steady work"
+      },
+      "keywords": {
+        "en": [
+          "Measured effort, reliable progress",
+          "Balance at a slow pace",
+          "Routine you can trust",
+          "Calm commitment"
+        ]
+      },
+      "summary": {
+        "en": "Your life is settled enough to commit: you have settled your life enough to commit. That calm becomes steady work, turning up every day at the new job, paying the mortgage, training for a long race. Progress is slow but certain, and people learn they can rely on you."
+      },
+      "negative": {
+        "en": "Becoming so steady that you stop noticing whether the work still fits. Routine carries you past your own wishes."
+      },
+      "advice": {
+        "en": "Check in with yourself this week about one long commitment: is it still yours?"
+      },
+      "reversed": {
+        "first": {
+          "en": "Without real inner calm, steady work feels like a cage. Find a reason for the effort that is your own before carrying on."
+        },
+        "second": {
+          "en": "Commitment holds, but the work turns sluggish or stubborn. Change one detail of the routine to wake it up."
+        },
+        "both": {
+          "en": "Patience and diligence both lapse, and tasks pile up. Start with the smallest overdue job and finish it today."
+        }
+      },
+      "jungian": {
+        "en": "The senex quality in the psyche, the old and orderly side, gives patience and endurance. Here it is tempered by inner balance into calm reliability rather than rigidity. The gift is work that lasts. The shadow is plodding on long after the path has stopped leading anywhere."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m14",
+      "title": {
+        "en": "Steady work learns flexibility"
+      },
+      "keywords": {
+        "en": [
+          "Routine meets adjustment",
+          "Slow effort finds new mix",
+          "Reliability, refreshed",
+          "Hard work softens"
+        ]
+      },
+      "summary": {
+        "en": "Reliability is your strength: the same hours, the same route, the same way of doing things for years. Life asks you to temper that routine with some variety, trying a new method, sharing tasks, letting a colleague improve your system. The work stays solid but becomes less heavy."
+      },
+      "negative": {
+        "en": "Every change starts to look like a threat to stability. You keep the routine because it is familiar, not because it works."
+      },
+      "advice": {
+        "en": "Try one new method in your daily work this week and keep it if it helps."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine has become numbness, so change feels impossible. Take a short break before trying to adjust anything."
+        },
+        "second": {
+          "en": "Diligence holds while the new balance refuses to settle. Give the change a few weeks before judging it."
+        },
+        "both": {
+          "en": "Effort and flexibility both stall, and work feels heavy. Ask someone you trust to look at your routine with fresh eyes."
+        }
+      },
+      "jungian": {
+        "en": "Habit can protect the ego from uncertainty, building a safe track through the day. Here temperance invites that steady worker to mix in new ways without losing reliability. Endurance with grace is the fruit of it. Clinging to routine so tightly that it becomes a cage is the risk."
+      }
+    }
+  ]
+}

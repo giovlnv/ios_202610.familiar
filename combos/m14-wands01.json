@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "wands01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "wands01",
+      "title": {
+        "en": "Calm that lights a spark"
+      },
+      "keywords": {
+        "en": [
+          "Rested mind, sudden idea",
+          "Balance gives birth to drive",
+          "A start from steady ground",
+          "Patience, then fire"
+        ]
+      },
+      "summary": {
+        "en": "For a while now you have lived moderately: early nights, fewer commitments, less noise. Into that rested space comes a spark, the idea for a small business, the urge to run again, a creative project that will not leave you alone. You start it with strength to spare because you are not already exhausted."
+      },
+      "negative": {
+        "en": "Protecting your calm so carefully that you never let the new idea disturb it. The spark fades while you wait for a convenient moment."
+      },
+      "advice": {
+        "en": "Give the new idea one concrete hour this week: a sketch, a call, a first draft."
+      },
+      "reversed": {
+        "first": {
+          "en": "Rest has been scarce, so the new impulse arrives on top of stress. Start very small, or the spark will burn you out."
+        },
+        "second": {
+          "en": "Rested and ready, you find the spark weak or slow to catch. Feed it with company: tell someone who shares the interest."
+        },
+        "both": {
+          "en": "Rest and drive have both gone missing, and days feel flat. Change your surroundings for an afternoon, a new café or a walk somewhere unfamiliar, and see what wakes up."
+        }
+      },
+      "jungian": {
+        "en": "Jung thought of libido as general psychic drive, which flows where it is free to go. Here a balanced life frees that drive, and it gathers into one bright new intention. The gift is enthusiasm with a steady base under it. The shadow is fearing the disruption a real passion brings and smothering it with routine."
+      }
+    },
+    {
+      "first": "wands01",
+      "second": "m14",
+      "title": {
+        "en": "A new fire learns its pace"
+      },
+      "keywords": {
+        "en": [
+          "Enthusiasm meets patience",
+          "A flame tended, not fanned",
+          "The project finds a rhythm",
+          "Starting hot, keeping warm"
+        ]
+      },
+      "summary": {
+        "en": "Excitement bursts in: a new job, a new sport, an idea you cannot stop talking about. The fire is strong, and the next step is pacing it, setting regular hours, building skills, mixing it with the rest of life so it does not burn out. The passion lasts because it is fed steadily."
+      },
+      "negative": {
+        "en": "Moderation can kill the excitement. You plan the project so carefully that nothing is left of the fun that started it."
+      },
+      "advice": {
+        "en": "Set a modest weekly rhythm for the new passion and keep it for a month before judging how it is going."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark was more restlessness than passion, so pacing it feels pointless. Ask what you really want to start before investing more."
+        },
+        "second": {
+          "en": "The fire is real, but the pacing fails: all-nighters, then nothing for weeks. Smaller, regular efforts will take you further."
+        },
+        "both": {
+          "en": "Passion and patience both stall, and the new start goes cold. Do one tiny thing connected to it today to remind yourself why it mattered."
+        }
+      },
+      "jungian": {
+        "en": "A sudden enthusiasm is the psyche's raw fire, the drive to create and begin. Here it meets temperance, which teaches the flame to burn steadily instead of flaring out. A passion that can last years grows from this. The hunger for the next new beginning, so nothing is ever finished, is its enemy."
+      }
+    }
+  ]
+}
