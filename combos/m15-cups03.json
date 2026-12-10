@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "cups03",
+      "title": {
+        "en": "Party in the basement"
+      },
+      "keywords": {
+        "en": [
+          "Secret indulgence",
+          "Shame masking joy",
+          "Group dependency",
+          "Celebration in chains"
+        ]
+      },
+      "summary": {
+        "en": "A dependency or secret habit hides in the crowd. The group drinks, laughs and celebrates while the chains stay on, using the noise to avoid the quiet rattle of the lock. You belong to the circle, but the circle is also the cage that keeps the real you locked in the cellar."
+      },
+      "negative": {
+        "en": "The fun feels forced, a way to avoid the quiet moment when the chains rattle. You may use the group to validate a bad choice, or let the laughter drown out the truth."
+      },
+      "advice": {
+        "en": "Name the habit out loud at the table. See if the friends love you or if they love the party, and decide if you can slip the chain while the toast is raised."
+      },
+      "reversed": {
+        "first": {
+          "en": "The secret is smaller, or the chain is loose, but you are still hiding from it in the noise of the party. The celebration feels thin, a distraction from a dull ache."
+        },
+        "second": {
+          "en": "The habit is real, but the group lets you down. You turn to the crowd for comfort, only to find they are not paying attention or are part of the trap."
+        },
+        "both": {
+          "en": "The secret is stalled and the friends are distant. You are stuck in a loop of quiet shame and loud noise. Take the chain off yourself before you look for someone else to hold it."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the public face, becomes a mask for the shadow. You perform the role of the happy friend while the dark, instinctual side is kept in the basement. The gift is that the shadow is no longer entirely alone; it is in the room. The risk is that the persona swallows the shadow entirely, leaving a hollow celebration."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "m15",
+      "title": {
+        "en": "The toast that binds"
+      },
+      "keywords": {
+        "en": [
+          "Friendship as a trap",
+          "Celebration turning heavy",
+          "Loss of self in the group",
+          "Guilt after the party"
+        ]
+      },
+      "summary": {
+        "en": "It starts with a celebration: a birthday, a reunion, a team that feels like family. But the warmth tightens into a demand, and you realise the group has its own appetite. The chains are not iron; they are the fear of being left out."
+      },
+      "negative": {
+        "en": "You stay in the circle long after the joy has faded, bound by obligation and shared history. The lightness of the dance becomes the weight of expectation."
+      },
+      "advice": {
+        "en": "Leave the table while the laughter is still good. Step out of the circle to see if it closes behind you, and decide if the bond is a gift or a tether."
+      },
+      "reversed": {
+        "first": {
+          "en": "The party is delayed or feels private, lacking the spark of the group. You sense the dependency coming, but without the crowd to reflect it, the chain feels heavier."
+        },
+        "second": {
+          "en": "The group is there, but the binding force is weak or internal. You hold yourself back, afraid to let go, so the chains remain even when no one is watching."
+        },
+        "both": {
+          "en": "The celebration is muted and the bond is loose. It may be a temporary cooling of the group, or a sign that the dependency was never real. Wait for the true feeling to surface."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles with the collective, the shared emotional field that pulls the individual into the group mind. Here, the collective turns devour, demanding conformity in exchange for belonging. The shadow is the part of you that craves the safety of the herd, even at the cost of your soul. Individuation requires leaving the dance floor to find your own rhythm."
+      }
+    }
+  ]
+}
