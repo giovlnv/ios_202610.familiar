@@ -1,17 +1,26 @@
-# combos: Portuguese (Brazilian) translation guide
+# combos: Brazilian Portuguese
 
-How to write the `pt` side of a combo file. The English `style-guide.md` still applies (voice, order logic, layers); this page covers what changes in Portuguese. Reference translation: `combos/m00-m01.json`.
+Where the Portuguese lives and how to write it. The English `style-guide.md` still applies (voice, order logic, layers); this page covers what changes in Portuguese. Reference translation: `combos/m00-m01.json`.
 
-## storage
+## decision: inline `pt` next to `en`
 
-Portuguese sits **inline, next to the English**: every text is `{ "en": "...", "pt": "..." }` and keywords are `{ "en": [...], "pt": [...] }`. This is the shape the schema, `src/combos.ts` (`T`, `tx`) and the card studies already use, so the app and `scripts/pack_combos.mjs` need no change: `tx(text, lang)` shows `pt` when the app is in Portuguese and falls back to `en` for any file not yet translated. The cost is the zip size (~4 MB English only, ~8.5 MB with Portuguese; see `format.md`).
+Every text in `combos/<a>-<b>.json` is `{ "en": "...", "pt": "..." }`, and keywords are `{ "en": [...], "pt": [...] }`. There is no parallel `combos/pt/` set.
 
-Workflow: write `<a>-<b>.pt.json` (plain strings, same layout as one reading, both orders), then `python3 scripts/combos_pt_merge.py <dir>` adds the `pt` fields and only writes a file that passes `python3 scripts/validate_combos.py --require-pt`.
+Why:
+- It is the shape the schema, `src/combos.ts` (`T`, `tx`) and the card studies already use. `pt` was optional from the start, so adding it is not a breaking change. Older app builds ignore it and `scripts/pack_combos.mjs` packs it as is.
+- When the app shows combos in Portuguese, `tx(text, lang)` already prefers `pt` and falls back to `en` text by text. Pairs that aren't translated yet (minors, later) keep working in English with no extra lookup.
+- One file per pair keeps en and pt reviewed and diffed together, and a pair can never ship with a pt file that is missing or out of date.
+
+Cost: zip size (~4 MB English only, ~8.5 MB with all of Portuguese, see `format.md`). The booklet on `main` (`combos.tsx`) already reads through `tx(x, uiLang())`. It shows the "Por enquanto, só em inglês" note only when a reading has no `pt`. So Portuguese goes live as soon as a zip packed from these files is published, with no app change. Publishing that zip is a separate, deliberate step.
+
+Workflow: write `<a>-<b>.pt.json` (plain strings, same layout as one reading, both orders), then `python3 scripts/combos_pt_merge.py <dir>` adds the `pt` fields. It only writes a file that passes `python3 scripts/validate_combos.py --require-pt`.
 
 ## voice
 
 - **Brazilian Portuguese**, natural and spoken-plain, like the card studies' `pt` side (`src/card-study/*.json`) and `src/i18n-pt.ts`. Translate the meaning, not the words: "Let the tools teach you what instinct cannot" is "Deixe que as ferramentas ensinem o que o instinto não alcança", not a word-for-word copy.
 - **Você**, never tu/teu/contigo. Advice in the imperative with the você form: "Escolha", "Deixe", "Faça", "Peça".
+- No "jornada" crutch, as with "journey" in English: say what actually happens (o caminho, a travessia, a mudança, or nothing at all). Same for "energia" as filler.
+- Titles are translated with the same spirit, not word for word: short, concrete, a small scene ("The expert puts down the wand" → "O especialista larga o bastão").
 - Present tense, short sentences. Keep the English sentence count for each layer (the validator uses the same sentence limits); merging two short sentences or splitting a long one is fine inside those limits.
 - Symbols as the card studies name them in `pt` (the Magician's wand is "bastão", the Fool's bundle "trouxa"); check `symbols[].title.pt` in `src/card-study/<id>.json`.
 - Concrete examples stay concrete, adapted only when the English one makes no sense in Brazil (pounds become reais only if a currency is named; "allotment" can become "horta").
@@ -20,7 +29,7 @@ Workflow: write `<a>-<b>.pt.json` (plain strings, same layout as one reading, bo
 
 ## gender-neutral address
 
-The reader has no grammatical gender. Never use an adjective or participle that agrees with "você":
+The reader has no grammatical gender, and is never "ele" or "ela" (nor "o consulente/a consulente"): talk to "você", or talk about the situation. Never use an adjective or participle that agrees with "você":
 
 | avoid | use |
 |---|---|
@@ -35,7 +44,7 @@ Nouns for people in general are fine when they are not the reader ("um engenheir
 
 ## card names
 
-Exactly as the app shows them (`PT_MAJOR` in `src/decks.ts`), with the article contracted as Portuguese needs: O Louco, O Mago, A Sacerdotisa, A Imperatriz, O Imperador, O Hierofante, Os Enamorados, O Carro, A Força, O Eremita, A Roda da Fortuna, A Justiça, O Enforcado, A Morte, A Temperança, O Diabo, A Torre, A Estrela, A Lua, O Sol, O Julgamento, O Mundo ("do Louco", "na Torre", "pela Morte", "à Estrela"). Minors: Ás, Dois … Dez, Valete, Cavaleiro, Rainha, Rei de Paus, Copas, Espadas, Ouros.
+The majors are the Arcanos Maiores (minors: Arcanos Menores). Names exactly as the app shows them (`PT_MAJOR` in `src/decks.ts`), with the article contracted as Portuguese needs: O Louco, O Mago, A Sacerdotisa, A Imperatriz, O Imperador, O Hierofante, Os Enamorados, O Carro, A Força, O Eremita, A Roda da Fortuna, A Justiça, O Enforcado, A Morte, A Temperança, O Diabo, A Torre, A Estrela, A Lua, O Sol, O Julgamento, O Mundo ("do Louco", "na Torre", "pela Morte", "à Estrela"). Mid-sentence the article is lowercase ("e a Torre", "mas o Diabo"); the validator checks. Minors: Ás, Dois … Dez, Valete, Cavaleiro, Rainha, Rei de Paus, Copas, Espadas, Ouros.
 
 When the English names a card, the Portuguese names it too (the validator checks). Capitalise the name only for the card: "a Morte pede" (card), "a morte de um projeto" (word). Not: O Mágico, Os Amantes, A Papisa, O Papa, O Ermitão, O Pendurado, O Juízo.
 

@@ -3,7 +3,7 @@
 python3 scripts/validate_combos.py [--require-pt] [files...]   (default: every combos/*.json)
 From a notebook: from validate_combos import validate; errors = validate(obj, 'm19-m21')
 Portuguese (`pt`) is optional (--require-pt: every text needs it); any `pt` present gets its own checks
-(Brazilian spelling, card names as in src/decks.ts, gender-neutral address, pt banned list); see docs/combos/style-guide-pt.md.
+(Brazilian spelling, card names as in src/decks.ts, gender-neutral address, pt banned list); see docs/combos/pt.md.
 Stdlib only, so it can be copied to Kaggle as is.
 """
 import json
@@ -82,6 +82,8 @@ PT_NAME_RE = {c: pt_name_pattern(c) for c in CARDS}
 # Other decks' or European names for the majors; the app uses the PT_MAJORS forms.
 PT_WRONG_NAMES = re.compile(r'(?<!\w)(?:O Mágico|Os Amantes|A Papisa|A Alta Sacerdotisa|O Papa|O Sumo Sacerdote|O Ermitão'
                             r'|O Pendurado|O Juízo|Juízo Final|O Bobo|O Tolo|A Roda(?! da Fortuna)|O Imperatriz)(?!\w)')
+# "e A Torre": mid-sentence the article is lowercase, only the name is capitalised.
+PT_CAPITAL_ART = re.compile(rf'(?<=[\w,;:] )(?:O|A|Os|As|Do|Da|Dos|Das|No|Na|Nos|Nas|Pelo|Pela|Ao|À) (?:{"|".join(PT_MAJORS)})(?!\w)')
 PT_BANNED = [
     '—', '!', 'abrace', 'abraçar', 'abraçando', 'mergulhe fundo', 'tapeçaria', 'navegar', 'navegando', 'navegue',
     'desbloquear', 'desbloqueie', 'empoderar', 'empodera', 'empoderamento', 'reino', 'farol', 'transformador',
@@ -99,7 +101,8 @@ PT_NOT_BR = re.compile(
     r'|freqüente|conseqüência|the|and|you|your|with|of the|is)(?!\w)', re.I)
 # Gendered words about the reader ("você está cansado"). Readers are addressed without grammatical gender.
 PT_GENDERED = re.compile(
-    r'(?<!\w)(?:você|te|se)\s+(?:(?:não|já|ainda|nunca)\s+)?(?:está|estava|esteve|estiver|estar|fica|ficou|ficar|fique|é|era|for|seja|sente|sentir|sinta|parece|continua|permanece|anda|vê|mantém|manter|mantenha|torna|tornar|torne|acaba|acabar|acabe)'
+    r'(?<!\w)(?:(?:você|te)\s+(?:(?:não|já|ainda|nunca)\s+)?(?:está|estava|esteve|estiver|estar|fica|ficou|ficar|fique|é|era|for|seja|sente|sentir|sinta|parece|continua|permanece|anda|vê|mantém|manter|mantenha|torna|tornar|torne|acaba|acabar|acabe)'
+    r'|se\s+(?:(?:não|já|ainda|nunca)\s+)?(?:sente|sentir|sinta|vê|mantém|manter|mantenha|torna|tornar|torne|acha))'
     r'(?:-se)?\s+(?:(?:mais|tão|muito|pouco|meio|bem|um pouco|totalmente|sempre)\s+)?'
     r'(\w+(?:ad|id|ud|os|inh|ent)[oa]s?|pront[oa]|pres[oa]|sozinh[oa]|cert[oa]|segur[oa]|lent[oa]|séri[oa]|abert[oa]'
     r'|sujeit[oa]|obrigad[oa]|ocupad[oa]|exaust[oa]|tens[oa]|confus[oa]|ansios[oa]|bonit[oa]|dono|dona)(?!\w)', re.I)
@@ -206,7 +209,7 @@ def pt_checks(s, path, errs, sentence=True):
         ('{' in s or '}' in s, 'braces (no {a|o|e} variants in combos)'),
     ]
     errs.extend(f'{path}: {msg}' for bad, msg in checks if bad)
-    if m := re.search(r'(?<!\w)(\w+)\s+\1(?!\w)', s, re.I):
+    if m := re.search(r'(?<![\w-])(\w+)\s+\1(?!\w)', s, re.I):  # "Pergunte-se se" is fine
         errs.append(f'{path}: doubled word "{m[0]}"')
     if m := PT_NOT_BR.search(s):
         errs.append(f'{path}: "{m[0]}" is not Brazilian Portuguese (or is English)')
@@ -214,6 +217,8 @@ def pt_checks(s, path, errs, sentence=True):
         errs.append(f'{path}: gendered address "{m[0]}" (rephrase without gender)')
     if m := PT_WRONG_NAMES.search(s):
         errs.append(f'{path}: card name "{m[0]}" (use the names in src/decks.ts)')
+    if m := PT_CAPITAL_ART.search(s):
+        errs.append(f'{path}: "{m[0]}" (article in lowercase mid-sentence: "e a Torre")')
 
 
 def reading_pt(r, path, errs, pair):

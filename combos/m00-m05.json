@@ -10,7 +10,8 @@
       "first": "m00",
       "second": "m05",
       "title": {
-        "en": "The outsider asks to learn"
+        "en": "The outsider asks to learn",
+        "pt": "O forasteiro pede para aprender"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A wanderer kneels to listen",
           "Naive questions, old answers",
           "Initiation of a newcomer"
+        ],
+        "pt": [
+          "A curiosidade entra na escola",
+          "Um andarilho se ajoelha para ouvir",
+          "Perguntas ingênuas, respostas antigas",
+          "A iniciação de quem chega"
         ]
       },
       "summary": {
-        "en": "You arrive with open hands and no training: joining a choir without reading music, starting an apprenticeship in a trade with its own rituals. The Hierophant offers a tradition that can teach you. Your freshness makes you a good student, and your questions may remind the old hands why the rules exist."
+        "en": "You arrive with open hands and no training: joining a choir without reading music, starting an apprenticeship in a trade with its own rituals. The Hierophant offers a tradition that can teach you. Your freshness makes you a good student, and your questions may remind the old hands why the rules exist.",
+        "pt": "Você chega de mãos abertas e sem formação: entra num coral sem saber ler partitura, começa a aprender um ofício que tem seus próprios rituais. O Hierofante oferece uma tradição que pode ensinar você. Esse frescor favorece o aprendizado, e suas perguntas podem lembrar aos veteranos por que as regras existem."
       },
       "negative": {
-        "en": "Two risks pull in opposite directions. You may swallow every rule whole, trading freedom for belonging, or mock what you have not yet understood and leave before learning anything."
+        "en": "Two risks pull in opposite directions. You may swallow every rule whole, trading freedom for belonging, or mock what you have not yet understood and leave before learning anything.",
+        "pt": "Dois riscos puxam em direções opostas. Talvez você engula cada regra inteira, trocando liberdade por pertencimento, ou zombe do que ainda não entendeu e vá embora antes de aprender qualquer coisa."
       },
       "advice": {
-        "en": "Find a teacher you respect and ask the questions you think are stupid. Keep a list of what you would do differently, and wait a season before acting on it."
+        "en": "Find a teacher you respect and ask the questions you think are stupid. Keep a list of what you would do differently, and wait a season before acting on it.",
+        "pt": "Encontre alguém que você respeite para ensinar você e faça as perguntas que acha bobas. Mantenha uma lista do que faria diferente e espere uma estação antes de agir."
       },
       "reversed": {
         "first": {
-          "en": "The freedom you bring is anxious or reckless, so the tradition becomes either a refuge or a target. Ask what you actually want from the group before joining or rejecting it."
+          "en": "The freedom you bring is anxious or reckless, so the tradition becomes either a refuge or a target. Ask what you actually want from the group before joining or rejecting it.",
+          "pt": "A liberdade que você traz é ansiosa ou imprudente, e a tradição vira refúgio ou alvo. Pergunte o que você quer de fato do grupo antes de entrar nele ou rejeitá-lo."
         },
         "second": {
-          "en": "You are ready to learn, but the teaching is rigid or hollow. The institution answers with rules where you wanted meaning; take the knowledge and keep the key to meaning in your own hands."
+          "en": "You are ready to learn, but the teaching is rigid or hollow. The institution answers with rules where you wanted meaning; take the knowledge and keep the key to meaning in your own hands.",
+          "pt": "A vontade de aprender existe, mas o ensino é rígido ou vazio. A instituição responde com regras onde você queria sentido; fique com o conhecimento e guarde nas suas mãos a chave do sentido."
         },
         "both": {
-          "en": "No real openness and no living teaching, just habit on both sides. Unstick it by finding one person, inside or outside the tradition, who can explain why it matters to them."
+          "en": "No real openness and no living teaching, just habit on both sides. Unstick it by finding one person, inside or outside the tradition, who can explain why it matters to them.",
+          "pt": "Nem abertura real nem ensino vivo, só hábito dos dois lados. Destrave isso encontrando uma pessoa, dentro ou fora da tradição, que saiba explicar por que aquilo importa para ela."
         }
       },
       "jungian": {
-        "en": "The trickster in you, the rule-breaker who exposes stale order, sits down before the wise teacher, another archetype, and asks to learn. The gift is renewal: a tradition comes alive again when a beginner sincerely asks what it means. The shadow is the pull of the collective, the wish to dissolve into the group's views and hand over responsibility for your own conscience."
+        "en": "The trickster in you, the rule-breaker who exposes stale order, sits down before the wise teacher, another archetype, and asks to learn. The gift is renewal: a tradition comes alive again when a beginner sincerely asks what it means. The shadow is the pull of the collective, the wish to dissolve into the group's views and hand over responsibility for your own conscience.",
+        "pt": "O trickster em você, o trapaceiro que quebra regras e expõe a ordem envelhecida, senta diante do mestre sábio, outro arquétipo, e pede para aprender. O dom é a renovação: uma tradição volta a viver quando um principiante pergunta com sinceridade o que ela significa. A sombra é a atração do coletivo, a vontade de se dissolver nas opiniões do grupo e entregar a ele a responsabilidade pela própria consciência."
       }
     },
     {
       "first": "m05",
       "second": "m00",
       "title": {
-        "en": "Faith that dares to walk out"
+        "en": "Faith that dares to walk out",
+        "pt": "A fé que ousa sair pela porta"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Keys carried into the open",
           "Leaving the congregation's shelter",
           "Belief tested by the road"
+        ],
+        "pt": [
+          "Regras que ficaram pequenas",
+          "Chaves levadas para o mundo",
+          "Deixando o abrigo da congregação",
+          "A crença posta à prova na estrada"
         ]
       },
       "summary": {
-        "en": "You were formed by something solid: a religion, a profession with its guild, a family code of how things are done. Now the Fool calls you past the gates, to test what you were taught against your own experience. A trained solicitor who starts teaching yoga, or a believer who travels to see how others pray, carries the old key into new country."
+        "en": "You were formed by something solid: a religion, a profession with its guild, a family code of how things are done. Now the Fool calls you past the gates, to test what you were taught against your own experience. A trained solicitor who starts teaching yoga, or a believer who travels to see how others pray, carries the old key into new country.",
+        "pt": "Algo sólido deu forma a você: uma religião, uma profissão com sua corporação, um código de família sobre como as coisas se fazem. Agora o Louco chama você para além dos portões, para testar o que aprendeu contra a sua própria experiência. Uma advogada que começa a dar aulas de ioga, ou um fiel que viaja para ver como outros rezam, leva a velha chave para terras novas."
       },
       "negative": {
-        "en": "Breaking away can become its own dogma. You may reject everything you learned just to feel free, or wander so far from your roots that you forget what in them was worth keeping."
+        "en": "Breaking away can become its own dogma. You may reject everything you learned just to feel free, or wander so far from your roots that you forget what in them was worth keeping.",
+        "pt": "Romper pode virar um dogma em si. Talvez você rejeite tudo o que aprendeu só para se sentir livre, ou se afaste tanto das raízes que esqueça o que nelas valia a pena guardar."
       },
       "advice": {
-        "en": "Name two things from your tradition you want to keep and one you are ready to drop. Then take one step outside its walls and see what holds."
+        "en": "Name two things from your tradition you want to keep and one you are ready to drop. Then take one step outside its walls and see what holds.",
+        "pt": "Escolha duas coisas da sua tradição que você quer manter e uma que já pode largar. Depois dê um passo para fora dos muros dela e veja o que se sustenta."
       },
       "reversed": {
         "first": {
-          "en": "The tradition was imposed or empty, so the leap is a reaction more than a choice. Before running, find out which part of the old teaching you still believe."
+          "en": "The tradition was imposed or empty, so the leap is a reaction more than a choice. Before running, find out which part of the old teaching you still believe.",
+          "pt": "A tradição foi imposta ou era vazia, então o salto é mais reação do que escolha. Antes de sair correndo, descubra em qual parte do velho ensinamento você ainda acredita."
         },
         "second": {
-          "en": "The call to wander is there, but you hold back for fear of what the group will say. Or you rush out carelessly and burn bridges you will want later; leave slowly and with thanks."
+          "en": "The call to wander is there, but you hold back for fear of what the group will say. Or you rush out carelessly and burn bridges you will want later; leave slowly and with thanks.",
+          "pt": "O chamado para partir está ali, mas você se segura por medo do que o grupo vai dizer. Ou sai às pressas, sem cuidado, e queima pontes de que vai precisar depois; saia devagar e agradecendo."
         },
         "both": {
-          "en": "Neither belief nor freedom feels real, and you go through the motions. A conversation with someone who left and someone who stayed can show you what each road actually costs."
+          "en": "Neither belief nor freedom feels real, and you go through the motions. A conversation with someone who left and someone who stayed can show you what each road actually costs.",
+          "pt": "Nem a crença nem a liberdade parecem reais, e você só cumpre tabela. Uma conversa com alguém que saiu e com alguém que ficou pode mostrar quanto cada caminho custa de verdade."
         }
       },
       "jungian": {
-        "en": "What you were taught has guided you from the outside; now you start testing it on your own road. Jung distinguished the collective conscience, the morality of the group, from a personal one earned through experience, and here the second begins to grow out of the first. The shadow is the inflated rebel, an ego that confuses being different with being free."
+        "en": "What you were taught has guided you from the outside; now you start testing it on your own road. Jung distinguished the collective conscience, the morality of the group, from a personal one earned through experience, and here the second begins to grow out of the first. The shadow is the inflated rebel, an ego that confuses being different with being free.",
+        "pt": "O que ensinaram a você guiou seus passos de fora; agora você começa a testar isso na sua própria estrada. Jung distinguia a consciência coletiva, a moral do grupo, de uma consciência pessoal conquistada pela experiência, e aqui a segunda começa a brotar da primeira. A sombra é o rebelde inflado, um ego que confunde ser diferente com ser livre."
       }
     }
   ]
