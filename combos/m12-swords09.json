@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "swords09",
+      "title": {
+        "en": "The quiet before the panic"
+      },
+      "keywords": {
+        "en": [
+          "Suspension turning to dread",
+          "Stillness that breeds fear",
+          "Waiting without a plan",
+          "Mental noise in the pause"
+        ]
+      },
+      "summary": {
+        "en": "You have stopped the world to look at it, but the silence gives your mind too much room to spin. The pause you chose for clarity becomes a trap where every worry gets magnified. You lie still in the dark while the mind builds a cage of 'what ifs' around the bed."
+      },
+      "negative": {
+        "en": "The stillness feels like waiting for the other shoe to drop. You may confuse this necessary pause with helplessness, letting anxiety take the driver's seat while you simply hang there."
+      },
+      "advice": {
+        "en": "Name the specific fear that wakes you at three in the morning. Write it down or speak it to the empty room so it loses its power to haunt you in the dark."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pause is forced, and the dread is kept inside. You feel the panic rising but do not give yourself permission to move or speak; the tension builds behind a calm face."
+        },
+        "second": {
+          "en": "The fear is real, but the pause is missed. You rush out of bed too quickly, reacting to the nightmare without letting the new perspective settle; the clarity is lost in the scramble."
+        },
+        "both": {
+          "en": "The suspension is stuck and the fear is unprocessed. You are trapped in a loop of waiting and worrying, unable to find the stillness or the relief. Step outside to break the mental circle."
+        }
+      },
+      "jungian": {
+        "en": "The ego sits in suspension, watching the shadow of the unconscious rise like a tide. This is the nigredo, the dark night of the soul where the mind confronts its own unformed fears. The gift is that the stillness allows the shadow to surface; the cost is the terror of facing it alone in the dark."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m12",
+      "title": {
+        "en": "The panic that breaks the loop"
+      },
+      "keywords": {
+        "en": [
+          "Fear finding its shape",
+          "Nightmare leading to insight",
+          "Anxiety becoming stillness",
+          "Waking to see clearly"
+        ]
+      },
+      "summary": {
+        "en": "The night is loud with worry, a job loss, a health scare, or a relationship fracturing. The mind races until it can no longer spin, and the exhaustion forces a sudden surrender. You stop fighting the thought and finally see the problem from the only angle that matters."
+      },
+      "negative": {
+        "en": "The surrender comes from hitting rock bottom, not from wisdom. You may accept the fear as your new reality instead of seeing through it, mistaking defeat for enlightenment."
+      },
+      "advice": {
+        "en": "Use the exhaustion to your advantage. When the worry peaks, stop trying to solve it and simply look at it; the answer is often in the letting go."
+      },
+      "reversed": {
+        "first": {
+          "en": "The anxiety is duller, but the pause is hollow. You drift into a fog of low-grade dread without the sharp insight that usually follows; the fear lingers without teaching anything."
+        },
+        "second": {
+          "en": "The fear is sudden, but the pause feels like a delay. You want to lie still and reflect, but the panic pulls you back into action too soon; let the stillness hold you."
+        },
+        "both": {
+          "en": "The worry is muted and the pause is stagnant. You are numb to the fear but also stuck in the waiting, unable to find the clarity that usually breaks the cycle. Move your body to wake the mind."
+        }
+      },
+      "jungian": {
+        "en": "The nightmare forces the introversion of libido, turning energy away from the outside world and into the depths of the psyche. This is the alchemical rubedo, where the heat of emotion burns away the superficial ego. The gift is the breakthrough; the shadow is the senex, the rigid mind that refuses to let the night change it."
+      }
+    }
+  ]
+}
