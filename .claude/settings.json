@@ -1,5 +1,18 @@
 {
   "enabledPlugins": {
     "expo@claude-plugins-official": true
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && { npm test --silent && npx tsc --noEmit && npx eslint src --max-warnings 0 --cache --cache-location node_modules/.cache/eslint/; } >&2 || exit 2",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
   }
 }
