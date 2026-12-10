@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "pents13"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "pents13",
+      "title": {
+        "en": "Back to the essentials"
+      },
+      "keywords": {
+        "en": [
+          "Grief that comes home",
+          "Care after an ending",
+          "Tending what remains",
+          "Comfort in ordinary things"
+        ]
+      },
+      "summary": {
+        "en": "A door has closed: the relationship is over, the job finished, the busy city life given up. Afterwards you turn towards the basics, cooking proper meals, tending the garden, looking after the people and animals close to you. The ending teaches you to trust ordinary care, and a calm confidence grows out of it."
+      },
+      "negative": {
+        "en": "Care can become a refuge from change. You look after everyone and everything around you so that you never have to ask what you want next."
+      },
+      "advice": {
+        "en": "Cook, garden or mend something with your hands this week. Notice what it tells you about the life you want now."
+      },
+      "reversed": {
+        "first": {
+          "en": "Without acceptance of the loss, the care takes on an anxious edge. You fuss over the household to keep from feeling the loss."
+        },
+        "second": {
+          "en": "Closing the door went well, but the steadiness to rebuild is missing. You distrust yourself and lose your rhythm; start with sleep, food and one daily task."
+        },
+        "both": {
+          "en": "Loss and doubt keep each other company, and the house feels unsettled. Let one trusted person look after you for a day; being cared for restores the trust."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother is the image of nourishing, sheltering life, found both in the world and inside us. After an ending, a person discovers that image in themselves and learns to feed their own life as they feed others, which brings a grounded, generous calm. Its darker form smothers, holding people and comforts so tightly that nothing else can change."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "m13",
+      "title": {
+        "en": "Abundance that must change"
+      },
+      "keywords": {
+        "en": [
+          "A full life asked to shift",
+          "Letting go of the provider role",
+          "Security meeting change",
+          "Tending through an ending"
+        ]
+      },
+      "summary": {
+        "en": "You are the one who keeps things running: the full fridge, the household budget, the business that feeds the family. Then a season of that care ends, the children leave, the shop is sold, the old arrangement is no longer needed. The ending asks you to keep your generosity while letting the shape of your life change."
+      },
+      "negative": {
+        "en": "Refusing to stop providing. You cling to the role of the one who looks after everyone and resent those who no longer need it."
+      },
+      "advice": {
+        "en": "Ask yourself who looks after you, and let someone do it. Give one of your old duties away for good."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence in your own care was already shaken, and the ending makes it worse. Remember what you have managed before; you know how to do this."
+        },
+        "second": {
+          "en": "The season is clearly over, but you will not let it end. You keep laying the table for people who have moved on."
+        },
+        "both": {
+          "en": "The provider role is wearing thin and the change keeps being postponed. Name one thing you would do just for yourself, and give it an afternoon."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother, Jung's figure for the nourishing and holding side of life, has a shadow that cannot let go. Here a person whose identity is in providing must let a season of caring end. The gift is learning that love does not depend on being needed. The shadow is the devouring mother, keeping others close so that your own role does not die."
+      }
+    }
+  ]
+}

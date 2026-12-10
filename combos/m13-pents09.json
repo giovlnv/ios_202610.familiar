@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "pents09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "pents09",
+      "title": {
+        "en": "Pruning that lets you thrive"
+      },
+      "keywords": {
+        "en": [
+          "Cutting back to grow",
+          "Independence after a loss",
+          "Space made by an ending",
+          "Your own garden"
+        ]
+      },
+      "summary": {
+        "en": "An ending clears the ground: a shared flat is given up, a business partnership dissolves, a friendship that took more than it gave fades out. With fewer obligations, you build a life on your own terms, with your own money, routine and taste. Over time the loss looks like pruning, the cut that let the rest of your life flourish."
+      },
+      "negative": {
+        "en": "Self-reliance can harden after a loss. You decide you will never depend on anyone again and close the gate against people who would add to your life."
+      },
+      "advice": {
+        "en": "Spend some of what you have rebuilt on something that is purely yours, a good chair or a course. Invite one person into it."
+      },
+      "reversed": {
+        "first": {
+          "en": "While you resist the cut, the independence that should follow stays theoretical. You plan the life you want without letting go of the one you are in."
+        },
+        "second": {
+          "en": "The cut has been made, but the discipline to build afterwards is missing. Money and time drain away on small comforts instead of growing into something solid."
+        },
+        "both": {
+          "en": "A thread to the old arrangement remains and the new life has not started. Settle one practical loose end, a joint account or a key returned, and space for your own life opens."
+        }
+      },
+      "jungian": {
+        "en": "Individuation, Jung's word for becoming the whole person you are, often needs something to be cut away. Here a person loses a shared arrangement and discovers what they value when nobody else decides. The gift is a self that stands on its own ground. The shadow is a quiet pride in needing no one, which can turn a well-kept life into a lonely one."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "m13",
+      "title": {
+        "en": "Comfort that has to change"
+      },
+      "keywords": {
+        "en": [
+          "Leaving a well-made life",
+          "The end of a settled season",
+          "Independence put to the test",
+          "What security cannot keep"
+        ]
+      },
+      "summary": {
+        "en": "A paid-off flat, steady clients, evenings arranged exactly as you like them: your life is secure and self-made. Then something calls it to change, a landlord sells, the market shifts, a part of you wants more than comfort. The ending asks you to carry your self-respect forward without the setting that used to hold it."
+      },
+      "negative": {
+        "en": "Clinging to the comfortable version of yourself backfires. You defend the old routine so fiercely that the change arrives anyway, but on worse terms."
+      },
+      "advice": {
+        "en": "List what in your current life is truly yours and what is only furniture. Take the first group with you and let the rest go."
+      },
+      "reversed": {
+        "first": {
+          "en": "The comfort was thinner than it looked, built on borrowed money or someone else's support. The ending exposes this; meet it honestly and start again on firmer ground."
+        },
+        "second": {
+          "en": "The change is obvious, but you keep postponing it. You redecorate the flat you know you will leave, buying time with small improvements."
+        },
+        "both": {
+          "en": "The settled life is fraying and the ending stalls halfway. Decide one thing, the date you will move or the client you will drop, and the rest follows."
+        }
+      },
+      "jungian": {
+        "en": "The persona is the role we show the world, and a successful, self-made life can become one. Here that polished role is asked to die so the person behind it can keep growing. The gift is discovering that your worth was never in the setting. The shadow is identification with comfort, believing that losing the house means losing yourself."
+      }
+    }
+  ]
+}

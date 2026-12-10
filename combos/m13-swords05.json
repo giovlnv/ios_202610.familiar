@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "swords05",
+      "title": {
+        "en": "An ending that turns sour"
+      },
+      "keywords": {
+        "en": [
+          "Loss with a fight in it",
+          "Who wins the leftovers",
+          "A bitter parting",
+          "Endings and egos"
+        ]
+      },
+      "summary": {
+        "en": "A marriage, a partnership or a team breaks up, and instead of a clean parting it turns into a contest. Who keeps the flat, who gets the clients, who tells the better story to friends. The ending becomes a battle over what is left, and even winning it leaves you feeling small."
+      },
+      "negative": {
+        "en": "Fighting for the last word costs more than the thing is worth. Pride turns the ending into a feud that follows you for years."
+      },
+      "advice": {
+        "en": "Decide what you truly need from the parting and let the rest go. Walk away from one argument this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "You resist the parting, and the fighting is a way to keep the bond alive. Ask yourself whether you are fighting to win or to stay."
+        },
+        "second": {
+          "en": "On paper it is a clean break, but you feel defeated inside. Shame about how it went makes you hide; talk about it with someone who will not judge."
+        },
+        "both": {
+          "en": "The quarrel and the ending both drag on, and everyone is tired. Offer one fair concession; it often ends a feud more quickly than winning does."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, in Jung's sense, is everything about ourselves we prefer not to see. A bitter ending often lets it out: the spite, the need to win, the pleasure in someone else's loss. The gift is seeing that part of yourself and choosing not to act from it. The shadow side is a victory that leaves you more alone than before."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m13",
+      "title": {
+        "en": "A defeat that clears the field"
+      },
+      "keywords": {
+        "en": [
+          "Losing the fight, ending the war",
+          "Defeat as release",
+          "No more battles",
+          "The lesson from losing"
+        ]
+      },
+      "summary": {
+        "en": "The promotion went to a rival, the court case failed, or the family argument ended with you outnumbered. The defeat stings and pride hurts. Yet it also ends a battle you have been fighting for years, and when you lay it down, there is room to build something that is not about winning."
+      },
+      "negative": {
+        "en": "Going back over who said what and how unfair it was keeps the war alive long after it should have ended. Every replay costs you another evening."
+      },
+      "advice": {
+        "en": "Name what the defeat taught you in one sentence, then stop arguing your side. Put that time into something you choose freely."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat is denied or blamed on others, so the ending cannot happen. Admit you lost, and the fight can finally be over."
+        },
+        "second": {
+          "en": "The battle is lost, but you will not let it end. You plan the next round and stay tied to the people who beat you."
+        },
+        "both": {
+          "en": "The fight and the grievance both linger, and life feels small. Choose one thing you can build that has nothing to do with the old rivalry."
+        }
+      },
+      "jungian": {
+        "en": "The ego often has to be humbled before the wider personality can grow. Here a defeat breaks a long struggle for dominance and lets a person stop fighting. The gift is humility that frees time and attention for real work. The shadow is resentment, the urge to win the old battle in your head every night."
+      }
+    }
+  ]
+}
