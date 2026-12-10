@@ -37,7 +37,7 @@ The mascot is the point of view: *becoming familiar* is learning. Your familiar 
 | 🎧 **Audiobooks** | Voiced on the iPhone (Kokoro) while you listen, or on ares (personal build: the same calliope audio as the Calliope app, with listening and reading progress shared with Calliope and the Kindle, most recent wins); follow-along text, card view, text style, speed, sleep timer, lock screen; own-key cloud voices (Gemini, ElevenLabs) |
 | 📖 **Your own books** | DRM-free EPUB, text or scanned PDF (text recognition on the phone), MP3/M4A/M4B audiobooks with chapters; "Open in Familiar" from other apps |
 | 📄 **Reader** | Real pages for EPUB (or scroll), PDF pages linked to the audio, Listen from here, follows the audio, search, bookmarks and highlights |
-| 🃏 **Paths** | Tarot, Lenormand (Grand Tableau, combinations), astrology (birth chart list, today's sky), numerology (Pythagorean, Chaldean, Cabalística), systems of your own |
+| 🃏 **Paths** | Tarot (card study and card combinations booklets), Lenormand (Grand Tableau, combinations), astrology (birth chart list, today's sky), numerology (Pythagorean, Chaldean, Cabalística), systems of your own |
 | 🗂️ **Study subjects** | Name any subject; notes and flashcards in the Journal; simple or spaced review; flashcards from passages, highlights and notes |
 | 📝 **Notes and consults** | Notes keep the time and the passage; Ask Claude consults (personal build) |
 | 📚 **Tracker** | Statuses, half-star ratings, relistens, diary, shelves, Top 4, ranked lists, genres, stats, streaks, year in review, share images |
@@ -90,6 +90,7 @@ node --test scripts/   # unit tests (remap)
 ```
 
 - Card studies live in `src/card-study/` (one JSON per card); after adding or editing one run `python3 scripts/sync_card_study.py`. The printable booklet: `python3 scripts/card-study/build_booklet.py` (needs `pypdf` and `google-chrome`; art and fonts next to it).
+- Card combinations (#9) are not in the bundle: `node scripts/pack_combos.mjs <combos-dir> --publish` zips the valid pair files (skipping any still being written) into `combos-<version>.zip`, uploads it and `manifest.json` to the `combos` release (next to `deck-rws`) and keeps the last two zips. The version is the UTC minute it was packed; phones read the manifest on launch and on coming back (at most hourly) and swap in the newer zip, no OTA needed. Run it again as more pairs land. Needs `gh` logged in with write access (as Mars: `GH_TOKEN=$(cat ~/.config/gh-giovlnv/token)`).
 
 - Add packages with `npx expo install`. `ios/` and `android/` are generated: configure native behaviour in `app.json` and config plugins.
 - Check the versioned Expo docs before touching Expo APIs (see [AGENTS.md](AGENTS.md)).

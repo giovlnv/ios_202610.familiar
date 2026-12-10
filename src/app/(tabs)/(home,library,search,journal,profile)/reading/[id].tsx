@@ -36,6 +36,7 @@ import { sky } from '../../../../astrology';
 import { getProfile } from '../../../../tracker';
 import { getOnboarding } from '../../../../familiar';
 import { baseOf, cardName, reversible, systemName } from '../../../../decks';
+import { isComboCard } from '../../../../combos';
 import { CardImage, CardPicker } from '../../../../components/Cards';
 import CardSheet from '../../../../components/CardSheet';
 import { shareToClaude } from '../../../../components/Consults';
@@ -183,6 +184,7 @@ export default function ReadingScreen() {
   const skyStamp = (getOnboarding().paths ?? []).includes('astrology') ? sky(new Date(`${date}T${time || '12:00'}:00`)) : '';
   const filled = sp.positions.map((pos, i) => ({ pos, p: r.cards[i] })).filter((x) => x.p?.card);
   const pBirth = birthCards(person?.dob);
+  const pair = system === 'tarot' && sp.positions.length === 2 && placed.length === 2 && placed.every(isComboCard) ? placed : null;
 
   return (
     <ScrollView automaticallyAdjustKeyboardInsets style={s.wrap} contentContainerStyle={{ paddingBottom: 60 + pad }} keyboardShouldPersistTaps="handled">
@@ -362,6 +364,13 @@ export default function ReadingScreen() {
       {!grand && !!filled.length && (
         <Text style={s.hint}>{flips ? tr("Tap a card to flip, change it or listen to its section.") : tr("Tap a card to change it or read about it.")}</Text>
       )}
+      {!!pair && (
+        <Pressable style={s.combo} onPress={() => router.push({ pathname: '/combos', params: { first: pair[0], second: pair[1] } })}>
+          <Ionicons name="book-outline" size={18} color={c.gold} />
+          <Text style={s.comboText}>{tr("Read this combination")}</Text>
+          <Ionicons name="chevron-forward" size={16} color={c.dim} />
+        </Pressable>
+      )}
 
       <Text style={s.label}>{tr("My interpretation")}</Text>
       <TextInput accessibilityLabel={tr("My interpretation")}
@@ -501,6 +510,8 @@ const s = themed(() => ({
   pos: { color: c.dim, fontSize: 13 },
   cardLabel: { color: c.text, fontSize: 13, textAlign: 'center' },
   hint: { color: c.dim, fontSize: 13, marginTop: 8 },
+  combo: { flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: c.panel, borderRadius: 12, padding: 12, marginTop: 12 },
+  comboText: { flex: 1, color: c.gold, fontSize: 15, fontWeight: '600' },
   input: { backgroundColor: c.panel, color: c.text, borderRadius: 10, padding: 12, fontSize: 17, textAlignVertical: 'top' },
   actions: { flexDirection: 'row', gap: 10, marginTop: 20 },
   answer: { backgroundColor: c.panel, borderRadius: 12, padding: 12, marginTop: 10, borderLeftWidth: 3, borderLeftColor: c.claude },
