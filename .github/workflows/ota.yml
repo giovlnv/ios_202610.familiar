@@ -1,22 +1,35 @@
 name: Publish over-the-air update
 
+# Publishes only when a push to main changes what ends up in the JS bundle.
 on:
-  workflow_run:
-    workflows: [Checks]
-    types: [completed]
+  push:
     branches: [main]
+    paths:
+      - 'src/**'
+      - 'assets/**'
+      - 'modules/**'
+      - 'app.json'
+      - 'app.config.ts'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'tsconfig.json'
+      - 'babel.config.js'
+      - 'metro.config.js'
   workflow_dispatch:
 
+concurrency: ota
+
 jobs:
+  checks:
+    uses: ./.github/workflows/checks.yml
+
   update:
+    needs: checks
     runs-on: ubuntu-latest
-    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
     env:
       EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - name: Skip until set up
         id: ready
         run: |
@@ -30,5 +43,5 @@ jobs:
         run: npm ci
       - if: steps.ready.outputs.ok == '1'
         env:
-          MSG: ${{ github.event.workflow_run.head_commit.message || 'manual update' }}
+          MSG: ${{ github.event.head_commit.message || 'manual update' }}
         run: npx eas-cli@latest update --channel production --platform ios --non-interactive --message "$(echo "$MSG" | head -1)"
