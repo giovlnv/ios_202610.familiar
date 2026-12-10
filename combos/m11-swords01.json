@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "swords01",
+      "title": {
+        "en": "Truth cuts through"
+      },
+      "keywords": {
+        "en": [
+          "Clarity after the reckoning",
+          "A clean decision",
+          "Seeing what is true",
+          "Sharp mind, fair heart"
+        ]
+      },
+      "summary": {
+        "en": "First you read the full report, hear both sides, or check the bank statements. From that comes a sharp, clean insight, the decision you had been circling becomes obvious. You see what is true and act on it before the doubt creeps back."
+      },
+      "negative": {
+        "en": "Clarity becomes a weapon. The truth is right, but you wield it to win rather than to understand."
+      },
+      "advice": {
+        "en": "Write down the decision you have reached in one sentence. Act on it this week, kindly but firmly."
+      },
+      "reversed": {
+        "first": {
+          "en": "A biased review produces a sharp insight that is wrong. Check your facts before cutting anything off."
+        },
+        "second": {
+          "en": "The insight is clear, but you do not act on it. The idea stays in your head; speak it or write it down."
+        },
+        "both": {
+          "en": "Facts and clarity both stay foggy. Talk the situation through with someone neutral; often the truth becomes clear when you say it aloud."
+        }
+      },
+      "jungian": {
+        "en": "Thinking, one of Jung's four functions, shines here. Fair judgement sharpens it into decisive insight. The gift is clear action at the right time, without the endless second-guessing. The shadow is intellectual arrogance: believing that because you see the truth clearly, others must bow to it."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "m11",
+      "title": {
+        "en": "A sharp idea faces review"
+      },
+      "keywords": {
+        "en": [
+          "Insight under scrutiny",
+          "Clear thought meets fairness",
+          "The idea tested",
+          "Truth weighed again"
+        ]
+      },
+      "summary": {
+        "en": "A sharp insight comes first: you suddenly understand why the project is failing, or what you need to say to your partner. Then that insight must be tested fairly, by facts, by others' views, by its consequences. The truth survives if it holds up to honest scrutiny."
+      },
+      "negative": {
+        "en": "Acting on the insight before checking it is the risk. You cut too fast and harm what did not need cutting."
+      },
+      "advice": {
+        "en": "Test the idea against facts and one trusted opinion. Then act on what remains true."
+      },
+      "reversed": {
+        "first": {
+          "en": "The insight is unclear or forced, so the review finds little. Wait for a clearer thought before deciding."
+        },
+        "second": {
+          "en": "The idea is sharp, but others are slow to weigh it. Be patient and keep refining it meanwhile."
+        },
+        "both": {
+          "en": "Thoughts go round without landing. Step back from the problem for a few days; clarity often returns when you stop forcing it."
+        }
+      },
+      "jungian": {
+        "en": "Jung warned that a one-sided thinking function can become cold and cut off feeling. A fair review brings balance, so the sharp idea serves life. The gift is wisdom that is both clear and humane. Mental rigidity waits on the other side, holding onto an idea long after the facts have changed."
+      }
+    }
+  ]
+}

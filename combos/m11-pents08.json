@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "pents08",
+      "title": {
+        "en": "Fair standards, honest craft"
+      },
+      "keywords": {
+        "en": [
+          "Work done properly",
+          "Integrity at the bench",
+          "Quality you can stand behind",
+          "Precision with a conscience"
+        ]
+      },
+      "summary": {
+        "en": "Your standards are fair from the start: honest prices, correct measurements, credit where it is due. Then you settle into steady work that meets it, repairing bikes, writing code, cooking for a café. The craft improves day by day because you care about doing it right rather than fast."
+      },
+      "negative": {
+        "en": "You become so exacting that you cannot finish. Every piece fails your standard, and the work never leaves the bench."
+      },
+      "advice": {
+        "en": "Set a clear standard for one piece of work and finish it this week. Let it be good, then move on."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your standards are unfair or unclear, so the work becomes careless or anxious. Define what good enough means."
+        },
+        "second": {
+          "en": "The standard is right, but the daily practice slips. Return to one small task each day to rebuild the habit."
+        },
+        "both": {
+          "en": "Standards slip and practice lapses. Pick one skill to improve, set a modest goal, and track progress for a week."
+        }
+      },
+      "jungian": {
+        "en": "Craftsmanship can be a way for the ego to connect with the Self through concrete effort. Fair standards give that effort integrity. The gift is pride in honest work. Perfectionism is the hazard, turning the inner judge into a tyrant who never lets the work be enough."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m11",
+      "title": {
+        "en": "Diligence meets the verdict"
+      },
+      "keywords": {
+        "en": [
+          "Craft under review",
+          "Skill put to the test",
+          "Work judged on merit",
+          "An honest appraisal"
+        ]
+      },
+      "summary": {
+        "en": "Steady work comes first: you have been practising, training, building a portfolio. Then it is judged fairly, a licensing exam, a performance review, a client's feedback. The verdict reflects the effort, and you see clearly where you stand and what still needs work."
+      },
+      "negative": {
+        "en": "A fair critique feels like a personal attack, and you stop practising out of hurt."
+      },
+      "advice": {
+        "en": "Read the feedback twice, then pick one point to improve. Treat it as information, not a sentence."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your practice was patchy, so the review exposes gaps. Accept it and build a plan to fill them."
+        },
+        "second": {
+          "en": "The work is solid, but the assessment has not come yet. Keep practising while you wait."
+        },
+        "both": {
+          "en": "Practice falters and no one gives you a straight answer. Ask a mentor for an honest review of one piece; a clear opinion restarts both."
+        }
+      },
+      "jungian": {
+        "en": "Jung noted that the persona, the face we present, is tested when our work is judged. A fair review asks the ego to separate identity from output. The gift is learning without shame. The shadow is defensiveness, hiding behind effort to avoid seeing where skill is still lacking."
+      }
+    }
+  ]
+}

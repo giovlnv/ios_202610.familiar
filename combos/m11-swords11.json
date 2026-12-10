@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "swords11",
+      "title": {
+        "en": "A fair question, a curious mind"
+      },
+      "keywords": {
+        "en": [
+          "Truth sparks curiosity",
+          "Questions after the verdict",
+          "Investigating fairly",
+          "The alert student"
+        ]
+      },
+      "summary": {
+        "en": "A fair judgement starts it: a ruling, a decision, a report that settles one question. Then curiosity takes over, you want to know how it all works, so you read the law, ask questions, dig into the details. The verdict becomes a starting point for learning."
+      },
+      "negative": {
+        "en": "Curiosity sours into suspicion. You keep investigating until every person and every fact looks guilty."
+      },
+      "advice": {
+        "en": "Ask the questions that will help you understand, then stop digging. Use what you learn wisely."
+      },
+      "reversed": {
+        "first": {
+          "en": "The judgement was skewed, so your questions start from a false premise. Check the facts again."
+        },
+        "second": {
+          "en": "You want to know more, but the curiosity is turned inward. Write down your questions and ask one aloud."
+        },
+        "both": {
+          "en": "Curiosity dulls and the ruling feels irrelevant. Read one article or talk to one expert about the topic; interest often revives understanding."
+        }
+      },
+      "jungian": {
+        "en": "Jung's thinking function shows here as a young, alert mind eager for truth. Fair judgement gives that mind a solid starting point. The gift is learning grounded in facts. Turned sour, it becomes gossip and suspicion, using curiosity to collect evidence against others rather than to understand."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m11",
+      "title": {
+        "en": "Curiosity meets the ruling"
+      },
+      "keywords": {
+        "en": [
+          "Questions find answers",
+          "A young mind faces facts",
+          "Investigation reviewed",
+          "The truth of the matter"
+        ]
+      },
+      "summary": {
+        "en": "Curiosity comes first: you ask questions about your company's finances, investigate a rumour, or research a family secret. Then a fair verdict arrives, the facts are confirmed, the rumour is disproven, the matter is settled. Your investigation finds its answer, and you have to accept it."
+      },
+      "negative": {
+        "en": "The answer does not match your theory, so you refuse it. You keep investigating when the case is closed."
+      },
+      "advice": {
+        "en": "Accept the facts you found, even if they surprise you. Share them carefully with those who need to know."
+      },
+      "reversed": {
+        "first": {
+          "en": "The curiosity is scattered or half-hearted, so the verdict offers little. Focus your questions first."
+        },
+        "second": {
+          "en": "You found something, but no one has ruled on it yet. Keep your findings safe and wait for the right moment."
+        },
+        "both": {
+          "en": "Questions scatter and no answer lands. Narrow your search to one specific question; clarity often follows focus."
+        }
+      },
+      "jungian": {
+        "en": "The questioning mind is a bridge between conscious and unconscious knowledge. A fair verdict grounds that questioning. The gift is wisdom born of honest inquiry and a willingness to be surprised. The shadow is intellectual arrogance, believing that because you asked the question, you deserve a particular answer."
+      }
+    }
+  ]
+}

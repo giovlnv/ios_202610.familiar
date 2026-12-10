@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "swords10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "swords10",
+      "title": {
+        "en": "The final verdict"
+      },
+      "keywords": {
+        "en": [
+          "An ending fairly reached",
+          "Rock bottom, honestly",
+          "The case closed",
+          "Defeat that clears the ground"
+        ]
+      },
+      "summary": {
+        "en": "A fair reckoning comes first: the bankruptcy is confirmed, the relationship is truly over, the appeal fails. You reach the end of the line, painful and final. There is nothing left to argue, and that finality brings an odd relief: the only way from here is up."
+      },
+      "negative": {
+        "en": "The ending grows bigger than it is. You treat one lost case as proof that everything is ruined."
+      },
+      "advice": {
+        "en": "Accept the ending in plain words. Then do one small thing that belongs to the next chapter."
+      },
+      "reversed": {
+        "first": {
+          "en": "The verdict was unfair, so the ending feels like a crushing injustice. Seek support and advice before giving up."
+        },
+        "second": {
+          "en": "The decision is final, but you refuse to accept it. You keep fighting a closed case; let it end."
+        },
+        "both": {
+          "en": "Unable to accept the ending, you keep reopening it. Write a short letter to yourself about what ended and what remains; it helps the mind turn towards morning."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the nigredo, the dark stage of transformation, as a necessary dissolution before renewal. A fair but painful ending can be that stage. The gift is the clean ground left after collapse. Despair is the danger, believing that the bottom is permanent rather than a place to rise from."
+      }
+    },
+    {
+      "first": "swords10",
+      "second": "m11",
+      "title": {
+        "en": "A fair account after collapse"
+      },
+      "keywords": {
+        "en": [
+          "After the fall, the review",
+          "Ending meets accountability",
+          "Rock bottom, then the facts",
+          "The ruling after collapse"
+        ]
+      },
+      "summary": {
+        "en": "Collapse comes first: the business fails, a betrayal ends a friendship, a long struggle ends badly. Then comes a fair account, an investigation, an honest conversation, a review that places responsibility where it belongs. The reckoning helps you understand what happened and begin again."
+      },
+      "negative": {
+        "en": "The danger is taking all the blame or none of it. The fair account becomes a story of total guilt or total innocence."
+      },
+      "advice": {
+        "en": "Look honestly at your part and others' parts. Write down one lesson you will carry forward."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collapse is denied or hidden, so the reckoning never starts. Admit what happened first."
+        },
+        "second": {
+          "en": "You have hit bottom, and others are slow to take their share of responsibility. Take care of yourself meanwhile."
+        },
+        "both": {
+          "en": "The ruins sit untouched and nobody is accountable. Reach out for practical help with one problem; support often restarts the whole process."
+        }
+      },
+      "jungian": {
+        "en": "Sometimes the ego must be broken down before it can be rebuilt on firmer ground. A fair reckoning after collapse gives that rebuilding direction. The gift is resilience grounded in truth. The shadow is victimhood, staying in the ruins because blaming others feels safer than starting again."
+      }
+    }
+  ]
+}

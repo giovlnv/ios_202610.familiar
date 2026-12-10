@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "swords14"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "swords14",
+      "title": {
+        "en": "Fair judgement becomes authority"
+      },
+      "keywords": {
+        "en": [
+          "Integrity earns respect",
+          "Decisions with standing",
+          "The fair mind in charge",
+          "Leadership through truth"
+        ]
+      },
+      "summary": {
+        "en": "An honest reckoning comes first: you take responsibility for a team's failure, or you resolve a family dispute fairly. From that, authority grows, people start asking your opinion, you are promoted, you become the one who makes the call. Your judgement is trusted because it was earned through honesty."
+      },
+      "negative": {
+        "en": "Authority makes you rigid. You start ruling rather than judging, and people stop bringing you problems."
+      },
+      "advice": {
+        "en": "Make one important decision this week and explain your reasoning openly. Invite questions."
+      },
+      "reversed": {
+        "first": {
+          "en": "The reckoning was incomplete or unfair, so the authority is shaky. Fix the foundation before taking on more."
+        },
+        "second": {
+          "en": "You have judged fairly, but you hesitate to lead. People are waiting for your decision; make it."
+        },
+        "both": {
+          "en": "Fairness and authority both falter. Ask a mentor how they handle difficult calls; their example often steadies you."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the archetype of mature authority and order, appears here as a fair-minded leader. Honest judgement gives that authority its legitimacy. The gift is leadership people trust. The shadow is the tyrant, who uses intellectual authority to silence others and avoid examining his own motives."
+      }
+    },
+    {
+      "first": "swords14",
+      "second": "m11",
+      "title": {
+        "en": "Authority faces the scales"
+      },
+      "keywords": {
+        "en": [
+          "Power under review",
+          "The judge judged",
+          "Leadership held to account",
+          "Integrity tested"
+        ]
+      },
+      "summary": {
+        "en": "Authority comes first: you are the manager, the head of the family, the expert people defer to. Then a fair review arrives, a complaint, an audit, an honest challenge from someone below you. Your authority is tested, and you have to show you can be held to the same standards you apply."
+      },
+      "negative": {
+        "en": "Your position becomes a shield against the review. You dismiss the challenge because of who raised it."
+      },
+      "advice": {
+        "en": "Welcome the review and answer it honestly. Admit any mistakes and correct them visibly."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your authority was already shaky, so the reckoning reveals more than you hoped. Listen and learn."
+        },
+        "second": {
+          "en": "You lead well, but the fair review has not happened yet. Do your own audit in the meantime."
+        },
+        "both": {
+          "en": "Leadership wobbles and fairness slips. Step back from one decision and let someone else lead it; shared power restores balance."
+        }
+      },
+      "jungian": {
+        "en": "Jung warned that power can inflate the ego until it identifies with its role. A fair review punctures that inflation and returns the ego to its proper size. The gift is humble authority. Its failure mode is the inflated judge, who believes his position places him above the rules he enforces."
+      }
+    }
+  ]
+}

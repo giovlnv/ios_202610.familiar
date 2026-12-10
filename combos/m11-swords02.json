@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "swords02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "swords02",
+      "title": {
+        "en": "A fair case, a frozen choice"
+      },
+      "keywords": {
+        "en": [
+          "Both sides seem right",
+          "Weighing until stuck",
+          "Fairness becomes stalemate",
+          "The blindfold of balance"
+        ]
+      },
+      "summary": {
+        "en": "You try hard to be fair: you hear your partner's side and your own, compare two job offers point by point, listen to both quarrelling friends. The scales balance so evenly that you stop moving. Fairness turns into a stalemate where every option feels equally right and equally risky."
+      },
+      "negative": {
+        "en": "Balance becomes a place to hide from choosing. Saying both sides have a point turns into a way of never committing to either."
+      },
+      "advice": {
+        "en": "Set a date to decide and stick to it. Choose the option that fits your values, even if the facts are even."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your sense of fairness is skewed, so the stalemate rests on a false balance. Check the facts again."
+        },
+        "second": {
+          "en": "The facts are clear, but you still cannot choose. The block is emotional; ask what you fear losing."
+        },
+        "both": {
+          "en": "Stuck between two options with no clear facts, you freeze. Talk to someone outside the situation and tell them which option scares you less; that is often your answer."
+        }
+      },
+      "jungian": {
+        "en": "Holding two opposites without collapsing into one is what Jung meant by the tension of opposites. Fair judgement makes that tension visible. The gift is patience that waits for a real answer. Left unchecked, it becomes paralysis, staying in the middle forever because any choice would mean losing something."
+      }
+    },
+    {
+      "first": "swords02",
+      "second": "m11",
+      "title": {
+        "en": "From stalemate to a ruling"
+      },
+      "keywords": {
+        "en": [
+          "Avoidance meets the decision",
+          "The standoff ends",
+          "A choice made at last",
+          "Lowering the swords"
+        ]
+      },
+      "summary": {
+        "en": "You avoid a choice for a long time: whether to sell the flat, whether to confront a friend, whether to report a colleague. Then the situation forces a ruling, a deadline, a mediator, a direct question you must answer. The stalemate ends, and you face the facts honestly."
+      },
+      "negative": {
+        "en": "The deadline feels like a corner rather than a release from indecision, so you resent it instead of using it."
+      },
+      "advice": {
+        "en": "Gather the facts you have avoided and make the call. Tell the people involved clearly what you decided."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stalemate has become denial, so the ruling hits hard. Accept it and look at what it requires of you."
+        },
+        "second": {
+          "en": "Ready to decide, you find others slow to settle. Keep your own position clear and do not drift back into avoidance."
+        },
+        "both": {
+          "en": "Avoidance and delay have locked together. Write down your choice even if you cannot act on it yet; commitment on paper loosens the knot."
+        }
+      },
+      "jungian": {
+        "en": "The ego often avoids decisions to protect itself from loss. When outer events force a ruling, the psyche moves forward despite the ego's hesitation. The gift is release from paralysis. The shadow is feeling victimised by necessity rather than recognising your own part in the delay."
+      }
+    }
+  ]
+}

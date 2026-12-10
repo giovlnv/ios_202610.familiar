@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "swords05",
+      "title": {
+        "en": "A fair ruling, a bitter win"
+      },
+      "keywords": {
+        "en": [
+          "Winning by the rules",
+          "Victory with a cost",
+          "Right but alone",
+          "A trophy that costs friends"
+        ]
+      },
+      "summary": {
+        "en": "The tribunal rules for you, the contract favours your side, the argument is settled in your favour. Yet the win feels sour. People drift away, the relationship is damaged, and you realise being right has cost more than you expected."
+      },
+      "negative": {
+        "en": "You defend the win instead of looking at the damage. Each reminder that you were right loses you more goodwill."
+      },
+      "advice": {
+        "en": "Reach out to someone hurt by the conflict. Offer something that repairs the relationship, even if the ruling stands."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ruling was unfair or skewed, so the victory is fragile. Expect it to be challenged."
+        },
+        "second": {
+          "en": "The ruling is fair, but you cannot let it go. You keep fighting long after the matter is settled; stop."
+        },
+        "both": {
+          "en": "The fight goes on with no fair end in sight. Drop one argument you do not need to win; it frees time and goodwill for repairing what matters."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the shadow as the parts of ourselves we prefer not to see, including our aggression. Winning fairly but bitterly exposes that shadow. The gift is learning what victory costs and choosing your fights with care. The shadow side is self-righteousness, using fairness as permission to wound."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m11",
+      "title": {
+        "en": "A win that must be reviewed"
+      },
+      "keywords": {
+        "en": [
+          "Conflict meets accountability",
+          "The victory audited",
+          "After the fight, the facts",
+          "Fairness after defeat"
+        ]
+      },
+      "summary": {
+        "en": "Conflict comes first: a bitter argument at work, a lawsuit, a family fight over money. Someone wins, someone loses, and nobody feels good. Then a fair review arrives, a mediator, an appeal, an honest conversation that looks at what really happened."
+      },
+      "negative": {
+        "en": "The review turns into a second fight. You argue the same points again and miss the chance to settle."
+      },
+      "advice": {
+        "en": "Prepare honestly for the review. Admit your own part, and listen for what would make peace possible."
+      },
+      "reversed": {
+        "first": {
+          "en": "The conflict was hidden or denied, so the review uncovers more than expected. Stay calm and listen."
+        },
+        "second": {
+          "en": "The fight is over, but the fair outcome is still pending. Keep your conduct clean while you wait."
+        },
+        "both": {
+          "en": "Grudges simmer on both sides. Propose a neutral meeting; often a third person can settle what two cannot."
+        }
+      },
+      "jungian": {
+        "en": "Outer conflict can signal a psyche out of balance, often because a shadow content is being projected onto an opponent. A fair review helps withdraw that projection. The gift is reconciliation. The shadow is the urge to win at any cost, which keeps the conflict alive."
+      }
+    }
+  ]
+}

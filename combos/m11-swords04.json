@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "swords04",
+      "title": {
+        "en": "A fair pause to recover"
+      },
+      "keywords": {
+        "en": [
+          "Rest after the reckoning",
+          "Quiet after the verdict",
+          "Healing on clear terms",
+          "Time out, well earned"
+        ]
+      },
+      "summary": {
+        "en": "The dispute is finally settled, the exam is over, the difficult conversation has been had. Now you need rest. You take a few quiet days, switch off your phone, sleep properly, and let your mind recover from the strain."
+      },
+      "negative": {
+        "en": "Rest turns into a way to avoid the next responsibility. The pause becomes hiding, and new obligations pile up unseen."
+      },
+      "advice": {
+        "en": "Book a real break, even just a weekend, and protect it. Plan what you will do when you return."
+      },
+      "reversed": {
+        "first": {
+          "en": "The resolution is unfair or unfinished, so rest feels uneasy. Settle what is still open before switching off."
+        },
+        "second": {
+          "en": "The matter is settled, but you cannot rest. The mind keeps replaying it; try a walk or a quiet routine instead."
+        },
+        "both": {
+          "en": "Loose ends keep you from resting. Take one evening off and write down what still needs to be done; seeing it on paper helps you rest."
+        }
+      },
+      "jungian": {
+        "en": "Introversion of libido, Jung's term for withdrawing interest from the outer world, is natural after a hard reckoning. The psyche needs time to integrate what happened. The gift is recovery that leaves you stronger. Withdrawal that never ends is the danger, a retreat that becomes a hiding place."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "m11",
+      "title": {
+        "en": "Rest ends in a decision"
+      },
+      "keywords": {
+        "en": [
+          "Recovery meets the ruling",
+          "Back from the pause",
+          "Clearer after rest",
+          "Returning to accountability"
+        ]
+      },
+      "summary": {
+        "en": "Rest comes first: sick leave, a sabbatical, a period of grief or quiet. Then you return and face a decision, whether to go back to the old job, how to settle a debt, what to tell people. The rest helped, and now you can judge fairly with a clearer head."
+      },
+      "negative": {
+        "en": "If you rush the decision because the rest felt like wasted time, you throw away the clarity you gained."
+      },
+      "advice": {
+        "en": "Use the clarity from your rest to make one fair decision. Write down your reasons before you act."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rest was disturbed or incomplete, so the decision is made tired. Take a little more time if you can."
+        },
+        "second": {
+          "en": "You are rested, but the others are not ready to decide. Stay calm and prepare."
+        },
+        "both": {
+          "en": "Still tired and still undecided, you circle. Set yourself a gentle deadline; a clear date often restores both rest and resolve."
+        }
+      },
+      "jungian": {
+        "en": "Rest gives the unconscious time to work on problems the ego cannot solve. Returning from rest to a fair decision allows those insights to emerge. The gift is wisdom gained in stillness. The shadow is fear of re-entering the world, using the decision as a reason to stay away longer."
+      }
+    }
+  ]
+}

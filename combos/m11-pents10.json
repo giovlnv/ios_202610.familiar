@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "pents10",
+      "title": {
+        "en": "A fair settlement, a lasting home"
+      },
+      "keywords": {
+        "en": [
+          "Inheritance settled justly",
+          "Family wealth on clear terms",
+          "Truth secures the legacy",
+          "Order in the estate"
+        ]
+      },
+      "summary": {
+        "en": "The estate is settled fairly first: a will is read without quarrel, a property is divided honestly, a family business is handed on with clear terms. From that comes lasting stability, a home that stays in the family, savings that support the next generation. The legacy holds because it was settled fairly."
+      },
+      "negative": {
+        "en": "The settlement is treated as the end of the story. The paperwork is done, but family relationships are left unattended."
+      },
+      "advice": {
+        "en": "Celebrate the settlement with the family. Then talk about how you want the legacy to be used."
+      },
+      "reversed": {
+        "first": {
+          "en": "The settlement was unfair, so the stability is shaky. Raise the issue now rather than letting resentment grow."
+        },
+        "second": {
+          "en": "The division is fair, but the lasting security is slow to arrive. The sale, the transfer or the paperwork drags; be patient and keep records."
+        },
+        "both": {
+          "en": "The estate sits unsettled and the home feels provisional. Hire a neutral mediator or adviser to restart the process."
+        }
+      },
+      "jungian": {
+        "en": "The ancestral side of the psyche, the family patterns we inherit, shapes how we handle money and belonging. A fair settlement lets each person take their share without guilt. The gift is a legacy that honours everyone. The shadow is obligation, feeling chained to a family role because of what you inherited."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m11",
+      "title": {
+        "en": "Family wealth faces the scales"
+      },
+      "keywords": {
+        "en": [
+          "Inheritance reviewed",
+          "Legacy under scrutiny",
+          "Tradition meets fairness",
+          "Who gets what"
+        ]
+      },
+      "summary": {
+        "en": "Family wealth and tradition come first: a house passed down, a business run by three generations, a trust fund. Then fairness demands a look, a sibling disputes the will, the business needs restructuring, or old favouritism comes to light. The legacy survives if everyone can talk honestly about it."
+      },
+      "negative": {
+        "en": "Tradition is defended so that unfairness goes unnoticed. The family image stays intact while someone is quietly excluded."
+      },
+      "advice": {
+        "en": "Call a family meeting with a neutral adviser present. Let everyone speak before decisions are made."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family stability is already cracked, and the reckoning shows it. Listen to the grievances before reacting."
+        },
+        "second": {
+          "en": "The legacy is solid, but someone keeps avoiding the fair decision. Set a clear timeline and keep to it."
+        },
+        "both": {
+          "en": "Old customs and old grievances pull against each other. Begin with one honest conversation with the person who feels left out."
+        }
+      },
+      "jungian": {
+        "en": "Jung's idea of the family complex, inherited emotional patterns, appears when wealth and fairness clash. A fair reckoning allows each person to see their own place in the lineage. The gift is a family that is both rooted and just. The shadow is clinging to tradition to avoid hard truths."
+      }
+    }
+  ]
+}

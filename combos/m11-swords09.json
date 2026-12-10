@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "swords09",
+      "title": {
+        "en": "The verdict that keeps you awake"
+      },
+      "keywords": {
+        "en": [
+          "Guilt after dark",
+          "A fair judgement, a heavy night",
+          "Replaying the decision",
+          "Conscience in the small hours"
+        ]
+      },
+      "summary": {
+        "en": "A clear judgement comes first: you admit you let a friend down, or you lose a dispute you thought you would win. At night the facts replay in your head, and worry turns them into worst-case stories. The verdict was fair, but your mind will not let it rest."
+      },
+      "negative": {
+        "en": "Self-punishment carries on in the dark long after the matter is settled. The inner court keeps sitting when the real one has closed."
+      },
+      "advice": {
+        "en": "Put the facts of what happened, and what you can do now, on paper. Read it in daylight, not at night."
+      },
+      "reversed": {
+        "first": {
+          "en": "The judgement was unfair or one-sided, and the anxiety comes from that injustice. Seek a second opinion."
+        },
+        "second": {
+          "en": "The verdict is clear, but the worry is turned inward and hidden. Tell someone how much it is costing you to sleep."
+        },
+        "both": {
+          "en": "Unsure the verdict was fair and unable to sleep, you replay it. Take one practical step towards repair this week; action often quietens the night."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the inner judge as a figure that can become persecutory when the ego cannot accept its own mistakes. Night-time anxiety often voices that judge. The gift is a conscience that wants to do right. At worst it becomes a cruel inner tribunal that never grants mercy."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m11",
+      "title": {
+        "en": "Night fears meet the facts"
+      },
+      "keywords": {
+        "en": [
+          "Anxiety tested by truth",
+          "Worry seeks a ruling",
+          "Dawn brings clarity",
+          "Fear weighed fairly"
+        ]
+      },
+      "summary": {
+        "en": "Anxiety comes first: sleepless nights over money, a fear that you have failed someone, a dread you cannot name. Then you look at the facts fairly, you check the bank balance, ask the person, read the letter. The real situation is usually smaller than the night made it."
+      },
+      "negative": {
+        "en": "The fear feels safer than the answer, so you avoid the facts. You keep worrying rather than checking."
+      },
+      "advice": {
+        "en": "Pick the fear that keeps you up most and check the facts in daylight. Write down what you find."
+      },
+      "reversed": {
+        "first": {
+          "en": "The anxiety is buried, so the fair look never happens. Let yourself admit the worry before you can test it."
+        },
+        "second": {
+          "en": "You worry, and the answer is slow to come. Waiting feeds the fear; ask for a timeline."
+        },
+        "both": {
+          "en": "Fear runs on and the facts stay unchecked. Talk to someone who will listen calmly; speaking a fear aloud often shrinks it."
+        }
+      },
+      "jungian": {
+        "en": "Anxiety often points to content the conscious mind has not yet faced. Bringing that content into the daylight of fair judgement lets the ego meet it without panic. The gift is relief through truth. The shadow is clinging to worry because uncertainty feels safer than facing the actual answer."
+      }
+    }
+  ]
+}

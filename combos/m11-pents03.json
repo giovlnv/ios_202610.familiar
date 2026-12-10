@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "pents03",
+      "title": {
+        "en": "Fair terms, shared craft"
+      },
+      "keywords": {
+        "en": [
+          "Clear roles, good work",
+          "Collaboration on honest ground",
+          "Credit given fairly",
+          "Teamwork after agreement"
+        ]
+      },
+      "summary": {
+        "en": "Fair terms come first: who owns the design, how the fee is split, what each person delivers. Then the actual building begins, a kitchen renovation, a joint app, a community garden. The collaboration works because everyone knows their role and trusts the credit will be shared."
+      },
+      "negative": {
+        "en": "More time goes on contracts than on the work. The agreement is perfect and nothing gets built."
+      },
+      "advice": {
+        "en": "Agree the essentials in writing, then start building. Review roles after the first stage is done."
+      },
+      "reversed": {
+        "first": {
+          "en": "The terms were unfair or unclear, so the team works with resentment. Revisit the deal openly."
+        },
+        "second": {
+          "en": "The agreement is fair, but the collaboration falters. Skills do not mesh or people do not show up; address it early."
+        },
+        "both": {
+          "en": "Plans sit in a drawer and nothing gets built. Meet the team and agree one small task to finish this week; momentum makes fairness easier."
+        }
+      },
+      "jungian": {
+        "en": "Jung valued the collective dimension of creative work, where individual skill joins a larger structure. A fair agreement lets each person's gift find its place. The gift is good work done together. Hidden rivalry is its shadow, where the agreement is fair on paper but someone still feels unseen."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m11",
+      "title": {
+        "en": "Shared work asks for fairness"
+      },
+      "keywords": {
+        "en": [
+          "Craft meets accountability",
+          "Credit and pay reviewed",
+          "Team effort, honest terms",
+          "Collaboration audited"
+        ]
+      },
+      "summary": {
+        "en": "Good collaboration comes first: a team project, a band, a family business everyone pitches into. Then a fair reckoning is needed, who gets named, how profits are split, who carried more. The partnership lasts if everyone can discuss it honestly."
+      },
+      "negative": {
+        "en": "If the team avoids the talk about credit to keep the mood, the silent imbalance festers until someone leaves angry."
+      },
+      "advice": {
+        "en": "Raise the question of credit and pay at the next meeting. Propose a clear split and invite responses."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collaboration was shaky, and the reckoning exposes it. Listen to each person's view before deciding anything."
+        },
+        "second": {
+          "en": "The work is good, but nobody has settled the credit yet. Keep records of who did what so the discussion is easier later."
+        },
+        "both": {
+          "en": "Teamwork has slowed and nobody is settling terms. Set one small shared goal and one clear rule for credit; both can restart together."
+        }
+      },
+      "jungian": {
+        "en": "Projection often appears in teams: we see our own laziness or ambition in colleagues. A fair reckoning withdraws those projections and looks at facts. The gift is a team that trusts its own accounts. The shadow is quietly building a case against a teammate instead of talking openly."
+      }
+    }
+  ]
+}
