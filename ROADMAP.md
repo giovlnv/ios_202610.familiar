@@ -43,8 +43,7 @@ Last revised: 21 Oct 2026 · app 1.7.0 · two builds from one code base: **perso
 ## Pending 📋
 
 **Now**
-1. Test 1.7.0 on the iPhone
-2. Card combinations: finish the 3,003 pairs (#9), review pass, then Portuguese
+1. Card combinations: finish the 3,003 pairs (#9), keep the review pass caught up, then Portuguese for the rest (majors x majors done, PR #23)
 
 **Public version**
 3. Free and paid tiers with StoreKit
