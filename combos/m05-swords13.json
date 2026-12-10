@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "swords13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "swords13",
+      "title": {
+        "en": "Tradition meets the clear mind"
+      },
+      "keywords": {
+        "en": [
+          "Question the rules",
+          "Clear limits",
+          "Wisdom from the past",
+          "Discipline as clarity"
+        ]
+      },
+      "summary": {
+        "en": "You stand in a tradition, school or belief system, and you hold it up to the light. The Hierophant gives the structure; the Queen of Swords gives the judgement. You accept what makes sense and set aside what does not, bringing a calm, clear edge to your commitments."
+      },
+      "negative": {
+        "en": "You may become a critic who finds every flaw in the system. The rules turn into a cage you cannot see past, and you feel superior to those who follow them without question."
+      },
+      "advice": {
+        "en": "Learn the rules before you break them. Test your own assumptions against the wisdom you have received and keep what is true."
+      },
+      "reversed": {
+        "first": {
+          "en": "The structure is there, but you cannot see why it matters. You follow the routine without conviction, and the Queen's blade cuts through the meaning until you feel the emptiness of the ritual."
+        },
+        "second": {
+          "en": "The structure is solid, but your mind is too sharp for it. You analyse the teaching until it loses its warmth, and your clear limits feel like cold walls to the people around you."
+        },
+        "both": {
+          "en": "The tradition is stale and your mind is restless. You are waiting for a new system that actually fits you, rather than forcing a square mind into a round box."
+        }
+      },
+      "jungian": {
+        "en": "The Hierophant represents the collective persona, the social face we wear and the inherited values that shape us. The Queen of Swords embodies the function of thinking, applied with ruthless clarity to that persona. Here the ego separates itself from the herd, using the mind to find a personal truth behind the public role. The shadow is the intellect that cuts without feeling, leaving you isolated in your own rightness."
+      }
+    },
+    {
+      "first": "swords13",
+      "second": "m05",
+      "title": {
+        "en": "Wisdom finding its home"
+      },
+      "keywords": {
+        "en": [
+          "Learning from the wise",
+          "Clarity becoming ritual",
+          "A mind that belongs",
+          "Truth with a teacher"
+        ]
+      },
+      "summary": {
+        "en": "You have earned your clarity through hard experience, and now you look for a place to anchor it. The Queen of Swords brings her sharp truth to a teacher, a school or a ceremony. She finds the structure she needs, turning her solitary wisdom into a shared practice that holds her steady."
+      },
+      "negative": {
+        "en": "You surrender your hard-won insight to an authority you do not fully trust. The routine dulls your edge, and you find yourself repeating words you no longer believe."
+      },
+      "advice": {
+        "en": "Find a teacher who respects your mind. Use their structure to deepen your own truth, rather than letting it replace it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your clarity is turned inward, so you do not seek the structure you need. You stay isolated in your own rightness, refusing the help or community that could ground you."
+        },
+        "second": {
+          "en": "You seek the structure, but it arrives delayed or feels wrong. You sit in the back of the class wondering if this is really for you, waiting for the teacher to see what you already know."
+        },
+        "both": {
+          "en": "Your mind is closed and the structure is out of reach. You are stuck in a private loop of thought, waiting for a sign that will never come from outside."
+        }
+      },
+      "jungian": {
+        "en": "Here the ego, having faced its shadow and gained clarity, seeks the Self in the form of the teacher or the sacred tradition. The Queen's butterfly crown meets the Hierophant's triple crown, showing the integration of personal experience with universal truth. The anima, the inner feminine, guides this meeting, turning cold logic into living wisdom. The risk is inflation, where the mind thinks it has found the whole truth in a single doctrine."
+      }
+    }
+  ]
+}

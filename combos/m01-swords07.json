@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "swords07",
+      "title": {
+        "en": "Will that slips away"
+      },
+      "keywords": {
+        "en": [
+          "Skillful deception",
+          "Solo strategy at work",
+          "Power used for oneself",
+          "Leaving the group behind"
+        ]
+      },
+      "summary": {
+        "en": "The talent and tools are present, but you choose to use them alone and in secret. Instead of building something open, you slip out the back door with the best parts, leaving the rest behind. It is a clever move that works, but it leaves you carrying the load yourself."
+      },
+      "negative": {
+        "en": "The trick works in the short term, but trust erodes. People wonder why you are taking the easy way out, and you end up with the prize but no one to share it with."
+      },
+      "advice": {
+        "en": "Check if your secrecy is protecting the project or protecting your ego. Share the credit now so the strategy does not turn into isolation."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your power is blocked and you act out of a hidden fear. You sneak away from a task you could have done well, or you use your skills to avoid a confrontation you should face."
+        },
+        "second": {
+          "en": "The move is made, but the cleverness is hidden. You pull off the scheme, yet the people left behind sense the trick and withdraw their support."
+        },
+        "both": {
+          "en": "The will is there but stuck, and the strategy is turned inward. You are planning a quiet exit from a situation without telling anyone, or hoarding your ideas until they rot."
+        }
+      },
+      "jungian": {
+        "en": "Here the ego uses its persona, the public face, as a mask to hide its true intentions. The Magician's will becomes the trickster, the part of the psyche that prefers a clever escape to the hard work of integration. The gift is independence; the shadow is the loneliness of someone who trusts their wits more than their community."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m01",
+      "title": {
+        "en": "Stealing the spotlight"
+      },
+      "keywords": {
+        "en": [
+          "Cunning finds its stage",
+          "Strategy turned to power",
+          "Taking what is owed",
+          "Solo breakthrough"
+        ]
+      },
+      "summary": {
+        "en": "Breaking away from the group allows you to take the chance you wanted. The plan works, you step onto the stage, and you finally use your voice to claim the result. It is a moment of clear power after a time of hiding in the shadows."
+      },
+      "negative": {
+        "en": "The success feels unearned because you left the hard work to others. You may get the promotion or the credit, but the foundation is shaky and the group feels used."
+      },
+      "advice": {
+        "en": "Own the win and give back what you took. Use your new influence to clear the path for the others you left behind."
+      },
+      "reversed": {
+        "first": {
+          "en": "The strategy is half-formed, and the power you find is weak. You make your move and realise you forgot the most important detail, or the audience does not see your skill."
+        },
+        "second": {
+          "en": "You step into the light, but the confidence is forced. You play the part of the capable leader while secretly wondering if you are fool everyone."
+        },
+        "both": {
+          "en": "The scheme is stalled and the stage is empty. You are waiting for the perfect moment to make your move, but you are hiding from the very opportunity you want."
+        }
+      },
+      "jungian": {
+        "en": "The trickster archetype emerges here, the part of the self that challenges the established order by breaking the rules. Stealing the spotlight is an act of individuation, where the ego declares its independence from the collective. Yet the shadow is the puer, the eternal child who wants the reward without the responsibility, leaving the work for others."
+      }
+    }
+  ]
+}

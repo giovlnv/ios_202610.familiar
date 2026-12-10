@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "pents05",
+      "title": {
+        "en": "The leap into the cold"
+      },
+      "keywords": {
+        "en": [
+          "Impulse meets hardship",
+          "Starting from zero",
+          "Faith without safety net",
+          "Beginning in the snow"
+        ]
+      },
+      "summary": {
+        "en": "You step out into the unknown and the ground is already frozen. A new job with no savings, a move to a city where no one knows you, or a sudden illness that strips away your routine. The openness of the Fool meets the material lack of the Five of Pentacles: you are starting from scratch, and the scratch is cold."
+      },
+      "negative": {
+        "en": "Naivety can make the hardship last longer. You may keep trusting that the leap will land softly when the wind is actually biting, and refuse to look for the shelter that is right beside you."
+      },
+      "advice": {
+        "en": "Keep the trust but check the wind. Find the nearest source of help or warmth and take it, without letting pride slow you down."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hesitation stops the leap, so the cold sets in while you stand still. You know it is time to start, but fear keeps you rooted in a situation that is already draining you."
+        },
+        "second": {
+          "en": "The beginning is made, but the lack is denied. You push forward with energy while ignoring a broken heater, a mounting bill, or a tired body; the problem does not vanish because you are moving."
+        },
+        "both": {
+          "en": "The start is stalled and the lack is felt but unacknowledged. You are drifting in a gap between what you wanted to do and what you can afford. Name the concrete need first, then plan the step."
+        }
+      },
+      "jungian": {
+        "en": "The Fool represents the divine child, the Self appearing as pure potential before the world shapes it, while the Five of Pentacles shows the persona facing a crisis of worth. Here the child steps into a world that does not yet recognise its value. The shadow is the fear that without the safety of status you are nothing; individuation begins when you realise your worth is not tied to the snow."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m00",
+      "title": {
+        "en": "Stepping out of the winter"
+      },
+      "keywords": {
+        "en": [
+          "Recovery through a new start",
+          "Leaving the hardship behind",
+          "Faith as survival",
+          "Lightness after the cold"
+        ]
+      },
+      "summary": {
+        "en": "The long winter finally breaks, and the first step is taken not because everything is solved, but because staying put is no longer an option. You leave the sickroom, quit the job that drained you, or move out of the flat that feels like a tomb. The lack becomes the ground for a leap, and the leap becomes a way to breathe again."
+      },
+      "negative": {
+        "en": "The escape can be too hasty. You may run from the hardship into a new situation that has the same flaws, simply because the air feels fresher and you are too tired to look closer."
+      },
+      "advice": {
+        "en": "Take the step, but keep your eyes open. Do not expect the new path to fix everything, only to give you room to heal."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is internalised rather than faced, so the leap feels like a retreat. You are withdrawing from the world to protect yourself, which is valid, but make sure it is not a permanent hiding."
+        },
+        "second": {
+          "en": "The new start is made, but the energy is low. You begin again with less enthusiasm than before; the leap is smaller, more cautious, and that is enough for now."
+        },
+        "both": {
+          "en": "The lack is felt inside, and the new start is delayed by a lack of confidence. You are waiting for the cold to pass before you move; sometimes you have to move to let the cold pass."
+        }
+      },
+      "jungian": {
+        "en": "Here the persona, the public face that has struggled and failed, sheds itself to reveal the divine child underneath. Jung saw the child as the promise of renewal, and this order shows the psyche choosing growth over comfort. The shadow is the senex, the old man who insists that the winter was the only truth and that any new beginning is a dangerous illusion."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "m07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "m07",
+      "title": {
+        "en": "The apprentice takes the reins"
+      },
+      "keywords": {
+        "en": [
+          "Training that becomes momentum",
+          "Licence in hand",
+          "Leaving the master's workshop",
+          "Rules as a road map"
+        ]
+      },
+      "summary": {
+        "en": "A trade, a qualification, a coach's method: what others taught you over the years has given you solid footing. Now that grounding turns into drive: you are ready to use what you were taught under your own name. A newly qualified electrician sets up alone, or a junior solicitor takes her first case without a supervisor checking every line."
+      },
+      "negative": {
+        "en": "Taught confidence can harden into armour. You may push forward by the book, so sure of the method that you stop watching the road, or treat any doubt as disloyalty to your teachers."
+      },
+      "advice": {
+        "en": "List three things your training gave you that you trust completely, and one you need to test for yourself. Then set off, and take the first decision without asking anyone."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your schooling feels second-hand or outdated, so you set off with momentum but no map. The drive is real; keep the parts of the old method that still work instead of throwing all of it out."
+        },
+        "second": {
+          "en": "The training is sound, but you hesitate to use it. You keep taking one more course, one more certificate, because moving under your own power feels like breaking ranks."
+        },
+        "both": {
+          "en": "The method has gone stiff and the will to move is weak, so you mark time. One small independent task, done entirely your way, can show you that you already know enough to start."
+        }
+      },
+      "jungian": {
+        "en": "The hero archetype, the inner figure who leaves home to win a life of their own, rises out of what the collective has passed on. Here the ego carries tradition as equipment rather than as a cage. Its shadow is the persona fused with the uniform: the qualified professional who forgets there is a person under the armour and mistakes the title for who they are."
+      }
+    },
+    {
+      "first": "m07",
+      "second": "m05",
+      "title": {
+        "en": "Momentum looking for a code"
+      },
+      "keywords": {
+        "en": [
+          "Winning, then asking why",
+          "A mentor for the driven",
+          "Speed brought under principle",
+          "Joining the guild"
+        ]
+      },
+      "summary": {
+        "en": "Hard driving has been getting results: a business growing fast, a training plan that works, a campaign that won. Now the momentum asks for meaning and form. It might be finding a mentor who has been further down the road, joining a professional body, or writing down the principles that got you here before success outruns them."
+      },
+      "negative": {
+        "en": "Success makes it tempting to buy authority instead of earning it. You may join the right club or hire a guru so the drive looks legitimate, while handing over judgement you were using well on your own."
+      },
+      "advice": {
+        "en": "Ask a real question of someone who has done what you do for twenty years. Then write down three rules you will keep even when breaking them would be faster."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive has stalled or veered off course, and you turn to rules or a teacher to rescue it. Guidance helps, but only once you admit where you lost control rather than hoping a method will steer for you."
+        },
+        "second": {
+          "en": "You are moving fast and refuse every framework. Advice sounds like interference and institutions look slow; without some shared code, the win stays personal and hard to repeat."
+        },
+        "both": {
+          "en": "Neither the will nor the willingness to learn is there yet. Rest the engine, then spend an afternoon watching someone skilled at work; admiration often restarts both."
+        }
+      },
+      "jungian": {
+        "en": "The ego, the centre of conscious will, has proved it can steer. This order asks it to bow to something older: the wise old man, a figure of guidance that appears as a mentor, a teacher or an inner voice of conscience. The gift is maturity, power placed in service. The risk is inflation in a new form, where the driven person becomes the guru and expects others to kneel."
+      }
+    }
+  ]
+}

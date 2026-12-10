@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "m02"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "m02",
+      "title": {
+        "en": "Skill that learns to listen"
+      },
+      "keywords": {
+        "en": [
+          "Action meeting its limit",
+          "The pause after the first move",
+          "Knowing what the plan missed",
+          "Tools laid down for a moment"
+        ]
+      },
+      "summary": {
+        "en": "Skill, tools and will are all in place, and you have already started moving. Now the work asks for something cleverness cannot supply: a still sense of whether this is the right thing at all. Think of a business plan that is polished on paper while your stomach keeps saying no; the next step is to stop and hear that."
+      },
+      "negative": {
+        "en": "Busy people often treat intuition as a delay. If you keep adding effort and technique, you can build something impressive that answers a question nobody inside you was asking."
+      },
+      "advice": {
+        "en": "Before the next move, spend an evening without the plan in front of you. Write down what you sense about it, even if you cannot justify it yet."
+      },
+      "reversed": {
+        "first": {
+          "en": "The will to act is low or scattered, so the turn inward comes from tiredness rather than wisdom. Rest is fine, but notice whether the silence is listening or a way of avoiding a task you dread."
+        },
+        "second": {
+          "en": "You act, then refuse to hear what the action told you. The hunch is there under the noise of being productive, and it stays unheard until you give it half an hour without a screen."
+        },
+        "both": {
+          "en": "Neither doing nor listening works, and you circle between the two. What unsticks it is a very small act that lets you feel something: a phone call, a page written by hand, a walk to the place in question."
+        }
+      },
+      "jungian": {
+        "en": "Your ego is at its most capable, directing attention outward, and the unconscious answers only when the ego stops talking. The ego-Self axis, the link between the conscious will and the larger centre beneath it, describes this traffic. Here the ego has done its part and now has to receive. The shadow side is the clever ego that turns intuition into one more technique to master."
+      }
+    },
+    {
+      "first": "m02",
+      "second": "m01",
+      "title": {
+        "en": "The secret put to work"
+      },
+      "keywords": {
+        "en": [
+          "Inner knowledge finding hands",
+          "From hunch to first draft",
+          "A private gift made public",
+          "Speaking what you sensed"
+        ]
+      },
+      "summary": {
+        "en": "Some things you have known for years without saying them: that you are good with languages, that you would make a fine teacher, that a friend's idea could work. That silent knowing now wants tools and a first concrete step. Intuition stops being a private comfort and becomes something you make, propose or put on the table."
+      },
+      "negative": {
+        "en": "The move from sensing to doing can strip the knowledge of its subtlety. You may oversell a fragile insight, or use what you intuited about other people to steer them, which turns wisdom into a trick."
+      },
+      "advice": {
+        "en": "Pick the one insight you have trusted longest and give it a form: a draft, an offer, an email to the person who needs to hear it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inner voice is muffled, so you act on borrowed knowledge instead: advice, trends, what worked for someone else. The skill is real but the source is thin; go back and ask what you actually think."
+        },
+        "second": {
+          "en": "The insight is clear, but the will to use it stalls. You know exactly what you would do and keep not doing it, perhaps because acting would make the knowing testable."
+        },
+        "both": {
+          "en": "Both the knowing and the doing stay underground. This can be a gestation rather than a failure; what helps is giving the hunch a private form first, a notebook or a sketch, before it has to face anyone."
+        }
+      },
+      "jungian": {
+        "en": "What has lived quietly in your unconscious now meets a will that can carry it over the threshold. The transcendent function names what happens when conscious will and unconscious material are held together: a third thing appears, a symbol or a decision. Here that third thing is the first act built from a long hunch. The risk is inflation, the ego claiming as its own cleverness what it only received."
+      }
+    }
+  ]
+}

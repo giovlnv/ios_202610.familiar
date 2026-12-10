@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "swords07",
+      "title": {
+        "en": "Tradition with a secret agenda"
+      },
+      "keywords": {
+        "en": [
+          "Polite deception",
+          "Using the system",
+          "Smart conformity",
+          "Learning the rules to break them"
+        ]
+      },
+      "summary": {
+        "en": "You know the rules of the game: the workplace hierarchy, the family expectations, the way your friends do things. Instead of speaking your mind or rebelling openly, you learn to play along while quietly securing your own advantage. You smile, you nod, and you keep your real intentions to yourself."
+      },
+      "negative": {
+        "en": "The risk is becoming a people-pleaser who never gets what they actually want. You may stay in a job or a relationship out of convenience, hiding your dissatisfaction until it boils over."
+      },
+      "advice": {
+        "en": "Use the structure to your benefit, but do not let it swallow you. Decide what you truly want and move towards it while you keep your head down."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rules are slipping, and your private plan is showing. You are being caught bending the rules, or your quiet strategy is failing because you trusted the wrong mentor."
+        },
+        "second": {
+          "en": "You follow the tradition, but the advantage you sought is elusive. You play the game and still feel left out of the loop; check who is really sharing the secrets."
+        },
+        "both": {
+          "en": "The system is closed and your strategy is stuck in your head. You need to talk to someone you trust to see if your secret plan is actually workable."
+        }
+      },
+      "jungian": {
+        "en": "This is the persona, the public face we wear to fit into society, meeting the trickster, the part of us that wants to subvert the rules. The persona is the polite employee or the dutiful child; the trickster is the one who steals the sword while everyone else is looking away. The gift is social intelligence; the shadow is a life lived in polite lies, where no one knows the real you."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m05",
+      "title": {
+        "en": "Stealing back your authority"
+      },
+      "keywords": {
+        "en": [
+          "Reclaim your power",
+          "Strategic return",
+          "Learning from the outsider",
+          "Taking the key home"
+        ]
+      },
+      "summary": {
+        "en": "You leave the group or the old habit behind, taking what you have learned with you. The knowledge you once sought from a teacher or a system now belongs to you. You carry that competence into a new phase of life, no longer needing the permission slip to move forward."
+      },
+      "negative": {
+        "en": "You may take the knowledge but miss the wisdom, using your skills without understanding the deeper meaning. The result is a clever career or a smart move that leaves you feeling empty."
+      },
+      "advice": {
+        "en": "Take what serves you and leave the rest. You do not need to stay in the classroom to keep learning; apply what you know in your own way."
+      },
+      "reversed": {
+        "first": {
+          "en": "The departure is messy, and you are unsure what you are leaving behind. You take the skills but miss the context; go back and clarify what the tradition actually taught you."
+        },
+        "second": {
+          "en": "You return to the structure, but on your own terms. The authority figure is no longer a master but a resource; use their guidance without surrender your independence."
+        },
+        "both": {
+          "en": "The departure and the return are both delayed. You are stuck in the middle, neither fully outside nor fully inside the group; pick a side and commit to it."
+        }
+      },
+      "jungian": {
+        "en": "This is the ego asserting its independence from the collective, a necessary step in individuation. The trickster takes the five swords, representing the conscious mind's tools, and brings them out of the camp of conformity. The Hierophant then appears not as a gatekeeper but as a witness to your growth, acknowledging the new authority you have built for yourself."
+      }
+    }
+  ]
+}

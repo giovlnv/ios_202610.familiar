@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "swords06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "swords06",
+      "title": {
+        "en": "Leaving the church to cross over"
+      },
+      "keywords": {
+        "en": [
+          "Tradition as a launchpad",
+          "Rites of passage into the unknown",
+          "Faith that moves",
+          "Learning to let go"
+        ]
+      },
+      "summary": {
+        "en": "You have found a structure that gives you language for your life: a religious community, a school system, a set of family values. You take that teaching with you as you leave the familiar shore and head towards a quieter place. The traditions you learned do not weigh you down; they become the ballast that keeps you steady while you move on."
+      },
+      "negative": {
+        "en": "You may carry the rules as a rigid script instead of a helpful guide. The habit of seeking authority can make the crossing feel like a duty rather than a release."
+      },
+      "advice": {
+        "en": "Take the principle, leave the performance. Trust the lesson you learned inside the institution to help you steer the boat, then stop looking for the teacher at your side."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition is already outdated or blocked, yet you try to use it to get across. You are pulling the boat with a rope that is frayed; check whether you are following a custom that no longer fits the water."
+        },
+        "second": {
+          "en": "The crossing is happening, but you are drifting away from the teachings that grounded you. The structure loosens, and you may feel untethered or unsure which values to keep as you leave the shore."
+        },
+        "both": {
+          "en": "Neither the old ways nor the new direction are working clearly. You are stuck between a dogma that feels hollow and a transition that feels directionless. Sit with the discomfort and decide which belief actually holds weight for you."
+        }
+      },
+      "jungian": {
+        "en": "The Hierophant represents the persona, the public face and social role we adopt to feel safe, while the Six of Swords shows the ego moving towards the Self, the deeper centre of the psyche. This transition is the moment the persona is shed to allow for individuation, a necessary departure from the collective to find one's own centre. The shadow is the senex, the old man who clings to the structure because he fears the water, mistaking the map for the territory."
+      }
+    },
+    {
+      "first": "swords06",
+      "second": "m05",
+      "title": {
+        "en": "Finding a teacher on shore"
+      },
+      "keywords": {
+        "en": [
+          "Calm seeking structure",
+          "Stability after the storm",
+          "Settling into a new rhythm",
+          "Learning what is next"
+        ]
+      },
+      "summary": {
+        "en": "The difficult crossing is done, and the water is smooth. You arrive at a place where you can sit, breathe, and make sense of what happened. You find a mentor, join a new group, or settle into a routine that gives the chaos a shape."
+      },
+      "negative": {
+        "en": "You may seek comfort in the familiar too quickly, using structure to avoid feeling the full weight of the change. The new order can feel like a cage if you are not honest about why you need it."
+      },
+      "advice": {
+        "en": "Use the calm to learn. Ask for guidance, join a class, or find a community that supports the life you are building, but keep your own questions alive."
+      },
+      "reversed": {
+        "first": {
+          "en": "The crossing is slower or more private than expected, so the search for structure feels rushed. You arrive at the shore but the ground is muddy; wait for the footing to firm up before you commit to a path."
+        },
+        "second": {
+          "en": "You reach the shore, but the structure is loose or unreliable. The mentor is absent, or the rules do not quite fit; you may have to build your own framework from the pieces you have."
+        },
+        "both": {
+          "en": "The transition is stalled and the structure is missing. You are floating between the old life and a new order that has not yet formed. Do not force a label on the silence; let the shape emerge."
+        }
+      },
+      "jungian": {
+        "en": "Here the ferryman brings the ego to the far shore, where it meets the anima or animus, the inner guide that helps integrate the unconscious. The Hierophant's appearance signals the beginning of the transcendent function, the mind's ability to hold opposites and create a new meaning from the crossing. The gift is the healing of the split self through community and teaching; the shadow is the trickster, who offers a comfortable lie to keep you from going deeper."
+      }
+    }
+  ]
+}

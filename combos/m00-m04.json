@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "m04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "m04",
+      "title": {
+        "en": "Freedom learns to build"
+      },
+      "keywords": {
+        "en": [
+          "A wild idea gets a frame",
+          "Improvisation meets a schedule",
+          "The pioneer's first map",
+          "Spring turning into order"
+        ]
+      },
+      "summary": {
+        "en": "You started on instinct, with more enthusiasm than structure: a freelance career, a band, a renovation begun on a free weekend. Now it needs a frame to survive. Invoices, a calendar, clear agreements: the Emperor's order is what lets the free spirit keep going after the first season."
+      },
+      "negative": {
+        "en": "Structure can arrive as a cage. You may overcorrect, burying the original spark under rules and spreadsheets until the work feels like someone else's."
+      },
+      "advice": {
+        "en": "Write down the three rules this venture needs and no more. Keep one afternoon a week unscheduled, so the freedom that started it has somewhere to live."
+      },
+      "reversed": {
+        "first": {
+          "en": "The starting impulse was timid or rash, and the order you impose now is a way to compensate. Check whether the rules protect the project or protect you from admitting it began badly."
+        },
+        "second": {
+          "en": "The idea is alive, but the structure is either missing or rigid. Without boundaries it scatters; with too many it stops breathing. Look for a firmness that still moves."
+        },
+        "both": {
+          "en": "No fresh start and no solid footing, so everything drifts. One decision made and kept, such as a bank account for the project or a weekly meeting, gives both courage and order a place to begin."
+        }
+      },
+      "jungian": {
+        "en": "The father archetype, the image of law and order in the psyche, meets the child who has not yet accepted any limit. The gift is consolidation: the ego gains a spine without losing its curiosity. The shadow appears when the inner Emperor becomes a tyrant, punishing every impulse as immaturity, and the child goes underground as procrastination or sudden rebellion."
+      }
+    },
+    {
+      "first": "m04",
+      "second": "m00",
+      "title": {
+        "en": "The ruler steps off the throne"
+      },
+      "keywords": {
+        "en": [
+          "Order loosened for air",
+          "A master turned beginner",
+          "Armour laid aside",
+          "Leaving the stone chair"
+        ]
+      },
+      "summary": {
+        "en": "Your life is organised and defended: a steady salary, a household that runs, rules that everyone knows. The Fool asks what all that order is for if it never lets you play. A manager who books a month of unpaid leave to walk a coastline, or a parent who lets the children plan a weekend, finds the structure holds even with the door open."
+      },
+      "negative": {
+        "en": "Control may make the leap clumsy or dramatic. After years of discipline, you might throw everything over at once, when a single gap in the routine would have been enough."
+      },
+      "advice": {
+        "en": "Keep the structure and cut one door into it. Name something you have always postponed for being impractical and try it once, with no goal attached."
+      },
+      "reversed": {
+        "first": {
+          "en": "The order was brittle or borrowed, so freedom feels like collapse rather than relief. Shore up one real boundary first; then the lightness has a floor beneath it."
+        },
+        "second": {
+          "en": "You loosen the reins, but the freedom turns either reckless or timid. One week you risk too much, the next you retreat behind the old walls; aim for a modest, repeatable risk."
+        },
+        "both": {
+          "en": "Rigid habits and a smothered wish to escape keep each other going. What unsticks it is admitting the routine bores you, to yourself first, and then changing one small fixed thing."
+        }
+      },
+      "jungian": {
+        "en": "Your armour is the persona, the role you show the world: the boss, the one who always copes. Laying it aside by choice, the ego discovers it is more than its function. The risk is enantiodromia, Jung's word for something carried to an extreme turning into its opposite: control held too long can collapse into chaos instead of opening gently."
+      }
+    }
+  ]
+}

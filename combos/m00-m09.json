@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "m09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "m09",
+      "title": {
+        "en": "The open road leads uphill"
+      },
+      "keywords": {
+        "en": [
+          "Wanderer seeking a lamp",
+          "Leaving the crowd behind",
+          "From many paths to one light",
+          "The solo walk"
+        ]
+      },
+      "summary": {
+        "en": "A fresh start, made on instinct, leads somewhere quieter than expected. You set out for adventure, a first solo trip on a pilgrim route or a season on a remote farm, and find yourself alone with your own thoughts. The excitement turns into a search: less about what is out there, more about what matters to you."
+      },
+      "negative": {
+        "en": "Solitude can disappoint a free spirit, who may run back to noise and distraction. Or the novelty of being alone can tip into withdrawal that lasts longer than it helps."
+      },
+      "advice": {
+        "en": "Let the stillness stretch a little beyond comfort. Walk, write, cook for one, and notice which thoughts keep coming back."
+      },
+      "reversed": {
+        "first": {
+          "en": "The leap was half-hearted or careless, so the solitude feels like exile. You did not choose it so much as fall into it; choose it now, even for an hour a day."
+        },
+        "second": {
+          "en": "You set off, but the inner search does not take place. Either you avoid being alone through constant contact, or you vanish entirely; neither lights the lamp."
+        },
+        "both": {
+          "en": "No adventure and no reflection, just isolation that does not teach. Contact with one wise person, a mentor or an old friend, can reopen both the road and the inner door."
+        }
+      },
+      "jungian": {
+        "en": "Out on your own, you meet the wise old man, Jung's archetype of the inner guide who turns up in dreams as a hermit, teacher or elder. The answers you chased outside turn out to have a source within, and you start trusting it. The shadow is the frozen recluse, the part of you that hides from people and calls it wisdom."
+      }
+    },
+    {
+      "first": "m09",
+      "second": "m00",
+      "title": {
+        "en": "Coming down the mountain"
+      },
+      "keywords": {
+        "en": [
+          "Wisdom returning to the world",
+          "Lamp set down, step taken",
+          "Solitude ripened into lightness",
+          "A hermit's fresh start"
+        ]
+      },
+      "summary": {
+        "en": "A stretch of withdrawal, through grief, study or simply a chosen retreat, has shown you what matters. Now that clarity wants to live. A retired teacher signs up for an improv class, or someone who spent a winter alone with their thoughts joins a climbing gym: the inner light makes it safe to be foolish again."
+      },
+      "negative": {
+        "en": "Coming out of solitude can feel awkward and exposing. You may jump back in too fast and lose the centre you worked for, or stay on the mountain out of fear and call it peace."
+      },
+      "advice": {
+        "en": "Bring your lamp but leave your heavy cloak. Say yes to one invitation you would usually refuse, and enjoy not being the one with answers."
+      },
+      "reversed": {
+        "first": {
+          "en": "The withdrawal never quite worked, so the return feels like running away from an unfinished task. Take a little more time alone with a clear question before going out."
+        },
+        "second": {
+          "en": "Wisdom has come, but the step into life is delayed or reckless. You might hoard your insights at home, or throw yourself into crowds to prove you are fine; aim for one gentle reunion."
+        },
+        "both": {
+          "en": "Neither inner peace nor new life is moving, and the days blur. A routine broken in a tiny way, a different café or a call to someone you miss, starts to stir things."
+        }
+      },
+      "jungian": {
+        "en": "The wise old man and the divine child are two ends of one archetype: the old in the young and the young in the old. Here the hermit in you becomes a child again, the senex, the old order, reconnecting with the puer, the eternal youth, and your wisdom regains its play. The shadow is clinging to the role of the sage, a persona that keeps you on the mountain."
+      }
+    }
+  ]
+}

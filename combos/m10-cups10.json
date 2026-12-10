@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "cups10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "cups10",
+      "title": {
+        "en": "Luck landing in the home"
+      },
+      "keywords": {
+        "en": [
+          "Fortune finding its home",
+          "Turning point into happiness",
+          "Serendipity in the family",
+          "Fate providing security"
+        ]
+      },
+      "summary": {
+        "en": "A shift in circumstances arrives, and it settles into something warm and lasting. A promotion lands you in a home you always wanted, or a chance meeting leads to a family you can count on. The wheel turns towards joy, and you have the good sense to stay and enjoy it."
+      },
+      "negative": {
+        "en": "You may treat this good fortune as a permanent fixture and stop checking that the foundations hold. When the wheel turns again, you could find yourself unready to let go of the happiness that has become too comfortable."
+      },
+      "advice": {
+        "en": "Accept the change and let it bring you home. Name the specific joy you have found, and build a routine around it so it becomes real."
+      },
+      "reversed": {
+        "first": {
+          "en": "The turning point is delayed, so the happiness feels like it is slipping away. You might be holding onto a family dynamic that no longer serves you, waiting for luck to fix a problem that needs conversation."
+        },
+        "second": {
+          "en": "The change happens, but the joy is thin or private. You get the good news, but it does not translate into domestic peace; perhaps the new job takes you away from the people you love."
+        },
+        "both": {
+          "en": "Neither the change nor the joy is fully available. Life feels stuck in a waiting room, and the family circle is tight but unhappy. A small, honest shift in attitude is what starts the wheel again."
+        }
+      },
+      "jungian": {
+        "en": "This is the ego meeting the Self, where the conscious desire for happiness aligns with the larger movement of fate. The rainbow of cups represents the mandala, the psyche's wholeness, appearing when the ego stops resisting the turn of the wheel. The shadow here is the persona, the public face of the happy family, which can hide a quiet emptiness if it is performed rather than felt."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "m10",
+      "title": {
+        "en": "Happiness in the turning wheel"
+      },
+      "keywords": {
+        "en": [
+          "Joy facing the future",
+          "Stability meeting change",
+          "Family adapting",
+          "Gratitude for the cycle"
+        ]
+      },
+      "summary": {
+        "en": "Domestic happiness is already here, but now the wheel turns to test it. A move abroad, a new child, or a shift in the economy changes the rhythm of the home. Instead of resisting, you accept the change as part of the life you have built, letting the new phase unfold naturally."
+      },
+      "negative": {
+        "en": "The comfort of the rainbow cups makes you fear the turn of the wheel. You may try to freeze the moment, leading to a rigid household that cannot handle the inevitable changes of life."
+      },
+      "advice": {
+        "en": "Celebrate what you have, then prepare for the next turn. Talk to your partner or family about what might change, so the future feels like an adventure rather than a threat."
+      },
+      "reversed": {
+        "first": {
+          "en": "The domestic joy is shaky, so the wheel's turn feels like a threat rather than an opportunity. You cling to the idea of a perfect family, and when life shifts, you feel betrayed by the change."
+        },
+        "second": {
+          "en": "The happiness is real, but the change it leads to is delayed or hidden. You sense a shift in the family dynamic, but no concrete event has happened yet; the uncertainty is heavier than the change itself."
+        },
+        "both": {
+          "en": "The family is unhappy and the change is stalled. You are stuck in a cycle of dissatisfaction, unable to move forward or settle down. Breaking the pattern requires a small, deliberate action from one person."
+        }
+      },
+      "jungian": {
+        "en": "Here the anima, the inner feminine principle of connection and feeling, meets the wheel of fate, showing how emotional bonds shape our experience of time and change. The ten cups represent the integration of the four elements (the creatures) into a harmonious whole, but the wheel reminds us that this harmony is dynamic. The shadow is the senex, the old man who wants to keep the children forever, resisting the natural cycle of growth and departure."
+      }
+    }
+  ]
+}

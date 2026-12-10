@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents13",
+      "title": {
+        "en": "Tradition grounded in daily care"
+      },
+      "keywords": {
+        "en": [
+          "Rituals that nourish",
+          "Shared values made practical",
+          "Teaching through example",
+          "Stability through routine"
+        ]
+      },
+      "summary": {
+        "en": "The structure is already there, and it turns its attention to the body. A long-held family tradition becomes the Sunday roast, the school rule becomes the habit of showing up on time, the marriage vow becomes the daily act of making tea for a partner. The abstract idea takes root in the soil of everyday life."
+      },
+      "negative": {
+        "en": "Routine can become a cage when you follow the rule without feeling it, making the home feel like a museum and the ritual a chore. You may keep the form but lose the flavour."
+      },
+      "advice": {
+        "en": "Find the meaning in the doing. Cook the meal with full attention, listen to the lesson without planning your reply, and let the tradition serve your life rather than the other way around."
+      },
+      "reversed": {
+        "first": {
+          "en": "The structure is stiff or outdated, yet you still need the comfort it offers. You follow the rule out of habit rather than belief, so the daily care feels forced and the routine loses its nourishment."
+        },
+        "second": {
+          "en": "The tradition is solid, but the practical application is shaky. You know the theory of a good life but struggle to maintain the rhythm of daily care; the gap between the ideal and the messy reality causes frustration."
+        },
+        "both": {
+          "en": "Both the structure and the practice are out of sync. You may be clinging to a rule that no longer feeds you, or neglect the daily habits that support the rule. Step back and ask what actually works for your body and home."
+        }
+      },
+      "jungian": {
+        "en": "The Hierophant represents the persona, the social mask and the collective norms, while the Queen of Pentacles embodies the connection to the physical body and the instinctual self. Here the persona learns to tend to the earth, grounding the social self in physical reality. The shadow is the rigid conformist who performs the ritual but has forgotten the taste of the food, mistaking the rule for the life itself."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "m05",
+      "title": {
+        "en": "The personal path made sacred"
+      },
+      "keywords": {
+        "en": [
+          "Personal truth finding a voice",
+          "Care becoming community",
+          "Home as a temple",
+          "Private wisdom shared"
+        ]
+      },
+      "summary": {
+        "en": "A solid, nurturing life is already built, and now it asks to be recognised. The care you pour into your garden or your family becomes a model for others, or you choose to formalise that care through a partnership, a certification, or a community group. Your private stability becomes a public example."
+      },
+      "negative": {
+        "en": "You may seek approval for your comfort, turning the desire to be seen as the reliable one into pride. Or you might impose your way of doing things on others who do not share your rhythm."
+      },
+      "advice": {
+        "en": "Share what you have built without demanding it be copied. Offer your stability as a gift, not a standard, and let others find their own way into the structure."
+      },
+      "reversed": {
+        "first": {
+          "en": "The personal care is there, but the public recognition is delayed or denied. You feel your efforts are unseen, which makes the step into tradition feel like a compromise rather than a celebration."
+        },
+        "second": {
+          "en": "You have the stability, but the structure feels imposed from outside. You are forced into a role or a routine that does not match your natural rhythm, so the care feels like a duty rather than a choice."
+        },
+        "both": {
+          "en": "The private life is unsettled and the public role feels hollow. You are trying to hold it together in both spheres, but the foundation is shaky. Rebuild the daily habits first before you worry about the title or the ceremony."
+        }
+      },
+      "jungian": {
+        "en": "The Queen of Pentacles is the grounded ego, secure in its material world, while the Hierophant is the bridge to the transcendent function, the psyche's movement towards wholeness. Here the secure self steps towards meaning, integrating the spiritual into the physical. The shadow is the materialist who mistakes the garden for the whole world, refusing to look beyond the fence for a deeper purpose."
+      }
+    }
+  ]
+}

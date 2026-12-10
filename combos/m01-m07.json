@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "m07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "m07",
+      "title": {
+        "en": "The plan takes the road"
+      },
+      "keywords": {
+        "en": [
+          "Focus picking up speed",
+          "Tools packed for the trip",
+          "Steering two horses",
+          "First miles of a campaign"
+        ]
+      },
+      "summary": {
+        "en": "You gathered what you needed, sharpened your aim and took the first steps. Now the thing gains momentum and needs steering more than starting. A band that rehearsed for months books its first tour, and suddenly the challenge is keeping conflicting needs pulling one way, rest and ambition, money and art, while the road moves under you."
+      },
+      "negative": {
+        "en": "Momentum can make you forget why you began. The campaign becomes about winning, and the craft that got you here gets less attention every week while the armour gets thicker."
+      },
+      "advice": {
+        "en": "Write the one sentence that says where you are going and why. Check each new decision against it before saying yes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The preparation was thin or the will half-hearted, so you are moving before you are ready. Speed covers gaps for a while; stop at the next station and fix the one that worries you most."
+        },
+        "second": {
+          "en": "Everything is ready and the departure keeps slipping. Plans are made, then remade, and the chariot stays in the yard. Often the block is a conflict between two wants; decide which one drives."
+        },
+        "both": {
+          "en": "No drive and no direction, so you wait for a sign. It will not come from outside; pick a short, nearby destination, a weekend trip or a single gig, and let motion bring back appetite."
+        }
+      },
+      "jungian": {
+        "en": "The hero archetype, the part of you that sets out to win and come back changed, gets its tools from focused will and its vehicle from discipline. For the band on its first tour, that means holding rest and ambition together by sheer resolve, opposites not yet reconciled. The shadow is identifying with the armour, the persona that shows strength, until the person inside forgets how to stop."
+      }
+    },
+    {
+      "first": "m07",
+      "second": "m01",
+      "title": {
+        "en": "After the race, the workbench"
+      },
+      "keywords": {
+        "en": [
+          "Victory needing a use",
+          "Force swapped for finesse",
+          "Momentum turned to making",
+          "What the win made possible"
+        ]
+      },
+      "summary": {
+        "en": "Hard pushing paid off: the driving test passed at the fourth attempt, the job won against twenty applicants, the move abroad done. Momentum now needs a different gift. Force got you here, and what you do next depends on invention and the patient use of what you won, like learning the new language properly instead of just surviving in it."
+      },
+      "negative": {
+        "en": "Winners tend to keep charging. If you treat every new task as another battle, you will push where you should be crafting, and wear yourself out on problems that need cleverness rather than strength."
+      },
+      "advice": {
+        "en": "Take stock of what the recent win actually gave you, list the tools now on your table, and choose one to learn well."
+      },
+      "reversed": {
+        "first": {
+          "en": "The forward drive has stalled or lost its aim, so you turn to clever tricks to make up for it. Some will work, most are shortcuts; find the direction again before polishing technique."
+        },
+        "second": {
+          "en": "The win is real, but you cannot make anything of it. The licence sits in your wallet unused, the new city stays unexplored. Will is spent, so let curiosity, not discipline, choose the first move."
+        },
+        "both": {
+          "en": "Momentum is gone and the tools feel useless, a common slump after a big effort. Rest without guilt, then start with something tiny you can finish in an afternoon; competence rebuilds drive."
+        }
+      },
+      "jungian": {
+        "en": "The hero conquers; the Magician transforms. The movement here is an introversion of libido, energy that drove you outward turning back towards inner resources and skills. Done well, the victory becomes a workshop. The shadow is the conqueror who cannot put down the reins and treats every patient task as an enemy to be beaten."
+      }
+    }
+  ]
+}

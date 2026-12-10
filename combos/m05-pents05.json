@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents05",
+      "title": {
+        "en": "Faith that leaves you out"
+      },
+      "keywords": {
+        "en": [
+          "Dogma in the cold",
+          "System belonging, outside starving",
+          "Institutional lack",
+          "Ritual without relief"
+        ]
+      },
+      "summary": {
+        "en": "You follow the rules and keep your head down, trusting the structure to look after you. Yet the cold wind finds you anyway: a redundancy that the company pension does not cover, or a diagnosis that the local clinic cannot treat. The system holds the ritual, but not the specific person standing in the snow."
+      },
+      "negative": {
+        "en": "Blaming yourself for the lack while waiting for a rescue that the institution has already decided not to send. You stay in the cold because leaving the tradition feels like losing your identity."
+      },
+      "advice": {
+        "en": "Look up from the path. The church window is lit, but the door is locked; find the people outside who are sharing their shawls."
+      },
+      "reversed": {
+        "first": {
+          "en": "The structure is crumbling or you have stopped believing in it, yet the hardship remains. You are drifting without a community to hold you, facing the cold without a clear way forward."
+        },
+        "second": {
+          "en": "The lack is real, but the institution is available. You can find shelter in the established support, though it may feel stiff or impersonal compared to what you need."
+        },
+        "both": {
+          "en": "Both the tradition and the relief are stalled or hidden. You wait for a sign that is not coming, and the cold sets in deeper; check whether you are holding onto a belief that no longer protects you."
+        }
+      },
+      "jungian": {
+        "en": "The Hierophant represents the persona, the social mask and the role played within a community, while the Five of Pentacles shows the shadow of exclusion: the part of the self that feels left behind by that very role. Here the persona cracks under material pressure, revealing the vulnerability underneath. Individuation requires acknowledging that the community's definition of you does not always cover your actual suffering."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m05",
+      "title": {
+        "en": "The shelter in the storm"
+      },
+      "keywords": {
+        "en": [
+          "Hardship finding a guide",
+          "Turning towards the light",
+          "Community as refuge",
+          "Learning to be held"
+        ]
+      },
+      "summary": {
+        "en": "The hardship is already here: the bills are late, the body is tired, and the world feels too large. Then you notice the warm light in the window: a community group, a teacher, a shared meal that asks for nothing in return. You step out of the snow and into the structure that keeps you safe."
+      },
+      "negative": {
+        "en": "Trusting the structure too quickly and losing your own voice in the process. You may accept the shelter but feel you must pay for it by giving up your independence."
+      },
+      "advice": {
+        "en": "Walk towards the light. Ask for the help you have been ignoring, and let the tradition hold you while you recover."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is private or smaller than it seems, yet you feel shut out. You are cold inside even when the world looks fine; the lack is emotional rather than material."
+        },
+        "second": {
+          "en": "You find the community, but the guidance is rigid or out of touch. The shelter is there, but the roof leaks; you get safety at the cost of your own understanding."
+        },
+        "both": {
+          "en": "Both the need and the help are turned inward. You feel alone in your struggle and the community feels distant; speak the need out loud so it can be met."
+        }
+      },
+      "jungian": {
+        "en": "The Five of Pentacles is the anima, the feeling function in its raw state of need and vulnerability, seeking connection. The Hierophant is the traditional father figure, the structure that offers order and meaning. This meeting shows the psyche's move from chaotic suffering towards integration through belonging, where the ego learns to accept guidance without losing its soul."
+      }
+    }
+  ]
+}

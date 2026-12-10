@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "pents01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "pents01",
+      "title": {
+        "en": "The leap lands on solid ground"
+      },
+      "keywords": {
+        "en": [
+          "Faith meeting form",
+          "Instinct finding a home",
+          "A gift for the brave",
+          "New money from a new start"
+        ]
+      },
+      "summary": {
+        "en": "You step off the cliff edge and find a hand waiting below, offering a tangible gift. A chance to start a business, a sudden inheritance, or a relationship that feels like a secure base all appear after you trusted your gut. The uncertainty of the beginning settles into a golden, solid possibility."
+      },
+      "negative": {
+        "en": "You may grab the gift without seeing the risk, or treat the security as a reason to stop moving. The danger is mistaking the first coin for a lifetime of comfort."
+      },
+      "advice": {
+        "en": "Take the opportunity while the faith is fresh. Do not overthink the details; let the instinct that brought you here guide how you hold what you are given."
+      },
+      "reversed": {
+        "first": {
+          "en": "The leap is delayed or half-hearted, so the gift feels heavy rather than free. You hesitate at the edge and the opportunity slips by, or you take it but cannot quite believe it is yours."
+        },
+        "second": {
+          "en": "The beginning is there, but the reward is blocked or unclear. You make the leap and find yourself unsure what to do with the gift, or the security feels temporary and fragile."
+        },
+        "both": {
+          "en": "The impulse and the reward are both held back. You want the security but fear the step, or you have the chance but lack the energy to claim it. Wait for clarity before you spend the coin."
+        }
+      },
+      "jungian": {
+        "en": "The Fool represents the Self emerging from the unconscious, and the Ace of Pentacles is the first concrete manifestation of that energy in the material world. This is the transcendent function at work: the psyche finding a tangible form for its new direction, turning potential into reality. The shadow here is the ego trying to own the gift too quickly, forgetting that the leap is what gave it value in the first place."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "m00",
+      "title": {
+        "en": "Holding the coin, then letting go"
+      },
+      "keywords": {
+        "en": [
+          "Wealth that opens the door",
+          "Security becoming freedom",
+          "Investment in the unknown",
+          "The coin as a ticket"
+        ]
+      },
+      "summary": {
+        "en": "You have the resource: the savings, the talent, the stable job. Instead of hoarding it, you use it to buy the ticket for a leap you have been fearing. The security becomes the fuel for a new, unscripted adventure, proving that having something makes it safer to lose it."
+      },
+      "negative": {
+        "en": "The coin becomes a chain. You keep the comfort and refuse the leap, or you take the leap but cling to the old identity, unable to truly be free."
+      },
+      "advice": {
+        "en": "Spend the security on the experience you want. Use the resource to buy your freedom, rather than keeping it in the bank while your spirit waits."
+      },
+      "reversed": {
+        "first": {
+          "en": "The resource is there but hidden or undervalued, so you cannot use it to leap. You have the potential but lack the courage or the clarity to see it as a starting point."
+        },
+        "second": {
+          "en": "You let go, but the resource slips away in the process. The leap costs you what you thought was safe; ensure you are not abandoning your foundation for a whim."
+        },
+        "both": {
+          "en": "The resource and the leap are both stalled. You feel stuck between keeping what you have and wanting what you do not. Review your assets and your desires until they align."
+        }
+      },
+      "jungian": {
+        "en": "Here the persona, the public face of success and security, meets the divine child, the archetype of new beginnings. The Ace of Pentacles is the ego's achievement, and the Fool is the psyche's need to renew itself beyond that achievement. Individuation requires using the material world as a stepping stone, not a final destination, letting the child lead the way even when it risks the treasure."
+      }
+    }
+  ]
+}

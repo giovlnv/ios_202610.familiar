@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "swords05",
+      "title": {
+        "en": "Solitude revealing the hollow victory"
+      },
+      "keywords": {
+        "en": [
+          "Quiet assessment of loss",
+          "Wisdom from the defeat",
+          "The cost of being right",
+          "Stepping back to see the damage"
+        ]
+      },
+      "summary": {
+        "en": "You have withdrawn to find your own light, and now you see the shape of a recent conflict. The argument you won at work, or the family row that left everyone cold, reveals itself as a hollow victory. The lantern shows the two swords left in the ground: a truth learned through a painful defeat."
+      },
+      "negative": {
+        "en": "The isolation becomes a shield against feeling the sting of the loss. You may use your wisdom to convince yourself that the fight was worth it, while quietly nursing the humiliation of the outcome."
+      },
+      "advice": {
+        "en": "Look at the empty promises and the torn clouds with clear eyes. Name the cost of the win without trying to spin it, and let the lesson settle."
+      },
+      "reversed": {
+        "first": {
+          "en": "The retreat is delayed or half-hearted, and the conflict hits you before you have time to process it. You are dragged into the argument and lose your footing; the defeat feels raw and unexamined."
+        },
+        "second": {
+          "en": "The withdrawal works, but the assessment is cloudy. You step away to avoid the pain of the loss, but you do not fully face the humiliation; the conflict lingers as an unresolved shadow."
+        },
+        "both": {
+          "en": "The need for solitude and the sense of defeat are both stuck. You are hiding from the result of the fight, and the result is hiding from you. Step into the light to see what actually happened."
+        }
+      },
+      "jungian": {
+        "en": "The Hermit represents the introversion of libido, turning attention inward to find the Self, while the Five of Swords brings the shadow of arrogance and the reality of the ego's defeat. Here the introspection meets the hard fact that the ego was wrong or won a pyrrhic victory. The gift is the integration of that failure into the persona; the risk is the ego retreating into a superior solitude to avoid the wound."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m09",
+      "title": {
+        "en": "Walking away to find the light"
+      },
+      "keywords": {
+        "en": [
+          "Retreat after the defeat",
+          "Wisdom in the ruins",
+          "Solitude as recovery",
+          "Learning from the fallout"
+        ]
+      },
+      "summary": {
+        "en": "The conflict ends, but the victory feels empty or the defeat stings. You turn your back on the scene of the fight and walk towards the quiet. The solitary walk down the hill is not an escape; it is the necessary space to digest the lesson and find your own light again."
+      },
+      "negative": {
+        "en": "The retreat becomes a permanent exile. You stay in the cold and the dark because the warmth of the crowd feels like betrayal, and the wisdom you seek turns into bitter isolation."
+      },
+      "advice": {
+        "en": "Leave the field while the dust is still settling. Take a long walk, write down what you learned, and do not look back until you have found your centre."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat is minimised, so the retreat feels unnecessary. You stay in the noisy room when you should have left; the conflict drags on without purpose."
+        },
+        "second": {
+          "en": "The walk away is taken, but the inner light is dim. You are alone, but you are still angry or confused; the solitude has not yet turned into clarity."
+        },
+        "both": {
+          "en": "The fight is unresolved and the retreat is stalled. You are stuck in the tension between wanting to leave and needing to understand. Pause, breathe, and let the dust settle before moving."
+        }
+      },
+      "jungian": {
+        "en": "This order shows the ego facing its limitation and choosing the path of the senex, the wise elder who withdraws to integrate the experience. The defeat forces the persona to drop its pretence of control, making way for the Self to speak through the lantern. The shadow is the refusal to integrate, leading to a lonely, rigid wisdom that has lost its connection to the living world."
+      }
+    }
+  ]
+}

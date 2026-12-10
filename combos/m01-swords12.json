@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "swords12",
+      "title": {
+        "en": "Will that charges forward"
+      },
+      "keywords": {
+        "en": [
+          "Focused momentum",
+          "Inspiration in motion",
+          "Action with a sharp edge",
+          "Cutting through delay"
+        ]
+      },
+      "summary": {
+        "en": "You sense the power to start something new, and it turns immediately into swift action. The idea stops being a thought and becomes a charge towards a clear target. You use your wits and will to cut through the noise and get to work."
+      },
+      "negative": {
+        "en": "Speed can outrun care. You may swing at every distraction with the same intensity, leaving a trail of half-finished tasks or bruised colleagues in your wake."
+      },
+      "advice": {
+        "en": "Pick one target and commit. Let your energy flow towards that single point instead of scattering it across every shiny opportunity."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is there but it cannot find a way out, so the mind starts racing without direction. You feel ready to move but hesitate, which turns creative tension into frustration."
+        },
+        "second": {
+          "en": "The energy is real, but the charge is blunt or late. You start with good intent but arrive with the wrong tool or the wrong tone; adjust your aim before you strike."
+        },
+        "both": {
+          "en": "Neither the clear will nor the swift action is available. You are stuck in a loop of thinking about what to do without doing it; step away from the desk and take one small physical step."
+        }
+      },
+      "jungian": {
+        "en": "The Magician represents the ego's capacity to shape the world, and the Knight of Swords is that ego in its thinking function, sharp and decisive. This is the persona asserting itself against the chaos of the unconscious. The shadow is the trickster, the clever mind that manipulates facts to serve its own agenda, mistaking speed for truth."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m01",
+      "title": {
+        "en": "A charge finds its focus"
+      },
+      "keywords": {
+        "en": [
+          "Rough energy refined",
+          "Impulse meeting skill",
+          "Speed with purpose",
+          "Turning force into form"
+        ]
+      },
+      "summary": {
+        "en": "You are already moving fast, driven by a sudden impulse or a need to prove yourself. The charge meets the tools on the table, and the raw energy is shaped into something real. The idea becomes a project, the anger becomes a boundary, the energy becomes a plan."
+      },
+      "negative": {
+        "en": "You force the creation to match your pace. The result may be clever but brittle, built too quickly to last, or crafted by someone who values the move more than the meaning."
+      },
+      "advice": {
+        "en": "Pause the charge for a moment. Look at what you have in your hands and choose the right tool for the job before you swing again."
+      },
+      "reversed": {
+        "first": {
+          "en": "The charge is private or held back, so the energy does not meet its tools. You feel the urge to act but keep it inside, which leaves you restless and unfocused."
+        },
+        "second": {
+          "en": "The momentum is there, but the creation is delayed or clumsy. You have the skills but not the spark, or the spark but not the focus; wait for the alignment."
+        },
+        "both": {
+          "en": "The energy is dull and the tools are out of reach. This is a pause, not a failure; the mind is too busy to see the opportunity, so rest until the noise settles."
+        }
+      },
+      "jungian": {
+        "en": "The Knight is the thinking function in motion, seeking to impose order on the world, while the Magician is the transcendent function, the spark that brings opposites together. Here the mind's drive meets the creative centre, asking if the action serves the whole self or only the ego. The gift is clarity; the shadow is the intellect that cuts without feeling."
+      }
+    }
+  ]
+}

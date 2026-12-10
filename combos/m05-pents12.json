@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents12",
+      "title": {
+        "en": "Tradition set to work"
+      },
+      "keywords": {
+        "en": [
+          "Faith made practical",
+          "Learning by doing",
+          "The steady rhythm of duty",
+          "Guidance in the daily grind"
+        ]
+      },
+      "summary": {
+        "en": "You find a structure that holds your life together: a religious community, a professional body, a family routine. The Hierophant gives you the rules, and the Knight of Pentacles turns them into habits. You show up, do the work, and let the routine become a quiet form of devotion."
+      },
+      "negative": {
+        "en": "You may confuse the routine with the meaning. Following the rules becomes a way to avoid thinking, and the work feels heavy because you are only going through the motions."
+      },
+      "advice": {
+        "en": "Find the personal value in the task. Do the work well, but ask yourself why it matters to you, not only why it is expected."
+      },
+      "reversed": {
+        "first": {
+          "en": "The structure is there, but the rules feel stale. You follow the routine out of habit rather than belief, and the daily work lacks its usual grounding."
+        },
+        "second": {
+          "en": "You seek guidance, but the practical result is slow or blocked. The mentor or institution is not giving you what you need to move forward."
+        },
+        "both": {
+          "en": "The rules are loose and the work is stalled. It is a time to pause, check if the tradition still serves you, and decide what to keep."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the public face you present to the world, is built on shared values and steady work. Here the ego finds a stable identity in a role, such as a devoted teacher or a reliable employee. The shadow is the rigid conformist who hides behind the uniform, avoiding the risk of true individuality."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m05",
+      "title": {
+        "en": "The habit becomes a creed"
+      },
+      "keywords": {
+        "en": [
+          "Routine turning to ritual",
+          "Duty finding its meaning",
+          "Steadfastness as faith",
+          "Order as spiritual ground"
+        ]
+      },
+      "summary": {
+        "en": "It begins with the daily grind: the early shift, the weekly budget, the patient care of a garden. Over time, the repetition becomes a practice, and you realise that the order you keep is the thing that holds you. The work becomes a form of prayer, and the routine becomes a sanctuary."
+      },
+      "negative": {
+        "en": "You may cling to the routine to avoid the unknown. The ritual becomes a cage, and you follow the rules because you are afraid to step outside them."
+      },
+      "advice": {
+        "en": "Look up from the task and see the bigger picture. Let the steady work lead you to a sense of purpose, rather than getting lost in the details."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine is disrupted, and the meaning slips away. You miss the structure that usually holds you, and the days feel unmoored until you find a new anchor."
+        },
+        "second": {
+          "en": "You seek meaning, but the answers you find feel rigid or outdated. The tradition does not quite fit your current life, so you adapt it to fit you."
+        },
+        "both": {
+          "en": "The routine is empty and the meaning is unclear. It is a time to rebuild your daily practice from scratch, focusing on what actually feels true."
+        }
+      },
+      "jungian": {
+        "en": "The self emerges from the integration of the mundane and the sacred. Here, the individual finds the divine in the details of daily life, a process of individuation that values patience and presence. The shadow is the inertial habit, the life lived on autopilot where the ritual has lost its soul."
+      }
+    }
+  ]
+}
