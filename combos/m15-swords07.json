@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "swords07",
+      "title": {
+        "en": "A secret to escape the chain"
+      },
+      "keywords": {
+        "en": [
+          "Cunning as liberation",
+          "Slipping away from the trap",
+          "Stealth to break free",
+          "Private exit strategy"
+        ]
+      },
+      "summary": {
+        "en": "The weight of an old dependency presses down: a debt, a habit, a relationship that drains you. The answer is to act quietly and alone. You gather what you need and slip away before anyone notices, using a clever plan to break the bond without a noisy confrontation."
+      },
+      "negative": {
+        "en": "The escape may leave a mess behind. You could steal the solution but lose trust, or hide the exit so well that you end up isolated with the prize."
+      },
+      "advice": {
+        "en": "Map the exit now. Gather your resources, keep the plan to yourself, and move when the coast is clear."
+      },
+      "reversed": {
+        "first": {
+          "en": "The chains are still there, but the cunning is turned inward. You know you could leave but are hiding from yourself, avoiding the real reason you stay."
+        },
+        "second": {
+          "en": "The dependency is clear, but the escape is blocked or clumsy. You try to slip away but someone catches you, or you forget the most important piece of the plan."
+        },
+        "both": {
+          "en": "The trap and the retreat are both delayed. You are stuck in a stalemate of waiting and hiding. Speak the truth to one person to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The Devil represents the shadow, the parts of ourselves we lock in the cellar to fit in. Here the ego uses cunning to retrieve a piece of that shadow without fully integrating it. The gift is autonomy; the risk is that the hidden desire remains unacknowledged, merely relocated."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m15",
+      "title": {
+        "en": "The scheme that tightens the grip"
+      },
+      "keywords": {
+        "en": [
+          "Cleverness that binds",
+          "Stealth turning to obsession",
+          "A secret kept too long",
+          "The trap snaps shut"
+        ]
+      },
+      "summary": {
+        "en": "A plan takes shape, a clever move to get ahead or get away. But the scheme takes hold, and what began as strategy becomes a dependency. The extra glass to numb the stress, the gambling debt to fund the next move: the cunning turns into a chain you cannot see until it is too late."
+      },
+      "negative": {
+        "en": "You outsmarted everyone, but you are still trapped. The cleverness becomes a loop: you must keep the secret, keep the scheme, keep the lie going."
+      },
+      "advice": {
+        "en": "Check what you are holding onto. Ask if the plan serves you or if you are now serving the plan."
+      },
+      "reversed": {
+        "first": {
+          "en": "The plan is held back or kept private. You are ready to move but lack the confidence to execute it; the dependency is already there, waiting for the cue."
+        },
+        "second": {
+          "en": "The cunning works, but the bond is delayed or hidden. You escape the immediate situation but remain chained to the habit or the person in the long run."
+        },
+        "both": {
+          "en": "The strategy and the trap are both stalled. You are waiting for the right moment to strike, but the moment passes. Break the loop by doing the obvious thing."
+        }
+      },
+      "jungian": {
+        "en": "Here the persona, the public face of cleverness, masks the shadow's hunger. The ego thinks it is in control, using the trickster energy to manage the world, but it is actually being managed by its own repressed drives. Individuation requires seeing the chain before the next move."
+      }
+    }
+  ]
+}

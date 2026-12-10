@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "cups12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "cups12",
+      "title": {
+        "en": "The shadow takes a lover's shape"
+      },
+      "keywords": {
+        "en": [
+          "Romance as dependency",
+          "Desire dressed as a dream",
+          "The cellar becomes a courtship",
+          "Charm that holds you back"
+        ]
+      },
+      "summary": {
+        "en": "A hidden lack or craving surfaces and finds a soft face. The Devil's raw hunger turns into the Knight of Cups' romantic offer. You fall for the charm, mistaking the comfort of being wanted for the reality of being known."
+      },
+      "negative": {
+        "en": "The relationship becomes a beautiful chain. You accept the dependency because it feels like love, mistaking the comfort of being wanted for the reality of being known."
+      },
+      "advice": {
+        "en": "Distinguish the person from the feeling they provoke. Ask what you are actually looking for and whether this offer meets that need or simply distracts you from it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The craving is there but suppressed, so the romantic gesture feels slightly off or forced. You sense the dependency but cannot name it, leaving you unsure whether to lean in or pull away."
+        },
+        "second": {
+          "en": "The dependency is real, but the romantic offer is delayed or unconvincingly delivered. The promise of comfort feels hollow, and you wait for a gesture that does not quite land."
+        },
+        "both": {
+          "en": "The need and the offer are both muted. You feel the pull of the chain but lack the energy to pursue the dream. Rest and clarify what you truly want before chasing the next comfort."
+        }
+      },
+      "jungian": {
+        "en": "The Devil represents the shadow, the raw, unpolished desires we hide in the cellar, and the Knight of Cups is the anima, the inner figure of longing and romance. Here the shadow wears the mask of the anima, making the craving feel like a destined meeting. The risk is projection: seeing the whole self in the other. Individuation requires seeing the chain behind the cup."
+      }
+    },
+    {
+      "first": "cups12",
+      "second": "m15",
+      "title": {
+        "en": "Idealism turning to obsession"
+      },
+      "keywords": {
+        "en": [
+          "Idealism turning to obsession",
+          "The dreamer caught in chains",
+          "Romance losing its footing",
+          "Falling into the cellar"
+        ]
+      },
+      "summary": {
+        "en": "A vision of something beautiful sets the scene: a new partner, a creative project, a life that feels right. But the ground is dry and the horse is slow. The ideal hardens into a fixation, ending as a dependency you cannot see clearly."
+      },
+      "negative": {
+        "en": "You hold onto the vision so tightly that it becomes a prison. The romance or the project drains you because you refuse to let it change or end when it no longer fits."
+      },
+      "advice": {
+        "en": "Check the reality of what you are chasing. Step back from the image and look at the daily cost; if the chain is tight, you may need to let the dream go."
+      },
+      "reversed": {
+        "first": {
+          "en": "The romantic vision is blocked or turned inward. You feel the pull but cannot act on it, leaving the desire stuck in your head while the dependency grows in the background."
+        },
+        "second": {
+          "en": "The dream leads to a dependency, but it is held back or private. You are bound by something you do not want to admit, keeping the chain hidden from the world."
+        },
+        "both": {
+          "en": "The vision is dim and the dependency is stuck. You are caught between a fading dream and a heavy habit. Break the cycle by naming the chain and stepping away from the cup."
+        }
+      },
+      "jungian": {
+        "en": "The Knight of Cups is the ego's quest for meaning through the anima, and the Devil is the material world's pull that traps the spirit. Here the quest descends into matter: the beautiful idea becomes a tangible chain. This is the shadow of the puer, the eternal youth who refuses to grow up and accept the limits of reality, preferring the comfort of the chain."
+      }
+    }
+  ]
+}

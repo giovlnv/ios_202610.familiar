@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "swords09",
+      "title": {
+        "en": "The chain that keeps you awake"
+      },
+      "keywords": {
+        "en": [
+          "Shame that wakes you",
+          "The price of the bond",
+          "Fear born of dependency",
+          "Nighttime reckoning"
+        ]
+      },
+      "summary": {
+        "en": "You know the chain is loose, yet you stay in the room. The dependency, whether it is a job, a partner, or a quiet addiction, has become a familiar cage. When the lights go out, the mind starts to count the cost: the sleepless nights, the dread of tomorrow, the fear of what the chains really mean."
+      },
+      "negative": {
+        "en": "The anxiety grows because you are not leaving. You trade the discomfort of the unknown for the certainty of the pain, and the worry becomes the only thing you own."
+      },
+      "advice": {
+        "en": "Name the chain before the sun comes up. Identify exactly what you are holding on to, and ask yourself if the fear of losing it is worse than the pain of staying."
+      },
+      "reversed": {
+        "first": {
+          "en": "The chains are already loose, but you are too numb to feel the slack. You wake up with the old dread but lack the energy to check if you are still bound; the worry outlasts the reality."
+        },
+        "second": {
+          "en": "The dependency is real, but the fear is turned inward. You are not yet awake to the cage, or you are in the deep part of the night where the mind makes monsters of the familiar."
+        },
+        "both": {
+          "en": "The bond is hidden and the fear is buried. You are stuck in a loop of private worry about a situation you refuse to look at directly. Speak the problem out loud to break the cycle."
+        }
+      },
+      "jungian": {
+        "en": "This is the shadow of the ego, the part of the psyche that clings to its bindings because the unknown feels more dangerous than the known. The Devil represents the instinctual drive, and the Nine of Swords is the mind's reaction to being trapped by that drive. Individuation requires facing this specific fear: that you are not the victim of the chain, but the one holding the key."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m15",
+      "title": {
+        "en": "Fear finds its owner"
+      },
+      "keywords": {
+        "en": [
+          "Anxiety that takes hold",
+          "Worry turning to addiction",
+          "The mind that won't stop",
+          "Finding the chain in the dark"
+        ]
+      },
+      "summary": {
+        "en": "The night brings a sharp panic: a diagnosis, a letter, a sudden realisation that things are wrong. The mind races until it finds a physical place to rest the worry. You might cling to a person, a habit, or a rigid belief simply because it gives the fear something to grab onto."
+      },
+      "negative": {
+        "en": "The panic leads to a grip that is too tight. You choose a dependency to escape the anxiety, but the dependency soon becomes the new source of the fear."
+      },
+      "advice": {
+        "en": "Sit with the panic before you grab a crutch. Let the fear be there without needing to fix it immediately; see if it points to a real problem or a made-up monster."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry is quieter than it should be, perhaps because you are already numbing out. The panic has been pushed down so far that it has already attached itself to a habit you barely notice."
+        },
+        "second": {
+          "en": "The fear is real, but the chain is loosened or hidden. You may feel anxious but find that the thing you feared holding you back is not as strong as you thought."
+        },
+        "both": {
+          "en": "The fear is internal and the bond is internal. You are worrying about a situation you are not even fully aware of; the anxiety is a ghost haunting a house you have already left."
+        }
+      },
+      "jungian": {
+        "en": "Here the anima or animus, the inner figure of feeling, brings a message of distress that the conscious mind cannot ignore. The panic is the psyche's way of demanding attention, and the Devil is the form that attention takes: a concrete, often dark, object to focus on. The gift is that the vague anxiety becomes a specific problem you can face; the shadow is the tendency to personify the fear as an external trap."
+      }
+    }
+  ]
+}

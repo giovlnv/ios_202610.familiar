@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "swords12",
+      "title": {
+        "en": "The chain snaps, then the charge"
+      },
+      "keywords": {
+        "en": [
+          "Sudden liberation",
+          "Impulsive release",
+          "Breaking the loop",
+          "Rushing into the light"
+        ]
+      },
+      "summary": {
+        "en": "The habit or relationship that has held you is broken, and the immediate reaction is to run. You slip off the chains and charge forward, cutting through whatever stands in your way. The release is real, but the mind moves faster than the heart, leaving the old feelings behind in the dust."
+      },
+      "negative": {
+        "en": "The break feels like a victory, but it is merely a reaction. You may leave a job or a partner in a hurry, without a plan, driven by the need to feel free rather than by a clear direction."
+      },
+      "advice": {
+        "en": "Pause before you sprint. Name what you are running from and what you are running towards, and keep your eyes on the horizon rather than the whip."
+      },
+      "reversed": {
+        "first": {
+          "en": "The chains are felt but not slipped, and the urge to charge is turned inward. You are restless and impatient with your own stuckness, pacing the room instead of facing the door."
+        },
+        "second": {
+          "en": "The break happens, but the energy is scattered or delayed. You start to move but do not quite get going; the momentum is there but the path is unclear."
+        },
+        "both": {
+          "en": "The dependency and the impulse to escape are both blocked. You feel the weight and the urge to run, but neither is available right now. Wait for the chain to actually loosen before you commit to a sprint."
+        }
+      },
+      "jungian": {
+        "en": "The Devil is the shadow of instinct and the ego's comfort in its chains; the Knight is the ego's aggressive assertion of will. Here the ego breaks the shadow's hold with a sudden burst of energy, a primitive form of individuation where the Self is claimed by force rather than integration. The risk is inflation, where the ego mistakes the release of chains for total freedom."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m15",
+      "title": {
+        "en": "The charge leads to the cellar"
+      },
+      "keywords": {
+        "en": [
+          "Impulse meeting consequence",
+          "Running into the trap",
+          "Fanaticism's shadow",
+          "The price of speed"
+        ]
+      },
+      "summary": {
+        "en": "You charge ahead with a clear aim and a sharp mind, but the speed blinds you to the ground. You cut through the obstacles and run straight into a dependency: a new obsession, a controlling partner, a work habit that drains you. The momentum that felt like freedom becomes the very chain you cannot slip."
+      },
+      "negative": {
+        "en": "You mistake a new obsession for a genuine goal. The thrill of the charge masks the fact that you are still bound, only to a different master."
+      },
+      "advice": {
+        "en": "Check the horizon before you commit. Ask if this new direction is truly yours, or if it is simply the next shiny object in the dark."
+      },
+      "reversed": {
+        "first": {
+          "en": "The charge is hesitant or delayed, so the dependency stays in place longer. You know the chains are there but lack the speed to break them; the comfort of the cellar begins to feel permanent."
+        },
+        "second": {
+          "en": "You charge ahead, but the dependency is held back or internalised. The chain is there, but you do not see it yet; you may be building a new trap without realising it."
+        },
+        "both": {
+          "en": "The impulse to move and the hold of the chain are both stalled. You are stuck in the dark, unable to break free and unable to run. Sit still and look at the chain; the movement will come when the sight is clear."
+        }
+      },
+      "jungian": {
+        "en": "The Knight is the persona in action, the hero charging into the world, while the Devil is the shadow waiting in the basement. The charge runs into the shadow, showing that the ego's drive is often powered by what it has not yet acknowledged. Individuation here requires the hero to stop, look down at the chains, and realise that the shadow holds the treasure as well as the weight."
+      }
+    }
+  ]
+}
