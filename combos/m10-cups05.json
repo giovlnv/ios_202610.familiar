@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "cups05",
+      "title": {
+        "en": "The turn that leaves you behind"
+      },
+      "keywords": {
+        "en": [
+          "Loss forced by fate",
+          "Bad luck arriving",
+          "Grief without fault",
+          "Sudden downward turn"
+        ]
+      },
+      "summary": {
+        "en": "The wheel turns without asking and drops you into a loss: a redundancy, a relationship ending overnight, a house sold because the market shifted. You stand in the cold, looking at what has been spilled while the world keeps spinning. The grief is real, but it is not personal."
+      },
+      "negative": {
+        "en": "You may blame yourself or the universe for a turn you could not stop. The risk is staying in the puddle of spilled cups while the rest of life moves on."
+      },
+      "advice": {
+        "en": "Acknowledge the hit without fighting the tide. Accept the loss, then look for the two cups still standing behind you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The turn is delayed or internal, but the loss is already felt. You are braced for the fall while waiting for the wheel to drop, which drains your energy before it arrives."
+        },
+        "second": {
+          "en": "The loss arrives, but the grieving is held back. You are distracted by other changes or simply refuse to look at what has fallen, leaving the grief unfinished."
+        },
+        "both": {
+          "en": "The turning point and the grief are both stuck. You feel the weight of a cycle closing but cannot quite let go of what it took; allow yourself the sorrow to clear the way."
+        }
+      },
+      "jungian": {
+        "en": "This is the ego meeting the shadow of impermanence, the part of the psyche that knows nothing stays. The wheel represents the chaotic flow of fate, and the five of cups is the personal reaction to that chaos. Individuation requires accepting that the self is not the master of the wheel, but a passenger learning to sit with the loss."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "m10",
+      "title": {
+        "en": "Grief becoming the turning point"
+      },
+      "keywords": {
+        "en": [
+          "Sorrow shifting the axis",
+          "Healing through change",
+          "Turning towards the light",
+          "New cycle from the loss"
+        ]
+      },
+      "summary": {
+        "en": "Staring at the spilled cups, you mourn a job, a partner, or a version of yourself that is gone. Then the wheel turns, and the momentum of that grief becomes the force that shifts your life. What felt like an ending is actually the pivot towards a new phase."
+      },
+      "negative": {
+        "en": "You might use the change as an escape from the grief rather than a healing. The new cycle begins, but if you do not cross the bridge, you carry the old sorrow into the next round."
+      },
+      "advice": {
+        "en": "Turn around and take the two standing cups. Let the change move you forward instead of keeping you fixed on what fell."
+      },
+      "reversed": {
+        "first": {
+          "en": "The grief is private or minimised, so the turning point arrives without much feeling. It is a change you did not expect and did not earn, leaving you slightly detached from the cycle."
+        },
+        "second": {
+          "en": "You grieve the loss, but the wheel is stuck or moves too slowly. The new phase is delayed, and you are left waiting in the old sorrow instead of stepping onto the bridge."
+        },
+        "both": {
+          "en": "The sorrow is hidden and the change is stalled. You are caught between a past that is not fully mourned and a future that will not arrive; look at what remains to start the turn."
+        }
+      },
+      "jungian": {
+        "en": "Here the persona, the public face of competence, cracks under the weight of a loss, forcing the psyche to find a new centre. The five of cups is the nigredo, the dark night of the soul, and the wheel is the transcendent function that synthesises the loss into a new direction. The gift is that the grief itself becomes the fuel for the turn."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "cups06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "cups06",
+      "title": {
+        "en": "Fate sends you home"
+      },
+      "keywords": {
+        "en": [
+          "Circumstance calling to childhood",
+          "Turning point into memory",
+          "Healing through luck",
+          "Roots meeting change"
+        ]
+      },
+      "summary": {
+        "en": "A sudden turn of events brings you back to where you started. The job loss leads you to your childhood home, or a chance meeting with an old friend reopens a familiar comfort. The wheel turns, and the Six of Cups offers the safety you need to rest."
+      },
+      "negative": {
+        "en": "You might use the comfort to hide from the wider world. It is easy to let the wheel keep turning while you stay in the garden, waiting for the same feeling to return."
+      },
+      "advice": {
+        "en": "Accept the change but do not let it trap you. Use the comfort of the past to recharge, then step back out when you are ready."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change is stalled or resisted, and so is the healing. You may feel stuck in a loop of nostalgia without the forward momentum of the wheel, or the luck that brings you home is delayed."
+        },
+        "second": {
+          "en": "The wheel turns, but the comfort from the past feels out of reach. You might be too busy adapting to the new situation to notice the old friends or memories that could help you."
+        },
+        "both": {
+          "en": "Neither the change nor the comfort is fully available. Life feels like a disconnected memory, and the future is unclear. Ground yourself in a small, tangible habit from your past to find stability."
+        }
+      },
+      "jungian": {
+        "en": "The Wheel represents the external cycles of fate, while the Six of Cups connects to the anima, the inner feminine principle of feeling and connection. Here, the outer world turns to meet the inner child, suggesting that individuation often requires returning to early emotional patterns to understand them. The shadow is the regression, where the ego prefers the safety of the mother figure to the risk of the turning wheel."
+      }
+    },
+    {
+      "first": "cups06",
+      "second": "m10",
+      "title": {
+        "en": "Childhood meets the turning wheel"
+      },
+      "keywords": {
+        "en": [
+          "Past shaping the future",
+          "Innocence entering change",
+          "Nostalgia as fuel",
+          "Roots in the turning soil"
+        ]
+      },
+      "summary": {
+        "en": "You draw on a deep well of childhood memory to face a new cycle. The promotion, the move, or the new relationship feels daunting, but your inner child provides the courage to step forward. What was once a safe garden becomes the ground for a new turn of the wheel."
+      },
+      "negative": {
+        "en": "You might rely too heavily on the past to cope with the present. The wheel turns faster than you can adjust, and the comfort of yesterday becomes a weight that slows you down."
+      },
+      "advice": {
+        "en": "Let your inner child lead the way into the new phase. Play, explore, and trust your instincts, but keep your eyes on the horizon."
+      },
+      "reversed": {
+        "first": {
+          "en": "The memory is blocked or idealised, so it does not help with the change. You may be avoiding the present by dwelling on a past that was not as perfect as you remember, making the new turn feel even more alien."
+        },
+        "second": {
+          "en": "The change arrives, but the comfort from the past is held back. You might feel unmoored, without the old supports, and the wheel turns without your usual anchor."
+        },
+        "both": {
+          "en": "The past is inaccessible and the future is uncertain. You are caught in a limbo where old comforts are gone and new luck has not yet arrived. Focus on the present moment to find a new kind of safety."
+        }
+      },
+      "jungian": {
+        "en": "The Six of Cups represents the persona of the child, innocent and unburdened, while the Wheel of Fortune is the Self, the totality of the psyche in motion. When the child meets the wheel, the persona is tested by the greater cycles of life. The gift is the resilience of the inner child; the shadow is the puer or puella, the eternal youth who refuses to grow up and face the turning wheel."
+      }
+    }
+  ]
+}
