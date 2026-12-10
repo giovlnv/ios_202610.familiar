@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents10",
+      "title": {
+        "en": "Christmas after the wedding row"
+      },
+      "keywords": {
+        "en": [
+          "Family tradition breaks",
+          "A row that clears the air",
+          "Smaller, warmer gatherings",
+          "Bonds that survive"
+        ]
+      },
+      "summary": {
+        "en": "A fight at your cousin's wedding splits the family into two camps, and the big Christmas at your grandmother's does not happen this year. Instead, a handful of you gather in a small kitchen, and it turns out to be the warmest Christmas in a decade. The tradition breaks, and what holds the family together shows itself in the ordinary."
+      },
+      "negative": {
+        "en": "Rage at what was lost blinds you to what is left. You mourn the big tradition so loudly that you miss the small gatherings that are already happening."
+      },
+      "advice": {
+        "en": "Invite the people you actually want to see to a simple meal this month. Let the tradition be smaller and real."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family row stays under the surface: polite meetings, nobody saying what they feel. The ties are real, but they cannot deepen until someone names the rift."
+        },
+        "second": {
+          "en": "The bonds do not reform once the dust settles; everyone retreats to their own corner and the family scatters. Make the first call yourself rather than waiting for the elders."
+        },
+        "both": {
+          "en": "The old resentments stay buried and the gatherings stay stiff and dutiful. One honest conversation with one relative would shift more than another year of politeness."
+        }
+      },
+      "jungian": {
+        "en": "Families carry a collective persona, the picture they show the world and themselves. A loud rupture tears it, and what is underneath can feel like disaster. Yet the warm small gathering is closer to what the family is than the big show was. The shadow is clinging to the old picture and calling everyone who left it a traitor."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m16",
+      "title": {
+        "en": "The house as collateral"
+      },
+      "keywords": {
+        "en": [
+          "Inherited security taken for granted",
+          "Risk out of boredom",
+          "A family stake gambled",
+          "The inheritance shaken"
+        ]
+      },
+      "summary": {
+        "en": "The family house has been in your name since your parents died, and it has always just been there. Bored and restless, you remortgage it to back a friend's start-up, sure it is a safe bet. When the start-up folds in its second year, the security three generations relied on is suddenly at risk."
+      },
+      "negative": {
+        "en": "Because the security feels permanent, you treat it as a stake to play with. The loss lands on people who never got a say."
+      },
+      "advice": {
+        "en": "Before risking anything inherited or shared, talk to everyone it belongs to. Put the decision in writing and sleep on it for a week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inheritance already feels like a burden, not a gift, and the risks you take are half a way of escaping it. Ask what you actually want from it before the decision is made for you."
+        },
+        "second": {
+          "en": "The bet goes wrong, but not all at once; there is time to limit the damage. Use the warning to pull back while the loss is still small."
+        },
+        "both": {
+          "en": "The family wealth sits unused and resented, and nothing changes or breaks. Decide together what it is for, and the restlessness will have somewhere to go."
+        }
+      },
+      "jungian": {
+        "en": "What Jung called the puer, the restless eternal youth in us, can grow bored inside a secure inheritance and reach for a thrill. The ego then gambles the very ground it stands on. The collapse that follows is the psyche's sharp lesson in what was valuable all along. Afterwards there is a chance to hold the legacy as a living thing, not a dead safety net."
+      }
+    }
+  ]
+}

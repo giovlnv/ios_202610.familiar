@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents11",
+      "title": {
+        "en": "Back to school at forty-five"
+      },
+      "keywords": {
+        "en": [
+          "The shop closes",
+          "An apprentice again",
+          "Fascination after loss",
+          "A gift found in the rubble"
+        ]
+      },
+      "summary": {
+        "en": "The hardware shop you ran for twenty years closes when the landlord sells the building. At forty-five you enrol on a plumbing course, the oldest in the class, and find yourself absorbed in every valve and joint. The end of one livelihood makes you a beginner again, and the beginner turns out to be curious."
+      },
+      "negative": {
+        "en": "Embarrassment at starting over keeps you from asking questions, and you pretend to know more than you do. The fascination stays hidden behind the old professional face."
+      },
+      "advice": {
+        "en": "Sign up for the first lesson in the thing that has quietly caught your interest. Ask every question, including the obvious ones."
+      },
+      "reversed": {
+        "first": {
+          "en": "The loss is not admitted, so the new interest stays a hobby you dabble in on weekends. Let the old work end in your head too, and the learning can grow."
+        },
+        "second": {
+          "en": "The fascination turns into impatience: big dreams, expensive courses, nothing finished. Choose one course and see it through before signing up for the next."
+        },
+        "both": {
+          "en": "Nothing ends and nothing new is learnt, so you keep doing work that no longer interests you. Find one evening class that does and go once."
+        }
+      },
+      "jungian": {
+        "en": "Losing a role can wake up the divine child archetype, the part of the psyche that meets the world with fresh wonder. The ego feels humbled, and that humility makes room for learning. The risk is that the child is crushed by shame about age and status before it can grow into a new skill."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m16",
+      "title": {
+        "en": "One platform, one change of rules"
+      },
+      "keywords": {
+        "en": [
+          "Careful first venture",
+          "Hopes resting on one channel",
+          "The rules change overnight",
+          "An early lesson in risk"
+        ]
+      },
+      "summary": {
+        "en": "You started selling your ceramics on one online platform two years ago, studying every listing and saving every pound. The side income was growing steadily. Then the platform changes its rules overnight, and your shop disappears from search, taking the careful plan with it."
+      },
+      "negative": {
+        "en": "Young hopes rest on a single foundation nobody checked, and the shock makes you give up on the talent itself instead of on the shaky channel."
+      },
+      "advice": {
+        "en": "Keep making the work, and set up a second way of reaching buyers this month, however modest: a market stall, a newsletter, a friend's shop."
+      },
+      "reversed": {
+        "first": {
+          "en": "The venture was already drifting, with money spent faster than it came in. The shock ends a plan you had half abandoned, and the lesson is about care, not luck."
+        },
+        "second": {
+          "en": "The change is announced in advance or affects only part of the shop. Use the warning to spread the risk before the next rule change lands."
+        },
+        "both": {
+          "en": "The talent sits unused and the risk stays hidden, so nothing grows and nothing breaks. Make one piece and offer it somewhere new."
+        }
+      },
+      "jungian": {
+        "en": "Early ventures carry the hopes of the young self, the apprentice fascinated by their own gift. A sudden blow can feel like the world telling them to stop. In Jung's terms, the ego is being taught that the gift does not belong to any one outer form. The danger is giving up the gift along with the channel."
+      }
+    }
+  ]
+}

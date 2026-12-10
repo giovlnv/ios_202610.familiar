@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "swords12",
+      "title": {
+        "en": "Midnight emails to the council"
+      },
+      "keywords": {
+        "en": [
+          "Outrage after the blow",
+          "Charging at every obstacle",
+          "A campaign with no brakes",
+          "Drive that needs direction"
+        ]
+      },
+      "summary": {
+        "en": "The housing association announces that your block will be demolished, with six weeks' notice. You launch an all-out campaign: midnight emails, a petition, calls to every councillor. The shock has turned into a charge, and it gets results, but it also leaves you ready to fight anyone, including your neighbours who want a quieter approach."
+      },
+      "negative": {
+        "en": "Anger runs ahead of thinking, and you attack allies as readily as opponents. The campaign burns out before the real decision is made."
+      },
+      "advice": {
+        "en": "Choose the one goal that matters most and the one person who can decide it. Put your effort there and let others handle the rest."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shock is felt but not voiced, so the charge comes out sideways: sharp words at home, impatience with friends. Point the drive at the real problem."
+        },
+        "second": {
+          "en": "The fight never quite starts; you draft emails you do not send and wait for someone else to lead. Send one today."
+        },
+        "both": {
+          "en": "The blow is absorbed in silence and the fight never comes, so frustration builds with nowhere to go. Join the people already organising, even in a small role."
+        }
+      },
+      "jungian": {
+        "en": "Shock can light up what Jung called the animus in its fighting form, the part of the psyche that argues, pushes and will not back down. It gives courage when courage is needed. Its shadow is fanaticism, where the fight itself becomes the point and no one is allowed to disagree."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m16",
+      "title": {
+        "en": "The house sold too fast"
+      },
+      "keywords": {
+        "en": [
+          "Pushing hard for a change",
+          "Speed over consent",
+          "The family row erupts",
+          "A charge that breaks something"
+        ]
+      },
+      "summary": {
+        "en": "After your mother moves into care, you push your siblings to sell her house within the month, sure that speed is the sensible choice. You set up viewings, chase the agent and overrule every hesitation. At the final meeting, your sister walks out in tears, and the family arrangement you thought you were managing breaks apart."
+      },
+      "negative": {
+        "en": "Certainty about the right answer leaves no room for anyone else's pace or grief, and the result is a rupture you did not intend."
+      },
+      "advice": {
+        "en": "Before the next decision, ask each person involved what they need from it. Slow down by one step and see what changes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The push is half-hearted, and the decision drifts until the crisis forces it anyway. Clear, gentle leadership earlier would have avoided the blow."
+        },
+        "second": {
+          "en": "The rush continues and the rupture is held off for now, kept to private resentment. Pause long enough to hear it before it explodes."
+        },
+        "both": {
+          "en": "Nobody leads and nobody objects, so the house and the family sit in a tense stand-off. One calm conversation, with everyone present, would start to move things."
+        }
+      },
+      "jungian": {
+        "en": "When a mind charges at a problem, it can overrun the feeling function, the part that weighs what things mean to people. The sudden blow-up is the feeling side forcing its way back in. Listened to, it gives you decisions the whole family can live with; ignored, it lets you win the argument and lose your sister."
+      }
+    }
+  ]
+}

@@ -29,7 +29,7 @@ Style guide rules (`style-guide.md`), plus what the qwen files got wrong most of
 | pass | files | who | notes |
 |---|---|---|---|
 | majors × majors | 231 (`m..-m..`) | claude, reviewed by claude | batches 1–9 + cross-batch pass (commits up to c5424e8) |
-| qwen pass 1 | 868, see below | claude | first review of the qwen files present on 10/12/2026 |
+| qwen pass 1 | 908, see below | claude | first review of the qwen files present on 10/12/2026 |
 
 ### qwen pass 1 (10/12/2026)
 
@@ -57,6 +57,7 @@ Batches are runs of ~50 files in file-name order, one reviewer each, then checke
 | 17 | 43 | m14-wands13 … m15-wands14 |
 | 18 | 20 | m15-pents03 … m16-wands12 (the qwen files committed on combos-format by 17:41) |
 | 19 | 20 | m16-cups01 … m16-wands14 (committed on combos-format at 18:00) |
+| 20 | 20 | m16-pents01 … m16-swords14 (committed on combos-format at 18:22) |
 
 Not reviewed (by claude, not qwen, outside this pass): `cups12-swords14`, `m00-cups01`, `wands10-pents04` (the reference samples).
 

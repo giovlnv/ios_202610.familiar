@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents07",
+      "title": {
+        "en": "The invoices tell the truth"
+      },
+      "keywords": {
+        "en": [
+          "Losing the big client",
+          "Taking stock after the shock",
+          "Which work actually paid",
+          "Choosing what to grow"
+        ]
+      },
+      "summary": {
+        "en": "Your main client drops you by email on a Monday, and a third of your income goes with it. With nothing urgent to do, you sit down with the year's invoices and see clearly which work paid, which only tired you and which you enjoyed. The loss gives you the pause you never took."
+      },
+      "negative": {
+        "en": "Panic sends you chasing any work at all, and the chance to choose what to grow is lost to the same scramble that built the problem."
+      },
+      "advice": {
+        "en": "Spend one afternoon with the numbers before you say yes to anything new. Mark the work you would choose again and look for more of that."
+      },
+      "reversed": {
+        "first": {
+          "en": "The loss is felt privately, as a creeping sense that the main source of work is cooling. Take stock now, before you are forced to."
+        },
+        "second": {
+          "en": "The stocktaking keeps being put off: you know the numbers are waiting and do not open them. Until you do, you will rebuild the same lopsided business."
+        },
+        "both": {
+          "en": "Nothing breaks and nothing is weighed, and the work continues without anyone asking if it makes sense. Book an hour to look at what you earn and what it costs you."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the middle of life as a time when the outer achievements stop satisfying and the question turns to meaning. Losing a big client can force that question early. The person discovers that some effort was for the ego's security and some for the Self. Sorting the two is the real harvest of the shock."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "m16",
+      "title": {
+        "en": "The money lent to a cousin"
+      },
+      "keywords": {
+        "en": [
+          "Patience with no return",
+          "A loan you keep waiting on",
+          "The sudden answer",
+          "Effort that did not grow"
+        ]
+      },
+      "summary": {
+        "en": "Four years ago you lent your cousin your savings for his café, and you have been patiently waiting for it to come good, checking his social media for signs. Then one morning he rings to say he has closed it. The slow wait for a return ends in a single phone call that settles the question."
+      },
+      "negative": {
+        "en": "You keep putting more patience, money or hope into something that has stopped growing, and the eventual news hurts more because you never let yourself ask."
+      },
+      "advice": {
+        "en": "Ask the direct question now about the thing you are waiting on. Decide what you can afford to lose before the answer comes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The patience has run thin and you have half stopped believing in the return. The news, when it comes, confirms what you already knew rather than shattering a hope."
+        },
+        "second": {
+          "en": "The bad news is delayed or softened, so the waiting continues in a fog. Set your own deadline for an answer instead of letting events pick one."
+        },
+        "both": {
+          "en": "Nobody asks and nobody tells, and the money and the hope sit in limbo. A calm, honest conversation would give you something solid to decide on."
+        }
+      },
+      "jungian": {
+        "en": "Waiting on a return can become a projection, placing your own hope for growth onto someone else's project. The ego can then avoid asking what it wants to grow for itself. When the project falls, the projection falls with it. Painful as it is, the hope comes back home and can be planted in your own ground."
+      }
+    }
+  ]
+}

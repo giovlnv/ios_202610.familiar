@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents06"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents06",
+      "title": {
+        "en": "The giver learns to receive"
+      },
+      "keywords": {
+        "en": [
+          "Flood at the café",
+          "Help coming back",
+          "Pride in giving only",
+          "Exchange after disaster"
+        ]
+      },
+      "summary": {
+        "en": "For fifteen years the café owner fed half the street on credit and never asked for anything back. When a burst pipe floods the place, the neighbours start a collection and turn up with mops. The disaster forces a person who only ever gave to stand there and let others give."
+      },
+      "negative": {
+        "en": "Pride keeps you insisting you are fine, and help offered freely is turned down or quietly resented. Generosity that cannot receive becomes a form of control."
+      },
+      "advice": {
+        "en": "Accept the help offered this week without immediately trying to pay it back. Say thank you and let it be enough."
+      },
+      "reversed": {
+        "first": {
+          "en": "The disaster is smaller or private, a loss nobody else sees, so there is no obvious reason for others to help. Let someone in on it, so the exchange can start."
+        },
+        "second": {
+          "en": "Help arrives after the shock, but on uneven terms: a loan with strings, charity with a lecture attached. Take what you need and keep your own dignity in the deal."
+        },
+        "both": {
+          "en": "Nothing breaks and nothing is shared, so the old arrangement continues: you give, others take, and nobody asks how you are. Ask for one small thing and see who answers."
+        }
+      },
+      "jungian": {
+        "en": "Someone who only gives can be living out an identity Jung would see as one-sided, with the ego attached to the role of helper and its own need pushed into the shadow. A disaster brings that need into the open. The person learns that receiving is part of exchange. Refusing it keeps the old role intact and lonely."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "m16",
+      "title": {
+        "en": "The rent you kept paying"
+      },
+      "keywords": {
+        "en": [
+          "Giving with strings attached",
+          "An imbalance nobody named",
+          "The row at the birthday",
+          "Generosity exposed"
+        ]
+      },
+      "summary": {
+        "en": "For three years you have paid your brother's rent, and you have mentioned it, gently, at most family meals. At his fortieth birthday he says in front of everyone that he never asked you to. The arrangement that looked like kindness bursts open, and both of you see what it had been carrying."
+      },
+      "negative": {
+        "en": "Giving becomes a quiet ledger, and the resentment on both sides builds until it breaks out in the worst place and at the worst time."
+      },
+      "advice": {
+        "en": "Check what you are giving and what you expect for it. Say the expectation aloud, or drop it, before the next payment goes out."
+      },
+      "reversed": {
+        "first": {
+          "en": "The giving was already strained: smaller sums, later payments, more sighing. The blow-up that follows feels less like a betrayal and more like the end of a pretence."
+        },
+        "second": {
+          "en": "The giving goes on and the break stays inside you as a private anger. Talk about the arrangement before it erupts somewhere public."
+        },
+        "both": {
+          "en": "Nobody gives freely and nobody says why, so the family runs on unspoken debts. A plain conversation about money, held calmly, would clear more than any gesture."
+        }
+      },
+      "jungian": {
+        "en": "Help can carry a power the giver does not admit, and the receiver can feel it as a weight long before it is named. That hidden power is part of the giver's shadow. When it is shouted out at a party, it feels humiliating. It is also the first honest picture of the relationship in years."
+      }
+    }
+  ]
+}
