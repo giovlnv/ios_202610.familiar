@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "pents05",
+      "title": {
+        "en": "Hardship after the ending"
+      },
+      "keywords": {
+        "en": [
+          "Lean times",
+          "Cold after the loss",
+          "Asking for help",
+          "The lit window"
+        ]
+      },
+      "summary": {
+        "en": "The job ended, the relationship broke, and with it went the money and the warmth. You are in a lean season: counting coins, cold rooms, feeling left out. Help is near, a friend, a food bank, a support group, but pride or shame keeps you walking past the open door."
+      },
+      "negative": {
+        "en": "Refusing help because you feel you should cope alone. The lean season lasts longer if you shut out the people who could help."
+      },
+      "advice": {
+        "en": "Ask for one kind of help this week: money advice, a meal with a friend, a support group. Walk through the door."
+      },
+      "reversed": {
+        "first": {
+          "en": "Bitterness comes with the hardship while the loss is still disputed. Name the loss; that helps you see the help on offer."
+        },
+        "second": {
+          "en": "Lean times are coming but have not fully arrived. Prepare now: make a budget, reach out, save what you can."
+        },
+        "both": {
+          "en": "Need goes unspoken while the loss stays private, and you suffer quietly. Tell one person the truth about how things are."
+        }
+      },
+      "jungian": {
+        "en": "Hardship after loss can activate an old complex of exclusion, the feeling of being outside the warm room. The gift is solidarity, the discovery that others walk the same road. The shadow is isolation, refusing help because accepting it would admit how much you have lost."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m13",
+      "title": {
+        "en": "The end of hard times"
+      },
+      "keywords": {
+        "en": [
+          "Hardship closes",
+          "Leaving the cold behind",
+          "Help received",
+          "Recovery begins"
+        ]
+      },
+      "summary": {
+        "en": "The struggle has lasted a long time: debt, illness, unemployment, a winter that never seemed to end. Now the hardship ends: a new job, a diagnosis treated, a debt paid off. The lean season dies, and you step out of the cold, carrying the lessons and the people who helped you through."
+      },
+      "negative": {
+        "en": "Forgetting the lessons of the hard times as soon as they end. The habits of thrift and solidarity are still useful."
+      },
+      "advice": {
+        "en": "Thank one person who helped you through the hard times. Keep one habit from the lean season that served you well."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship was already easing, and the ending comes naturally. You were ready to leave it."
+        },
+        "second": {
+          "en": "The hard times are ending, but you cannot believe it. Fear keeps you in survival mode; let yourself rest."
+        },
+        "both": {
+          "en": "Hardship and recovery stay half-seen, and you live cautiously. Write down what has changed, and celebrate one sign of recovery."
+        }
+      },
+      "jungian": {
+        "en": "Long hardship shapes the psyche around scarcity. When it ends, the ego has to learn a new relation to plenty, spending without fear and resting without guilt. Gratitude and solidarity are what the hard years leave. A survival mindset that cannot trust good times will sabotage them."
+      }
+    }
+  ]
+}

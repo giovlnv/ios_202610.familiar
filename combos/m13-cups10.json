@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "cups10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "cups10",
+      "title": {
+        "en": "Family remade after loss"
+      },
+      "keywords": {
+        "en": [
+          "The household changes",
+          "A new kind of home",
+          "Love after the ending",
+          "Fullness after grief"
+        ]
+      },
+      "summary": {
+        "en": "Someone leaves the family: a parent dies, a marriage ends, the eldest moves abroad, and the home goes quiet for a while. Then a new shape of family forms: step-siblings, friends who become family, a new partner, a grandchild. The fullness that returns is different from the old one, but it is real."
+      },
+      "negative": {
+        "en": "Trying to rebuild the old family exactly as it was. The new shape needs its own traditions."
+      },
+      "advice": {
+        "en": "Start one new tradition with the people who are around you now. Honour the old family with a memory, not a copy."
+      },
+      "reversed": {
+        "first": {
+          "en": "While the old family is still mourned in secret, the new one feels like a betrayal. Grieve the old shape first; the new one can wait."
+        },
+        "second": {
+          "en": "Step-children stay polite strangers and the new partner feels like a guest. Be patient; family grows over years, not months."
+        },
+        "both": {
+          "en": "Nobody names the loss or the new bond, so everyone lives in separate rooms. Call a family dinner and talk about what has changed."
+        }
+      },
+      "jungian": {
+        "en": "The family is one of the strongest containers of the psyche. When it breaks, the person loses a part of their identity, and Jung saw the rebuilding of that container as a step towards wholeness. The gift is a family chosen as well as given. The shadow is loyalty to the old shape that rejects the new."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "m13",
+      "title": {
+        "en": "The happy home must change"
+      },
+      "keywords": {
+        "en": [
+          "Fullness that ends",
+          "Family outgrows its form",
+          "Joy and farewell",
+          "The last family holiday"
+        ]
+      },
+      "summary": {
+        "en": "Your family has been happy and close: holidays together, Sunday lunches, a house full of noise. Now something ends that season: the children leave home, a grandparent dies, someone moves away for good. The fullness has to change, and you face an emptier house and a family learning to love at a distance."
+      },
+      "negative": {
+        "en": "Holding on to the old family life and pressing everyone to keep it up. The love will survive the change if you let it."
+      },
+      "advice": {
+        "en": "Celebrate the happy years together. Then agree on one new way to stay close across the distance."
+      },
+      "reversed": {
+        "first": {
+          "en": "The happiness was already strained, and the ending lets the tension show. Honest talk is needed now."
+        },
+        "second": {
+          "en": "The family is still together, but the change everyone feels keeps being postponed. Someone has to name it; it could be you."
+        },
+        "both": {
+          "en": "Nobody says that the happy years are ending, yet everyone feels it. Write a letter to the family about what you have loved and what is changing."
+        }
+      },
+      "jungian": {
+        "en": "A happy family can hold a person so well that leaving it feels like death. When the old form ends, each member has to find their own centre. Love can survive distance. The parent or child who cannot let the family grow tries to keep it as it was, and the visits become duties."
+      }
+    }
+  ]
+}

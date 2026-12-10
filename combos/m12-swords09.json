@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "swords09",
+      "title": {
+        "en": "Sleepless in the suspension"
+      },
+      "keywords": {
+        "en": [
+          "Waiting that keeps you awake",
+          "Doubt at three in the morning",
+          "Pause with no peace",
+          "Facing the night"
+        ]
+      },
+      "summary": {
+        "en": "Life is on hold while you wait for the redundancy decision, or for your partner to say whether they are staying. By day the pause feels wise. At night it turns into worry, and you lie awake going through every bad outcome until the waiting becomes the worst part of the whole thing."
+      },
+      "negative": {
+        "en": "Using the waiting time to rehearse disasters. The mind fills an open question with the worst answer, and you start living that answer before it has happened."
+      },
+      "advice": {
+        "en": "Give the worry a fixed slot in the day and write it down there. At night, get up, have a glass of water, and do something dull until sleep returns."
+      },
+      "reversed": {
+        "first": {
+          "en": "Night fears grow louder when the pause is fought: you are waiting and fighting the waiting at once. Accepting that the answer is not yours to hurry calms the night."
+        },
+        "second": {
+          "en": "The waiting is calm, but the nights are lighter than you expected. The worry passes after a few bad nights, and you find you slept better than you feared."
+        },
+        "both": {
+          "en": "Suspension and anxiety go underground together, so you sleep badly without knowing why. Name what you are waiting for, out loud, to one person."
+        }
+      },
+      "jungian": {
+        "en": "When the ego surrenders control, what rises from below is not always peace; it can be the shadow material that activity kept at bay. In the night the person meets fears they had no time to feel. The gift: the fear finally gets seen. The shadow is identifying with the night thoughts as if they were prophecy."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m12",
+      "title": {
+        "en": "After the nightmare, a pause"
+      },
+      "keywords": {
+        "en": [
+          "Exhaustion forces stillness",
+          "Anxiety that stops you",
+          "Rest after the bad nights",
+          "The fear seen sideways"
+        ]
+      },
+      "summary": {
+        "en": "Weeks of worry about the mortgage, or a child's health scare, have worn you thin. One morning you cannot keep pushing; you cancel things and sit still. In that forced pause the fear starts to look different, less like a verdict and more like a story you have been telling yourself in the dark."
+      },
+      "negative": {
+        "en": "Collapsing instead of resting. If the pause is only exhaustion, you may wake from it just as afraid as before, with fewer reserves."
+      },
+      "advice": {
+        "en": "Cancel one obligation this week to make room for real rest. Then write the fear down and read it in daylight."
+      },
+      "reversed": {
+        "first": {
+          "en": "The anxiety is quieter, more of a background hum than a crisis. The pause comes easier, and you use it to look at what has been worrying you without panic."
+        },
+        "second": {
+          "en": "The bad nights stop, but you cannot let yourself rest. You keep busy to stay ahead of the fear, and the new view you need never gets a chance."
+        },
+        "both": {
+          "en": "The worry stays hidden and the rest never comes, so you function on autopilot. Talk to a doctor or a friend about the sleep first; the rest follows from there."
+        }
+      },
+      "jungian": {
+        "en": "Anxiety is the psyche signalling that something wants attention. When it finally drives the ego into stillness, the will to control is given up, and the person looks at the fear from below rather than fleeing it, and it loses its size. Over time this builds a calmer relationship with the dark. Mistaking burnout for insight is the trap, sleeping all day and calling it wisdom."
+      }
+    }
+  ]
+}

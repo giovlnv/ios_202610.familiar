@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "swords12",
+      "title": {
+        "en": "Pause, then the charge"
+      },
+      "keywords": {
+        "en": [
+          "Long wait, sudden move",
+          "Clarity becomes action",
+          "From hanging to riding",
+          "Decided at last"
+        ]
+      },
+      "summary": {
+        "en": "For months you weighed whether to go back to university, leave the band, or tell your father the truth. You let it hang and looked at it from every side. One morning the answer is simply there, and you move fast: the application goes in, the message is sent, the conversation happens before you can lose your nerve."
+      },
+      "negative": {
+        "en": "Rushing so hard after the pause that you trample what you learnt in it. A decision made slowly can still be carried out badly."
+      },
+      "advice": {
+        "en": "Act on the decision this week, but keep one slow, careful step in the plan. Tell the people affected before you announce it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pause was resisted, more stewing than seeing, so the charge comes out half-thought. Before you act, check that you have actually decided and are not simply fed up."
+        },
+        "second": {
+          "en": "You have clarity, but the push stalls or comes out as aggression. You know what you want and end up arguing about it instead of doing it."
+        },
+        "both": {
+          "en": "You are neither still nor moving, simply impatient. Pick one concrete thing to do with your clarity, and do it calmly, before the frustration decides for you."
+        }
+      },
+      "jungian": {
+        "en": "Long suspension stores up psychic force, and when the ego finally sees the way, that force rushes out. This is enantiodromia, the swing of a thing into its opposite: complete stillness turning into headlong action. The gift is decisiveness with a reason behind it. The shadow is fanaticism, holding the new view so tightly that no doubt is allowed back in."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m12",
+      "title": {
+        "en": "The charge that is stopped"
+      },
+      "keywords": {
+        "en": [
+          "Brakes on the rush",
+          "Forced to look again",
+          "Speed meets stillness",
+          "Changing course mid-gallop"
+        ]
+      },
+      "summary": {
+        "en": "You were charging ahead: the new business, the move abroad, the fight with the council about the planning permission. Then something stops you cold, a delay, an injury, a refusal. Hanging there, unable to push, you see the plan from upside down and realise how much you never questioned while you were racing."
+      },
+      "negative": {
+        "en": "Treating the stop as an insult and pushing harder against it. Fighting the brake uses the strength you will need when it lifts."
+      },
+      "advice": {
+        "en": "Use the delay to question one assumption in your plan. Ask someone who disagrees with you to tell you why."
+      },
+      "reversed": {
+        "first": {
+          "en": "You were not charging after all, more drifting fast. The stop is gentler, and you can turn around easily if you are honest that the direction was never yours."
+        },
+        "second": {
+          "en": "The delay comes and no new view comes with it; you simply wait to resume the same course. Look at the plan while you are still; that is what the delay is for."
+        },
+        "both": {
+          "en": "Your drive is blocked and you refuse to let the delay teach you, so frustration builds. Talk the plan through with someone calm before you try to restart it."
+        }
+      },
+      "jungian": {
+        "en": "The heroic ego charges at every obstacle, believing that force solves things. When life halts it, the hero is forced to sacrifice the will, which is how Jung read the hero myths: the victory comes after the defeat. A plan that has been doubted and survived is worth more than one that never was. Resentment at being stopped at all is what spoils it."
+      }
+    }
+  ]
+}

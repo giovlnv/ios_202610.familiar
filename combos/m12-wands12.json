@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "wands12",
+      "title": {
+        "en": "After the wait, the ride"
+      },
+      "keywords": {
+        "en": [
+          "Pause becomes adventure",
+          "Setting out with purpose",
+          "Clarity then motion",
+          "The long stop ends"
+        ]
+      },
+      "summary": {
+        "en": "You spent a year in suspension: living with your parents, saving, thinking about what you really wanted to do. Now you know, and you set off quickly: the move to the coast, the job on a boat, the cycling trip across Europe. The movement is fast, but there is a purpose under it that the waiting gave you."
+      },
+      "negative": {
+        "en": "Leaving everything behind in a rush and forgetting what the pause taught you. Speed can wash out a slow-earned clarity."
+      },
+      "advice": {
+        "en": "Before you leave, write down why you are going. Keep the note with you and read it when the road gets hard."
+      },
+      "reversed": {
+        "first": {
+          "en": "Frustration filled the pause instead of clarity, so you rush off mostly to escape. Check that you are going towards something, not only away."
+        },
+        "second": {
+          "en": "You know where to go, but the departure keeps slipping. Book the first concrete thing, the ticket or the start date, now."
+        },
+        "both": {
+          "en": "Restless and stalled at once, you talk about leaving and never do. Pick one smaller adventure for this month and do that first."
+        }
+      },
+      "jungian": {
+        "en": "When libido, psychic drive, has been held back long enough, it surges forward with force. The person leaves the long stop with momentum and a reason. The gift is adventure with roots. The shadow is the eternal traveller, who mistakes movement for growth and never stays long enough to see where he is."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m12",
+      "title": {
+        "en": "Galloping into stillness"
+      },
+      "keywords": {
+        "en": [
+          "Speed brought to stop",
+          "Adventure on hold",
+          "Action meets waiting",
+          "Restless rider"
+        ]
+      },
+      "summary": {
+        "en": "You love movement: new cities, new projects, new people, and you chase each one hard. Then something forces you to stop: a broken leg, a visa problem, a pregnancy, a partner who needs you home. Hanging in that unwanted stillness, you start to see what the constant motion was keeping you from facing."
+      },
+      "negative": {
+        "en": "Raging against the stop and making everyone around you pay for it. Restlessness turned inward easily becomes irritability."
+      },
+      "advice": {
+        "en": "Find one small adventure you can have where you are. Use the rest of the time to ask what you were running from."
+      },
+      "reversed": {
+        "first": {
+          "en": "You were already scattered, and the stop is almost a relief. Use it to choose one direction for when you can move again."
+        },
+        "second": {
+          "en": "You stop, but you will not let it change you, counting the days until you can run again. Look at the stillness with curiosity, not only impatience."
+        },
+        "both": {
+          "en": "Restless and stuck at once, you fight the pause without moving. Move your body every day; let some of the urge burn off safely."
+        }
+      },
+      "jungian": {
+        "en": "Constant movement can be a defence against the inner world, a flight from introspection. When outer action is blocked, the psyche turns inward, introversion forced rather than chosen. You discover what you had been outrunning. A restless ego, however, experiences any stillness as a cage and plots its escape."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "wands05",
+      "title": {
+        "en": "Stepping out of the scrum"
+      },
+      "keywords": {
+        "en": [
+          "Not playing the game",
+          "Rivalry seen from outside",
+          "Pause in the competition",
+          "Watching the sparring"
+        ]
+      },
+      "summary": {
+        "en": "You stopped going for the promotion that half the team is fighting over. Watching from outside, you see the contest more clearly: who is playing fair, who is only making noise, what the prize is really worth. When you step back in, it is on your own terms, and the squabbling matters less."
+      },
+      "negative": {
+        "en": "Saying you are above the fight to avoid admitting you are afraid of losing. Opting out can be pride in disguise."
+      },
+      "advice": {
+        "en": "Decide whether this contest is worth your effort. If it is, join it openly; if not, tell the others you are stepping back."
+      },
+      "reversed": {
+        "first": {
+          "en": "Stepping back turned into sulking on the sidelines, and the rivalry follows you. Join in or let it go; half-way costs most."
+        },
+        "second": {
+          "en": "You return to the competition, but it has turned nasty, more grudge than game. Set a limit on how much of yourself you give it."
+        },
+        "both": {
+          "en": "No pause and no fair play, just low-level friction that wears everyone out. Call the group together and say what the fight is about."
+        }
+      },
+      "jungian": {
+        "en": "Rivalry is often projection: we see our own drive in the other and fight it there. Stepping out of the contest lets the person take that drive back. The gift is competing without needing to crush anyone. The shadow is a superior detachment that looks down on the people still in the game."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "m12",
+      "title": {
+        "en": "Friction that forces a pause"
+      },
+      "keywords": {
+        "en": [
+          "Too many voices",
+          "Stopping the fight",
+          "The clash shows the way",
+          "Upside down after the brawl"
+        ]
+      },
+      "summary": {
+        "en": "Your house share has become a battleground: rotas, noise, a fridge war. Every conversation becomes a contest. One day you stop arguing altogether, not out of defeat but exhaustion, and from that pause you see the pattern from above: everyone, including you, wants to be heard, and nobody is listening."
+      },
+      "negative": {
+        "en": "Withdrawing from the group so completely that you lose your voice. Silence in a conflict also sends a message."
+      },
+      "advice": {
+        "en": "Stop arguing for a week. Then call a meeting and ask each person to say one thing they need, without answering back."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fighting is quieter, more sulks than rows, and the pause shows it plainly. Name the tension to bring it into the open."
+        },
+        "second": {
+          "en": "You step back, but you do not look at your own part. The pause turns into disdain for the others; ask what you were adding to the noise."
+        },
+        "both": {
+          "en": "The friction goes underground and nobody steps back, so the tension spreads. A simple ground rule, agreed by all, can make the first space."
+        }
+      },
+      "jungian": {
+        "en": "Conflict can be play, as long as it keeps life moving. When it turns into chaos, the psyche needs a pause, a moment of reflection that lifts the person above the fray. Seeing your own part in the noise is the real win. Its childish version is the sulk, retreating so that others will notice you have gone."
+      }
+    }
+  ]
+}

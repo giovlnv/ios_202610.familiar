@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "pents03",
+      "title": {
+        "en": "A new craft after the old"
+      },
+      "keywords": {
+        "en": [
+          "Retraining after loss",
+          "Skills rebuilt",
+          "Teamwork in the new life",
+          "Vocation renewed"
+        ]
+      },
+      "summary": {
+        "en": "The trade you trained for has disappeared: the factory closed, the shop went online, the job was automated. After the shock, you sign up for a course or join a team in a new field. You are a beginner again, but your old skills are still useful, and working with others makes the start lighter."
+      },
+      "negative": {
+        "en": "Clinging to the old craft and dismissing the new one as beneath you. Pride can make retraining harder."
+      },
+      "advice": {
+        "en": "Enrol in one practical course or volunteer with one team this month. Let others teach you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old ending is not accepted, so the new work feels like a betrayal. Mourn the old craft properly, then begin."
+        },
+        "second": {
+          "en": "Starting over goes slowly: the course disappoints or the new team does not gel. It takes time to find the right people; keep going."
+        },
+        "both": {
+          "en": "Old trade lost, new one not begun, and nobody knows how you are really doing. Talk to someone who has retrained and ask how they managed."
+        }
+      },
+      "jungian": {
+        "en": "Vocation, in Jung's sense, is the call of the Self to a particular work. When an old craft dies, the call can be heard again more clearly. The gift is work that fits who you are now. The shadow is resentment at being made to start over, which blocks learning."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m13",
+      "title": {
+        "en": "Work that has to end"
+      },
+      "keywords": {
+        "en": [
+          "Collaboration closes",
+          "The project is finished",
+          "Team disbanded",
+          "The craft transformed"
+        ]
+      },
+      "summary": {
+        "en": "A long project with a good team has filled your days: a building, a book, a festival, a start-up. It went well, and now it ends: the final handover, the team scattering to other jobs. You feel the loss of the shared craft and the daily rhythm, and you know your work will take a new form from here."
+      },
+      "negative": {
+        "en": "Refusing new collaborators because no team will match the old one. The skills you built need new settings to grow."
+      },
+      "advice": {
+        "en": "Mark the end of the project with the team. Then write down the skills you want to take into the next one."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collaboration was already fraying, and the ending is a relief. Leave with gratitude rather than bitterness."
+        },
+        "second": {
+          "en": "The project is finished, but you will not let it end. You keep tinkering; hand it over and move on."
+        },
+        "both": {
+          "en": "The project fizzles rather than ends, and you drift between jobs. Reach out to one former teammate and ask how they are getting on."
+        }
+      },
+      "jungian": {
+        "en": "Shared work creates a collective identity, a group persona that each member wears. When the project ends, each person has to find their own place again, and on the last day they miss the team more than the task. Mature craft is the lasting part. The loss of the group self is felt as emptiness, and the risk is chasing any team that will have you."
+      }
+    }
+  ]
+}

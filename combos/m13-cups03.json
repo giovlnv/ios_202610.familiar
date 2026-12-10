@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "cups03",
+      "title": {
+        "en": "Friends gathered after the loss"
+      },
+      "keywords": {
+        "en": [
+          "Grief turns to celebration",
+          "The wake that heals",
+          "Joy after an ending",
+          "Shared harvest"
+        ]
+      },
+      "summary": {
+        "en": "Something ended: a parent died, the company folded, the band split. Afterwards, the people who shared it gather: a wake, a last night out, a reunion. Out of the grief comes a surprising joy, laughter over old stories, the feeling that what ended was worth it, and that you still have each other."
+      },
+      "negative": {
+        "en": "Partying to avoid mourning. If the celebration is only a way to skip the grief, the grief returns later and alone."
+      },
+      "advice": {
+        "en": "Gather the people who shared what ended. Tell stories, laugh, and let the sadness in too."
+      },
+      "reversed": {
+        "first": {
+          "en": "Denying what ended makes the gathering forced, all toasts and no tears. Name what is lost before you raise a glass."
+        },
+        "second": {
+          "en": "Nobody calls the others together, and you grieve alone in your flat. Reach out to one person who shared the loss."
+        },
+        "both": {
+          "en": "No mourning and no meeting, so the loss sits in the group unspoken. Someone has to call the others; it might as well be you."
+        }
+      },
+      "jungian": {
+        "en": "A shared ending can become a rite of passage, a ritual that marks the move from one stage to the next. The group that mourns together and then celebrates is renewed. The gift is community made stronger by loss. The shadow is a celebration that pushes grief back into the shadow, where it waits."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "m13",
+      "title": {
+        "en": "The end of the good times"
+      },
+      "keywords": {
+        "en": [
+          "Celebration closes a chapter",
+          "Friends move on",
+          "The last party",
+          "Harvest and farewell"
+        ]
+      },
+      "summary": {
+        "en": "Your circle has been close for years: flatmates, a gang from university, a team at work that felt like family. Then the season ends: people move cities, have children, change jobs. The last celebration has a sweetness and a sadness, and you know that the friendships will have to change form to survive."
+      },
+      "negative": {
+        "en": "Holding the old group together by force and resenting the people who move on. Friendships can outlive the season if they are allowed to change."
+      },
+      "advice": {
+        "en": "Mark the ending with a proper farewell. Then make one plan to keep in touch with the friends who matter most."
+      },
+      "reversed": {
+        "first": {
+          "en": "The good times were already fading, and the ending is a relief. Let it go without guilt."
+        },
+        "second": {
+          "en": "The circle stays together, but the change it needs keeps being postponed. Someone has to say it plainly."
+        },
+        "both": {
+          "en": "No celebration and no clear ending, just a group drifting apart. Organise one last gathering to say what the time together meant."
+        }
+      },
+      "jungian": {
+        "en": "Every collective has its season. When a group of friends ends, the person loses a part of their identity that lived in the group. Gratitude for what was is what remains. Nostalgia would refuse new friendships because none could be as good as the old."
+      }
+    }
+  ]
+}

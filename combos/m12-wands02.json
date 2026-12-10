@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "wands02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "wands02",
+      "title": {
+        "en": "A plan born of stillness"
+      },
+      "keywords": {
+        "en": [
+          "Pause before the choice",
+          "Seeing the map upside down",
+          "Deciding the direction",
+          "Leaving the safe walls"
+        ]
+      },
+      "summary": {
+        "en": "You stepped away from the family firm for a while, not quitting, just stopping. From that distance the comfortable success you had built looks more like a wall than a home. When you come back to the question, the choice is clearer: stay and expand, or take your skills somewhere new, and you start sketching which."
+      },
+      "negative": {
+        "en": "Overthinking the map until the moment to choose passes. The view from the pause is useful only if you then commit to a road."
+      },
+      "advice": {
+        "en": "Write the two options on one page with what each costs. Choose one by the end of the month and tell someone."
+      },
+      "reversed": {
+        "first": {
+          "en": "More avoidance than reflection went into the pause, so the plan you draw keeps the old walls in place. Ask what you would choose if failure did not matter."
+        },
+        "second": {
+          "en": "You see the direction, but you hesitate to take hold of it. The plan stays in the notebook; give it one concrete first step this week."
+        },
+        "both": {
+          "en": "No real distance and no real plan, just the same routine with vague discontent. Spend one day somewhere else, physically, and look back at your life from there."
+        }
+      },
+      "jungian": {
+        "en": "Suspension lets the ego step out of its fortress, the secure identity built on past success. From outside, that fortress reads as a limit, and the person can choose consciously instead of by habit. The gift is a decision that is truly yours. The shadow is a mind that keeps the world in its hand like a globe, planning everything and living none of it."
+      }
+    },
+    {
+      "first": "wands02",
+      "second": "m12",
+      "title": {
+        "en": "Success that asks you to stop"
+      },
+      "keywords": {
+        "en": [
+          "Mastery on hold",
+          "The view from the battlements",
+          "Doubting the plan",
+          "Ambition turned around"
+        ]
+      },
+      "summary": {
+        "en": "Things went well: the shop is profitable, the promotion came, the plan worked. Standing on top of it, you feel oddly stuck, as if the success itself has fenced you in. Something makes you stop and hang there, and from that new angle you begin to ask whether the next step is more of the same, or something you have not yet dared."
+      },
+      "negative": {
+        "en": "Freezing at the top because any change risks what you built. Holding the position forever is also a choice, and it costs something."
+      },
+      "advice": {
+        "en": "Take a week off from expanding. Ask yourself what you would do with the same skills if you started over, and write down the answer."
+      },
+      "reversed": {
+        "first": {
+          "en": "The success is shakier than it looks, and the pause exposes that. Let it show you what is solid and what was luck."
+        },
+        "second": {
+          "en": "Stopping shows you a new perspective that frightens you, and you go back to business as usual. Keep listening to the doubt a little longer."
+        },
+        "both": {
+          "en": "You are neither building nor reflecting, coasting on what you have. One honest conversation with a mentor about what comes next can start both."
+        }
+      },
+      "jungian": {
+        "en": "Success can harden into a persona, an identity worn for others, that the person mistakes for themselves. The pause loosens it: who am I without the plan that worked? The next stage gets chosen from the inside rather than by momentum. Clinging to the role is tempting, because the alternative is not knowing who you are."
+      }
+    }
+  ]
+}
