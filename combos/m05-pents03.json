@@ -4,82 +4,82 @@
     "pents03"
   ],
   "by": "qwen",
-  "reviewed": false,
+  "reviewed": true,
   "readings": [
     {
       "first": "m05",
       "second": "pents03",
       "title": {
-        "en": "Tradition put into stone"
+        "en": "Apprentice in the guild"
       },
       "keywords": {
         "en": [
-          "Learning a trade",
-          "Apprenticeship in practice",
-          "Skills that honour the past",
-          "Mastered craft"
+          "Learning a trade from masters",
+          "Rules of the craft",
+          "Belonging through work",
+          "Tradition taught by hand"
         ]
       },
       "summary": {
-        "en": "You look to the established ways for guidance, and find your place within them. A training course, an apprenticeship, or a role in a well-structured team becomes the vessel for your talent. You learn the rules of the guild and then apply them to build something real and lasting."
+        "en": "You commit to a tradition with standards: a carpentry workshop, a hospital team, an orchestra with long habits. You learn from people who learnt from others, and slowly you are trusted to work alongside them. Your first joint project, a kitchen built with a master or a concert you play in, shows you have a place."
       },
       "negative": {
-        "en": "Following the rulebook so closely that you stop seeing the work itself. You may copy the style of your teacher without adding your own hand, or let the institution dictate the shape of your life."
+        "en": "Respect for the masters can keep you small. You hold back ideas because you think it is not your turn to have them."
       },
       "advice": {
-        "en": "Find a mentor who values your skill, not your obedience. Ask questions during the training, and use the established methods to create something that is truly yours."
+        "en": "Ask your teacher or senior colleague for one task slightly beyond your level, and do it carefully."
       },
       "reversed": {
         "first": {
-          "en": "The tradition you rely on feels out of date or rigid. You enter the training or the team but feel disconnected from the values; the skills are there, but the purpose is missing."
+          "en": "The tradition is stiff or exclusive, yet good collaboration happens around its edges. Find the colleagues who teach freely and work with them."
         },
         "second": {
-          "en": "You seek structure, but the work itself is disorganised or mediocre. The plans are drawn up, yet the execution lacks the care or talent required; the foundation is shaky."
+          "en": "You learn the rules, but the teamwork falls apart through laziness or rivalry. Do your part well and say clearly what you need from others."
         },
         "both": {
-          "en": "The guidance is stale and the craft is unrefined. You are stuck in a role where no one checks your work and you do not check your own. Step out of the routine and assess what you actually know."
+          "en": "The craft feels dead and the team scattered. Make one small thing alone, well, and remind yourself why you chose this work."
         }
       },
       "jungian": {
-        "en": "The persona, the public face we wear for society, finds its most durable form in skilled work and social roles. Here the ego learns its place in the tribe through the hierarchy of master and apprentice. The shadow is the conformity that comes with it: the fear that without the title or the guild you are nobody. Individuation happens when you wear the role without being worn by it."
+        "en": "Jung saw the collective unconscious as the deep layer of the psyche that every person shares, carrying patterns older than any one life. A trade passed down by hand works like an outer version of that. The gift is skill that belongs to something larger than you. The shadow is hiding in the group's standards so you never find out what your own work looks like."
       }
     },
     {
       "first": "pents03",
       "second": "m05",
       "title": {
-        "en": "Craft that becomes a creed"
+        "en": "Teamwork that writes the manual"
       },
       "keywords": {
         "en": [
-          "Work as ritual",
-          "Mastery that teaches",
-          "Building a legacy",
-          "Skill with spiritual weight"
+          "Good practice becomes a rule",
+          "From colleagues to teachers",
+          "Setting the standard",
+          "The craft passed on"
         ]
       },
       "summary": {
-        "en": "You build something well in collaboration, and the process reveals a deeper meaning. The work becomes a practice, a vocation that connects you to a wider community or a timeless truth. What began as a project turns into a tradition you now help to sustain."
+        "en": "You work well with others: the renovation crew, the research group, the café team that finally runs smoothly. What you discovered together starts to be taught. You write the training guide, take on an apprentice, or present your methods at a conference, so a way of working becomes something others follow."
       },
       "negative": {
-        "en": "Turning your skill into a dogma, insisting your way is the only right way. The work becomes so serious that you lose the joy of making, and you become the gatekeeper rather than the creator."
+        "en": "Codifying what worked can freeze it. The guide written from one good project can become a rule that blocks the next team's better ideas."
       },
       "advice": {
-        "en": "Finish the work with care and share it with those who value it. Let your competence speak for itself, and allow the meaning to emerge naturally from the craft."
+        "en": "When you write down your method, add a section on what you are still unsure about. Invite the next person to change it."
       },
       "reversed": {
         "first": {
-          "en": "The work is done, but it lacks a larger purpose or a community to receive it. You have the skill, but no structure to give it shape; the talent feels isolated and unused."
+          "en": "The collaboration was shakier than it looked, and turning it into a standard exposes the gaps. Fix the teamwork before you teach it."
         },
         "second": {
-          "en": "You seek a framework for your work, but the structure feels imposed or hollow. The collaboration is there, but the shared values are missing; you are building without a foundation."
+          "en": "Your team did good work, but the institution will not adopt it or takes credit for it. Share the method directly with people who will use it."
         },
         "both": {
-          "en": "The work and the meaning are both out of reach. You are going through the motions without skill or spirit. Stop trying to force a legacy and focus on the next small, honest step."
+          "en": "The team has drifted and no one is writing anything down. Gather the people who did the work for one conversation about what you learnt."
         }
       },
       "jungian": {
-        "en": "Here the transcendent function appears through the union of spirit and matter in conscious work. By shaping the stone, the psyche makes the unconscious visible and tangible, creating a symbol that holds both skill and meaning. The danger is the senex, the old man who turns the living work into a rigid monument. True growth happens when the work remains alive and open to change."
+        "en": "Jung described the senex as the archetype of order, structure and the elder who keeps what has been learnt. Here good collaboration matures into a body of knowledge. The gift is a lasting contribution others can stand on. The shadow is the senex turned controlling: insisting there is only one right way because it is the way you found."
       }
     }
   ]
