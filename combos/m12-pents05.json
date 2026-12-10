@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "pents05",
+      "title": {
+        "en": "Surrender into the cold"
+      },
+      "keywords": {
+        "en": [
+          "Voluntary exile",
+          "Stillness in the snow",
+          "Faith in lack",
+          "Seeing without moving"
+        ]
+      },
+      "summary": {
+        "en": "You let go of the struggle and allow the world to turn upside down. The job loss or illness that felt like a disaster becomes a chance to see what you really need. Standing in the snow, you realise the church window is right beside you, waiting for you to walk in."
+      },
+      "negative": {
+        "en": "Surrender can become a comfortable excuse to stay outside. You may convince yourself that waiting is the wisest choice while the cold gets deeper and the door stays shut."
+      },
+      "advice": {
+        "en": "Stop running from the hardship. Sit with the loss, see the help you are missing, and walk towards the light instead of waiting for it to come to you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pause is forced rather than chosen, and the lack feels like a sentence. You are stuck in the cold while others move on; the stillness is heavy, not free."
+        },
+        "second": {
+          "en": "You are in the hardship, but the new perspective is delayed. You need to see the window, but you are too busy shivering to notice it."
+        },
+        "both": {
+          "en": "The pause and the lack are both stuck. You are waiting for a sign that never comes, and the cold is seeping in. Move your feet or open your eyes to break the freeze."
+        }
+      },
+      "jungian": {
+        "en": "The ego, usually fixed in its upright posture, is forced to invert. Jung saw this as a necessary descent to meet the shadow, the parts of the self that are pushed down into the dark. By accepting the loss, you meet your vulnerability and find the strength in the depths. The risk is staying inverted, trapped in a passive martyrdom that refuses to rejoin the world."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m12",
+      "title": {
+        "en": "The cold that clears the mind"
+      },
+      "keywords": {
+        "en": [
+          "Hardship as a teacher",
+          "Sudden clarity in the snow",
+          "Exile that heals",
+          "Turning away from the crowd"
+        ]
+      },
+      "summary": {
+        "en": "The hardship hits hard: the redundancy letter, the diagnosis, the eviction notice. But the shock knocks you out of your routine and forces a new angle. You stop chasing the old life and finally see the church window, realising that help was there all along."
+      },
+      "negative": {
+        "en": "The loss is so sharp that the new perspective feels like shock rather than wisdom. You may accept the cold as your permanent home, forgetting that the window was always open."
+      },
+      "advice": {
+        "en": "Use the crisis to change your view. Ask for the help you are too proud to take, and accept that the old way is gone."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is internalised rather than shown. You feel the lack but hide it from the world, turning the exile into a private secret."
+        },
+        "second": {
+          "en": "The new perspective arrives, but it is hesitant or blocked. You see the window, but your pride keeps you standing in the snow."
+        },
+        "both": {
+          "en": "The lack and the insight are both kept inside. You are suffering in silence and seeing the way out, but not moving. Speak to someone and let the light in."
+        }
+      },
+      "jungian": {
+        "en": "The crisis acts as a disruption to the persona, the public face that usually keeps you moving. When the routine breaks, the unconscious rises to offer a new way of being. This is the transcendent function at work, creating a third way out of the conflict. The shadow is the refusal to adapt, the stubborn pride that keeps you in the snow."
+      }
+    }
+  ]
+}
