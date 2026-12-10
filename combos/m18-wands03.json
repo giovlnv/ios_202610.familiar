@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "wands03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "wands03",
+      "title": {
+        "en": "Sailing the inner dark"
+      },
+      "keywords": {
+        "en": [
+          "Imagination as map",
+          "Trust in the unknown",
+          "Vision born from fear",
+          "Setting out on instinct"
+        ]
+      },
+      "summary": {
+        "en": "Night feelings and old fears rise up, and instead of hiding you turn them into a compass. You look out at the horizon and see a path rather than a void. A creative project or a career change begins in the dark but grows into something you can actually follow."
+      },
+      "negative": {
+        "en": "You may mistake a mirage for a destination. When the mind is full of shadows, every new opportunity can look like a trap, and you stay stuck on the shore."
+      },
+      "advice": {
+        "en": "Trust the weird intuition that brought you here. Take one small step towards the water, and let the uncertainty guide your direction."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fear is muffled, but so is the vision. You have a dull sense that something is missing but cannot name it, so you drift without a clear course."
+        },
+        "second": {
+          "en": "The inner world is chaotic, and the way forward is blocked. You try to launch a plan but the fog is too thick; wait until the light returns before you commit."
+        },
+        "both": {
+          "en": "Confusion and lack of direction feed each other. The sea is calm but invisible, and you have no wind. Rest in the uncertainty until a clear image appears."
+        }
+      },
+      "jungian": {
+        "en": "This is the encounter between the shadow and the persona: the dark, instinctual depths meet the conscious ego looking for a role. Jung saw the moon as the light of the unconscious, and here that light is used to find a way. The gift is that your deepest fears become your greatest guides. The shadow is the illusion that the horizon is solid when it is only a reflection."
+      }
+    },
+    {
+      "first": "wands03",
+      "second": "m18",
+      "title": {
+        "en": "The horizon pulls you under"
+      },
+      "keywords": {
+        "en": [
+          "Vision turning to mystery",
+          "Future that feels like fate",
+          "Plans lost in the fog",
+          "Expanding into the unknown"
+        ]
+      },
+      "summary": {
+        "en": "A clear plan and a view of the horizon give way to a darker, deeper feeling. The steady progress you expected becomes a plunge into emotion. A business expansion or a move abroad feels less like a choice and more like being swept away by a tide you cannot control."
+      },
+      "negative": {
+        "en": "You look too far ahead and forget the ground under your feet. The dream becomes a nightmare when the practical details are lost in the fog."
+      },
+      "advice": {
+        "en": "Check your map against the weather. Ask one trusted person what they see before you step off the rock."
+      },
+      "reversed": {
+        "first": {
+          "en": "The vision is narrow, and the future feels like a trap. You are looking at a limited horizon and cannot see the way out of the current situation."
+        },
+        "second": {
+          "en": "The step forward is hesitant, and the fog hides the shore. You are not ready to commit; the uncertainty is a signal to pause rather than a blockage."
+        },
+        "both": {
+          "en": "The plan is stuck and the fog is thick. You are waiting for a ship that may not come. Look inward for the answer instead of staring at the sea."
+        }
+      },
+      "jungian": {
+        "en": "The ego, confident in its forward gaze, meets the collective unconscious rising like the tide. Jung called this the intrusion of the unconscious, where the rational mind is forced to acknowledge the wilder forces at play. The gift is a deeper connection to the mystery of life. The shadow is the senex who cannot bear to lose control when the map dissolves."
+      }
+    }
+  ]
+}

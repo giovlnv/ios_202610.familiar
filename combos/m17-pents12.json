@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "pents12",
+      "title": {
+        "en": "Vision made solid"
+      },
+      "keywords": {
+        "en": [
+          "Dreams with weight",
+          "Hope you can hold",
+          "Grounded inspiration",
+          "Slow steady progress"
+        ]
+      },
+      "summary": {
+        "en": "A period of healing and clear vision gives you a direction, and you commit to it with steady effort. The hope you feel in the quiet turns into a plan you can follow day by day. You start the small, repetitive work that brings the vision into reality."
+      },
+      "negative": {
+        "en": "The dream is beautiful but the work feels like a chore. You may carry the hope without the energy to act, or do the work mechanically until the light behind it goes out."
+      },
+      "advice": {
+        "en": "Let your hope guide your daily routine. Choose one small task that honours the vision and do it steadily, without rushing to see the result."
+      },
+      "reversed": {
+        "first": {
+          "en": "The vision is blocked or held back, and the work that follows lacks soul. You go through the motions because you have to, not because you believe in the outcome."
+        },
+        "second": {
+          "en": "The work is steady, but the hope that should guide it is thin. You may feel that the routine is empty or that your efforts are not leading anywhere meaningful."
+        },
+        "both": {
+          "en": "Neither the inspiration nor the drive is fully available. You are stuck between a dream you cannot see and a task you do not want to do. Rest until the water flows again."
+        }
+      },
+      "jungian": {
+        "en": "The Star shows the Self appearing as a new possibility, a light from the deeper psyche. The Knight of Pentacles is the ego, the responsible worker who builds a life in the outer world. Here the ego finds its footing by serving the Self. The risk is that the ego becomes so absorbed in the routine that it forgets the light that started it."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m17",
+      "title": {
+        "en": "The reward of patience"
+      },
+      "keywords": {
+        "en": [
+          "Rest after the grind",
+          "Hope returning to the tired",
+          "Calm after the work",
+          "Healing the overworked"
+        ]
+      },
+      "summary": {
+        "en": "The long, steady grind finally yields a result, and the body and mind can finally rest. After months of careful saving or slow building, the pressure lifts and you see the path ahead clearly. The calm that follows the work is not emptiness; it is a spring that refills you."
+      },
+      "negative": {
+        "en": "You stay in the routine long after it has served you, missing the chance to breathe. The hope arrives but you are too tired to notice it, or you treat the rest as a pause before the next shift."
+      },
+      "advice": {
+        "en": "Stop working for one evening. Sit by the window or go outside, and let the calm settle into your bones before you take on the next task."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine is slipping or you are resisting the work, so the hope that should come feels distant. You are not yet ready to rest, or you are afraid that stopping will make everything fall apart."
+        },
+        "second": {
+          "en": "The work is done, but the healing is delayed. You feel tired and unrefreshed, as if the light is there but you cannot see it. Give yourself permission to be still without guilt."
+        },
+        "both": {
+          "en": "The work is stalled and the hope is dim. You are waiting for a break that has not come. Look at what you have already done; even a small finished task is a spring that can start flowing again."
+        }
+      },
+      "jungian": {
+        "en": "The persona is the mask of the reliable worker, and here it is finally taken off. The Star shows the return of the Self, the inner light that was hidden by the daily grind. This is a moment of integration, where the outer achievement meets inner peace. The shadow is the senex who finds it hard to stop working, even when the field is ploughed and the harvest is in."
+      }
+    }
+  ]
+}

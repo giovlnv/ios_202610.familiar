@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "wands02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "wands02",
+      "title": {
+        "en": "Planning in the moonlight"
+      },
+      "keywords": {
+        "en": [
+          "Intuition as compass",
+          "Mapping the unknown",
+          "Hunch over data",
+          "Stepping into the fog"
+        ]
+      },
+      "summary": {
+        "en": "A quiet intuition rises from the unconscious, and you take it to the rampart to map out a course. The plan is not built on solid ground but on a hunch about where your real desire lies, perhaps a career change or a move to a quieter town. You hold the world in your hand, but the path out the gate is still dark."
+      },
+      "negative": {
+        "en": "You let your anxiety or mood dictate the strategy, mistaking a passing feeling for a deep truth. The resulting plan may be beautiful but unworkable, leading you out of the castle only to wander in circles."
+      },
+      "advice": {
+        "en": "Check your hunch against the morning light. Test one small part of the plan before you commit your life to it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inner guidance is blocked or confused, so the plan stays stuck on the drawing board. You feel a pull towards something but cannot name it, leaving you hovering in indecision."
+        },
+        "second": {
+          "en": "The plan is drawn, but the mood behind it is clouded by fear or uncertainty. You take the step, yet you keep looking back, unsure if the fog will lift or swallow the road."
+        },
+        "both": {
+          "en": "Both the inner voice and the outward plan are muddled. You are waiting for a sign that will not come; start with the physical details of the move or the project to ground the floating feelings."
+        }
+      },
+      "jungian": {
+        "en": "The Two of Wands represents the ego's desire to master the world, but here it is guided by the Moon, the unconscious. Jung saw the unconscious as a source of creative life, and this pair shows the ego seeking direction from the night side of the psyche. The shadow is the projection: you may attribute your own unacknowledged desires to the outside world, chasing a vision that is only a reflection."
+      }
+    },
+    {
+      "first": "wands02",
+      "second": "m18",
+      "title": {
+        "en": "The view dissolves into mist"
+      },
+      "keywords": {
+        "en": [
+          "Certainty losing its grip",
+          "The map becoming the terrain",
+          "Decision slipping away",
+          "Facing the dark unknown"
+        ]
+      },
+      "summary": {
+        "en": "You stood on the wall holding the globe, certain that the world was yours to shape, but the clear outline of your plan begins to blur. As you step out of the castle, the solid ground gives way to the Moon's strange light, and the map you relied on no longer matches the territory. You are now walking a path where instinct must replace logic."
+      },
+      "negative": {
+        "en": "The plan collapses under the weight of unspoken fears or hidden motives. You may find that your ambition was built on a misunderstanding of yourself, leading to a retreat into confusion."
+      },
+      "advice": {
+        "en": "Accept that the old certainty is gone. Trust your senses in the dark and let the dream show you the way forward."
+      },
+      "reversed": {
+        "first": {
+          "en": "The decision is delayed, and the view from the wall is turned inward. You are stuck in your head, analysting the globe until the moment passes, afraid to step into the unknown."
+        },
+        "second": {
+          "en": "You step out, but the uncertainty is kept inside. You walk the path in public while a private doubt or fear gnaws at you, making the night feel heavier than it needs to be."
+        },
+        "both": {
+          "en": "The decision is stalled and the inner world is clouded. Neither the plan nor the feeling is clear; wait for the fog to lift before you make the next move, or accept that the detour is the point."
+        }
+      },
+      "jungian": {
+        "en": "Here the ego's confident projection meets the reality of the unconscious, which Jung called the shadow. The shadow is the part of the personality that refuses to be controlled by the will, appearing as doubt or fear when you try to force a path. Individuation requires you to stop trying to master the world from a distance and instead integrate the chaotic, emotional life that the Moon reveals."
+      }
+    }
+  ]
+}
