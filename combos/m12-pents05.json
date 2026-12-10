@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "pents05",
+      "title": {
+        "en": "Surrender into hard times"
+      },
+      "keywords": {
+        "en": [
+          "Pause that brings hardship",
+          "Lack seen from inside",
+          "Hanging without support",
+          "Accepting help after giving up"
+        ]
+      },
+      "summary": {
+        "en": "Walking away from a job that was harming you comes first, or closing a business that drained you. The cost shows up soon after, a thin bank account, a lonely winter, the cold feeling of being outside. What helps is the new angle the surrender gave you: you can ask for help now, because you no longer need to look as if you are coping."
+      },
+      "negative": {
+        "en": "The surrender slides into martyrdom. You suffer the hardship alone, proudly, and turn down every hand held out."
+      },
+      "advice": {
+        "en": "Make a list of practical support you could use. Ask one person or service for one item on it this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "Regret for the old life mixes with the new hardship and turns it bitter. Name what you lost before you face the new lack."
+        },
+        "second": {
+          "en": "Hardship turns out milder or shorter than you feared. Use the relief to plan, not to forget."
+        },
+        "both": {
+          "en": "Isolation makes lack feel endless. Accept one small offer of help; it changes how the hardship feels."
+        }
+      },
+      "jungian": {
+        "en": "A fall from the ego's usual standing leads straight into the shadow, the parts of life we avoid looking at. Hardship after surrender shows the person what they had been protecting themselves from, and humility opens the door to help. The trap is turning suffering into identity and refusing help to prove you can endure."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m12",
+      "title": {
+        "en": "Hardship changes your view"
+      },
+      "keywords": {
+        "en": [
+          "Lack turns values around",
+          "Poverty and perspective",
+          "Out in the cold, looking again",
+          "Struggle that asks for stillness"
+        ]
+      },
+      "summary": {
+        "en": "Hard times come first: unemployment, a debt that will not shrink, a period of illness and being left out. After the struggle, you are forced to stop and look at life differently. What you once valued, status and new things, matters less than the friend who brought soup and the neighbour who lent you a car."
+      },
+      "negative": {
+        "en": "You stay fixed on what you lack and miss the new perspective. The struggle becomes the whole story."
+      },
+      "advice": {
+        "en": "Think of three people or things that helped you through. Thank one of them this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is denied, so the new view never comes. Admit the difficulty out loud before looking for meaning in it."
+        },
+        "second": {
+          "en": "The struggle is real, but you refuse the pause it brings. You keep pushing at the old life until you are exhausted."
+        },
+        "both": {
+          "en": "Denial and stubbornness keep you out in the cold. Let one person see how hard it is; being seen often brings both help and a new view."
+        }
+      },
+      "jungian": {
+        "en": "The nigredo, the dark first stage of alchemical change, is when the old order breaks down. Hardship forces the person into it, and from there new values form around what really helped: the friend, the soup, the borrowed car. Despair is the risk, refusing to see what is still there."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "pents03",
+      "title": {
+        "en": "A pause finds the right work"
+      },
+      "keywords": {
+        "en": [
+          "Vocation seen afresh",
+          "Stepping back, then collaborating",
+          "Skill after surrender",
+          "Work that fits again"
+        ]
+      },
+      "summary": {
+        "en": "You step back from work first: a sabbatical, a failed venture, a season of doubt about your career. In the stillness, you see what you are actually good at and who you like working with. You join a team or apprenticeship where your skill finally fits, and the work starts to feel like yours."
+      },
+      "negative": {
+        "en": "The pause becomes a reason to avoid commitment. You keep reconsidering the work instead of trying it alongside others."
+      },
+      "advice": {
+        "en": "Ask one person whose work you admire if you can help them on a project. Learn by doing beside them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old career image still matters to you, so the new collaboration feels like a step down. Look at what the work gives you, not how it sounds."
+        },
+        "second": {
+          "en": "The insight is real, but the team or role you want is not ready. Keep practising your craft while you wait."
+        },
+        "both": {
+          "en": "Old ambitions and a lack of team keep you working alone. Offer your skill for free on one small project; collaboration often starts that way."
+        }
+      },
+      "jungian": {
+        "en": "Jung's individuation is the process of becoming who you are, often found through work that uses your real gifts. A pause lets the person see their vocation. The gift is meaningful collaboration. The shadow is waiting for the perfect calling instead of joining the work at hand."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m12",
+      "title": {
+        "en": "Shared work, turned around"
+      },
+      "keywords": {
+        "en": [
+          "Collaboration asks for surrender",
+          "Craft meets a pause",
+          "The project changes your view",
+          "Skill, then stillness"
+        ]
+      },
+      "summary": {
+        "en": "You work with others first: a building project, a shared business, a band or a research team. The collaboration hits a stall, a planning delay, a missing piece, a disagreement over the design. The pause asks you to see the work from someone else's angle, and the project improves because you let go of your own plan."
+      },
+      "negative": {
+        "en": "You see the stall as someone else's fault and dig in. The project waits while you defend your version."
+      },
+      "advice": {
+        "en": "Ask a colleague to explain their view of the problem without interrupting. Try their approach for one day."
+      },
+      "reversed": {
+        "first": {
+          "en": "The teamwork is already strained, so the pause exposes it. Talk about how you work together before fixing the project."
+        },
+        "second": {
+          "en": "The project is going well, but you refuse to pause and reflect. A flaw goes unnoticed until it costs more to fix."
+        },
+        "both": {
+          "en": "A strained team and a refusal to stop keep the work grinding. Call a short meeting just to ask what is not working; one honest answer helps both."
+        }
+      },
+      "jungian": {
+        "en": "In Jung's terms, projects that involve others call for the ego to step back so that a shared purpose can emerge. The pause lets the person see the work differently. The gift is better craft through cooperation. The shadow is martyrdom, doing everything yourself to prove you are needed."
+      }
+    }
+  ]
+}

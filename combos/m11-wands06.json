@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "wands06"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "wands06",
+      "title": {
+        "en": "Recognition that was earned"
+      },
+      "keywords": {
+        "en": [
+          "Credit where it is due",
+          "Honest work rewarded",
+          "Success that holds up",
+          "Praise matching the facts"
+        ]
+      },
+      "summary": {
+        "en": "Honest work is weighed first: the audit finds your figures clean, the review looks at what you actually delivered. Because the assessment is fair, the recognition that follows is solid. The promotion or the public thanks rests on evidence, so you can enjoy it without fearing that someone will take it back."
+      },
+      "negative": {
+        "en": "Fair praise goes to your head, and you start believing every judgement of you will be favourable. The next honest review lands hard."
+      },
+      "advice": {
+        "en": "Accept the credit plainly, then thank the people who made the result possible by name."
+      },
+      "reversed": {
+        "first": {
+          "en": "The assessment is skewed, perhaps by your own spin, so the success feels unearned. Correct the record before you accept more praise."
+        },
+        "second": {
+          "en": "You deserve the recognition and it does not come, or comes quietly. The fairness is real even when nobody announces it."
+        },
+        "both": {
+          "en": "Credit and honesty are both muddled, and nobody is sure who did what. Write down your contribution plainly and share it; the recognition depends on the facts being visible."
+        }
+      },
+      "jungian": {
+        "en": "The persona, how we appear to others, is healthiest when it matches what we did. A fair judgement lets the person wear success without pretending, so confidence rests on fact rather than spin. Inflation waits nearby: identifying with the applause until any criticism feels like an injustice."
+      }
+    },
+    {
+      "first": "wands06",
+      "second": "m11",
+      "title": {
+        "en": "Winning, then the reckoning"
+      },
+      "keywords": {
+        "en": [
+          "Victory under review",
+          "Success asked to be fair",
+          "The leader held to account",
+          "Applause, then accounts"
+        ]
+      },
+      "summary": {
+        "en": "The win comes first: the campaign succeeds, the team you led takes the prize. Then come the questions about how it was won, who did the work, whether the numbers were rounded up. If the victory was honest, the review makes it stronger; if not, now is the time to set the record straight."
+      },
+      "negative": {
+        "en": "Success makes you defensive. You treat any honest question about the win as jealousy and lose the trust that made people follow you."
+      },
+      "advice": {
+        "en": "Share the credit in public and invite one honest question about how you got there. Answer it fully."
+      },
+      "reversed": {
+        "first": {
+          "en": "The confidence that led to the win is shaky, so the review feels like a trial. Take it as a fair check, not a verdict on your worth."
+        },
+        "second": {
+          "en": "You win, but the fair accounting is delayed or avoided. The team notices who took credit, and that memory outlasts the trophy."
+        },
+        "both": {
+          "en": "The win feels thin and the accounting never happens. Name the people who really carried it; that one act of fairness makes the success worth having."
+        }
+      },
+      "jungian": {
+        "en": "A leader carries the hero archetype for the group, and heroes are tempted by inflation. The reckoning brings the ego back to human size: the person admits what others did. The gift is leadership people trust. The shadow is needing to be the only one who won."
+      }
+    }
+  ]
+}

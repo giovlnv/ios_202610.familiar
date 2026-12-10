@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "wands07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "wands07",
+      "title": {
+        "en": "Standing up for what is right"
+      },
+      "keywords": {
+        "en": [
+          "A just cause to defend",
+          "Holding the line on principle",
+          "Facts as your ground",
+          "Courage after the verdict"
+        ]
+      },
+      "summary": {
+        "en": "You know what is fair first: the facts about the unpaid invoices, the truth of who wrote the report. That clarity gives you ground to stand on when people push back. You defend your position calmly, one challenge at a time, and you hold it because you are standing on what happened rather than on pride."
+      },
+      "negative": {
+        "en": "Being right makes you rigid. You defend every point as if all were equally important, and end up fighting battles the facts never required."
+      },
+      "advice": {
+        "en": "Choose the one point that matters most and defend that. Let the smaller ones go without a fight."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your case is less clear than you claim, and part of you knows it. The fight is harder because you are defending a story, not the facts."
+        },
+        "second": {
+          "en": "The cause is fair, but you hesitate to defend it. You give ground to louder people and then resent having given it."
+        },
+        "both": {
+          "en": "An unclear case and a tired defence leave you exposed. Check the facts once more, then decide whether this is a fight worth having at all."
+        }
+      },
+      "jungian": {
+        "en": "Integrity of the ego means holding a position against pressure from outside and inside. A person who knows the facts can stand without getting aggressive, and courage stays steady. Some people come to enjoy being besieged, though, and need opponents in order to feel righteous."
+      }
+    },
+    {
+      "first": "wands07",
+      "second": "m11",
+      "title": {
+        "en": "A fight that must be judged"
+      },
+      "keywords": {
+        "en": [
+          "Defence weighed fairly",
+          "Is the stand still right",
+          "Holding out, then accounting",
+          "The siege meets the facts"
+        ]
+      },
+      "summary": {
+        "en": "You have been defending your corner for a while: a planning dispute with neighbours, a role at work everyone wants. Eventually the matter goes to a fair hearing, a mediator, a review, a frank talk with the boss. The outcome depends less on how hard you fought than on whether your position was just."
+      },
+      "negative": {
+        "en": "You have defended so long that you cannot hear a fair ruling. Any outcome short of total victory feels like a betrayal."
+      },
+      "advice": {
+        "en": "Before the hearing, write your position in three sentences and see whether it still holds. Drop anything that is only pride."
+      },
+      "reversed": {
+        "first": {
+          "en": "The will to defend is worn out, so you accept the ruling before it is made. Rest, then decide whether you still believe your case."
+        },
+        "second": {
+          "en": "You held firm, but the judgement is delayed or unfair. Keep a record of what happened; the matter is not yet closed."
+        },
+        "both": {
+          "en": "The fight drags on and no one rules on it. Propose a neutral person to weigh it; the stand-off ends when someone outside it decides."
+        }
+      },
+      "jungian": {
+        "en": "Long defence breeds a one-sided attitude, which Jung said invites its opposite from the unconscious. Facing a fair judgement, the person has to admit what the other side has right. The gift is a firmer, truer position. The shadow is identifying with the struggle so fully that peace feels like loss."
+      }
+    }
+  ]
+}

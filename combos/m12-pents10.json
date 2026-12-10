@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "pents10",
+      "title": {
+        "en": "Surrender to family roots"
+      },
+      "keywords": {
+        "en": [
+          "Letting go of independence",
+          "Belonging after the pause",
+          "Family legacy seen anew",
+          "Values from the generations"
+        ]
+      },
+      "summary": {
+        "en": "Doing it all alone stops being the point: you move back near family, accept help with childcare, or let parents contribute to the house. From that new position, you see the value of the family's support and traditions. Slowly you begin to build something that will last beyond you."
+      },
+      "negative": {
+        "en": "Surrender turns into losing yourself in the family. You do what is expected and forget your own wishes."
+      },
+      "advice": {
+        "en": "Accept one form of family support this week. Decide which tradition you want to keep and which to change."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never fully let go of the old independence, so the family ties feel like a cage. Notice what you resist and why."
+        },
+        "second": {
+          "en": "Family welcome is slower or cooler than you hoped. Give it time and keep showing up."
+        },
+        "both": {
+          "en": "Resistance and coolness keep everyone at arm's length. Share a meal with family without an agenda; belonging starts there."
+        }
+      },
+      "jungian": {
+        "en": "Jung's collective unconscious holds the patterns passed down through generations. When the person stops insisting on going alone, that inheritance can be felt as support rather than as pressure. The gift is rootedness. The shadow is living second-hand, following family patterns without asking whether they fit."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m12",
+      "title": {
+        "en": "Legacy that turns your view"
+      },
+      "keywords": {
+        "en": [
+          "Inheritance asks for reflection",
+          "Tradition questioned",
+          "Family wealth seen differently",
+          "Roots, then a pause"
+        ]
+      },
+      "summary": {
+        "en": "Family security comes first: the house that has been in the family for decades, the business you are expected to take over. Then something asks you to pause, a death, a sale, a question about your future. From that suspended place, you see the legacy differently and decide what to keep and what to let go."
+      },
+      "negative": {
+        "en": "You feel trapped between loyalty and your own life, and the pause becomes guilt rather than clarity."
+      },
+      "advice": {
+        "en": "List what the family legacy gives you and what it costs you. Talk about it openly with one relative."
+      },
+      "reversed": {
+        "first": {
+          "en": "The legacy was already strained, so the pause brings conflict. Face it calmly rather than avoiding it."
+        },
+        "second": {
+          "en": "You enjoy the family security but refuse the pause it asks for. The question stays, waiting for the next crisis."
+        },
+        "both": {
+          "en": "Old tension and a refusal to reflect keep the family stuck. Ask the oldest relative what they hope for; their answer can shift everyone's view."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the archetype of tradition and order, can carry wisdom or rigidity. A pause lets the person see the family legacy from another angle and renew it by choice. Obedience without thought is the alternative, carrying on because it was always done that way."
+      }
+    }
+  ]
+}
