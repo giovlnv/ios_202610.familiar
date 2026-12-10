@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "pents12",
+      "title": {
+        "en": "The turn that brings routine"
+      },
+      "keywords": {
+        "en": [
+          "Fate settling into habit",
+          "Luck becoming steady work",
+          "New cycle, old rhythm",
+          "Grounded after the shift"
+        ]
+      },
+      "summary": {
+        "en": "Life turns and drops you into a new routine. The unexpected job offer settles into a daily commute, or a sudden move means a new, predictable neighbourhood. The Wheel's change finds its anchor in the Knight's steady hands, turning a lucky break into a long-term pattern."
+      },
+      "negative": {
+        "en": "The routine can feel like a cage. You may mistake the new normal for a permanent fix, ignoring the fact that the wheel is still turning above you."
+      },
+      "advice": {
+        "en": "Do the work, but keep one eye on the sky. Build your daily habit, but stay ready for the next turn."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change is stalled, and the routine feels like a holdover. You are stuck in a cycle that no longer works, waiting for a shift that does not come."
+        },
+        "second": {
+          "en": "The change arrives, but the routine is delayed. You expect stability but find yourself waiting; the new pattern has not yet taken root."
+        },
+        "both": {
+          "en": "Both the turn and the routine are out of sync. Life feels stuck in a loop, neither moving forward nor settling down. A small, practical step can break the standstill."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the social role, is often the anchor for the ego's sense of stability. Here, the unpredictable flow of the unconscious (Wheel) is integrated into a reliable persona (Knight), giving the psyche a steady place to stand. The shadow is the rigid ego that clings to the routine to avoid the unknown, mistaking safety for truth."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m10",
+      "title": {
+        "en": "The steady hand meets the turn"
+      },
+      "keywords": {
+        "en": [
+          "Routine broken by fate",
+          "Stability meeting change",
+          "The plough turned by luck",
+          "Predictability undone"
+        ]
+      },
+      "summary": {
+        "en": "Your careful routine is interrupted by something outside your control. The reliable project is reshaped by a market shift, or a quiet life is upended by an unexpected offer. The Knight's steady plough is lifted by the Wheel, forcing you to adapt your steady work to a new cycle."
+      },
+      "negative": {
+        "en": "You may resist the change, trying to force the old routine back into place. The friction comes from expecting the world to stay still when it has already turned."
+      },
+      "advice": {
+        "en": "Adjust your grip. Accept the shift and see how your steady work can serve the new direction."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine is already loose, and the change makes it worse. You feel unmoored, with neither stability nor a clear new direction. Rebuild your base first."
+        },
+        "second": {
+          "en": "The change is resisted, so it feels like a disruption to your stability. The turn is there, but you are holding on too tight to the old way."
+        },
+        "both": {
+          "en": "Both the routine and the change are blocked. You are stuck in a limbo, neither working nor turning. A small, concrete action can restart the cycle."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks permanence, while the Self moves in cycles. The Knight represents the ego's demand for a fixed position, and the Wheel is the Self's reminder that all positions are temporary. Individuation here means learning to hold your work lightly, allowing the psyche to flow rather than freeze."
+      }
+    }
+  ]
+}

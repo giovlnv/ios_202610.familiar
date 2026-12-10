@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "wands06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "wands06",
+      "title": {
+        "en": "Truth that wins the day"
+      },
+      "keywords": {
+        "en": [
+          "Honesty rewarded",
+          "Merit recognised",
+          "Fairness as strategy",
+          "Reputation built on fact"
+        ]
+      },
+      "summary": {
+        "en": "You have done the work, or paid the price, and the scales tip in your favour. A contract is signed exactly as you asked, or a court case goes your way after you presented the facts clearly. The truth you stood for becomes your public standing, a victory that proves integrity is not a weakness."
+      },
+      "negative": {
+        "en": "The victory can feel like a transaction: I did this, so I get that. You may guard your reputation more than your relationships, or become rigid about who deserves what."
+      },
+      "advice": {
+        "en": "Let the facts speak for themselves. Do not chase the applause; the recognition will follow the work."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have told the truth, but the result is delayed or unclear. The verdict is pending, or the credit is given to someone else; trust that the record is kept even if the celebration is late."
+        },
+        "second": {
+          "en": "The decision is fair, but the victory feels hollow. You win the argument and lose the team, or get the promotion but find the role lonely. Success arrives without the joy it promised."
+        },
+        "both": {
+          "en": "Neither the judgement nor the reward is available right now. Everything feels suspended, waiting for a ruling that keeps slipping. Do not try to force the outcome; wait for the official word."
+        }
+      },
+      "jungian": {
+        "en": "Here the persona, the public face, is aligned with the truth of the Self. Jung saw the persona as a necessary compromise between the individual and society, but it risks becoming a mask. This dynamic shows the mask fitting correctly: the person you show the world is the person who has done the work. The shadow is the ego claiming the merit as its own essential nature rather than a result of honest action."
+      }
+    },
+    {
+      "first": "wands06",
+      "second": "m11",
+      "title": {
+        "en": "The reckoning after the parade"
+      },
+      "keywords": {
+        "en": [
+          "Success demands payment",
+          "Checking the accounts",
+          "Victory with conditions",
+          "Public eye, private score"
+        ]
+      },
+      "summary": {
+        "en": "The parade ends, the crowd goes home, and now the bill comes due. A project wins the award, but the follow-up work is heavier than expected, or a promotion brings strict new rules you must meet. The applause fades into the need to maintain the standard you have set."
+      },
+      "negative": {
+        "en": "You may feel trapped by your own success, unable to step down from the pedestal. The pressure to justify the win can make you rigid, defensive, or overly focused on the rules rather than the result."
+      },
+      "advice": {
+        "en": "Accept the responsibility that comes with the win. Look at the requirements clearly and meet them, rather than hoping the applause will carry you through."
+      },
+      "reversed": {
+        "first": {
+          "en": "The victory is smaller or more private than it seems, and the reckoning feels like a disappointment. You expected a bigger reward, but the score is lower; accept the modest outcome without resentment."
+        },
+        "second": {
+          "en": "The win happened, but the assessment is delayed or unfair. You are waiting for the review that keeps changing; do not let the delay make you doubt your actual achievement."
+        },
+        "both": {
+          "en": "The success is stalled and the judgement is unclear. You are caught between waiting for the reward and being told you have not earned it yet. Pause the chase and review the terms of the deal."
+        }
+      },
+      "jungian": {
+        "en": "This order shows the ego facing the reality of its achievement, moving from the inflated state of the hero to the sober assessment of the senex. The senex, the archetype of the old man, brings structure and limits to the wild energy of victory. The gift is maturity, learning that success is not an end but a new set of responsibilities. The shadow is rigidity, where the rules become a cage and the leader becomes a bureaucrat."
+      }
+    }
+  ]
+}
