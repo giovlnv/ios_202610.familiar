@@ -3,7 +3,7 @@
 - English: https://giovlnv.github.io/ios_202610.familiar/privacy/
 - Português: https://giovlnv.github.io/ios_202610.familiar/privacy/pt-br/
 
-The pages live on the `gh-pages` branch of this repo (GitHub Pages from its root; `index.html`, `style.css`, `privacy/`, `privacy/pt-br/`). Edit them there and keep both languages in step. Effective date 10 December 2026.
+The pages live on the `gh-pages` branch of this repo (GitHub Pages from its root; `index.html`, `style.css`, `privacy/`, `privacy/pt-br/`). Edit them there and keep both languages in step. Effective date 10 December 2026. Sections: what stays on the iPhone, backups, downloads, lookups, own-key cloud voices, purchases (none yet), what we do not do, deleting, children (not directed at under-13s), changes (accounts, sync and Android not covered; policy updated before they ship), contact.
 
 Written from the public build's code paths (`isPublic`, `src/variant.ts`), not from the plan. Update the policy when any of these change:
 
