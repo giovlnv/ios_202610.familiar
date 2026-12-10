@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "cups12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "cups12",
+      "title": {
+        "en": "A fair deal for a dream"
+      },
+      "keywords": {
+        "en": [
+          "Measuring the heart's worth",
+          "Balancing emotion and duty",
+          "The price of romance",
+          "A proposal with strings"
+        ]
+      },
+      "summary": {
+        "en": "You assess your options and find a path that satisfies both your head and your heart. A romantic proposal or a creative offer comes with clear terms, and you weigh the cost before accepting. You secure your future without sacrificing the beauty of the dream."
+      },
+      "negative": {
+        "en": "The assessment is too cold, or the terms are too rigid. You might reject a beautiful opportunity because the logic does not feel perfect, or you treat the relationship like a contract rather than a connection."
+      },
+      "advice": {
+        "en": "Ask the hard questions before you say yes. Check that the emotional reward matches the responsibility you are taking on."
+      },
+      "reversed": {
+        "first": {
+          "en": "The decision is delayed or clouded by personal bias. You want to believe in the dream, so you overlook the practical details; the unfairness is in what you refuse to see."
+        },
+        "second": {
+          "en": "The judgement is sound, but the emotional follow-through is missing. You make the right choice on paper, yet the cup stays empty because you are too busy calculating to enjoy the result."
+        },
+        "both": {
+          "en": "The deal is stalled and the feelings are hidden. Neither the terms nor the desire is fully expressed. Speak your needs clearly so the balance can be found."
+        }
+      },
+      "jungian": {
+        "en": "Justice represents the persona, the rational mind that organises reality, while the Knight of Cups is the anima, the inner feminine force of feeling and imagination. Here the persona does not suppress the anima; it negotiates with her. The gift is a life that is both structured and soulful. The shadow is when the persona becomes a judge, dismissing the anima's dreams as impractical fantasies."
+      }
+    },
+    {
+      "first": "cups12",
+      "second": "m11",
+      "title": {
+        "en": "Dreams meeting reality"
+      },
+      "keywords": {
+        "en": [
+          "Romance put to the test",
+          "Feeling measured against fact",
+          "The cost of the ideal",
+          "Grounded in truth"
+        ]
+      },
+      "summary": {
+        "en": "The proposal arrives, but the moment for assessment follows. You look at the new relationship or project with clear eyes, checking that the reality matches the vision. You accept the terms because they are fair, not because they are exciting."
+      },
+      "negative": {
+        "en": "The excitement fades the moment the paperwork arrives. You might feel that the practical demands kill the romance, or you reject the deal because it does not feel magical enough."
+      },
+      "advice": {
+        "en": "Let the emotion lead, but let the logic follow. Review the contract or the terms carefully before you commit to the vision."
+      },
+      "reversed": {
+        "first": {
+          "en": "The dream is vague or the proposal is unclear. You enter the situation without knowing what is expected of you; the judgement will come later, and it may be harsher than you planned."
+        },
+        "second": {
+          "en": "The proposal is real, but the assessment is biased. You let your feelings cloud the facts, or you judge yourself too harshy for wanting something beautiful."
+        },
+        "both": {
+          "en": "The offer and the judgement are both kept private. You are waiting for the right moment to speak, or you are unsure if the deal is worth the emotional toll. Clarify your terms before moving forward."
+        }
+      },
+      "jungian": {
+        "en": "The Knight of Cups brings the contents of the unconscious, the anima's vision, to the surface, while Justice is the ego's attempt to integrate that content into conscious life. This order shows the ego holding the scales against the flowing water of the unconscious. The gift is that the dream becomes real. The shadow is when the ego judges the unconscious too strictly, forcing a square peg into a round hole."
+      }
+    }
+  ]
+}
