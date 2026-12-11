@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "wands11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "wands11",
+      "title": {
+        "en": "The boredom of a good start"
+      },
+      "keywords": {
+        "en": [
+          "Success without spark",
+          "Hesitation at the door",
+          "The date who never calls"
+        ]
+      },
+      "summary": {
+        "en": "The initial thrill of a new relationship has faded into a quiet boredom that sits heavy in your chest. You look at the potential partner and wonder if this is really the life you want, or if you are simply settling for comfort. That hesitation stops you from declaring yourself, leaving you both in a limbo where nothing moves forward."
+      },
+      "negative": {
+        "en": "Mistaking your own fear of commitment for a lack of connection keeps the relationship in limbo. Staying on the sidelines while the other person waits drains the bond before it truly begins."
+      },
+      "advice": {
+        "en": "Choose one path and take the first step. Send the message or ask for the second date without overthinking the outcome."
+      },
+      "reversed": {
+        "first": {
+          "en": "The boredom is turned inward, so you feel stuck but cannot say why. The new connection arrives, but you keep your distance, unsure if you are ready to be seen."
+        },
+        "second": {
+          "en": "You have the clarity to choose, but the other person is unstable and keeps going in circles. Their indecision makes your certainty feel lonely and wasted."
+        },
+        "both": {
+          "en": "Both of you are waiting for the other to make a move, so the relationship stalls in a quiet pause. Write one short text to break the silence and see what happens."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a safe castle of expectations to protect itself from the unknown. This structure gives you control, but it also blocks the inner impulse for spontaneity and true feeling. You must step outside the walls to meet the other person as they are, not as your model of them."
+      }
+    },
+    {
+      "first": "wands11",
+      "second": "wands02",
+      "title": {
+        "en": "Noise in the family home"
+      },
+      "keywords": {
+        "en": [
+          "Restless youth at home",
+          "Family map vs reality",
+          "The house that holds back"
+        ]
+      },
+      "summary": {
+        "en": "A younger person in the house is full of restless ideas but cannot decide what they actually want to do. Their constant shifting of plans creates a low level of instability that frustrates everyone living there. You retreat to your own room and look out at the family dynamic, realising that your old view of them no longer fits the current situation."
+      },
+      "negative": {
+        "en": "Cling to the idea of how the family should be, ignoring the messy reality of their growth. This creates a wall between you, making the home feel like a museum rather than a living space."
+      },
+      "advice": {
+        "en": "Update your mental map of the household. Accept their current confusion as a phase, not a permanent failure."
+      },
+      "reversed": {
+        "first": {
+          "en": "The younger person's excitement is delayed, so they sit with their boredom and complain without acting. You watch this stagnation and feel your own options narrowing because of their inertia."
+        },
+        "second": {
+          "en": "The home is full of restless drive, but you cannot quite grasp the new direction the family is taking. Your decision about how to relate to them is delayed, leaving you in a state of confusion."
+        },
+        "both": {
+          "en": "The whole house is caught in a cycle of unspoken plans and quiet resentment. Pack a bag for a weekend away to reset the rhythm and see the family with fresh eyes."
+        }
+      },
+      "jungian": {
+        "en": "The shadow side of the home is the unspoken resentment you hold for the younger generation's lack of direction. This hidden anger fuels your need to control the environment, making you rigid when flexibility is needed. Acknowledging this resentment allows you to let go of the need to fix them and simply witness their process."
+      }
+    }
+  ]
+}

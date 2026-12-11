@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "wands10",
+      "title": {
+        "en": "The club leader's heavy burden"
+      },
+      "keywords": {
+        "en": [
+          "Social arrogance",
+          "Isolated responsibility",
+          "The founder's load"
+        ]
+      },
+      "summary": {
+        "en": "You run the local club from a position of quiet pride, yet you feel the walls closing in on your own success. You carry the weight of every event and every member alone, too proud to ask for help or to delegate. The satisfaction of giving your all has turned into a lonely grind that keeps you stuck."
+      },
+      "negative": {
+        "en": "Your one-sided view makes you believe only you can do the job properly. You stay in the club because the comfort of being in charge feels safer than sharing the load with others."
+      },
+      "advice": {
+        "en": "Drop the sticks you are holding for the sake of your reputation. Ask one reliable member to take over the monthly accounts so you can breathe."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pride is still there, but the indecision keeps you from stepping down or expanding. You hide your boredom in the routine, carrying the club's weight without really seeing where it is going."
+        },
+        "second": {
+          "en": "You hold the club's authority firmly, but the burden feels thin or forced. You carry the role because it is expected, not because you enjoy the work anymore."
+        },
+        "both": {
+          "en": "The leadership is stalled and kept private, with no one willing to admit they are tired. Pick up the phone and call a board meeting to share the workload."
+        }
+      },
+      "jungian": {
+        "en": "The ego expands to fill the social role, mistaking the title for the self. The gift is a strong sense of identity within the community, but the risk is that the self becomes rigid and isolated. You must recognise that the club is something you do, not who you are."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "wands02",
+      "title": {
+        "en": "Relief brings a new choice"
+      },
+      "keywords": {
+        "en": [
+          "Shared responsibility",
+          "Clearer vision",
+          "The map before the move"
+        ]
+      },
+      "summary": {
+        "en": "You lighten the load by sharing the work with your partner or friend, and the pressure lifts enough for you to see the path ahead. With the heavy tasks distributed, you can finally look at the map and decide whether to stay in this city or move elsewhere. The decision feels ripe now that you are not exhausted."
+      },
+      "negative": {
+        "en": "The new view is often an illusion that everything will be easy. A new city brings its own set of heavy expectations that you might not see until you arrive."
+      },
+      "advice": {
+        "en": "Take a weekend trip to the new town you are considering. Walk the streets and see if the lifestyle matches your vision before signing anything."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shared weight is delayed, so you remain too tired to think clearly about your future. The decision is stuck because you are still physically and mentally drained from the old load."
+        },
+        "second": {
+          "en": "You have shared the burden, but the new plan feels vague or too small. You look at the map but cannot quite see how it connects to your actual life."
+        },
+        "both": {
+          "en": "The relief is private and the new vision is delayed, leaving you in a state of low-level uncertainty. Write down the three things you want in a new home to clarify your direction."
+        }
+      },
+      "jungian": {
+        "en": "The collective instinct to carry the burden gives way to the conscious mind's need for direction. By letting go of the immediate pressure, you make space for intuition to guide your next move. This shift allows the self to choose its path rather than being dragged by circumstance."
+      }
+    }
+  ]
+}

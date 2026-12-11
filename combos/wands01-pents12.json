@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents12",
+      "title": {
+        "en": "Restless drive in the club"
+      },
+      "keywords": {
+        "en": [
+          "Chaotic beginnings",
+          "Overbearing starts",
+          "Stagnant neighbourhood"
+        ]
+      },
+      "summary": {
+        "en": "You have launched too many projects at the local community centre and left them unfinished. The enthusiasm is there, but the constant change exhausts the regular members. You are now stuck in a quiet room where no one speaks because they are waiting for you to decide what you actually want."
+      },
+      "negative": {
+        "en": "The lack of follow through makes your friends stop trusting your plans. They see you as someone who talks big but disappears when the work begins."
+      },
+      "advice": {
+        "en": "Choose one simple task for the club this week and see it through. Finish the job before starting the next one."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is stuck inside you, so you feel restless but take no action. The club members sense this hesitation and keep their distance, waiting for you to lead."
+        },
+        "second": {
+          "en": "You have plenty of drive, but the routine feels like a trap. The members are bored and quiet, hiding their desire for excitement behind a polite smile."
+        },
+        "both": {
+          "en": "The whole situation is stalled because you are both too tired to start and too afraid to stay put. Write down one small thing you can do tomorrow morning."
+        }
+      },
+      "jungian": {
+        "en": "The ego is trying to prove its worth through too many external projects, building a busy identity to hide the fear that you are not enough on your own. This creates a mask of activity that hides your true self from the community you claim to serve. You need to let the quiet self emerge."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "wands01",
+      "title": {
+        "en": "Steady love finds its fire"
+      },
+      "keywords": {
+        "en": [
+          "Acceptance of flaws",
+          "Reliable routine",
+          "Creative spark"
+        ]
+      },
+      "summary": {
+        "en": "You accept your partner exactly as they are, without trying to change their habits. This quiet stability gives you the safety to finally share that new idea you have been keeping to yourself. Your partner listens and sparks a fresh conversation about your shared future."
+      },
+      "negative": {
+        "en": "You mistake comfort for love and stop growing together. The routine becomes so safe that you forget to bring any new life into the relationship."
+      },
+      "advice": {
+        "en": "Tell your partner one thing you want to try this month. Let them support you in starting it."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are holding back your acceptance, judging your partner for small mistakes. The potential for a new start is there, but you are too busy criticising to see it."
+        },
+        "second": {
+          "en": "You are doing the work, but the excitement is delayed or hidden. Your partner has an idea but keeps it quiet, fearing it will disrupt your stable life."
+        },
+        "both": {
+          "en": "The relationship is caught in a cycle of unspoken criticism and unshared ideas. Say exactly what you need from your partner today."
+        }
+      },
+      "jungian": {
+        "en": "The anima brings the creative spark into the structured life of the ego, allowing your inner feeling nature to guide your practical actions. This integration makes your love feel alive and real, rather than a duty. You must listen to that quiet inner voice to keep the relationship vibrant."
+      }
+    }
+  ]
+}

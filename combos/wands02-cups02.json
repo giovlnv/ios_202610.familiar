@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "cups02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "cups02",
+      "title": {
+        "en": "The founder and the partner"
+      },
+      "keywords": {
+        "en": [
+          "Strained partnership",
+          "Business love",
+          "Vision held back"
+        ]
+      },
+      "summary": {
+        "en": "Success has left you trapped on a high vantage point, bored and indecisive about your next move. You turn towards a romantic partner for comfort, mistaking their closeness for a solution to your stagnation. You stay in the business not because it excites you, but because the relationship makes the boredom bearable."
+      },
+      "negative": {
+        "en": "The business stays small because you use the relationship to avoid taking risks. You settle for the familiar rather than building something new."
+      },
+      "advice": {
+        "en": "Separate the business decision from the relationship. Talk to your partner about your boredom without making them the reason for staying."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision is stuck inside your head, so you turn to the relationship to fill the silence. The partnership becomes a refuge from the world outside."
+        },
+        "second": {
+          "en": "The business is growing, but the relationship is delayed or held back. You feel the distance while you plan the future."
+        },
+        "both": {
+          "en": "The business and the relationship are both stalled in private. Write down the one thing you are avoiding deciding."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a safe world but fears the unknown. The anima appears as the partner who accepts the current state, offering comfort without demanding growth. This keeps the personality stable but stops you from becoming whole. You mistake the reflection in their eyes for your own direction, waiting for them to lead you out of the tower you built."
+      }
+    },
+    {
+      "first": "cups02",
+      "second": "wands02",
+      "title": {
+        "en": "Learning together, then apart"
+      },
+      "keywords": {
+        "en": [
+          "Shared study",
+          "Growing apart",
+          "Lonely mastery"
+        ]
+      },
+      "summary": {
+        "en": "You begin learning a new skill with a friend or partner, and the shared progress feels joyful and easy. As you master the basics, you realise you are moving towards a solitary path that your partner does not follow. You keep the skill for yourself, leaving the shared excitement behind."
+      },
+      "negative": {
+        "en": "You take the skill for granted because the start was so easy. You isolate yourself in your new competence and forget the person who helped you begin."
+      },
+      "advice": {
+        "en": "Check in with your partner about how the change feels. Keep the connection alive even as your skills diverge."
+      },
+      "reversed": {
+        "first": {
+          "en": "The friendship is turned inward or delayed, so the learning feels like a chore. You study alone, missing the spark of connection."
+        },
+        "second": {
+          "en": "The learning is going well, but the partnership is blocked or too little. You feel lonely in your progress."
+        },
+        "both": {
+          "en": "The connection and the progress are both stuck inside. Ask your partner to join you in the next step."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks union to feel complete, but the shadow of independence waits in the wings. When you master the skill, the shadow of mastery appears, forcing you to stand alone. This loneliness is not a failure but a necessary step towards individuation, where you no longer need the other to feel real."
+      }
+    }
+  ]
+}

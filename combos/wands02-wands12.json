@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "wands12",
+      "title": {
+        "en": "Planning becomes restless action"
+      },
+      "keywords": {
+        "en": [
+          "Stalled ambition",
+          "Sudden departure",
+          "Impulsive study"
+        ]
+      },
+      "summary": {
+        "en": "You sit on the couch with a thick textbook, convinced you know exactly how to master the course. You have studied enough theory to feel superior to beginners, yet you hesitate to commit to the final project. The boredom of your own competence pushes you to grab your bag and leave for a crash course across the city without packing properly."
+      },
+      "negative": {
+        "en": "Your arrogance blinds you to the details you still need to learn. You chase the feeling of progress rather than the work itself."
+      },
+      "advice": {
+        "en": "Write down the three hardest tasks before you leave the house. Stick to the schedule you set for yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "You delay the decision, keeping your books open but unread while you scroll through other people's achievements. The sudden departure still happens, but you arrive at the new place with no plan and no supplies."
+        },
+        "second": {
+          "en": "You have the clear plan and the confidence to start, but the drive gets stuck in your head. You imagine the trip and the success without actually booking the ticket."
+        },
+        "both": {
+          "en": "The move is stalled by private worry and half-formed plans. Pack one box and label it today."
+        }
+      },
+      "jungian": {
+        "en": "The ego inflates itself with the image of the master scholar, mistaking the map for the territory. This confidence allows you to take the first bold step, but it risks leaving your actual skill set behind as you rush into the unknown without grounding yourself in the reality of the task."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "wands02",
+      "title": {
+        "en": "Adventure meets the long game"
+      },
+      "keywords": {
+        "en": [
+          "Restless arrival",
+          "Strategic pause",
+          "Calculated move"
+        ]
+      },
+      "summary": {
+        "en": "You arrive in the new city with a suitcase full of clothes and a head full of dreams. The excitement of the move gives you the courage to claim the apartment and start the job search. You soon realise that winning the role requires you to sit still and study the company culture before you can lead it."
+      },
+      "negative": {
+        "en": "You treat the new home like a hotel, keeping your things packed and your heart guarded. You miss the chance to build wealth because you never settle down to learn the ropes."
+      },
+      "advice": {
+        "en": "Unpack one room completely this weekend. Call the supplier you have been meaning to meet."
+      },
+      "reversed": {
+        "first": {
+          "en": "The move feels delayed and the excitement is turned inward, so you stay in the old flat while imagining the new one. You finally plan the next step, but you do it with too much hesitation."
+        },
+        "second": {
+          "en": "You have the drive to move, but the planning phase is blocked or scattered. You arrive in the new city but cannot decide where to live or work."
+        },
+        "both": {
+          "en": "You keep the boxes by the door, too worried to unpack but too tired to leave. Pack one box and label it today."
+        }
+      },
+      "jungian": {
+        "en": "The spirit of adventure acts as a compensatory force against the dull routine of your old life. This drive pushes you towards a new centre of gravity, but you must integrate the stability of home to avoid becoming a permanent tourist in your own success."
+      }
+    }
+  ]
+}

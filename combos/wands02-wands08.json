@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "wands08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "wands08",
+      "title": {
+        "en": "Planning the sprint"
+      },
+      "keywords": {
+        "en": [
+          "Clear vision",
+          "Swift execution",
+          "Rapid skill acquisition"
+        ]
+      },
+      "summary": {
+        "en": "You have mapped the terrain and know exactly which path leads to mastery. The mental model is solid, so you stop hesitating and throw yourself into the work. Lessons flow fast as you coordinate your study sessions and practical exercises without delay."
+      },
+      "negative": {
+        "en": "Rushing the fundamentals leaves you with a shallow understanding of the core concepts. The speed can cause you to skip the hard parts that actually build strength."
+      },
+      "advice": {
+        "en": "Check your notes after every session to ensure the speed has not blurred the details. Prioritise the most difficult topic for your first sprint."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your plan feels stuck or half-formed, so the sudden rush of activity has no clear direction. You study many topics at once but miss the ones that actually matter. The speed becomes frantic rather than focused."
+        },
+        "second": {
+          "en": "You have the plan, but the execution drags or arrives late. The lessons take longer to sink in than you hoped, leaving you frustrated by the gap between your vision and your progress."
+        },
+        "both": {
+          "en": "The plan is vague and the action is delayed, so you sit on the fence while time slips away. Write down one specific goal and start studying for ten minutes to break the inertia."
+        }
+      },
+      "jungian": {
+        "en": "The ego steps into the role of the architect, designing a precise structure for knowledge. This organisation brings confidence and clarity to your learning process. However, the shadow hides in the arrogance of assuming the map is the territory, risking a disconnect between theory and practice."
+      }
+    },
+    {
+      "first": "wands08",
+      "second": "wands02",
+      "title": {
+        "en": "Bills arrive, boredom follows"
+      },
+      "keywords": {
+        "en": [
+          "Financial rush",
+          "Quiet resentment",
+          "Comfortable stagnation"
+        ]
+      },
+      "summary": {
+        "en": "The bills arrive in a sudden wave and you scramble to cover every invoice at once. The frantic activity of paying leaves you with money in the bank but a heavy heart. You realise the comfort you bought brings a quiet sadness, wondering if the routine is worth the loss of wonder."
+      },
+      "negative": {
+        "en": "Trapped by the very security you worked so hard to build, the endless cycle of earning and spending drains your enthusiasm. Numbness to your own success sets in as the routine becomes a cage."
+      },
+      "advice": {
+        "en": "Pay the most urgent bill today and then sit with your feelings for a moment. Ask yourself what you truly miss about the life before you secured this stability."
+      },
+      "reversed": {
+        "first": {
+          "en": "The bills are delayed or hidden, so the rush is internal rather than external. You worry about the money privately without taking action, letting the anxiety fester behind closed doors."
+        },
+        "second": {
+          "en": "The bills arrive, but your reaction is muted or turned inward. You pay them but feel a dull resignation, missing the chance to appreciate the resources you have managed to secure."
+        },
+        "both": {
+          "en": "The financial pressure is stalled and the emotional response is blocked, leaving you in a grey limbo of unpaid bills and unspoken disappointment. Clear one statement and make a decision about it to move forward."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the anima claims that security is the only thing that matters, turning life into a ledger of obligations. This heavy, old voice suppresses the playful curiosity that once made exploration exciting. The risk is that you become a guardian of a vault rather than a traveller of the world."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "cups04",
+      "title": {
+        "en": "Achievement meets emotional pause"
+      },
+      "keywords": {
+        "en": [
+          "Family ambition",
+          "Quiet resentment",
+          "Choosing inward"
+        ]
+      },
+      "summary": {
+        "en": "You manage the household with steady hands, keeping the finances and big tasks in order. Yet the routine has grown heavy, and you find yourself looking inward rather than engaging with the family dynamics. You miss the chance to connect because you are too busy maintaining your own success."
+      },
+      "negative": {
+        "en": "You treat your family like another project to manage rather than people to love. This distance creates quiet resentment that neither side acknowledges."
+      },
+      "advice": {
+        "en": "Step away from the to-do list for an hour. Ask your family member what they truly need today, not what they usually ask for."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your ambition feels stuck or delayed, so you retreat into a private world of worry. The family still waits for your decision, but you are too focused on your own stalled progress to see their needs."
+        },
+        "second": {
+          "en": "The family connection remains strong, but your response is delayed or turned inward. You sense the offer of closeness but hesitate to fully accept it, leaving the moment unresolved."
+        },
+        "both": {
+          "en": "Both your drive and your heart are stalled in a private loop. You feel disconnected from your family and unsure how to bridge the gap. Write down one small thing you can do to reconnect this week."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of your ambition is the fear that without your success you would not be valued by your family. You perform the role of the capable one so well that you forget to let anyone see your tiredness. This performance protects you from vulnerability but keeps your family at a polite distance."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "wands02",
+      "title": {
+        "en": "Apathy turns into decisive view"
+      },
+      "keywords": {
+        "en": [
+          "Workplace boredom",
+          "Mental clarity",
+          "Changing the plan"
+        ]
+      },
+      "summary": {
+        "en": "You sit at your desk, bored and uninterested in the tasks your colleagues offer you. This apathy has kept you from seeing how your personal view of the work could change things. Once you stop brooding and look at the bigger picture, you realise you can reshape the project to suit your strengths."
+      },
+      "negative": {
+        "en": "You let your mood dictate your performance, missing clear signs that the work could be better. Your colleagues think you are disengaged when you are actually waiting for a better fit."
+      },
+      "advice": {
+        "en": "List three ways the current project could align with your skills. Present one idea to your manager by Friday."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your boredom is blocked or turned inward, so you sit in silence while the work piles up. Your colleagues notice your withdrawal but do not know you are actually considering a new direction."
+        },
+        "second": {
+          "en": "The work itself is stable, but your view of it is delayed or too small. You see the tasks clearly but hesitate to take the next step, leaving the potential change unmade."
+        },
+        "both": {
+          "en": "You sit in silence while the work piles up, and your view of the future remains small. The new opportunity is there, but you are not looking. Pick one task and complete it with full focus to break the stagnation."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of your work life is the belief that you are merely a cog in a machine. You project your own lack of interest onto the job, seeing it as empty rather than seeing your own unexpressed desires. Recognising this projection allows you to reclaim your agency in the workplace."
+      }
+    }
+  ]
+}

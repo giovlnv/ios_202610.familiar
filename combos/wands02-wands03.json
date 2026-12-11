@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "wands03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "wands03",
+      "title": {
+        "en": "The view that traps the learner"
+      },
+      "keywords": {
+        "en": [
+          "Pride in past scores",
+          "Indecision at the gate",
+          "Mistaking the map for the skill"
+        ]
+      },
+      "summary": {
+        "en": "You stand on the terrace of your own competence, holding a mental model of what you already know. Arrogance and indecision keep you from stepping into the unknown, so you watch the horizon instead of learning. This pride turns a learning path into a wall where you feel bored and stuck."
+      },
+      "negative": {
+        "en": "You mistake your current level of understanding for mastery, so you ignore the basics. The fear of failing at the new skill keeps you watching from a safe distance."
+      },
+      "advice": {
+        "en": "Put down the mental model and pick up the practice tool. Do one small, unfamiliar task today without checking if you are good at it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is turned inward, so you doubt your progress even though you have the skills. You watch the new material with a one-sided view, missing the obvious steps. The delay comes from hiding your struggle in private."
+        },
+        "second": {
+          "en": "The learning process feels delayed, as if the opportunities are stuck in the harbour. You have the vision but cannot quite reach it, leaving you with a sense of unfinished business."
+        },
+        "both": {
+          "en": "The whole learning cycle is stalled, kept private and unspoken. Write down the one skill you are avoiding and spend ten minutes on it."
+        }
+      },
+      "jungian": {
+        "en": "The ego swells with the mask of the expert, mistaking the public face for the real self. You guard the castle of your knowledge to protect this image from the messiness of being a beginner. The risk is that the shadow of your ignorance grows larger in the dark, waiting to trip you when you finally step down."
+      }
+    },
+    {
+      "first": "wands03",
+      "second": "wands02",
+      "title": {
+        "en": "Expanding the business view"
+      },
+      "keywords": {
+        "en": [
+          "First moves with new friends",
+          "Narrowed focus on choice",
+          "Turning your back on the market"
+        ]
+      },
+      "summary": {
+        "en": "You welcome new friends and partners to your small business, making the first move into new territory. You turn your back on the old way to look at the golden horizon of opportunities ahead. This vision forces a choice between duty and pleasure, narrowing your world to a single path."
+      },
+      "negative": {
+        "en": "You mistake the model of your business plan for the reality of the market. The decision to focus on one direction becomes a wall that blocks out other valid options."
+      },
+      "advice": {
+        "en": "Check your business model against one real customer this week. Ask them what they actually need, not what you think they want."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your initial enthusiasm is blocked, so the new friends stay on the periphery. You watch the opportunities leave without inviting them in, leaving the partnership half-formed."
+        },
+        "second": {
+          "en": "The choice you face is delayed, so you hold the options without deciding. The business stays in a state of waiting, unable to commit to a clear direction."
+        },
+        "both": {
+          "en": "The expansion is stalled, with the partners and the choices kept in limbo. Draft a simple agreement for the new partnership and send it today."
+        }
+      },
+      "jungian": {
+        "en": "The inner guide, the part of you that seeks connection and new horizons, draws you towards the partners and the wide sea of possibility. You lean on your established strength to welcome this connection, but you turn your back on your own roots. The gift is a wider horizon, but the risk is losing touch with the solid ground that started the business."
+      }
+    }
+  ]
+}

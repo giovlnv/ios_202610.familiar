@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents11",
+      "title": {
+        "en": "Chaos finding a student"
+      },
+      "keywords": {
+        "en": [
+          "Fragmented focus",
+          "Quiet study",
+          "Neighbourhood anchor"
+        ]
+      },
+      "summary": {
+        "en": "You have scattered your focus across too many small projects in the local club, leaving everyone feeling the lack of direction. You now look to a quiet member who keeps their notes and tools in perfect order, hoping they can give your efforts some shape. This shift brings a steady rhythm to your group activities, turning frantic activity into real progress."
+      },
+      "negative": {
+        "en": "Your need for constant motion overwhelms the patient student who simply wants to do their work well. They feel you are using their steadiness to prop up your own scattered ideas without giving anything back."
+      },
+      "advice": {
+        "en": "Ask your neighbour to review one specific plan you have made, rather than asking them to manage all of it. Respect their time and let them set the pace."
+      },
+      "reversed": {
+        "first": {
+          "en": "The lack of direction is hidden inside you, so you feel restless even when the club is quiet. You might miss the student's helpful suggestions because you are too focused on your own internal noise to hear them."
+        },
+        "second": {
+          "en": "The student's careful nature becomes a barrier, making them too cautious to share their true skills with the group. Your natural spark fades because their hesitation keeps you from starting anything new."
+        },
+        "both": {
+          "en": "Both of you are stuck in your own heads, missing the obvious chance to work together. Pick up a single shared task, like sorting the club records, to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to control its environment by throwing drive at every problem, refusing to trust the slow work of integration. This push for immediate impact masks a fear that without constant action, you are not truly visible. The gift is the discovery of a deeper competence, but the risk is a personality that looks busy but lacks substance."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "wands01",
+      "title": {
+        "en": "Curiosity meets the spark"
+      },
+      "keywords": {
+        "en": [
+          "Quiet observation",
+          "Sudden passion",
+          "Date night discovery"
+        ]
+      },
+      "summary": {
+        "en": "Weeks of quiet study of this person's skills revealed how they handle money and details with rare care. When you finally share your own enthusiasm for a project, you see their face light up with genuine joy at your shared interest. This moment turns a careful assessment into a warm, mutual connection."
+      },
+      "negative": {
+        "en": "You miss the spark entirely because you are too busy examining their resume or their bank statement. Your partner feels you are treating them like a resource to be managed rather than a person to be loved."
+      },
+      "advice": {
+        "en": "Put down the notes and ask them what they are most excited about right now. Listen to their answer with your whole attention, not your spreadsheet."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your careful observation turns inward, making you doubt whether this person is truly worth your time. You overthink their every move, missing the simple fact that they are interested in you."
+        },
+        "second": {
+          "en": "The spark of interest arrives, but it feels forced or thin, like excitement you are trying to perform. You start a conversation that fizzles out because the underlying connection was never truly checked."
+        },
+        "both": {
+          "en": "Both of you are keeping your cards close, unsure if the other is genuinely interested or playing a game. Send one honest message about what you enjoy, and wait for a real reply."
+        }
+      },
+      "jungian": {
+        "en": "The shadow hides in the gap between your polished competence and your raw need for connection. You present a capable face to the world, but this mask keeps others from seeing your true vulnerability. The gift is the courage to show your unpolished self, while the risk is a loneliness that comes from being admired for what you can do, not who you are."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "cups03",
+      "title": {
+        "en": "The lonely view from the top"
+      },
+      "keywords": {
+        "en": [
+          "Success as a wall",
+          "Shared joy ahead",
+          "Choosing the group"
+        ]
+      },
+      "summary": {
+        "en": "Your success has created a comfortable cage, leaving you bored and isolated from the people you care about. You stand apart from the noise, watching others connect while you stay safe on the high ground. The next step calls you down into the mess of shared feeling, where you must let go of your perfect distance."
+      },
+      "negative": {
+        "en": "You risk watching your friends celebrate without joining them, convinced you are too busy or too good for the party. This isolation turns your success into a lonely perch, where you judge the crowd rather than share in it."
+      },
+      "advice": {
+        "en": "Put down the screen and walk into the circle. Offer your time to a friend who needs you, not your perfection."
+      },
+      "reversed": {
+        "first": {
+          "en": "The decision is stuck inside you, so you stay in the safe room while the world moves on. You feel the pull of connection but cannot quite open the door, leaving you bored and restless. The joy is there, but you keep it behind glass."
+        },
+        "second": {
+          "en": "The invitation comes, but it feels thin, like a toast with no wine. You join the group but keep your heart closed, so the celebration does not reach you. The shared joy becomes a performance you watch from the outside."
+        },
+        "both": {
+          "en": "You are trapped in your head, watching life happen through a screen of your own making. The world is waiting for you to choose, but you hesitate until the moment passes. Put the phone down and call someone now."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that craves the messy, unpredictable joy you think you have outgrown. You keep it locked away to maintain your controlled image, mistaking isolation for independence. The gift is the vitality you regain by letting it out; the risk is that you become rigid and lifeless."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "wands02",
+      "title": {
+        "en": "Cashing in for a new plan"
+      },
+      "keywords": {
+        "en": [
+          "Group profit shared",
+          "A personal view",
+          "Stepping out of the circle"
+        ]
+      },
+      "summary": {
+        "en": "You have finished the project with your team and the bank account shows the result of your shared effort. The money is there, but staying in the group feels like a dead end for your bigger ambitions. You take the cash and look towards the horizon, planning a solo venture that leaves the party behind."
+      },
+      "negative": {
+        "en": "You spend the shared winnings on a whim, mistaking a quick profit for a long-term strategy. The group celebrates the present, while you worry about a future they do not understand, leading to friction over how the money should be used."
+      },
+      "advice": {
+        "en": "Count the profit and set aside your share before the next celebration. Write down your long-term goal so you do not lose it in the noise."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration feels empty, like a bonus that does not cover the stress of the past year. You take the money but feel no gratitude, so the win does not feel like a reward. The group moves on, but you are still counting the cost."
+        },
+        "second": {
+          "en": "The plan is vague, so you hold the money but do not know what to build. You have the resources, but your vision is clouded by doubt. The future feels like a map you cannot read."
+        },
+        "both": {
+          "en": "The party is over, but you are stuck inside, unsure if you should stay or leave. The money is there, but your ambition is stalled by fear of the unknown. Step outside and look at the sky to find your direction."
+        }
+      },
+      "jungian": {
+        "en": "The ego finds its confidence in the group, but the individuation process demands you separate your identity from the collective. You must learn to hold the group's joy without letting it swallow your unique path. The risk is losing yourself in the toast; the gift is knowing when to raise your cup alone."
+      }
+    }
+  ]
+}

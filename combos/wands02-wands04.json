@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "wands04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "wands04",
+      "title": {
+        "en": "Pride that keeps you safe"
+      },
+      "keywords": {
+        "en": [
+          "Success as a cage",
+          "Workplace celebration",
+          "Vitality without movement"
+        ]
+      },
+      "summary": {
+        "en": "You occupy the corner office you fought for, staring at the quarterly reports. The view from your desk is excellent, but the routine has worn thin and you feel bored by your own competence. You decide to let the team celebrate the project, yet you stay behind your desk while they step out to the terrace for a drink."
+      },
+      "negative": {
+        "en": "Your pride in the role stops you from joining the fun. You watch the laughter through the glass, feeling separate from the colleagues who are finally enjoying the moment."
+      },
+      "advice": {
+        "en": "Leave your desk for an hour. Step into the common room and share a laugh with the people who helped you reach this level."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hold the title but lack the drive to use it. The office feels quiet and empty because you have not delegated the work properly. Your colleagues still organise the celebration, but you miss it because you are stuck in your own hesitation."
+        },
+        "second": {
+          "en": "The office party happens, but you feel small and disconnected in the crowd. You planned the event with high standards, but the reality feels underwhelming and exhausting. You retreat to your desk early, leaving the team to their own devices."
+        },
+        "both": {
+          "en": "The celebration is stalled because you are both unsure and withdrawn. You wait for the perfect moment to join the team, but the moment passes. Pick up the phone and call a colleague to meet for a coffee."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that without the load you would not know who you are. You cling to the heavy responsibilities of your role because letting go feels like disappearing. The gift is the strength you have built, but the risk is becoming so attached to the burden that you forget you are also a person who can rest."
+      }
+    },
+    {
+      "first": "wands04",
+      "second": "wands02",
+      "title": {
+        "en": "Joy that opens the door"
+      },
+      "keywords": {
+        "en": [
+          "Shared celebration",
+          "Relationship goals",
+          "Choosing a path together"
+        ]
+      },
+      "summary": {
+        "en": "You and your partner have finished a long stretch of work and finally relax at home. The joy of this quiet evening makes you realise that your life together is a solid foundation for bigger things. You sit on the sofa and decide to plan that shared career change you have been talking about for months."
+      },
+      "negative": {
+        "en": "The comfort of the evening makes you lazy about the hard decisions. You enjoy the peace too much and put off the conversation about money until tomorrow."
+      },
+      "advice": {
+        "en": "Use this feeling of safety to start a new conversation about your future. Write down one big goal you can pursue together this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The home feels too quiet and the peace feels heavy. You are not fully present in the relationship, distracted by worries about the future. Your partner tries to cheer you up, but you remain withdrawn and distant."
+        },
+        "second": {
+          "en": "You feel the need to leave the comfort of home to chase a new goal. The relationship feels like a constraint, and you want to make a solo move. You pack a bag and leave the party early to start your new venture."
+        },
+        "both": {
+          "en": "The home life is stalled and the future feels uncertain. You both want to move but neither of you knows which direction to take. Sit down with a map and list three options for your next move."
+        }
+      },
+      "jungian": {
+        "en": "The anima is the inner voice of connection that draws you towards your partner. This union grounds you, giving you the strength to face the world outside. The gift is the balance between rest and action, but the shadow is using the relationship only as a base for your own ambitions."
+      }
+    }
+  ]
+}

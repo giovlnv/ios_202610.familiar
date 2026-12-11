@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "wands05",
+      "title": {
+        "en": "Planning meets playful friction"
+      },
+      "keywords": {
+        "en": [
+          "Your own view of the world",
+          "Communicate through contest",
+          "Play areas in the routine"
+        ]
+      },
+      "summary": {
+        "en": "You hold a clear vision for your creative project and let the decision ripen before you act. That steady planning meets the daily friction of making it real, turning routine into a playful contest. You find joy in testing your ideas against the messy reality of your workspace."
+      },
+      "negative": {
+        "en": "The neat mental model clashes with the actual work, and the friction becomes a source of irritation. The playful contest turns into a petty dispute over who gets to use the shared studio space."
+      },
+      "advice": {
+        "en": "Carved out ten minutes of play in your daily routine to test a new idea without pressure. Treat the small frictions in your workflow as part of the game, not as failures."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision is stuck inside your head, so you hesitate to start the project. The daily friction remains, but without your clear direction, it feels like random noise rather than a playful challenge. You wait for a sign that never arrives."
+        },
+        "second": {
+          "en": "You have the plan, but the daily routine feels like a chore rather than a game. The playful contest is missing, leaving you bored by the repetitive tasks. You go through the motions without enjoying the process."
+        },
+        "both": {
+          "en": "Both your vision and your daily practice are stalled. You are too tired to plan and too restless to do the work. Write down one small rule for your next session and follow it."
+        }
+      },
+      "jungian": {
+        "en": "The ego, your conscious sense of self, tries to map the world onto a single creative project. This order brings the shadow of your inner critic into the light through the playful contest of making things. You learn to accept the messy reality of your work as part of your whole self."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "wands02",
+      "title": {
+        "en": "Scramble leads to quiet sadness"
+      },
+      "keywords": {
+        "en": [
+          "Disputes and trickery",
+          "Rules dropped in the scramble",
+          "Boredom amid the bills"
+        ]
+      },
+      "summary": {
+        "en": "Disputes and trickery mark your scramble for money, where rules are dropped and arguments break out over every bill. This petty fighting drains the joy from your finances, leaving you with more cash but less happiness. You have secured the income, but the constant friction leaves you feeling hollow and tired."
+      },
+      "negative": {
+        "en": "You fight for every pound, missing the bigger picture of your long-term security. The trickery and lack of a plan leave you exhausted, wondering if the money was worth the stress."
+      },
+      "advice": {
+        "en": "Set one clear rule for your monthly budget and stick to it without arguing with yourself. Focus on the quiet satisfaction of stability rather than the thrill of the scramble."
+      },
+      "reversed": {
+        "first": {
+          "en": "The disputes are hidden, so you feel the stress of money internally rather than in arguments. The trickery is subtle, like a small deduction you never noticed. You wait for the bill to arrive, dreading the quiet tension."
+        },
+        "second": {
+          "en": "The scramble happens, but you cannot quite grasp the financial outcome. The money is there, but you cannot enjoy it because you are still worried about the next bill. You feel stuck in the middle of the uncertainty."
+        },
+        "both": {
+          "en": "Both the fight and the outcome are delayed. You are stuck in a limbo of unpaid bills and unspoken worries. Pay the smallest debt you owe today to clear the desk and start fresh."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, the hidden part of your personality that you often ignore, surfaces in the petty disputes over money. You hide your fear of scarcity behind a mask of competitiveness and control. This order invites you to acknowledge that fear and integrate it into your conscious approach to wealth."
+      }
+    }
+  ]
+}

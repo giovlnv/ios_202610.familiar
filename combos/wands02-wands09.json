@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "wands09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "wands09",
+      "title": {
+        "en": "Planning the long defence"
+      },
+      "keywords": {
+        "en": [
+          "Strategic patience",
+          "Defensive posture",
+          "Two people you love"
+        ]
+      },
+      "summary": {
+        "en": "You have mapped out the path and see the big goal ahead. Now you must hold your position against the daily grind without letting the team slip away. You watch the project closely while making sure your partner feels included in the victory."
+      },
+      "negative": {
+        "en": "You become so focused on the distant target that you miss the small conflicts happening right now. Your partner feels treated as a resource rather than a person, and the pressure makes everyone brittle."
+      },
+      "advice": {
+        "en": "Check in with your colleague before you lock in the final plan. Share the workload so the guard does not fall on one set of shoulders."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your planning feels stuck or delayed, so you wait for a signal that never comes. You keep your guard up against a threat that might not even be there yet, wasting attention on a false alarm."
+        },
+        "second": {
+          "en": "You have the plan, but the defence feels weak or half-hearted. You start the project without enough preparation, leaving yourself open to small failures that add up."
+        },
+        "both": {
+          "en": "The strategy is vague and the resistance is passive. You wait in the wings while the opportunity slips by. Pick one small task and finish it today."
+        }
+      },
+      "jungian": {
+        "en": "The ego stands on the rampart, claiming control over the territory it has conquered. This posture gives you a sense of mastery and direction, but it also isolates you from the very people you are trying to lead. You must lower the drawbridge to connect, or the fortress becomes a prison."
+      }
+    },
+    {
+      "first": "wands09",
+      "second": "wands02",
+      "title": {
+        "en": "Fighting your way to the boardroom"
+      },
+      "keywords": {
+        "en": [
+          "Weary resilience",
+          "Big decisions",
+          "Patterns of conflict"
+        ]
+      },
+      "summary": {
+        "en": "Years of fighting off critics have worn you down in your small business. Now you stand at the threshold of a major decision about expansion or a new product line. The fatigue is real, but the view from this vantage point shows what is truly possible."
+      },
+      "negative": {
+        "en": "You assume the next challenge will feel similar to the last one, so you brace for impact before it arrives. This habit of conflict keeps you small, stopping you from seeing the wealth that is waiting if you simply open the door."
+      },
+      "advice": {
+        "en": "Take a deep breath and weigh the two options on the table. Choose the path that excites you, not the one that feels safe."
+      },
+      "reversed": {
+        "first": {
+          "en": "The resilience is turned inward, so you doubt your own strength even though you have survived before. You hesitate to make the big choice because you are afraid of being exposed again."
+        },
+        "second": {
+          "en": "You are ready to act, but the decision feels delayed or blocked by old fears. You hold the map but cannot bring yourself to step forward into the new market."
+        },
+        "both": {
+          "en": "The guard is down but the direction is lost. You are tired of fighting but unsure which way to go. Write down your top three goals to find your centre."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the belief that you must always be the warrior to be worthy of your success. You carry the wounds of past battles into the boardroom, treating every new client like an adversary. Recognising this pattern allows you to put down the wand and pick up the globe."
+      }
+    }
+  ]
+}

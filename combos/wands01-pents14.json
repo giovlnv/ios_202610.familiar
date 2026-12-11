@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents14",
+      "title": {
+        "en": "Scattered starts, solid ground"
+      },
+      "keywords": {
+        "en": [
+          "Chaotic drive",
+          "Practical sorting",
+          "Friendship consolidation"
+        ]
+      },
+      "summary": {
+        "en": "A friend brings bright ideas but leaves a trail of unfinished plans. Their undirected drive overwhelms your patience, and you need a practical partner to turn that spark into a lasting result. This shift brings stability to your weekly gatherings and shared projects."
+      },
+      "negative": {
+        "en": "You ignore their lack of follow-through because the initial excitement is so strong. The friend feels misunderstood and stops trying to share their ideas with you."
+      },
+      "advice": {
+        "en": "Ask your friend to write down one concrete step for their current project. Offer to help them check the budget or schedule, rather than joining the creative chaos."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is delayed or stuck inside your friend. They want to start but feel blocked by doubt or lack of clear direction. Your practical side still steps in to organise the details, but the process feels slower and more private than usual."
+        },
+        "second": {
+          "en": "Your friend brings the drive, but your practical response is sluggish or overly critical. You miss the chance to build something lasting because you focus too much on the small flaws in their plan."
+        },
+        "both": {
+          "en": "The friendship feels stalled, with ideas floating around but no one taking the lead. To unstick this, pick one small task and do it together this week, without overthinking the outcome."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to find its shape when faced with the shadow of scattered potential. The friend embodies the wild, undirected will that fears being grounded, while you play the role of the reliable organiser. This dynamic invites you to integrate that creative fire into your daily structure, rather than letting it remain a chaotic outsider."
+      }
+    },
+    {
+      "first": "pents14",
+      "second": "wands01",
+      "title": {
+        "en": "Wealth meets new fire"
+      },
+      "keywords": {
+        "en": [
+          "Stable home base",
+          "Fresh vitality",
+          "Domestic renewal"
+        ]
+      },
+      "summary": {
+        "en": "Your home is a place of comfort and financial security, built on careful planning. The quiet routine has started to feel a little dry or rigid, and the walls feel like they are closing in. A new burst of passion or a fresh project brings life back into the rooms, renew your connection with your partner or housemates."
+      },
+      "negative": {
+        "en": "You reject the new excitement because it threatens your comfortable routine. The sudden change feels like a disruption rather than a gift, and the spark fizzles out quickly."
+      },
+      "advice": {
+        "en": "Let your partner or housemate plan one evening out or a new hobby for the home. Use your stable resources to support their new interest, rather than watching from the sidelines."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your financial stability is delayed or feels less secure than you thought. The home environment is tense, and the usual comfort is harder to find. The new spark arrives anyway, but it feels like a desperate attempt to escape a shaky foundation."
+        },
+        "second": {
+          "en": "The home is secure, but the new drive is turned inward or too intense. Your partner or housemate brings a sudden passion that feels overwhelming or out of place in the quiet house. You might feel the need to pull back to restore balance."
+        },
+        "both": {
+          "en": "The security feels hollow, and the new drive is stuck or unexpressed. To move forward, clear out one cluttered room in the house and invite a friend over for a simple meal to break the stagnation."
+        }
+      },
+      "jungian": {
+        "en": "The structure you built to feel safe meets the urge to break free from routine. The home stands for the established order you have accumulated, while the new spark is the anima, the inner voice of feeling and desire that has been silenced by your focus on stability. This dynamic asks you to allow the old structure to house the new passion, rather than letting them remain separate."
+      }
+    }
+  ]
+}

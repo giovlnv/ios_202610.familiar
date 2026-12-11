@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "wands06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "wands06",
+      "title": {
+        "en": "Arrogance masking doubt"
+      },
+      "keywords": {
+        "en": [
+          "Study stall",
+          "Confidence gap",
+          "Private insecurity"
+        ]
+      },
+      "summary": {
+        "en": "You have mastered the basics of your subject but feel trapped by your own success. This comfort zone breeds arrogance, making you believe you already know enough to stop trying hard. You claim to be moving forward with clear aims, yet your one-sided view hides a quiet fear that you cannot handle the next level."
+      },
+      "negative": {
+        "en": "You confuse your current skill with final mastery and refuse to tackle the gaps in your knowledge. This indecision stalls your progress until you feel isolated from your peers."
+      },
+      "advice": {
+        "en": "Admit what you do not know yet. Choose one difficult topic and study it with full strength, without waiting for the perfect moment."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence in your study is delayed or held back. You sense the gap in your knowledge but keep it private, feeling too ashamed to ask for help or admit you are lost."
+        },
+        "second": {
+          "en": "Your clear aims are turned inward, so your success feels small or forced. You achieve the grade but feel no real pride, as if the effort did not count."
+        },
+        "both": {
+          "en": "Both your confidence and your direction are stalled, leaving you stuck in a cycle of private doubt and unspoken insecurity. Write down one specific thing you need to learn this week to unstick yourself."
+        }
+      },
+      "jungian": {
+        "en": "The ego here builds a high wall of competence to hide the shadow of inadequacy. You project an image of effortless mastery to protect yourself from the vulnerability of being a beginner again. This defence keeps you safe but prevents true growth. You must risk looking foolish to learn something new."
+      }
+    },
+    {
+      "first": "wands06",
+      "second": "wands02",
+      "title": {
+        "en": "Victory leading to isolation"
+      },
+      "keywords": {
+        "en": [
+          "Domestic dominance",
+          "Shared celebration",
+          "Personal retreat"
+        ]
+      },
+      "summary": {
+        "en": "Recent success lifts your spirits at home, and your family enjoys your leadership and teamwork. This shared joy strengthens your bond, but the win soon makes you want to pull away from the daily routine. You begin to see your home through a one-sided lens, mistaking your current role for a permanent cage."
+      },
+      "negative": {
+        "en": "You treat your household like a court where you are the sole victor, ignoring the needs of those who live with you. This arrogance creates distance, turning your home into a place where you simply wait for the next decision."
+      },
+      "advice": {
+        "en": "Share the credit for the recent win with someone who helped you. Ask them what they need from the home this week to feel valued."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your domestic victory is turned inward, so you keep your success private or feel unappreciated by your housemates. You want to lead but feel no real support from the family around you."
+        },
+        "second": {
+          "en": "Your decision about the home is delayed, so you stay in the celebratory mood without making any real changes. You wait for the right moment to act, but the moment passes without you."
+        },
+        "both": {
+          "en": "Both your sense of victory and your decision about the home are stalled, leaving you in a state of quiet resentment and unspoken tension. Have a simple conversation with one housemate about how you both feel about the recent changes."
+        }
+      },
+      "jungian": {
+        "en": "The ego becomes inflated by the external applause, mistaking the role of leader for the whole self. You carry the weight of the household's expectations so heavily that you forget your own needs. This inflation creates a rigid mask that separates you from the people you love."
+      }
+    }
+  ]
+}

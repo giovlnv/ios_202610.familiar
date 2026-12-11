@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "cups01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "cups01",
+      "title": {
+        "en": "Success that leaves the heart cold"
+      },
+      "keywords": {
+        "en": [
+          "Arrogant isolation",
+          "Material abundance",
+          "Hollow victory"
+        ]
+      },
+      "summary": {
+        "en": "You have secured your position at home, yet the person living there feels trapped by their own success. They treat the family like a project to manage rather than a place to belong, mistaking control for connection. The result is a house full of comfort but lacking warmth."
+      },
+      "negative": {
+        "en": "The leader becomes too proud to listen to the needs of the people they live with. They mistake their own one-sided view for the whole truth, leaving others feeling unseen."
+      },
+      "advice": {
+        "en": "Put down the plans and look at the person in front of you. Accept their feelings as a gift rather than trying to fix them immediately."
+      },
+      "reversed": {
+        "first": {
+          "en": "The sense of being trapped stays inside, so the success feels unearned or delayed. The person waits for the right moment to show their heart, but it comes out as thin or forced affection."
+        },
+        "second": {
+          "en": "The abundance arrives but feels unstable or shallow. The emotional overflow is there, yet it cannot settle into the rigid structure of the home, leaving a sense of lack."
+        },
+        "both": {
+          "en": "The whole situation is stalled, kept private and held back by indecision. You need to admit you are bored with your current setup before you can find a new way to connect."
+        }
+      },
+      "jungian": {
+        "en": "The ego inflates itself with the belief that it owns the territory and can control every outcome. This creates a shadow of loneliness, where the person forgets they are part of the community they claim to lead. The risk is believing the map is the land, leading to a hollow existence."
+      }
+    },
+    {
+      "first": "cups01",
+      "second": "wands02",
+      "title": {
+        "en": "Feeling that shapes the study"
+      },
+      "keywords": {
+        "en": [
+          "Open heart",
+          "Mental model",
+          "Ripening decision"
+        ]
+      },
+      "summary": {
+        "en": "You start learning a new skill with a genuine love for the process, feeling connected to the material. That feeling guides you to step back and look at the bigger picture of what you are doing. You let the decision about your direction ripen until the path becomes clear."
+      },
+      "negative": {
+        "en": "The excitement fades into a rigid model of how things should be. You mistake your own view of the world for reality, forcing the skill to fit your idea instead of learning it as it is."
+      },
+      "advice": {
+        "en": "Keep the joy alive by waiting for the right moment to act. Do not force the decision before it is ready to guide you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The initial love for the skill feels turned inward or blocked. You struggle to find the right mental model, so the learning feels private and disconnected from the wider world."
+        },
+        "second": {
+          "en": "The decision about how to proceed is delayed or too little. You have the feeling, but the plan to use it is vague, leaving you stuck in the early stages."
+        },
+        "both": {
+          "en": "The learning process is stalled because the heart and the head are both out of sync. You need to reconnect with why you started before you can choose your next step."
+        }
+      },
+      "jungian": {
+        "en": "The anima brings a flow of feeling that softens the rigid structure of the mind. This allows the learner to integrate intuition with technique, creating a more whole approach to their studies. The gift is depth, but the risk is losing focus in the feeling and drifting without direction."
+      }
+    }
+  ]
+}

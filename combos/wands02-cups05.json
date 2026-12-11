@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "cups05",
+      "title": {
+        "en": "Planning the perfect union"
+      },
+      "keywords": {
+        "en": [
+          "Controlled affection",
+          "Exhaustion after effort",
+          "The careful partner"
+        ]
+      },
+      "summary": {
+        "en": "You view your love through a lens of careful calculation, weighing your contribution against what you expect to receive. This mental distance drains your spirit, leaving you feeling stiff and tired in the relationship. You stay in the partnership not because of passion, but because you cannot yet bear to lose the stability you have built."
+      },
+      "negative": {
+        "en": "You treat your partner like a project to be managed rather than a person to be loved. The constant monitoring of the relationship drains your joy until you are too exhausted to connect."
+      },
+      "advice": {
+        "en": "Put down your mental checklist tonight. Sit with your partner in silence and let the connection happen without your control."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your careful planning feels delayed or stuck, as if you are waiting for the right moment that never comes. This hesitation keeps you in the relationship longer than you would choose, creating a quiet resentment."
+        },
+        "second": {
+          "en": "The exhaustion from managing the relationship turns inward; you feel tired but hide it from your partner. You keep the peace by swallowing your true feelings until they become a heavy burden."
+        },
+        "both": {
+          "en": "Your planning is stalled and your attention is turned inward, leaving you isolated within the partnership. You need to speak one honest fear to your partner to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego mistakes its own map of the relationship for the reality of the partner. You construct a version of them that fits your needs, ignoring their actual shape and desires. This self-centred view keeps you safe from surprise, but it also keeps you from truly knowing the person beside you."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "wands02",
+      "title": {
+        "en": "Grief turning to ambition"
+      },
+      "keywords": {
+        "en": [
+          "Financial loss",
+          "Rebuilding from scratch",
+          "The solitary planner"
+        ]
+      },
+      "summary": {
+        "en": "You are still staring at the money you lost or the bill that broke the budget, ignoring the resources you have left. This fixation drains your focus, but the need to survive pushes you to look at the world with fresh, ambitious eyes. You begin to plan a new income stream, not because you are excited, but because you have no other choice."
+      },
+      "negative": {
+        "en": "You let the sting of the loss dictate your next move, making decisions out of fear rather than strategy. Your ambition becomes a frantic attempt to replace what is gone, rather than building something new."
+      },
+      "advice": {
+        "en": "List three assets you still own, then pick one small step to turn them into cash this week. Focus on what is standing, not what has fallen."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your grief is blocked or delayed; you pretend the financial loss does not hurt as much as it does. This denial keeps you from seeing the practical steps you need to take to recover."
+        },
+        "second": {
+          "en": "Your new plan feels uncertain or too small, leaving you unsure if your effort will pay off. You hesitate to commit to the new direction, fearing it will not be enough."
+        },
+        "both": {
+          "en": "You are stuck in denial about the loss and unsure about your next financial move. You need to accept the debt and write down one concrete payment plan."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that believes your worth is tied to your wealth. When the money falls, you feel a deep, personal failure. Reclaim your value by separating your identity from your bank balance, and allow yourself to grieve without judging your future success."
+      }
+    }
+  ]
+}
