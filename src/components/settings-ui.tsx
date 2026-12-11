@@ -35,9 +35,9 @@ export function Page({ children }: { children: ReactNode }) {
   );
 }
 
-export function MenuRow({ icon, title, sub, to }: { icon: keyof typeof Ionicons.glyphMap; title: string; sub?: string; to: Href }) {
+export function MenuRow({ icon, title, sub, to, onPress }: { icon: keyof typeof Ionicons.glyphMap; title: string; sub?: string; to?: Href; onPress?: () => void }) {
   return (
-    <Pressable style={ss.menuRow} onPress={() => router.push(to)}>
+    <Pressable style={ss.menuRow} onPress={onPress ?? (() => to && router.push(to))}>
       <View style={ss.menuIcon}>
         <Ionicons name={icon} size={19} color={c.gold} />
       </View>

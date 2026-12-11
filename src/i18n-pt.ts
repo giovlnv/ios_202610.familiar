@@ -272,6 +272,8 @@ export const PT: Record<string, string> = {
   "Deleted system": "Sistema apagado",
   "Destiny": "Destino",
   "Development": "Desenvolvimento",
+  "Privacy policy": "Política de privacidade",
+  "Opens the web page": "Abre a página na web",
   "Diary": "Diário",
   "Do the dull part first. It holds the rest up.": "Faça primeiro a parte chata. Ela sustenta o resto.",
   "Dondorf Wahrsage-Karten, 1910. Scans by the Etteilla Foundation (etteilla.org), CC BY-NC 4.0. Custom decks: files are matched by number or name, like “01.jpg”, “rider.png” or “o-cavaleiro.jpg”.": "Dondorf Wahrsage-Karten, 1910. Digitalizações da Etteilla Foundation (etteilla.org), CC BY-NC 4.0. Baralhos próprios: os arquivos são reconhecidos pelo número ou nome, como “01.jpg”, “rider.png” ou “o-cavaleiro.jpg”.",
