@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "cups09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "cups09",
+      "title": {
+        "en": "Routine that stalls the business"
+      },
+      "keywords": {
+        "en": [
+          "Stagnant workflow",
+          "Unnoticed resources",
+          "Business on autopilot"
+        ]
+      },
+      "summary": {
+        "en": "Your small business has settled into a comfortable but stagnant routine. The daily tasks fill the hours, yet growth feels halted and the inconsistencies in your process go unresolved. You find yourself doing the work simply to stay in the seat, waiting for a satisfaction that never quite arrives."
+      },
+      "negative": {
+        "en": "The routine walls you in, making you a mere onlooker in your own enterprise. You ignore the unresolved inconsistencies because the familiar rhythm feels safer than the effort of fixing them."
+      },
+      "advice": {
+        "en": "Break the routine now and then by stepping outside your usual process. Do something enjoyable together with a colleague or partner to remind yourself why you started this work."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine is delayed or stuck inside your head. You feel the stagnation but cannot point to exactly what is wrong with the workflow. The business moves, but it feels like you are walking in place."
+        },
+        "second": {
+          "en": "The satisfaction you seek is turned inward or feels too thin. You have the resources, but you do not recognise them as such. The pleasure of the win is there, but it is private and quiet."
+        },
+        "both": {
+          "en": "Both the routine and the satisfaction are stalled or kept private. The business is running, but the momentum has vanished and the reward feels unearned. Write down one small change to the daily schedule to unstick the flow."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that without the load you would not know who you are. You cling to the structure of the business because the emptiness behind it feels too vast. The work becomes a way to avoid the silence of your own centre."
+      }
+    },
+    {
+      "first": "cups09",
+      "second": "m21",
+      "title": {
+        "en": "Pleasure steps onto the stage"
+      },
+      "keywords": {
+        "en": [
+          "Creative satisfaction",
+          "Public recognition",
+          "Hobby turned professional"
+        ]
+      },
+      "summary": {
+        "en": "You look at what is going on inside your creative project and realise you have enough to share. The mistakes and imperfections are there, but you do not have to show everything to everyone. You are ready to step onto the centre stage and let your work find its place in the world."
+      },
+      "negative": {
+        "en": "Private enjoyment masquerades as public success. The project remains a personal pleasure, and you hesitate to expose it to the wider world where it might be judged."
+      },
+      "advice": {
+        "en": "Take part in the world by sharing your work with one trusted person. Be grateful for the skill you have built and show what you have made."
+      },
+      "reversed": {
+        "first": {
+          "en": "The satisfaction is blocked or turned inward. You know you have made something good, but you keep it hidden. The creative impulse is there, but it is not flowing outwards."
+        },
+        "second": {
+          "en": "The completion is delayed or feels incomplete. You have the material, but the final integration is missing. The project is finished in your mind, but the tangible result is not yet clear."
+        },
+        "both": {
+          "en": "Both the inner joy and the outer completion are stalled. You are watching your work from the sidelines, unsure if it is ready. Publish one piece of the work to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego claims its victory, but the shadow is the fear of being truly seen. You have cultivated a private self that is content, but the world asks for more than your private pleasure. Stepping onto the stage requires you to let the inner child play in the light."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "swords08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "swords08",
+      "title": {
+        "en": "The routine that holds the money"
+      },
+      "keywords": {
+        "en": [
+          "Fixed pay cycle",
+          "Shame over the bill",
+          "Stuck in the loop"
+        ]
+      },
+      "summary": {
+        "en": "Your income follows a tight, unchanging loop that feels safe but heavy. You rely on this steady rhythm to cover the rent and groceries, yet the repetition brings a quiet shame as if you are trapped in a job you no longer enjoy. The bill arrives, the money moves, and you feel helpless to break the pattern."
+      },
+      "negative": {
+        "en": "The routine becomes a cage where you accept less than you deserve. This stagnation drains your spirit and leaves you feeling small."
+      },
+      "advice": {
+        "en": "Write down exactly how much the routine costs you in time and pride. Ask for one small change in your spending or work this week to test the walls."
+      },
+      "reversed": {
+        "first": {
+          "en": "The completion feels delayed, as if the money is there but you cannot touch it. You wait for a bonus that keeps slipping away, leaving the shame of unpaid bills unresolved. The stagnation turns inward."
+        },
+        "second": {
+          "en": "The routine holds, but your view of the debt is blurred. You do not see the full cost of the bill because you are avoiding the numbers. The helplessness is less about the money and more about your refusal to look at the spreadsheet clearly."
+        },
+        "both": {
+          "en": "The cycle is stalled and your confidence is low. You feel both stuck in the old way and unable to see a new path. Open the bank statement and list one expense you can cut today."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to balance the inner self with the outer world of bills, but the mask you wear for your family hides the true cost of this balance. The shadow is the belief that you must remain small and steady to be safe. This order invites you to integrate the shame of the bill with the pride of your work, rather than letting the mask keep the wound secret."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "m21",
+      "title": {
+        "en": "Logic breaks the business chain"
+      },
+      "keywords": {
+        "en": [
+          "Wrong business conviction",
+          "Rooted in the ledger",
+          "Cycle of completion"
+        ]
+      },
+      "summary": {
+        "en": "You built your small business on a wrong conviction that more clients equal more success. Trust your own logic now to cut the unnecessary services and focus on the core offering. The business will then move into a complete cycle, where the work matches the reward."
+      },
+      "negative": {
+        "en": "You keep running the business on old fears, so the numbers never add up. The isolation of bad decisions keeps you from seeing the market clearly."
+      },
+      "advice": {
+        "en": "Delete one service that drains your time but brings little profit. Check the ledger to see where the real value lies."
+      },
+      "reversed": {
+        "first": {
+          "en": "The wrong conviction is blocked, so you do not see the error in your business model. You keep serving clients who do not pay well because you are too proud to admit the mistake. The business feels incomplete."
+        },
+        "second": {
+          "en": "The business is rooted in matter, but the completion feels forced. You try to close the cycle with a sale that does not fit your values, so the satisfaction is thin. The routine continues, but the inner sense of wholeness is missing."
+        },
+        "both": {
+          "en": "The conviction is stuck and the completion is delayed. You are isolated in your business choices and cannot see the full picture. Review your client list and remove the one who causes the most stress."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the old conviction that you must prove your worth through constant activity. The ego uses this shadow to justify the exhaustion, hiding the simple logic of rest from view. This order asks you to bring the shadow into the light, so the business can become a true expression of your integrated self."
+      }
+    }
+  ]
+}

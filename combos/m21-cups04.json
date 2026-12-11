@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "cups04",
+      "title": {
+        "en": "A routine that walls you in"
+      },
+      "keywords": {
+        "en": [
+          "Stuck progress",
+          "Hollow achievement",
+          "Missing the new offer"
+        ]
+      },
+      "summary": {
+        "en": "You have mastered the basics of your course, but the routine now walls you in. You repeat the same steps for your project without seeing why they matter. A chance to learn something fresh sits right in front of you while you stare at what you already know."
+      },
+      "negative": {
+        "en": "You treat your hard won skill like a cage instead of a platform. You ignore the new opportunity because it looks different from the familiar path."
+      },
+      "advice": {
+        "en": "Look up from your notes. Accept the new offer that challenges your current method."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your mastery feels delayed or blocked, so you stay stuck in the routine longer than needed. The new offer arrives, but you are too hesitant to see it clearly."
+        },
+        "second": {
+          "en": "You have reached the end of your study cycle, but you turn inward instead of celebrating. You miss the new offer because you are too busy reflecting on your own limits."
+        },
+        "both": {
+          "en": "Both your mastery and your willingness to learn are stalled. You sit in the gap between knowing and doing. Write down one new thing you want to try tomorrow."
+        }
+      },
+      "jungian": {
+        "en": "The ego mistakes the completed cycle for the whole truth. You cling to the known self so tightly that you refuse the new experience. This keeps you safe but stops your growth. Let the old self make room for the new, expanding your identity beyond the familiar routine you have built."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "m21",
+      "title": {
+        "en": "Moving with tired feet"
+      },
+      "keywords": {
+        "en": [
+          "Weariness turning to action",
+          "Rooted in the new city",
+          "Breaking the apathy"
+        ]
+      },
+      "summary": {
+        "en": "You are tired of your current city and feel disconnected from the people around you. You pack your bags slowly, feeling more like you are escaping than arriving. You step onto the plane with a heavy heart, seeking a fresh start that finally feels whole."
+      },
+      "negative": {
+        "en": "You carry your boredom with you to the new place. You arrive in the new city expecting life to fix your mood, but you remain closed off to the new surroundings."
+      },
+      "advice": {
+        "en": "Keep your eyes open when you arrive. Say hello to one neighbour this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your weariness is turned inward, so you doubt your desire to move. You stay in your old city, feeling stuck and apathetic, while the chance for a new start passes you by."
+        },
+        "second": {
+          "en": "You make the move, but you struggle to settle into the new routine. You feel disjointed in the new city, unable to find your centre or feel whole."
+        },
+        "both": {
+          "en": "You are too tired to move, yet too restless to stay. The move is delayed by your own hesitation. Book the ticket today to break the stalemate."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of weariness hides your capacity for joy. You withdraw from the world until the new environment forces you to re engage. This movement helps you integrate your tired self with your active self. You must choose to participate in the new life to find your centre."
+      }
+    }
+  ]
+}

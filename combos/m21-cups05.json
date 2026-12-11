@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "cups05",
+      "title": {
+        "en": "Routine drains the bank account"
+      },
+      "keywords": {
+        "en": [
+          "Stagnant savings",
+          "Burnout from bills",
+          "The trap of sameness"
+        ]
+      },
+      "summary": {
+        "en": "Your monthly routine has become a cage for your money. You pay the same bills and buy the same things, feeling the weight of it in your tired shoulders. The exhaustion shows in the quiet dread of checking your bank balance."
+      },
+      "negative": {
+        "en": "You keep spending out of habit rather than need. The lack of variety turns your savings into a slow leak."
+      },
+      "advice": {
+        "en": "Audit your subscriptions this week. Cancel one that does not bring you joy or utility."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine is delayed or stuck in your head. You feel the financial strain but cannot quite bring yourself to change your spending habits yet."
+        },
+        "second": {
+          "en": "The exhaustion is hidden or denied. You push through the bill-paying fatigue without letting yourself feel the loss of attention."
+        },
+        "both": {
+          "en": "The whole financial cycle is stalled. You are too tired to make a change, so you do nothing. Pick one bill to pay early to break the paralysis."
+        }
+      },
+      "jungian": {
+        "en": "The introversion of libido turns your focus inward until the outside world feels like a chore. You withdraw your interest from your money and your life, treating both as burdens to be endured. This protects you from disappointment but leaves you isolated in your own fatigue."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "m21",
+      "title": {
+        "en": "Grief leads to local belonging"
+      },
+      "keywords": {
+        "en": [
+          "Shared loss",
+          "Local integration",
+          "The lesson learned"
+        ]
+      },
+      "summary": {
+        "en": "You realise the recent dispute with your neighbours was partly your own fault. This clarity allows you to step back into the local club with a lighter heart. You find your place in the group again, moving with them rather than apart."
+      },
+      "negative": {
+        "en": "You dwell on the mistake too long and miss the welcome. The old bitterness keeps you on the edge of the room."
+      },
+      "advice": {
+        "en": "Visit the club tomorrow. Say hello to the person you argued with."
+      },
+      "reversed": {
+        "first": {
+          "en": "The realisation is blocked or private. You know you were wrong but keep it to yourself, missing the chance to reconnect with the group."
+        },
+        "second": {
+          "en": "The integration is delayed. You want to join the club again but feel awkward or out of step with the others."
+        },
+        "both": {
+          "en": "The lesson and the joining are both stuck. You are isolated in your guilt and unable to move. Write a short note to the club secretary to rejoin."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the stubborn pride that refuses to admit error. By owning your part in the loss, you integrate this shadow into your social self. The gift is genuine connection; the risk is overcorrected people-pleasing. You must balance your need for approval with your own truth."
+      }
+    }
+  ]
+}

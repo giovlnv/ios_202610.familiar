@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "swords09",
+      "title": {
+        "en": "The cage of routine"
+      },
+      "keywords": {
+        "en": [
+          "Halted growth",
+          "Mental anguish",
+          "The loop that tightens"
+        ]
+      },
+      "summary": {
+        "en": "Practising your French for months has turned the routine into a wall. The lessons feel like a treadmill that keeps you in the same spot, repeating the same phrases without progress. This stagnation breeds a sharp mental pain, waking you at night with the fear that you will never truly learn the language."
+      },
+      "negative": {
+        "en": "The repetition turns into a trap that holds you back from real growth. You stay in the class because it feels safe, yet the lack of movement creates a quiet despair."
+      },
+      "advice": {
+        "en": "Break the routine now. Try a conversation with a local speaker this week, even if you stumble."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stagnation is kept inside rather than shown. You feel the blockage but cannot explain it to your tutor, so the anxiety builds in silence until it keeps you awake."
+        },
+        "second": {
+          "en": "The mental pain is delayed or turned inward. You know the routine is stalling you, but the fear of changing feels heavier than the boredom, so you endure the quiet dread."
+        },
+        "both": {
+          "en": "Both the routine and the fear are stalled. You are repeating the same exercises while hiding your doubt from the teacher. Open your notebook and write down one specific reason you want to learn."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to hold the dance together, but the shadow is the fear that the routine has no meaning. This fear manifests as insomnia, where the mind replays the same steps. The gift is the awareness of the loop; the risk is staying in the cage because it is familiar and safe from the unknown."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m21",
+      "title": {
+        "en": "Pain finding its place"
+      },
+      "keywords": {
+        "en": [
+          "Night worry",
+          "Physical integration",
+          "The body that remembers"
+        ]
+      },
+      "summary": {
+        "en": "You are carrying the weight of a project delay, sitting in bed with your mind racing over every mistake. This mental anguish does not stay in your head; it settles into your shoulders and posture. The work demands a physical response, rooting you in the routine of showing up even when you feel broken."
+      },
+      "negative": {
+        "en": "The worry turns into a physical burden that drags you down. You stay in the office late, trying to fix the delay, but your tired body cannot keep the pace."
+      },
+      "advice": {
+        "en": "Stand up and stretch your back. Walk to the printer and handle one physical task to stop the mental spinning."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry is delayed or kept private. You hide your stress from your colleagues, so they see only the delay, not the reason. The mental pain is there, but it is turned inward."
+        },
+        "second": {
+          "en": "The physical integration is delayed or blocked. Your body wants to rest, but you force yourself to keep working, so the completion feels hollow and unfinished."
+        },
+        "both": {
+          "en": "Both the worry and the work are stalled. You are too tired to act, and your colleagues are too distant to help. Send a single email to update the team on the delay."
+        }
+      },
+      "jungian": {
+        "en": "The mask is the professional who stays calm, but the shadow is the exhaustion you hide. This exhaustion demands integration through the body, not the mind. The gift is the return to the physical; the risk is ignoring the body until it breaks, proving that the mask cannot hold the weight forever."
+      }
+    }
+  ]
+}
