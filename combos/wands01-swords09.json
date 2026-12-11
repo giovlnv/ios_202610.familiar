@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "swords09",
+      "title": {
+        "en": "Vitality meets neighbour's worry"
+      },
+      "keywords": {
+        "en": [
+          "Physical spark",
+          "Mental knot",
+          "Neighbour's silent fear"
+        ]
+      },
+      "summary": {
+        "en": "A sudden rush of physical drive moves through your street. Your neighbour sits with their head in their hands, trapped by undigested thoughts about a small debt. You try to share your fresh start with them, but your excitement hits their wall of silent dread."
+      },
+      "negative": {
+        "en": "Your bright mood can feel like noise to someone in pain. They hear your confidence as impatience, not support, and pull further away."
+      },
+      "advice": {
+        "en": "Sit with them in the quiet for five minutes. Let your presence be steady rather than bright."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your own drive feels blocked and dry. You have the impulse to connect with the neighbour, but the words stick in your throat. The spark is there, but you cannot reach out to lift their spirits."
+        },
+        "second": {
+          "en": "The neighbour's worry turns inward and becomes a private secret. They do not show their face in their hands anymore, but the undigested thoughts fester without being spoken to you."
+        },
+        "both": {
+          "en": "The connection stalls completely. You both stay in your separate silences, neither moving nor speaking. Pick up the phone and send one short message to break the ice."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the frantic, undirected drive that pushes you to act without looking. This person projects their need for action onto the quiet neighbour, mistaking stillness for emptiness. The risk is missing the other person's actual pain because you are too busy performing your own vitality."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "wands01",
+      "title": {
+        "en": "Despair finds a spark"
+      },
+      "keywords": {
+        "en": [
+          "Office isolation",
+          "Sudden impulse",
+          "Colleague's hidden doubt"
+        ]
+      },
+      "summary": {
+        "en": "Suspicion and self-doubt weigh heavily on you in the meeting room over a missed deadline. Your manager leans forward with a new idea, bringing a sudden spark of relational fuel. The isolation breaks when you both agree to try this explosive mix."
+      },
+      "negative": {
+        "en": "Your despair can make you hide your face in your hands while the manager talks. You miss the opening because you are still stuck in the old fear of failure."
+      },
+      "advice": {
+        "en": "Name the doubt aloud in the next team check-in. Let the manager see the real problem, not your silence."
+      },
+      "reversed": {
+        "first": {
+          "en": "The self-doubt is delayed or turned inward. You feel the suspicion but do not show it to the manager yet. The office remains quiet, but the tension is building up behind your closed door."
+        },
+        "second": {
+          "en": "The manager's new idea feels thin or forced. The spark does not catch in the office, and the fuel runs out before the project really starts. You go back to the desk without the relief you hoped for."
+        },
+        "both": {
+          "en": "The doubt and the idea both stall. You and the manager sit in silence, waiting for the other to move first. Write down the one thing you need to clarify and send it now."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the unspoken suspicion that you are not good enough for the team. This person hides behind the desk, letting the manager's authority cover their own lack of confidence. The gift is that the spark of connection can force the shadow into the light, making the doubt visible and manageable."
+      }
+    }
+  ]
+}

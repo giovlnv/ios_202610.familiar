@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents03",
+      "title": {
+        "en": "Spark that fades into routine"
+      },
+      "keywords": {
+        "en": [
+          "Creative impulse",
+          "Unrealised potential",
+          "Hobby gathering dust"
+        ]
+      },
+      "summary": {
+        "en": "A sudden surge of enthusiasm strikes for a new project, eager to show who you are through the work. That bright start meets the dull weight of ignoring your own talents, so you let the idea sit idle. The result is a hobby that never leaves the starting line, gathering dust on the shelf."
+      },
+      "negative": {
+        "en": "You have the fire but lack the discipline to keep it burning. The initial excitement dies because you do not commit to the daily practice."
+      },
+      "advice": {
+        "en": "Pick one small task and do it today. Let the habit form rather than waiting for the next burst of inspiration."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is delayed or held back, so the project starts later than you hoped. The collaboration still happens, but it feels like a chore rather than a joy."
+        },
+        "second": {
+          "en": "The initial drive is there, but the work feels shallow or mediocre. You rush through the details without caring about the quality of the final piece."
+        },
+        "both": {
+          "en": "The whole project is stalled because you are avoiding the effort. Write down the first step and take it, even if it is imperfect."
+        }
+      },
+      "jungian": {
+        "en": "The ego wants to be the hero of the story, demanding immediate recognition for the new idea. This creates a shadow where the real work feels like a burden rather than a gift. You must integrate the mundane details to fulfil the creative vision, balancing the spark with the structure."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "wands01",
+      "title": {
+        "en": "Mediocrity broken by a spark"
+      },
+      "keywords": {
+        "en": [
+          "Family obligation",
+          "Hidden talent",
+          "Sudden renewal"
+        ]
+      },
+      "summary": {
+        "en": "You feel stuck in a family dynamic that feels ordinary, like you are living like a mole in the same routine with your parents or siblings. That stagnation is broken by a sudden gift of vitality and love of living. You find a new way to connect, bringing fresh optimism to the relationship."
+      },
+      "negative": {
+        "en": "You dismiss the family member as boring or small. The new spark could be fleeting, leaving you back in the same old patterns."
+      },
+      "advice": {
+        "en": "Share a small win with them this week. Let their enthusiasm remind you of your own value."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family work is blocked or turned inward, so you feel isolated in your efforts. The new drive arrives, but it feels forced or thin."
+        },
+        "second": {
+          "en": "The family situation is stable, but the new drive is delayed or too little to make a difference. You wait for a change that does not come."
+        },
+        "both": {
+          "en": "The whole family dynamic is stuck in a low hum, with no one willing to lead. Call them and suggest a simple activity to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The mask is the reliable, unchanging family member who does not rock the boat. This order invites the shadow of the neglected self to surface, demanding expression. You find wholeness by allowing your individuality to shine in the family circle, merging the old role with the new fire."
+      }
+    }
+  ]
+}

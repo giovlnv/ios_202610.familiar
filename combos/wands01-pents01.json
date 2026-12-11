@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents01",
+      "title": {
+        "en": "Spark meets steady ground"
+      },
+      "keywords": {
+        "en": [
+          "Romantic initiative",
+          "Physical attraction",
+          "Building a future"
+        ]
+      },
+      "summary": {
+        "en": "A sudden interest in someone new makes you want to show your true self. That initial excitement grounds itself in the desire for a comfortable, tangible connection. You see this new person as a partner who could share a joyful, secure life with you."
+      },
+      "negative": {
+        "en": "You rush into the relationship before checking if your values align. The excitement blinds you to practical differences in how you handle money or daily routines."
+      },
+      "advice": {
+        "en": "Take the initiative to meet them, but plan a low-cost date to see how they behave in a relaxed setting. Pay attention to whether they are consistent or only present when it is easy."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your initial interest feels delayed or you are unsure how to make the first move. You wait for them to signal their interest, leaving the potential connection hanging in the air."
+        },
+        "second": {
+          "en": "The spark is there, but the desire for security feels blocked or forced. You struggle to find a comfortable rhythm with this person, feeling like you are pushing for a commitment that is not ready to form."
+        },
+        "both": {
+          "en": "The interest is stuck inside you and the practical steps feel hesitant. You stay in the phase of wondering without making a plan to meet. Send a clear message to break the inertia."
+        }
+      },
+      "jungian": {
+        "en": "The anima, the inner image of the partner you seek, draws you towards this new person with vivid intensity. This projection feels real and full of promise, but it risks hiding the actual human being behind the ideal. You must check if you love the person or the potential you see in them."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "wands01",
+      "title": {
+        "en": "Comfort breaks into action"
+      },
+      "keywords": {
+        "en": [
+          "Workplace stagnation",
+          "Restless ambition",
+          "Breaking routine"
+        ]
+      },
+      "summary": {
+        "en": "You are tired of the safe but stagnant routine at work and feel the colleagues are too focused on their own comfort. A restless urge builds inside you to break away and prove your capability. You start looking for a new role that offers more vitality and a chance to show who you really are."
+      },
+      "negative": {
+        "en": "You quit without a plan because the boredom has become unbearable. Your sudden drive seems like impulsiveness to the managers who rely on your steady output."
+      },
+      "advice": {
+        "en": "Update your CV this week and identify one specific skill you want to showcase in your next job. Use your drive to apply for roles that value initiative rather than seniority."
+      },
+      "reversed": {
+        "first": {
+          "en": "The comfort at work is delayed or feels unearned, like you are waiting for a promotion that never comes. You feel stuck in a routine that does not challenge you, waiting for something to change."
+        },
+        "second": {
+          "en": "You want to leave the job, but your motivation is turned inward or blocked. You feel the urge to act but lack the clear direction to make a move, so you stay in the comfortable rut."
+        },
+        "both": {
+          "en": "The desire for change is stalled and the practical steps feel unclear. You are too comfortable to leave but too restless to stay. Write down three reasons to stay or leave to find clarity."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, the part of you that feels undervalued and stagnant, demands to be seen through action. You are tired of the safe face you wear for your colleagues and want to act on your hidden ambitions. This restlessness is a call to integrate your drive into your professional life."
+      }
+    }
+  ]
+}

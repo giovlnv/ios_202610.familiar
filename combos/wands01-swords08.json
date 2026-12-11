@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "swords08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "swords08",
+      "title": {
+        "en": "Vitality meets isolation"
+      },
+      "keywords": {
+        "en": [
+          "Neighbourhood excitement",
+          "Confusion in the street",
+          "Sudden social silence"
+        ]
+      },
+      "summary": {
+        "en": "A surge of life force pushes you to share yourself with your neighbours. You organise a gathering or start a project in the community centre. The plan hits a wall of confusion and bad news, leaving you feeling isolated from the very people you wanted to connect with."
+      },
+      "negative": {
+        "en": "Your enthusiasm is met with silence or misunderstanding. You stand alone in the street, wondering why your good news feels like a burden to others."
+      },
+      "advice": {
+        "en": "Check the details of your invitation or proposal before you send it out. Ask one trusted neighbour for feedback instead of assuming the outcome."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark of the community project is blocked or delayed. You hold back your excitement, keeping your ideas to yourself while the neighbours remain unaware of your presence."
+        },
+        "second": {
+          "en": "You start the project with full drive, but the confusion is internal. You misread the neighbours' signals and feel trapped by your own wrong assumptions about their reaction."
+        },
+        "both": {
+          "en": "The project stalls because the initial spark was never fully shared, and the confusion stays hidden. Write a short, clear note to your nearest neighbour to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to assert its will through a public gesture, seeking validation from the community. The shadow is the fear that without this external approval, your identity in the group is fragile. You perform for an audience that is not looking, mistaking isolation for mystery."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "wands01",
+      "title": {
+        "en": "Breaking free with family"
+      },
+      "keywords": {
+        "en": [
+          "Family stagnation",
+          "Sudden family news",
+          "Eagerness to reconnect"
+        ]
+      },
+      "summary": {
+        "en": "You have felt stuck in a family dynamic, believing your parents or siblings will not change. You are waiting for bad news or confirmation that you are powerless in their eyes. Then a sudden, joyful message arrives, restoring your love of living and showing you that the bond can still grow."
+      },
+      "negative": {
+        "en": "You stay in the thick of old family arguments, expecting the worst. You ignore the chance to reconnect because you are too busy braced for a slap."
+      },
+      "advice": {
+        "en": "Pick up the phone and call your sister or parent today. Share one small piece of good news without waiting for them to ask."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family stagnation is turned inward; you feel trapped but say nothing. The sudden spark of news comes, but you are too numb to feel the joy it brings."
+        },
+        "second": {
+          "en": "You feel the family weight clearly, but the new drive is too much or too little. The message arrives, but you respond with dry rigidity instead of warmth."
+        },
+        "both": {
+          "en": "The family is stuck in private confusion, and the new drive is delayed or unshared. Send a simple text message to start the conversation again."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the unacknowledged anger you keep hidden from your parents to maintain peace. This anger fuels the belief that you are powerless, keeping you in a childlike state of waiting. Recognising this anger gives you the strength to speak as an adult and reclaim your own voice in the family dynamic."
+      }
+    }
+  ]
+}

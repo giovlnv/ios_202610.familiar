@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents09",
+      "title": {
+        "en": "Spark that builds a life"
+      },
+      "keywords": {
+        "en": [
+          "Curriculum drive",
+          "Quiet satisfaction",
+          "Learning momentum"
+        ]
+      },
+      "summary": {
+        "en": "A sudden rush of interest hits a new subject, like a student who finally understands a difficult concept. This spark drives you to study with discipline, turning raw curiosity into real knowledge. You sit in the library with a growing sense that your effort is paying off."
+      },
+      "negative": {
+        "en": "The excitement fades quickly, leaving you with half-read books and no real progress. You chase the thrill of starting rather than the work of finishing."
+      },
+      "advice": {
+        "en": "Set a fixed time for your studies and stick to it this week. Trust the slow build of knowledge over the flash of inspiration."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your interest in the subject feels stuck, as if the door to understanding is locked. You sit with the materials but cannot find the drive to begin. The discipline is there, but the spark is missing."
+        },
+        "second": {
+          "en": "The initial excitement is still there, but your study habits are messy and undirected. You rush through chapters without absorbing the content, missing the deeper satisfaction of true mastery."
+        },
+        "both": {
+          "en": "Both the drive and the discipline are delayed or turned inward. You feel the potential for learning but keep it private, unsure how to start. Write down one small topic to read tonight."
+        }
+      },
+      "jungian": {
+        "en": "The ego steps forward as the learner, claiming a new role through this fresh will. It builds a sense of competence by mastering a skill, which stabilises the identity. The risk is mistaking the novelty of the subject for the depth of the work, leading to a fragile self-image that depends on constant newness."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "wands01",
+      "title": {
+        "en": "Discipline meets the spark"
+      },
+      "keywords": {
+        "en": [
+          "Professional drift",
+          "Office friction",
+          "Sudden change"
+        ]
+      },
+      "summary": {
+        "en": "You notice a lack of focus in the team, with projects left unfinished and standards slipping. A new colleague arrives with a bright, disruptive idea that shakes up the routine. The office atmosphere becomes charged as everyone reacts to this sudden shift."
+      },
+      "negative": {
+        "en": "The new drive feels like a disruption rather than an improvement. You struggle to integrate the change while your own workload remains heavy and unorganised."
+      },
+      "advice": {
+        "en": "Clarify your own responsibilities before joining the new conversation. Use the fresh idea to reorganise one part of your workflow."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your own professionalism is slipping, with deadlines missed and attention wandering. The new colleague's idea arrives, but you are too distracted to engage with it properly. The team feels the lack of direction."
+        },
+        "second": {
+          "en": "The team is still drifting, but the new idea is half-formed or poorly communicated. It creates confusion rather than clarity, adding to the existing lack of focus."
+        },
+        "both": {
+          "en": "Both the discipline and the new spark are stalled or kept private. The office feels stuck in a low hum of unfulfilled potential. Send a clear email to one colleague to reset the project."
+        }
+      },
+      "jungian": {
+        "en": "The mask of the reliable worker meets the shadow of undirected vitality. The spark reveals the hidden impatience or boredom beneath the professional routine. Integrting this requires acknowledging the need for change without abandoning all structure, allowing the inner fire to guide rather than burn down the established order."
+      }
+    }
+  ]
+}

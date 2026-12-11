@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents02",
+      "title": {
+        "en": "Scattered starts, forced balance"
+      },
+      "keywords": {
+        "en": [
+          "Undirected fire",
+          "Sibling juggling",
+          "Chaos without resolution"
+        ]
+      },
+      "summary": {
+        "en": "You have too many loose ends with your sister, each project demanding attention but none reaching completion. She juggles these unfinished tasks with a restless drive that keeps everyone on their toes. The result is a household where nothing is ever truly settled, only kept moving."
+      },
+      "negative": {
+        "en": "Her constant starting leaves you carrying the weight of the follow-through. You end up stabilising her chaos while she remains busy but ungrounded."
+      },
+      "advice": {
+        "en": "Ask her to pick one single task to finish this week. Ignore the rest until that one is done."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is there but stuck inside her, so she feels frustrated without knowing why. She tries to balance her family life by staying quiet, but the tension still ripples through your conversations."
+        },
+        "second": {
+          "en": "Her starts are fine, but the balance she tries to keep is delayed or shallow. She pretends everything is light and easy, but the underlying contradiction between her goals and your needs remains unresolved."
+        },
+        "both": {
+          "en": "The drive is blocked and the balance is turned inward, so you both feel the strain without saying a word. Write down the one thing she needs to stop juggling."
+        }
+      },
+      "jungian": {
+        "en": "The ego here is the part of you that believes you must manage the household rhythm to keep peace. It is a protective mask, but it hides your own desire for a quiet home. The risk is that you become the container for her fire, losing your own centre in the process."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "wands01",
+      "title": {
+        "en": "New focus, sudden drive"
+      },
+      "keywords": {
+        "en": [
+          "Shifting priorities",
+          "Workplace vitality",
+          "Rigid ambition"
+        ]
+      },
+      "summary": {
+        "en": "Your team has shifted its focus to a new project, and the news has sparked a sudden rush of competitive ambition. Colleagues move with a faster pace, driven by a need to prove themselves in this new direction. You feel the blood run faster as you join the race to secure your position."
+      },
+      "negative": {
+        "en": "The new drive can turn dry and rigid, with people pushing too hard without room for error. You might find yourself working late nights to match the sudden intensity."
+      },
+      "advice": {
+        "en": "Check your own posture and breathing when the pressure mounts. Take a ten-minute walk to keep your mind clear."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shift in focus is delayed, so the team is stuck in old routines despite the new plans. The sudden drive arrives but feels thin or forced, like you are pretending to be excited."
+        },
+        "second": {
+          "en": "The new focus is solid, but the drive it generates is blocked or turned inward. You feel the urge to compete but hold back, fearing that your effort will not be seen or valued."
+        },
+        "both": {
+          "en": "The focus is unclear and the drive is stuck, so you are moving without real purpose. Clarify the one goal that matters most to your current role."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the hidden fear that without the hustle you would not be valuable to the team. It drives you to overwork and suppress your need for rest, mistaking exhaustion for dedication. Acknowledging this fear allows you to work with intention rather than compulsion."
+      }
+    }
+  ]
+}

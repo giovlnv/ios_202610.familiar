@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "swords03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "swords03",
+      "title": {
+        "en": "Spark meets sorrow"
+      },
+      "keywords": {
+        "en": [
+          "Fresh start",
+          "Gut instinct",
+          "Learning through loss"
+        ]
+      },
+      "summary": {
+        "en": "You sign up for a difficult evening class with genuine excitement. Your enthusiasm is real, but the first lesson reveals a gap in your knowledge that stings. You sit in the back row, feeling the sharp disappointment of a mistake, and accept that the path will be harder than you thought."
+      },
+      "negative": {
+        "en": "You rush into the class without checking the basics, and the early confusion feels like a personal failure. The initial thrill fades quickly into frustration because you did not prepare properly."
+      },
+      "advice": {
+        "en": "Write down your specific weaknesses before the next session. Use that discomfort to focus your study."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your excitement for the class feels forced or delayed. You attend the lesson but your mind is elsewhere, so the disappointment of the mistake hits you with less impact. You are not quite present to learn from it."
+        },
+        "second": {
+          "en": "You start the class with real drive, but your reaction to the mistake is muted. You shrug off the disappointment, missing the chance to correct your approach because you do not feel the sting of it."
+        },
+        "both": {
+          "en": "The start is stalled and the lesson is ignored. You sit in the class without engaging, letting the mistake slide by unnoticed. Book the next class and actually go."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to protect itself by keeping the learning process shallow. You stay in the role of the eager beginner to avoid the pain of being wrong, which keeps you from growing. True individuation requires you to let the ego take the hit so the Self can learn."
+      }
+    },
+    {
+      "first": "swords03",
+      "second": "wands01",
+      "title": {
+        "en": "Pain fuels the move"
+      },
+      "keywords": {
+        "en": [
+          "Bitter truth",
+          "Holding on",
+          "Packing with purpose"
+        ]
+      },
+      "summary": {
+        "en": "You are stuck in the old house, clutched by grief or regret over the move. The loss feels like a heavy weight that stops you from packing a single box. Then you pack one suitcase with the specific items that remind you of the new city, and that small act gives you the will to finish."
+      },
+      "negative": {
+        "en": "You let the pain of the past keep you in the old home, refusing to look at the boxes. The drive drains out of you because you are looking backwards instead of towards the new place."
+      },
+      "advice": {
+        "en": "Pack one box of essentials for the new flat tonight. Let that small action break the paralysis."
+      },
+      "reversed": {
+        "first": {
+          "en": "The grief is stuck inside you, quiet and unacknowledged. You are physically in the house but emotionally distant, so the new spark of moving feels hollow. You have not processed the loss to make space for the new start."
+        },
+        "second": {
+          "en": "You feel the sharp pain of the old home, but your reaction to the move is scattered. You start packing with too much frantic pace, throwing things in boxes without thought because you are running from the sadness."
+        },
+        "both": {
+          "en": "The grief is buried and the move is delayed. You sit in the half-packed room, too tired to feel and too stuck to leave. Clear the kitchen table and plan the removal company."
+        }
+      },
+      "jungian": {
+        "en": "The shadow holds the bitter memory that keeps the personality fixed in the past. You identify so strongly with the loss that you cannot see the new life waiting outside the door. Integrting the shadow means accepting the pain so it no longer dictates your direction."
+      }
+    }
+  ]
+}

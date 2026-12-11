@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents08",
+      "title": {
+        "en": "Scattered starts into steady skill"
+      },
+      "keywords": {
+        "en": [
+          "Chaos of new beginnings",
+          "Consolidation through craft",
+          "Finding your own style"
+        ]
+      },
+      "summary": {
+        "en": "You have too many half-finished projects cluttered around your desk. The spark of interest keeps pulling you towards new ideas, leaving the old ones to gather dust. You need to pick one and grind at it until it becomes a skill you can actually use."
+      },
+      "negative": {
+        "en": "Your enthusiasm runs ahead of your discipline. You start three courses this week and finish none of them properly."
+      },
+      "advice": {
+        "en": "Choose one skill and do the task for thirty minutes every day. Ignore the shiny new idea for now."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is stuck inside you. You feel the urge to learn but you cannot find the focus to start. The lack of direction keeps you stuck on the sofa."
+        },
+        "second": {
+          "en": "You settle into the routine too quickly. The practice becomes a boring chore that drains your creativity instead of building it."
+        },
+        "both": {
+          "en": "The whole learning process feels stalled and private. You are waiting for inspiration that never arrives. Open a book and read one page."
+        }
+      },
+      "jungian": {
+        "en": "The ego is scattered across too many possibilities, unable to commit to a single path. This fragmentation prevents the development of a coherent self through mastery. By focusing on one task, you begin to integrate these fragments into a stable identity. The risk is that you remain a dilettante, never deepening any single interest."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "wands01",
+      "title": {
+        "en": "Routine sparks a new beginning"
+      },
+      "keywords": {
+        "en": [
+          "Pride in daily craft",
+          "Impatience with the mundane",
+          "A sudden creative burst"
+        ]
+      },
+      "summary": {
+        "en": "You spend your evenings fixing the house and cooking simple meals. The repetition of these tasks is starting to feel heavy and dull. A sudden idea for a new home project breaks the monotony and gives you a fresh reason to keep going."
+      },
+      "negative": {
+        "en": "You get irritated by your partner's lack of effort in the house. The routine becomes a source of envy and resentment."
+      },
+      "advice": {
+        "en": "Let your partner handle the washing up today. Take that time to sketch out your new idea."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine feels heavy and unshared. You do the chores but feel no pride in the result. The house feels like a prison."
+        },
+        "second": {
+          "en": "The new idea fizzles out before it starts. You lack the drive to follow through on the spark."
+        },
+        "both": {
+          "en": "The home life is stuck in a quiet, private loop. No one has the care or the drive to start something new. Clear one shelf in the kitchen."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the hidden resentment towards the demands of domestic duty. It wants to break free from the expected roles of service and order. This tension invites you to express a more authentic, creative self within the home. You must balance the comfort of routine with the need for personal expression."
+      }
+    }
+  ]
+}

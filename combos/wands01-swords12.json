@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "swords12",
+      "title": {
+        "en": "Family spark and restless mind"
+      },
+      "keywords": {
+        "en": [
+          "Sibling rivalry",
+          "Hidden anger",
+          "Fuel for the fire"
+        ]
+      },
+      "summary": {
+        "en": "You have received a sudden burst of vitality that has shaken your family dynamic. That fresh drive pushes you to charge ahead with your siblings, treating them like opponents in a race. You might find yourself arguing about small things, hiding a fear that you will be left behind if you stop moving."
+      },
+      "negative": {
+        "en": "The excitement turns into irritability when your siblings do not match your pace. You push too hard and create unnecessary friction in the home."
+      },
+      "advice": {
+        "en": "Let your siblings know you are excited, not aggressive. Take a walk alone to burn off the extra motion before you speak to them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is there but it feels stuck inside you. You want to connect with your family but you hold back your enthusiasm. Your siblings notice the distance and assume you are cold towards them."
+        },
+        "second": {
+          "en": "You feel the initial spark, but the charge into the family circle is delayed or clumsy. You hesitate to speak up, so your unexpressed feelings turn into quiet resentment."
+        },
+        "both": {
+          "en": "The family dynamic is stalled and kept private. You all feel the potential for change but no one makes the first move. Send a simple message to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear of being ordinary within your own family. You act out this fear by constantly trying to outshine your siblings with new projects or ideas. This drive gives you a sense of purpose, but it can make you feel empty if you do not win the race."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "wands01",
+      "title": {
+        "en": "Fanaticism finding its purpose"
+      },
+      "keywords": {
+        "en": [
+          "Impulsive study",
+          "Creative breakthrough",
+          "Charging with direction"
+        ]
+      },
+      "summary": {
+        "en": "Your frantic, almost reckless intensity has shaken your study routine. This impulsive focus has finally hit upon a new project or skill that truly excites you. The chaos of your efforts settles into a clear, creative spark that gives your work real meaning."
+      },
+      "negative": {
+        "en": "You start too many things at once and finish none of them. Your lack of patience means you miss the deeper details of your new subject."
+      },
+      "advice": {
+        "en": "Pick one specific skill to master this week. Stop reading broadly and start doing the practical work."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your mental drive is turned inward, making you critical of your own progress. You feel stuck in your studies but you cannot see the new direction waiting for you."
+        },
+        "second": {
+          "en": "You have the frantic drive, but the new project feels thin or forced. You struggle to find the genuine joy in your work because you are rushing the process."
+        },
+        "both": {
+          "en": "Your study routine is stalled and you lack motivation. You need to step away from the books and find a small, physical task to regain your sense of flow."
+        }
+      },
+      "jungian": {
+        "en": "The ego is inflates itself with the belief that speed equals success. You chase knowledge to prove your worth rather than to understand the world. This gives you a sharp mind, but it leaves your heart feeling disconnected from what you learn. You need to slow down to let the meaning settle."
+      }
+    }
+  ]
+}

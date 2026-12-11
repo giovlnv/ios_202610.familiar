@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents07",
+      "title": {
+        "en": "Spark meets the pause"
+      },
+      "keywords": {
+        "en": [
+          "Creative ignition",
+          "Stocktaking",
+          "Directionless spark"
+        ]
+      },
+      "summary": {
+        "en": "A sudden burst of inspiration drives a creative project forward with fresh vigour. You pour that initial fire into the work, only to hit the familiar pause where you must assess whether the effort is bearing fruit. The momentum slows as you wonder if the routine you have built is meaningful or merely busy."
+      },
+      "negative": {
+        "en": "You risk burning through your enthusiasm on tasks that do not matter, leaving you tired and unsure of the next step. The work feels heavy because the initial spark has lost its way."
+      },
+      "advice": {
+        "en": "Check which parts of the project still light you up and drop the rest. Focus your attention on the one thing that truly matters right now."
+      },
+      "reversed": {
+        "first": {
+          "en": "The initial spark feels stuck or delayed, so the project starts slowly without much excitement. You still face the pause to assess the work, but the lack of drive makes the appraisal feel heavier and more discouraging."
+        },
+        "second": {
+          "en": "The creative start happens, but the pause to assess feels blocked or rushed. You skip the careful check of your progress and move on before the work has truly settled, risking a hollow result."
+        },
+        "both": {
+          "en": "The drive is low and the assessment is unclear, so the project stalls in a grey area of doubt. Write down three specific reasons to continue to find your footing again."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to integrate the wild, instinctive drive of the spirit with the need for tangible structure. This creates a tension where the creative self feels stifled by the practical self, or vice versa. The gift is learning to channel the instinct into a form that lasts, while the risk is letting the structure kill the life of the work."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "wands01",
+      "title": {
+        "en": "Doubt fuels the fire"
+      },
+      "keywords": {
+        "en": [
+          "Student's pause",
+          "Vital renewal",
+          "Wasted tuition"
+        ]
+      },
+      "summary": {
+        "en": "You sit at the desk, weary from the long hours spent reviewing notes and practising skills. The doubt about whether your tuition is well spent drains your vitality, making the work feel physically heavy. Then a sudden clarity strikes, giving you the fresh drive to push through the final stretch."
+      },
+      "negative": {
+        "en": "You waste your money and time on a course that does not challenge you, leaving you rigid and dry inside. The lack of growth turns your study into a chore rather than a path."
+      },
+      "advice": {
+        "en": "Choose one small practice session that excites you and do it with full presence. Let that spark remind you why you started learning in the first place."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pause to assess feels turned inward, so you doubt your progress more than you need to. The spark of renewal arrives, but it feels forced or thin, unable to fully revive your tired mind."
+        },
+        "second": {
+          "en": "The assessment of your studies is delayed or blocked, so you keep working without knowing if you are improving. The new spark of drive comes, but you do not know which direction to aim it."
+        },
+        "both": {
+          "en": "You are stuck in doubt and the new drive is also stalled, so your learning feels stagnant. Write down one specific skill you want to master next month to move forward."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the student is the fear that the effort is meaningless, which suppresses the vital life force. This reading invites you to confront that fear by re-engaging with the physical act of learning. The gift is finding joy in the process again, while the risk is continuing to grind without purpose."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents06",
+      "title": {
+        "en": "A spark that finds its share"
+      },
+      "keywords": {
+        "en": [
+          "New love",
+          "Shared joy",
+          "Eager generosity"
+        ]
+      },
+      "summary": {
+        "en": "A bright, eager love makes you want to give yourself away to your partner. That excitement turns into a generous offer of time or resources. You both enjoy the warmth of a new connection where giving feels like playing."
+      },
+      "negative": {
+        "en": "You give too much too soon, trying to buy the other person's affection. They feel pressured by your enthusiasm or simply enjoy the perks without matching your effort."
+      },
+      "advice": {
+        "en": "Offer what you can spare, not what you need to keep them close. Notice if they receive your gift with gratitude or expect it as a right."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your enthusiasm feels thin or forced, like you are performing love rather than feeling it. Your partner still expects the usual gifts or attention, leaving you feeling drained and unappreciated."
+        },
+        "second": {
+          "en": "You start with genuine excitement, but the giving part gets stuck. You hold back your generosity, perhaps worried it is not enough, so the relationship stays in the early stages without deepening."
+        },
+        "both": {
+          "en": "The spark is there but it feels private, and the giving feels like a secret debt. Stop holding back your initiative; ask clearly what you both want from this new start."
+        }
+      },
+      "jungian": {
+        "en": "The anima draws you into the relationship with a soft, receptive warmth that invites you to open up. This inner quality makes you eager to merge, but you risk losing your own identity in the exchange. True individuation comes when you keep your fire while letting the other person in."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "wands01",
+      "title": {
+        "en": "Pride moves towards action"
+      },
+      "keywords": {
+        "en": [
+          "Relocation",
+          "Physical drive",
+          "Moving on"
+        ]
+      },
+      "summary": {
+        "en": "The weight of a moral or financial imbalance in your current life pushes you to pack your bags and move to a new city. You leave behind a relationship where you always give more. You find a physical outlet for your drive, starting a fresh routine that feels like your own."
+      },
+      "negative": {
+        "en": "Your pride makes you act out of resentment rather than joy. You might move to prove a point or to escape a person, carrying that same tension into your new home."
+      },
+      "advice": {
+        "en": "Use the drive of your move to rebuild your own rhythm, not to escape. Check that your new routine is sustainable, not a burst of frantic activity."
+      },
+      "reversed": {
+        "first": {
+          "en": "The resentment about the imbalance stays hidden, festered inside you rather than spoken. You still want to move, but the decision feels delayed or unclear, leaving you stuck in the same house and the same dynamic."
+        },
+        "second": {
+          "en": "You leave the imbalance behind, but your new start feels sluggish or uninspired. The move happens, but you lack the fire to enjoy the new city, so it feels like a duty rather than a liberation."
+        },
+        "both": {
+          "en": "You are stuck in the grudge and the move is stalled, perhaps due to money or fear. Write down exactly what you are leaving behind and what you hope to find; clarity will unstick the decision."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, the part of yourself you hide or resent, drives this move. You are not running towards a goal, but away from a part of yourself that feels weak or undervalued. The danger is that you project this shadow onto your new environment, expecting it to fix the internal imbalance that remains."
+      }
+    }
+  ]
+}

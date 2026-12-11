@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents05",
+      "title": {
+        "en": "Scattered starts drain the bank"
+      },
+      "keywords": {
+        "en": [
+          "Undirected spending",
+          "Physical fatigue",
+          "Too many open tabs"
+        ]
+      },
+      "summary": {
+        "en": "You have opened too many accounts and started too many small projects without finishing any. The constant switching leaves your bank account thin and your body tired from the effort of keeping everything moving. You are working hard to maintain the flow, but the lack of consolidation means the bills keep piling up faster than you can clear them."
+      },
+      "negative": {
+        "en": "You chase every new idea until your credit card hits its limit and your shoulders ache from the strain. The fatigue comes from doing rather than resting, yet you cannot stop the cycle because you fear stopping means losing the momentum."
+      },
+      "advice": {
+        "en": "Close two of the small projects this week and pay the overdue bill with the money you would have spent on new supplies. Let the unfinished work sit for a day to see if the world falls apart."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is stuck inside, so you delay the launch. The fatigue remains because you are not moving, but the bank balance stays stable since you are not spending. You feel the urge to begin but hold back, leaving the drive to rot."
+        },
+        "second": {
+          "en": "The lack is felt but you keep the lights on, so the fatigue is mental. The spark arrives late, perhaps as a small refund, but it is too little to fix the debt. You wait for the initiative to return before you take action."
+        },
+        "both": {
+          "en": "Both the start and the lack are stalled; you are stuck in a quiet slump with no new money. The solution is to pick one small thing you can finish today, like sending one email, to break the stillness."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to prove its worth through constant doing, mistaking motion for progress. This restless drive hides the shadow of emptiness that appears when you stop moving; you fear that without the project, you are nothing. The gift is the vitality to create, but the risk is burning out because you cannot sit with yourself."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "wands01",
+      "title": {
+        "en": "Shared hardship sparks new life"
+      },
+      "keywords": {
+        "en": [
+          "Pooling resources",
+          "Relational spark",
+          "Warmth in the cold"
+        ]
+      },
+      "summary": {
+        "en": "The bills and the cold weather have left you feeling shut out and tired. Your partner sees this strain and brings a fresh spark of enthusiasm to the table, proposing a new way to share the load. This sudden burst of warmth changes the mood, turning the shared hardship into a joint project that rekindles your connection."
+      },
+      "negative": {
+        "en": "The new enthusiasm might feel like pressure if you are already exhausted, making you feel you have to perform. You could ignore the spark because you are too used to the cold, letting the opportunity to reconnect slip by in your fatigue."
+      },
+      "advice": {
+        "en": "Accept the partner's idea for a new routine this week and try it for three days. Do not worry if it feels awkward at first; the warmth comes from trying together."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is kept private, so you hide your stress from your partner. The spark arrives but it is turned inward, perhaps a personal hobby that gives you joy. You feel the warmth but do not share it."
+        },
+        "second": {
+          "en": "The hardship is shared, but the new spark is delayed or weak. You try to start something new, but the fatigue drains the enthusiasm quickly. You wait for the spark to grow before you commit."
+        },
+        "both": {
+          "en": "The lack is hidden and the spark is internal; you are both tired and keeping your hopes quiet. The way out is to tell your partner one thing you are worried about and ask for support."
+        }
+      },
+      "jungian": {
+        "en": "The anima brings the emotional warmth that the rigid logic has blocked, inviting the relationship to grow beyond duty. This spark allows you to see your partner not as a burden but as a source of life, integrating the shadow of isolation. The gift is the renewal of love through shared struggle, but the risk is clinging to the comfort of the familiar cold."
+      }
+    }
+  ]
+}

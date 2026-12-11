@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "swords02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "swords02",
+      "title": {
+        "en": "Passion held behind a fence"
+      },
+      "keywords": {
+        "en": [
+          "New attraction",
+          "Guarded heart",
+          "Dating with caution"
+        ]
+      },
+      "summary": {
+        "en": "A sudden attraction pulls you towards someone new, making you want to show your true self. That excitement meets a wall of self-protection, leaving your feelings locked behind a fence. You stand there, eager but afraid, watching them from a distance without making a move."
+      },
+      "negative": {
+        "en": "The tension between your desire and your fear can make you seem cold or distant to the other person. They might think you are not interested, when you are actually terrified of being hurt."
+      },
+      "advice": {
+        "en": "Lower the fence slightly. Send one honest message or share one small truth about how you feel."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your spark feels delayed or stuck inside you, so you do not approach the new person at all. The stalemate remains because you are waiting for the other person to make the first move. You stay on the sidelines while the opportunity passes."
+        },
+        "second": {
+          "en": "You have the initial spark, but you struggle to hold your ground in the conversation. The stalemate breaks into confusion, and you end up hiding your true feelings instead of sharing them. The connection feels shallow and uncertain."
+        },
+        "both": {
+          "en": "Both the spark and the defence are turned inward, leaving you in a private loop of longing and worry. You are too shy to start and too guarded to connect. Write down what you actually want from this date."
+        }
+      },
+      "jungian": {
+        "en": "The inner feminine quality of feeling is blocked by a rigid defence mechanism. You project your vulnerability onto the new person, treating them as a threat rather than a partner. This keeps your inner world safe but lonely. Opening up allows the feeling side to guide you towards intimacy."
+      }
+    },
+    {
+      "first": "swords02",
+      "second": "wands01",
+      "title": {
+        "en": "Refusal gives way to life"
+      },
+      "keywords": {
+        "en": [
+          "Family stalemate",
+          "Reluctant start",
+          "Breaking the silence"
+        ]
+      },
+      "summary": {
+        "en": "You have shut your family out, refusing to choose between their conflicting demands or opinions. That refusal drains you, but the refusal to engage eventually sparks a need to act. You decide to take the initiative and show up in your own way, breaking the stalemate."
+      },
+      "negative": {
+        "en": "Your initial refusal to choose was based on disloyalty or a lack of clarity. The drive that follows is impulsive, and you might act out of frustration rather than genuine love."
+      },
+      "advice": {
+        "en": "Call your sister or parent today. Tell them you are ready to listen, but you need them to listen to you too."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your refusal to choose is turned inward, so you blame yourself for the family tension instead of fixing it. The drive feels weak, and you hesitate to reach out. You stay stuck in your own head."
+        },
+        "second": {
+          "en": "You keep your family at arm's length, but the drive of life pushes you to reconnect. The new attention is too strong for your old defence, and you might overwhelm them with sudden calls. The stalemate ends in a burst of emotion."
+        },
+        "both": {
+          "en": "Both the refusal and the drive are delayed, leaving the family relationship in a grey area of quiet resentment. You are not choosing, and you are not acting. Plan a simple coffee meet-up to break the ice."
+        }
+      },
+      "jungian": {
+        "en": "The mask you wear for your family is rigid and defensive. You hide your true self to avoid conflict, but the shadow of your unexpressed will demands attention. This creates a split between who you are and who they expect. Integrates these sides allows for honest connection."
+      }
+    }
+  ]
+}

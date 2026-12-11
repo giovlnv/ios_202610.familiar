@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "swords10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "swords10",
+      "title": {
+        "en": "A spark that ends friendship"
+      },
+      "keywords": {
+        "en": [
+          "New project start",
+          "Hasty conclusions",
+          "The spark that cuts the tie"
+        ]
+      },
+      "summary": {
+        "en": "You launch a fresh creative project with bright enthusiasm, eager to show who you are. Your new focus draws you away from a long-standing friend, who interprets your absence as a rejection. The connection ends abruptly, leaving both of you with a sharp sense of finality."
+      },
+      "negative": {
+        "en": "You move too fast and assume the friend understands your need for space without asking. They feel abandoned by your sudden silence and decide the friendship is over before you even explain."
+      },
+      "advice": {
+        "en": "Tell your friend about your new project before you disappear into it. Ask for their patience rather than assuming they will wait."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your enthusiasm for the new project feels stuck or forced, lacking its usual spark. The friend still interprets your hesitation as a rejection and closes the door on the relationship quietly."
+        },
+        "second": {
+          "en": "You start the project with fresh drive, but the friend's reaction is delayed or unclear. They do not end things immediately, but the unspoken distance remains unresolved."
+        },
+        "both": {
+          "en": "The project lacks direction and the friend's feelings are buried. You both keep the distance between you without saying why. Write a short message to clear the air."
+        }
+      },
+      "jungian": {
+        "en": "The ego's creative drive pushes you to show your new identity, often at the cost of older bonds. This creates a shadow side where you discard what no longer fits your evolving self without noticing the loss. The gift is clarity; the risk is leaving people behind in the dark."
+      }
+    },
+    {
+      "first": "swords10",
+      "second": "wands01",
+      "title": {
+        "en": "Painful departure leads to new life"
+      },
+      "keywords": {
+        "en": [
+          "Sacrifice of the old",
+          "Explosive mix",
+          "The relief of leaving"
+        ]
+      },
+      "summary": {
+        "en": "The heavy weight of a failed move or change of city settles on you, as if every plan has collapsed. The exhaustion of the old setup breaks you, but that very end clears the path for a sudden, vibrant start. You pack your bags with a new fire, ready to begin again in a fresh place."
+      },
+      "negative": {
+        "en": "You cling to the idea that the move should have worked perfectly, so the failure feels like total ruin. You leave without a plan, driven by hysteria rather than a clear vision for the new city."
+      },
+      "advice": {
+        "en": "Accept that the old setup is finished and use the relief to pack your most essential items. Look for one small spark of excitement in the new town."
+      },
+      "reversed": {
+        "first": {
+          "en": "The end of the old move is delayed or internalised; you stay in the discomfort without acting. The new spark for the next step is also stuck, so you remain in limbo."
+        },
+        "second": {
+          "en": "You finally leave the painful situation, but your new start lacks direction or drive. You arrive in the new city but feel no real enthusiasm to explore or settle."
+        },
+        "both": {
+          "en": "The old pain is buried and the new drive is hidden, leaving you in a static holding pattern. Book a small outing this weekend to break the stillness."
+        }
+      },
+      "jungian": {
+        "en": "The transition from the rigid old structure to the free-spirited new beginning requires a sacrifice of the familiar. You must let the old identity die completely before the new self can emerge. The gift is liberation; the risk is fleeing without building a new home."
+      }
+    }
+  ]
+}

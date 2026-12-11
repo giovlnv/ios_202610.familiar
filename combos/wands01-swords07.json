@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "swords07",
+      "title": {
+        "en": "Chaos met with strategy"
+      },
+      "keywords": {
+        "en": [
+          "Scattered starts",
+          "Calculated retreat",
+          "Stepping back to lead"
+        ]
+      },
+      "summary": {
+        "en": "You have launched your small business with too much drive, leaving many loose ends and undirected attention. You now realise that shouting about your vision will not solve the operational mess. You step back to gather your resources quietly, choosing a clever, solo plan to fix the core problems before the next launch."
+      },
+      "negative": {
+        "en": "You hoard your ideas and refuse to share the workload, assuming no one else sees the strategy you have crafted. This isolation leaves your team confused while you carry the weight of every decision alone."
+      },
+      "advice": {
+        "en": "Take a day to map your priorities in silence. Share only the final plan with your team, not the messy process of getting there."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your initial spark is delayed, stuck in a waiting room rather than hitting the market. You sense the momentum is there but cannot quite grasp it, so you hold back your best moves. The delay forces you to wait for the right moment to act."
+        },
+        "second": {
+          "en": "You have the drive to start, but your strategy is turned inward. You overthink the plan in secret, doubting whether your clever approach will actually work in the public eye. This hesitation keeps the business stuck in its early phase."
+        },
+        "both": {
+          "en": "The spark is blocked and the strategy is hidden, leaving you in a quiet stalemate. You wait for a sign that never comes while your internal doubts grow louder. Write down one small task and do it today to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego must face its shadow: the part of you that fears failure so much you hide your true intentions. You project competence onto your strategy while secretly feeling unprepared. By owning this doubt, you turn your secrecy into a genuine, grounded plan rather than a defence mechanism."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "wands01",
+      "title": {
+        "en": "Solitude fuels the spark"
+      },
+      "keywords": {
+        "en": [
+          "Quiet courage",
+          "Inner contradictions",
+          "Reconnecting with joy"
+        ]
+      },
+      "summary": {
+        "en": "You have moved to a new city alone, carrying the quiet courage of your dreams but also the heavy isolation of being far from home. You feel a strange tension between your independence and your need for connection. This move becomes the fuel for a new passion, reigniting your love for living as you explore your surroundings with fresh eyes."
+      },
+      "negative": {
+        "en": "You cling to your independence too tightly, refusing to let anyone see your vulnerability in this new place. This stubborn solitude stops the new spark from growing into a lasting community or relationship."
+      },
+      "advice": {
+        "en": "Visit one local market or park this week. Let yourself be seen by strangers without a plan or a script."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your isolation is turned inward, becoming a private shame rather than a chosen solitude. You feel disconnected from your own dreams, unsure if your move was the right choice. This inner doubt dims the light of your new beginning."
+        },
+        "second": {
+          "en": "You have the courage to leave, but the new spark is too little to sustain you. The excitement fades quickly, leaving you with a dull routine instead of a vibrant new life. You need to find a smaller source of joy."
+        },
+        "both": {
+          "en": "Your solitude is blocked and the spark is delayed, leaving you in a grey limbo between two lives. You are neither fully settled nor fully free. Call an old friend today to remind yourself who you were before the move."
+        }
+      },
+      "jungian": {
+        "en": "The anima, your inner capacity for feeling and connection, is suppressed by your drive for independence. You present a capable, logical face to the world while ignoring your deeper need for emotional warmth. Integrising this side allows you to build relationships that feel as vibrant as your new life."
+      }
+    }
+  ]
+}

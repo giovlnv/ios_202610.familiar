@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents10",
+      "title": {
+        "en": "Scattered starts become legacy"
+      },
+      "keywords": {
+        "en": [
+          "Chaotic beginnings",
+          "Accumulated wealth",
+          "Disciplined learning"
+        ]
+      },
+      "summary": {
+        "en": "You have launched several learning projects at once, and your focus is now frayed. The scattered attention from these early starts eventually settles into the solid structure of a long-term study path. You build a reliable archive of knowledge that supports your future career."
+      },
+      "negative": {
+        "en": "You chase every new course without finishing the first one. The pile of unfinished certificates becomes a burden rather than a foundation."
+      },
+      "advice": {
+        "en": "Choose one skill to master this week. Put the others on hold until you have a clear result."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is there, but it feels stuck inside you while you study. You want to begin a new course, yet you cannot find the motivation to open the books. The potential remains hidden behind your hesitation."
+        },
+        "second": {
+          "en": "You start the learning process with clear intent, but the long-term structure is missing. You accumulate notes and books without a system to organise them. The knowledge stays loose and hard to use later."
+        },
+        "both": {
+          "en": "Your study habits are stalled and you feel disconnected from your goals. The motivation is low and the structure is messy. Open one book and read a single page to break the inertia."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to claim the world through accumulation, mistaking quantity for depth. You collect facts and credentials to build a solid identity, but this structure can feel heavy and rigid. The gift is a stable self; the risk is becoming a museum of other people's ideas."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "wands01",
+      "title": {
+        "en": "Family comfort sparks new work"
+      },
+      "keywords": {
+        "en": [
+          "Domestic routine",
+          "Fresh initiative",
+          "Breaking tradition"
+        ]
+      },
+      "summary": {
+        "en": "You notice how your daily routine at home is shaped by old family habits. You decide to start a small creative project that breaks from this tradition. The new venture gives your household a fresh sense of purpose."
+      },
+      "negative": {
+        "en": "You feel bored by the safety of your home routine and act recklessly. You start a project without checking if you can afford the time or money."
+      },
+      "advice": {
+        "en": "Spend ten minutes alone in your home office. Sketch one idea that has nothing to do with your family's expectations."
+      },
+      "reversed": {
+        "first": {
+          "en": "The home routine feels private and slightly disconnected from the outside world. You sense the old patterns, but you keep them hidden from your family members. The routine continues without much awareness."
+        },
+        "second": {
+          "en": "You want to start a new project at home, but the spark is too thin or delayed. You hesitate to show your new idea to the people living with you. The project stays in your head for now."
+        },
+        "both": {
+          "en": "You feel stuck in the domestic routine and lack the drive to start anything new. The house feels like a cage rather than a base. Clear a space on the table and buy the materials for one small craft."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of tradition is the fear that leaving the nest means abandoning your roots. You stay in the familiar house because the unknown feels like a loss of security. The gift is the courage to create; the risk is becoming a rebel for no reason."
+      }
+    }
+  ]
+}

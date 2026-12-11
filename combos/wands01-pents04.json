@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents04",
+      "title": {
+        "en": "The spark that needs a home"
+      },
+      "keywords": {
+        "en": [
+          "Restless drive",
+          "Consolidated gains",
+          "Holding the spark"
+        ]
+      },
+      "summary": {
+        "en": "Your friend brings a burst of chaotic enthusiasm into your quiet life, leaving you to manage the fallout. You feel the urge to join their latest scheme, but you also need to secure your own resources first. The dynamic becomes a negotiation between their restless need to start and your careful need to hold on."
+      },
+      "negative": {
+        "en": "Their undirected drive feels like an obligation you did not sign up for. You might find yourself paying for their ideas while they move on to the next thing, leaving you with nothing but the bill."
+      },
+      "advice": {
+        "en": "Set a clear limit on what you will contribute to their project this week. Pay for yourself first, then decide if you want to help."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is delayed or stuck inside your friend, who seems eager but cannot quite begin. They hover at your door with plans they have not yet made, waiting for you to provide the structure they lack."
+        },
+        "second": {
+          "en": "Your hold on your resources becomes too tight, choking the little momentum they have. You refuse to lend even a small amount, and they leave feeling unsupported."
+        },
+        "both": {
+          "en": "The drive is stuck and your grip is rigid; nothing moves forward. Write a simple email to clarify who owes what, then leave it there."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear that if you stop giving your attention, you will cease to be valuable to the group. You hide your own need for stability behind a smile, letting their chaos run through your home. The risk is becoming a reservoir that never fills up, giving until you are empty."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "wands01",
+      "title": {
+        "en": "Security becomes the launchpad"
+      },
+      "keywords": {
+        "en": [
+          "Controlled space",
+          "New enterprise",
+          "Leaving the safe house"
+        ]
+      },
+      "summary": {
+        "en": "You have arranged your new flat with precise care, keeping the world at a comfortable distance. That sense of ownership gives you the confidence to finally start the business you have been planning. The stability of your room becomes the base from which you launch your work."
+      },
+      "negative": {
+        "en": "You stay in your flat too long, mistaking comfort for safety. The project waits for a perfect moment that never comes because you are too busy guarding your routine."
+      },
+      "advice": {
+        "en": "Spend thirty minutes each morning working on your project before you settle into your day. Use your safe space as a studio, not a fortress."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your control feels shaky, and you cannot quite settle into your new place. You pack and unpack the same box, unable to start the project because you feel ungrounded."
+        },
+        "second": {
+          "en": "The new start feels forced or thin, like you are pretending to be confident. You move into the space but leave the door open, afraid to commit to the work inside."
+        },
+        "both": {
+          "en": "You are stuck inside, holding on to a routine that no longer serves you. Open a window and write one sentence of your plan on a piece of paper."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a strong boundary around the self, mistaking the fortress for the true home. You keep your talents locked away in your study, afraid to show them to the city outside. The gift is that you have the structure to support your work; the risk is that you forget to ever let the work leave the room."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "swords13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "swords13",
+      "title": {
+        "en": "Fresh start meets sharp critique"
+      },
+      "keywords": {
+        "en": [
+          "New project launch",
+          "Critical feedback",
+          "Skill refinement"
+        ]
+      },
+      "summary": {
+        "en": "The raw drive to start that new course or skill arrives as a gift, urging you to show your hand. But the path forward demands a cool head as you accept that your first attempts will face sharp scrutiny. You must let a mentor or peer judge your work with precision rather than praise."
+      },
+      "negative": {
+        "en": "Your enthusiasm blinds you to the flaws in your early work, and a critic may dismiss your effort as amateurish. You risk feeling that your fresh start was not good enough for their exact standards."
+      },
+      "advice": {
+        "en": "Present your work without defending it and listen to the critique as data. Refine the details before seeking further approval."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is there but feels stuck or delayed. You hesitate to begin the project because you fear the coming critique. The drive is held back, waiting for permission that does not come."
+        },
+        "second": {
+          "en": "The project starts well, but the feedback feels forced or petty. The critic exaggerates small errors to make a point. You leave the review feeling more confused than helped by the advice."
+        },
+        "both": {
+          "en": "The start is stalled and the feedback is unclear. You wait for a signal that never arrives. Write down exactly what you want to learn and ask for one specific piece of advice."
+        }
+      },
+      "jungian": {
+        "en": "This dynamic plays out the tension between the instinctual self and the rational mind. The instinctual self wants to act and feel the joy of creation. The rational mind steps in to judge and organise. The gift is learning to let both speak, but the risk is letting the critic kill the child before it can grow."
+      }
+    },
+    {
+      "first": "swords13",
+      "second": "wands01",
+      "title": {
+        "en": "Cold truth fuels the fire"
+      },
+      "keywords": {
+        "en": [
+          "Household tension",
+          "Clear boundaries set",
+          "Renewed passion"
+        ]
+      },
+      "summary": {
+        "en": "A cold or critical atmosphere has settled at home, where a partner or housemate holds a sharp view. That clarity now breaks open as the stalemate gives way to a sudden, honest conversation. The truth reignites the spark between you, turning distance into renewed connection."
+      },
+      "negative": {
+        "en": "The criticism remains unsoftened by the new passion, and you might use the fresh start to argue more loudly rather than connect. The fire could become an explosive mix that leaves everyone exhausted."
+      },
+      "advice": {
+        "en": "Use the truth you have spoken to clear the air and invite your housemate to share a simple joy. Let the warmth follow the words, not replace them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The criticism is turned inward. You judge yourself harsher than anyone else does. The home feels quiet, but the tension is private and heavy."
+        },
+        "second": {
+          "en": "The home atmosphere is clear, but the new spark feels thin or forced. You try to restart the connection, but the drive does not hold. The conversation ends without real warmth."
+        },
+        "both": {
+          "en": "The truth is unspoken and the spark is dim. You both wait for the other to move first. Cook a simple meal together and put the phones away."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the critical parent meets the inner child within the relationship. The critical side demands order and truth, often at the cost of warmth. The inner child brings the surprise and life force needed to heal. The gift is a relationship that is both honest and alive, provided you do not let the critic silence the child."
+      }
+    }
+  ]
+}
