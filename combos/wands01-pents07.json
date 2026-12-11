@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands01",
+    "pents07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents07",
+      "title": {
+        "en": "The comic that lost its spark"
+      },
+      "keywords": {
+        "en": [
+          "Two old friends, one comic",
+          "Drawing pages that feel empty",
+          "The six hundred pounds lent",
+          "Unsure whether to carry on"
+        ]
+      },
+      "summary": {
+        "en": "You and your old schoolfriend Dev started a comic together, his stories and your drawings, and those first months were the best fun either of you had had in years. Now you are on page forty, inking backgrounds that feel empty. He still owes you the six hundred pounds you lent for the first print run, and you cannot tell whether to keep going."
+      },
+      "negative": {
+        "en": "Worry about the money seeps into every page you draw. Resentment that is never raised with Dev slowly turns a shared joy into a chore you finish out of guilt."
+      },
+      "advice": {
+        "en": "Raise the loan with Dev this week, plainly and without blame. Then draw one page purely for fun and see whether the old pleasure is there."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark between you was never even: one of you was always keener. Then the dull work and the loan land unevenly too, and whoever does most of the drawing feels used."
+        },
+        "second": {
+          "en": "The collaboration is lively, but you avoid taking stock. Pages pile up with no plan and the money is never mentioned, so the worry waits for later and grows."
+        },
+        "both": {
+          "en": "Enthusiasm and assessment are both on hold, so the comic sits in a folder. Meet Dev for an hour, agree how the loan will be repaid and decide together whether chapter two happens."
+        }
+      },
+      "jungian": {
+        "en": "A complex is a knot of feeling around a theme that reacts before we think, and money between friends is a classic one. The loan to Dev has become charged: each page you draw now brushes against it, which is why the work feels empty. Naming the debt out loud loosens the knot, and the drawing can belong to the two of you again."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "wands01",
+      "title": {
+        "en": "From grammar drills to Lyon"
+      },
+      "keywords": {
+        "en": [
+          "Lost in a long course",
+          "Drills that mean nothing",
+          "Speaking French out loud",
+          "The body learning faster"
+        ]
+      },
+      "summary": {
+        "en": "At the kitchen table, two years into a part-time French degree, you work through grammar drills that mean nothing to you. You cannot decide whether to finish or quit. Then a fortnight's immersion course in Lyon puts the language in your mouth, and ordering lunch in French makes your heart race with plain pleasure."
+      },
+      "negative": {
+        "en": "The thrill of speaking can make the desk work seem worthless for good. You risk abandoning the dull half of learning that makes the lively half possible."
+      },
+      "advice": {
+        "en": "Book one conversation class or a language café this week, and pair each grammar session with ten minutes of speaking out loud, even to yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "The doubt about the course is pushed down instead of faced. You go to Lyon to escape the question, and the excitement fades once you are home with the same drills."
+        },
+        "second": {
+          "en": "The trip happens, but the spark does not come. You stay stiff and silent in cafés, afraid of mistakes, and the course feels even drier afterwards."
+        },
+        "both": {
+          "en": "The studying is stalled and so is the appetite for it. Rather than deciding about the whole degree, choose one module that interests you and talk to your tutor about switching to it."
+        }
+      },
+      "jungian": {
+        "en": "Your degree had become all introversion, interest turned towards the inner world, a private struggle with tables of verbs. Lyon pulls you into extraversion, the attitude in which interest flows out to people and things, learning through voices and smells, and finding a balance between the two attitudes is what keeps the course alive."
+      }
+    }
+  ]
+}

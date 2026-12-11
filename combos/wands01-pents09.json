@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands01",
+    "pents09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents09",
+      "title": {
+        "en": "A craft learnt, content alone"
+      },
+      "keywords": {
+        "en": [
+          "The first stitched spine",
+          "Evenings at the workbench",
+          "Pleasure without an audience",
+          "Notebooks given away"
+        ]
+      },
+      "summary": {
+        "en": "You signed up for a bookbinding class on impulse and came home with a crooked notebook and an itch to make another. The impulse ripens into a calmer pleasure: evenings alone with a bone folder and thread, no one watching, nothing to prove. By spring you are handing notebooks to your nephew and the woman at the post office, glad simply that they exist."
+      },
+      "negative": {
+        "en": "Contentment closes the door on growth. You keep making the same easy notebook because it pleases you, and turn down the advanced class out of comfort rather than choice."
+      },
+      "advice": {
+        "en": "Book the next level of the class before the pleasure settles into routine. Give away one notebook this week to someone who would never expect it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The urge to learn is slow to catch, and you put off the first class twice. The quiet satisfaction is waiting on the other side of starting, so go once and decide afterwards."
+        },
+        "second": {
+          "en": "You start eagerly, but solitude curdles into hiding, and the craft becomes a reason to skip every invitation. Take a finished notebook to a friend's house and stay for dinner."
+        },
+        "both": {
+          "en": "The beginning and the pleasure both feel muted, and the materials sit in a drawer. Lay out thread and paper on the table tonight and fold one sheet, nothing more."
+        }
+      },
+      "jungian": {
+        "en": "Introversion, for Jung, is interest turning inwards, towards your own experience rather than the response of others; it is not shyness. Your evenings at the workbench are a healthy introversion, the spark from the first class now fed by the work itself. The gifts to your nephew show it is not closed off. It is centred on what you make rather than on what you are told."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "wands01",
+      "title": {
+        "en": "The comfortable desk gets shaken"
+      },
+      "keywords": {
+        "en": [
+          "Comfort and dropped projects",
+          "A new hire with appetite",
+          "Credit you did not earn",
+          "Friction that relights the work"
+        ]
+      },
+      "summary": {
+        "en": "At the logistics firm you have a good title, a corner desk and a drawer of projects dropped once the launch photo was taken. Then Femi joins the team, finds your old warehouse-routing plan and asks, in front of everyone, why it was never finished. The clash is uncomfortable, and it is also the first time in two years the work has excited you."
+      },
+      "negative": {
+        "en": "Pride turns the clash into a turf war. If you take Femi's question as an attack and claim the plan back without doing it, the spark becomes a feud."
+      },
+      "advice": {
+        "en": "Invite Femi to finish the routing plan with you, and admit openly which parts you abandoned. Set the first milestone for next Friday."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your comfort is not lazy but anxious, and the dropped projects are ones you feared would fail. Femi's appetite then feels threatening; ask your manager what support would let you try again."
+        },
+        "second": {
+          "en": "The old ease is shaken, but the friction goes cold instead of hot, and you both work round each other in silence. Book half an hour together this week before the distance sets."
+        },
+        "both": {
+          "en": "The drawer stays shut and the new colleague stays polite, so nothing moves. Take out one dropped project, read it with fresh eyes, and email Femi a question about it."
+        }
+      },
+      "jungian": {
+        "en": "Projection is seeing in another person something that belongs to you and has not been recognised. Femi's question feels like an attack because it voices your own verdict on the drawer of dropped projects, the one you have kept quiet for two years. Once you own that verdict, Femi becomes an ally with appetite rather than a judge, and the routing plan can be finished by two people."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands01",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents10",
+      "title": {
+        "en": "Sawdust and a family table"
+      },
+      "keywords": {
+        "en": [
+          "A carpentry course on a whim",
+          "Your father in the doorway",
+          "Three generations at one table",
+          "Old tools in new hands"
+        ]
+      },
+      "summary": {
+        "en": "In January you signed up for an evening carpentry course on a whim, and by March the garage smells of sawdust every night. Your father, a joiner for forty years who rarely says much, starts leaning in the doorway to watch. By summer the two of you are building an oak table for Sunday lunch, his old planes in your hands."
+      },
+      "negative": {
+        "en": "Your new zeal can run over his slow, careful ways, and he drifts back to his armchair. Then the table becomes your project alone, and the family sits round it each in a separate world."
+      },
+      "advice": {
+        "en": "Ask your father to teach you one joint his way this weekend, and work at his pace. Invite your niece to sand the last board."
+      },
+      "reversed": {
+        "first": {
+          "en": "The whim fades after a few weeks and the course starts to feel like homework. Your father's quiet interest can carry you through that patch, so ask him to work beside you once a week."
+        },
+        "second": {
+          "en": "You are full of enthusiasm, but the family stays out of it, and the garage becomes your hiding place. Take one finished piece into the house and leave it where everyone eats."
+        },
+        "both": {
+          "en": "The tools hang unused and Sunday lunches are short and quiet. Ask your father which piece of furniture in the house he is proudest of, and listen to the whole story."
+        }
+      },
+      "jungian": {
+        "en": "Kinship libido is Jung's name for the pull towards belonging to a family and a line, older than any single choice. Your sudden appetite for woodwork was new, but it found its way straight into your father's trade. Building the table, you inherit more than a skill: you take your place in a chain that runs through his hands to yours and on to the niece with the sandpaper."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "wands01",
+      "title": {
+        "en": "Box room into print studio"
+      },
+      "keywords": {
+        "en": [
+          "Living by the house rules",
+          "Seeing where the rules came from",
+          "A room of your own making",
+          "First prints off the bench"
+        ]
+      },
+      "summary": {
+        "en": "Back in your parents' house at thirty-four, you notice you still take your shoes off at the door, eat at six and keep your voice down after nine. Seeing those rules as theirs, not laws of nature, lets you stop fighting them and claim one space. You clear the box room, set up a secondhand screen-printing bench and run your first batch of T-shirts in your own designs."
+      },
+      "negative": {
+        "en": "Recognising the family pattern can turn into blaming it, and blame keeps you as stuck as obedience did. The studio then becomes a protest rather than something made for its own sake."
+      },
+      "advice": {
+        "en": "Talk to your parents about the room before you move any furniture, and agree on hours for the noise. Then print one design you would never have shown them a year ago."
+      },
+      "reversed": {
+        "first": {
+          "en": "You do not see the house rules yet, so every small irritation feels personal. List three habits you follow at home and ask yourself whose they really are."
+        },
+        "second": {
+          "en": "You see clearly how the house shaped you, but the box room stays full of boxes. Insight is not yet a start, so carry one box up to the loft today."
+        },
+        "both": {
+          "en": "You follow the old rules without noticing and make nothing of your own, so the house runs you on autopilot. Move one piece of your own work into a shared room and leave it there."
+        }
+      },
+      "jungian": {
+        "en": "A parental complex is a charged cluster of feeling and habit absorbed from mother and father, and it acts before you think. Shoes at the door and quiet after nine are its small visible signs. Once you recognise the complex as inherited, it loosens, and the impulse to make something with your own hands has room to appear."
+      }
+    }
+  ]
+}
