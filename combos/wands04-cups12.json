@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "cups12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "cups12",
+      "title": {
+        "en": "The quiet offer after the noise"
+      },
+      "keywords": {
+        "en": [
+          "Feeling small in the crowd",
+          "A proposal from the sidelines",
+          "Quiet ambition"
+        ]
+      },
+      "summary": {
+        "en": "You feel shrunk by the size of the team and the weight of expectations at work. The noise of the office leaves you wondering if your contribution matters. A colleague then approaches you with a specific invitation to collaborate on a new project, offering a path that values your quiet input."
+      },
+      "negative": {
+        "en": "The invitation becomes a trap if you mistake it for a rescue. You stay in the role of the overlooked worker and let the proposal pass without committing to the work it demands."
+      },
+      "advice": {
+        "en": "Take the colleague aside and ask for the details of the proposal. Write down one specific task you can complete this week to show your commitment."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling of being small stays stuck inside you. You doubt the invitation is for you, so you keep your head down. The project offer arrives, but you hesitate to accept it."
+        },
+        "second": {
+          "en": "You feel the usual pressure from the team, but the invitation feels vague. The colleague suggests a partnership, yet the details are soft. You are left with a delayed promise."
+        },
+        "both": {
+          "en": "Both the internal doubt and the external invitation are stalled. You feel overlooked and the proposal is vague, so nothing moves forward. Send a clear email to clarify the next step in the project."
+        }
+      },
+      "jungian": {
+        "en": "The ego feels inflated by the crowd but deflated by the comparison to others. You carry the shadow of the overlooked worker who believes their value is defined by the size of the room. The gift is learning that a quiet proposal can restore your sense of worth without needing the whole team to notice."
+      }
+    },
+    {
+      "first": "cups12",
+      "second": "wands04",
+      "title": {
+        "en": "Dreams finding a home"
+      },
+      "keywords": {
+        "en": [
+          "Testing your beliefs",
+          "Harmony in the living room",
+          "Shared vigour"
+        ]
+      },
+      "summary": {
+        "en": "You sit at the kitchen table and examine the beliefs you hold about your family. You wonder if your expectations are fancy ideas or solid facts. Your partner then suggests a weekend trip, turning that shared dream into a concrete plan that brings warmth and vigour to your home."
+      },
+      "negative": {
+        "en": "You cling to the idea of a perfect home instead of the messy reality of living together. The plan for the trip becomes a source of tension if you refuse to let go of your rigid standards for how the weekend should go."
+      },
+      "advice": {
+        "en": "Write down one belief about your home that feels like a fancy idea. Ask your partner to choose the destination for the weekend without asking for your approval first."
+      },
+      "reversed": {
+        "first": {
+          "en": "The examination of your beliefs turns inward and becomes a private worry. You doubt your own feelings about the home, keeping the uncertainty to yourself. The plan for the trip feels delayed and stuck in your head."
+        },
+        "second": {
+          "en": "You examine your beliefs about home, but the plan for the trip feels blocked. Your partner offers an idea, yet the vigour is missing. You are left with a quiet disagreement that has not yet been spoken aloud."
+        },
+        "both": {
+          "en": "Both the internal doubt and the external plan are stalled. You feel unsure about your beliefs and the trip idea is vague, so the home life feels stagnant. Choose one small chore to do together this evening to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The inner vision of a perfect home hides the shadow of unmet expectations. You project your need for harmony onto the people you live with, expecting them to fulfil your inner picture. The risk is that you mistake the dream of harmony for the work of building it."
+      }
+    }
+  ]
+}

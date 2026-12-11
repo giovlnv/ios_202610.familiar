@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "swords11",
+      "title": {
+        "en": "Celebration met with scrutiny"
+      },
+      "keywords": {
+        "en": [
+          "Community validation",
+          "Mental vigilance",
+          "Testing the welcome"
+        ]
+      },
+      "summary": {
+        "en": "You have worked hard for your place in the local club and finally feel the warmth of belonging. Now the new member watches every interaction with sharp eyes, deciding if the harmony is real or a performance. You wonder if your quiet joy will survive his constant questioning."
+      },
+      "negative": {
+        "en": "The newcomer's suspicion makes the gathering feel like an interview, and you start performing for approval instead of enjoying the company. The dynamic shifts from easy camaraderie to careful calculation."
+      },
+      "advice": {
+        "en": "Show the newcomer how the work happens behind the scenes. Invite them to help with a small task rather than asking for their opinion on everything."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel small in the club, as if your efforts to create harmony are being ignored. The new member watches from the sidelines, detached and unsure if they even belong. The celebration feels hollow because no one is truly seeing you."
+        },
+        "second": {
+          "en": "You have secured your spot in the community, but the newcomer's mind is elsewhere. They hold their questions back, creating a quiet distance that keeps you from connecting. The welcome is there, but it lacks genuine engagement."
+        },
+        "both": {
+          "en": "The celebration is stalled by unspoken doubts and a lack of clear direction. You both hesitate, unsure of your role in the club. Speak one simple truth to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear that your joy is not enough on its own. You project your insecurity onto the newcomer, expecting them to find fault in your peace. This dynamic forces you to confront the part of yourself that needs external validation to feel whole, revealing how fragile your sense of belonging truly is."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "wands04",
+      "title": {
+        "en": "Clarity leading to a new home"
+      },
+      "keywords": {
+        "en": [
+          "Fresh perspective",
+          "Established roots",
+          "Intellectual foundation"
+        ]
+      },
+      "summary": {
+        "en": "You look out over the new city, seeing the layout of streets and opportunities with fresh eyes. Your clear thinking helps you choose a house that suits your needs, turning a vague idea into a concrete plan. You begin to build a life there, grounded in what you have learned."
+      },
+      "negative": {
+        "en": "You analyse the new area so much that you miss the feeling of being there, and you buy a house that makes logical sense but feels cold. The move becomes a task to complete rather than a home to enjoy."
+      },
+      "advice": {
+        "en": "Walk through the new neighbourhood without a list. Feel the atmosphere before you sign any papers or make final decisions."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your view of the new city is clouded by anxiety or overthinking. You see possibilities but struggle to commit to any specific direction. The move feels uncertain until you trust your first instinct."
+        },
+        "second": {
+          "en": "You have a clear plan for the move, but the new home feels incomplete or rushed. The structure is there, but the joy of settling in is delayed. Take time to unpack one room fully before moving on."
+        },
+        "both": {
+          "en": "The move is stalled by confusion about where you belong and what you want. You keep shifting your gaze without finding a place to rest. Write down one non-negotiable need to ground your decision."
+        }
+      },
+      "jungian": {
+        "en": "The ego expands by mapping the new territory, claiming it through understanding and control. You use your mental clarity to build a safe container for your identity, which gives you confidence but also risks making you rigid. You must allow yourself to be vulnerable in the spaces you create, for the home is also a feeling, not a structure."
+      }
+    }
+  ]
+}

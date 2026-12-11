@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "swords09",
+      "title": {
+        "en": "Joy tested by doubt"
+      },
+      "keywords": {
+        "en": [
+          "Creative spark",
+          "Quiet anxiety",
+          "Celebration interrupted"
+        ]
+      },
+      "summary": {
+        "en": "You have finished a creative project and feel the warmth of success. The quiet moments after the celebration bring sudden waves of self-doubt about whether it was truly good. You sit with your work and worry that the joy is only a mask for failure."
+      },
+      "negative": {
+        "en": "The doubt can turn into a loop where you cannot enjoy what you have made. You might spend more time worrying about flaws than appreciating the whole piece."
+      },
+      "advice": {
+        "en": "Write down the specific things you like about the work. Show it to one trusted friend to get an outside view."
+      },
+      "reversed": {
+        "first": {
+          "en": "The creative joy feels delayed or stuck inside you, so you cannot share it yet. The doubt remains in the background, waiting for the right moment to surface once you finally open up."
+        },
+        "second": {
+          "en": "The project succeeds, but your anxiety is turned inward and private. You do not share your worries with others, keeping the doubt hidden behind your smile."
+        },
+        "both": {
+          "en": "The whole creative process feels stalled and kept in the dark. You are too unsure to start and too shy to ask for help. Pick up the tool and make one small mark."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to integrate the new creative success into its identity. The shadow is the fear that without the struggle, you are not enough. You must accept the joy as part of who you are, not as something temporary. This integration allows you to own your talent fully."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "wands04",
+      "title": {
+        "en": "Learning through the dark"
+      },
+      "keywords": {
+        "en": [
+          "Study anxiety",
+          "Room to grow",
+          "Relief at the gate"
+        ]
+      },
+      "summary": {
+        "en": "You are struggling with a difficult skill and feel isolated in your confusion. The fear of not understanding keeps you from seeing the progress you are already making. You step out of your head and find that you have room to breathe and learn."
+      },
+      "negative": {
+        "en": "The fear can make you hide from the study material entirely. You might avoid the practice because you are convinced you will fail again."
+      },
+      "advice": {
+        "en": "Open the book and read one page, even if you do not understand it. Let the small step replace the big worry."
+      },
+      "reversed": {
+        "first": {
+          "en": "The study anxiety is delayed or turned inward, so you feel it but cannot name it. The relief comes slowly as you start to trust that you can learn, even if the pace is slow."
+        },
+        "second": {
+          "en": "The learning continues, but the relief is blocked or too small to feel. You do not celebrate the small wins, so the progress feels heavy and unearned."
+        },
+        "both": {
+          "en": "The study feels stuck in a private loop of worry and small steps. You are unsure if you are improving. Write down one thing you learned today."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that believes you are fundamentally flawed in your abilities. This hidden fear drives the anxiety during study. By facing it, you reclaim the confidence to learn. The gift is a more honest sense of competence that lasts beyond the moment."
+      }
+    }
+  ]
+}

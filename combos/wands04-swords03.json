@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "swords03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "swords03",
+      "title": {
+        "en": "Small steps in a big room"
+      },
+      "keywords": {
+        "en": [
+          "Exaggerated expectations",
+          "Hidden sorrow",
+          "Learning the hard way"
+        ]
+      },
+      "summary": {
+        "en": "You join a course full of confident students and feel small beside them. Your excitement about the skill fades as you realise you are struggling with the basics. That quiet disappointment settles in your chest like a heavy stone."
+      },
+      "negative": {
+        "en": "You keep forcing yourself to keep up, ignoring the growing ache in your mind. The more you try to impress your peers, the more isolated the mistake feels."
+      },
+      "advice": {
+        "en": "Name the specific part of the lesson that confuses you. Write it down and accept that this week you are a beginner, not an expert."
+      },
+      "reversed": {
+        "first": {
+          "en": "The confusion stays inside you, unspoken and heavy. You nod along in class while the material slides off, hiding your doubt from everyone else."
+        },
+        "second": {
+          "en": "The initial excitement is there, but the learning feels delayed and frustrating. You wait for a breakthrough that keeps slipping further away."
+        },
+        "both": {
+          "en": "You sit in the back row, too proud to ask for help and too tired to pretend you understand. Write down one question and ask the tutor directly."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to wear the mask of the confident expert while the inner self feels inadequate. This mask hides your true beginner status, creating a split between how you act and how you feel. You must drop the performance to actually learn. The shadow is the fear that without the load you would not know who you are."
+      }
+    },
+    {
+      "first": "swords03",
+      "second": "wands04",
+      "title": {
+        "en": "Truth builds a new home"
+      },
+      "keywords": {
+        "en": [
+          "Honest separation",
+          "Vitality returns",
+          "Grounded in reality"
+        ]
+      },
+      "summary": {
+        "en": "You accept a painful truth about your relationship and let it go. The sharp grief clears your mind, leaving room for fresh drive and honest connection. You stand together in the quiet space, ready to build something real."
+      },
+      "negative": {
+        "en": "You rush into the celebration before the grief has fully settled. The joy feels thin because you are still carrying the weight of the unspoken words."
+      },
+      "advice": {
+        "en": "Have one clear conversation about the past week. Use the clarity you have found to plan a simple, honest date."
+      },
+      "reversed": {
+        "first": {
+          "en": "You avoid the truth, so the relationship stays stuck in the pain. You pretend everything is fine, but the care between you is low and tired."
+        },
+        "second": {
+          "en": "The truth is clear, but the celebration feels forced or delayed. You want to move on, but the body is still too tired to join in."
+        },
+        "both": {
+          "en": "The relationship is stalled by unspoken hurt and a lack of vitality. Sit down and list the three things you both miss about each other."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the bitter truth you keep from your partner to protect the peace. This hidden resentment eats away at the foundation until it cracks. You must speak the hard thing to let the relationship breathe. Facing this dark content allows the ego to stop pretending and start connecting."
+      }
+    }
+  ]
+}

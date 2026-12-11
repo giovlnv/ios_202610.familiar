@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "swords08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "swords08",
+      "title": {
+        "en": "Joy turning inward towards isolation"
+      },
+      "keywords": {
+        "en": [
+          "Domestic celebration",
+          "Private confusion",
+          "Family gossip"
+        ]
+      },
+      "summary": {
+        "en": "A settled home offers warmth and comfort to the people you live with. That joy, however, begins to turn towards a quiet confusion in your own mind. You start believing you are trapped by the very relationships that should support you, perhaps hearing a harsh word or a piece of bad news that makes you doubt your place there."
+      },
+      "negative": {
+        "en": "The comfort of the house becomes a cage of your own making. You isolate yourself in a corner, convinced that no one understands you, even when they are right outside the door."
+      },
+      "advice": {
+        "en": "Leave the house and walk to the shop for a coffee. Move your body in the open air to clear your head."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration is delayed or feels forced, like a party you are too tired to enjoy. The confusion remains, but you are waiting for the mood to lift rather than acting on it."
+        },
+        "second": {
+          "en": "The isolation is mild and temporary, a need for a few hours of quiet rather than a deep despair. You feel stuck for a moment, but you can still see the way out."
+        },
+        "both": {
+          "en": "The joy is stalled and the confusion is kept private. You sit in the living room without speaking, waiting for someone else to break the silence. Pick up the phone and call a friend to say hello."
+        }
+      },
+      "jungian": {
+        "en": "The ego is the sense of self that feels diminished when the family dynamic shifts. You are trying to hold your ground while feeling small and misunderstood by those closest to you. This tension creates a split between your inner reality and the external harmony you project."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "wands04",
+      "title": {
+        "en": "Releasing rigid expectations"
+      },
+      "keywords": {
+        "en": [
+          "Family constraints",
+          "Shifting goals",
+          "Generational clash"
+        ]
+      },
+      "summary": {
+        "en": "You feel confined by the expectations of your parents or siblings, believing their rules are the only way to survive. You have been holding onto a standard of success or behaviour that no longer fits your life. Letting go of that unreachable goal brings a lightness and a new sense of harmony with them."
+      },
+      "negative": {
+        "en": "You cling to the old rules even after they have stopped working. You stay in the thick of their approval, missing the chance to celebrate your own path."
+      },
+      "advice": {
+        "en": "Write down the one expectation you are carrying that is not yours. Decide to put it down today and see how the conversation changes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling of being tied down is internal, a worry that keeps you up at night rather than a real restriction. You are not actually stuck, but you feel like you are."
+        },
+        "second": {
+          "en": "The celebration is thin or delayed, lacking the vigour you hoped for. You let go of the old rule, but the new freedom feels a bit empty for now."
+        },
+        "both": {
+          "en": "The constraints are vague and the celebration is stalled. You are waiting for permission to relax, but no one is coming to give it. Take the first step to define your own rules."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that accepts the family's judgement as truth. You are negotiating with the inner critic that insists you must follow the family script. Finding your own centre allows you to play and create your own story, breaking the old cycle."
+      }
+    }
+  ]
+}

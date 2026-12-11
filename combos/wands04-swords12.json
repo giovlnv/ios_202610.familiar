@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "swords12",
+      "title": {
+        "en": "Celebration driving forward"
+      },
+      "keywords": {
+        "en": [
+          "Business momentum",
+          "Expanded reach",
+          "Momentum beyond the threshold"
+        ]
+      },
+      "summary": {
+        "en": "You have closed a profitable project and the accounts look healthy. That success lifts your spirits and makes you eager to take on more. You start chasing new clients with a speed that matches your excitement."
+      },
+      "negative": {
+        "en": "Rushing into a deal before checking the details is a common trap. The thrill of the win blinds you to the work needed to keep it."
+      },
+      "advice": {
+        "en": "Pause before signing the next contract. Verify the terms match your capacity."
+      },
+      "reversed": {
+        "first": {
+          "en": "The business success feels delayed or stuck. You have the skills and the market, but the money is not moving yet. Your drive remains sharp, waiting for the ground to clear."
+        },
+        "second": {
+          "en": "You celebrate the win, but the follow-through feels forced. You push the new projects to keep the momentum up, even when your enthusiasm is fading."
+        },
+        "both": {
+          "en": "The profit is there, but the drive to grow is stalled. You are waiting for a signal that feels like it will never come. Book a quiet hour to review your actual goals."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks to expand its territory through achievement. This drive gives you the confidence to build something real, but it can also make you mistake speed for progress. You must watch for the moment when the need to prove yourself outweighs the need for stability."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "wands04",
+      "title": {
+        "en": "Impulse settling into home"
+      },
+      "keywords": {
+        "en": [
+          "Radical commitment",
+          "Steady vigour",
+          "Impulse finding roots"
+        ]
+      },
+      "summary": {
+        "en": "You charged into the relationship with intense focus and few rules. That early passion has now settled into a comfortable routine. You both enjoy the stability and the simple joy of being together."
+      },
+      "negative": {
+        "en": "The initial fire might have burned too hot and left you exhausted. You may now feel that the relationship lacks the spark that brought you together."
+      },
+      "advice": {
+        "en": "Plan a small celebration for your partner this week. Reconnect through shared pleasure rather than duty."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your initial impulsiveness was held back or turned inward. You wanted to rush in, but you stayed quiet and watched. The comfort you find now feels like a safe harbour rather than a choice."
+        },
+        "second": {
+          "en": "You acted quickly, but the comfort you find feels thin. You stay in the relationship out of habit, not because you are truly happy there."
+        },
+        "both": {
+          "en": "The rush and the rest are both muted. You are neither fighting nor fully resting. Write down what you actually want from this person."
+        }
+      },
+      "jungian": {
+        "en": "The shadow hides the impatience that drives your choices. You rush into the relationship to avoid being alone with yourself, masking that fear with bold action. This vigour creates connection, but it can also keep you from seeing the deeper needs of your partner, leaving you restless even in comfort."
+      }
+    }
+  ]
+}

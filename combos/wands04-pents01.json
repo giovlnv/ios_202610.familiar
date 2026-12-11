@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "pents01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "pents01",
+      "title": {
+        "en": "Smallness meets tangible reward"
+      },
+      "keywords": {
+        "en": [
+          "Family celebration",
+          "New salary slip",
+          "Feeling overshadowed"
+        ]
+      },
+      "summary": {
+        "en": "You feel small in the family circle, as if your achievements are too quiet to matter. Your parents or siblings have built a warm home, but you stand on the edge, watching their joy without fully joining it. The new job offer arrives now, a solid contract that proves your worth outside those walls."
+      },
+      "negative": {
+        "en": "You let the family noise drown out your own voice. You wait for them to notice your success before you allow yourself to celebrate it."
+      },
+      "advice": {
+        "en": "Sign the contract and tell your family about the salary. Do not wait for their praise to feel valid."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family celebration feels delayed or private. You hold back your joy, keeping your achievements hidden from them until you feel ready."
+        },
+        "second": {
+          "en": "The new job starts slowly. The contract is signed, but the pay or the role is not quite what you expected yet."
+        },
+        "both": {
+          "en": "The family gathering is postponed and the job offer is on hold. You need to call your sister and ask for the details of the role to unstick the situation."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to reconcile the inner child with the adult professional. At home, you are the small figure under the huge wands, but at work, you hold the golden pentacle of competence. This split keeps you safe from family judgement, but it stops you from bringing your full vitality into your domestic life."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "wands04",
+      "title": {
+        "en": "Focus shifts to shared joy"
+      },
+      "keywords": {
+        "en": [
+          "New course fee",
+          "Study partner",
+          "Letting go of grades"
+        ]
+      },
+      "summary": {
+        "en": "You have saved the money for the course and enrolled with serious intent, seeing your talent as a solid gift. Now the focus shifts to the classmates, where you realise the exam is not the only point. The shared progress with your peers becomes where the real learning happens."
+      },
+      "negative": {
+        "en": "You treat the course like a transaction, paying for the result rather than enjoying the work. You isolate yourself in the library and miss the chance to learn from others."
+      },
+      "advice": {
+        "en": "Meet your study partner for coffee after class. Share your notes and ask for theirs."
+      },
+      "reversed": {
+        "first": {
+          "en": "The course fee is paid, but you are unsure if you really want this skill. You hold the tuition receipt but feel disconnected from the material."
+        },
+        "second": {
+          "en": "The classroom is lively, but you feel lost in the conversation. You cannot keep up with the class pace or expectations."
+        },
+        "both": {
+          "en": "The course is delayed and the class is quiet. You need to check your email for the new term dates to move forward."
+        }
+      },
+      "jungian": {
+        "en": "You are integrating the shadow of your solitary ambition. The shadow here is the belief that you must succeed alone to be safe. By joining the class, you accept that your potential is also social. You begin to trust that your worth is not defined by solitary achievement alone."
+      }
+    }
+  ]
+}

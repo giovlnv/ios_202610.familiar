@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "swords14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "swords14",
+      "title": {
+        "en": "Small joy meets sharp law"
+      },
+      "keywords": {
+        "en": [
+          "Feeling small in the crowd",
+          "Community judgement",
+          "Clarity in the club"
+        ]
+      },
+      "summary": {
+        "en": "You feel like a minor figure in the neighbourhood, overlooked at the end of the street. The community gathers for its usual celebrations, but you wonder if your quiet presence matters to the neighbours. They watch your participation with a cool, critical eye, judging whether your contribution fits the club's standards."
+      },
+      "negative": {
+        "en": "You stay on the edges while the neighbours make the rules, missing the joy because you are busy wondering if you are enough. Their cool assessment makes you doubt your place in the street."
+      },
+      "advice": {
+        "en": "Ask the neighbours directly what they expect from the next event. Write down your own reasons for joining so you do not lose yourself in their opinion."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration feels delayed or stuck inside your chest. You hold back your participation, keeping your smallness private rather than showing it to the street. The neighbours still pass judgement, but you no longer feel the sting of their cool gaze."
+        },
+        "second": {
+          "en": "The neighbours are distracted or unclear about their rules. You still feel small in the crowd, but their judgement is muddled and does not land with weight. The community lacks the sharp focus that usually makes you feel so unseen."
+        },
+        "both": {
+          "en": "The celebration is stalled and the neighbours are too busy with their own private doubts to notice you. The street feels quiet and disconnected. Walk to the corner shop and say hello to one person to break the stillness."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the part of you that believes joy requires permission from the crowd. You shrink your own vitality to fit the community's narrow definition of belonging. This keeps you safe but leaves your inner life starved of recognition. You wait for the neighbours to validate your existence before you allow yourself to celebrate."
+      }
+    },
+    {
+      "first": "swords14",
+      "second": "wands04",
+      "title": {
+        "en": "Clear bills meet physical roots"
+      },
+      "keywords": {
+        "en": [
+          "Sharp mental focus",
+          "Money and vigour",
+          "Grounded in the home"
+        ]
+      },
+      "summary": {
+        "en": "You cut through the confusion of the monthly bills with a clear, far-sighted mind. The sharp clarity lets you see exactly where the money goes and who gets paid. That financial order gives you the drive to fix the leaky tap and finally enjoy the home you have secured."
+      },
+      "negative": {
+        "en": "You treat your home like a ledger, counting every cost instead of living in it. The bills are paid, but the joy feels calculated rather than felt."
+      },
+      "advice": {
+        "en": "Sign the final payment for the repair today. Then step outside and touch the soil of your plot to feel the result of your work."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your mental clarity is delayed or turned inward, so the bills remain confusing. You doubt your own motives for spending, questioning every small cost. The physical roots stay shallow because you cannot see the full picture of your finances."
+        },
+        "second": {
+          "en": "The money comes in, but the celebration is thin or forced. You have the vigour to work, but not the joy to rest. The home feels like a place of duty rather than a place of reward."
+        },
+        "both": {
+          "en": "The bills are unpaid and your drive is low, so the home feels heavy and stagnant. You are trapped in a cycle of worry and fatigue. Open the window and let fresh air into the room to start clearing the dust."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a fortress of logic to protect the inner self from the chaos of material life. You think that if you manage the money perfectly, you will finally be safe to feel joy. This strategy works until the joy becomes another item on your list to manage, draining the life from your home."
+      }
+    }
+  ]
+}

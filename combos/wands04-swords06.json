@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "swords06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "swords06",
+      "title": {
+        "en": "Celebration fades into quiet company"
+      },
+      "keywords": {
+        "en": [
+          "Celebration fatigue",
+          "Shared silence",
+          "Fading social battery"
+        ]
+      },
+      "summary": {
+        "en": "You feel small within a noisy gathering that moves faster than you can keep up. The noise and the expectations leave you drained rather than refreshed. You drift towards a friend who offers quiet understanding without demanding a performance."
+      },
+      "negative": {
+        "en": "You stay in the crowd until the exhaustion becomes resentment. You pull away from everyone because the social demand feels like a weight you cannot lift."
+      },
+      "advice": {
+        "en": "Step out of the main gathering for ten minutes. Find one person who listens without trying to pull you back into the centre of things."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration feels delayed or stuck in your mind while the social pressure continues. You want to rest but feel trapped in the routine. You finally find that quiet friend, but the fatigue lingers in your shoulders."
+        },
+        "second": {
+          "en": "The quiet friendship feels disconnected or too distant to help. You seek that calm connection but find it elusive. The relief you hoped for remains out of reach."
+        },
+        "both": {
+          "en": "The social event is postponed and the quiet friendship feels stalled. You wait for both to resolve themselves. Send a simple text to that friend to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that feels inadequate when surrounded by confident people. It whispers that you are less valuable because you do not perform with equal vigour. This creates a private fear that you are merely an observer in your own life."
+      }
+    },
+    {
+      "first": "swords06",
+      "second": "wands04",
+      "title": {
+        "en": "Quiet resolution builds a stronger club"
+      },
+      "keywords": {
+        "en": [
+          "Clear communication",
+          "Shared purpose",
+          "Stable foundation"
+        ]
+      },
+      "summary": {
+        "en": "You finally speak your point clearly to the neighbours in your street. The conversation clears the air and removes old misunderstandings. You return home feeling proud of the practical progress you made together."
+      },
+      "negative": {
+        "en": "You carry your prejudices into the meeting and block the real solution. The community moves forward, but you stay stuck in the old grievance."
+      },
+      "advice": {
+        "en": "Write down your main concern before the next meeting. Stick to the facts and listen to the others' responses."
+      },
+      "reversed": {
+        "first": {
+          "en": "The conversation is delayed or held back by hesitation. You know what to say but keep it inside. The misunderstanding remains until you force yourself to speak."
+        },
+        "second": {
+          "en": "The progress feels blocked or incomplete after the talk. You reach the goal but find it lacks the joy you expected. The work feels unfinished."
+        },
+        "both": {
+          "en": "The discussion stalls and the celebration feels muted. You are stuck in the middle without clarity. Schedule a brief call to set a new date."
+        }
+      },
+      "jungian": {
+        "en": "The ego is the part of you that wants to be right and heard. It drives the need to clear the air and fix the problem. The gift is your ability to take charge, but the risk is ignoring the feelings of others in your rush to resolve things."
+      }
+    }
+  ]
+}

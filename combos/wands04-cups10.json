@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "cups10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "cups10",
+      "title": {
+        "en": "Home joy turning to family harmony"
+      },
+      "keywords": {
+        "en": [
+          "Celebration at home",
+          "Family happiness",
+          "Harmony that hides friction"
+        ]
+      },
+      "summary": {
+        "en": "A bright sense of belonging settles over your parents or siblings. The shared joy of the moment pulls you into a wider circle of family affection. That warmth can settle into a smooth, untroubled routine where you stop noticing the small frictions."
+      },
+      "negative": {
+        "en": "The easy harmony becomes a polite mask for unspoken anger or deceit. You let go of your true feelings to keep the peace in the house."
+      },
+      "advice": {
+        "en": "Name one small thing that feels slightly off. Share it with the person you trust most in the family."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration feels stuck or delayed at the family gathering. You stay inside the house, waiting for the happiness to arrive, while the family circle closes around you in a quiet, unspoken way."
+        },
+        "second": {
+          "en": "Your inner joy is there, but the family harmony feels forced or thin. You smile at the table, but the connection does not reach the depths you hoped for."
+        },
+        "both": {
+          "en": "The family celebration is stalled, kept behind closed doors. You need to step outside and call someone to break the quiet."
+        }
+      },
+      "jungian": {
+        "en": "The anima, the inner principle of connection, draws the family together in a web of emotional bonds. This brings a sense of wholeness and belonging to your roots. The shadow side is losing your individual edge in that soft, envelopping unity, where you forget who you are outside the group."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "wands04",
+      "title": {
+        "en": "Friendship fullness finding its rhythm"
+      },
+      "keywords": {
+        "en": [
+          "Idealised friendship",
+          "Shared goals reached",
+          "Vigour in the routine"
+        ]
+      },
+      "summary": {
+        "en": "You see your friendship as a perfect, harmonious bond. That idealised view meets the practical work of keeping the connection alive. You put more vigour into your shared projects, turning the dream into a steady, finished habit."
+      },
+      "negative": {
+        "en": "The let's-pretend romanticism drains the life from the friendship. You keep up the appearance of closeness while the real affection fades away."
+      },
+      "advice": {
+        "en": "Plan one specific activity with your friend this week. Focus on the doing, not the feeling."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family harmony feels blocked or turned inward. You hold the friendship tightly but privately, afraid to show the world how much it means."
+        },
+        "second": {
+          "en": "The friendship is solid, but the shared vigour feels delayed or missing. You wait for the spark to return to your routine."
+        },
+        "both": {
+          "en": "The friendship is stalled in a private loop of unspoken expectations. You need to speak one clear wish out loud."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, the hidden part of the self, reveals what you really need from the friend beyond the surface harmony. You confront the gap between your ideal and the reality of their actions. This brings a clearer, more honest connection, forcing you to accept their flaws alongside their virtues."
+      }
+    }
+  ]
+}

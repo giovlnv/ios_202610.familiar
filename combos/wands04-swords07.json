@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "swords07",
+      "title": {
+        "en": "Home comfort hiding your bills"
+      },
+      "keywords": {
+        "en": [
+          "Stable income",
+          "Private savings",
+          "Secret fund"
+        ]
+      },
+      "summary": {
+        "en": "A steady home life keeps the bills paid and the mood warm. You keep one account separate from the shared money, a quiet fund for yourself. This arrangement gives you security without asking your partner for permission."
+      },
+      "negative": {
+        "en": "Your partner thinks you are generous because they do not see the separate account. If they find out, they will feel you did not trust them with the full picture of your finances."
+      },
+      "advice": {
+        "en": "Check your bank statements this week to see how much you have saved. Decide if you want to tell your partner about this private fund before they find out."
+      },
+      "reversed": {
+        "first": {
+          "en": "The home feels stable, but you feel small inside the celebration. You hold back your own financial needs, waiting for someone else to notice them. The quiet fund stays hidden because you are afraid to ask for it."
+        },
+        "second": {
+          "en": "You have the steady income, but you withdraw from your partner instead of sharing it. You keep your money close and your feelings closer, leaving the shared life feeling a bit empty."
+        },
+        "both": {
+          "en": "The home is quiet and the money is tight, but you are both too polite to say why. You wait for the other person to make the first move on the bills. Open the ledger and list the expenses together."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the part of you that wants to run away with the savings. You show a cool head and warm harmony to the world, but this hidden need for escape keeps your partner from knowing your true needs. This shadow protects you from conflict, but it keeps you isolated in your own finances."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "wands04",
+      "title": {
+        "en": "Sneaking out to finish the job"
+      },
+      "keywords": {
+        "en": [
+          "Quiet strategy",
+          "Team success",
+          "Private effort"
+        ]
+      },
+      "summary": {
+        "en": "Hiding true intentions in the local club feels safer than trusting the other members' plan. You work on your part in secret and bring a finished project to the meeting. The club celebrates your contribution and the work moves forward."
+      },
+      "negative": {
+        "en": "Your secret strategy works, but the other members feel left out of the process. They celebrate the result but wonder why you did not let them help, which creates a quiet distance between you."
+      },
+      "advice": {
+        "en": "Share your finished work with the club leader this week. Ask for their feedback so the next project feels like a team effort rather than a solo mission."
+      },
+      "reversed": {
+        "first": {
+          "en": "Feeling stuck in your private scheme, you cannot present your work to the other members. The strategy is delayed, and you worry that your secret effort was for nothing. The club waits for a contribution that is not ready yet."
+        },
+        "second": {
+          "en": "You have a good plan, but the club celebration feels forced or empty. You bring your work forward, but the harmony is not there, and you feel isolated in your success."
+        },
+        "both": {
+          "en": "Your strategy is stalled and the club is not celebrating anything yet. You are both hiding your doubts and the work is unfinished. Put the project on the table and discuss the next steps openly."
+        }
+      },
+      "jungian": {
+        "en": "The ego here is the clever individual who knows better than the crowd. You trust your own cunning to solve the problem, keeping the collective spirit of the club at arm's length. This self-reliance gets the job done, but it prevents you from integrating the community's wisdom into your final result."
+      }
+    }
+  ]
+}
