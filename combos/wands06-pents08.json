@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "pents08",
+      "title": {
+        "en": "Bluster meeting the bench"
+      },
+      "keywords": {
+        "en": [
+          "Community pride",
+          "Quiet craftsmanship",
+          "Public face, private practice"
+        ]
+      },
+      "summary": {
+        "en": "You stand before the neighbours as the confident leader who claims the victory. Your loud confidence masks a shaky foundation, leaving the team unsupported when the noise fades. You turn to your desk to hide behind the steady rhythm of your own tasks, making the club a place where you perform success rather than build it together."
+      },
+      "negative": {
+        "en": "The group feels your emptiness when you demand applause but cannot share the load. You retreat into your craft to avoid the doubt that your public success might be fragile."
+      },
+      "advice": {
+        "en": "Show your team the messy draft before you announce the final result. Let your confidence be built on shared progress, not on their applause."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is turned inward, so you doubt the praise from the group. You feel like a fraud among your neighbours. You throw yourself into the chores to prove you belong, testing your worth through repetitive tasks."
+        },
+        "second": {
+          "en": "The leader is loud, but the group feels the delay in real support. You perform the victory while details stay unfinished. The community moves forward, but you are stuck in preparation, leaving the tasks heavy."
+        },
+        "both": {
+          "en": "The whole dynamic stalls because you hide your doubts and the group hides its needs. You both pretend everything is fine while the chores pile up. Speak one truth to your neighbour this week to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the hidden fear that without the applause you would not know who you are. You wear the wreath to keep this insecurity at bay, mistaking the crowd's attention for your own substance. The risk is that you value the image of competence more than the actual skill. Real growth happens when you let the group see the unpolished self."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "wands06",
+      "title": {
+        "en": "Craft leading to public hope"
+      },
+      "keywords": {
+        "en": [
+          "Mutual support",
+          "Crowned vulnerability",
+          "Private habit, public joy"
+        ]
+      },
+      "summary": {
+        "en": "You meet someone who values the quiet discipline of their daily life. They show you their routine, their small habits, and their steady progress. You feel a sudden surge of hope as they open up about their dreams, allowing the connection to grow because you both respect the effort it takes to be known."
+      },
+      "negative": {
+        "en": "You become impatient when their steady pace does not match your desire for a quick win. You push for the public celebration before the private foundation is solid, making the partner feel judged for taking their time."
+      },
+      "advice": {
+        "en": "Ask about their daily routine and listen without offering a fix. Celebrate the small step they took today, not the grand outcome."
+      },
+      "reversed": {
+        "first": {
+          "en": "The steady partner is blocked, hiding their true skills from you. You sense they are holding back, making you suspicious. You project your need for validation onto them, watching their every move for a sign of success."
+        },
+        "second": {
+          "en": "The partner works hard, but the public hope feels delayed. You want to share joy, but they are absorbed in routine. The connection lacks celebration, leaving you feeling like an outsider."
+        },
+        "both": {
+          "en": "Both of you are stuck in your own private worlds, missing the chance to connect. The chores feel lonely and the hope feels thin. Reach out with a simple question about their day to bridge the gap."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks recognition through the partner's steady effort, while the anima offers the hope of being truly seen. You look to their discipline to feel whole, mistaking their routine for your own worth. The gift is learning patience; the risk is using their effort to feed your vanity. Let their routine be theirs, and yours be yours."
+      }
+    }
+  ]
+}
