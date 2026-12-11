@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "pents03",
+      "title": {
+        "en": "The view from the high wall"
+      },
+      "keywords": {
+        "en": [
+          "Arrogance in the club",
+          "Skilled labour",
+          "The solitary leader"
+        ]
+      },
+      "summary": {
+        "en": "You stand apart from the group because you believe you have outgrown it. Your success has built a wall around your role, leaving you bored and indecisive about the next step. You look towards the community's craft, seeing the skilled work you could do, but you stay on the rampart until the moment arrives."
+      },
+      "negative": {
+        "en": "The group sees your distance as arrogance rather than wisdom. You miss the chance to contribute because you are too busy judging the quality of their work."
+      },
+      "advice": {
+        "en": "Step down from the wall and join the project. Offer your specific skill to the team instead of watching from above."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your distance turns inward, so the boredom feels like a private failure. The community moves forward without you, and you realise the decision you delayed is now overdue."
+        },
+        "second": {
+          "en": "The skilled work begins, but the collaboration feels shallow. You struggle to find your true place in the group, and the project lacks the depth you expected."
+        },
+        "both": {
+          "en": "The whole situation stalls because you are hiding your indecision from the team. Book a meeting to admit where you stand and ask for a clear task."
+        }
+      },
+      "jungian": {
+        "en": "The ego inflates when it mistakes its vantage point for its entire world. You protect a self-image of independent mastery, but this blocks the authentic connection required for real craft. The risk is becoming a figurehead who watches life rather than living it. You must let go of the need to be seen as superior to find true belonging."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "wands02",
+      "title": {
+        "en": "The craft that leaves you empty"
+      },
+      "keywords": {
+        "en": [
+          "Hidden talent revealed",
+          "Boredom in the studio",
+          "The finished masterpiece"
+        ]
+      },
+      "summary": {
+        "en": "You uncover a talent in your hobby and pour your skill into the work. The project comes together beautifully, earning praise and renown from your circle. Yet, once the stone is carved, you feel a quiet sadness, wondering if this achievement is enough to satisfy your deeper desire for the unknown."
+      },
+      "negative": {
+        "en": "The routine of polishing the work becomes a cage. You fear that if you stop perfect, the magic will disappear, so you never explore new directions."
+      },
+      "advice": {
+        "en": "Finish the current piece and then step away from it for a day. Look at the horizon to see what new path the work might open."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your hidden talent stays buried, so the work feels like a chore rather than a calling. You lack the confidence to show your progress to others."
+        },
+        "second": {
+          "en": "The new direction feels delayed or blocked. You hesitate to leave the comfort of your known skill, so the project loses its momentum."
+        },
+        "both": {
+          "en": "The whole creative process feels stuck because you are afraid to show your imperfect work. Send one photo of your progress to a friend today."
+        }
+      },
+      "jungian": {
+        "en": "The shadow emerges when the conscious identity is tied only to external recognition. You build a safe self-image through skilled labour, but this hides the wilder, uncertain part of yourself that craves risk. The gift is stability, but the cost is a life that feels too small. You must allow yourself to be a beginner again."
+      }
+    }
+  ]
+}

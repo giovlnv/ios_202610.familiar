@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "pents12",
+      "title": {
+        "en": "Planning the home life"
+      },
+      "keywords": {
+        "en": [
+          "Shared ambition",
+          "Domestic order",
+          "Turning vision into routine"
+        ]
+      },
+      "summary": {
+        "en": "You and your partner have a big plan for your home, perhaps saving for a renovation or planning a move. Your partner focuses on the small steps, paying the bills and keeping the house in order. This balance means your big dream finally gets the practical support it needs to grow."
+      },
+      "negative": {
+        "en": "The planning phase drags on while your partner works in silence, resentful that you do not share the load. The gap between your vision and their reality creates distance in the home."
+      },
+      "advice": {
+        "en": "Sit down and agree on one specific task for this week. Share the small chores so the big plan feels like a team effort."
+      },
+      "reversed": {
+        "first": {
+          "en": "The vision feels small, as if you are waiting for permission to start the home project. Your partner keeps doing the daily work, but without your enthusiasm, the effort feels aimless."
+        },
+        "second": {
+          "en": "You have a clear idea for the home, but your partner becomes rigid about how things are done. They stick to their routine even when it no longer fits your plan."
+        },
+        "both": {
+          "en": "The plan is stalled and the routine is stagnant. You are both waiting for the other to move. Write down one small change to the household routine and do it today."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to control the home through a fixed plan, but the shadow is the fear that the daily grind will swallow the dream. You project your ambition onto the house, treating it as a monument rather than a living space. The gift is clarity; the risk is losing your humanity in the pursuit of perfection."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "wands02",
+      "title": {
+        "en": "Breaking out of the routine"
+      },
+      "keywords": {
+        "en": [
+          "Stalled business",
+          "New markets",
+          "From routine to choice"
+        ]
+      },
+      "summary": {
+        "en": "Your small business has become a routine of steady work, but you feel trapped by your role. You look out at the wider market and see new opportunities you have been ignoring. The decision to expand is ripe, but it requires stepping out of your comfort zone."
+      },
+      "negative": {
+        "en": "You mistake your current model for the whole reality, refusing to see that the market has changed. Your rigidity keeps you safe but stops you from growing."
+      },
+      "advice": {
+        "en": "Take one hour this week to research a new market or product. Do not commit yet, but let your mind wander beyond the daily grind."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine is blocked, and you feel stuck in the daily work without seeing the point. You are turning inward, doubting your skills and your role."
+        },
+        "second": {
+          "en": "You are ready to make a choice about the business, but the decision is delayed. You keep looking at the map but do not take the step."
+        },
+        "both": {
+          "en": "The business is stagnant and the vision is vague. You are hiding in the work to avoid the decision. Pick one small risk to test in the market this week."
+        }
+      },
+      "jungian": {
+        "en": "The introversion of libido turns your attention inward, making you retreat into the safety of your own competence. You hoard your skills and your proven methods, fearing that the unknown market will take them away. This inward focus protects you from failure but leaves you isolated in your success. The gift is depth; the risk is becoming a closed system that no longer feeds the world."
+      }
+    }
+  ]
+}

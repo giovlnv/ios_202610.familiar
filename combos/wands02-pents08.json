@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "pents08",
+      "title": {
+        "en": "Arrogance in the workshop"
+      },
+      "keywords": {
+        "en": [
+          "Trapped by success",
+          "One-sided view",
+          "Skill without soul"
+        ]
+      },
+      "summary": {
+        "en": "Comfortable routines at the office now feel like a cage. You keep doing the same tasks while the decision to change sits heavy on your desk. You apply your skill to the job but ignore the larger purpose behind it."
+      },
+      "negative": {
+        "en": "Your pride in your current position stops you from seeing other options. You treat your colleagues as mere tools for your own comfort rather than partners."
+      },
+      "advice": {
+        "en": "Speak to a colleague about a new project. Step out of your usual routine for one hour to look at the wider team goals."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hesitation keeps you stuck in the office long after the tasks are done. You hold back your ideas because you fear they are not good enough, so you settle for the safe choice."
+        },
+        "second": {
+          "en": "Your careful tasks feel like a chore rather than a craft. You finish the report but miss the point of why it matters to the department."
+        },
+        "both": {
+          "en": "The whole process feels slow and private, with no one noticing your effort. Ask your manager for clear feedback on your next task to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego becomes inflated by its own small victories, mistaking the office for the whole world. This confidence gives you stability but blinds you to the shadow of your own potential. You must look beyond the desk to see who you really are and what you truly want."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "wands02",
+      "title": {
+        "en": "Support that leads out"
+      },
+      "keywords": {
+        "en": [
+          "Mutual growth",
+          "Shared ambition",
+          "Friendship as foundation"
+        ]
+      },
+      "summary": {
+        "en": "You rely on a friend who helps you refine your daily habits. This steady support gives you the confidence to look further ahead. You decide to take a bigger step in your career with their encouragement."
+      },
+      "negative": {
+        "en": "You become too dependent on their routine to make your own choices. The friend may resent the time they spend helping you build your empire."
+      },
+      "advice": {
+        "en": "Share your big goal with your friend this week. Ask them to help you plan the first small step towards that new direction."
+      },
+      "reversed": {
+        "first": {
+          "en": "The help you receive feels delayed or half-hearted. You struggle to see how their support can lead to your bigger plans."
+        },
+        "second": {
+          "en": "Your friend holds back their ambition while you focus on the details. The partnership stalls because you are not aiming at the same target."
+        },
+        "both": {
+          "en": "The support remains stuck in small tasks without leading to any real change. Write down one specific way you can help each other this month."
+        }
+      },
+      "jungian": {
+        "en": "The anima appears as the inner guide that connects your practical work to your deeper desires. This connection allows you to integrate your public success with your private needs. Without it, your achievements feel empty and lonely, leaving you isolated in your daily grind while missing the bigger picture."
+      }
+    }
+  ]
+}

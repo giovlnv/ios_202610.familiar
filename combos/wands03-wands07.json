@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "wands07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "wands07",
+      "title": {
+        "en": "Vision held by vigilance"
+      },
+      "keywords": {
+        "en": [
+          "Clear purpose",
+          "Defending the plan",
+          "Standing ground at work"
+        ]
+      },
+      "summary": {
+        "en": "You know exactly why you are here and what you want from your career. This clarity turns into a sharp focus on the daily tasks that protect your progress. You hold your position at the desk, keeping your colleagues on track while you look towards the next horizon."
+      },
+      "negative": {
+        "en": "The adrenaline of the struggle can make you overactive and tired. You might defend every small detail instead of letting the bigger project breathe."
+      },
+      "advice": {
+        "en": "Write down the one task that matters most today. Do it before you check your messages or join the meeting."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision feels blocked, so you cannot see where the career is going. You stay in the office, working hard but unsure if it leads anywhere. The lack of direction makes the daily defence feel pointless."
+        },
+        "second": {
+          "en": "You have the plan, but the defence is delayed or weak. A colleague pushes back on your idea and you let it go too easily. The project stalls because you do not hold the line."
+        },
+        "both": {
+          "en": "Both the vision and the defence are stuck. You feel the weight of the work but cannot move or protect it. Send a clear email to set the next deadline."
+        }
+      },
+      "jungian": {
+        "en": "The ego must integrate the shadow of ambition with the reality of daily work. You bring your conscious goals into the messy centre of the office, creating a whole person who can act instead of a dreamer who only looks out. This integration requires you to face the fear that your vision is too big for your current resources and that you must grow into it."
+      }
+    },
+    {
+      "first": "wands07",
+      "second": "wands03",
+      "title": {
+        "en": "Control gives way to learning"
+      },
+      "keywords": {
+        "en": [
+          "Defensive habit",
+          "Making peace with the past",
+          "Opening the mind"
+        ]
+      },
+      "summary": {
+        "en": "You fight to keep your study routine perfect and your notes in order. This need for control eventually fades as you accept the memories that distract you. You sit with your books and let the old feelings drift past like boats on a river."
+      },
+      "negative": {
+        "en": "The control complex stops you from learning what you actually need. You argue with the material instead of absorbing it, and the struggle becomes a wall between you and the knowledge."
+      },
+      "advice": {
+        "en": "Open your textbook and read one page without checking your phone. Let your mind wander if it needs to, then return to the text."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defence is turned inward, so you doubt your ability to learn. You feel the pressure but cannot focus on the books. The struggle happens in your head, not at the desk."
+        },
+        "second": {
+          "en": "You have the emotional maturity to accept the past, but the defence is delayed. You hesitate to start the new chapter because you are still guarding your old way of thinking. The learning stalls."
+        },
+        "both": {
+          "en": "Both the defence and the acceptance are blocked. You feel stuck between holding on and letting go. Write down what you are afraid to forget."
+        }
+      },
+      "jungian": {
+        "en": "The mask of the perfect student hides the shadow of insecurity about your true abilities. You defend your grades to keep the image intact, but this blocks genuine growth. Dropping the guard allows the true self to learn from experience rather than performance, leading to a more authentic sense of competence."
+      }
+    }
+  ]
+}

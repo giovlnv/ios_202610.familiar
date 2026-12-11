@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "wands10",
+      "title": {
+        "en": "Leaving a heavy house behind"
+      },
+      "keywords": {
+        "en": [
+          "The exit",
+          "Sharing the load",
+          "Forward motion"
+        ]
+      },
+      "summary": {
+        "en": "You have packed your bags and booked the ticket, but you are dragging the kitchen sink with you. The move out of the city feels like running away from the problems that still sit in your old flat. You will arrive in the new place only to find yourself carrying the same heavy box of responsibilities."
+      },
+      "negative": {
+        "en": "You flee forward without checking what is in your hands, so the new address will not fix the habit of taking on everything yourself. You end up exhausted in a new room with the same old stress."
+      },
+      "advice": {
+        "en": "Call a friend and ask them to help you carry the heaviest boxes. Leave the old photo albums in the box you donate."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ticket is in your pocket but you cannot bring yourself to walk out the door. You stay in the old flat, ignoring the new opportunity, while the weight of your chores piles up. The move stalls because you are too afraid to let go."
+        },
+        "second": {
+          "en": "You have packed and you are ready to leave, but the new place feels wrong or the timing is off. You arrive but cannot settle, so you start unpacked boxes again. The direction is unclear and you wander."
+        },
+        "both": {
+          "en": "You are stuck in the hallway, neither leaving nor staying. The boxes are packed but no one is helping and the car is not ready. Clear one box and put it in the car."
+        }
+      },
+      "jungian": {
+        "en": "The ego is trying to escape its current situation by changing the scenery, but it has not integrated the shadow of its own habits. The person expects the new city to be different, yet they carry their old self right through the door. This creates a risk where the outer life changes but the inner burden remains exactly the same."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "wands03",
+      "title": {
+        "en": "Finding your purpose in the work"
+      },
+      "keywords": {
+        "en": [
+          "The grind",
+          "Clarity at last",
+          "Knowing why"
+        ]
+      },
+      "summary": {
+        "en": "You are bent over your desk, managing the team and the deadlines, and you wonder why you took so many on. The pressure from colleagues has grown until you cannot see the project for the pile of tasks. You finally look up and realise that this heavy workload is the only way to build the career you actually want."
+      },
+      "negative": {
+        "en": "You keep working because you are afraid to stop, not because you see the value, so the vision becomes a blur behind the daily emails. You burn out before the goal comes into focus."
+      },
+      "advice": {
+        "en": "Write down the one project that matters most and tell the others it can wait until next month."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel the weight of the office tasks but you are hiding from them in your inbox. You avoid the meetings where the real decisions happen. The load feels private and heavy because you are not sharing it."
+        },
+        "second": {
+          "en": "You are carrying the heavy load of the project, but you are not sure why you are doing it. The vision for the future is foggy and you keep working without a clear direction. The effort feels empty."
+        },
+        "both": {
+          "en": "You are stuck in the busy work without seeing the point. The team is exhausted and no one knows where the project is going. Step back and write the main goal on a whiteboard."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that believes your worth is defined by how much you can endure. You hide your fatigue behind a mask of competence, letting the workload grow until it becomes an identity. This process invites you to recognise that you are not your burden, and to let the true self emerge from behind the heavy load."
+      }
+    }
+  ]
+}

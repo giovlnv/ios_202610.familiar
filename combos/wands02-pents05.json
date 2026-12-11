@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "pents05",
+      "title": {
+        "en": "Planning from a distance"
+      },
+      "keywords": {
+        "en": [
+          "Separate lives",
+          "Long term view",
+          "Quiet distance"
+        ]
+      },
+      "summary": {
+        "en": "You keep a clear plan for your home life, watching how things fit together from your own high vantage point. You mistake this mental map for the reality of the people living with you, assuming they share your quiet focus. The result is a comfortable but distant arrangement where you remain independent while others feel excluded from your centre."
+      },
+      "negative": {
+        "en": "You cling to your own way of seeing things, ignoring the needs of your housemates until they feel shut out. This refusal to compromise creates a quiet loneliness that grows heavier with every unspoken decision."
+      },
+      "advice": {
+        "en": "Step down from your high ground and ask your family what they truly need. Share your plans with them before you act alone."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision of the home life is stuck or turned inward, so you keep your plans to yourself. The people you live with sense this withdrawal but cannot reach you, deepening the feeling of isolation."
+        },
+        "second": {
+          "en": "You hold your clear plan, but the connection to your housemates becomes delayed or thin. They do not see the light of your attention, and your independence feels more like abandonment than choice."
+        },
+        "both": {
+          "en": "Both your plan and your connection to the home are stalled, leaving everyone in a quiet standstill. Put your map down and simply sit at the table with them."
+        }
+      },
+      "jungian": {
+        "en": "The ego here is the capable planner who keeps the household running smoothly from a distance. You hide your fear of being overwhelmed by this role, presenting a calm exterior while the inner world feels cold. This self-image protects you from conflict but keeps your housemates at arm's length, preventing true intimacy."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "wands02",
+      "title": {
+        "en": "Rebuilding through friendship"
+      },
+      "keywords": {
+        "en": [
+          "Shared lack",
+          "New ambition",
+          "Friendship goals"
+        ]
+      },
+      "summary": {
+        "en": "You and a friend have grown used to a period of lack, walking through the cold of your shared struggle without noticing the support available. You ignore their offer of help, letting pride keep you in discord until the hardship feels permanent. This shared resilience then becomes the foundation for a big joint goal, turning your mutual need into a powerful partnership."
+      },
+      "negative": {
+        "en": "You let the feeling of ruin take root, refusing to see that your friend has been trying to reach you. This stubborn isolation wastes your combined strength and keeps you both stuck in the cold."
+      },
+      "advice": {
+        "en": "Look up from your own struggle and accept the help your friend offers. Pool your resources and start planning that project you have both been too tired to name."
+      },
+      "reversed": {
+        "first": {
+          "en": "The lack is blocked or turned inward, so you feel isolated even when your friend is near. You mistake this private sadness for the whole truth of your friendship."
+        },
+        "second": {
+          "en": "You have overcome the hardship, but your move towards big goals feels delayed or too small. The ambition is there, but you hesitate to share it with your friend."
+        },
+        "both": {
+          "en": "Both your struggle and your ambition are stalled, leaving the friendship in a quiet limbo. Pick up the phone and suggest a coffee to restart the momentum."
+        }
+      },
+      "jungian": {
+        "en": "The shadow in this friendship is the part of you that believes you must suffer alone to be worthy. You project this fear onto your friend, seeing their help as pity rather than partnership. Recognising this shadow allows you to accept their support and build a shared future."
+      }
+    }
+  ]
+}

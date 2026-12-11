@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "wands08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "wands08",
+      "title": {
+        "en": "Vision rushing past the bills"
+      },
+      "keywords": {
+        "en": [
+          "Expanded horizons",
+          "Swift payments",
+          "Ignoring the ledger"
+        ]
+      },
+      "summary": {
+        "en": "You have already sent your invoices and expanded your reach to new clients. The money is moving fast towards your account, arriving in a swift wave of activity. Yet you ignore the small bills piling up on the desk behind you, assuming the big payments will cover everything."
+      },
+      "negative": {
+        "en": "The big payments arrive, but the rent is still late because you missed the smaller invoices. You flee forward into new contracts while the foundation cracks."
+      },
+      "advice": {
+        "en": "Stop chasing the new client for one hour. Sit down and sort the unpaid invoices on your desk."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision is delayed; the new contracts are stuck in negotiation. The money arrives slowly, but you still ignore the bills waiting at home."
+        },
+        "second": {
+          "en": "You see the real motives behind the payments, but the arrival is blocked. The money is stuck in transit, leaving you with the unpaid bills you already knew about."
+        },
+        "both": {
+          "en": "Both the expansion and the payments are stalled. You feel the pressure of the bills but cannot act. Open the top envelope on the pile and make one call."
+        }
+      },
+      "jungian": {
+        "en": "The ego mistakes speed for stability. You believe that if you keep moving towards the new horizon, the old debts will vanish on their own. This projection hides the shadow of your financial neglect, making you feel superior to those who count every penny. The gift is clarity, but the risk is living in a mirage."
+      }
+    },
+    {
+      "first": "wands08",
+      "second": "wands03",
+      "title": {
+        "en": "Speed finding its direction"
+      },
+      "keywords": {
+        "en": [
+          "Swift news",
+          "Clear motives",
+          "Integrated goals"
+        ]
+      },
+      "summary": {
+        "en": "Exciting news arrives from the office, bringing a sudden burst of good vibrations. You stop to ask why this opportunity matters to you, rather than taking it on autopilot. You align the new role with your long-term career plan."
+      },
+      "negative": {
+        "en": "Jealousy flares when a colleague gets the same swift promotion. You take the offer without checking if it fits your actual skills."
+      },
+      "advice": {
+        "en": "Write down your true motive for accepting the offer. Check if the daily tasks match your strengths."
+      },
+      "reversed": {
+        "first": {
+          "en": "The news is delayed, leaving you in limbo at work. You finally ask what you really want, but the timing feels wrong."
+        },
+        "second": {
+          "en": "The swift news arrives, but you turn inward and doubt your own motives. You question whether the new role is truly for you."
+        },
+        "both": {
+          "en": "The news is stuck and your motives are confused. You feel the pressure but cannot decide. Talk to one trusted colleague about your real goals."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that without the new role you are stagnant. You chase the swift news to outrun the boredom of your current desk. Integrations happens when you accept that growth requires staying put to do the work. The gift is renewed purpose, but the risk is running in circles."
+      }
+    }
+  ]
+}

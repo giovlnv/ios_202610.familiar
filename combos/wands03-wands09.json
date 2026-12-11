@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "wands09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "wands09",
+      "title": {
+        "en": "Vision meets the defensive line"
+      },
+      "keywords": {
+        "en": [
+          "Enterprise under pressure",
+          "Defending the expansion",
+          "The cost of reaching out"
+        ]
+      },
+      "summary": {
+        "en": "You push projects forward to widen your reach, but the effort leaves you exhausted and on edge. You keep your guard up because you fear the new ground will collapse before you secure it. Your colleagues sense your tension and hesitate to approach your desk."
+      },
+      "negative": {
+        "en": "You flee forward to avoid dealing with the root of your fatigue. The constant vigilance makes you seem unapproachable to the team."
+      },
+      "advice": {
+        "en": "Lower your guard with one trusted colleague. Share the specific worry keeping you tense instead of holding it all in."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision feels delayed or stuck, so you retreat into a defensive posture. You wait for the returns from your investments without moving, guarding an empty ledger."
+        },
+        "second": {
+          "en": "You maintain your hard-won position, but your expansion is blocked or misdirected. You hold the line but miss the opportunity to connect."
+        },
+        "both": {
+          "en": "Both the drive to expand and the need to defend are stalled. You sit in your office waiting for a call that never comes, paralysed by doubt. Pack your bag and walk to the shop for a coffee to reset your mind."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to integrate the new horizons with its old fears. You build a fence around your ambitions to protect a fragile sense of self, mistaking isolation for safety. This keeps you safe but stops you from growing. You mistake the shadow of your vulnerability for strength."
+      }
+    },
+    {
+      "first": "wands09",
+      "second": "wands03",
+      "title": {
+        "en": "Wounded resilience opens the gate"
+      },
+      "keywords": {
+        "en": [
+          "Courage in community",
+          "Shared horizons",
+          "Trust after the fight"
+        ]
+      },
+      "summary": {
+        "en": "You carry a quiet emotional wound from past clashes with your neighbours or club members. You decide to step forward and invite them to share in a new venture. Your vulnerability turns a defensive habit into a bridge for cooperation."
+      },
+      "negative": {
+        "en": "You let your old fear dictate who gets to join your circle. You assume everyone wants to fight, so you exclude them before they even speak."
+      },
+      "advice": {
+        "en": "Invite one person you distrust to help with a small task. Let their actions prove them wrong."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your resilience is turned inward, so you feel the wound but hide it from the group. You stay silent while the community moves forward without you."
+        },
+        "second": {
+          "en": "You stand your ground, but your attempt to expand is too little or delayed. Your neighbours wait for you to make the first move, and the moment passes."
+        },
+        "both": {
+          "en": "Both your defence and your expansion are kept private. You feel the sting of isolation but lack the attention to reach out. Write a short message to the group chat to signal you are ready."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the warrior keeps you separate from the collective. You project your past conflicts onto your neighbours, seeing enemies where there are only fellow travellers. Opening up allows the mask to soften and the true self to connect. This integration heals the old hurt."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "wands06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "wands06",
+      "title": {
+        "en": "Vision leading to public acclaim"
+      },
+      "keywords": {
+        "en": [
+          "Community celebration",
+          "Forward momentum",
+          "Public recognition"
+        ]
+      },
+      "summary": {
+        "en": "You rush through the neighbourhood projects to reach the next milestone, ignoring the small repairs needed at home. Your drive for the big community win makes you overlook the quiet support of your neighbours. You cross the finishing line to applause, but you realise you left the helpers behind."
+      },
+      "negative": {
+        "en": "You chase the headline success while your local circle feels neglected. The applause fades quickly because you did not stay to build the relationship."
+      },
+      "advice": {
+        "en": "Pause after the big win to thank your neighbours personally. Keep one foot in the present moment instead of rushing to the next horizon."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel stuck in your local routine and cannot see the path to the wider community. Your desire for recognition is delayed, leaving you waiting for a celebration that never arrives."
+        },
+        "second": {
+          "en": "The community success arrives but feels hollow or unearned. You struggle to accept the praise because you never fully committed to the local groundwork."
+        },
+        "both": {
+          "en": "Your vision and your victory are both turned inward. You celebrate alone in your head while the neighbourhood moves on without you. Go for a walk and say hello to one person today."
+        }
+      },
+      "jungian": {
+        "en": "The ego expands through external validation, treating the community as a backdrop for personal achievement rather than a shared home. This drive fuels ambition but risks losing touch with the inner self that needs rest and genuine connection. The gift is bold leadership; the risk is becoming a hollow statue of success."
+      }
+    },
+    {
+      "first": "wands06",
+      "second": "wands03",
+      "title": {
+        "en": "Confidence opening new horizons"
+      },
+      "keywords": {
+        "en": [
+          "Relocation success",
+          "Self-belief",
+          "New partnerships"
+        ]
+      },
+      "summary": {
+        "en": "You arrive in the new city with a bright smile and a clear plan for your career. Your confidence attracts colleagues who want to work with you on fresh projects. You trade the familiar streets for a wider network of business contacts and new opportunities."
+      },
+      "negative": {
+        "en": "Your self-belief might blind you to the practical costs of moving. You could overextend yourself in the new market before you have settled into your home."
+      },
+      "advice": {
+        "en": "Use your current momentum to sign one new business contract this week. Keep your living space simple while you explore the new city."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence in the move is shaken by a small setback. You doubt your decision to leave the old city and hesitate to meet new contacts."
+        },
+        "second": {
+          "en": "The move happens, but the new opportunities feel distant or out of reach. You struggle to establish your professional identity in the new location."
+        },
+        "both": {
+          "en": "You feel like an outsider in the new city and your business plans are stalled. Stay in your flat and review your relocation checklist one more time."
+        }
+      },
+      "jungian": {
+        "en": "The ego rides the horse of vitality into unknown territory, claiming the new city as its own. This integration of will and environment brings expansion, but risks inflation if you forget you are still a newcomer. The gift is bold discovery; the risk is forgetting where you came from."
+      }
+    }
+  ]
+}

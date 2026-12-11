@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "pents07",
+      "title": {
+        "en": "Planning the learning path"
+      },
+      "keywords": {
+        "en": [
+          "Strategic study",
+          "Long term goals",
+          "Choosing the right method"
+        ]
+      },
+      "summary": {
+        "en": "You are mapping out your studies with clear intent, weighing two different courses or tutors. The initial excitement of a new skill settles into a steady routine of daily practice. You are building a foundation that will support your career for years to come."
+      },
+      "negative": {
+        "en": "Comparison paralysis wastes time and leaves your ambition floating in the air. You hesitate so long that the window for starting closes."
+      },
+      "advice": {
+        "en": "Pick one course and commit to the syllabus for a month. Track your progress weekly to see if the effort is paying off."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your study plan feels delayed or stuck in your head. You have the vision but the daily practice is lagging behind. The course you chose feels wrong, but you are too afraid to switch."
+        },
+        "second": {
+          "en": "You have a solid plan, but the results are not appearing as quickly as you hoped. You are checking your notes constantly, worried that the growth is too slow."
+        },
+        "both": {
+          "en": "The whole learning process is stalled because you are unsure of your direction. Write down exactly what you want to achieve and pick the simplest first step to break the inertia."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to master the world through a structured system of knowledge. You build a clear identity as the student to feel in control of your future. The risk is that you value the map of your studies more than the actual learning experience."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "wands02",
+      "title": {
+        "en": "Weary progress and new choices"
+      },
+      "keywords": {
+        "en": [
+          "Creative burnout",
+          "Stalled project",
+          "Seek a fresh angle"
+        ]
+      },
+      "summary": {
+        "en": "You are tired of a creative project that has lost its meaning, staring at work that feels repetitive. The boredom of having mastered the basics makes the next step feel like a heavy burden. You are looking at the horizon for a new direction to take your art."
+      },
+      "negative": {
+        "en": "You stay in the familiar groove because the fear of starting something new is paralysed. The project becomes a cage where you perform well but feel nothing."
+      },
+      "advice": {
+        "en": "Step away from the main piece for a few days. Sketch three completely different ideas to find a spark of genuine interest."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are doubting the value of the work you have already put in. The tiredness is turning inward, making you feel like your creative efforts are wasted."
+        },
+        "second": {
+          "en": "You see a new creative direction, but you are holding back from committing to it. The choice feels risky, so you keep looking without moving forward."
+        },
+        "both": {
+          "en": "The project is stuck in a private loop of doubt and indecision. Share your current draft with one trusted friend to get an outside perspective."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear that without the struggle you have no identity. You cling to the familiar craft even though it no longer feeds your spirit. The mask of the dedicated artist hides a deep exhaustion that demands a change in direction. You must accept that letting go of the old form allows the true self to emerge."
+      }
+    }
+  ]
+}

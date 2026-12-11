@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "pents01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "pents01",
+      "title": {
+        "en": "Planning a shared venture"
+      },
+      "keywords": {
+        "en": [
+          "Steady friendship goals",
+          "Speedy intelligence",
+          "A tangible plan"
+        ]
+      },
+      "summary": {
+        "en": "You and a friend have set your sights on a big project and are mapping out the steps. You weigh the practical side with quick thinking to see if the idea holds water. The result is a concrete plan that gives your shared ambition a real shape."
+      },
+      "negative": {
+        "en": "Focusing so much on the strategy can make you forget to check in with each other. The friendship feels like a business meeting rather than a bond."
+      },
+      "advice": {
+        "en": "Schedule a proper chat about the money and the work before you start. Write the main points down so neither of you misses a detail."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your friendship feels stuck in the planning phase, with big goals never starting. You hold back the decision to move forward, leaving the project in limbo. The other friend waits for you to commit."
+        },
+        "second": {
+          "en": "The plan itself is flawed or unrealistic, failing to match the intelligence you applied. You have the quick thinking, but the tangible result is thin or missing. The shared venture lacks the solid ground it needs to succeed."
+        },
+        "both": {
+          "en": "The whole project is stalled, stuck in your heads and out of sight. You are both waiting for the other to make the first real move. Pick one small task and do it today to break the deadlock."
+        }
+      },
+      "jungian": {
+        "en": "The ego takes charge here, treating the friendship as a tool for achievement. You construct a mask of the capable planner, ensuring the venture looks good on paper. This brings order and success, but risks reducing the other person to a resource in your grand design."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "wands02",
+      "title": {
+        "en": "Comfort turning into a cage"
+      },
+      "keywords": {
+        "en": [
+          "Clinged to security",
+          "Selfish comfort",
+          "A lonely view"
+        ]
+      },
+      "summary": {
+        "en": "The home has become so comfortable and safe that you stopped growing. You cling to your own habits and mistrust anyone who wants to change the routine. You look out at the world from your safe house, deciding that staying put is the only sensible choice."
+      },
+      "negative": {
+        "en": "You isolate yourself in a bubble of your own making, refusing to see how the world has moved on. The comfort becomes a wall that keeps out new life and fresh perspectives."
+      },
+      "advice": {
+        "en": "Open a window and look at what is happening outside your door. Invite one person in who challenges your routine, even if it feels slightly uncomfortable at first."
+      },
+      "reversed": {
+        "first": {
+          "en": "The security you built is shaky, and you feel it deep down but ignore it. You cling to the idea of comfort without actually having the peace. The home feels like a waiting room for a life that never starts."
+        },
+        "second": {
+          "en": "Your view of the home is too narrow, mistaking your small routine for the whole world. You have the security, but you are too stuck in your head to enjoy it. You see only the walls, missing the wider life that could fit inside."
+        },
+        "both": {
+          "en": "The home is stagnant, with everyone stuck in their own private worries. You have the potential for comfort, but you keep it turned inward and unused. Clear one shared space to remind everyone that you live together."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the self appears as a selfish hoarding of security. You protect your inner world so fiercely that you become rigid and fearful of any new wind. This keeps you safe, but it also stops you from becoming the whole person you could be."
+      }
+    }
+  ]
+}

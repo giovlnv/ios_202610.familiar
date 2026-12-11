@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "pents06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "pents06",
+      "title": {
+        "en": "The manager's lonely scale"
+      },
+      "keywords": {
+        "en": [
+          "Calculated generosity",
+          "Success as a cage",
+          "Business exchange"
+        ]
+      },
+      "summary": {
+        "en": "You run a small business that works well enough to keep you busy, but the routine feels like a wall. You hesitate to expand because you fear losing control. This leads to a transactional way of living where you give only what you can afford to lose."
+      },
+      "negative": {
+        "en": "You treat your friends or staff like resources to be managed rather than people to connect with. The hesitation to grow keeps the business small and your income flat."
+      },
+      "advice": {
+        "en": "Pick one new market or client type this week and commit fully. Stop weighing the options and start doing the work."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hesitation is internal, so you stay stuck in the shop without planning any real changes. The exchange remains fair, but it feels hollow because you are not truly present in it."
+        },
+        "second": {
+          "en": "You have the plan, but the money or support comes in a disorganised way. You feel resentful that you have to beg for the help you think you deserve."
+        },
+        "both": {
+          "en": "The business is stalled and the relationships are quiet. You wait for a sign that never comes. Open your doors and ask for the help you need."
+        }
+      },
+      "jungian": {
+        "en": "The ego here is the master of its own domain, but it has become a prison of its own making. You create a mask of competence to hide the fear that you are not enough without your achievements. The gift is the ability to see the big picture; the risk is that you become so detached from the details of human need that you lose your connection to the world."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "wands02",
+      "title": {
+        "en": "Family debts and future plans"
+      },
+      "keywords": {
+        "en": [
+          "Domestic hierarchy",
+          "Ambition at home",
+          "Home exchange"
+        ]
+      },
+      "summary": {
+        "en": "You live with people who rely on you for money or advice, and you enjoy being the steady one. This role gives you importance, but it slowly pushes your own big goals into the background. You find yourself looking out the window at a wider life."
+      },
+      "negative": {
+        "en": "You use your generosity to keep your family in a lower position so you can stay on top. Your own ambitions shrink until there is no room left for them."
+      },
+      "advice": {
+        "en": "Tell one family member that you are unavailable for help this week. Use that freed time to write down one big goal for your career or hobby."
+      },
+      "reversed": {
+        "first": {
+          "en": "The support at home is blocked, so you feel unappreciated for all you give. The direction towards your own goals feels distant and out of reach."
+        },
+        "second": {
+          "en": "You are giving well, but your own plans are delayed or confused. You feel stuck at home while the world moves on without you."
+        },
+        "both": {
+          "en": "The home dynamic is stagnant and your ambitions are dormant. You need to leave the house and talk to someone outside your circle to get moving."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the resentment you hide behind your generosity, the part of you that wants to be taken care of but cannot admit it. You project your need for control onto the family structure, creating a hierarchy that feels safe but is limiting. The gift is the capacity for deep connection; the risk is that you become the parent to your peers or children, losing your own sense of self."
+      }
+    }
+  ]
+}

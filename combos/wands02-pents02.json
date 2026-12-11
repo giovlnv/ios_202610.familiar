@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "pents02",
+      "title": {
+        "en": "Pride keeps the balance light"
+      },
+      "keywords": {
+        "en": [
+          "Sister's borrowed money",
+          "Smiling deflection",
+          "High walls, light steps"
+        ]
+      },
+      "summary": {
+        "en": "The family purse strings rest in your hands, held with a quiet arrogance that convinces you are the natural provider. Your sister asks for help, and you juggle the request with a smile, keeping the interaction light to avoid a deeper conversation. You maintain the balance by staying above the fray, treating her need as a temporary ripple rather than a real current."
+      },
+      "negative": {
+        "en": "The lightness becomes a wall that keeps you from seeing her real struggle. You might feel a hollow ache after the smile fades, knowing you avoided the weight of the moment."
+      },
+      "advice": {
+        "en": "Sit down and look at the numbers together. Put the smile away and address the debt or the problem directly."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your pride is stuck inside you, so you hesitate to offer the help you know is needed. Your sister waits for you to commit, while you keep the balance uncertain and the relationship in limbo."
+        },
+        "second": {
+          "en": "You hold your ground firmly, but your sister's response is shallow or insincere. She plays the game to keep you happy, but you sense the dissonance in her light steps."
+        },
+        "both": {
+          "en": "The whole dynamic is stalled in hesitation and fake smiles. You both know the balance is off, but neither of you will drop the act. Call her for a proper talk."
+        }
+      },
+      "jungian": {
+        "en": "The hero's need for autonomy turns into a refusal to be tied down by the messy demands of family duty. You stand apart on the rampart of your success, treating your sister's needs as interruptions to your grand design rather than shared realities. This stance keeps you independent, but it also isolates you in a cold, administrative routine where love is measured in transactions."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "wands02",
+      "title": {
+        "en": "Balance leads to cold distance"
+      },
+      "keywords": {
+        "en": [
+          "Friendship juggling act",
+          "Success creates a gap",
+          "Grinding routine fades"
+        ]
+      },
+      "summary": {
+        "en": "You manage the friendship with a careful juggle, shifting between your busy life and her needs to keep things smooth. As your own world expands and your achievements grow, the easy rhythm of your time together begins to feel like a chore. You stand apart from the group, looking out at a wider horizon, while the friend left behind feels the sudden drop in warmth."
+      },
+      "negative": {
+        "en": "The juggling becomes a way to avoid the truth that you have outgrown the old dynamic. You might feel a sharp sadness looking back, wondering why the connection feels so heavy now."
+      },
+      "advice": {
+        "en": "Tell your friend you need more space for your new projects. Do not let the routine drag on while you resent it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The juggling is turned inward, so you feel the strain of keeping up with everyone alone. Your friend senses your withdrawal, and the easy flow of the friendship becomes awkward and forced."
+        },
+        "second": {
+          "en": "You keep the balance, but your friend's ambition feels distant or arrogant to you. Their focus on their own goals makes their earlier warmth seem like a memory you can no longer reach."
+        },
+        "both": {
+          "en": "The friendship is stuck in a low attention loop where neither of you feels fully present. You are both going through the motions without the old spark. Reach out with a specific invitation to reconnect."
+        }
+      },
+      "jungian": {
+        "en": "The drive for individuation pulls you away from the collective comfort of the friendship, leaving you alone in your growing self. You prioritise your own path and goals, treating the bond as a secondary item in your juggling act rather than a core part of your emotional life. This leads to a sense of isolation, as you climb higher but leave the emotional ground behind."
+      }
+    }
+  ]
+}
