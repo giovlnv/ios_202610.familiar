@@ -1,6 +1,6 @@
 import { Directory, File, Paths } from 'expo-file-system';
 import { unzipSync } from 'fflate';
-import { downloadRws, listDecks } from './decks';
+import { firstPhotos } from './photoFiles';
 import { ComboFile, comboEntry, Manifest, pairKey, parseVersion, updateCombos } from './combos';
 
 const COMBOS_URL = 'https://github.com/giovlnv/ios_202610.familiar/releases/download/combos';
@@ -73,14 +73,8 @@ export async function syncCombos(force = false) {
   }
 }
 
-/** First open: the Rider-Waite-Smith photos when there is no tarot deck yet, then the combos zip (two files, one step). */
+/** Launch and foreground: the Rider-Waite-Smith photos when there is no tarot deck yet (asks first off Wi-Fi), then the combos zip. */
 export async function firstOpen() {
-  const flag = new File(Paths.document, '.first-open-photos');
-  if (!flag.exists) {
-    try {
-      if (!listDecks('tarot').length) await downloadRws(() => {});
-      put(flag, String(Date.now()));
-    } catch {}
-  }
+  await firstPhotos();
   await syncCombos();
 }

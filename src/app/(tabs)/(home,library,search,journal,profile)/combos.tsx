@@ -6,6 +6,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { Pressable } from '../../../components/Pressable';
 import { CardPicker } from '../../../components/Cards';
 import { ComboCover } from '../../../components/ComboCover';
+import { PhotosNote } from '../../../components/PhotosNote';
 import { Page } from '../../../components/settings-ui';
 import { cardName } from '../../../decks';
 import { rwsUri } from '../../../cardStudy';
@@ -46,6 +47,7 @@ export default function Combos() {
         <Text style={s.tag}>{tr('Two cards, in the order they came out')}</Text>
         {installed && <Text style={s.small}>{tr('{0} of {1} pairs written', { 0: written.toLocaleString(), 1: TOTAL_PAIRS.toLocaleString() })}</Text>}
       </View>
+      <PhotosNote />
 
       <View style={s.slots}>
         {slot(0, first)}

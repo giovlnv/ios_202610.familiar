@@ -38,6 +38,7 @@ import { getOnboarding } from '../../../../familiar';
 import { baseOf, cardName, reversible, systemName } from '../../../../decks';
 import { isComboCard } from '../../../../combos';
 import { CardImage, CardPicker } from '../../../../components/Cards';
+import { PhotosNote } from '../../../../components/PhotosNote';
 import CardSheet from '../../../../components/CardSheet';
 import { shareToClaude } from '../../../../components/Consults';
 import { Button, Chip, DateStepper, fmtDate } from '../../../../components/ui';
@@ -220,6 +221,7 @@ export default function ReadingScreen() {
       {draft && (
         <Text style={{ color: c.dim, fontSize: 13, marginBottom: 4 }}>{tr("Not saved yet. Tap Save (top right) to keep it in your journal.")}</Text>
       )}
+      {system === 'tarot' && <PhotosNote any />}
 
       <TextInput
         style={s.question}

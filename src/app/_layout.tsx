@@ -3,7 +3,7 @@ import { Appearance, AppState, View } from "react-native";
 import { router, Stack, usePathname } from "expo-router";
 import * as Updates from "expo-updates";
 import { pushToAres } from "../sync";
-import { firstOpen, syncCombos } from "../comboFiles";
+import { firstOpen } from "../comboFiles";
 import { StatusBar } from "expo-status-bar";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { PlaybackProvider } from "../playback";
@@ -52,7 +52,7 @@ export default function RootLayout() {
     const sub = AppState.addEventListener("change", (st) => {
       if (st === "active") {
         fetchUpdate();
-        syncCombos();
+        firstOpen();
         const now = Appearance.getColorScheme() === "light" ? "light" : "dark";
         if (mode === "system" && now !== scheme) applyTheme();
       }

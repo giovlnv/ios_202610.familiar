@@ -36,9 +36,9 @@ export const studyCount = () => Object.keys(CARDS).length;
 /** Booklet order: intro pages, then every tarot card that has a study. */
 export const order = (): string[] => [...PAGES, ...studied().map((c) => c.id)];
 
-const RWS_URL = 'https://github.com/giovlnv/ios_202610.familiar/releases/download/deck-rws';
-/** Crops are drawn on the 1909 Rider-Waite-Smith art, so the study always uses that deck. */
-export const rwsUri = (id: string) => (listDecks().some((d) => d.id === 'rws') && cardUri(id, 'rws')) || `${RWS_URL}/${id}.jpg`;
+export const hasRws = () => listDecks().some((d) => d.id === 'rws');
+/** Crops are drawn on the 1909 Rider-Waite-Smith art, so the study always uses that deck; nothing until it is on the phone. */
+export const rwsUri = (id: string) => (hasRws() ? cardUri(id, 'rws') : undefined);
 export const RWS_RATIO = 839 / 500;
 
 export const TINTS: Record<string, string> = {

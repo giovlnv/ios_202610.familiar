@@ -6,6 +6,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { CARDS, cardName } from '../../../../decks';
 import { hasStudy, intro, lx, PAGES, rwsUri, studyCount } from '../../../../cardStudy';
 import { BookletCover } from '../../../../components/CardStudy';
+import { PhotosNote } from '../../../../components/PhotosNote';
 import { Page } from '../../../../components/settings-ui';
 import { c, F, themed } from '../../../../theme';
 
@@ -17,6 +18,7 @@ export default function Booklet() {
   const first = CARDS.find((x) => hasStudy(x.id))?.id;
   return (
     <Page>
+      <PhotosNote />
       <View style={s.top}>
         <BookletCover size={260} />
         <Text style={s.title}>{lx(intro.title)}</Text>
