@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "wands10",
+      "title": {
+        "en": "Friction that breaks your back"
+      },
+      "keywords": {
+        "en": [
+          "Petty disputes",
+          "Physical exhaustion",
+          "Family fatigue"
+        ]
+      },
+      "summary": {
+        "en": "Your sister borrows money again without asking the right questions first. You both argue over the amount and the timing, letting pride get in the way of a simple plan. The constant bickering wears you down until you take on the debt yourself, carrying the weight alone."
+      },
+      "negative": {
+        "en": "You stay bent over the problem, ignoring the fact that the argument was never really about the money. You keep the load because it is easier to carry it than to explain why you are tired."
+      },
+      "advice": {
+        "en": "Put down the debt and walk away for a week. Do not explain yourself to anyone who is still arguing."
+      },
+      "reversed": {
+        "first": {
+          "en": "The disagreement stays inside you, a quiet resentment rather than a shout. Your sister feels the shift in mood but cannot name the source of the tension. You carry the unspoken weight until it becomes too heavy to hold."
+        },
+        "second": {
+          "en": "You argue over the details, but the burden feels lighter because you are not trying to win. The fight loses its sting when you stop caring about being right. The load remains, but it no longer defines you."
+        },
+        "both": {
+          "en": "The whole family dynamic is stuck in a low hum of unhappiness. No one speaks the truth, and no one puts the weight down. Start by writing down the real reason you are tired."
+        }
+      },
+      "jungian": {
+        "en": "The ego is caught in a tug of war between the desire for fairness and the fear of conflict. You fight to be heard, but the noise drowns out your real need for rest. This inner split keeps you stuck in the cycle of complaint and compliance."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "wands05",
+      "title": {
+        "en": "Play breaks the routine"
+      },
+      "keywords": {
+        "en": [
+          "Total commitment",
+          "Creative chaos",
+          "Business relief"
+        ]
+      },
+      "summary": {
+        "en": "You run a small shop that depends on your shoulders, checking every detail until you cannot see the wood for the trees. The constant grind leaves no room for fun or fresh ideas in the daily routine. A sudden disagreement with your manager sparks a lively debate that shakes the dust off your routine."
+      },
+      "negative": {
+        "en": "The argument becomes a power struggle where you try to prove you know best, and you add more rules to the chaos instead of letting the team find a solution. The fun turns into work, and the load grows heavier."
+      },
+      "advice": {
+        "en": "Allow one hour of play in the office this week. Let the team test a new idea without your approval."
+      },
+      "reversed": {
+        "first": {
+          "en": "The load feels delayed, as if you are working hard but not moving forward. The creative spark is there but stuck in your head. You hesitate to share the burden because you fear losing control of the vision."
+        },
+        "second": {
+          "en": "You carry the weight of the business, but the conflict feels private and small. The disagreement is a gentle nudge rather than a shout. It reminds you that the team has other ways to solve the problem."
+        },
+        "both": {
+          "en": "The business is stalled by a lack of clear direction and a fear of conflict. You are working hard in the dark, and the team is waiting for you to lead. Ask for one specific idea from your manager."
+        }
+      },
+      "jungian": {
+        "en": "The ego is so busy managing the external world that it forgets to listen to the inner child. You carry the business like a shield, hiding your need for joy behind duty. Reclaim that playful side to see the whole picture again. The shadow is the creative impulse you suppress to keep the books balanced."
+      }
+    }
+  ]
+}

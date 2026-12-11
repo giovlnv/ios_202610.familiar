@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "pents08",
+      "title": {
+        "en": "Small steps in a crowded room"
+      },
+      "keywords": {
+        "en": [
+          "Quiet focus",
+          "Hidden skill",
+          "Order in the crowd"
+        ]
+      },
+      "summary": {
+        "en": "You feel too small to matter in the big picture of your course. The crowd of students and the high expectations make you doubt your place. You turn towards the detail of your own notebook to find solid ground."
+      },
+      "negative": {
+        "en": "You bury your head in your books to hide from your fear of being ordinary, leaving you feeling lonely and disconnected from your peers. You might miss the bigger context because you are too busy with the details."
+      },
+      "advice": {
+        "en": "Pick one small topic to master this week. Show your progress to one trusted peer to break the isolation."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your feeling of being small is delayed; you think you should be further ahead by now. This frustration makes you rush your studies without really absorbing the material. You start the task but lose your patience."
+        },
+        "second": {
+          "en": "You keep the focus on detail but turn it inward, obsessively checking your own notes. The learning feels like a private ritual rather than a shared experience. You miss the chance to ask for help because you are too busy polishing your own notes."
+        },
+        "both": {
+          "en": "Both the celebration and the study are stalled inside your head. You feel small and the details feel heavy, so you do neither well. Write down one concrete thing you have learned to move out of your head."
+        }
+      },
+      "jungian": {
+        "en": "The ego is the part of you that insists on being a significant student, but it is inflated by the fear of being insignificant. You perform the study to prove your worth, rather than doing it to learn. The gift is the discipline to improve; the risk is that you become a hollow expert who knows the steps but not the meaning."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "wands04",
+      "title": {
+        "en": "Building a home for friends"
+      },
+      "keywords": {
+        "en": [
+          "Shared effort",
+          "Warmth from labour",
+          "Friendship as craft"
+        ]
+      },
+      "summary": {
+        "en": "You and your friends spend your weekends fixing up the old house for the party. You take pride in the careful painting and the sturdy shelves you built together. The room feels like a real home because you made it with your own hands."
+      },
+      "negative": {
+        "en": "You labour so hard to please everyone that you forget to enjoy the gathering yourself, and the house looks perfect but the mood feels stiff. You might resent the effort when no one notices your careful planning."
+      },
+      "advice": {
+        "en": "Ask your friends to help with one specific task tonight. Step back and let them see you enjoy the space you made."
+      },
+      "reversed": {
+        "first": {
+          "en": "The effort to build the home is blocked; the tools are in the wrong place and the plans are vague. You feel the friendship is not growing because you are not putting in the daily care. The party feels empty."
+        },
+        "second": {
+          "en": "You have done the care, but the celebration feels forced or out of reach. The house is ready, but the guests feel distant and the warmth is thin. You question if the effort was worth it when the joy does not arrive."
+        },
+        "both": {
+          "en": "The care and the joy are both turned inward, kept private and unshared. You feel tired from planning alone and unsure if anyone cares. Invite one friend over for a simple meal to reconnect the effort with the joy."
+        }
+      },
+      "jungian": {
+        "en": "The integration of the practical side of friendship with the emotional need for belonging creates a sense of wholeness. You build a structure that holds both the hard labour and the soft joy. The gift is a friendship that can withstand time; the risk is that you build a wall instead of a door."
+      }
+    }
+  ]
+}

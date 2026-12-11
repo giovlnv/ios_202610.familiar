@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "pents05",
+      "title": {
+        "en": "Celebration that leaves you out"
+      },
+      "keywords": {
+        "en": [
+          "Home harmony",
+          "Shut out feeling",
+          "The party continues without you"
+        ]
+      },
+      "summary": {
+        "en": "The home feels harmonious, yet you stand on the edge, feeling small and unseen. Your flatmates celebrate their own success while you watch from the kitchen, wondering why you do not belong. The joy in the house is real, but it does not reach you."
+      },
+      "negative": {
+        "en": "You let pride keep you from speaking up when you feel left behind. You watch them celebrate and decide that your own needs are too much trouble to mention."
+      },
+      "advice": {
+        "en": "Put down your pride and tell one person what you need. Ask for a specific favour, like helping with the bills or sitting together for an hour."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration is delayed or stuck inside. You feel the joy but cannot express it, so you sit alone in the living room while the house is quiet. The lack of movement makes the isolation feel heavier than usual."
+        },
+        "second": {
+          "en": "You are part of the home harmony, but you hide your hardship. You smile through the gathering and refuse help even when you are tired. The support is there, but you turn it inward."
+        },
+        "both": {
+          "en": "The home feels stalled and the warmth is turned inward. You are both hiding your smallness and refusing the help that could fix it. Call a family meeting to say what is actually wrong."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that believes you are not enough to deserve the celebration. You hide your envy or loneliness behind a polite smile, fearing that speaking up will break the harmony. The gift is that you keep the peace, but the risk is that you become a ghost in your own home. You learn to claim your place without apologising."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "wands04",
+      "title": {
+        "en": "Hardship turns to creative joy"
+      },
+      "keywords": {
+        "en": [
+          "United struggle",
+          "Creative breakthrough",
+          "The project finally comes alive"
+        ]
+      },
+      "summary": {
+        "en": "You and your creative partner have been struggling with the project, feeling like outsiders with no resources. You shared the cold months of doubt and refused to let the work die. Now the hard work pays off and the idea finally feels like home."
+      },
+      "negative": {
+        "en": "You fear that if the project succeeds, you will lose the close bond you built in the struggle. You might keep the work small and difficult so you do not have to face the world alone."
+      },
+      "advice": {
+        "en": "Show the finished piece to one trusted friend this week. Share the credit openly and celebrate the small win with a simple meal."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is delayed or held back. You are still in the creative block, but the feeling of isolation is private. You have not yet reached out to your partner for the help you need."
+        },
+        "second": {
+          "en": "You have solved the creative problem, but the celebration feels thin or forced. You rush the launch because you are tired of the struggle. The joy is there, but it lacks the depth you hoped for."
+        },
+        "both": {
+          "en": "The struggle is internal and the celebration is stalled. You are keeping the creative tension and the release to yourself. Write down what you actually want the project to become."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that believes you must suffer to be creative. You hide your need for comfort in the messy work, refusing the light of the church window. This struggle builds depth, but if you stay in the dark too long, the work becomes bitter. Let the ego accept the help of the other."
+      }
+    }
+  ]
+}

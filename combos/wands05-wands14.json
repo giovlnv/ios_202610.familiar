@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "wands14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "wands14",
+      "title": {
+        "en": "Friction into firm leadership"
+      },
+      "keywords": {
+        "en": [
+          "Household disputes",
+          "Bossy optimism",
+          "Pettiness at home"
+        ]
+      },
+      "summary": {
+        "en": "You are tired of the petty arguments at home. The constant bickering over chores and money feels like a game with no rules. Your partner steps in with a loud, optimistic plan to fix it all, but their impatience makes you feel small."
+      },
+      "negative": {
+        "en": "The bossiness turns into intolerance when things do not change immediately. You stop sharing your real feelings because you fear the loud reaction."
+      },
+      "advice": {
+        "en": "Name the specific rule that keeps getting broken. Ask for one clear change, not a whole new life."
+      },
+      "reversed": {
+        "first": {
+          "en": "The household tension stays hidden behind closed doors. You feel the irritation but do not say a word, so the stalemate continues."
+        },
+        "second": {
+          "en": "Your partner's leadership feels weak or delayed. The optimism is thin, and the plan they promise never quite arrives."
+        },
+        "both": {
+          "en": "The whole family dynamic is stuck in quiet resentment. Start by writing down the one chore that causes the most stress and doing it yourself."
+        }
+      },
+      "jungian": {
+        "en": "The senex voice demands order from the chaos of daily life. This leader wants to impose a structure that feels right to them, ignoring the messy reality of the people they live with. The gift is a clear direction, but the risk is a rigid control that crushes the playful spirit of the home."
+      }
+    },
+    {
+      "first": "wands14",
+      "second": "wands05",
+      "title": {
+        "en": "Authority meets playful contest"
+      },
+      "keywords": {
+        "en": [
+          "Family legacy",
+          "Sibling rivalry",
+          "Testing the parent"
+        ]
+      },
+      "summary": {
+        "en": "You have inherited a project or a responsibility from your parents. You want to lead it with your own strong vision and clear goals. Your siblings or grown-up children start to challenge your methods, testing whether you are truly in charge."
+      },
+      "negative": {
+        "en": "You take their questions as personal attacks on your authority. The family meeting turns into a debate where everyone talks past each other."
+      },
+      "advice": {
+        "en": "Invite the disagreement into the open. Let them voice their concerns before you present your final decision."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence in the inheritance feels shaky or delayed. You doubt if you have the skill to handle the family responsibility on your own."
+        },
+        "second": {
+          "en": "The challenge from your family is turned inward. They are not fighting you openly, but the passive tension is heavy and hard to ignore."
+        },
+        "both": {
+          "en": "The family project is stalled because no one wants to take the lead. You need to call a meeting and assign roles clearly."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks to establish its own identity separate from the parental figure. This process requires a trial by fire where the younger generation tests the strength of the older one. The gift is a mature independence, but the shadow is a stubborn refusal to listen to valid critiques."
+      }
+    }
+  ]
+}

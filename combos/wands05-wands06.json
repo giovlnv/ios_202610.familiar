@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "wands06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "wands06",
+      "title": {
+        "en": "Friction that earns respect"
+      },
+      "keywords": {
+        "en": [
+          "Family disputes",
+          "Clear claims",
+          "Earned standing"
+        ]
+      },
+      "summary": {
+        "en": "You are caught in the messy tangle of family politics, where old scores are settled with petty arguments and dropped rules. Your sister or brother tests your patience, turning a simple chat into a contest of wills. You cut through the noise by stating your aim clearly, turning their noise into a stage where you finally show your worth."
+      },
+      "negative": {
+        "en": "The bickering becomes a habit where everyone talks past each other. You win the argument but lose the relationship because you care more about being right than being heard."
+      },
+      "advice": {
+        "en": "Write down your one main point before you speak. Do not engage in the side arguments that have no winner."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family tension is stuck inside, a quiet resentment that has not found a voice. When you finally speak, the others hear you clearly, but the delay has cooled the ground. Your clarity feels jarring because they expected more silence."
+        },
+        "second": {
+          "en": "The family disputes continue, but your attempt to take the lead feels hollow. You try to declare your position, but the rules are still unclear and the others do not recognise your authority. The victory feels like a small win in a long war."
+        },
+        "both": {
+          "en": "The family feud is stalled and kept private, with everyone waiting for the other to blink. The lack of clear direction keeps the petty arguments looping without resolution. Speak to one person directly to break the circle."
+        }
+      },
+      "jungian": {
+        "en": "The ego fights to establish its boundaries against the chaotic pull of the family complex. This friction is necessary because it forces you to define who you are outside of their expectations. If you cling too tightly to being the victor, you risk becoming the very rigid authority figure you are trying to escape."
+      }
+    },
+    {
+      "first": "wands06",
+      "second": "wands05",
+      "title": {
+        "en": "Victory followed by the grind"
+      },
+      "keywords": {
+        "en": [
+          "Creative confidence",
+          "Internal debate",
+          "Unsettled ground"
+        ]
+      },
+      "summary": {
+        "en": "Rest is the new luxury after the loud applause of your recent creative success. You feel the warm glow of belief in your own talent, but the excitement soon fades into a quiet doubt. You begin to question whether you truly wanted this result or if you were simply chasing the approval of others."
+      },
+      "negative": {
+        "en": "The success becomes a trap where you keep repeating the same formula because it is safe. You ignore your changing tastes and force the work to fit a winning shape, killing the joy of making."
+      },
+      "advice": {
+        "en": "Take a week away from the finished project to see it with fresh eyes. Ask yourself if you would still make it if no one ever saw it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is fragile, a thin veneer over a fear that the success was luck. The internal debate starts early, with your unconscious mind pulling against your conscious plan. You hesitate to share your work because you are unsure it is truly yours."
+        },
+        "second": {
+          "en": "You enter the creative process with full confidence, but the work becomes a messy contest of competing ideas. The clear path you expected dissolves into a scramble of half-formed wishes. The lack of a single vision turns the fun of making into a chore."
+        },
+        "both": {
+          "en": "The success feels unearned and the internal debate keeps you staring at the blank page. You are unsure of your direction and the work piles up without progress. Step away from the page or screen to rest your mind."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, the hidden part of the self that holds what you reject, challenges the polished image of the successful artist. This conflict reveals that your drive for recognition might be masking a fear of being ordinary. The gift is clarity about your true motives; the risk is letting the fear of being small stop you from creating anything at all."
+      }
+    }
+  ]
+}

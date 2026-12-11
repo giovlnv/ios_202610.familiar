@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "wands08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "wands08",
+      "title": {
+        "en": "Friction that speeds the work"
+      },
+      "keywords": {
+        "en": [
+          "Clubs that argue",
+          "Rushed planning",
+          "Disputes in the open"
+        ]
+      },
+      "summary": {
+        "en": "The community club is rife with petty squabbles and dropped rules. The members clash over who does what, turning the routine into a scramble for recognition. This friction forces the tasks to move, and the work finishes faster than it would in silence."
+      },
+      "negative": {
+        "en": "The bickering turns personal, and the haste means mistakes slip through. You finish the job only to find the neighbours still resent the noise."
+      },
+      "advice": {
+        "en": "Set a clear deadline for the committee meeting. Let the argument happen, but make sure someone writes down the final decision."
+      },
+      "reversed": {
+        "first": {
+          "en": "The club members feel the disagreement but hold it inside, avoiding the confrontation. The tasks still move at speed, but without the spark of their voices, the planning feels hollow and rushed."
+        },
+        "second": {
+          "en": "The squabbles are real, but the tasks arrive slowly or get stuck in the post. The friction remains, but the momentum you needed to resolve it is delayed."
+        },
+        "both": {
+          "en": "The arguments are private and the work is stuck in limbo. The club is neither fighting nor moving. Schedule a single call to break the stalemate."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to find its place among the group's competing wills. The conflict reveals which members are truly invested in the shared goal and which are merely playing a part. This friction helps the group mature, but the risk is that the noise drowns out the real purpose."
+      }
+    },
+    {
+      "first": "wands08",
+      "second": "wands05",
+      "title": {
+        "en": "Hope meets the scramble"
+      },
+      "keywords": {
+        "en": [
+          "Creative rush",
+          "Hobby competition",
+          "Haste that stings"
+        ]
+      },
+      "summary": {
+        "en": "Your creative project arrives with great hope and vibrant drive. You dive into the work, but the sudden volume of tasks brings immediate competition with other creators. The excitement turns into a scramble to claim your space and finish before the moment passes."
+      },
+      "negative": {
+        "en": "The rush leaves you exhausted and jealous of others' success. You push too hard and lose the joy that started the project."
+      },
+      "advice": {
+        "en": "Pick one small part of the project to finish this week. Ignore the noise from the other creators and focus on your own pace."
+      },
+      "reversed": {
+        "first": {
+          "en": "The creative drive is thin or forced, so the project lacks its usual spark. The competition still happens, but it feels like a chore rather than a challenge."
+        },
+        "second": {
+          "en": "The project moves fast, but the competition is delayed or unclear. You feel the pressure to compete without seeing who you are competing against."
+        },
+        "both": {
+          "en": "The hope is stuck inside and the competition is avoided. The project sits unfinished because you are afraid of the fray. Write one sentence of the story today."
+        }
+      },
+      "jungian": {
+        "en": "The anima brings the intuitive rush of inspiration, but the shadow reveals the jealousy that accompanies success. You must integrate this envy to see other creators as allies rather than rivals. The gift is a burst of creativity, but the risk is losing yourself in the comparison."
+      }
+    }
+  ]
+}

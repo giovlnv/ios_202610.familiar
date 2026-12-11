@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "wands13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "wands13",
+      "title": {
+        "en": "Friction that builds a career"
+      },
+      "keywords": {
+        "en": [
+          "Family disputes",
+          "Professional survival",
+          "Petty rivalry"
+        ]
+      },
+      "summary": {
+        "en": "You argue with a sibling or parent over a small detail, letting rules drop until the fight turns personal. You take that same sharp, competitive edge into your workplace and use it to handle a difficult client. The friction keeps your will alive and helps you secure the job you need to survive."
+      },
+      "negative": {
+        "en": "You carry the family pettiness into your career and treat colleagues like rivals in a playground. The lack of a plan means you fight for the sake of fighting and miss the bigger picture."
+      },
+      "advice": {
+        "en": "Contest for joy, not to hurt. Respect the rules of the game so your effort builds something lasting."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family dispute is stuck inside you, a quiet resentment you never voice. You bring that withheld tension to work and hesitate to claim your success, leaving opportunities on the table."
+        },
+        "second": {
+          "en": "You have the family friction, but your career move is delayed. You feel the pressure to succeed but the timing is wrong, leaving you in a state of unripeness."
+        },
+        "both": {
+          "en": "The whole struggle is stalled and kept private. You are not fighting anyone, but you are not moving forward either. Write down the one rule you have been ignoring and follow it today."
+        }
+      },
+      "jungian": {
+        "en": "The ego is trying to find its shape through external conflict. You test your boundaries against your family to see where you stand, using that friction to define your identity. The risk is that you become nothing but the fight, losing your warmth in the scramble."
+      }
+    },
+    {
+      "first": "wands13",
+      "second": "wands05",
+      "title": {
+        "en": "Play that turns to competition"
+      },
+      "keywords": {
+        "en": [
+          "Creative joy",
+          "Teamwork friction",
+          "Hunting instinct"
+        ]
+      },
+      "summary": {
+        "en": "You dive into your hobby with pure enthusiasm, treating it as a space for play and adventure. As the project grows, you notice others doing similar work and the playful tone shifts into a scramble for recognition. You keep the work moving by accepting that this creative circle needs a bit of healthy friction to grow."
+      },
+      "negative": {
+        "en": "You force the project before it is ready and start bickering with your creative partners over minor details. The joy disappears under the pressure to win."
+      },
+      "advice": {
+        "en": "Sharpen your hunting instinct but keep the play alive. Test your wishes without trying to control the outcome."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your creative drive is turned inward, so you feel enthusiastic but you do not share your work with anyone. The competition you expected from others stays hidden, leaving you unsure if your project has any value."
+        },
+        "second": {
+          "en": "You have the creative spark, but the team friction is delayed or blocked. You are ready to start, but the other players are not yet in the game."
+        },
+        "both": {
+          "en": "The enthusiasm is thin and the competition is stalled. You are not sure if you want this project or not. Step away from the group for a day and do one small thing for yourself alone."
+        }
+      },
+      "jungian": {
+        "en": "The anima brings a flow of creative life into your conscious activity. You trust your instincts to find joy in the process, but the shadow is the fear that without an audience, your passion has no worth. You must learn to love the work for its own sake."
+      }
+    }
+  ]
+}

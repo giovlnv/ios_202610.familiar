@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "pents03",
+      "title": {
+        "en": "Celebration meets the craft"
+      },
+      "keywords": {
+        "en": [
+          "Moving house joy",
+          "Skilled labour",
+          "Small figure in a big world"
+        ]
+      },
+      "summary": {
+        "en": "You feel small and overlooked as you pack your life into boxes for the move. The excitement of the new city is there, but it is overshadowed by the fear that you are not yet important enough to be seen. You start your new job or project with a quiet diligence, hoping your work will finally prove your worth to the people around you."
+      },
+      "negative": {
+        "en": "You pour all your effort into the new role without asking for proper credit or pay. The exhaustion of trying to prove yourself can leave you feeling invisible again, no matter how hard you work."
+      },
+      "advice": {
+        "en": "Show your new colleagues exactly what you have achieved in the past. Do not wait for them to notice your skill; present your portfolio or your results clearly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The move feels delayed or stuck, perhaps because you are overthinking the cost. You stay in the old city a little longer, feeling restless but unable to commit to the next step. The celebration is turned inward, a private relief rather than a public event."
+        },
+        "second": {
+          "en": "You start the new job with enthusiasm, but the recognition you expect is delayed or absent. You keep working hard in silence, wondering if your skills are actually valued by the team. The craft is there, but the reward feels out of reach."
+        },
+        "both": {
+          "en": "The move is stalled and the new work feels pointless, as if you are building a house on sand. You are too focused on your own insecurity to connect with the practical details. Book the ticket and show up, even if you feel unsure."
+        }
+      },
+      "jungian": {
+        "en": "The ego is trying to find its place in a world that feels too large. You are seeking validation from the outside to feel whole, rather than drawing from your own inner resources. This brings stability once you accept that your worth is not determined by the size of the crowd watching you."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "wands04",
+      "title": {
+        "en": "Collaboration finds its home"
+      },
+      "keywords": {
+        "en": [
+          "Partnership in projects",
+          "Letting go of high expectations",
+          "Keeping things in hand"
+        ]
+      },
+      "summary": {
+        "en": "You are working closely with a partner or client on a small business venture, building something solid together. The initial plan was grand and perhaps a little unrealistic, but the daily work is teaching you what is actually possible. You accept the smaller, steadier success of the launch instead of the perfect empire you imagined at the start."
+      },
+      "negative": {
+        "en": "You cling to the original vision too tightly, refusing to adapt to the market's reality. This stubbornness can sour the partnership and turn a good start into a frustrating compromise."
+      },
+      "advice": {
+        "en": "Review the budget and the timeline with your partner this week. Adjust the scope of the business to match what you can actually deliver with your current team."
+      },
+      "reversed": {
+        "first": {
+          "en": "The partnership feels blocked, as if you are working in parallel rather than together. You have the skills, but the collaboration is not yet flowing, leaving you to do the heavy lifting alone. The work is private and somewhat isolated."
+        },
+        "second": {
+          "en": "The celebration of the business launch is muted or delayed, perhaps because of a small but nagging issue. You feel disappointed that the opening is not the triumphant party you hoped for. The joy is thin and forced."
+        },
+        "both": {
+          "en": "The business is stalled and the celebration is missing, leaving you in a state of quiet uncertainty. You are unsure if the work is good enough. Share your doubts with your partner and decide on one small change to make."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that without the structure of the work you would not know who you are. You build your identity around the project, risking burnout if the venture fails. This creates a solid foundation, but it also makes you rigid when things do not go to plan."
+      }
+    }
+  ]
+}

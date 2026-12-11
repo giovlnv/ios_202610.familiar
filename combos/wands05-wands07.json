@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "wands07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "wands07",
+      "title": {
+        "en": "Friction that hardens into defence"
+      },
+      "keywords": {
+        "en": [
+          "Family disputes",
+          "Defending your ground",
+          "Rules lost in the fray"
+        ]
+      },
+      "summary": {
+        "en": "A family dispute starts as petty friction and quickly hardens. Your sister or brother drops the usual rules of fair play, turning a casual disagreement into a personal attack. You find yourself standing your ground, defending your position against their shifting accusations."
+      },
+      "negative": {
+        "en": "The lack of a clear plan means you react to every small jab. You end up exhausted, defending territory that was never clearly yours to begin with."
+      },
+      "advice": {
+        "en": "State your boundary once and stop arguing every detail. Let their noise pass if you do not need to win their approval."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family friction stays inside, unspoken but heavy. You hold back your real complaints, so the resentment builds until you snap over something small. The external fight is quiet, but the house feels tense."
+        },
+        "second": {
+          "en": "You face the dispute but struggle to hold your line. Your defence feels shaky, as if you are unsure if your position is actually valid. You retreat from the conversation, leaving the issue unresolved."
+        },
+        "both": {
+          "en": "The whole family dynamic is stalled in private grievances. Nobody is speaking the truth, so the conflict loops without moving. Write down one specific grievance and say it out loud to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego faces the shadow of its own pettiness in the family arena. You project your need for control onto a sibling, mistaking their playful or casual challenge for a threat to your identity. The gift is learning that you can stand firm without being aggressive; the risk is becoming the very tyrant you fear."
+      }
+    },
+    {
+      "first": "wands07",
+      "second": "wands05",
+      "title": {
+        "en": "Adrenaline turning into chaos"
+      },
+      "keywords": {
+        "en": [
+          "City move anxiety",
+          "Internal contest of wills",
+          "Unfixed desires"
+        ]
+      },
+      "summary": {
+        "en": "The adrenaline of packing and moving keeps you sharp and focused. You feel alive as you tackle the logistics of your new city, but the excitement soon fractures into competing impulses. You find yourself torn between staying late at work and heading to a new social event."
+      },
+      "negative": {
+        "en": "Your initial confidence turns into scattered attention as you try to do everything at once. You become indecisive, unable to choose a path because you want all the new opportunities at once."
+      },
+      "advice": {
+        "en": "Pick one new activity for this week and ignore the rest. Let the other offers wait until you have settled into your routine."
+      },
+      "reversed": {
+        "first": {
+          "en": "The move feels like a struggle without a clear goal. You are tired and defensive, resisting the change rather than welcoming it. The excitement is gone, leaving only the effort of carrying boxes."
+        },
+        "second": {
+          "en": "You hold your ground, but your inner desires are in conflict. You know what you should do in the new city, but your unconscious wants something else entirely. This inner debate stops you from taking action."
+        },
+        "both": {
+          "en": "The move is stalled by internal hesitation and external distraction. You are neither fighting nor moving, caught in a loop of wanting and not wanting. Clear your living space of one item to regain your focus."
+        }
+      },
+      "jungian": {
+        "en": "The ego meets the shadow of its own indecision in the new city. You present a brave face to the world, but your inner will is divided between comfort and ambition. This tension forces you to choose which desire actually drives you, rather than chasing every possibility."
+      }
+    }
+  ]
+}

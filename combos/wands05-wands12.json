@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "wands12",
+      "title": {
+        "en": "Friction that finds a leader"
+      },
+      "keywords": {
+        "en": [
+          "Clumsy group study",
+          "One decisive voice",
+          "Taking charge of the mess"
+        ]
+      },
+      "summary": {
+        "en": "You are stuck in a messy study group where everyone talks over each other and no one listens. The lack of a clear plan makes the work feel like a petty argument rather than a shared goal. One person steps in to take full responsibility and sets a strict timeline for the project."
+      },
+      "negative": {
+        "en": "The group fractures because the new leader imposes their will without checking if it works for everyone. You end up resentful and disengaged from the learning."
+      },
+      "advice": {
+        "en": "Step out of the shouting match and write down the three most important tasks for today. Share that list with the group and ask for a simple yes or no."
+      },
+      "reversed": {
+        "first": {
+          "en": "The arguments are internal and quiet, so the group looks calm but is actually drifting apart. The leader still pushes forward, unaware that everyone has already checked out."
+        },
+        "second": {
+          "en": "The leader's decision arrives late and feels forced, leaving the group scrambling to adjust their notes. The friction remains because the direction was unclear from the start."
+        },
+        "both": {
+          "en": "The whole study session is stalled by quiet resentment and indecision. Put your books away for an hour and rest until you can start fresh."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to find its place in a crowd of competing wills, mistaking noise for progress. This friction is necessary to distinguish your own voice from the chorus. The risk is losing yourself in the scramble, but the gift is learning to speak with clarity when it matters."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "wands05",
+      "title": {
+        "en": "Purpose meets the playground"
+      },
+      "keywords": {
+        "en": [
+          "Clear creative aim",
+          "Playful experimentation",
+          "Testing ideas lightly"
+        ]
+      },
+      "summary": {
+        "en": "Your strong vision for the painting guides you into a casual weekend workshop where the rules are loose and everyone tries distinct styles. You bring that focused drive into the space, turning the light competition into a way to refine your technique without taking the process too seriously. The group dynamic helps you sharpen your skills while keeping the mood relaxed."
+      },
+      "negative": {
+        "en": "You push your specific style too hard and disrupt the relaxed flow of the group. The other artists feel pressured and the shared joy of making art fades."
+      },
+      "advice": {
+        "en": "Keep your main goal in mind, but allow yourself to play with the materials for twenty minutes without judging the result. Let the other people's ideas spark your own."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your initial drive feels blocked and you hesitate to start the project at all. You join the workshop but stay on the sidelines, watching others instead of trying anything new."
+        },
+        "second": {
+          "en": "The workshop becomes chaotic and your clear vision gets scattered by the noise. You leave feeling tired because the lack of structure drained your focus."
+        },
+        "both": {
+          "en": "The project is stalled because you are unsure of your aim and the environment is too distracting. Sketch one simple shape and commit to it for ten minutes."
+        }
+      },
+      "jungian": {
+        "en": "The conscious will meets the collective unconscious in a space of shared creativity. You bring structure to the chaos, but the chaos also reminds you that not everything needs to be controlled. This balance prevents your ambition from becoming rigid and keeps your art alive."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "pents07",
+      "title": {
+        "en": "Celebration meets the pause"
+      },
+      "keywords": {
+        "en": [
+          "Creative appraisal",
+          "Project value",
+          "Checking the yield"
+        ]
+      },
+      "summary": {
+        "en": "You have poured vigour into a creative project and reached a point of visible success. The joy of finishing feels real, yet you stand back to assess the practical value of your work. You now ask whether this hobby still serves your life or if it has become a heavy expectation."
+      },
+      "negative": {
+        "en": "You cling to the project because it defines you, even if the work no longer brings joy. The pressure to perform turns a simple pleasure into a burden you cannot put down."
+      },
+      "advice": {
+        "en": "Write down what the project costs you in time and money. Decide if you want to keep it for the joy or drop it for the sake of your peace."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration feels delayed or stuck inside you. You sense the project is ready, but you lack the drive to share it or move forward. The pause becomes a period of waiting for permission that never comes."
+        },
+        "second": {
+          "en": "You assess the project too critically and miss the joy of what you have made. The appraisal feels like a chore, and you doubt the value of your effort. The work sits unfinished because you cannot accept its current state."
+        },
+        "both": {
+          "en": "The project is stalled in a private loop of doubt and hesitation. You neither celebrate the progress nor commit to the next step. Put down the pen and look at the work with fresh eyes."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks recognition through the external validation of the finished work, mistaking the output for the self. The shadow is the fear that without this project, you are nothing. You must learn to value the creation for itself, not for the applause, to avoid inflation where the work becomes your entire identity."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "wands04",
+      "title": {
+        "en": "Patience brings the party"
+      },
+      "keywords": {
+        "en": [
+          "Domestic appraisal",
+          "Home harmony",
+          "Releasing the plan"
+        ]
+      },
+      "summary": {
+        "en": "You have taken stock of your home life and noticed a quiet dissatisfaction with the daily routine. You realise that your expectations for perfect harmony are unrealistic and exhausting. Letting go of the need to control the household allows a genuine sense of celebration to return."
+      },
+      "negative": {
+        "en": "You stay trapped in the routine because you fear the chaos of change. The irritation with your housemates grows because you refuse to accept them as they are."
+      },
+      "advice": {
+        "en": "Pick one small expectation you can drop this week. Invite a friend over or simply sit in the living room without checking the chores."
+      },
+      "reversed": {
+        "first": {
+          "en": "The appraisal is turned inward, making you feel isolated in your home. You worry about the future of your living situation without speaking to your housemates. The stagnation feels personal rather than practical."
+        },
+        "second": {
+          "en": "The celebration is delayed or feels forced within the household. You try to create joy but miss the mark because the underlying issues remain unaddressed. The party is a mask for the quiet tension."
+        },
+        "both": {
+          "en": "You sit in silence at the kitchen table while resentment builds between you and your housemates. You assess the relationship but do not speak your truth. Break the silence by naming one thing that troubles you."
+        }
+      },
+      "jungian": {
+        "en": "The collective expectation of the perfect home creates a mask that hides your true feelings. The shadow is the irritation you hide to keep the peace, which slowly erodes your joy. Acknowledging this irritation allows you to build a home life that is real, not performed."
+      }
+    }
+  ]
+}

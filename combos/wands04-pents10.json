@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "pents10",
+      "title": {
+        "en": "Celebration that anchors the family"
+      },
+      "keywords": {
+        "en": [
+          "Finished work",
+          "Family wealth",
+          "A bond of respect"
+        ]
+      },
+      "summary": {
+        "en": "Your recent success gives your parents or siblings a clear reason to celebrate together. The joy of that achievement moves from your private work into the wider family circle. You build a lasting bond by welcoming them into your home for the occasion."
+      },
+      "negative": {
+        "en": "You treat the celebration as a one-off event and return to isolation. The family could feel left out if you do not invite them to share in the good news."
+      },
+      "advice": {
+        "en": "Invite your parents or siblings to dinner this week to mark the occasion. Make space for them to feel part of your success."
+      },
+      "reversed": {
+        "first": {
+          "en": "The success feels delayed or stuck, so the family gathering is muted. You have the result but lack the drive to share it. The direction remains solid; you still need to include them, even if you feel tired."
+        },
+        "second": {
+          "en": "The celebration is there, but the family connection is blocked or distant. You might feel like an outsider in your own home during the event. The joy stays with you, but the link to them is weak."
+        },
+        "both": {
+          "en": "The milestone is unclear and the family is disconnected, leaving you in limbo. You are unsure if you should celebrate or retreat. Call one person to share the news and break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The individuation process requires you to integrate your personal success with your role in the collective. You build the bridge by letting your public achievement soften into private warmth. The risk is staying in the spotlight until the family feels like an audience rather than kin."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "wands04",
+      "title": {
+        "en": "Loneliness finding its rhythm"
+      },
+      "keywords": {
+        "en": [
+          "Family drift",
+          "New vigour",
+          "Letting go of expectations"
+        ]
+      },
+      "summary": {
+        "en": "You feel isolated in your local club or among your neighbours, each person stuck in their own world. You decide to stop expecting them to understand you and instead bring your own light. You start a small project that brings a few people together to celebrate."
+      },
+      "negative": {
+        "en": "You force the celebration and exhaust yourself trying to entertain everyone. The circle could remain distant if you do not lower your expectations for how quickly they will join in."
+      },
+      "advice": {
+        "en": "Organise a simple coffee morning and focus on your own enjoyment. Let the others come at their own pace without pressure."
+      },
+      "reversed": {
+        "first": {
+          "en": "The isolation is turned inward, so you feel lonely even when people are around. The direction is open; you can still find joy, but you must initiate it yourself. Reach out with a small invitation to break your own shell."
+        },
+        "second": {
+          "en": "The community is there, but your celebration is delayed or forced. You might feel like you are performing happiness rather than feeling it. The isolation remains, but you can start to enjoy the moment if you drop the need for approval."
+        },
+        "both": {
+          "en": "You feel disconnected and the celebration is stalled, leaving you passive. You wait for others to make the first move. Send a text to a neighbour to suggest a walk and break the inertia."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that expects the community to fill your inner void. You confront it by realising you hold the vigour to create the celebration yourself. The gift is independence; the risk is becoming too self-reliant to notice when others try to connect."
+      }
+    }
+  ]
+}
