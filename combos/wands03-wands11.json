@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "wands11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "wands11",
+      "title": {
+        "en": "Planning a move with shaky nerves"
+      },
+      "keywords": {
+        "en": [
+          "Established ground for departure",
+          "Hesitation at the border",
+          "The courage to announce the move"
+        ]
+      },
+      "summary": {
+        "en": "Peace with your current city's memories gives you the stability to leave. Your plan is solid, but you find yourself hesitating to tell your friends or family about the new address. You keep the boxes packed and the keys ready, yet you stay quiet about the departure date."
+      },
+      "negative": {
+        "en": "The hesitation can look like a change of mind, making your loved ones think you are unreliable. You might miss the best moving dates because you are too busy waiting for the perfect moment to speak."
+      },
+      "advice": {
+        "en": "Send the moving announcement today. Do not wait until you are fully settled to let people know you are going."
+      },
+      "reversed": {
+        "first": {
+          "en": "The move is stalled because you are still haunted by the past. You pack your bags but keep one eye on the door, afraid that leaving means losing yourself. The decision to go feels heavy and unresolved."
+        },
+        "second": {
+          "en": "You tell everyone you are moving, but the news feels thin or forced. Your friends do not quite believe your excitement, and you worry the move is not as good an idea as you claimed."
+        },
+        "both": {
+          "en": "The whole move feels stuck in your head. You have the list but no momentum. Book the removal van to force the day forward."
+        }
+      },
+      "jungian": {
+        "en": "The ego must integrate its shadow of fear before it can step into the new. The shadow here is the belief that you are only defined by where you have been. When you announce the move, you claim a new identity, risking the comfort of the familiar for the unknown."
+      }
+    },
+    {
+      "first": "wands11",
+      "second": "wands03",
+      "title": {
+        "en": "New drive stirring the household"
+      },
+      "keywords": {
+        "en": [
+          "Restless household mood",
+          "Shared business ventures",
+          "The hesitation that precedes growth"
+        ]
+      },
+      "summary": {
+        "en": "Your housemates are in a restless mood, unsure of what they want from the home. One person keeps changing the plans for the weekend, creating a sense of instability in the shared space. Eventually, this restless drive turns into a joint project, like a small business or a renovation plan, that gives everyone a new direction."
+      },
+      "negative": {
+        "en": "The indecision creates friction at the dinner table. People talk about ideas but never commit, so the house feels full of noise and empty promises."
+      },
+      "advice": {
+        "en": "Pick one small project to start this week. Commit to it together so the drive has somewhere to go."
+      },
+      "reversed": {
+        "first": {
+          "en": "The restlessness is turned inward, so the house feels quiet but tense. Everyone is unhappy but too shy to say why. The shared space feels like a waiting room."
+        },
+        "second": {
+          "en": "The joint project starts well but lacks follow-through. You launch the business or the renovation, but the details fall apart because no one is willing to lead."
+        },
+        "both": {
+          "en": "The household is caught in a cycle of talk with no action. The shared drive is blocked. Set a fixed date for the next decision."
+        }
+      },
+      "jungian": {
+        "en": "The anima of the home, the inner feeling nature, is restless and demands expression. This feminine aspect of the collective spirit is not being heard, leading to the erratic behaviour of the housemates. By listening to this intuitive drive, the group can find a more balanced and harmonious way forward."
+      }
+    }
+  ]
+}

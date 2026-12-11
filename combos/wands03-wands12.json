@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "wands12",
+      "title": {
+        "en": "Flee forward into haste"
+      },
+      "keywords": {
+        "en": [
+          "Avoidance of home",
+          "Scattered attention",
+          "Restless exit"
+        ]
+      },
+      "summary": {
+        "en": "You run away from the life you built, treating your home like a launchpad. You scan the horizon for the next project while ignoring the quiet tensions in the rooms you share. This flight turns into a sudden, impulsive departure that leaves your family feeling like an afterthought to your ambitions."
+      },
+      "negative": {
+        "en": "You ignore the needs of the people living with you, treating their concerns as obstacles to your vision. Your haste makes the home feel like a temporary stop rather than a place of belonging."
+      },
+      "advice": {
+        "en": "Sit down at the kitchen table tonight and ask one person what they actually need from you this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your restless drive is stuck inside, turning into private anxiety rather than outward action. You feel the pull to leave but lack the courage to make the move, so you pace the rooms with your back to the world."
+        },
+        "second": {
+          "en": "Your departure lacks direction, arriving at a new place without a clear plan or purpose. You leave the house but find yourself wandering, unsure of where the next adventure actually leads."
+        },
+        "both": {
+          "en": "The whole restlessness is internalised, a quiet agitation that keeps you in the same room but far away in mind. Write down the one thing that would make staying feel worthwhile today."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the refusal to integrate the domestic sphere into your identity. You project your wholeness onto distant horizons, believing that your true self exists only in the next achievement. This splits your life, keeping your heart in the future while your body stays in the present."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "wands03",
+      "title": {
+        "en": "Bold spending widens scope"
+      },
+      "keywords": {
+        "en": [
+          "Confident investment",
+          "Expanding income",
+          "Strategic reach"
+        ]
+      },
+      "summary": {
+        "en": "You approach your finances with a bold, adventurous spirit, willing to spend money to secure a better future. This confidence leads you to invest in new opportunities, widening your economic horizons through trade or a business venture. You are building a larger financial structure by taking calculated risks on what might come."
+      },
+      "negative": {
+        "en": "Your confidence turns into overspending, buying into promises that have not yet paid off. You risk your current stability on a vision that might still be a mirage."
+      },
+      "advice": {
+        "en": "Check your bank balance before signing that contract for the new project."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your financial confidence is blocked, leaving you unsure about your worth or your next move. You hesitate to spend on the improvements you need, feeling stuck despite having the funds."
+        },
+        "second": {
+          "en": "The expansion of your income stalls, with new opportunities delayed or failing to materialise. You have the drive but the returns are not yet visible on the horizon."
+        },
+        "both": {
+          "en": "The financial growth is stalled, with your resources tied up in plans that are not yet clear. List the one bill you can pay today to stop the worry."
+        }
+      },
+      "jungian": {
+        "en": "This ego drive seeks to expand territory in the material world to prove competence. You turn personal worth into visible assets, widening your reach to confirm your status. The risk is inflation, where you mistake the size of your portfolio for the depth of your character."
+      }
+    }
+  ]
+}

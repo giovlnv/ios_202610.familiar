@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "swords03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "swords03",
+      "title": {
+        "en": "The neighbour you left behind"
+      },
+      "keywords": {
+        "en": [
+          "Blind ambition",
+          "Community rupture",
+          "Unseen cost"
+        ]
+      },
+      "summary": {
+        "en": "You keep your eyes on the horizon while the club you belong to fractures. Your focus on the next venture makes you ignore the quiet grievances of your neighbours. Now a sharp disagreement surfaces, leaving you isolated from the people you meant to stay close to."
+      },
+      "negative": {
+        "en": "You chase the wider opportunity and leave the local bond to wither, treating the resulting isolation as the price of progress. You will find yourself successful but alone in the very space you wanted to enrich."
+      },
+      "advice": {
+        "en": "Turn back to the person you left behind. Ask them what hurt they are carrying and listen without checking your watch."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your ambition feels stuck, so you ignore the conflict until it explodes. The neighbour you overlooked delivers a sharp, unexpected blow. You realise too late that your delay caused the rupture."
+        },
+        "second": {
+          "en": "You look forward, but your plans hit a sudden emotional wall. The community bond you expected to support you is actually the source of your sorrow. You must pause your expansion to heal the rift."
+        },
+        "both": {
+          "en": "Both your forward motion and your emotional awareness are blocked. You drift in a limbo where you cannot leave and cannot connect. Write down the one small favour you owe a neighbour and do it today."
+        }
+      },
+      "jungian": {
+        "en": "The ego expands outward to claim its territory but forgets the shadow it casts. You project your needs onto the community, expecting it to reflect your success. When the shadow returns as a neighbour's resentment, you must acknowledge that your growth came at their expense."
+      }
+    },
+    {
+      "first": "swords03",
+      "second": "wands03",
+      "title": {
+        "en": "Clarity that opens the door"
+      },
+      "keywords": {
+        "en": [
+          "Honest grief",
+          "Friendship repair",
+          "New horizon"
+        ]
+      },
+      "summary": {
+        "en": "You name the sadness in your friendship and let the truth sit between you. This clear-eyed acceptance removes the confusion that kept you apart. With the pain acknowledged, you both look outward and find a new project to share."
+      },
+      "negative": {
+        "en": "You dwell on the hurt long after the wound has closed, risking that you become the keeper of the past rather than the builder of the next step. Your need to dissect the feeling keeps you from building the future you both want."
+      },
+      "advice": {
+        "en": "Send that text you have been drafting. Invite your friend to look at the map of where you could go next."
+      },
+      "reversed": {
+        "first": {
+          "en": "You bury the hurt instead of naming it, so the friendship stays cloudy. The clarity you need is delayed, leaving you guessing at your friend's intentions. You must speak the quiet truth to clear the air."
+        },
+        "second": {
+          "en": "You have faced the pain, but your new plans feel hollow or forced. The enthusiasm for the future is thin, lacking the warmth of genuine connection. You need to reconnect with why you started this friendship in the first place."
+        },
+        "both": {
+          "en": "The grief is stuck inside you and the new plans feel like a mirage. You cannot move forward until you truly feel the loss. Sit with the sadness for ten minutes before you try to fix anything."
+        }
+      },
+      "jungian": {
+        "en": "The self seeks wholeness by integrating the wounded part of the psyche that feels betrayed. By accepting the sorrow, you move from a fragmented state to a more complete sense of connection. The risk is that you become defined by the pain, but the gift is a friendship that can hold your whole self."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "cups09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "cups09",
+      "title": {
+        "en": "Running forward from the heart"
+      },
+      "keywords": {
+        "en": [
+          "Distraction through activity",
+          "Superficial peace",
+          "Avoidance of the past"
+        ]
+      },
+      "summary": {
+        "en": "You keep busy with new plans to outrun the quiet ache in your friendships. You chase the next adventure while ignoring the old friends who still need you. The result is a hollow satisfaction that leaves you lonely despite the company."
+      },
+      "negative": {
+        "en": "You use social busyness as a shield against deeper emotional work. Your friends feel like background extras in your story rather than people you truly see."
+      },
+      "advice": {
+        "en": "Sit with one friend this week without checking your phone or mentioning your plans."
+      },
+      "reversed": {
+        "first": {
+          "en": "The urge to move is stuck inside you. You want to expand your social circle but feel too drained to make the first call. The dissatisfaction stays with you because you cannot direct it anywhere."
+        },
+        "second": {
+          "en": "Your busy life feels empty because you are not really enjoying it. You go through the motions of socialising without any real joy or connection."
+        },
+        "both": {
+          "en": "Both your drive and your satisfaction are turned inward or stalled. You are waiting for a friend to reach out, but neither of you is ready to break the silence. Send a simple text to start the conversation."
+        }
+      },
+      "jungian": {
+        "en": "The ego here is the enterprising self that values achievement over connection. It believes that if it keeps moving, it will not have to face the vulnerability of intimacy. The shadow is the lonely child who needs to be held, not entertained by new experiences."
+      }
+    },
+    {
+      "first": "cups09",
+      "second": "wands03",
+      "title": {
+        "en": "Comfort that blocks the horizon"
+      },
+      "keywords": {
+        "en": [
+          "Stagnant success",
+          "Unfinished emotional business",
+          "Business as a shield"
+        ]
+      },
+      "summary": {
+        "en": "You enjoy the steady profits of your small business and feel secure in your routine. Yet this comfort keeps you from dealing with the memories that still trouble you. The business becomes a place to hide, so your growth slows down."
+      },
+      "negative": {
+        "en": "You mistake stability for peace and avoid the difficult conversations with partners or staff. The unresolved past begins to drain the joy from your work."
+      },
+      "advice": {
+        "en": "Book a meeting with your business partner to discuss one lingering issue from last year."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your satisfaction is thin or forced. You keep the business running but feel no real pride in what you have built. The routine feels like a cage rather than a comfort."
+        },
+        "second": {
+          "en": "The plans you make for expansion feel delayed or blocked. You cannot see the next step because the old emotional weight is still holding you back."
+        },
+        "both": {
+          "en": "You are avoiding both the joy of your success and the effort of expansion. You sit in the empty office, scrolling through old emails without making decisions. Call your partner to agree on one small change for tomorrow."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the part of you that believes you are only valuable when you are pleased and productive. You hide your doubts behind a smile of contentment, refusing to look at the cracks in the foundation. Individuation requires you to stop performing happiness and start listening to the quiet unease that tells you something is missing."
+      }
+    }
+  ]
+}

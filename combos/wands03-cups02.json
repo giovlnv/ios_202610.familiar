@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "cups02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "cups02",
+      "title": {
+        "en": "Vision meets attraction"
+      },
+      "keywords": {
+        "en": [
+          "Creative drive",
+          "Romantic spark",
+          "Flee forward into love"
+        ]
+      },
+      "summary": {
+        "en": "You push your creative project forward with restless ambition, ignoring the small details gathering dust behind you. That same restless drive pulls you towards a new romantic interest who seems to hold the key to your next chapter. You chase this attraction as if it were a new horizon, mistaking their spark for the completion of your work."
+      },
+      "negative": {
+        "en": "You run towards this new person to escape the boredom of your own routine, leaving your unfinished tasks behind. The attraction feels intense but shallow, built on projection rather than reality."
+      },
+      "advice": {
+        "en": "Check the small details of your project before you commit to this new date. Ask yourself if you are running towards them or away from your work."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your creative vision is stuck or delayed, so you turn inward to seek comfort. You find that quiet comfort in a private, low-key romance that feels safe but uninspiring. The attraction is there, but it lacks the spark to move you forward."
+        },
+        "second": {
+          "en": "You have the vision and the drive, but the romance feels delayed or unreciprocated. You wait for their call while your project stalls. The connection feels thin, like a mirage that disappears when you try to touch it."
+        },
+        "both": {
+          "en": "Both your drive and your heart are stalled. You feel stuck in a creative rut and unsure about this relationship. Write down one small thing you can finish today to break the stagnation."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that fears stillness and uses new people to avoid facing your own emptiness. Here, the anima appears as a mirror for your ambition rather than a true partner. You project your need for completion onto them, mistaking their presence for your own wholeness."
+      }
+    },
+    {
+      "first": "cups02",
+      "second": "wands03",
+      "title": {
+        "en": "Friendship widens the view"
+      },
+      "keywords": {
+        "en": [
+          "Mutual trust",
+          "Shared horizons",
+          "Partnership as launchpad"
+        ]
+      },
+      "summary": {
+        "en": "You share a deep, trusting friendship with someone who truly understands your inner world. That shared sense of security gives you the courage to look beyond your current circle and explore new opportunities. You start seeing this friend not as a destination, but as a partner in your next big move."
+      },
+      "negative": {
+        "en": "The partnership becomes a safe harbour that keeps you from sailing, risking the loss of your individual edge. You stay too comfortable in this familiar bond and ignore the call to explore alone."
+      },
+      "advice": {
+        "en": "Tell your friend about your new idea and see if they want to join you. Use your shared trust to take a small risk together."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your friendship feels blocked or private, so you keep your big plans to yourself. You hesitate to share your vision because you fear it might disrupt the bond. The trust is there, but it is held back by a fear of change."
+        },
+        "second": {
+          "en": "You have the trust and the bond, but your expansion feels delayed or misdirected. You try to bring this friend along on a venture they do not want. The partnership feels strained as your paths begin to diverge."
+        },
+        "both": {
+          "en": "Both the bond and the vision are out of sync. You feel disconnected from your friend and unsure about your direction. Have a honest conversation about what each of you wants next."
+        }
+      },
+      "jungian": {
+        "en": "The ego finds its reflection in the other, creating a sense of wholeness through union. Here, the self emerges as the integrated centre that balances both connection and independence. The gift is that you see your own potential through their eyes; the shadow is that you might lose your distinct identity in the harmony."
+      }
+    }
+  ]
+}

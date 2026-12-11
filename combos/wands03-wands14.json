@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "wands14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "wands14",
+      "title": {
+        "en": "Vision stretched to the breaking point"
+      },
+      "keywords": {
+        "en": [
+          "Flee ahead",
+          "Neglected bills",
+          "Impatient leadership"
+        ]
+      },
+      "summary": {
+        "en": "You look past the rent due today because a bigger investment promises a return next month. You ignore the small leak in the roof while planning the renovation of the attic. This focus on the horizon leaves the house cold and the bank account thin."
+      },
+      "negative": {
+        "en": "You run towards the new opportunity while the old debts pile up behind you. Your impatience makes you dismiss practical advice from your accountant."
+      },
+      "advice": {
+        "en": "Check your bank statement before signing any new contract. Pay the overdue invoice first."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel stuck in your current financial rut and hesitate to explore new income streams. The leader still demands action, so you force a decision that feels rushed and wrong."
+        },
+        "second": {
+          "en": "Your vision is clear, but your impatience turns inward as self-doubt. You worry that your long-term plan will fail because you cannot wait for the return on your investment."
+        },
+        "both": {
+          "en": "Both your vision and your will are stalled. You wait for a sign that never comes while the bills grow. Write down the one debt you can clear today."
+        }
+      },
+      "jungian": {
+        "en": "The senex brings a heavy need for structure and time. You try to escape into the future to avoid the weight of your current responsibilities. This avoidance keeps you young and free, but it leaves your life structure crumbling. You gain freedom from duty, but lose the stability that holds your world together."
+      }
+    },
+    {
+      "first": "wands14",
+      "second": "wands03",
+      "title": {
+        "en": "Passion meets the open road"
+      },
+      "keywords": {
+        "en": [
+          "Bold opening",
+          "Shared horizons",
+          "Impatient start"
+        ]
+      },
+      "summary": {
+        "en": "You approach a new date with confidence and a clear idea of who you are. You make the first move, inviting them to join you on a trip or a project that expands your world. This honest enthusiasm pulls them towards a deeper connection."
+      },
+      "negative": {
+        "en": "Your intensity can overwhelm someone who needs more time to warm up. You might dismiss their need for space as a lack of interest."
+      },
+      "advice": {
+        "en": "Ask them what they want to explore next. Listen to their answer before planning the next step."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is blocked by insecurity, so you hesitate to make the first move. The other person waits, unsure if your interest is real or fleeting."
+        },
+        "second": {
+          "en": "You are ready to lead, but the other person pulls back, needing time for themselves. You feel rejected because your boldness was not met with equal enthusiasm."
+        },
+        "both": {
+          "en": "Both of you are holding back, unsure how to bridge the gap between your desires. Send a simple message to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The anima draws you towards connection and shared meaning. You project your own passionate nature onto the other person, expecting them to match your fire. This projection creates a vivid bond, but it risks ignoring who they truly are. You gain a rich inner life through this projection, but you lose the chance to know the real person standing before you."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "cups01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "cups01",
+      "title": {
+        "en": "Vision meets open heart"
+      },
+      "keywords": {
+        "en": [
+          "Community outreach",
+          "Flee forward",
+          "Ignoring roots"
+        ]
+      },
+      "summary": {
+        "en": "You have projected your hope for connection into the wider world, treating the local club or neighbour group as a stage for your ambition. You rush from one social engagement to the next, ignoring the quiet relationships that still need your attention. The result is a busy social calendar where you are recognised by many but known by few."
+      },
+      "negative": {
+        "en": "You treat your community like a portfolio of contacts rather than a place of belonging. You flee forward into new friendships to avoid the work of deepening the old ones, leaving people feeling used for their network."
+      },
+      "advice": {
+        "en": "Stay for one long conversation at the club this week. Listen to the same neighbour twice before moving on to the next event."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision for the group is stuck, so you retreat from the social circle you wanted to lead. A deep emotional connection still arrives, but it comes as a private kindness from someone you previously overlooked."
+        },
+        "second": {
+          "en": "Your expansion into the community is blocked, so the new emotional connection feels isolated. You try to share your joy, but the group does not respond, leaving you feeling disconnected despite your efforts to reach out."
+        },
+        "both": {
+          "en": "Both your vision and your emotional openness are stalled, so you stay on the sidelines watching others connect. Write a simple note to one old friend to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the ambitious host who curates the perfect social scene, hiding a fear that without the noise of the crowd, you would be alone. This role gives you status in the club, but it keeps your true feelings from flowing, creating a hidden loneliness that you ignore while looking towards the horizon."
+      }
+    },
+    {
+      "first": "cups01",
+      "second": "wands03",
+      "title": {
+        "en": "Love leads the move"
+      },
+      "keywords": {
+        "en": [
+          "New city start",
+          "Making the first move",
+          "Keeping old ties"
+        ]
+      },
+      "summary": {
+        "en": "A fresh surge of joy and contentment makes the idea of moving to a new city feel like a natural next step. This emotional clarity gives you the courage to make the first move, contacting old friends to tell them your plans while you pack your boxes. You leave with your heart full, knowing you can build new connections without dropping the ones that matter."
+      },
+      "negative": {
+        "en": "The happiness feels so new that you might move impulsively, chasing the high of the start rather than the reality of the place. You risk leaving your old support system behind before you have a solid plan for the new city."
+      },
+      "advice": {
+        "en": "Call one person from your past today to share your news. Book the train ticket only after you have secured a room to live in."
+      },
+      "reversed": {
+        "first": {
+          "en": "The emotional joy is delayed, so you feel ready to move but hesitate to tell anyone your plans. Your outward drive pushes you to look at the city from the window, but you stay in your flat without joining it."
+        },
+        "second": {
+          "en": "Your initial happiness is genuine, but the move itself is blocked, so you feel stuck in the old city. You try to make the first move with new people, but the timing feels off, and you retreat to the safety of your familiar routine."
+        },
+        "both": {
+          "en": "Both the joy and the move are stalled, so you feel a vague dissatisfaction with the new city and a doubt about your old life. Pack one box to signal progress, even if you do not leave yet."
+        }
+      },
+      "jungian": {
+        "en": "The ego is the happy mover who believes the new location will finally complete the self, ignoring the inner work needed to sustain that joy. This drive helps you build new friendships, but it risks inflation if you think the external change alone will fix your inner emptiness."
+      }
+    }
+  ]
+}

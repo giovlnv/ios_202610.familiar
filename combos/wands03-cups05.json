@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "cups05",
+      "title": {
+        "en": "Planning the move, missing the cost"
+      },
+      "keywords": {
+        "en": [
+          "Clear intention",
+          "Hidden financial loss",
+          "Moving with blind spots"
+        ]
+      },
+      "summary": {
+        "en": "You know exactly why you want to leave the city and what you hope to find elsewhere. You have mapped the logistics and checked the budget, yet you overlook the hidden fees that will eat into your savings. The move happens, but the disappointment of the final bill leaves you staring at the empty space instead of the new room."
+      },
+      "negative": {
+        "en": "Your clarity about the destination blinds you to the practical costs of getting there. You arrive with high hopes but a smaller bank balance than you thought."
+      },
+      "advice": {
+        "en": "Check the small print on every contract before you sign. Set aside a ten percent buffer for the unexpected costs of the relocation."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel stuck in your current home and delay the decision to leave. The move eventually happens, but the delay means you face the financial loss later and with less time to recover."
+        },
+        "second": {
+          "en": "You plan the move with clarity, but the unexpected costs arrive sooner than you expected. You have to adjust your plans quickly and accept that the new start will be tighter than you hoped."
+        },
+        "both": {
+          "en": "The move is stalled by confusion and a lack of funds. You keep looking at the problem without packing a single box. Clear your bank statements and list your absolute priorities before making another plan."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a strong image of the future self who has left the old life behind. This vision feels so real that it hides the shadow side: the messy, unglamorous reality of the move. You must integrate the disappointment of the costs into your identity, rather than letting it shatter your confidence."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "wands03",
+      "title": {
+        "en": "Grief blocking the creative spark"
+      },
+      "keywords": {
+        "en": [
+          "Creative block",
+          "Stuck in the past",
+          "Refusing to explore"
+        ]
+      },
+      "summary": {
+        "en": "The failure of that last painting project sits heavy in your chest and stops you from touching your supplies. You keep staring at the canvas you ruined, ignoring the fresh tubes of paint waiting on the shelf. Because you refuse to let go of the mistake, you miss the chance to start a new series that could have been your best work."
+      },
+      "negative": {
+        "en": "Your fixation on the previous failure stops you from trying anything new. You stay in the studio, mourning the old work, while the new ideas pass you by."
+      },
+      "advice": {
+        "en": "Turn your stool around and look at the two remaining supplies. Pack away the ruined piece and start a small sketch today."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are not ready to admit the project failed, so you keep patch it up instead of moving on. The new inspiration arrives, but you are too busy defending the old work to notice it."
+        },
+        "second": {
+          "en": "You feel the loss of the project clearly, but your new idea comes out thin or forced. You try to start again, but the grief is still there, making your work feel disconnected."
+        },
+        "both": {
+          "en": "You are trapped in a cycle of regret and half-hearted attempts. The creative drive is blocked on both sides. Clear your desk of the old work and commit to one small, new mark on a clean page."
+        }
+      },
+      "jungian": {
+        "en": "The ego retreats into a defensive posture because the public image of the successful artist has been wounded. You protect yourself by focusing only on what went wrong, which keeps you from meeting the new creative content. You need to acknowledge the pain to let the new work emerge."
+      }
+    }
+  ]
+}

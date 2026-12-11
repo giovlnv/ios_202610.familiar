@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "cups03",
+      "title": {
+        "en": "Escaping home for the pub"
+      },
+      "keywords": {
+        "en": [
+          "Flee forward",
+          "Sensory distraction",
+          "Ignoring the quiet house"
+        ]
+      },
+      "summary": {
+        "en": "The daily routine feels heavy, so you look for a way out of the house. You head to a busy pub where the noise drowns out your thoughts. The sensory distraction works for a few hours until you return to the same quiet house."
+      },
+      "negative": {
+        "en": "You treat the outing as an escape rather than a break. The problem at home remains untouched while you are out."
+      },
+      "advice": {
+        "en": "Check what you are running from before you book the table. Set a time to return so the escape does not become avoidance."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel stuck in the house but cannot quite bring yourself to go out. The urge to leave is there but blocked, leaving you restless on the sofa. You stay put and let the boredom fester."
+        },
+        "second": {
+          "en": "You leave the house but the pub feels empty or forced. The celebration lacks warmth and you feel more alone in the crowd than if you had stayed in."
+        },
+        "both": {
+          "en": "You are torn between staying in and going out, so you do neither. You sit on the fence until the evening passes. Pick one small task inside or one call to a friend to break the standstill."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that prefers the easy applause of strangers to the messy work of domestic life. You project your need for validation onto the social scene to avoid facing the boredom of your own home. The gift is that you can recharge outside, but the risk is that you perform happiness for others while ignoring the neglected parts of your own life."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "wands03",
+      "title": {
+        "en": "Friendship pulling you apart"
+      },
+      "keywords": {
+        "en": [
+          "Shared joy",
+          "Making the first move",
+          "Choosing self over the couple"
+        ]
+      },
+      "summary": {
+        "en": "You and your partner share a laugh with friends at a weekend gathering. The warmth of the group makes you realise you have been waiting for permission to go your own way. You decide to book that solo weekend away you have been talking about."
+      },
+      "negative": {
+        "en": "The friends become the reason you pull away from your partner. You use the group to avoid having a difficult conversation about your future together."
+      },
+      "advice": {
+        "en": "Tell your partner about your need for space before you book the trip. Keep the friendship as a support, not an excuse."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shared joy feels thin or forced during the gathering. You are there physically but your heart is already drifting towards the horizon, making the moment feel hollow."
+        },
+        "second": {
+          "en": "You want to make the first move but the timing feels wrong or you lack the courage. You stay in the relationship without addressing your need for independence."
+        },
+        "both": {
+          "en": "You want to leave but fear upsetting the group, so you stay passive. The relationship stagnates in comfortable silence. Write down one thing you want for yourself and share it with your partner tonight."
+        }
+      },
+      "jungian": {
+        "en": "The anima acts as the bridge between your emotional world and your future direction. You integrate the feeling of belonging with the vision of your own path, allowing the relationship to expand rather than shrink. The risk is inflation, where you believe you can have both the group and the solitude without doing the work of balancing them."
+      }
+    }
+  ]
+}

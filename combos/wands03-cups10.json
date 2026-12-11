@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "cups10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "cups10",
+      "title": {
+        "en": "Fleeting forward to find home"
+      },
+      "keywords": {
+        "en": [
+          "Escaping the past",
+          "Seekers of harmony",
+          "Wandering towards warmth"
+        ]
+      },
+      "summary": {
+        "en": "You run from a memory that still stings, chasing a friendship that feels like a safe harbour. You tell yourself this new connection is different, but you are fleeing forward with the same old wound. You find comfort in their easy smile, mistaking their patience for a cure."
+      },
+      "negative": {
+        "en": "The friendship becomes a refuge where you hide your true fears. You stop looking at why you hurt and start relying on their presence to silence the noise."
+      },
+      "advice": {
+        "en": "Ask yourself what you are running from before you lean on them too hard. Keep your eyes on the horizon and the ground behind you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The running feels delayed or stuck inside you. You sit with the old ache but cannot quite find the right friend to share it with."
+        },
+        "second": {
+          "en": "The comfort you seek feels thin or forced. You worry the friendship cannot hold your heavier, unspoken fears."
+        },
+        "both": {
+          "en": "You feel stuck in the past and unsure where to go. Write down the memory you are avoiding and one small step towards it."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that without the load you would not know who you are. You carry this hidden weight into the friendship to keep the new person close. The gift is that you bring depth to the connection, but the risk is that you become a burden rather than a partner."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "wands03",
+      "title": {
+        "en": "Harmony looking outward"
+      },
+      "keywords": {
+        "en": [
+          "Settled in the office",
+          "Professional horizons",
+          "Leaving the comfort zone"
+        ]
+      },
+      "summary": {
+        "en": "A deep sense of belonging settles over the team, like a quiet family at work. But you sense that staying in this warm circle limits your professional growth. You start wondering if you should take that new project across the city."
+      },
+      "negative": {
+        "en": "You let the comfort of the team stop you from taking a risk. You fear that leaving the familiar group will mean losing their respect."
+      },
+      "advice": {
+        "en": "Talk to your manager about the project that scares you. Take one concrete step towards that new opportunity this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The team harmony feels private or unspoken. You suspect they do not truly support your bigger ambitions."
+        },
+        "second": {
+          "en": "The new project feels delayed or blocked by internal doubts. You hesitate to leave the group even though you want to."
+        },
+        "both": {
+          "en": "You feel disconnected from both the team and your own goals. Write down one thing you want to achieve outside this group."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother provides the safe, nurturing environment of the office. You risk becoming the eternal child who waits to be cared for. The gift is security; the risk is that you never grow into the independent professional you could be, so you must act now."
+      }
+    }
+  ]
+}

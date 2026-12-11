@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "cups14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "cups14",
+      "title": {
+        "en": "Spending ahead of your feelings"
+      },
+      "keywords": {
+        "en": [
+          "Overdraft anxiety",
+          "Rationalising the cost",
+          "Calm spending"
+        ]
+      },
+      "summary": {
+        "en": "You are rushing into new financial commitments without checking your reserves. You ignore the bills you have already built up while planning the next purchase. The result is a quiet, polished acceptance of a debt you cannot easily explain."
+      },
+      "negative": {
+        "en": "You keep buying time and assets while ignoring the mounting pressure. The calm face you show hides a growing sense of dread about the monthly payments."
+      },
+      "advice": {
+        "en": "Pause before signing the lease or approving the loan. Ask yourself if this purchase serves your long term stability or your desire to look successful."
+      },
+      "reversed": {
+        "first": {
+          "en": "The new venture is delayed or stuck in your mind. You feel the financial strain but hesitate to act on it. The calm face you show hides the worry you swallow."
+        },
+        "second": {
+          "en": "You have expanded your reach, but your emotional grasp on the money is weak. You feel unsure about the investment and keep your doubts to yourself. The project continues despite your inner doubt."
+        },
+        "both": {
+          "en": "Both the expansion and the emotional control are stalled. You are stuck in limbo, unable to spend or save with confidence. Write down the exact amount you owe to break the paralysis."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to maintain a coherent identity as a capable provider. The shadow is the fear that without this outward success, you are empty. You perform competence to keep the inner chaos at bay. This masks the vulnerability of needing support from others, creating a brittle self image."
+      }
+    },
+    {
+      "first": "cups14",
+      "second": "wands03",
+      "title": {
+        "en": "Moving with quiet resolve"
+      },
+      "keywords": {
+        "en": [
+          "Creative relocation",
+          "Calm departure",
+          "Leaving the old life"
+        ]
+      },
+      "summary": {
+        "en": "You use your emotional maturity to plan a move to a new city. You have sorted your feelings about the past and are ready to set sail. You pack your bags with a steady hand."
+      },
+      "negative": {
+        "en": "You leave because you are afraid of facing your own emotions. The new location becomes a distraction rather than a fresh start."
+      },
+      "advice": {
+        "en": "Check your motives before booking the ticket. Ensure you are moving towards a goal, not running away from a feeling."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your emotional stability is blocked or turned inward. You want to move but feel too fragile to make the decision. The new opportunity waits while you doubt your own readiness."
+        },
+        "second": {
+          "en": "You have the emotional clarity, but the move is delayed or poorly planned. You feel ready to go but the logistics are messy. The excitement is there, but the timing is wrong."
+        },
+        "both": {
+          "en": "Both your feelings and your plans are stuck. You are hesitating on the threshold, unable to commit to the move. Sit with your fear and write down the one thing that would make the move easier."
+        }
+      },
+      "jungian": {
+        "en": "The senex structure of responsibility supports the anima of your inner emotional life. You integrate your mature self with your youthful desire for the new. This balance allows you to leave without losing your grounding. The wise old man guides the adventurous boy to a safe harbour."
+      }
+    }
+  ]
+}

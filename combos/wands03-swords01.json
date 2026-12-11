@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "swords01",
+      "title": {
+        "en": "Flee forward, stand tall"
+      },
+      "keywords": {
+        "en": [
+          "Neighbourhood expansion",
+          "Physical discipline",
+          "Ignoring the home base"
+        ]
+      },
+      "summary": {
+        "en": "You chase a new project in the local club, leaving the small repairs around your own home to pile up. The physical exercise and the need to stand straight pull you away from the sofa and towards the gym or the shed. You feel strong in your body but tired in your mind from the distraction."
+      },
+      "negative": {
+        "en": "You flee forward to the community to avoid the quiet work waiting at home. The project may stumble when you realise you have no time left to finish it properly."
+      },
+      "advice": {
+        "en": "Finish one small repair at home before you sign up for the next club role. Use that physical strength to lift the heavy box you have been ignoring."
+      },
+      "reversed": {
+        "first": {
+          "en": "The project in the club feels stalled, as if your vision is stuck behind a fence. You still push yourself to the gym, but the movement feels forced and disconnected from the real reason you are there."
+        },
+        "second": {
+          "en": "You chase the club project but the clarity you need is muffled. You go to the gym but the exercise feels like a chore rather than a way to stand tall."
+        },
+        "both": {
+          "en": "The whole routine is stuck in your head. You feel the pressure but cannot find the attention to move. Write down the one small home repair you will do this Saturday."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the neglected self that grows weaker while you perform for the community. The gift is the visible strength you project to your neighbours, but the risk is that the private life becomes a void of neglect. You perform vitality while the foundation rots in silence."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "wands03",
+      "title": {
+        "en": "Clear truth, new contacts"
+      },
+      "keywords": {
+        "en": [
+          "Business clarity",
+          "Strategic networking",
+          "Cold emotional force"
+        ]
+      },
+      "summary": {
+        "en": "A sharp truth cuts through the confusion in your small shop, revealing exactly which product is wasting your stock. You use that clear head to reach out to a new supplier or a potential partner who can help you grow. The business moves forward with a new friend who understands your vision."
+      },
+      "negative": {
+        "en": "The truth you speak is so sharp it cuts the person you need on your side. You gain the new contact but lose the warmth that made the deal feel good."
+      },
+      "advice": {
+        "en": "Send that one email to the supplier you have been avoiding. State your terms clearly and do not soften them with extra pleasantries."
+      },
+      "reversed": {
+        "first": {
+          "en": "The truth you thought you had is delayed or hidden from view. You reach out to the new contact but the connection feels thin and unsure."
+        },
+        "second": {
+          "en": "You see the problem in the shop clearly, but the move to find a new partner is blocked. You hold your ground in your decision but the world does not respond."
+        },
+        "both": {
+          "en": "The insight is private and the network is quiet. You know what to do but the contact is not ready. Draft the proposal and leave it on your desk for now."
+        }
+      },
+      "jungian": {
+        "en": "The ego severs the emotional tie to the old way of working to make room for a new identity. This clarity allows you to build a bridge to the outside world, but it risks leaving the inner feeling life behind. You become a figure of pure logic in the market."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "cups13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "cups13",
+      "title": {
+        "en": "Vision meets the creative heart"
+      },
+      "keywords": {
+        "en": [
+          "Flee forward habit",
+          "Intuitive creation",
+          "Unseen roots"
+        ]
+      },
+      "summary": {
+        "en": "You are running from a difficult feeling by throwing yourself into a new creative project. You chase the horizon and leave the messy work behind, hoping the next idea will fix it. The quiet voice inside asks you to bring that imagination home to feel it properly."
+      },
+      "negative": {
+        "en": "You treat your art as a distraction rather than a place to rest. The project looks successful on the surface but feels hollow because you are avoiding the emotions that fuel it."
+      },
+      "advice": {
+        "en": "Spend ten minutes with your sketchbook without trying to finish it. Let the feeling sit with you before you move to the next task."
+      },
+      "reversed": {
+        "first": {
+          "en": "The vision is stuck inside you and you cannot send it out into the world. You feel the creative urge but it turns inward as self-doubt. The quiet voice waits patiently for you to trust your own taste."
+        },
+        "second": {
+          "en": "You look outward for direction but your intuition is clouded or ignored. You chase the next opportunity without listening to your gut, and the project loses its emotional core."
+        },
+        "both": {
+          "en": "The whole process is stalled because you are disconnected from both your goal and your feelings. Write down one thing you are afraid to create and keep it on your desk."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear that without the busy work you would not know who you are. This hidden part drives you to keep moving so you do not have to sit with the ache. The gift is that you can build something real; the risk is that you run from your own depth to stay safe."
+      }
+    },
+    {
+      "first": "cups13",
+      "second": "wands03",
+      "title": {
+        "en": "Feeling guides the financial step"
+      },
+      "keywords": {
+        "en": [
+          "Gut feeling money",
+          "Widening horizons",
+          "Intuitive trade"
+        ]
+      },
+      "summary": {
+        "en": "You follow a quiet intuition about your income instead of looking at the spreadsheets. You sense that a new financial direction is calling and you are ready to send your efforts out into the wider world. The result is a business or hobby that feels like an extension of your true self."
+      },
+      "negative": {
+        "en": "You act on a hunch without checking the facts and the bill goes unpaid. Your sensitivity makes you avoid the hard numbers until they become a problem."
+      },
+      "advice": {
+        "en": "Trust your first impression about that vendor but call them to confirm the rate. Write the number down before you send the invoice."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your gut feeling is blocked and you cannot tell what is right for your money. You hesitate to make a move because you are unsure of your own value."
+        },
+        "second": {
+          "en": "You have the feeling but the outward move is delayed or blocked. You keep the opportunity close and do not share it with the world yet."
+        },
+        "both": {
+          "en": "You are caught in a cycle of overthinking your worth and not taking the financial step. List three small ways you could earn more this week."
+        }
+      },
+      "jungian": {
+        "en": "The anima is the inner guide that knows the value of your work before the market does. This figure helps you integrate your emotional needs with your material survival. You risk ignoring this voice if you only look at the profit and loss. The gift is a whole life; the risk is isolation."
+      }
+    }
+  ]
+}

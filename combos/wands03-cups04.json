@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "cups04",
+      "title": {
+        "en": "Prospects fade into doubt"
+      },
+      "keywords": {
+        "en": [
+          "Financial optimism",
+          "Mental fatigue",
+          "Weigh the offer"
+        ]
+      },
+      "summary": {
+        "en": "You have sent out proposals or made investments that promise a solid return. The future looks clear, but you sit back and let worry obscure your judgement. You start counting the costs instead of trusting the income."
+      },
+      "negative": {
+        "en": "You doubt the value of your work because you cannot see the full picture yet. The bills arrive while you are still waiting for the payment, and you feel stuck in your own head."
+      },
+      "advice": {
+        "en": "Write down the three best outcomes for your accounts. Compare them against your current fears to see which is real."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your financial plans feel delayed or blocked. You have the vision but the money does not move yet. The uncertainty makes you withdraw and ignore the actual bills until they pile up."
+        },
+        "second": {
+          "en": "You see the opportunities clearly, but you refuse to accept the new payment or deal on offer. You stay in your comfort zone and miss the chance to settle the debt."
+        },
+        "both": {
+          "en": "Your vision is blurred and your acceptance is closed. You wait for a payment that feels out of reach and ignore the new offer in front of you. Check your bank statement and call the client."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to control the future through calculation. You build a mask of competence by tracking every pound, but you lose touch with your deeper sense of worth. The risk is that you become so busy managing the numbers that you forget why you started the work."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "wands03",
+      "title": {
+        "en": "Apathy breaks into action"
+      },
+      "keywords": {
+        "en": [
+          "Study stagnation",
+          "Social momentum",
+          "Join the group"
+        ]
+      },
+      "summary": {
+        "en": "You sit at your desk feeling bored with the textbook or the practice routine. The material feels heavy and pointless, so you do not open your mouth in class. Then you notice the others chatting after the lesson and you walk over to join them."
+      },
+      "negative": {
+        "en": "You stay in your room and let the weeks slip by without progress. You miss the study group that could help you understand the difficult part of the course."
+      },
+      "advice": {
+        "en": "Send one message to a classmate to arrange a study session. Take that small step towards the group."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel too tired to study, but you also do not tell anyone. You keep your boredom to yourself and miss the chance to ask for help with the assignment."
+        },
+        "second": {
+          "en": "You are still bored with the books, but you force yourself to go out and meet people. You make the connection, but you feel distracted and cannot focus on the learning."
+        },
+        "both": {
+          "en": "You are stuck inside and you do not reach out to the others. The learning stalls because you keep the distance. Open the door and say hello to the person next to you."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the learner is the fear of looking foolish. You hide your confusion behind a wall of indifference to protect your ego. When you speak to your peers, you integrate that hidden part and find that they feel the same way. This integration allows you to move from isolation to community."
+      }
+    }
+  ]
+}

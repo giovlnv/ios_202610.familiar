@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "wands13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "wands13",
+      "title": {
+        "en": "Running from the past into warmth"
+      },
+      "keywords": {
+        "en": [
+          "Flee forward",
+          "Ignored roots",
+          "Warmth as distraction"
+        ]
+      },
+      "summary": {
+        "en": "You keep moving towards new horizons to avoid the work waiting behind you. Your partner offers steady warmth and a love of life, which feels like a safe harbour. You settle into that comfort, but the old conflict remains unaddressed in your history."
+      },
+      "negative": {
+        "en": "You use their enthusiasm to drown out your own doubts. The relationship becomes a place to rest rather than a place to grow."
+      },
+      "advice": {
+        "en": "Turn around and look at what you left on the shore. Speak one truth about your past before you ask for more comfort."
+      },
+      "reversed": {
+        "first": {
+          "en": "The escape feels delayed or blocked, so you sit with the discomfort longer. Your partner's warmth still arrives, but it feels thin or forced because you are not fully present to receive it."
+        },
+        "second": {
+          "en": "You move forward but your partner's warmth turns inward. She seems distracted or bitter, and the comfort you sought feels distant or unavailable."
+        },
+        "both": {
+          "en": "You are stuck in place, neither escaping nor connecting. The warmth is there but neither of you knows how to reach it. Start by naming the specific fear you are avoiding."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the heavy burden of past failures that you carry while looking forward. You act as though you are free, but the weight drags at your steps. The gift is the momentum you gain from desire; the risk is letting that momentum hide the load you refuse to put down."
+      }
+    },
+    {
+      "first": "wands13",
+      "second": "wands03",
+      "title": {
+        "en": "Creative fire meets clear vision"
+      },
+      "keywords": {
+        "en": [
+          "Passion in practice",
+          "Obstacles as fuel",
+          "Mental clarity for the project"
+        ]
+      },
+      "summary": {
+        "en": "Your creative project thrives on your steady passion and practical drive. You treat every obstacle as a chance to sharpen your skills and expand your reach. Now you step back to see the bigger picture and understand exactly why this work matters to you."
+      },
+      "negative": {
+        "en": "You show off the results without checking the foundation. The vision widens too fast and you lose sight of the specific reason you started."
+      },
+      "advice": {
+        "en": "Write down the core motivation for this project in one sentence. Use that clarity to decide which new opportunity to accept this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your passion is turned inward or feels blocked, so the project lacks its usual spark. The vision still opens up, but it feels like a mirage rather than a solid path forward."
+        },
+        "second": {
+          "en": "Your passion drives the work, but the vision becomes delayed or confused. You struggle to see the next step clearly, leaving the project in limbo."
+        },
+        "both": {
+          "en": "The drive and the vision are both stalled or kept private. The project feels like it is going nowhere. Pick one small task that proves you are still moving."
+        }
+      },
+      "jungian": {
+        "en": "The ego finds its strength in the active will to shape the world through creative action. The shadow is the need to be seen as successful or vibrant at all costs. The gift is the ability to turn life into art; the risk is mistaking the applause for the work itself."
+      }
+    }
+  ]
+}
