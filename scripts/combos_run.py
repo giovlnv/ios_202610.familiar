@@ -20,8 +20,8 @@ from validate_combos import CARDS, validate
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'combos'
 LOG = Path.home() / 'combos-runs/full.jsonl'
-RETRIES, MAX_OPENING, BATCH = 3, 8, 20
-REMINDER = ('Hard rules, checked automatically: never write "not just", "journey", "this pairing", "this combination", "these cards", "remember that", '
+RETRIES, MAX_OPENING, BATCH = 5, 8, 20
+REMINDER = ('Also checked automatically: never write "not just", "journey", "this pairing", "this combination", "these cards", "remember that", '
             '"embrace" or "navigate"; advice and negative are at most 2 sentences each; jungian is 2-4 sentences; '
             'British spelling (towards, judgement, centre, -ise). Outside jungian: no card names, no "energy". '
             'negative: full sentences, not "You may…". jungian: no "Here…", no "represents".')
@@ -86,7 +86,7 @@ def write_pair(url, key, a, b, openings):
         user += '\n\nDo not start a summary with any of: ' + '; '.join(f'"{o}…"' for o in overused)
     user += '\n\n' + REMINDER
     messages = [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}]
-    seen = []
+    seen, known = [], set()
     for attempt in range(1 + RETRIES):
         content, _, _ = chat(url, key, messages, False, LOGIT_BIAS)
         data, err = parse(content)
@@ -95,12 +95,13 @@ def write_pair(url, key, a, b, openings):
             data['by'], data['reviewed'] = 'qwen', False
         errors = [err] if err else validate(data, f'{a}-{b}')
         if not errors:
-            errors = style_errors(data) + [
+            errors = style_errors(data, known) + [
                 f'summary starts with "{opening(r)}…", already used {openings[opening(r)]} times: start differently'
                 for r in data['readings'] if openings[opening(r)] >= MAX_OPENING]
         if not errors:
             return data, attempt + 1, seen
         seen += errors
+        known |= {m.lower() for e in errors for m in re.findall(r'"(\w+)" looks misspelt', e)}
         messages += [{'role': 'assistant', 'content': content},
                      {'role': 'user', 'content': retry.replace('{{ERRORS}}', '\n'.join(f'- {e}' for e in errors))}]
     return None, 1 + RETRIES, seen

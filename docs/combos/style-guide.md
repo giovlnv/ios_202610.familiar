@@ -78,7 +78,7 @@ The study planes already carry a Jungian reading of each card. The combo layer a
 - Name **one or two** concepts and use them: Self, ego, persona, shadow, anima/animus, puer/senex, divine child, trickster, Great Mother, the hero, individuation, inflation, enantiodromia, the transcendent function, the four functions (thinking, feeling, sensation, intuition), introversion of libido, nigredo/albedo/rubedo, the mandala.
 - Say **what it looks like here**: whose shadow, which content, what the person does. "The shadow is the fear that without the load you would not know who you are" is fine. "This invites shadow work" is not.
 - One sentence for the gift and one for the shadow side is a good default.
-- Explain any term the first time, in a few words ("the persona, the public face").
+- Explain any term the first time, in a few words of your own that fit this pair (what the persona is hiding here, whose senex voice this is). Never the dictionary gloss: not "the persona, the public face", "the anima, the inner feminine", "the senex, the wise old man".
 - Do not lecture on Jung or quote him; no "As Jung said".
 
 ## banned

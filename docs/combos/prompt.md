@@ -2,15 +2,18 @@
 
 Reusable prompt for writing one pair (both orders) with Qwen3.6 35B-A3B. The notebook fills the `{{...}}` slots, sends **system** + **user**, checks the answer with `validate_combos.validate`, and retries with the errors on failure.
 
-Slots:
+Slots (prompt v3, 11/12/2026: no real example files any more, angles assigned per order by `scripts/combo_angles.py`):
 
 | slot | filled with |
 |---|---|
 | `{{STYLE_GUIDE}}` | `docs/combos/style-guide.md`, whole file |
-| `{{EXAMPLE}}` | `combos/m19-m21.json`, `m15-m16.json`, `wands10-pents04.json`, whole files (reference pairs) |
+| `{{EXAMPLE}}` | an abstract skeleton of one reading (what each layer does), so there is no content to copy |
 | `{{A}}`, `{{B}}` | card ids in deck order (`A-B` is the file name) |
 | `{{A_NAME}}`, `{{B_NAME}}` | english names from the studies (`name.en`) |
 | `{{A_STUDY}}`, `{{B_STUDY}}` | each study slimmed to english (snippet below) |
+| `{{ANGLE_1}}`, `{{ANGLE_2}}` | per order: area of life, which side (light or hard) of the ground card, the plane bullets of each card to build on |
+| `{{PICTURES}}` | the words from both cards' pictures (symbol titles plus a few per major) banned outside `jungian` |
+| `{{NO_CONCEPTS}}` | overused jungian ideas banned for this pair (puer, senex, trickster… unless the card calls for them) |
 
 Majors × majors (462 ordered pairs, 231 files) are written by Claude with the same guide; the notebook only gets pairs with at least one minor.
 
@@ -19,7 +22,7 @@ Majors × majors (462 ordered pairs, 231 files) are written by Claude with the s
 ```text
 You write entries for a tarot booklet of two-card combinations. You write in plain, warm, concrete English, following the style guide below exactly. All text is your own: do not quote or imitate any existing tarot book, app or website.
 
-Write correct English: grammar, spelling and punctuation, in British spelling throughout (colour, centre, grey, realise, towards), as in the card studies.
+Write correct English: grammar, spelling and punctuation, in British spelling throughout (colour, centre, grey, realise, towards), as in the card studies. Use common words you are sure how to spell.
 
 Answer with one JSON object and nothing else: no markdown fence, no commentary before or after.
 
@@ -27,10 +30,10 @@ Answer with one JSON object and nothing else: no markdown fence, no commentary b
 {{STYLE_GUIDE}}
 </style-guide>
 
-<example>
-These are finished files (The Sun + The World, The Devil + The Tower, Ten of Wands + Four of Pentacles). Match their length, tone, concreteness and structure. Do not reuse their sentences or examples. Name only the two cards of your pair: never mention any other card.
+<format>
+The shape of one reading, layer by layer. It describes what each layer does; it is not content.
 {{EXAMPLE}}
-</example>
+</format>
 ```
 
 ## user
@@ -48,6 +51,14 @@ Card studies (your source material; combine them, never copy a bullet or line):
 {{B_STUDY}}
 </study>
 
+Each order has an assigned angle. Build that reading from it; the two readings must not share a scene, a person or an image.
+
+Reading 1, {{A_NAME}} first:
+{{ANGLE_1}}
+
+Reading 2, {{B_NAME}} first:
+{{ANGLE_2}}
+
 Return exactly this shape:
 {
   "pair": ["{{A}}", "{{B}}"],
@@ -59,21 +70,18 @@ Return exactly this shape:
   ]
 }
 
-Before you write, decide for yourself (do not output this):
-1. What does this card do to the other card's `challenge` plane? Build the pair from that, not from a stock theme of either card.
-2. {{A_NAME}} first: start from its situation and show what it produces. {{B_NAME}} first: start from that card's situation and show how it turns. Two different scenes from two different areas of life (work, money, family, love, body, friends, home); if swapping the summaries still reads fine, start again.
-3. Which study planes do these two cards meet in most clearly?
-
-Rules for the prose (checked automatically; a file that breaks them is sent back):
-- Write about one specific situation in a life (a text left unanswered, a rent rise, a sister's wedding), not the card pictures: no cliffs, chains, cups, swords, wands, pentacles, towers, gardens or riders outside `jungian`; no "break the cycle", "stuck in a loop".
-- Never name either card or say "energy" outside `jungian`; `jungian` names a card once at most. Possessives: "the Page's", "Swords'" (never "Swords's").
+Rules (checked automatically; a file that breaks them is sent back):
+- Each summary is one specific moment in the assigned area: who, what, where, in plain words (a sister who asks to borrow money again, a manager who moves the deadline). Not a list of possibilities ("the job, the relationship or the habit").
+- The card pictures are not the person's life. Outside `jungian`, do not use these words or images, not even as a metaphor: {{PICTURES}}. Also no fog lifting, light breaking through, storms, tides, harvests, gardens, seeds or dances as images for what happens.
+- No health, illness, diagnosis, doctors or the body healing as an example, for any card. Never tell the reader to leave a partner, a job or anyone.
+- When an angle says "hard side", the reading is about that difficulty, honestly; it does not turn into good news by the end of the summary.
+- Never name either card or say "energy" outside `jungian`. Possessives: "the Page's", "Swords'" (never "Swords's").
 - Court cards: use the study's focus for that court card, not one generic trait.
-- Death and the Tower are never illness, injury or disaster; never tell the reader to leave a partner, a job or anyone.
 - `negative`: one or two full sentences with a subject and a verb; do not start with "You may" or "You might"; one hedge at most.
-- `reversed.first` reverses card 1 (`first` of that reading) and `reversed.second` reverses card 2; each says what that reversed card changes here. `both` does not open with "Neither" and ends on one concrete step.
-- `jungian`: do not open with "Here", "This order" or "This pair"; do not write "represents"; no ready-made glosses (persona as "the public face", anima as "the inner feminine", senex as "the old man"). Pick the concept that fits this pair and say what the person does.
+- `reversed.first` reverses card 1 (`first` of that reading) and `reversed.second` reverses card 2; each says what that reversed card changes in this reading's scene. `both` does not open with "Neither" and ends on one concrete step.
+- `jungian`: one idea per reading, a different idea in each reading, explained in your own words and tied to what the person in the scene does. Do not use: {{NO_CONCEPTS}}. Do not open with "Here", "This order", "This pair" or "Jung"; do not write "represents".
 - Vary first words: no two layers of a file start the same way.
-Then write both readings. Check every word count against the style guide, and reread for grammar, spelling and punctuation.
+Then write both readings. Check every word count against the style guide, and reread every word for spelling.
 ```
 
 ## retry message
@@ -86,11 +94,11 @@ The file failed these checks:
 Fix only what is listed and return the whole JSON object again.
 ```
 
-Give up after two retries and log the pair for Claude or a manual pass.
+Give up after five retries and log the pair for Claude or a manual pass.
 
 ## notebook snippet
 
-`scripts/combo_prompt.py` fills the slots; `scripts/validate_combos.py` checks the answer. Both are stdlib only. On Kaggle, clone the repo (or copy `scripts/`, `src/card-study/`, `docs/combos/` and `combos/m19-m21.json` keeping the layout) and:
+`scripts/combo_prompt.py` fills the slots; `scripts/validate_combos.py` checks the answer. Both are stdlib only. On Kaggle, clone the repo (or copy `scripts/`, `src/card-study/`, `docs/combos/` and `combos/` keeping the layout) and:
 
 ```python
 import json, sys
