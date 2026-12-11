@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "wands12",
+      "title": {
+        "en": "Off in a camper van"
+      },
+      "keywords": {
+        "en": [
+          "Hope turned into motion",
+          "A sudden departure",
+          "Adventure with a rough route",
+          "Purpose or escape"
+        ]
+      },
+      "summary": {
+        "en": "With hope back in your life, staying still feels impossible. You buy an old camper van from a neighbour, take a month of unpaid leave and set off along the coast with only a rough route. Each morning you wake somewhere new, bold and restless and glad to be moving."
+      },
+      "negative": {
+        "en": "Adventure can become flight. If the trip is a way of not deciding something at home, you return with the same question and less money."
+      },
+      "advice": {
+        "en": "Decide before you leave what you want to bring back, an answer, a habit or simply rest. Keep a simple budget for the month."
+      },
+      "reversed": {
+        "first": {
+          "en": "The plan rests on a dream with no footing, and the van breaks down in the first week. Fix it, then decide whether you still want to go on."
+        },
+        "second": {
+          "en": "The trip is planned in a rush and falls apart, with no bookings and no money left by week two. Come home, plan properly, and go again."
+        },
+        "both": {
+          "en": "Restless and low, you scroll through van listings without booking anything. Take one weekend trip to see how it feels."
+        }
+      },
+      "jungian": {
+        "en": "Hope can wake the wanderer in a person, the urge to set out and find what is missing. Outer travel often mirrors an inner search, and Jung took such urges seriously. If the person knows what they are looking for, the road helps. If not, the movement becomes a way of fleeing, and the question waits patiently at home."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m17",
+      "title": {
+        "en": "Running towards something"
+      },
+      "keywords": {
+        "en": [
+          "Months of hard training",
+          "Drive with a purpose",
+          "The finishing line",
+          "Hope that outlasts the rush"
+        ]
+      },
+      "summary": {
+        "en": "After the redundancy you threw yourself into training for a marathon, running before dawn and again at night. On race day, somewhere around mile twenty, you stop running away from the lost job and start running for yourself. Crossing the line you cry, and the next morning you start sending applications with a new kind of hope."
+      },
+      "negative": {
+        "en": "The drive that got you here can tip straight into chasing the next big challenge. Without a pause, the hope gets spent on another sprint."
+      },
+      "advice": {
+        "en": "Rest properly for a week after the race. Then put the same steady discipline into one application a day."
+      },
+      "reversed": {
+        "first": {
+          "en": "The training was mostly flight, and you pushed too hard, too fast. Hope comes once you slow down and admit what you were running from."
+        },
+        "second": {
+          "en": "The race is done, but hope does not follow; you feel drained and flat. Give your body time and keep a light routine going."
+        },
+        "both": {
+          "en": "You neither train nor rest properly, and the restlessness grows. Go for one gentle run with no watch."
+        }
+      },
+      "jungian": {
+        "en": "The hero, the archetype of the one who sets out and returns changed, often begins by fleeing a wound. Only later does the quest become a search for meaning, and the turn comes when the ego stops running from and starts running towards. What the person brings back is not a medal but a steadier sense of who they are."
+      }
+    }
+  ]
+}

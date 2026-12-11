@@ -59,6 +59,7 @@ Batches are runs of ~50 files in file-name order, one reviewer each, then checke
 | 19 | 20 | m16-cups01 … m16-wands14 (committed on combos-format at 18:00) |
 | 20 | 20 | m16-pents01 … m16-swords14 (committed on combos-format at 18:22) |
 | 21 | 28 | m16-pents12 … m17-pents14 (old prompt, combos-format eb56626–273a5f7) |
+| 22 | 28 | m17-swords01 … m17-wands14 (old prompt, combos-format ffe74d1–273a5f7) |
 | 23 | 26 | m18-cups01 … m18-pents12 (old prompt, combos-format 23ae475–73314dd) |
 | 24 | 25 | m18-swords01 … m18-wands14 (old prompt, combos-format 23ae475/09062d5) |
 | 25 | 16 | m19-cups02 … m19-pents04 (new prompt, combos-format 8d9cc3f; see "qwen pass 2" below) |

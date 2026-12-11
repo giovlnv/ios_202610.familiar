@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "wands08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "wands08",
+      "title": {
+        "en": "Everything moves in one week"
+      },
+      "keywords": {
+        "en": [
+          "Hope, then sudden speed",
+          "Replies arriving at once",
+          "Keeping up with the pace",
+          "Busy, not lost"
+        ]
+      },
+      "summary": {
+        "en": "You finally list the flat for sale, hoping for a fresh start somewhere smaller. Within a week there are six viewings, two offers and a stream of emails from agents and solicitors. You sit at the kitchen table each night answering messages, amazed how fast things move once you let them."
+      },
+      "negative": {
+        "en": "Speed can sweep you past your own wishes. You say yes to the first offer and the first new flat without asking whether either is what you hoped for."
+      },
+      "advice": {
+        "en": "Answer the messages in one block each evening. Before each big yes, sleep on it for one night."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hope behind the move is vague, so the speed feels like being carried off. Write down what you want from the new place before you view another."
+        },
+        "second": {
+          "en": "Things stall: viewings are cancelled and a buyer pulls out. Keep the flat tidy and the papers ready; the movement will come back."
+        },
+        "both": {
+          "en": "The listing sits untouched while you second-guess the whole plan. Call the agent and ask one specific question."
+        }
+      },
+      "jungian": {
+        "en": "Hope can release libido, the life interest that has been held back for months, and once it moves it moves quickly. The ego then has to keep up with what it started. Intuition, the function that sees possibilities, runs ahead; sensation, the one that notices facts, has to catch up. The person needs both to land well."
+      }
+    },
+    {
+      "first": "wands08",
+      "second": "m17",
+      "title": {
+        "en": "Slowing down to see them"
+      },
+      "keywords": {
+        "en": [
+          "A whirlwind few months",
+          "Messages at every hour",
+          "The first quiet weekend",
+          "Seeing each other clearly"
+        ]
+      },
+      "summary": {
+        "en": "The relationship began at full speed: messages all day, weekends in each other's cities, plans made in a rush. Then a long weekend with nothing booked lets you slow down. Over a lazy breakfast you talk honestly about what each of you wants, and the excitement settles into a calmer, more hopeful trust."
+      },
+      "negative": {
+        "en": "Slowing down can feel like losing the spark. If either of you reads the calm as cooling, you rush to fill it with more plans."
+      },
+      "advice": {
+        "en": "Plan one ordinary day together with nothing special in it. Notice how you both feel at the end of it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rush included quarrels and jealous texts, so the quiet weekend has some repair in it. Say what bothered you calmly, then let it go."
+        },
+        "second": {
+          "en": "The pace drops, and you feel exposed rather than close. Share one thing at a time instead of your whole history in an evening."
+        },
+        "both": {
+          "en": "The early rush has stalled, and you are both tired and guarded. Suggest a walk with phones left at home."
+        }
+      },
+      "jungian": {
+        "en": "Early love often runs on projection, each person filled with the other's hopes. Speed keeps the projection bright because there is no time to look closely. A quiet weekend lets the real person appear, which is a small loss and a larger gain. Hope that survives the slowdown rests on who the other actually is."
+      }
+    }
+  ]
+}

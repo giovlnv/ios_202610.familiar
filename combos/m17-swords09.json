@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "swords09",
+      "title": {
+        "en": "Awake at three after saying yes"
+      },
+      "keywords": {
+        "en": [
+          "Hope followed by doubt",
+          "Lying awake after offering",
+          "The cost of stepping forward",
+          "Night fears, daytime courage"
+        ]
+      },
+      "summary": {
+        "en": "In a hopeful moment you offered to give a talk on local history at the library next month. Since then you wake at three in the morning running through everything that could go wrong, from forgetting names to an empty room. In daylight you still want to do it; at night the hope turns into a list of fears."
+      },
+      "negative": {
+        "en": "Night worry sounds like wisdom at three a.m. If you let it decide, you will cancel something you would have enjoyed."
+      },
+      "advice": {
+        "en": "Keep a notebook by the bed, write the worry down, and deal with it after breakfast. Rehearse the talk once to a friend this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "You were already worn out when you said yes, and the worry has more room. Sleep comes first; the preparation will be easier rested."
+        },
+        "second": {
+          "en": "The nights get quieter as the date nears. Most of the fear turns out to belong to the waiting, and preparing for the talk brings calm."
+        },
+        "both": {
+          "en": "Exhausted and anxious, you avoid thinking about the talk at all, which makes the nights worse. Write the first five minutes of it tomorrow morning."
+        }
+      },
+      "jungian": {
+        "en": "Every step forward stirs the shadow side of the same wish: the hope to be heard brings the fear of being exposed. At night the ego's defences are lower, so those fears speak loudest. They are not predictions but the other half of the hope. Listening to them briefly in daylight lets the person keep the hope without being ruled by the dark hours."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m17",
+      "title": {
+        "en": "The question that ended the nights"
+      },
+      "keywords": {
+        "en": [
+          "Weeks of sleepless worry",
+          "Asking instead of imagining",
+          "Relief over toast",
+          "Sleep coming back"
+        ]
+      },
+      "summary": {
+        "en": "For weeks you have lain awake worrying about your teenage daughter, who has gone quiet and keeps her door shut. One evening you stop imagining the worst and simply ask her, over toast, how she really is. The answer is hard but much smaller than your fears, and that night you sleep through."
+      },
+      "negative": {
+        "en": "Relief can make you want to fix everything at once. Pushing for more talks too soon can close the door she has just opened."
+      },
+      "advice": {
+        "en": "Keep the next conversations short and ordinary. Check in once a week without making each one a big moment."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry turns inward and you hide it behind a cheerful face. Hope comes slower because you never say what kept you awake; tell her, briefly, that you worry because you care."
+        },
+        "second": {
+          "en": "The fears are gone but you feel flat, as if the worrying used up your warmth. Rest, and let things be ordinary for a while before expecting closeness."
+        },
+        "both": {
+          "en": "Both of you keep quiet and the nights stay restless. Leave a note on her door saying you are around whenever she wants to talk."
+        }
+      },
+      "jungian": {
+        "en": "At night the mind fills silence with its worst images, and a parent's fears often carry the parent's own fears from that age. Asking the real question lets the imagined daughter give way to the actual one. That shift from projection to contact is what brings hope. Sleep returns not because everything is solved but because the unknown has a face again."
+      }
+    }
+  ]
+}

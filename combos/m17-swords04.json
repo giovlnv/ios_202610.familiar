@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "swords04",
+      "title": {
+        "en": "A week with the phone off"
+      },
+      "keywords": {
+        "en": [
+          "Hope that asks for rest",
+          "Permission to stop",
+          "The quiet you earned",
+          "Recovery before the next plan"
+        ]
+      },
+      "summary": {
+        "en": "The worst of a demanding year at work is over, and you feel hope coming back, faint but steady. Instead of jumping into the next plan, you take a week of leave at home with the phone in a drawer. You sleep late, read, cook slowly, and let your mind go quiet before you decide anything."
+      },
+      "negative": {
+        "en": "Rest can slide into hiding. The week stretches into a month of daydreams about a new life, and you stop answering the people who would help you start one."
+      },
+      "advice": {
+        "en": "Set an end date for the quiet before it begins. On that day, write down the one idea that kept coming back while you rested."
+      },
+      "reversed": {
+        "first": {
+          "en": "You take the time off, but it does not feel restful because no hope sits underneath it. You are hiding from exhaustion rather than recovering from it; ask for help with one task that drains you."
+        },
+        "second": {
+          "en": "You feel hopeful but cannot stop. The leave fills up with errands and plans, and you go back to work as tired as you left."
+        },
+        "both": {
+          "en": "Worn out and unable to switch off, you scroll late into the night and wake without much hope. Choose one evening this week with no screens after eight."
+        }
+      },
+      "jungian": {
+        "en": "Jung called it introversion of libido when the psyche pulls its interest back from the world to restore itself. Done willingly, it is how a person returns with fresh ideas. Its shadow is escape: dreaming of another life in bed while the present one waits. What matters is whether the person comes back."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "m17",
+      "title": {
+        "en": "Coming out of the quiet"
+      },
+      "keywords": {
+        "en": [
+          "Months of keeping to yourself",
+          "A door opened to neighbours",
+          "Rest that was enough",
+          "Hope after hibernation"
+        ]
+      },
+      "summary": {
+        "en": "Since the move you have kept to yourself, working from home and skipping every invitation from the neighbours. The quiet did you good for a while, and lately you notice you are restless rather than tired. One evening you go to the residents' meeting, offer to run the book swap in the hall, and walk home feeling hopeful about the street."
+      },
+      "negative": {
+        "en": "Coming out after a long retreat can feel raw. One awkward conversation tempts you to decide you were better off alone."
+      },
+      "advice": {
+        "en": "Accept one invitation this week, even a small one. Stay for an hour and then go home, without judging how it went."
+      },
+      "reversed": {
+        "first": {
+          "en": "The retreat has hardened into habit, and hope has to push through a lot of inertia. You want company but keep finding reasons to stay in; say yes before you can talk yourself out of it."
+        },
+        "second": {
+          "en": "You come out of the quiet, but hope does not come with you. You go to things and feel nothing much; keep going anyway, because feelings often follow the habit."
+        },
+        "both": {
+          "en": "Scrolling at home, you tell yourself you are recharging when you are mostly hiding. Knock on one neighbour's door with a small, practical reason."
+        }
+      },
+      "jungian": {
+        "en": "A long withdrawal can be a cocoon or a cell, and the difference shows when the person feels the first pull outwards. That pull comes from the Self, the larger centre of the personality, asking for life again. The ego's habit of safety argues against it. Following the pull, even awkwardly, is how rest turns into renewal."
+      }
+    }
+  ]
+}
