@@ -31,7 +31,7 @@ export default function Combos() {
   const t = <V,>(x: T<V>) => tx(x, lang);
 
   const slot = (i: 0 | 1, id?: string) => (
-    <Pressable style={s.slot} onPress={() => setPicking(i)} accessibilityLabel={i ? tr('Second card') : tr('First card')}>
+    <Pressable style={s.slot} onPress={() => setPicking(i)} accessibilityLabel={`${i ? tr('Second card') : tr('First card')}, ${id ? cardName(id) : tr('Choose a card')}`}>
       {id ? <Image source={{ uri: rwsUri(id) }} style={s.thumb} /> : <View style={[s.thumb, s.empty]}><Ionicons name="add" size={22} color={c.dim} /></View>}
       <Text style={s.small}>{i ? tr('Second card') : tr('First card')}</Text>
       <Text style={s.slotName} numberOfLines={2}>{id ? cardName(id) : tr('Choose a card')}</Text>

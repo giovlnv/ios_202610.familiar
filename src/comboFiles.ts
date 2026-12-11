@@ -56,6 +56,7 @@ const setStatus = (s: ComboStatus) => ((status = s), listeners.forEach((fn) => f
 export async function syncCombos(force = false) {
   if (status === 'downloading' || (!force && Date.now() - checked < HOUR)) return;
   checked = Date.now();
+  setStatus('downloading');
   try {
     await updateCombos({
       local: combosVersion,
@@ -64,10 +65,7 @@ export async function syncCombos(force = false) {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.text();
       },
-      install: async (m) => {
-        setStatus('downloading');
-        await install(m);
-      },
+      install,
     });
     setStatus('idle');
   } catch {
