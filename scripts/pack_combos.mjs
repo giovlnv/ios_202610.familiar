@@ -30,7 +30,7 @@ export function pack(dir, now = new Date()) {
   return { zip, skipped, manifest: { version, file: `combos-${version}.zip`, pairs: Object.keys(entries).length } };
 }
 
-function publish(out, manifest) {
+export function publish(out, manifest) {
   const gh = (...args) => execFileSync('gh', [...args, '-R', REPO], { encoding: 'utf8' });
   try {
     gh('release', 'view', 'combos');
