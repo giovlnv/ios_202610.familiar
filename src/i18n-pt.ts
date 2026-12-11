@@ -1357,4 +1357,12 @@ export const PT: Record<string, string> = {
   "Both reversed": "As duas invertidas",
   "Jungian reading": "Leitura junguiana",
   "Read this combination": "Ler esta combinação",
+  "Card photos": "Fotos das cartas",
+  "Download the Rider-Waite-Smith card photos ({0})?": "Baixar as fotos das cartas do Rider-Waite-Smith ({0})?",
+  "Wait for Wi-Fi": "Esperar o Wi-Fi",
+  "Download now": "Baixar agora",
+  "Downloading the card photos…": "Baixando as fotos das cartas…",
+  "The card photos couldn't be downloaded.": "Não foi possível baixar as fotos das cartas.",
+  "The card photos are not on this phone yet.": "As fotos das cartas ainda não estão neste celular.",
+  "Download ({0})": "Baixar ({0})",
 };

@@ -6,6 +6,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { cardName } from '../../../../decks';
 import { intro, IntroPage, lx, order, PAGES, study } from '../../../../cardStudy';
 import { CardStudyView, IntroView } from '../../../../components/CardStudy';
+import { PhotosNote } from '../../../../components/PhotosNote';
 import { Page } from '../../../../components/settings-ui';
 import { c, themed } from '../../../../theme';
 
@@ -24,6 +25,7 @@ export default function StudyPage() {
 
   return (
     <Page>
+      <PhotosNote />
       <Stack.Screen options={{ title: isIntro ? lx(intro.title) : label(id) }} />
       {isIntro ? <IntroView page={id as IntroPage} /> : d ? <CardStudyView d={d} /> : <Text style={s.dim}>{tr("This card has no study yet.")}</Text>}
       <View style={s.nav}>
