@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "wands14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "wands14",
+      "title": {
+        "en": "Small self in a loud study"
+      },
+      "keywords": {
+        "en": [
+          "Feeling small",
+          "Exaggerated goals",
+          "The student's impostor voice"
+        ]
+      },
+      "summary": {
+        "en": "You feel like a minor figure in your own learning. The progress you have made is real, but you compare yourself to the loud voices in the class or the experts online. You tell yourself the standard is too high, so you hesitate to take the lead on your own projects."
+      },
+      "negative": {
+        "en": "You shrink back because you think your work is not grand enough. The King's impatience makes you rush your understanding, or you wait for a perfect moment that never arrives."
+      },
+      "advice": {
+        "en": "Write down what you actually know, separate from what others are doing. Claim the small, steady win as your own authority."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling of being small stays inside you. You know you have studied, but you cannot share it. The King stands ready to lead, but you keep your hand down."
+        },
+        "second": {
+          "en": "You have the knowledge, but the teaching feels forced. You try to act like the expert before you are ready, and the class sees through it."
+        },
+        "both": {
+          "en": "You hide your progress and doubt your authority. Open your notebook and read one page out loud."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to find its place against the Senex, the rigid standard of the wise teacher. You fear that if you speak, you will be found lacking, so you stay quiet. This silence protects you from judgement, but it also keeps your voice from growing. You become a ghost in your own education."
+      }
+    },
+    {
+      "first": "wands14",
+      "second": "wands04",
+      "title": {
+        "en": "Will meets the monthly bill"
+      },
+      "keywords": {
+        "en": [
+          "Social responsibility",
+          "Vitality in the ledger",
+          "The manager's deadline"
+        ]
+      },
+      "summary": {
+        "en": "You carry the weight of a long-term project or a family debt. The money is tight, but you have the drive to fix it. You channel that drive into a celebration of the small amounts that come in, finding joy in the stability you are rebuilding."
+      },
+      "negative": {
+        "en": "You spend money to prove you are still powerful. The party feels like a way to hide the fact that the account is low."
+      },
+      "advice": {
+        "en": "Pay the smallest bill first, then treat yourself to a simple meal. Let the small win ground your big plans."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your will to earn is blocked or delayed. The bill arrives and you have no clear plan to pay it. The celebration feels hollow because the foundation is shaky."
+        },
+        "second": {
+          "en": "You have the money, but the joy is thin. You count the coins but do not let yourself feel the relief. The project is done, but you are too tired to celebrate."
+        },
+        "both": {
+          "en": "You work hard but do not feel the reward. Put the receipt in the drawer and close your eyes for five minutes."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the exhaustion you refuse to acknowledge while you keep the lights on for everyone else. You hide your fatigue behind a smile and a full calendar, pretending you have endless reserves. This performance keeps the group safe, but it drains the fire that sustains you. You become a ghost in your own education."
+      }
+    }
+  ]
+}

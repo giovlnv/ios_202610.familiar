@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "cups04",
+      "title": {
+        "en": "Celebration turning inward"
+      },
+      "keywords": {
+        "en": [
+          "Team harmony",
+          "Quiet reflection",
+          "Silent withdrawal"
+        ]
+      },
+      "summary": {
+        "en": "The office has settled into a solid rhythm where the colleagues feel like family. The project hits its target, and the room shares a moment of genuine pride in the shared success. Yet that same warmth pulls you away from the noisy celebration into a quiet corner to sort your thoughts."
+      },
+      "negative": {
+        "en": "The office joy highlights your private doubt, making the noise feel like an intrusion. You might stay in your head while others are still talking, missing the chance to connect."
+      },
+      "advice": {
+        "en": "Stay for one more toast with the team before you slip away to think. Let them see you enjoy the moment even if your mind is already moving on."
+      },
+      "reversed": {
+        "first": {
+          "en": "The team celebration feels forced, a routine you go through without real feeling. You miss the mark on what your colleagues actually need to hear, leaving the room feeling hollow."
+        },
+        "second": {
+          "en": "Your private reflection turns into endless brooding about the team's direction. You miss the new opportunity to support a colleague because you are too focused on your own doubts."
+        },
+        "both": {
+          "en": "The whole office feels stuck in a low hum of dissatisfaction and disengagement. You all stay in your own heads, waiting for someone else to break the silence and start a real conversation."
+        }
+      },
+      "jungian": {
+        "en": "The anima is the inner voice that seeks emotional depth beyond the surface success. Here, the risk is ignoring that inner call, mistaking the team's approval for your own sense of worth. The gift is listening to that quiet voice to find a more meaningful connection with your work."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "wands04",
+      "title": {
+        "en": "Boredom finding its roots"
+      },
+      "keywords": {
+        "en": [
+          "Friendship fatigue",
+          "Renewed vigour",
+          "Shared stability"
+        ]
+      },
+      "summary": {
+        "en": "The usual routine of your close friend circle has left you feeling bored. The conversations feel predictable, and you wonder if there is more to offer or receive. Then a shared activity brings a spark of fresh drive, grounding you in a simple, stable joy."
+      },
+      "negative": {
+        "en": "You cling to your boredom as a shield, rejecting the friend's attempts to reconnect. The new vigour feels superficial if you do not address the underlying apathy that started this distance."
+      },
+      "advice": {
+        "en": "Invite your friend to a simple, routine activity you both used to enjoy. Let the shared action rebuild the connection without needing a grand explanation."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your boredom is turned inward, a private feeling you do not share with the circle. You stay quiet and watchful, missing the casual invitations that could have re-sparked your interest."
+        },
+        "second": {
+          "en": "The renewed vigour in the friendship feels too much, a sudden burst of attention that leaves you exhausted. The stability you hoped for feels fragile, like a party that ends too quickly."
+        },
+        "both": {
+          "en": "The friendship feels stalled, with both of you waiting for the other to make the first move. You both need to stop analyst-ing the past and simply show up for a low-stakes hangout this week."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that prefers isolation because it feels safer than vulnerability. Here, you project your own apathy onto the friendship, seeing only what is missing rather than what is present. The work is to accept that stability requires showing up, even when you feel tired."
+      }
+    }
+  ]
+}

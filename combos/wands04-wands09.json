@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "wands09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "wands09",
+      "title": {
+        "en": "Home joy meets family wariness"
+      },
+      "keywords": {
+        "en": [
+          "Family celebration",
+          "Hidden soreness",
+          "Guarded presence"
+        ]
+      },
+      "summary": {
+        "en": "You gather your siblings or children for a weekend at your parents' house, aiming for harmony and shared vigour. Yet one relative carries a quiet wound, watching every word for fear of being slighted. The evening settles into a polite distance rather than open warmth."
+      },
+      "negative": {
+        "en": "You force the conversation to stay cheerful while the hurt stays under the table. The joy feels thin because you ignore the person who is holding back."
+      },
+      "advice": {
+        "en": "Ask the quiet one how they are doing and let them answer without filling the silence. You do not need to fix their worry to enjoy the meal."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family gathering feels delayed or stuck, with everyone waiting for the other to start. Your sibling remains wary, keeping their emotional guard up while the rest of the relatives wait in vain for warmth."
+        },
+        "second": {
+          "en": "The family home is there, but the relief of being together is turned inward or blocked. Your relative feels the wound but cannot show it, leaving the celebration feeling as if it were a duty rather than a joy."
+        },
+        "both": {
+          "en": "The family circle is stalled; no one moves towards connection and no one lowers their guard. You could start by sharing a small memory that does not require a defence from anyone."
+        }
+      },
+      "jungian": {
+        "en": "The complex is the family wound that triggers your defensive reaction before you even speak. You act out the old script of being the careful one to avoid the pain of being misunderstood by your relatives. The gift is self-protection, but the risk is that you isolate yourself in the very home where you seek connection."
+      }
+    },
+    {
+      "first": "wands09",
+      "second": "wands04",
+      "title": {
+        "en": "Workplace tension finds release"
+      },
+      "keywords": {
+        "en": [
+          "Defensive routine",
+          "Lowered expectations",
+          "Relief at the desk"
+        ]
+      },
+      "summary": {
+        "en": "Weeks of braced tension with a difficult manager have left you expecting the next deadline to shift without warning. You finally realise the goal is reachable if you stop trying to control every variable. The office air clears as you accept the work as it is."
+      },
+      "negative": {
+        "en": "You keep waiting for the other shoe to drop, so you miss the chance to simply finish the task. The stress comes from your own habit of looking for enemies in a quiet room."
+      },
+      "advice": {
+        "en": "Drop one assumption about your colleague's motives and focus on the next small step. You can leave the office on time if you stop rehearsing the argument."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your defensiveness is delayed or stuck, so you feel the tension but cannot act to change the situation. The colleague remains wary, watching you for a sign of trouble that never comes."
+        },
+        "second": {
+          "en": "The relief of a finished project is turned inward, so you feel better but do not celebrate with the team. You keep your guard up even after the work is done, missing the chance to share the win."
+        },
+        "both": {
+          "en": "The project is stalled because you are both too tired to fight and too tired to celebrate. You could unstick it by sending a brief email that confirms the deadline is met."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that expects conflict because past experience taught you that safety is rare. You project your fear of failure onto your colleagues, seeing them as adversaries rather than partners. This keeps you safe from surprise but drains your vigour for the actual work."
+      }
+    }
+  ]
+}

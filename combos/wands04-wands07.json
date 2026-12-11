@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "wands07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "wands07",
+      "title": {
+        "en": "Celebration meets the debate"
+      },
+      "keywords": {
+        "en": [
+          "Creative harmony",
+          "Defending the work",
+          "Joyful vigour"
+        ]
+      },
+      "summary": {
+        "en": "A steady joy fills your hobby, like a finished painting that brings you pride. That inner happiness pushes you to share your process with others, opening your studio door to visitors. You stand your ground when they question your choices, defending your methods with calm confidence."
+      },
+      "negative": {
+        "en": "You risk turning your private joy into a public performance where you must constantly justify every brushstroke. The debate can drain the simple pleasure you once felt in the act of making."
+      },
+      "advice": {
+        "en": "Share your work with one trusted friend who understands your medium. Listen to their view without feeling you must defend your entire creative identity."
+      },
+      "reversed": {
+        "first": {
+          "en": "The joy in your project feels delayed or hidden, as if you are working in a small room without windows. You still try to explain your choices to others, but your words lack conviction and they do not believe you."
+        },
+        "second": {
+          "en": "You have the usual pride in your hobby, but you keep it locked away from public discussion. You defend your work silently, avoiding any conversation that might challenge your vision."
+        },
+        "both": {
+          "en": "The celebration is stalled and the defence is turned inward, leaving you isolated with your unfinished ideas. Step outside and ask a colleague for a simple opinion on your latest sketch."
+        }
+      },
+      "jungian": {
+        "en": "The ego asserts its value through the creative output, treating the hobby as a mirror for self-worth. This brings clarity when you share your work, but risks inflation if you believe your method is the only valid one. You must distinguish between your art and your ego's need to be right."
+      }
+    },
+    {
+      "first": "wands07",
+      "second": "wands04",
+      "title": {
+        "en": "Control yields to gathering"
+      },
+      "keywords": {
+        "en": [
+          "Defensive stance",
+          "Social celebration",
+          "Need to lead"
+        ]
+      },
+      "summary": {
+        "en": "You hold back from a new circle of friends, worried they might not accept your odd habits. That cautious resistance slowly melts as you realise they share your specific interests, like a love for obscure films. You finally relax into the gathering, enjoying the warmth of shared laughter around a table."
+      },
+      "negative": {
+        "en": "Your need to control the social dynamic can make you seem haughty or distant to potential friends. You miss the chance to connect because you are too busy watching for threats."
+      },
+      "advice": {
+        "en": "Accept an invitation to a casual dinner without planning the conversation topics. Let the others lead the discussion for one hour."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your defensive drive is blocked, so you feel unsure about who to trust in this new circle of friends. You hesitate to join the celebration, waiting for a signal that you are welcome."
+        },
+        "second": {
+          "en": "You have the usual cautious nature, but the celebration feels thin or forced. You attend the gathering but keep your true self hidden, unable to fully relax."
+        },
+        "both": {
+          "en": "The defence is stalled and the celebration is private, leaving you on the sidelines of your own social life. Send a text to one friend to arrange a quiet coffee."
+        }
+      },
+      "jungian": {
+        "en": "The shadow acts as a hidden source of insecurity, making you fear that your true self is unacceptable. This defence keeps you safe but prevents genuine intimacy, as you present a curated version of yourself. True connection requires lowering the shield to let the shadow of your quirks show."
+      }
+    }
+  ]
+}

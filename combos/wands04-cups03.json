@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "cups03",
+      "title": {
+        "en": "Home base, then the crowd"
+      },
+      "keywords": {
+        "en": [
+          "Stable foundation",
+          "Social integration",
+          "Blending into the crowd"
+        ]
+      },
+      "summary": {
+        "en": "Your home life offers both warmth and space for individual growth. You step out of that sanctuary to join a circle of friends who share your joy. The celebration feels good, but you risk losing your personal edge in the social dynamic."
+      },
+      "negative": {
+        "en": "You swallow your own voice to keep the peace in the gathering. The social pressure makes you feel small or unseen."
+      },
+      "advice": {
+        "en": "Check in with yourself before you leave the house. Keep a small part of your routine private."
+      },
+      "reversed": {
+        "first": {
+          "en": "The home base feels unstable, so you seek comfort in the crowd. You join the friends, but you are still carrying that private worry with you."
+        },
+        "second": {
+          "en": "You start from a solid home, but the social moment feels forced. The celebration lacks its usual spark or hits a snag."
+        },
+        "both": {
+          "en": "Both the home comfort and the social joy are delayed. You wait for the stability to arrive before you can truly relax with friends."
+        }
+      },
+      "jungian": {
+        "en": "The ego must learn to hold its centre while moving through the collective. You keep your own identity intact even as you merge with the crowd. If you lose that boundary, you become a reflection of their mood instead of your own person. This balance allows you to enjoy the company without dissolving into it completely."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "wands04",
+      "title": {
+        "en": "Social circle meets creative goal"
+      },
+      "keywords": {
+        "en": [
+          "Peer pressure",
+          "Creative stability",
+          "Adjustable expectations"
+        ]
+      },
+      "summary": {
+        "en": "You carry the weight of your friends expectations while working on a hobby. You try to keep up with their standards and the shared vision. You eventually realise the goal is too big and scale it back to something manageable."
+      },
+      "negative": {
+        "en": "You chase a perfection that the peers demand rather than what you enjoy. The project stalls because you are too busy managing their views."
+      },
+      "advice": {
+        "en": "Finish one small part of the project on your own. Do not show it to your friends until it is done."
+      },
+      "reversed": {
+        "first": {
+          "en": "The peer pressure is turned inward, so you doubt your own taste. You start the project with hesitation, unsure if you belong."
+        },
+        "second": {
+          "en": "You leave the friends, but the creative goal feels out of reach. You lack the drive to finish the work on your own."
+        },
+        "both": {
+          "en": "Both the social support and the creative drive are stuck. You wait for the right moment to start, but it never comes."
+        }
+      },
+      "jungian": {
+        "en": "The shadow hides your true creative voice to fit the peer group. You perform the role of the enthusiastic hobbyist while hiding your doubts. The risk is that you forget what you actually love about the work. Reclaim your private joy by working in secret first."
+      }
+    }
+  ]
+}

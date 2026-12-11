@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "wands10",
+      "title": {
+        "en": "Celebration that becomes a burden"
+      },
+      "keywords": {
+        "en": [
+          "Family obligations",
+          "Overcommitment at home",
+          "Joy that drains you"
+        ]
+      },
+      "summary": {
+        "en": "You expect your home life to bring harmony, but you feel small against the noise. The expectations you hold for your family grow too heavy to carry alone. You stay in the room, holding the load while everyone else moves on."
+      },
+      "negative": {
+        "en": "You mistake your exhaustion for love. You stay in the quiet struggle, thinking your silence keeps the peace."
+      },
+      "advice": {
+        "en": "Put down the dish you are washing. Step out of the room for ten minutes and breathe."
+      },
+      "reversed": {
+        "first": {
+          "en": "The joy feels delayed or stuck inside you. You want to celebrate but feel too tired to raise your voice. The house is quiet, but the weight remains on your shoulders."
+        },
+        "second": {
+          "en": "The burden is turned inward, so you carry the family stress in secret. You do not drop the load, but you stop showing it to the others."
+        },
+        "both": {
+          "en": "The whole domestic scene is stalled by private fatigue. You both feel the weight but cannot name it. Start by admitting you are tired."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the resentment you swallow to keep the peace at the dinner table. You hide your true needs so the family remains harmonious, but the cost is your own vitality. The risk is that you become a servant in your own home, giving everything and receiving nothing in return."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "wands04",
+      "title": {
+        "en": "Releasing weight to find community"
+      },
+      "keywords": {
+        "en": [
+          "Community fatigue",
+          "Letting go of perfection",
+          "Relief in belonging"
+        ]
+      },
+      "summary": {
+        "en": "You carry the club responsibilities as if they are yours alone. You realise the goal of a perfect event is unreachable and drop the extra tasks. You finally sit down with your neighbours and share the quiet joy of simply being there."
+      },
+      "negative": {
+        "en": "You hold the structure too tightly and miss the people. You chase the details while the room feels cold and distant."
+      },
+      "advice": {
+        "en": "Leave the clipboard on the table. Ask someone else to take the next lead."
+      },
+      "reversed": {
+        "first": {
+          "en": "The burden is blocked or held back, so you feel stuck in the routine. You cannot drop the tasks because you fear the committee will collapse without you."
+        },
+        "second": {
+          "en": "The celebration is too little or forced, so the gathering feels thin. You sit with the neighbours but do not really connect."
+        },
+        "both": {
+          "en": "The community effort is stalled by private doubt. You both want to rest but cannot find the right moment. Start by cancelling one meeting."
+        }
+      },
+      "jungian": {
+        "en": "The ego insists on controlling every detail of the group to feel secure and valid. You withdraw the libido from the collective to protect your own tired mind from further exhaustion. The gift is finding your place without carrying the whole world on your back."
+      }
+    }
+  ]
+}

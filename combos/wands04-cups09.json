@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "cups09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "cups09",
+      "title": {
+        "en": "Home celebration and comfort"
+      },
+      "keywords": {
+        "en": [
+          "Family harmony",
+          "Physical vigour",
+          "Feast at the table"
+        ]
+      },
+      "summary": {
+        "en": "You feel small in your own house, as if your sister's loud demands shrink your space. You turn the corner and claim a quiet dinner, a warm bath, or a meal that tastes like your own choice. This pleasure settles the nerves and restores your body's strength."
+      },
+      "negative": {
+        "en": "The celebration becomes a performance where you shrink to please the crowd. This leaves you tired and resentful by the end of the evening."
+      },
+      "advice": {
+        "en": "Eat one good meal on your own before the guests arrive. Set the table exactly how you like it and ignore the noise in the other room."
+      },
+      "reversed": {
+        "first": {
+          "en": "The sense of being small stays hidden inside you while the party carries on outside. You smile at the relatives but feel the weight of their gaze pressing down. You keep eating until you feel unwell."
+        },
+        "second": {
+          "en": "The physical pleasure arrives late and feels forced, like eating when you are too stressed to taste. You try to enjoy a nice meal but your mind is still back in the argument. The food sits heavy in your stomach without soothing you."
+        },
+        "both": {
+          "en": "The home feels crowded but no one is really present. You are all going through the motions of eating and celebrating without any real warmth. Cook a simple meal for yourself and eat it in silence to break the stalemate."
+        }
+      },
+      "jungian": {
+        "en": "The ego plays the role of the agreeable host who hides its true needs to keep the peace. This mask protects you from conflict but drains your vitality. The risk is that you become so small in the group that you lose touch with your own physical desires."
+      }
+    },
+    {
+      "first": "cups09",
+      "second": "wands04",
+      "title": {
+        "en": "Business success and team joy"
+      },
+      "keywords": {
+        "en": [
+          "Secure profit",
+          "Team harmony",
+          "Profit shared well"
+        ]
+      },
+      "summary": {
+        "en": "Your small business has finally turned a profit and the accounts look secure. You invite your two partners for a drink to celebrate the milestone and the easy money. The conversation flows and you agree on how to grow the company together."
+      },
+      "negative": {
+        "en": "The profit makes you complacent and you stop checking the details. This comfort leads to a slow drift in quality as you enjoy the success too much."
+      },
+      "advice": {
+        "en": "Take your partners out for a proper lunch and ask them what they want to change next. Listen to their ideas while you enjoy the win."
+      },
+      "reversed": {
+        "first": {
+          "en": "The profit is there but it feels thin, like you are counting pennies instead of celebrating. You sit with your arms crossed and watch the team work without joining in. The money is safe but the excitement has gone out of the project."
+        },
+        "second": {
+          "en": "The team celebration starts well but the drive stalls before anyone agrees on the next step. You have the money but the partnership feels disconnected. You leave the venue without a clear plan for the future."
+        },
+        "both": {
+          "en": "The accounts are balanced but no one is speaking openly about the work. You are all too comfortable to challenge the status quo or share the real problems. Draft a new plan on paper and put it on the table."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the lazy onlooker who enjoys the reward without doing the hard work of maintaining it. You rely on past success to carry you forward instead of building real connection. The gift is the security to take risks, but the risk is becoming a spectator in your own life."
+      }
+    }
+  ]
+}

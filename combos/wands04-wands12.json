@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "wands12",
+      "title": {
+        "en": "Steady home, sudden spark"
+      },
+      "keywords": {
+        "en": [
+          "Domestic peace",
+          "Sudden departure",
+          "Love requiring reins"
+        ]
+      },
+      "summary": {
+        "en": "Your love relationship rests on a stable foundation, with clear boundaries and a strong sense of home. Your partner brings a burst of fire and adventure, stepping out from that comfort zone with bold moves. This dynamic means you must take full responsibility for the direction, ensuring the excitement does not turn into discord."
+      },
+      "negative": {
+        "en": "The steady rhythm of home can feel too small for the partner's need to roam. If you do not agree on where the adventure leads, the sudden change becomes a rupture."
+      },
+      "advice": {
+        "en": "Agree on the boundaries of the adventure before the impulse takes over. Keep the home base secure while allowing the spark to travel."
+      },
+      "reversed": {
+        "first": {
+          "en": "The sense of home feels delayed or held back, leaving you unsure of your place in the relationship. The partner's fire remains, but the solid ground you expected is missing, making the sudden moves feel unanchored."
+        },
+        "second": {
+          "en": "The partner brings the fire, but it turns inward, becoming a quiet frustration rather than a bold move. The excitement is there, but it stays private, leaving the relationship stable yet unfulfilled."
+        },
+        "both": {
+          "en": "Both the home base and the adventure feel stalled, with attention stuck inside. You need to discuss one small step towards the outside world to unstick the pair."
+        }
+      },
+      "jungian": {
+        "en": "The anima draws the active principle of the partner towards the emotional centre of the home. This connection grounds the restless drive, giving it a place to rest and return to. The risk is that the home becomes a cage if the active force is not allowed to move, or that the movement becomes chaotic without a centre to return to."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "wands04",
+      "title": {
+        "en": "Rest after the rush"
+      },
+      "keywords": {
+        "en": [
+          "Blind pursuit",
+          "Creative home",
+          "Joy in the work"
+        ]
+      },
+      "summary": {
+        "en": "Chasing your creative project with hot-headed haste, you have scattered your efforts until the work collapsed. Now the focus shifts to finding joy and optimism in the process itself, turning the studio into a place of home. This shift brings happiness that can no longer be blocked by external results."
+      },
+      "negative": {
+        "en": "The celebration can feel like a retreat from the hard work, a way to hide from the project's true scale. If you only seek comfort, the project may stall in a comfortable but unproductive routine."
+      },
+      "advice": {
+        "en": "Set up a dedicated corner in your home where the work feels safe and joyful. Spend twenty minutes there today without aiming for a finish."
+      },
+      "reversed": {
+        "first": {
+          "en": "The initial rush is delayed, so you feel the pressure building without the release of action. The project sits incomplete, and the joy of the work is blocked, making the studio feel like a chore."
+        },
+        "second": {
+          "en": "The project is done, but the celebration feels thin or forced. You have reached the milestone, but the joy is not there, leaving you with a sense of emptiness rather than home."
+        },
+        "both": {
+          "en": "Both the drive and the joy are turned inward, making the project a private struggle. You need to share one piece of the work with a friend to bring the celebration back into the light."
+        }
+      },
+      "jungian": {
+        "en": "The shadow hides the fear that without the constant motion, you would not know who you are. The creative home offers a space to face this fear and find stillness without losing your identity. The gift is the integration of action and rest; the shadow is using the home as a refuge to avoid the deeper work of creation."
+      }
+    }
+  ]
+}

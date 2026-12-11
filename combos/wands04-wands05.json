@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "wands05",
+      "title": {
+        "en": "Small steps in a loud classroom"
+      },
+      "keywords": {
+        "en": [
+          "Feeling small in a big class",
+          "Loud student debates",
+          "Learning through friction"
+        ]
+      },
+      "summary": {
+        "en": "You feel too small for the scale of your studies, as if the expectations set for your course are too high for your current pace. The pressure pushes you into a noisy classroom where classmates clash over the right way to solve the problem. You try to find your footing in that friction, letting the disagreement keep your focus sharp rather than letting it drown you."
+      },
+      "negative": {
+        "en": "The noise becomes a distraction, and you miss the core lesson because you are watching the arguments instead of the work. You might stay silent and let your own contribution get lost in the crowd."
+      },
+      "advice": {
+        "en": "Join one debate this week and speak your view clearly. Use the disagreement to test your own understanding, not to win the room."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling of being small stays stuck inside, so you doubt your place in the course even when the work is manageable. The class debates continue, but you keep your head down and miss the learning that comes from the noise."
+        },
+        "second": {
+          "en": "You start with that heavy sense of inadequacy, but the classroom friction turns inward. You argue with yourself about the material instead of engaging with your peers, so the drive stays trapped and unproductive."
+        },
+        "both": {
+          "en": "The whole study routine feels stalled, with low drive and quiet frustration keeping you from participating. Write down one specific thing you do not understand and ask for help on it."
+        }
+      },
+      "jungian": {
+        "en": "The ego meets the shadow of its own inadequacy when the external world feels too large to hold. You project your fear of not being enough onto the noisy classmates, seeing them as threats rather than fellow learners. This friction is the process of facing the shadow, where you test your own worth against the crowd to find a solid centre."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "wands04",
+      "title": {
+        "en": "Friction that builds a home"
+      },
+      "keywords": {
+        "en": [
+          "Testing the club dynamic",
+          "Finding the common goal",
+          "Celebration after the clash"
+        ]
+      },
+      "summary": {
+        "en": "The neighbours are in a playful clash, with competing wills testing each other to see what the street or club actually wants. You watch the friction, asking which desires are truly held and which are merely loud opinions. The contest settles into a shared plan, and the residents reach a worthwhile goal that everyone can celebrate together."
+      },
+      "negative": {
+        "en": "The clash turns petty, with people arguing for their own sake rather than for the street's benefit. You might leave the celebration feeling like an outsider because you could not quite fit the plan."
+      },
+      "advice": {
+        "en": "Propose one small rule for the next meeting that respects everyone's time. Let the residents finish the task so you can enjoy the result together."
+      },
+      "reversed": {
+        "first": {
+          "en": "The neighbours' attention is turned inward, with members holding their true desires quiet and letting the surface friction continue without resolution. The clash stays stuck, so the street never quite reaches the finish line it needs."
+        },
+        "second": {
+          "en": "The street has the drive to clash, but the celebration feels delayed or forced. You reach the goal, but the joy is thin because the earlier arguments left a residue of mistrust."
+        },
+        "both": {
+          "en": "The whole street dynamic is stalled, with everyone waiting for the other to make the first move towards harmony. Invite the quietest member to share one idea to break the standstill."
+        }
+      },
+      "jungian": {
+        "en": "The mask you wear in the club hides the unconscious contest of individual wills that drives the community forward. You hide your own true desire behind the noise of the argument, waiting for the other to reveal their hand first. This process builds the community self, where the clash is not a war but a necessary step towards a shared identity."
+      }
+    }
+  ]
+}

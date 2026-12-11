@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands04",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands04",
+      "second": "cups05",
+      "title": {
+        "en": "Celebration that hides a loss"
+      },
+      "keywords": {
+        "en": [
+          "Office harmony",
+          "Hidden disappointment",
+          "Exaggerated expectations"
+        ]
+      },
+      "summary": {
+        "en": "You feel small in the loud office, watching colleagues celebrate a promotion you also deserved. The team moves forward with high expectations, but you spot the illusion that the success is shared equally. You own your part in the delay, realising the joy is thin and the work remains yours alone."
+      },
+      "negative": {
+        "en": "You get lost in the crowd and let the noise drown your own contribution. The gap between the promised reward and what you actually receive leaves you stuck in bitterness."
+      },
+      "advice": {
+        "en": "Step away from the office party and count what you actually achieved this month. Talk to your manager about the specific reward you earned."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration feels delayed or forced, as if the team is rushing to mark a milestone that isn't quite there. You still see the illusion clearly, but your own hesitation stops you from speaking up about the disappointment."
+        },
+        "second": {
+          "en": "The team celebrates, but the lesson you needed to learn is turned inward. You keep the realisation that the success is hollow inside yourself, refusing to acknowledge the loss to your colleagues."
+        },
+        "both": {
+          "en": "The whole project stalls because everyone is pretending the celebration is enough. Write down the one thing that went wrong and share it with a trusted colleague."
+        }
+      },
+      "jungian": {
+        "en": "The anima is the quiet intuition that knows the office praise is empty, contrasting with the loud masculine drive for status. This inner voice guides you to value your own work over the team's applause, but ignoring it leads to deep isolation. You must listen to this soft voice to find your true worth."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "wands04",
+      "title": {
+        "en": "Grief turning into family roots"
+      },
+      "keywords": {
+        "en": [
+          "Family disputes",
+          "Unreachable goals",
+          "Keeping things in hand"
+        ]
+      },
+      "summary": {
+        "en": "You sort out the pending disputes with your sister, letting the old bitterness about the inheritance fade. You stop chasing the unreachable goal of a perfect childhood and accept that the past is fixed. You keep things in hand now, building a simple, steady routine with your grown-up children."
+      },
+      "negative": {
+        "en": "You hold onto the expectation that your family will finally understand your side. When they don't, you retreat and let the small peace slip away."
+      },
+      "advice": {
+        "en": "Invite your brother for a coffee this week and listen to his view without defending yourself. Focus on the one shared memory you both agree on."
+      },
+      "reversed": {
+        "first": {
+          "en": "The dispute with your parents is blocked, lingering in the air without resolution. You turn your grief inward, blaming yourself for the distance that remains between you."
+        },
+        "second": {
+          "en": "You resolve the family tension, but the new stability feels delayed or too small to matter. You let go of the high expectations, but you also let go of the hope for real closeness."
+        },
+        "both": {
+          "en": "The whole family dynamic is kept private, with everyone pretending the old wounds are healed. Write a letter to yourself about what you actually want from them."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the child who still waits for an apology that never comes. By acknowledging this inner figure, you stop projecting the need for validation onto your parents and start finding stability in your own home. This integration allows you to build genuine connections."
+      }
+    }
+  ]
+}
