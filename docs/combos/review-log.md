@@ -67,7 +67,7 @@ Batches are runs of ~50 files in file-name order, one reviewer each, then checke
 | 26 | 24 | m19-swords01 … m19-wands14 (new prompt, combos-format d3a0b65/8d9cc3f) |
 | 27 | 15 | m18-pents13 … m20-wands05 (new prompt, combos-format 3a0457e/f9cc4ee, committed 00:17–00:25 on 11/12) |
 
-Batches 21–26 (10–11/12/2026) are qwen pass 2, below. Reference samples: `wands10-pents04` reviewed in pass 2 (concrete scenes in both summaries, two fragment negatives rewritten; combos-format's few-shot copy is the older text). `cups12-swords14` and `m00-cups01` are still unreviewed (identical on combos-format, so not in scope of pass 2).
+Batches 21–27 (10–11/12/2026) are qwen pass 2, below. Reference samples: `wands10-pents04` reviewed in pass 2 (concrete scenes in both summaries, two fragment negatives rewritten; combos-format's few-shot copy is the older text). `cups12-swords14` and `m00-cups01` are still unreviewed (identical on combos-format, so not in scope of pass 2).
 
 Since batch 12 the reviewer brief adds two rules, now also in `combos_review_lint.py`:
 
@@ -91,7 +91,7 @@ Seen in every batch of pass 1, roughly in order of cost to fix:
 
 ### qwen pass 2 (10–11/12/2026): old prompt vs new prompt
 
-Batches 21–24 are the 107 qwen files committed on combos-format between 18:36 and 19:59 on 10/12, written with the old prompt. Batches 25–27 are the 55 files committed between 23:30 on 10/12 and 00:25 on 11/12 (Sun pairs, two Moon, four Judgement), written with the new prompt (8e9fc8d: challenge-plane framing, two scenes from two areas of life, no card pictures or names, combo_style.py checks with retries). Same reviewer brief for both (batch 27 was reviewed by the lead directly) (fix what fails, keep what works); change measured word by word against the qwen originals.
+Batches 21–24 are the 107 qwen files committed on combos-format between 18:36 and 19:59 on 10/12, written with the old prompt. Batches 25–27 are the 55 files committed between 23:30 on 10/12 and 00:25 on 11/12 (Sun pairs, two Moon, four Judgement), written with the new prompt (8e9fc8d: challenge-plane framing, two scenes from two areas of life, no card pictures or names, combo_style.py checks with retries). Same reviewer brief for both (fix what fails, keep what works; batch 27 was reviewed by the lead directly); change measured word by word against the qwen originals.
 
 | | files | combo_style.py hits as generated | layers changed | word similarity to original | readings kept mostly as written |
 |---|---|---|---|---|---|
