@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m19",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m19",
+      "second": "pents03",
+      "title": {
+        "en": "Joinery on Saturday mornings"
+      },
+      "keywords": {
+        "en": [
+          "Gladness finding a skill",
+          "Learning beside an expert",
+          "A hall repaired together",
+          "Joy given a standard"
+        ]
+      },
+      "summary": {
+        "en": "You know clearly what you enjoy now, so when the community hall needs repairs, you volunteer for the joinery. Working beside the retired carpenter who runs the project, your rough skill gets sharper each Saturday. Pleasure in your own way of doing things turns into a craft other people can use."
+      },
+      "negative": {
+        "en": "Enthusiasm can skip the learning. If you rush the cuts because the work feels so good, the carpenter ends up redoing them and the job loses its pleasure for both of you."
+      },
+      "advice": {
+        "en": "Ask the carpenter to show you one technique properly, then practise it until it is boring. Let the skill grow at its own pace."
+      },
+      "reversed": {
+        "first": {
+          "en": "You volunteer partly to look good, and the work feels like a stage. Take the dull, unseen jobs for a month and see whether you still want to be there."
+        },
+        "second": {
+          "en": "You arrive keen, but the project drifts into mediocrity: no plan, no standard, half-finished doors. Suggest one clear goal for the next month and offer to own it."
+        },
+        "both": {
+          "en": "Interest is low and the work is sloppy, so Saturdays feel wasted. Finish one small, complete piece, a shelf or a hinge fixed properly, and let that set the standard."
+        }
+      },
+      "jungian": {
+        "en": "Vocation, in Jung's sense, is a call from the Self to become what you can be, and it often comes through a humble task done with others. The joinery gives your gladness a form with edges and rules. The shadow is the ego that wants the pleasure of craft without the humility of learning from someone better."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m19",
+      "title": {
+        "en": "Launch day, leaving at five"
+      },
+      "keywords": {
+        "en": [
+          "Eight months of shared work",
+          "A system that works",
+          "Pride you can name",
+          "An evening finally free"
+        ]
+      },
+      "summary": {
+        "en": "Your small team has spent eight months on the new booking system, arguing over every detail. It goes live on Monday, it works, and customers start saying nice things. The shared work done well gives you a clear, simple pride, and for the first time in a year you leave at five and enjoy the evening."
+      },
+      "negative": {
+        "en": "Success can make you forget the people who made it possible. If you take the credit alone at the review, the team's goodwill dims and the next project starts colder."
+      },
+      "advice": {
+        "en": "Name each person's part out loud, to them and to your boss. Then take the evening off without checking the system."
+      },
+      "reversed": {
+        "first": {
+          "en": "Parts of the project were rushed or half-hearted, so the launch-day pride has cracks in it. Fix the worst one before you let yourself celebrate fully."
+        },
+        "second": {
+          "en": "The system works, but the joy feels flat, the usual tiredness after a long effort. Take a long weekend and let the pride catch up with you."
+        },
+        "both": {
+          "en": "The work is unfinished and the mood is heavy. Pick the smallest task that would let you say one part is done, and finish it this week."
+        }
+      },
+      "jungian": {
+        "en": "Jung read the alchemists' rubedo, the final reddening, as the stage where inner work comes alive in ordinary life. Finishing something well with others gives a taste of it: for months you were the work, and now you are free again. The shadow is mistaking that glow for a permanent state and expecting every Monday to feel like this."
+      }
+    }
+  ]
+}

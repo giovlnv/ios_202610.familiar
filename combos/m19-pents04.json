@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m19",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m19",
+      "second": "pents04",
+      "title": {
+        "en": "Happiness kept under lock"
+      },
+      "keywords": {
+        "en": [
+          "Fear of losing it",
+          "Invitations turned down",
+          "Savings guarded too tightly",
+          "A good life closing in"
+        ]
+      },
+      "summary": {
+        "en": "You have rarely been happier: the new relationship, a flat you love, a stable job. Slowly the fear of losing it grows, and you start saying no to trips and friends, keeping your savings and your evenings locked down. The joy turns into guarding, and a life that felt open starts to close."
+      },
+      "negative": {
+        "en": "Protecting happiness can isolate it. Friends who stop being invited stop asking, and the safe little world gets smaller each month."
+      },
+      "advice": {
+        "en": "Say yes to one plan this week that costs a little money or time. Let the good life touch other people."
+      },
+      "reversed": {
+        "first": {
+          "en": "The happiness was never fully trusted, and the tight grip on savings is the doubt showing. Look at what you fear losing, and talk to someone about it."
+        },
+        "second": {
+          "en": "You feel good and loosen the purse strings, then go too far the other way, spending freely and lending without thinking. Keep a modest buffer you do not touch."
+        },
+        "both": {
+          "en": "You hold on and still feel no warmth, guarding a life you are not enjoying. Spend one evening with an old friend, pay for the meal, and see what opens."
+        }
+      },
+      "jungian": {
+        "en": "The ego, the part of you that says I, likes to turn a gift into a possession, and happiness is the hardest gift to hold that way. The tighter the grip, the more its open, living quality drains out. The shadow is the fearful miser in you, who believes joy must be stored because it will never come again."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "m19",
+      "title": {
+        "en": "Pizza on the living-room floor"
+      },
+      "keywords": {
+        "en": [
+          "Ten years of receipts",
+          "An old fear behind the budget",
+          "A rule broken for fun",
+          "Safety with room to play"
+        ]
+      },
+      "summary": {
+        "en": "For ten years you have checked every receipt and kept the house tidy against the world, ever since the year your father's business failed. One rainy evening you let the kids eat pizza on the living-room floor and order a trampoline. The careful structure stays, but inside it you finally live in your own way."
+      },
+      "negative": {
+        "en": "A sudden loosening can swing too far. If one happy weekend turns into spending without checking, the old fear comes back stronger and you clamp down twice as hard."
+      },
+      "advice": {
+        "en": "Keep the budget, and add a line called fun with a fixed amount each month. Spend it without guilt."
+      },
+      "reversed": {
+        "first": {
+          "en": "The grip on money loosens before you have made peace with why you held it, and the spending feels reckless. Talk about your father's business with someone before you change more."
+        },
+        "second": {
+          "en": "You relax the rules, but the gladness is thin and guilt sneaks in. Let the trampoline be enough for now and notice that nothing bad happened."
+        },
+        "both": {
+          "en": "Control is shaky and joy is missing, so you live anxious and joyless at once. Pick one rule to keep and one to drop, and tell the family which is which."
+        }
+      },
+      "jungian": {
+        "en": "A complex, in Jung's sense, is a knot of feeling around an old event that acts on its own, like the fear left by a father's failed business. Gripping money keeps it quiet without ever resolving it. When a moment of play slips past the complex, the ego sees it can be safe and still enjoy itself, and the hold loosens."
+      }
+    }
+  ]
+}
