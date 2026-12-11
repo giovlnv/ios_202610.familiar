@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "swords07",
+      "title": {
+        "en": "Awakening that turns to stealth"
+      },
+      "keywords": {
+        "en": [
+          "Renewal in friendship",
+          "Secret strategy",
+          "Avoidance of the call"
+        ]
+      },
+      "summary": {
+        "en": "You sense a shift in your friendship and feel the urge to restart. Instead of answering that call openly, you retreat into a quiet plan. You might start hiding parts of yourself or changing the dynamic without telling your friend, leaving the past unresolved."
+      },
+      "negative": {
+        "en": "You deny the need for a real conversation and use cleverness to keep things stable. This avoidance means the friendship changes shape while you pretend nothing has shifted."
+      },
+      "advice": {
+        "en": "Tell your friend what you need to change. Do not rely on silent gestures or small adjustments to fix the bond."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call to change is stuck inside you, so you feel restless but do not act. You keep questioning the friendship in your head while waiting for something to break."
+        },
+        "second": {
+          "en": "Your strategy for handling the friendship feels delayed or too timid. You hold back your true intentions and miss the chance to move forward."
+        },
+        "both": {
+          "en": "The need for renewal and the desire for privacy are both stalled. You wait for a sign that never comes. Ask your friend for a direct chat to unstick the situation."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the part of you that fears vulnerability. You hide your true needs behind a clever mask to protect your ego from rejection. This keeps you safe but prevents genuine connection with your friend, leaving you isolated in your own mind and repeating old patterns."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m20",
+      "title": {
+        "en": "Solitary work calls for rebirth"
+      },
+      "keywords": {
+        "en": [
+          "Creative isolation",
+          "Sudden renewal",
+          "Breaking the routine"
+        ]
+      },
+      "summary": {
+        "en": "Working on your project alone has given you a sense of clever control over the details. Now a strong urge for change arrives and demands you update your method. You must let go of your old routine and adopt a new principle that fits your current goal."
+      },
+      "negative": {
+        "en": "You cling to your solitary habit even when it no longer serves the work. The project stalls because you refuse to adjust your approach."
+      },
+      "advice": {
+        "en": "Share your progress with one other person. Use their feedback to reshape your creative process."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your solitary work feels blocked or forced. You doubt your own cleverness and struggle to find a direction for the project."
+        },
+        "second": {
+          "en": "The change you need is delayed or kept private. You sense the project needs a new direction but do not act on it yet."
+        },
+        "both": {
+          "en": "Your isolation and the need for change are both hidden. You keep working in the dark. Step outside and share your draft to find clarity."
+        }
+      },
+      "jungian": {
+        "en": "The anima here is the inner voice that guides your creative instinct. You listen to it in silence, but it needs expression to grow. Integrting this voice transforms your solitary effort into something whole, bridging the gap between your private world and the outer reality."
+      }
+    }
+  ]
+}

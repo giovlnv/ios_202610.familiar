@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "swords01",
+      "title": {
+        "en": "Awakening through study"
+      },
+      "keywords": {
+        "en": [
+          "Fear of learning",
+          "Mental clarity",
+          "Choosing the right subject"
+        ]
+      },
+      "summary": {
+        "en": "Avoidance of a new skill keeps you stuck in familiar routines. The call to wake up and try arrives, pushing you towards a subject that demands clear thinking. You choose to study with focus, letting the fear of failure fall away."
+      },
+      "negative": {
+        "en": "Staying in the same routine means making excuses about being too tired or too busy. The clarity you need for the subject remains out of reach because you refuse to start."
+      },
+      "advice": {
+        "en": "Pick one topic you have been putting off. Sit down for thirty minutes and read the first chapter."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call to learn is stuck inside you, so you feel restless but do not open a book. You wait for motivation that does not come. The study material sits there, waiting for you to actually look at it."
+        },
+        "second": {
+          "en": "You hear the call to learn, but your mind feels scattered and confused. You cannot separate the important facts from the noise. The subject feels too hard to grasp right now."
+        },
+        "both": {
+          "en": "You feel the pressure to change but cannot find the attention to study. The subject feels heavy and the reasons to avoid it are loud. Open the book and read one page to break the stall."
+        }
+      },
+      "jungian": {
+        "en": "The ego faces the shadow of its own incompetence. You hide behind the idea that you are not smart enough, so you do not try. Facing this fear brings a sense of wholeness, but avoiding it keeps you stuck in old patterns of self-doubt and prevents you from learning new things."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "m20",
+      "title": {
+        "en": "Clear bills, fresh start"
+      },
+      "keywords": {
+        "en": [
+          "Mental budget",
+          "Financial rebirth",
+          "Cutting old debts"
+        ]
+      },
+      "summary": {
+        "en": "You look at your bank statement with sharp eyes and separate the facts from your worries. The numbers show you exactly where the money goes and what you can cut. This clarity triggers a big change in your routine, letting you pay off the old debts and start fresh."
+      },
+      "negative": {
+        "en": "Cutting your spending too harsh means missing the joy of living. The change comes through as a loss rather than a gain, leaving you feeling restricted."
+      },
+      "advice": {
+        "en": "List every bill on a single piece of paper. Circle the one you can pay off this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "You try to look at the numbers, but your mind is clouded by stress. You cannot see the true cost of your habits. The budget feels like a list of punishments rather than a plan."
+        },
+        "second": {
+          "en": "You see the numbers clearly, but the change you need feels delayed or blocked. You know what to do with the money, but you hesitate to make the final decision."
+        },
+        "both": {
+          "en": "The mental effort to sort the bills is tired and the change is stuck in your head. You know the routine needs to break, but you stay in the same financial groove. Write down the one change you will make tomorrow."
+        }
+      },
+      "jungian": {
+        "en": "The thinking function rises to meet the unconscious weight of the past. You use your mind to cut through the emotional fog of old debts and habits. This brings relief, but if you rely only on logic, you might miss the deeper need for security and create a cold distance from your own feelings."
+      }
+    }
+  ]
+}

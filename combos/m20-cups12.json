@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "cups12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "cups12",
+      "title": {
+        "en": "Ignoring the call to pay rent"
+      },
+      "keywords": {
+        "en": [
+          "Hidden debt",
+          "Romanticising the struggle",
+          "Avoidance of the bank"
+        ]
+      },
+      "summary": {
+        "en": "You sense a need to fix your money situation but you delay the work. Fear keeps you from looking at the bills or facing the hard choices. You drift into a dream where you are a victim of circumstance rather than the author of your budget."
+      },
+      "negative": {
+        "en": "You let the debt pile up while you tell yourself a story about how things will sort themselves out. The passivity costs you more because you do not take action."
+      },
+      "advice": {
+        "en": "Open the envelope with the final notice and look at the number. Make one small payment today to break the spell of waiting."
+      },
+      "reversed": {
+        "first": {
+          "en": "The need to change your finances is stuck inside. You know you should pay the bills but you feel too drained to do it. The call for money is there, but it goes unheard."
+        },
+        "second": {
+          "en": "You face the bill but you want to escape the reality of the cost. You hope a kind person will cover it for you instead of paying it yourself."
+        },
+        "both": {
+          "en": "The financial awakening is stalled and your feelings are turned inward. You hide the debt and your emotions in the same silence. Call the lender to ask for time."
+        }
+      },
+      "jungian": {
+        "en": "The ego clings to a comfortable illusion to avoid the shame of being broke. The shadow is the part of you that believes you are too special for ordinary money worries. You must face the naked truth of your account to find real freedom. This confrontation strips away the pride that kept you hiding from your bank statement for months."
+      }
+    },
+    {
+      "first": "cups12",
+      "second": "m20",
+      "title": {
+        "en": "Proposing a change to the group"
+      },
+      "keywords": {
+        "en": [
+          "New club member",
+          "Confession of past errors",
+          "Community renewal"
+        ]
+      },
+      "summary": {
+        "en": "You offer a fresh idea or a warm invitation to your local group or neighbours. The group listens and you feel a sudden release of old tension or guilt. You speak your truth and the community accepts you again."
+      },
+      "negative": {
+        "en": "You bring your personal feelings into the group and expect everyone to care. The confession feels like a performance rather than a genuine step forward."
+      },
+      "advice": {
+        "en": "Share your proposal with the group leader before the meeting. Speak clearly about what you want to change without making it about you."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your invitation to the group feels forced or late. You want to join in but you hold back your true feelings. The group waits for you to commit."
+        },
+        "second": {
+          "en": "You join the group but you struggle to let go of your past role there. The judgement from others feels heavy and you cannot move on."
+        },
+        "both": {
+          "en": "Your proposal is delayed and the group's reaction is muted. You both hesitate to make the change official. Send the email and wait for the reply."
+        }
+      },
+      "jungian": {
+        "en": "The collective spirit shifts when you stop playing the role and show your true self. The anima brings a softness that heals the rigid structure of the community. This vulnerability invites others to drop their own masks. By sharing your personal struggle with the group, you allow the collective spirit to transform from a rigid hierarchy into a living, breathing network of support."
+      }
+    }
+  ]
+}

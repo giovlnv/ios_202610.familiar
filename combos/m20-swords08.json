@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "swords08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "swords08",
+      "title": {
+        "en": "The Call Ignored at Work"
+      },
+      "keywords": {
+        "en": [
+          "Stalled promotion",
+          "Office politics",
+          "Refusing the upgrade"
+        ]
+      },
+      "summary": {
+        "en": "You sensed the shift in your team but chose to stay quiet. The old hierarchy feels safer than the risk of standing out. Now you sit in the same office, feeling humiliated and unable to speak your mind."
+      },
+      "negative": {
+        "en": "You let the fear of looking foolish keep you in the background. Your silence makes you feel small while others take the credit."
+      },
+      "advice": {
+        "en": "Raise your hand in the next meeting. State one clear point about your work."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call comes but you hesitate, missing the moment to speak. Your colleagues move forward without you, leaving you in the same quiet corner."
+        },
+        "second": {
+          "en": "You decide to act, but your confidence wavers. You speak but doubt your words immediately after, shrinking back into your seat."
+        },
+        "both": {
+          "en": "The change is stalled and your voice is stuck inside. Write down what you want to say and read it aloud before the next call."
+        }
+      },
+      "jungian": {
+        "en": "The ego creates a defensive boundary around the self to avoid the shame of being evaluated by others. This inner wall keeps you safe from criticism but also blocks your natural ability to contribute. You stand behind this barrier, watching your career pass by without your participation."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "m20",
+      "title": {
+        "en": "Clarity Breaks the Circle"
+      },
+      "keywords": {
+        "en": [
+          "Community misunderstanding",
+          "Local gossip",
+          "Public confession"
+        ]
+      },
+      "summary": {
+        "en": "You thought the neighbours were judging your routine, so you stayed inside. That wrong conviction kept you isolated from the street. Now you admit the mistake and find they were only curious about your absence."
+      },
+      "negative": {
+        "en": "You let a small misunderstanding grow into a wall between you and your neighbours. You assume they dislike you without checking the facts."
+      },
+      "advice": {
+        "en": "Walk to the fence and say hello to the person next door. Ask a simple question about their plants."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your logic is clouded by worry, so you stay hidden longer. The neighbours notice your absence and assume you are angry."
+        },
+        "second": {
+          "en": "You decide to speak up, but the timing feels awkward. The neighbours are distracted and miss your attempt at connection."
+        },
+        "both": {
+          "en": "The isolation continues and the truth remains buried. Knock on their door tomorrow and bring a small gift to break the ice."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the deep fear that you are not enough for the community to accept you. You hide behind a wall of assumptions to protect this fragile sense of self. Confess your doubt and the mask falls away, revealing a real connection that was there all along."
+      }
+    }
+  ]
+}

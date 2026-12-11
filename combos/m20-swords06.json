@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "swords06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "swords06",
+      "title": {
+        "en": "The ignored office call"
+      },
+      "keywords": {
+        "en": [
+          "Awkward silence",
+          "Held breath",
+          "The unspoken truth"
+        ]
+      },
+      "summary": {
+        "en": "The shift in your department sits heavy in the air, yet you stay in your old routine. The team has changed its ways, but you wait for a signal that never comes. You carry that quiet anxiety into the next project, where you drift through the work without really engaging."
+      },
+      "negative": {
+        "en": "You keep pretending the change does not touch you. This avoidance makes you miss the chance to speak up when it still matters."
+      },
+      "advice": {
+        "en": "Name the change you see in the meeting. Ask one colleague what they think is different."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call is there but stuck inside you. You know the office needs a new direction, yet you keep the thought to yourself. You move towards the next task with a heavy heart, sensing the drift but unable to voice it."
+        },
+        "second": {
+          "en": "You try to leave the old habits behind, but the transition feels messy. You start the new routine, yet you doubt if you are doing it right. The calm you seek is delayed by your own hesitation."
+        },
+        "both": {
+          "en": "The whole situation feels stalled. You sense the need for change and want to move on, but neither impulse has the strength to act. Write down one small thing you can change in your daily desk routine today."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the past refuses to stay buried. You repeat old patterns at work because you fear the vulnerability of starting fresh. This repetition keeps you safe but stops you from meeting the new version of yourself waiting on the other side of that fear."
+      }
+    },
+    {
+      "first": "swords06",
+      "second": "m20",
+      "title": {
+        "en": "New business truth"
+      },
+      "keywords": {
+        "en": [
+          "Clear route",
+          "Fresh perspective",
+          "The final decision"
+        ]
+      },
+      "summary": {
+        "en": "A clear plan guides your small business as you leave behind the clutter of old suppliers. You move steadily away from the noise of the market and towards a sharper focus. This steady progress leads you to a sudden realisation about who you really are as a maker."
+      },
+      "negative": {
+        "en": "You move forward so quickly that you ignore the details. You might miss a small error in your accounts because you are focused on the bigger picture."
+      },
+      "advice": {
+        "en": "Check your bank balance before you send the invoice. Trust the route you have chosen."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your plans are delayed or you feel unsure about the route. You start to pack up the old business model, but you hesitate at the door. The move feels necessary, yet you lack the momentum to complete it."
+        },
+        "second": {
+          "en": "You move towards the new idea, but the realisation comes slowly. You see the shift in your market, but you do not act on it yet. The clarity is there, but it stays in your head rather than guiding your hands."
+        },
+        "both": {
+          "en": "The transition is stuck and the realisation is buried. You want to change your business model, but you cannot quite see the new direction. List the three biggest expenses you can cut this week to free up space."
+        }
+      },
+      "jungian": {
+        "en": "The individual moves towards integration by shedding the old self. You leave behind the version of yourself that struggled to find customers. This shedding is not a loss, but a necessary step towards becoming the whole business owner you are becoming. You stop pretending to be someone else and start acting from your true centre."
+      }
+    }
+  ]
+}

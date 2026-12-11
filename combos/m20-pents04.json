@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "pents04",
+      "title": {
+        "en": "Refusing the financial wake-up call"
+      },
+      "keywords": {
+        "en": [
+          "Fear of change",
+          "Financial stagnation",
+          "Clingy comfort"
+        ]
+      },
+      "summary": {
+        "en": "You hear that the bills need restructuring, yet you ignore the notice. Fear of losing your current stability keeps you glued to the old routine. You tighten your grip on the money you have, refusing to spend what might open a new door."
+      },
+      "negative": {
+        "en": "You stay in debt because you fear the change more than the cost. Your hoarding becomes a cage that stops any real progress."
+      },
+      "advice": {
+        "en": "Call the bank today to discuss the rates. Keep the account open, but let the old structure go."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call to change your finances is delayed or misunderstood. You feel the need to adjust your budget but cannot quite commit. You keep the money safe while the opportunity slips by."
+        },
+        "second": {
+          "en": "You hear the call to change your money habits, but you hold back. You release your grip on the old bills only to find yourself anxious and ungrounded. The security feels thin."
+        },
+        "both": {
+          "en": "You are stuck in a private loop of worry and saving. The financial shift is stalled because you are too busy holding on. Pay one small bill early to show yourself you can act."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a fortress to protect itself from the unknown. You cling to your financial structure because you fear who you would be without it. This defence keeps you safe but stops you from growing into a fuller life. You mistake possession for identity, holding the money tight to avoid the vulnerability of starting again."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "m20",
+      "title": {
+        "en": "Protective walls meet a community call"
+      },
+      "keywords": {
+        "en": [
+          "Guarded posture",
+          "Social reckoning",
+          "Public forgiveness"
+        ]
+      },
+      "summary": {
+        "en": "You keep your heart and voice sealed off in the group. The community asks for a clear answer about the past, and you must step forward. You forgive the neighbour, leaving the old grudge behind in the open air."
+      },
+      "negative": {
+        "en": "You hide your true feelings to keep the peace. The group waits for you to speak, but you stay silent and stiff."
+      },
+      "advice": {
+        "en": "Speak to the neighbour this week. Tell them you are ready to move past the argument."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your guarded posture turns inward, and you feel isolated in the crowd. You hold your ground but do not speak up when called. The community feels distant and cold."
+        },
+        "second": {
+          "en": "You step out of your shell, but the reckoning feels messy. You try to forgive the group, but the old wounds are not fully healed. You leave with a lighter heart but some unresolved tension."
+        },
+        "both": {
+          "en": "You withdraw from the group and delay the conversation. The social circle stalls because you are not ready to be seen. Knock on one door and ask to clear the air."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the anger you keep locked inside to maintain your composure. You hide your true self to avoid the judgement of your neighbours. This mask keeps you safe but prevents you from forming a real bond with the group. You mistake the mask for your face, staying rigid to avoid the messy work of being known by others."
+      }
+    }
+  ]
+}
