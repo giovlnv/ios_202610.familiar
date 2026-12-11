@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents07",
+      "title": {
+        "en": "Household friction drains the bank"
+      },
+      "keywords": {
+        "en": [
+          "Domestic noise",
+          "Financial worry",
+          "Vitality lost to bills"
+        ]
+      },
+      "summary": {
+        "en": "You share a home where everyone moves fast and talks over each other. The constant activity feels alive but you spend the money on things you do not need to keep up with the pace. Now you check the account and realise the noise cost you more than the joy."
+      },
+      "negative": {
+        "en": "You keep spending to prove you are part of the group. The money leaves before you can see where it went."
+      },
+      "advice": {
+        "en": "Sit down with your bank statement this week. Mark the three purchases that came from feeling left out."
+      },
+      "reversed": {
+        "first": {
+          "en": "The noise inside your head is louder than the people outside. You worry about money but you do not speak about it to anyone in the house. The tension stays trapped in your chest."
+        },
+        "second": {
+          "en": "You stop counting the pennies and ignore the bill that is due. The household chaos continues while the debt grows quietly in the drawer."
+        },
+        "both": {
+          "en": "You feel the money is gone and the house feels empty. Leave the bank card on the kitchen table and pay for today's food with cash only."
+        }
+      },
+      "jungian": {
+        "en": "The collective unconscious pushes you to join the group dynamic without asking why. You act out the role of the active participant because it feels safer than standing alone. The gift is that you find belonging, but the risk is that you lose your individual voice in the noise."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "wands05",
+      "title": {
+        "en": "New city scrambles the savings"
+      },
+      "keywords": {
+        "en": [
+          "Urban competition",
+          "Relocation costs",
+          "Friction in the new town"
+        ]
+      },
+      "summary": {
+        "en": "You moved to a new town because the old routine felt empty and the savings were running low. Now you face a scramble for rent and work that demands more hours than you planned. The city pushes you to compete for every small gain."
+      },
+      "negative": {
+        "en": "You work hard but the city takes most of the profit. You feel tired and unsure if the move was worth the cost."
+      },
+      "advice": {
+        "en": "List your new expenses and compare them to your income. Cut one subscription that does not help you settle in."
+      },
+      "reversed": {
+        "first": {
+          "en": "You stayed in the new place but you are not really there. You look at the empty room and feel stuck, unable to start the job search."
+        },
+        "second": {
+          "en": "The competition in the new town feels personal and unfair. You argue with your neighbours over parking and forget why you moved here in the first place."
+        },
+        "both": {
+          "en": "The move feels like a mistake and the money is gone. Call a friend in your new city for advice on local jobs."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that believes safety comes from having enough resources. You hoard your savings and doubt your ability to earn, so you miss the chances to connect with people in the new city. The gift is that you are careful, but the risk is that you star yourself of community."
+      }
+    }
+  ]
+}

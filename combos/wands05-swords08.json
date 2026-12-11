@@ -1,0 +1,88 @@
+{
+  "pair": [
+    "wands05",
+    "swords08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords08",
+      "title": {
+        "en": "Friction at home turns to shame"
+      },
+      "keywords": {
+        "en": [
+          "Household competition",
+          "Scramble for resources",
+          "Shame over money",
+          "Family friction",
+          "Private retreat"
+        ]
+      },
+      "summary": {
+        "en": "Household friction rises as you and your housemates compete for space and money, turning daily tasks into a scramble for resources. The noise of these small disputes builds until you feel humiliated by the lack of a proper plan. You retreat to your room, convinced that you cannot afford to speak up again."
+      },
+      "negative": {
+        "en": "The competition becomes petty when you drop the rules and start fighting to hurt each other. You stay silent because you believe your opinion is not worth the trouble."
+      },
+      "advice": {
+        "en": "Set a clear rule for shared bills this week. Keep the game fair so you can rest in peace."
+      },
+      "reversed": {
+        "first": {
+          "en": "The household friction is delayed or held back. You feel the tension but do not show it, keeping the competition turned inward until it becomes a quiet, private resentment."
+        },
+        "second": {
+          "en": "You still feel the shame, but it is too thin or forced. You pretend to be fine while your legs are actually free to walk out, yet you stay in the same room."
+        },
+        "both": {
+          "en": "The whole situation is stalled in a private loop of unspoken tension and held-back pride. You need to name the specific debt that is causing the silence to unstick the room."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to protect itself by hiding behind a mask of competence, showing the world only the parts of the will that are accepted. When the household chaos cracks that mask, the shadow of helplessness rises up. You must recognise that the shame is not a fact, but a story you tell yourself to avoid the risk of losing the game."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "wands05",
+      "title": {
+        "en": "Isolation breaks into play"
+      },
+      "keywords": {
+        "en": [
+          "Friendship isolation",
+          "Self-imposed silence",
+          "Gossip and slander",
+          "Playful contest",
+          "Room of one's own"
+        ]
+      },
+      "summary": {
+        "en": "You isolate yourself after believing the bad news about your friend, convinced that no one understands your side. The confusion lifts when you realise you can make a play area in your daily routine, separate from the noise. You start communicating through light contest, testing the friendship without the heavy weight of expectation."
+      },
+      "negative": {
+        "en": "You let the belief in your own helplessness keep you away from the group. The isolation becomes a habit, and you miss the chance to clear the air."
+      },
+      "advice": {
+        "en": "Invite one friend for a low-stakes game this week. Let the friction of play show you who is still with you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The isolation is turned inward and private. You feel the confusion but do not act on it, keeping the bad news to yourself until it becomes a heavy, unshared burden."
+        },
+        "second": {
+          "en": "You try to play, but the contest is too much or too little. You either fight too hard to prove yourself or you do not engage at all, missing the joy of the game."
+        },
+        "both": {
+          "en": "The friendship is stalled because both the isolation and the play are held back. You need to step into a shared activity, even a small one, to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that without the blame you would not know who you are in the group. You hide behind your own helplessness to avoid the risk of being wrong again. The gift is the chance to drop the heavy coat of grievance and play with a lighter heart."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents02",
+      "title": {
+        "en": "Friction that finds its balance"
+      },
+      "keywords": {
+        "en": [
+          "Market competition",
+          "Adapting to change",
+          "Playful rivalry"
+        ]
+      },
+      "summary": {
+        "en": "The small business thrives on the friction of several competitors testing their strength. This drive keeps your work alive and pushes you to find a new angle. You adjust your prices and schedule to handle the shifting market without losing your footing."
+      },
+      "negative": {
+        "en": "You chase every new opportunity until your schedule collapses. The constant juggling makes your service feel rushed and careless."
+      },
+      "advice": {
+        "en": "Pick one client to focus on today. Ignore the rest of the noise until tomorrow."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your competitive drive is stuck inside you. You feel the pressure but do not show it to the market. The balance remains steady but feels heavy."
+        },
+        "second": {
+          "en": "The competition is active, but your adjustment is delayed. You hesitate to change your prices and lose a sale."
+        },
+        "both": {
+          "en": "The market feels stagnant and your own moves are hidden. Write down one small change you can make to your routine this week."
+        }
+      },
+      "jungian": {
+        "en": "The ego faces its own shadow in the mirror of the market. You must accept that your will is not the only one in the room. This acceptance gives you the flexibility to survive without losing your identity. The risk is that you become so adaptable you forget who you are."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "wands05",
+      "title": {
+        "en": "Rhythm breaks into play"
+      },
+      "keywords": {
+        "en": [
+          "Social exhaustion",
+          "Finding your space",
+          "Lively debate"
+        ]
+      },
+      "summary": {
+        "en": "You keep up a light and cheerful routine with your friends. You pretend everything is easy while the effort builds up inside. You finally speak your mind and start a lively argument that brings you closer."
+      },
+      "negative": {
+        "en": "You ignore your own needs to keep the group happy. The friendship becomes a treadmill that drains you."
+      },
+      "advice": {
+        "en": "Tell one friend you need an hour alone. Take that time without explaining why."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine is private and you hide your tiredness. Your friends think you are fine while you struggle to keep up."
+        },
+        "second": {
+          "en": "The routine is stable, but your conflict is turned inward. You feel annoyed but say nothing to your friends."
+        },
+        "both": {
+          "en": "The friendship feels stalled and the play is forced. Ask one friend to meet you for a walk this week."
+        }
+      },
+      "jungian": {
+        "en": "The inner child seeks play but finds only duty. You perform the social role while your true self waits in the wings. The lively debate finally lets the child out to play, balancing the need for connection with the need for expression. The risk is that you never let the child lead, staying stuck in the role."
+      }
+    }
+  ]
+}

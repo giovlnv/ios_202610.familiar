@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents10",
+      "title": {
+        "en": "Friction in the office"
+      },
+      "keywords": {
+        "en": [
+          "Teamwork with friction",
+          "Scramble for resources",
+          "Boredom in the routine"
+        ]
+      },
+      "summary": {
+        "en": "You bring youthful vitality to the office, testing your skills against colleagues in a lively contest. This motion pushes you towards the stable structure of the department, yet the daily routine starts to feel repetitive. You work hard to secure your place, but the sheer number of small tasks makes you feel isolated in your corner of the desk."
+      },
+      "negative": {
+        "en": "The constant competition drains your focus, and you start taking risks with projects simply to break the boredom. Each person guards their own data, so the team loses the bond that would make the work flow smoothly."
+      },
+      "advice": {
+        "en": "Talk to the colleague who usually keeps to themselves. Ask for their view on the current deadline to break the isolation."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your drive is stuck inside, so the office contest feels like a personal grudge match rather than play. The structure remains, but you are too withdrawn to engage with the team's shared goals."
+        },
+        "second": {
+          "en": "The office routine is there, but you treat it as a trap and take unnecessary risks to escape. The stability of the department becomes a place of quiet resentment rather than security."
+        },
+        "both": {
+          "en": "The internal frustration and the external boredom lock you in place. You sit at your desk waiting for someone else to change the mood, but no one is coming to rescue you."
+        }
+      },
+      "jungian": {
+        "en": "The ego inflates when you mistake the office contest for your only measure of worth. You chase the inheritance of status to prove your value, but this hunger blinds you to the genuine community around you. The friction reveals how fragile your professional identity is when the game stops."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "wands05",
+      "title": {
+        "en": "Family habits tested"
+      },
+      "keywords": {
+        "en": [
+          "Isolation in the crowd",
+          "Conscious will in conflict",
+          "Boredom with tradition"
+        ]
+      },
+      "summary": {
+        "en": "You sit at the family table where everyone stays in their own world, ignoring the magic of the shared meal. This quiet distance pushes you into a mental contest with your relatives, as opposing wills clash over who decides the plans. You argue with your sister about the holiday venue, each of you holding a separate vision of what matters."
+      },
+      "negative": {
+        "en": "You gamble on small arguments to feel something, losing the warmth of the gathering in the process. The lack of a real bond means the competition hurts more than it helps, leaving everyone tired and distant."
+      },
+      "advice": {
+        "en": "Listen to your cousin's idea for the weekend without interrupt. Let the conversation shift away from the usual topics to see who you really are together."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family bond is delayed, so the isolation feels deeper and more personal. You sit in the living room alone while the others talk, unable to join the conversation or find your place in the group."
+        },
+        "second": {
+          "en": "The mental contest is turned inward, so you argue with yourself about what you want from the family. The external noise of the gathering masks a private confusion about your own desires."
+        },
+        "both": {
+          "en": "The family routine is stalled and the inner contest is blocked, leaving you in a grey space of indecision. Write down one thing you actually want to do this week, regardless of what the family expects."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the boredom you hide behind the polite silence of the family gathering, where everyone pretends to agree. You confront the unconscious habit of staying in your own world, and the friction of the argument reveals the true will you have been suppressing. This clash forces you to recognise the parts of yourself you keep hidden from your relatives."
+      }
+    }
+  ]
+}

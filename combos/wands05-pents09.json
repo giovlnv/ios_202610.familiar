@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents09",
+      "title": {
+        "en": "Finding focus in the business scramble"
+      },
+      "keywords": {
+        "en": [
+          "Petty disputes",
+          "Discerned value",
+          "Rules kept"
+        ]
+      },
+      "summary": {
+        "en": "A small business thrives on noise when ideas clash and rules bend. You feel the friction of competing wills and dropped plans. You need to step back and decide which projects truly pay, then keep your own strict standards."
+      },
+      "negative": {
+        "en": "You let the daily squabbles drain your profit. The lack of a plan means you chase every small win and miss the big picture."
+      },
+      "advice": {
+        "en": "Write down the one rule that matters most for your cash flow this week. Stick to it even when the team argues otherwise."
+      },
+      "reversed": {
+        "first": {
+          "en": "The disputes are stuck inside your head. You feel the pressure of the market but cannot see the way out or make a move."
+        },
+        "second": {
+          "en": "Your standards are delayed or hidden. You know what quality looks like, but you are not showing it to your clients yet."
+        },
+        "both": {
+          "en": "The noise is internal and your standards are private. You are waiting for clarity that will not come until you speak up about your prices."
+        }
+      },
+      "jungian": {
+        "en": "The ego is trying to prove its worth through constant activity. It mistakes the noise of the market for progress. True individuation happens when you stop competing for attention and start trusting your own discernment. You must let go of the need to be the loudest voice in the room."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "wands05",
+      "title": {
+        "en": "Solitude breaking into family friction"
+      },
+      "keywords": {
+        "en": [
+          "Chosen solitude",
+          "Clashing wills",
+          "Unresolved desires"
+        ]
+      },
+      "summary": {
+        "en": "Comfortable independence meets the noisy demands of family. You have built a secure life where you feel self-sufficient, but your relatives challenge this peace with their own needs. You find yourself in a tug of war, unsure if you are protecting your space or shutting them out."
+      },
+      "negative": {
+        "en": "Your desire for quiet feels like rejection to them. They compete for your time and you compete for your space, and no one listens."
+      },
+      "advice": {
+        "en": "Tell one family member exactly when you are available this week. Set the boundary clearly without apologising for your needs."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your comfort is fragile or delayed. You feel lonely even when you are alone, and their noise feels more intrusive because of it."
+        },
+        "second": {
+          "en": "The family friction is turned inward. You stop the public arguing and start doubting your own desire for space."
+        },
+        "both": {
+          "en": "You are stuck in your comfort zone while the family tension simmers privately. You need to invite one honest conversation about your boundaries."
+        }
+      },
+      "jungian": {
+        "en": "The Self seeks wholeness through the balance of solitude and connection. You fear that engaging with family will dissolve your hard-won stability. The conflict reveals that your independence is not yet integrated with your need for belonging. You must allow yourself to be seen as vulnerable."
+      }
+    }
+  ]
+}

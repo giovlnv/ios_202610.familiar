@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents05",
+      "title": {
+        "en": "Fighting for a place to learn"
+      },
+      "keywords": {
+        "en": [
+          "Petty disputes",
+          "Mental fatigue",
+          "Missing the open door"
+        ]
+      },
+      "summary": {
+        "en": "You are caught in a messy scramble to learn a new skill, where the rules are unclear and the competition feels personal. You push harder to prove yourself, but the friction drains your focus until the task feels like a burden you cannot carry alone. The opportunity for real growth slips away because you are too tired to notice the help sitting right beside you."
+      },
+      "negative": {
+        "en": "You treat the learning process as a war against others, ignoring the fact that your own attention is running low. You miss the chance to simply accept that you need support, so you end up struggling in silence."
+      },
+      "advice": {
+        "en": "Stop trying to win the argument and look for the person who can show you the shortcut. Ask for the help you are too proud to request."
+      },
+      "reversed": {
+        "first": {
+          "en": "The disputes are quiet inside your head, keeping you stuck in doubt rather than moving forward with your studies. The mental fatigue is still there, but you are not yet seeing the solution because you are hiding from the competition."
+        },
+        "second": {
+          "en": "The competition is lively, but the lack of help is delayed or hidden. You are missing the open door because the support is not yet visible to you."
+        },
+        "both": {
+          "en": "The struggle is entirely private and stalled; you are fighting ghosts in your mind while ignoring the resources available. Sit down and write out exactly what you need from a tutor or peer to break the loop."
+        }
+      },
+      "jungian": {
+        "en": "The ego is trying to prove its worth through external contest, mistaking friction for progress. This creates a shadow of exhaustion where the learner feels unworthy of help because they have not 'earned' it by suffering enough. The gift is the vitality of trying; the risk is believing that isolation is the only path to mastery."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "wands05",
+      "title": {
+        "en": "Turning lack into lively play"
+      },
+      "keywords": {
+        "en": [
+          "Shared hardship",
+          "Domestic friction",
+          "Reclaim joy at home"
+        ]
+      },
+      "summary": {
+        "en": "Life at home feels tight because money is short and chores pile up, leaving everyone feeling shut out and weary. You start to argue over small things, turning the kitchen into a battleground for control and resentment. But if you let go of the need to be right, that same drive can become a game that brings you back together."
+      },
+      "negative": {
+        "en": "The stress of the shortage makes you pick fights with the people you love most, pushing them further away when you need them close. You treat the home like a place of survival rather than a place to rest."
+      },
+      "advice": {
+        "en": "Create a small space in your routine where the bills and duties are forgotten. Play a board game or cook a simple meal together without talking about the house."
+      },
+      "reversed": {
+        "first": {
+          "en": "The lack is internalised; you feel the pressure but do not say it to your housemates, so the silence grows heavy. The domestic tension is there, but it is held back by pride or fear of conflict."
+        },
+        "second": {
+          "en": "The home is stable, but the play is turned inward. You are too tired to engage in the domestic game, so you retreat into your own room rather than joining the others."
+        },
+        "both": {
+          "en": "The hardship is kept private and the play is stalled; everyone is waiting for the other to make a move. Put the TV remote on the table and ask who wants to play a card game tonight."
+        }
+      },
+      "jungian": {
+        "en": "The mask of the capable adult cracks under the weight of material need, revealing a vulnerable child who wants to be cared for. This invites the integration of the anima, the feeling function, which reminds you that connection is more important than being right. The gift is the depth of shared reality; the risk is losing yourself in the role of the martyr."
+      }
+    }
+  ]
+}

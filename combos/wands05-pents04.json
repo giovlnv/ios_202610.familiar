@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents04",
+      "title": {
+        "en": "Playful competition finds structure"
+      },
+      "keywords": {
+        "en": [
+          "Teamwork with friction",
+          "Testing your place",
+          "Creative control"
+        ]
+      },
+      "summary": {
+        "en": "The office buzzes with competing ideas as you look for your specific role. The friction keeps the work moving forward, pushing you to define your contribution. You claim a stable spot by holding on to the skills that make you useful."
+      },
+      "negative": {
+        "en": "The competition can feel like a scramble where you have to defend your position constantly. You might hold on to your tasks too tightly, refusing to share the load because you fear losing your standing."
+      },
+      "advice": {
+        "en": "Find the one routine task that anchors your day and master it. Let the rest of the noise play out around you without taking it personally."
+      },
+      "reversed": {
+        "first": {
+          "en": "The competition is stuck inside your head, so you feel busy but go nowhere. Your colleague is present but passive, waiting for you to make the first move without offering anything back."
+        },
+        "second": {
+          "en": "You are competing well, but you are holding on to your results too loosely. You let the team take credit for your work, or you refuse to keep any record of what you actually achieved."
+        },
+        "both": {
+          "en": "The whole office feels stalled, with everyone waiting for permission to act while hoarding their own small wins. Write down exactly what you contributed today and send it to your manager."
+        }
+      },
+      "jungian": {
+        "en": "The ego is busy building its own little kingdom through daily work. It finds security in being the one who knows the routine, which gives you a solid sense of self. The risk is that you become so attached to this small role that you cannot see the bigger picture of who you are becoming."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "wands05",
+      "title": {
+        "en": "Isolation breaks into noise"
+      },
+      "keywords": {
+        "en": [
+          "Holding on too tight",
+          "Conscious and unconscious contest",
+          "Community friction"
+        ]
+      },
+      "summary": {
+        "en": "Keeping to yourself in the club, you guard your own space and resources. A new round of discussions starts and your quiet stability is suddenly challenged by loud opinions. You realise you must engage with the group to keep your place in it."
+      },
+      "negative": {
+        "en": "Your caution turns into pettiness, so you argue about small things to prove you are right. You keep your distance from the neighbours and then resent them for not inviting you in."
+      },
+      "advice": {
+        "en": "Attend the next community meeting and speak one clear point. Step out of your comfort zone to see if the noise is actually welcome."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your isolation is delayed, so you are stuck in the middle of the crowd but feel alone. You want to join the conversation but you are too afraid to let go of your own point of view."
+        },
+        "second": {
+          "en": "You are holding your ground, but the community noise is turning inward. You are annoyed by the arguments but keep them inside, so you miss the chance to find common ground."
+        },
+        "both": {
+          "en": "The whole neighbourhood is quiet but tense, with everyone watching their own backs. Knock on a neighbour's door and ask a simple question to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the hidden part of your nature that you keep locked away to stay safe. You hold your resources close and avoid the messy interactions of the community. The risk is that this shadow grows in the dark until it forces its way out in unpredictable ways."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents08",
+      "title": {
+        "en": "Frayed peace in the home"
+      },
+      "keywords": {
+        "en": [
+          "Domestic friction",
+          "Routine repair",
+          "Quiet rebuilding"
+        ]
+      },
+      "summary": {
+        "en": "You live in a house where small disputes have become the rule, with your brother leaving gear in the hallway and your partner arguing over bills. You both want to fix the place, but you keep bickering while you do it. The result is a tired routine where everyone is working hard but no one feels heard."
+      },
+      "negative": {
+        "en": "The friction turns into pettiness when you drop the rules of politeness, and you start fixing things only to prove you are right. This drains the joy from your daily life."
+      },
+      "advice": {
+        "en": "Pick one chore to do together without talking about the past week. Agree on a simple rule for the hallway and stick to it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The bickering is internalised. You hold your complaints behind closed doors while the house feels strangely quiet. Your partner focuses on their own tasks in silence, avoiding the usual arguments but keeping the distance."
+        },
+        "second": {
+          "en": "The repair loses its focus. You start tidying the kitchen but end up staring at the clock, waiting for the fight to start. The routine feels hollow because the underlying tension has not been addressed."
+        },
+        "both": {
+          "en": "The house is stuck in a low hum of unresolved tension. No one is speaking, and no one is fixing anything. Open the window and say one true thing about how you feel today."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a mask of domestic harmony, but the shadow is the petty resentment you hide from your family. This hidden friction shapes your daily interactions more than your polite words. The gift is the chance to integrate that irritation into an honest dialogue, but the risk is letting it rot the foundation of your relationships."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "wands05",
+      "title": {
+        "en": "Skill tested by friends"
+      },
+      "keywords": {
+        "en": [
+          "Focused practice",
+          "Friendly rivalry",
+          "Playful contest"
+        ]
+      },
+      "summary": {
+        "en": "You spend your evenings practising your guitar with a steady, quiet discipline, but your friend joins you and turns the session into a lively jam. You both laugh as you try to outplay each other, and the friction keeps the music fresh. This playful contest deepens your bond and sharpens your skill."
+      },
+      "negative": {
+        "en": "The play becomes competitive when you start keeping score, causing you to miss the joy of the music while trying to beat your friend. The session ends with a slight sting of envy."
+      },
+      "advice": {
+        "en": "Invite your friend to a new hobby where you are both beginners. Let the clumsiness be part of the fun."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your practice is delayed or half-hearted. You pick up the guitar but cannot find the focus to start. Your friend's arrival feels like an interruption rather than a joy, and you retreat into your own head."
+        },
+        "second": {
+          "en": "The friendly contest turns sour. Your friend's challenge feels like criticism, and you snap at them. The playful spirit is lost, and you end the evening feeling misunderstood."
+        },
+        "both": {
+          "en": "The practice is stalled and the friendship feels distant. You are both going through the motions without heart. Call your friend and suggest a simple, low-stakes game."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks order through solitary mastery, but the shadow is the need for external validation from peers. This dynamic invites you to test your inner standard against the world without losing yourself in the comparison. The gift is the growth that comes from friction, while the risk is mistaking rivalry for connection."
+      }
+    }
+  ]
+}

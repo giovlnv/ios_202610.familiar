@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents13",
+      "title": {
+        "en": "Chaos finds its centre"
+      },
+      "keywords": {
+        "en": [
+          "Petty disputes",
+          "Essential spending",
+          "Turning friction into routine"
+        ]
+      },
+      "summary": {
+        "en": "Disputes over minor points define your small business every single day. The lack of a clear plan turns simple tasks into arguments that drain your focus. You ground this chaos by fixing the schedule and paying the bills first."
+      },
+      "negative": {
+        "en": "You let the bickering distract you from the work that actually pays. The petty fights become a habit that pushes clients away."
+      },
+      "advice": {
+        "en": "Write down the three most urgent tasks and ignore the rest of the noise. Settle the argument by looking at the contract, not your feelings."
+      },
+      "reversed": {
+        "first": {
+          "en": "The disputes are stuck inside your head, so you feel anxious but say nothing. The routine still arrives, but you are too distracted to enjoy the stability it brings. You need to voice the disagreement before it rots the foundation."
+        },
+        "second": {
+          "en": "The disputes are real and loud, but your practical side is delayed or ignored. You ignore the bills while the petty fights continue, and the mess grows. You must stop the noise and pay attention to the concrete details."
+        },
+        "both": {
+          "en": "The internal worry and the external delays combine to stall your business completely. You are too busy feeling uneasy to do the simple work. Pick up the phone and call one client to restart the flow."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear that without the struggle, you are not essential to the business. You cling to the friction because it proves your worth, even when it hurts the profit. Letting go of the fight allows the true self to manage the work with ease."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "wands05",
+      "title": {
+        "en": "Security meets the siblings"
+      },
+      "keywords": {
+        "en": [
+          "Solid foundation",
+          "Hidden desires",
+          "Testing the family bond"
+        ]
+      },
+      "summary": {
+        "en": "A secure home and a comfortable life form the base for your family. Now the siblings and grown-up children start contest for your attention and resources. Their hidden desires clash with your need for order, creating a lively but tense gathering."
+      },
+      "negative": {
+        "en": "You try to force a single plan on people who want other things. The resulting friction feels like a punishment rather than a natural part of family life."
+      },
+      "advice": {
+        "en": "Listen to what each person actually wants before you offer your advice. Allow the disagreement to happen without rushing to fix it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your sense of security is shaky, so you overcompensate by controlling the family gathering. The siblings pick up on your nervousness and start fighting over small details. You need to trust your own stability before you can handle their chaos."
+        },
+        "second": {
+          "en": "Your security is solid, but the family contest is turned inward and quiet. Everyone is unhappy but no one says why, so the tension builds in silence. You must invite the honest conversation that breaks the polite surface."
+        },
+        "both": {
+          "en": "Your inner doubt and their hidden conflicts combine to create a stalemate at the dinner table. Nothing gets resolved because everyone is holding back. Speak your true need clearly to break the loop."
+        }
+      },
+      "jungian": {
+        "en": "The mask you wear as the reliable provider hides a deep need to be seen as more than a resource. Your family contests force you to confront the difference between who you are and what they need from you. This friction helps you integrate the provider and the individual."
+      }
+    }
+  ]
+}

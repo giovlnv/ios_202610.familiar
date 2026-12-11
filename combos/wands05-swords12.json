@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords12",
+      "title": {
+        "en": "Family rivalry clears the mind"
+      },
+      "keywords": {
+        "en": [
+          "Sibling rivalry",
+          "Mental agility",
+          "Testing the truth"
+        ]
+      },
+      "summary": {
+        "en": "Sister and brother trade barbs over money, each claiming the other took more than their share. The friction of that contest forces you to look at your own value judgements with fresh eyes. You realise the argument is less about the cash and more about who gets the final say in the family."
+      },
+      "negative": {
+        "en": "The scramble for fairness can become petty and exhausting. You might charge forward with a sharp argument that wins the point but loses the relationship."
+      },
+      "advice": {
+        "en": "Step back from the immediate dispute and ask which of your assumptions about your sibling are actually true. Write down your own position clearly before speaking."
+      },
+      "reversed": {
+        "first": {
+          "en": "The competition feels stuck, like a dispute that has gone on too long without resolution. You sense the tension but lack the momentum to bring a clear answer to the table."
+        },
+        "second": {
+          "en": "Your thoughts are scattered as you try to sort out the family finances. You make hasty decisions about who owes what, driven by irritation rather than clarity."
+        },
+        "both": {
+          "en": "The whole family dynamic is stalled in a quiet, private grudge. You need to sit down with a notebook and list the facts before any more feelings get in the way."
+        }
+      },
+      "jungian": {
+        "en": "The shadow appears as the younger sibling who feels perpetually overlooked in the family hierarchy. By fighting for recognition through financial disputes, you project your need for worth onto the material world. This conflict reveals the hidden parts of your personality that crave validation from your parents or peers."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "wands05",
+      "title": {
+        "en": "Impulsive charge meets household chaos"
+      },
+      "keywords": {
+        "en": [
+          "Headstrong entry",
+          "Household friction",
+          "Restless motion"
+        ]
+      },
+      "summary": {
+        "en": "You arrive home with a bold new idea for the renovation, charging in before the others have settled. Your partner and children react with immediate, scattered objections, creating a noisy clash of wills. The house becomes a playground of competing voices, each trying to be heard over the other."
+      },
+      "negative": {
+        "en": "Your enthusiasm feels like a disruption to everyone else's routine. The resulting noise and disagreement leave you feeling isolated in your excitement."
+      },
+      "advice": {
+        "en": "Pause at the door and listen to the current rhythm of the home before you introduce your new plan. Let the household settle into its own pace first."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hold back your bold idea, feeling it is not the right moment to speak. The potential drive stays inside you, turning into quiet resentment as the day passes."
+        },
+        "second": {
+          "en": "The household arguments feel delayed or unresolved, lingering beneath the surface. You sense the tension but no one is ready to confront the source of the friction."
+        },
+        "both": {
+          "en": "Your drive to lead is blocked, and the household chaos feels stagnant. You need to take one small, practical step, like clearing a single shared space, to break the deadlock."
+        }
+      },
+      "jungian": {
+        "en": "The ego acts as the hero who charges into the domestic sphere to impose order and vision. This drive can feel empowering, as if you are the only one with the clarity to fix things. The risk is that you ignore the collective needs of the home, mistaking your own urgency for the truth."
+      }
+    }
+  ]
+}

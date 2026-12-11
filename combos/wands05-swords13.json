@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "swords13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords13",
+      "title": {
+        "en": "Friction turns into clear limits"
+      },
+      "keywords": {
+        "en": [
+          "Household disputes",
+          "Sorrow faced honestly",
+          "Rules for the home"
+        ]
+      },
+      "summary": {
+        "en": "You live in a house where small disputes and petty rules create constant friction. Your siblings or flatmates test each other without a clear plan, and the noise wears you down. You decide to stop playing along and speak your sorrow plainly, setting a firm boundary to end the chaos."
+      },
+      "negative": {
+        "en": "The bickering turns personal when you withdraw your warmth and offer only cold facts. Your family sees your clarity as rejection, and the silence that follows is heavier than the shouting."
+      },
+      "advice": {
+        "en": "Write down the one rule that matters most in your shared space. State it once, clearly, without explaining or apologising for the boundary you are drawing."
+      },
+      "reversed": {
+        "first": {
+          "en": "The disputes are stuck inside your head, so the house seems quiet but you are seething. You finally speak your mind, but the words come out as a sharp accusation that no one expects."
+        },
+        "second": {
+          "en": "You feel the friction of the household but your sorrow is turned inward, so you isolate yourself instead of setting a limit. You retreat to your room and let the petty noise fade into a dull background hum."
+        },
+        "both": {
+          "en": "The bickering is delayed and the sorrow is unspoken, leaving everyone in a stalemate of quiet resentment. You must break the silence by asking for a simple family meeting to name what is wrong."
+        }
+      },
+      "jungian": {
+        "en": "The ego faces its shadow in the daily grind of living with others. You realise that your need to be right often masks a fear of being ignored. Speaking your truth clearly allows you to integrate that fear rather than letting it drive the noise, turning conflict into connection."
+      }
+    },
+    {
+      "first": "swords13",
+      "second": "wands05",
+      "title": {
+        "en": "Clarity meets the market scramble"
+      },
+      "keywords": {
+        "en": [
+          "Clear business vision",
+          "Competition and riches",
+          "Teamwork with friction"
+        ]
+      },
+      "summary": {
+        "en": "Your small business runs on a clear vision of what you truly want and the kindness to treat your staff well. The market is full of fierce competition and a scramble for quick riches, but you hold your ground. You accept that your team will clash over deadlines, knowing this friction is the price of doing real work."
+      },
+      "negative": {
+        "en": "Your clear standards make you seem cold when you cut a project that does not fit. Your team feels the pressure of the competition and starts fighting each other for your approval."
+      },
+      "advice": {
+        "en": "Review your current contracts and cut the ones that no longer serve your core goal. Tell your team exactly why you are making the change so they can focus on the work ahead."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your business vision is blocked, so you hesitate to make the hard decisions you know are needed. The market competition feels overwhelming because you have not defined what you are actually selling."
+        },
+        "second": {
+          "en": "You have a clear vision, but the competition for riches is turned inward, so you compare yourself to other owners. You spend more time worrying about your rivals than running your own daily operations."
+        },
+        "both": {
+          "en": "Your vision is delayed and the competition is private, so you sit on the sidelines while others take the market share. You must launch your product this week, even if it is not perfect."
+        }
+      },
+      "jungian": {
+        "en": "The self seeks wholeness through the integration of feeling and thinking. Your sharp intellect protects you, but your business needs the warmth of genuine connection to thrive. Balancing these two allows you to lead with both clarity and heart, creating a space where others feel valued."
+      }
+    }
+  ]
+}

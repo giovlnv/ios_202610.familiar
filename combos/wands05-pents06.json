@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents06",
+      "title": {
+        "en": "Clamor turns into charity"
+      },
+      "keywords": {
+        "en": [
+          "Neighbourhood disputes",
+          "Pettiness and spite",
+          "Community generosity"
+        ]
+      },
+      "summary": {
+        "en": "Petty disputes with a neighbour or club member have turned personal, with rules dropped and slights taken seriously. The friction keeps you stuck in a cycle of minor grievances and small arguments. You realise that stepping back to offer a genuine gift or help breaks the tension and restores a sense of balance."
+      },
+      "negative": {
+        "en": "The bickering becomes a habit where you only notice what others do wrong. You give help only to keep score, so the peace feels heavy and conditional."
+      },
+      "advice": {
+        "en": "Offer a concrete help without mentioning the last argument. Let the gesture stand on its own."
+      },
+      "reversed": {
+        "first": {
+          "en": "The dispute is turned inward, so you brood over slights that no one else sees. Your neighbour or clubmate seems fair and generous, but you cannot accept their kindness because you are still angry inside."
+        },
+        "second": {
+          "en": "You make a gesture of peace, but it arrives late or feels forced. The other person takes the help but keeps their guard up, leaving the underlying tension unresolved."
+        },
+        "both": {
+          "en": "Both the conflict and the peace feel delayed and private. The apology remains unsaid and the truce unspoken. Write a short note to clear the air."
+        }
+      },
+      "jungian": {
+        "en": "The mask you wear in the community hides a shadow of petty resentment. You present a face of polite neighbourliness while secretly nursing grudges over small slights. The gift you offer is a way to integrate that shadow, turning hidden spite into open generosity and breaking the cycle of mutual suspicion."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "wands05",
+      "title": {
+        "en": "Fairness sparks the scramble"
+      },
+      "keywords": {
+        "en": [
+          "Household balance",
+          "Weighed contributions",
+          "Sibling rivalry"
+        ]
+      },
+      "summary": {
+        "en": "Careful weighing of who does what around the house has kept things fair for everyone. The moment you ask for an equal contribution, the quiet routine breaks into a noisy scramble. Family members start competing to prove their effort, turning chores into a contest of who cares most."
+      },
+      "negative": {
+        "en": "The desire for perfect fairness makes the home feel like a workplace. You end up arguing over who washed which dish, missing the point of living together."
+      },
+      "advice": {
+        "en": "Pick one task to do without keeping a tally. Let the other person handle it however they like."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your sense of fairness is blocked, so you feel you are giving more than you receive. The household feels unbalanced, and you hold back your help until someone notices."
+        },
+        "second": {
+          "en": "The family members are tired of competing, so they withdraw from the usual scramble. The household feels quiet and disconnected, as if everyone is holding their breath."
+        },
+        "both": {
+          "en": "The balance is off and the competition has stalled. The household feels stuck in a quiet stalemate. Sit down and list the chores together."
+        }
+      },
+      "jungian": {
+        "en": "The ego demands a clear hierarchy to feel safe, so it measures every contribution. This need for control creates a shadow of rivalry, where love feels like a transaction. The playful friction of family life returns when you stop keeping score and allow the dynamic to shift naturally."
+      }
+    }
+  ]
+}

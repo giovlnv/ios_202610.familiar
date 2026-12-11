@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "swords10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords10",
+      "title": {
+        "en": "Friction that breaks the bank"
+      },
+      "keywords": {
+        "en": [
+          "Scramble for resources",
+          "Friendship costs",
+          "Competition as ruin"
+        ]
+      },
+      "summary": {
+        "en": "Your circle feels like a market where everyone is counting the score. You and your friends compete for status, attention or the last slice of the pizza, turning simple hangouts into a scramble for riches. This constant friction drains your shared joy until one small expense or mistake becomes the final straw that breaks your bank."
+      },
+      "negative": {
+        "en": "You keep treating your friendship like a contest that must have a winner. The petty arguments about who owes what pile up until the relationship collapses under the weight of your own calculations."
+      },
+      "advice": {
+        "en": "Stop keeping score for a week. Pay for the coffee and let the small things go without counting the return."
+      },
+      "reversed": {
+        "first": {
+          "en": "The competition is still there but it feels stuck inside your chest. You worry about how your friends see you but you do not say it out loud. The silence makes the final break feel more sudden and heavy than it should be."
+        },
+        "second": {
+          "en": "The end of the friendship comes quietly instead of with a bang. You accept that the rivalry is over but struggle to find the drive for something new. The relief feels muted and you are unsure about who you are without that old friction."
+        },
+        "both": {
+          "en": "The rivalry is hidden and the breakup is delayed. You both pretend the tension is fine while the connection slowly rots. Call your oldest friend and ask to meet for a walk, not a meal, to reset the ground."
+        }
+      },
+      "jungian": {
+        "en": "The ego is fighting for its place in the group, mistaking rivalry for connection. You perform a version of yourself that is sharp and competitive to earn love, which hides your true, softer self. The gift is that you learn to test your worth outside the group, but the risk is that you become so focused on winning that you lose the ability to simply be with others."
+      }
+    },
+    {
+      "first": "swords10",
+      "second": "wands05",
+      "title": {
+        "en": "Ending brings the family fight"
+      },
+      "keywords": {
+        "en": [
+          "Exhaustion at the table",
+          "Room of one's own",
+          "Play as relief"
+        ]
+      },
+      "summary": {
+        "en": "You are sprawled on the sofa, exhausted by the endless noise of the house. The old way of living together has failed and you feel pinned by the clutter and the demands. You need to carve out a room of your own where you can finally rest, or find a way to communicate through a simple game rather than a heavy conversation."
+      },
+      "negative": {
+        "en": "You cling to the idea that you must fix everything yourself until you break. The family treats your exhaustion as a sign of weakness and adds more tasks to your plate."
+      },
+      "advice": {
+        "en": "Set a hard boundary for your evening. Close your door and do not come out until morning."
+      },
+      "reversed": {
+        "first": {
+          "en": "The exhaustion is real but you are hiding it from the house. You smile through the pain and pretend you are fine while the pressure builds inside. The family fight that follows feels like a surprise because you never showed how tired you were."
+        },
+        "second": {
+          "en": "The need for space is there but you cannot quite claim it. You want a room of your own but stay in the common area, feeling the friction of their presence. The play becomes forced and you miss the point of needing real rest."
+        },
+        "both": {
+          "en": "You are too tired to fight and too tired to rest. The house feels heavy and you are stuck in the middle. Clear one shelf in your room and sit there for ten minutes in silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the resentment you keep from the family to keep the peace. By swallowing your anger, you create a hidden weight that eventually bursts out in petty arguments. The gift is that acknowledging this shadow allows you to speak your needs clearly, but the risk is that you become so defensive that you push everyone away."
+      }
+    }
+  ]
+}

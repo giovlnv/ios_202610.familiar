@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents03",
+      "title": {
+        "en": "Friction finds its form"
+      },
+      "keywords": {
+        "en": [
+          "Creative friction",
+          "Hidden talent",
+          "Turning noise into craft"
+        ]
+      },
+      "summary": {
+        "en": "The petty disputes and lack of plan in your creative project make it hard to focus on the work. This friction pushes you to uncover the hidden talent that actually matters, moving the effort from chaos to skill. You start shaping the messy drive into a concrete object that shows what you can do."
+      },
+      "negative": {
+        "en": "The bickering distracts you from the work, and you mistake noise for progress. You risk leaving your best idea behind because you were too busy fighting for credit."
+      },
+      "advice": {
+        "en": "Pick one small part of the project and do it well today. Let the rest of the noise settle while you focus on the craft."
+      },
+      "reversed": {
+        "first": {
+          "en": "The disputes feel stuck inside you, so you never voice your real disagreement. The project stays in limbo, and you miss the chance to develop your skills because you are waiting for the fight to end."
+        },
+        "second": {
+          "en": "The competition is there, but your skill is turned inward or delayed. You have the talent but you are not showing it, so the project lacks the polish that comes from practice."
+        },
+        "both": {
+          "en": "The whole creative process is stalled, kept private and unspoken. Write down one specific thing you want to improve and spend ten minutes doing it."
+        }
+      },
+      "jungian": {
+        "en": "The ego is trying to assert itself through the petty contests of the will, but the work asks for integration. You are gathering your scattered desires into a single form, which is a step towards individuation. The risk is that the ego thinks the fight is the point, rather than the finished piece."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "wands05",
+      "title": {
+        "en": "Skill meets the scramble"
+      },
+      "keywords": {
+        "en": [
+          "Skilled foundation",
+          "Physical motion",
+          "Vitality in a new place"
+        ]
+      },
+      "summary": {
+        "en": "You have established a solid reputation for skilled work, contributing your best to a team or a community. Now you are moving towards a new city or a long trip, where that reputation meets fresh competition. The move brings youthful vitality and physical motion, testing if your craft holds up in the new scramble."
+      },
+      "negative": {
+        "en": "The new environment feels chaotic, and your careful standards are challenged by the rush. You might feel your hard-won status is slipping as you adjust to the new rules."
+      },
+      "advice": {
+        "en": "Use your existing skills to find your footing in the new place. Do not wait for permission to start working; show what you can do."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your skilled work is delayed or hidden, so you feel unnoticed in the move. The new place feels like a struggle because you are not yet applying your talents openly."
+        },
+        "second": {
+          "en": "The move is upright, but the physical drive is turned inward or blocked. You are physically present in the new city but feeling stuck, lacking the vitality to engage with the competition."
+        },
+        "both": {
+          "en": "The transition is stalled, and you are holding back your drive. Pack one box of your work tools and set it up in your new space to break the inertia."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that fears being unknown, so you hide your skilled work to avoid the chaos of the new place. Integrations of this shadow means accepting that visibility brings both praise and friction. You learn to stand in the noise without losing your centre."
+      }
+    }
+  ]
+}

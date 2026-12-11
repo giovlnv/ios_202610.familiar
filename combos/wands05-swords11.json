@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords11",
+      "title": {
+        "en": "Friction that isolates the mind"
+      },
+      "keywords": {
+        "en": [
+          "Small business disputes",
+          "Watching from the office",
+          "Paranoia in the market"
+        ]
+      },
+      "summary": {
+        "en": "You run a small business where the team argues over rules and petty details. The friction is no longer playful; it feels like people are trying to hurt each other to win. You step back into your office, watching the chaos through the glass, unsure if your competitors are attacking or if your own staff are the threat."
+      },
+      "negative": {
+        "en": "The lack of a clear plan makes every disagreement feel personal. You start seeing enemies in every email and customer complaint, which exhausts your focus."
+      },
+      "advice": {
+        "en": "Write down the three main rules of your business and post them where everyone can see. Check your assumptions before you react to the next complaint."
+      },
+      "reversed": {
+        "first": {
+          "en": "The arguments are stuck inside your head, so you cannot see the actual problem with the business. You keep worrying about competitors who might be perfectly content. The isolation grows because you are too tired to show up at the shop."
+        },
+        "second": {
+          "en": "You see the team's petty fights clearly, but you cannot act on them. The observation turns into a quiet frustration that you cannot fix the lack of direction. You stay detached while the business drifts."
+        },
+        "both": {
+          "en": "The disputes are hidden and the mind is blocked, leaving you in a stalemate of worry. Go for a walk and name one specific rule that needs fixing today."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a fortress of observation to protect itself from the mess of the world. You watch the business fail from a distance because getting involved feels too risky. This detachment keeps you safe but stops you from living the life you are building. You remain a spectator in your own struggle."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "wands05",
+      "title": {
+        "en": "Alertness that sparks the spark"
+      },
+      "keywords": {
+        "en": [
+          "First date curiosity",
+          "Testing the waters",
+          "Conscious clash of wants"
+        ]
+      },
+      "summary": {
+        "en": "You meet someone new and you are alert to every word they say. You are active and curious, scanning for signs of who they really are. Soon the conversation turns into a playful contest of ideas, as you both test your own desires to see what fits."
+      },
+      "negative": {
+        "en": "Analyzing the other person so much makes you miss the moment. The playful contest can turn into a competition to see who is smarter or more right."
+      },
+      "advice": {
+        "en": "Ask one open question and listen to the answer without planning your reply. Enjoy the debate as a way to get to know them."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your curiosity is turned inward, so you feel nervous and unsure about what you want. You hesitate to make the first move and wait for them to lead. The spark stays hidden because you are too busy judging yourself."
+        },
+        "second": {
+          "en": "You notice their quirks, but the interaction feels stagnant and unenergetic. The playful contest never starts because one of you is too passive. You stay on the surface without finding a real connection."
+        },
+        "both": {
+          "en": "The curiosity is blocked and the will is delayed, leaving you both waiting for the other to start. Send a message that suggests a specific activity for this weekend."
+        }
+      },
+      "jungian": {
+        "en": "The conscious mind meets the unconscious will in a dance of discovery. You try to understand the other person with your head, while your body and instincts react to the friction. This clash helps you find a partner who matches your deeper desires. The tension reveals what you truly want."
+      }
+    }
+  ]
+}

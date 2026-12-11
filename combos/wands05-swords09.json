@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords09",
+      "title": {
+        "en": "Testing wills into sleepless nights"
+      },
+      "keywords": {
+        "en": [
+          "Family friction",
+          "Unresolved desires",
+          "Nighttime tension"
+        ]
+      },
+      "summary": {
+        "en": "You are weighing your true desires against the competing wills of your parents or siblings. This mental contest keeps your mind active, but the friction slowly drains your physical strength. You end up lying awake, feeling the weight of unspoken arguments in your face and hands."
+      },
+      "negative": {
+        "en": "The competition turns petty when you refuse to clarify what you actually want. You keep playing the game to avoid the quiet truth, and the silence becomes heavy."
+      },
+      "advice": {
+        "en": "Write down one clear wish before you argue tomorrow. Rest your eyes and let the noise settle for an hour."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your desires are stuck inside, so the family friction feels directionless. You sense the disagreement but cannot name your own wish, leaving the tension unresolved and lingering in the air."
+        },
+        "second": {
+          "en": "The mental contest leads to a delayed awakening. You know the pain is there, but you keep hiding from the full feeling, so the sleepless nights continue without relief."
+        },
+        "both": {
+          "en": "Both the internal struggle and the physical toll are stalled. You are too tired to fight and too anxious to rest, so you stay in the middle ground. Step outside for five minutes of fresh air to break the loop."
+        }
+      },
+      "jungian": {
+        "en": "The ego faces the shadow of its own unacknowledged needs, which are hidden behind a mask of confident competition. You project your confusion onto your family, treating them as rivals instead of mirrors. This creates a private war where you lose your sense of self in the noise, mistaking the clash for clarity. The gift is the drive to act, but the risk is that you exhaust yourself chasing a reflection."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "wands05",
+      "title": {
+        "en": "Despair breaking into restless motion"
+      },
+      "keywords": {
+        "en": [
+          "Home anxiety",
+          "Self-doubt",
+          "Restless activity"
+        ]
+      },
+      "summary": {
+        "en": "Suspicion and a sense of failure keep you hidden in your room at home. The despair pushes you out of bed, turning your inward pain into restless movement. You start moving around the house, testing your strength against the quiet space."
+      },
+      "negative": {
+        "en": "The movement is frantic rather than purposeful. You run around the home to avoid sitting with your doubts, and the other people feel your scattered attention."
+      },
+      "advice": {
+        "en": "Do one useful task in the living room while you feel the anxiety. Let your body move towards something concrete."
+      },
+      "reversed": {
+        "first": {
+          "en": "The anxiety is turned inward, so the restlessness stays hidden. You feel the urge to move but keep it inside, so the home feels still but charged with unspoken tension."
+        },
+        "second": {
+          "en": "The movement is blocked, so the despair deepens. You want to get up and act, but you stay stuck in the chair, and the doubt grows heavier."
+        },
+        "both": {
+          "en": "The anxiety and the movement are both delayed. You are too tired to move and too anxious to sit, so the home feels suspended. Stand up and stretch your arms to release the stiffness."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of inadequacy drives you to seek validation through constant motion. You mistake busy activity for healing, hoping that physical effort will outrun the quiet doubt in your mind. This keeps you from facing the core of your fear, which requires stillness. The gift is vitality, but the risk is that you become a ghost in your own home, present but absent."
+      }
+    }
+  ]
+}

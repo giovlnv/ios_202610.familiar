@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents12",
+      "title": {
+        "en": "Testing the business idea"
+      },
+      "keywords": {
+        "en": [
+          "Competitive curiosity",
+          "Steady responsibility",
+          "Testing the market"
+        ]
+      },
+      "summary": {
+        "en": "You juggle several small projects or ideas at once, unsure which one has real staying power. This playful friction helps you see which path fits your skills and which is merely a passing fancy. You choose the most practical option and commit to building it with slow, reliable effort."
+      },
+      "negative": {
+        "en": "You scatter your attention across too many half-formed plans and never settle on one to finish. The lack of a clear choice leads to busy work that produces no real profit or progress."
+      },
+      "advice": {
+        "en": "Pick one idea that feels most useful and ignore the rest for a month. Focus your daily effort on that single task until it shows real results."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your curiosity feels stuck, so you hesitate to test your ideas. You keep the competition private and miss the chance to learn from others. The steady work waits, but you delay the start because you are unsure."
+        },
+        "second": {
+          "en": "The competition remains lively, but your approach becomes too rigid or stubborn. You force a solution that does not quite fit the market or your skills. The result feels heavy and lacks the fresh spark that comes from honest play."
+        },
+        "both": {
+          "en": "Everything feels delayed and kept private, as if you are playing a game only you can see. You stall because you cannot decide on a direction or a method. Write down the one small task that would move the project forward and do it today."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to shape itself through the friction of competing desires, testing which version of you can hold the weight of responsibility. This process helps you build a realistic identity based on what you can actually do. The risk is that you become so focused on proving yourself that you lose touch with the quiet pleasure of simply making something."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "wands05",
+      "title": {
+        "en": "Routine breaks the friendship"
+      },
+      "keywords": {
+        "en": [
+          "Stiff routine",
+          "Playful friction",
+          "Room for difference"
+        ]
+      },
+      "summary": {
+        "en": "You settle into a very predictable role in the friendship, always the one who listens and keeps things calm. This quiet stability slowly turns into a habit where you avoid any disagreement to keep the peace. You start to feel that your friend does not know the real you, and the lack of playful challenge makes the bond feel thin."
+      },
+      "negative": {
+        "en": "You become so comfortable in your fixed role that you stop bringing new things to the relationship. The friendship loses its spark because you both know exactly what to expect from each other."
+      },
+      "advice": {
+        "en": "Suggest a spontaneous activity that you usually dislike, like a loud concert or a messy game. Use that small disagreement to remind each other that you are more than your usual roles."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your need for stability feels blocked, so you cling to the routine even when it no longer serves the friendship. You avoid change so much that you become difficult to be around. The playful conflict waits, but you push it away."
+        },
+        "second": {
+          "en": "The friendship becomes too chaotic or petty, with small arguments overshadow the steady foundation you usually share. The play feels like a contest rather than a game, and you feel drained by the constant need to defend your position."
+        },
+        "both": {
+          "en": "You both keep to your separate sides of the sofa, talking only about bills and weather. The silence between you is heavy because you are too afraid to start an argument. Call your friend and suggest going for a walk without phones."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that feels bored and unseen in this safe, predictable dynamic. By avoiding conflict, you hide your true desires and keep the friendship superficial. This invites you to show your irritation or excitement, allowing the other person to see the real you."
+      }
+    }
+  ]
+}

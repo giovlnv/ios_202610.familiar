@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords07",
+      "title": {
+        "en": "Friction hides the exit"
+      },
+      "keywords": {
+        "en": [
+          "Petty disputes",
+          "Secretive retreat",
+          "Business isolation"
+        ]
+      },
+      "summary": {
+        "en": "You run your small business through a season of noisy friction. Disputes over rules and petty arguments drain your focus while you try to keep the work moving. You feel the need to withdraw from the team to save your own plans."
+      },
+      "negative": {
+        "en": "The noise becomes so loud that you stop listening to real problems. You isolate yourself to avoid the conflict, but your silence creates more misunderstanding with the people who support you."
+      },
+      "advice": {
+        "en": "Take one clear step away from the room to think. Write down the single change you need to make without asking for permission or debate."
+      },
+      "reversed": {
+        "first": {
+          "en": "The friction is stuck inside you instead of showing in the shop. You feel the pressure but do not show it to your staff or customers. The business moves slowly while you hold your breath."
+        },
+        "second": {
+          "en": "You withdraw from the team, but you do it clumsily. Your secret plan looks like avoidance rather than strategy. The team feels left behind and loses trust in your leadership."
+        },
+        "both": {
+          "en": "The disputes and the withdrawal are both hidden from view. The business stalls because no one knows what is happening. Share one small update with a trusted partner to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego feels threatened by the group and retreats into its own fortress. You protect your personal will by hiding your true intentions from the collective. This keeps you safe from criticism but leaves you lonely in your own success. The shadow is the fear that without this isolation you will lose your identity."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "wands05",
+      "title": {
+        "en": "Strategy meets the bill"
+      },
+      "keywords": {
+        "en": [
+          "Clever saving",
+          "Financial contest",
+          "Desire friction"
+        ]
+      },
+      "summary": {
+        "en": "You use a clever trick or a careful plan to manage your money. You find a way to pay the bills by acting alone and using what you have. Now the bills arrive and force you into a noisy debate about what you truly want to spend on."
+      },
+      "negative": {
+        "en": "Your clever saving looks like stinginess to the people you love. You argue with your partner about every small cost because you are not sure which desire is worth keeping."
+      },
+      "advice": {
+        "en": "Write down the top three costs that matter most this month. Pay those first and let the rest wait without guilt or argument."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your clever plan is delayed or feels weak. You try to save money but keep spending on small impulses. The bills pile up while you hesitate to make a choice."
+        },
+        "second": {
+          "en": "The bills arrive, but the arguments feel heavy and tired. You are not playing for joy anymore; you are fighting to survive. The noise of the bills drains your drive completely."
+        },
+        "both": {
+          "en": "Your saving and the spending are both stuck. You cannot find a plan and you cannot stop the bills. List one debt to clear today and ignore the rest for now."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that you are not enough if you spend freely. You hide your true desires behind a clever financial strategy to protect your inner child. This keeps you secure but stops you from feeling alive with your resources. The tension between thinking and feeling splits your attention, leaving you unsure of what you actually want."
+      }
+    }
+  ]
+}
