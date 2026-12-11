@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "cups03",
+      "title": {
+        "en": "Confidence that pays the rent"
+      },
+      "keywords": {
+        "en": [
+          "Personal credit",
+          "Group trust",
+          "Financial leadership"
+        ]
+      },
+      "summary": {
+        "en": "Your steady work has won the respect of your peers and opened the door to shared financial opportunities. That reputation now acts as the key that unlocks the group's treasury for you. You realise that your individual success is the foundation for the team's prosperity."
+      },
+      "negative": {
+        "en": "Mistaking the group's reliance on you for genuine affection can lead to resentment when the money runs out. Taking the lead too aggressively makes your partners feel used rather than valued."
+      },
+      "advice": {
+        "en": "Check your bank account before promising a share of the profits. Keep your promises small and clear so the trust holds."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is delayed, and you doubt whether your efforts will be rewarded. The shared opportunity remains closed because you have not yet proven your worth to the group."
+        },
+        "second": {
+          "en": "You have the credit, but the group's celebration feels hollow or late. The money arrives, but the partners who should share it are distracted or distant."
+        },
+        "both": {
+          "en": "Your reputation is stuck and the group's support is quiet, leaving you unsure if the financial win is real. Ask one trusted partner directly about their contribution before you spend anything."
+        }
+      },
+      "jungian": {
+        "en": "The ego finds its validation in the collective, merging personal ambition with group approval. This creates a strong sense of belonging, but the risk is that you perform for the crowd rather than acting from your own centre. You learn to lead without losing yourself in the applause."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "wands06",
+      "title": {
+        "en": "Learning through the crowd"
+      },
+      "keywords": {
+        "en": [
+          "Social pressure",
+          "Public display",
+          "Academic pride"
+        ]
+      },
+      "summary": {
+        "en": "Blending into the study group has allowed you to hide your doubts behind the general laughter and easy conversation. The pressure to keep up with everyone else has made you feel small and unsure of your own abilities. Now you must step forward and show what you know, turning that shared confidence into your own personal victory."
+      },
+      "negative": {
+        "en": "Putting on a brave face while struggling with the material creates fear of looking foolish in front of your classmates. Not speaking up lets the group's noise drown out your own understanding."
+      },
+      "advice": {
+        "en": "Volunteer to present one small part of your project to the group this week. Own your progress, even if it feels shaky at first."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group pressure is turned inward, making you feel isolated even when you are surrounded by friends. You doubt your place in the study circle, so you stay quiet and miss the chance to shine."
+        },
+        "second": {
+          "en": "You have the confidence to speak, but the group's reaction is slow or dismissive. Your effort to lead the discussion feels like a burden rather than a triumph."
+        },
+        "both": {
+          "en": "You feel disconnected from your peers and unsure if your achievements matter to them. Write down three things you have learned this month to ground your own sense of progress."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the student is the fear that without the group's validation, their own knowledge is insufficient. Stepping out of the crowd forces this hidden doubt into the light, where it can be faced directly. This integration strengthens the ego, allowing the student to lead without losing their individual voice."
+      }
+    }
+  ]
+}

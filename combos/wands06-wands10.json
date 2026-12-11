@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "wands10",
+      "title": {
+        "en": "The club leader's heavy crown"
+      },
+      "keywords": {
+        "en": [
+          "Pretentious leadership",
+          "Community burden",
+          "Sole responsibility"
+        ]
+      },
+      "summary": {
+        "en": "Your position in the local club brings a confident smile and public applause, though you know the praise is slightly inflated. That public confidence turns into a private habit of keeping every task for yourself. You end up carrying the entire budget, the event planning and the member complaints alone while the others watch."
+      },
+      "negative": {
+        "en": "The bluster hides a fear that if you stop leading, the group will fall apart. You become a martyr for the club, resentful that your hard work is taken for granted."
+      },
+      "advice": {
+        "en": "Drop two small tasks from your list this week and see if the club survives. Let someone else handle the refreshments."
+      },
+      "reversed": {
+        "first": {
+          "en": "The victory feels hollow or delayed, so you doubt your place in the group. You still take on the heavy workload, but without the confidence that makes it bearable."
+        },
+        "second": {
+          "en": "Your public success is there, but the burden you carry is misdirected or excessive. You carry the wrong weight for the recognition you receive."
+        },
+        "both": {
+          "en": "The pride is turned inward and the load is stuck. You feel like an outsider in your own club, carrying responsibilities you no longer value. Start by writing down every duty and crossing out the ones that do not matter."
+        }
+      },
+      "jungian": {
+        "en": "The anima here is the neglected inner voice that wants rest, while the ego clings to the role of the indispensable leader. This mask protects you from criticism but isolates you from genuine connection. You must acknowledge the tiredness behind the smile to lead with integrity. This integration allows you to share the load without losing your sense of self."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "wands06",
+      "title": {
+        "en": "Shared weight, shared win"
+      },
+      "keywords": {
+        "en": [
+          "Creative overload",
+          "Collaboration breakthrough",
+          "Public recognition"
+        ]
+      },
+      "summary": {
+        "en": "You are bent double under the pile of deadlines for your weekend painting project, trying to do every brushstroke yourself. Sharing the heavy lifting with a friend lightens your back and clears your mind. You both finish the piece and display it together, earning genuine applause for the result."
+      },
+      "negative": {
+        "en": "You ignore the offer to help because you want the credit to be entirely yours. The project drags on, and you miss the chance to show your best work to the community."
+      },
+      "advice": {
+        "en": "Ask your partner to frame the painting while you write the artist statement. Divide the remaining chores evenly before the exhibition."
+      },
+      "reversed": {
+        "first": {
+          "en": "The creative load is blocked or turned inward, so you feel stuck in your studio. The collaboration is delayed, and you wait for others to notice your effort."
+        },
+        "second": {
+          "en": "You carry the heavy load, but the recognition is weak or misjudged. The applause feels thin because the work was done in isolation."
+        },
+        "both": {
+          "en": "The effort is stifled and the reward is kept from view. You hide your creative output and doubt the value of your collaboration. Post one photo of the work online to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "Individuation here requires balancing the solitary artist with the social collaborator. The ego wants to control every detail, but the Self finds expression through the group. You integrate your personal vision by allowing others to shape it. This process transforms your isolated struggle into a shared creative triumph."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "wands11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "wands11",
+      "title": {
+        "en": "Victory shared with a new spark"
+      },
+      "keywords": {
+        "en": [
+          "Home celebration",
+          "Shared optimism",
+          "Domestic enthusiasm"
+        ]
+      },
+      "summary": {
+        "en": "You have stated your aim clearly and won the trust of your housemates. That confidence flows into a fresh project or hobby that brings real joy to the household. You announce this new direction to your family, and their sincere support helps you enjoy the moment."
+      },
+      "negative": {
+        "en": "You treat your home like a stage for your success rather than a place to rest. The excitement turns into a performance where you only want applause for your latest win."
+      },
+      "advice": {
+        "en": "Share the credit for your recent win with your housemates. Invite them to join in the new activity so it becomes a shared joy, not a solo display."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence at home feels forced or delayed. You struggle to state your aim clearly to your housemates, so the fresh news or new project arrives without their full support."
+        },
+        "second": {
+          "en": "The household victory is clear, but the new spark is turned inward. You keep your excitement about the new project private instead of sharing it with your family, missing out on their enthusiasm."
+        },
+        "both": {
+          "en": "The home celebration and the new announcement are both stalled. You and your housemates are trapped in unspoken expectations and half-finished chores. Speak your aim aloud to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego finds its validation in the collective, but here it risks inflation by mistaking praise for substance. You seek the inner child's pure joy in your domestic life, yet you may hide your vulnerability behind a crown of success. The gift is shared growth; the risk is loneliness amidst applause."
+      }
+    },
+    {
+      "first": "wands11",
+      "second": "wands06",
+      "title": {
+        "en": "Hesitation before the public win"
+      },
+      "keywords": {
+        "en": [
+          "Indecision in love",
+          "Coming out of the shell",
+          "Public declaration"
+        ]
+      },
+      "summary": {
+        "en": "Fear keeps you from declaring yourself, caught in indecision and going in circles about your feelings. This hesitation creates a quiet instability in the relationship. You finally step out of your shell to show your strengths, and your partner meets you with warm recognition."
+      },
+      "negative": {
+        "en": "Your fear of rejection keeps you from showing your true self, leaving the relationship stuck in uncertainty. You mistake your partner's patience for indifference while you waver."
+      },
+      "advice": {
+        "en": "Tell your partner exactly what you want from this relationship today. Let your genuine enthusiasm lead the conversation instead of hiding behind your fears."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your hesitation is turned inward, making the indecision feel heavier and more private. The relationship lacks the clear declaration, so you miss the chance to show your strengths to your partner."
+        },
+        "second": {
+          "en": "You do step out of your shell, but the recognition is delayed or blocked. Your partner sees your effort but does not respond with the enthusiasm you hoped for, leaving you feeling exposed."
+        },
+        "both": {
+          "en": "The indecision and the lack of recognition are both stalled. You and your partner are waiting for the other to make the first move, keeping the relationship in a holding pattern. Make one small, clear gesture to start again."
+        }
+      },
+      "jungian": {
+        "en": "The mask hides the raw impulse, keeping the lover safe but disconnected from their own fire. You confront the shadow of your own indecision, which masquerades as caution. The gift is the courage to be seen; the risk is confusing the face with the role."
+      }
+    }
+  ]
+}

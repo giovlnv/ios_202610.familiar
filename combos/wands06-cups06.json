@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "cups06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "cups06",
+      "title": {
+        "en": "Success held by memory"
+      },
+      "keywords": {
+        "en": [
+          "Public victory",
+          "Private nostalgia",
+          "Past anchoring progress"
+        ]
+      },
+      "summary": {
+        "en": "You have secured a clear win at work and feel the confidence of your team. Yet you find yourself returning to an old habit or a past colleague for comfort instead of looking forward. The celebration feels grounded in who you were, rather than where you are going."
+      },
+      "negative": {
+        "en": "You cling to a familiar dynamic that got you here, even if it no longer fits your new role. This fixation on the past keeps you from fully enjoying the present success."
+      },
+      "advice": {
+        "en": "Share your current achievement with the person from your past, but set a boundary on old expectations. Acknowledge the comfort, then choose the new path."
+      },
+      "reversed": {
+        "first": {
+          "en": "The victory feels delayed or stuck inside you, so you retreat into old comforts to soothe the frustration. You hide your doubt in a familiar routine rather than facing the team."
+        },
+        "second": {
+          "en": "The past connection is there, but it feels out of reach or misunderstood. You seek that old comfort, but it does not land as it used to."
+        },
+        "both": {
+          "en": "The win is hidden and the past is fuzzy; you avoid sending the report and spend the hour scrolling through old photos. Write one specific task you can complete in the next hour."
+        }
+      },
+      "jungian": {
+        "en": "The ego, your conscious sense of self, is celebrating a public achievement, but the shadow holds a fear that this success is fragile. You retreat to the child within, seeking the safety of a time before responsibility. This comfort heals the tired leader, but risks keeping you in a subordinate role long after the promotion."
+      }
+    },
+    {
+      "first": "cups06",
+      "second": "wands06",
+      "title": {
+        "en": "Nostalgia finds its voice"
+      },
+      "keywords": {
+        "en": [
+          "Childhood roots",
+          "Business confidence",
+          "Past fuel for leadership"
+        ]
+      },
+      "summary": {
+        "en": "Your shop is built on a story or value from your childhood that feels authentic and warm. You are now ready to step out of that private world and lead with confidence, showing your strengths to customers. The tender past becomes the foundation for your public success."
+      },
+      "negative": {
+        "en": "You idealise your early days and refuse to adapt the business to modern realities. This stubbornness stops you from claiming the leader you are supposed to be."
+      },
+      "advice": {
+        "en": "Use that childhood story in your marketing, but present it with the confidence of a seasoned owner. Speak clearly about your value."
+      },
+      "reversed": {
+        "first": {
+          "en": "The childhood story feels blocked or stuck; you cannot access the inspiration that used to drive you. You hesitate to share your vision because you fear it is not good enough."
+        },
+        "second": {
+          "en": "You have the success, but it feels forced or thin. You lead, but the confidence does not feel like it comes from your true self."
+        },
+        "both": {
+          "en": "The roots are tangled and the leadership is stalled; you are stuck in old fears and unsure how to stand out. List three strengths you bring to the business right now."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, the part of the self that holds what is rejected or hidden, is the fear that your business is too soft or emotional to survive. You try to project a confident, victorious image to customers, but the tender child within still needs protection. This balance creates a unique brand, but the risk is that the mask becomes too heavy, hiding the genuine warmth that started it all."
+      }
+    }
+  ]
+}

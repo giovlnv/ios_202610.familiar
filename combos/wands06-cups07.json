@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "cups07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "cups07",
+      "title": {
+        "en": "Confidence meets many choices"
+      },
+      "keywords": {
+        "en": [
+          "Public success",
+          "Fertile imagination",
+          "Weighed options"
+        ]
+      },
+      "summary": {
+        "en": "The client list is full and you feel sure of your direction. The business is growing, and you now face several promising new projects. You must weigh these opportunities calmly to decide which one truly fits your skills."
+      },
+      "negative": {
+        "en": "Success can make you blind to the details, so you might promise too much to keep the applause going. The dream of expansion becomes a distraction from your core work and leaves you overextended."
+      },
+      "advice": {
+        "en": "List your current projects and pick the one that feels most solid. Focus on that single path for the rest of the week."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence feels thin or forced. You are chasing approval rather than building something real. The new projects look good on paper but lack the substance to support your reputation."
+        },
+        "second": {
+          "en": "You have the external win, but your imagination is scattered. You cannot pin down a clear plan for the next step. The visions remain vague and do not translate into action."
+        },
+        "both": {
+          "en": "The victory feels hollow and the choices are confusing. You are ignoring the invoices and avoiding the hard work. Write down your top priority and ignore the rest."
+        }
+      },
+      "jungian": {
+        "en": "The anima brings the inner world of dreams and feelings into your public life. You seek a connection that feels magical and effortless, but this can make you overlook the practical demands of your business. The gift is creativity, but the risk is losing touch with reality."
+      }
+    },
+    {
+      "first": "cups07",
+      "second": "wands06",
+      "title": {
+        "en": "Clarity after the dream"
+      },
+      "keywords": {
+        "en": [
+          "Dissatisfaction",
+          "Clear will",
+          "Grounded success"
+        ]
+      },
+      "summary": {
+        "en": "Spending on ideas that never quite work drains your account. The bills pile up while you chase shiny new possibilities. You now state your will clearly and choose a practical aim that will actually pay off."
+      },
+      "negative": {
+        "en": "You choose the wrong aim out of greed or impatience, trading one dream for another that also fails. The success you get will feel hollow if it does not solve your money problems and leaves you back at square one."
+      },
+      "advice": {
+        "en": "Check your bank balance before you sign any new contract. Pick the option that covers your fixed costs first."
+      },
+      "reversed": {
+        "first": {
+          "en": "The dissatisfaction is hidden from others. You feel poor or stuck but do not show it. The clear direction comes too late to stop the financial bleed."
+        },
+        "second": {
+          "en": "You have a plan, but you lack the drive to execute it. The victory stays in your head and does not reach your pocket. You hesitate when it is time to act."
+        },
+        "both": {
+          "en": "The dissatisfaction is deep and the will is weak. You are too tired to make a firm choice. Pick one small bill to pay and ignore the rest."
+        }
+      },
+      "jungian": {
+        "en": "The shadow holds the greedy desire for every possible reward at once. It drives you to chase every shiny object until you are empty of resources. Integrting this shadow means choosing one thing and letting the others go, which brings a quiet relief you have been missing and restores your inner balance."
+      }
+    }
+  ]
+}

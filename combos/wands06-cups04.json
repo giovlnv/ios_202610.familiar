@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "cups04",
+      "title": {
+        "en": "Pride that starves the home"
+      },
+      "keywords": {
+        "en": [
+          "Domestic pride",
+          "Quiet resentment",
+          "Unseen support"
+        ]
+      },
+      "summary": {
+        "en": "You keep up a brave face for your family, claiming everything is fine while ignoring the cracks. Your optimism becomes a performance, and your household stops sharing their real worries. The house feels empty because you value the image of a happy home more than the messy truth of it."
+      },
+      "negative": {
+        "en": "You dismiss their concerns as small problems that do not matter to your big plans. Your family stops asking you for help because they know you will only offer empty reassurance."
+      },
+      "advice": {
+        "en": "Put down the act and listen to the silence in the kitchen. Ask one person what they actually need today."
+      },
+      "reversed": {
+        "first": {
+          "en": "The victory feels delayed and hollow, as if you are waiting for applause that never comes. Your family senses your doubt and withdraws further, leaving you alone in the centre of the room."
+        },
+        "second": {
+          "en": "You lead the household well, but your partner or sibling refuses to engage with your efforts. They turn inward, keeping their true feelings hidden behind a polite but firm door."
+        },
+        "both": {
+          "en": "Your family pretends to be happy while silently resentful, and you pretend not to notice their distance. Start by admitting that things are not perfect, then sit with the discomfort without trying to fix it immediately."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that fears being ordinary, so you perform confidence to keep that fear at bay. You push away your family's real needs because admitting their struggles would shatter your perfect image. The risk is that you become a stranger to your own household, known only for the role you play rather than the person you are."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "wands06",
+      "title": {
+        "en": "From quiet doubt to shared success"
+      },
+      "keywords": {
+        "en": [
+          "Internal reflection",
+          "Team victory",
+          "Public recognition"
+        ]
+      },
+      "summary": {
+        "en": "You spend weeks feeling disconnected from your colleagues, convinced that no one understands your contribution. Slow you realise that a new project is available to you, one that aligns with your hidden strengths. You step forward, lead the group, and the team celebrates your success together at the office party."
+      },
+      "negative": {
+        "en": "You ignore the opportunity until someone else takes the lead and claims the credit. Your hesitation makes you look disinterested rather than thoughtful."
+      },
+      "advice": {
+        "en": "Accept the new task without overthinking your past grievances. Share the win with the team once the job is done."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your reflection turns into self-pity, and you miss the chance to speak up in the meeting. The team moves on without you, and you are left watching from the sidelines."
+        },
+        "second": {
+          "en": "You try to lead, but your confidence is shaky and your colleagues doubt your direction. The victory feels unearned because you did not fully commit to the plan."
+        },
+        "both": {
+          "en": "You and your colleagues are all stuck in your own heads, waiting for someone else to make the first move. Send a clear email proposing a specific idea to break the stalemate."
+        }
+      },
+      "jungian": {
+        "en": "The introverted libido draws you away from the group to find your own centre before you can lead them. This withdrawal is necessary to gather the strength to take charge, but it can also make you seem arrogant or distant. The gift is a leadership that comes from self-knowledge rather than mere ego."
+      }
+    }
+  ]
+}

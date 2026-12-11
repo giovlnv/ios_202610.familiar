@@ -1,0 +1,88 @@
+{
+  "pair": [
+    "wands06",
+    "wands09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "wands09",
+      "title": {
+        "en": "Pretence meets the siege"
+      },
+      "keywords": {
+        "en": [
+          "False optimism",
+          "Defensive posture",
+          "Social performance",
+          "The lonely victor",
+          "Guarded friendship"
+        ]
+      },
+      "summary": {
+        "en": "You present a confident face to your friends, claiming everything is fine and successful. This public mask hides a private worry that your companions do not truly trust you. You keep your distance, waiting for the moment they turn on you."
+      },
+      "negative": {
+        "en": "Your pride becomes a wall that pushes your companions away. You expect betrayal from the very friends who are trying to support you."
+      },
+      "advice": {
+        "en": "Drop the performance and tell your closest friend the truth about your worry. Lower your guard to see if they really are on your side."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence feels hollow, a thin layer of paint over a shaky foundation. You still keep your friends at arm's length, but you lack the drive to maintain the performance."
+        },
+        "second": {
+          "en": "The victory feels real, but you cannot relax into it. You suspect your friends are watching you for any sign of failure, so you stay alert even in celebration."
+        },
+        "both": {
+          "en": "The whole social circle feels fragile. You doubt your success and doubt their loyalty. Ask one friend for an honest chat to end the suspicion."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the insecure child who fears rejection, hiding behind the bright, winning friend you show to the world. You wear the crown to hide the fear that you are not enough, and this split keeps your relationships superficial. The tension arises because you value the image of success more than the messy reality of being known."
+      }
+    },
+    {
+      "first": "wands09",
+      "second": "wands06",
+      "title": {
+        "en": "Resilience finds its reward"
+      },
+      "keywords": {
+        "en": [
+          "Steady persistence",
+          "Shared success",
+          "Relaxed confidence",
+          "Group recognition",
+          "The quiet leader"
+        ]
+      },
+      "summary": {
+        "en": "You have studied the material and revised your approach after past mistakes. Now you lead the study group with a calm assurance that inspires everyone else. Your careful work pays off with a shared sense of achievement."
+      },
+      "negative": {
+        "en": "You cling to your solitary method and miss the chance to learn from others. Your hesitation could cost the group a better solution."
+      },
+      "advice": {
+        "en": "Share your notes with the group and let someone else take the lead on the next section. Trust that your preparation is enough."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your preparation feels incomplete, and you doubt your grasp of the subject. You still lead the group, but your confidence is forced and uncertain."
+        },
+        "second": {
+          "en": "The group succeeds, but you feel left behind or overlooked. You do not claim your share of the credit, even though your effort was vital."
+        },
+        "both": {
+          "en": "You feel stuck in revision and unsure if the group effort will actually help. Write down one specific goal for the next study session to move forward."
+        }
+      },
+      "jungian": {
+        "en": "Individuation here means integrating your hard-won experience into a collective identity. You stop hiding behind your defenses and allow your personal strength to become part of the group's success. This process transforms your solitary vigilance into a shared confidence that benefits everyone involved in the learning process."
+      }
+    }
+  ]
+}

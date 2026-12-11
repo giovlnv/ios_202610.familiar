@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "cups05",
+      "title": {
+        "en": "Prestige bought with debt"
+      },
+      "keywords": {
+        "en": [
+          "Public success",
+          "Private debt",
+          "Masked insolvency"
+        ]
+      },
+      "summary": {
+        "en": "You secure a promotion or a lucrative contract, but the role comes with hidden costs you did not spot. The salary looks generous on paper, yet the extra hours and travel expenses drain your savings faster than you expected. You stand in the office with the new title, while the monthly bills pile up and the joy of the win fades into quiet resentment."
+      },
+      "negative": {
+        "en": "You let the shiny title blind you to the practical details. The job looks like a victory until you realise the pay cannot cover the new lifestyle."
+      },
+      "advice": {
+        "en": "Check the bank account before signing the contract. Calculate the real cost of the commute and the extra hours."
+      },
+      "reversed": {
+        "first": {
+          "en": "The promotion feels delayed, leaving you bitter. You still manage the hidden costs, but without public reward, the resentment builds because you see no recognition."
+        },
+        "second": {
+          "en": "You celebrate loudly, but the financial strain is smaller than feared. The joy is thin because you are too proud to admit the salary is barely enough."
+        },
+        "both": {
+          "en": "The promotion is delayed and the bills are ignored, so the situation stays stuck. Check your statements and call the bank to arrange a payment plan."
+        }
+      },
+      "jungian": {
+        "en": "The ego inflates with the external validation of the title, believing it is now safe and secure. This inflation makes you ignore the practical reality of your bank balance, leading to a crash when the bills arrive. The shadow is the fragile self that needs constant applause to feel worthy."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "wands06",
+      "title": {
+        "en": "Grief turned into leadership"
+      },
+      "keywords": {
+        "en": [
+          "Shared sorrow",
+          "Group resilience",
+          "Collective victory"
+        ]
+      },
+      "summary": {
+        "en": "The sharp sting of a friendship ending or a betrayal by a close friend lingers in the chest. Instead of isol yourself, you speak about the loss with the remaining circle and find that they support you. You step into a leadership role within the group, guiding everyone through the awkward period and earning their respect for your honesty."
+      },
+      "negative": {
+        "en": "You use the group to hide your own sadness, performing cheerfulness to keep the peace. The others follow your lead, but the unresolved tension remains beneath the surface."
+      },
+      "advice": {
+        "en": "Tell your friends exactly how you feel about the loss. Let them help you carry the weight instead of pretending you are fine."
+      },
+      "reversed": {
+        "first": {
+          "en": "The sadness is turned inward, so you feel the loss privately while friends expect you to be strong. You lead the activity, but you are distracted by grief and miss their cues."
+        },
+        "second": {
+          "en": "You accept the loss, but the group celebration feels forced. You try to lead the toast, but your heart is in the past. The support feels like pity rather than connection."
+        },
+        "both": {
+          "en": "The grief is stuck inside and the celebration is delayed, leaving everyone waiting for you to heal. Call your closest friend and ask to meet for a quiet coffee."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that believes vulnerability is a weakness, so you hide your tears to appear strong. Integrting this shadow means admitting that you need the tribe, which allows the collective ego to strengthen. The gift is that your honesty gives others permission to be human too."
+      }
+    }
+  ]
+}

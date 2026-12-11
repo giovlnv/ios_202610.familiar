@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands06",
+    "wands07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "wands07",
+      "title": {
+        "en": "Showing your strength to the world"
+      },
+      "keywords": {
+        "en": [
+          "Creative confidence",
+          "Defending your work",
+          "Public validation",
+          "Staying on the hill"
+        ]
+      },
+      "summary": {
+        "en": "You share your finished painting with friends and feel a surge of pride in your skill. That confidence pushes you to enter a local art competition where you must defend your choices against critics. You stand firm in your creative vision while enjoying the applause of the gallery opening."
+      },
+      "negative": {
+        "en": "Chasing the applause too hard can make you lose touch with why you create in the first place. The fear of criticism often makes you defensive about every small change to your piece."
+      },
+      "advice": {
+        "en": "Show your work to someone who challenges you, not only those who praise you. Keep your eye on the craft, not the crowd."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hide your talent and doubt your success, so the competition feels like a threat rather than a chance. You miss the victory because you are too busy wondering if you deserve it."
+        },
+        "second": {
+          "en": "You feel good about your painting, but you struggle to stand up for your style when the critics speak. You lower your standards to please everyone."
+        },
+        "both": {
+          "en": "Your confidence is stuck inside and your defence is weak. Start by posting one piece of work online without checking the comments first."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks recognition to confirm its worth in the world. This validation gives you the courage to keep creating, but it also risks turning your art into a performance for others. You must learn to value your own sight over the crowd's approval, lest your identity become entirely dependent on external applause."
+      }
+    },
+    {
+      "first": "wands07",
+      "second": "wands06",
+      "title": {
+        "en": "Fighting for a place to learn"
+      },
+      "keywords": {
+        "en": [
+          "Defensive studying",
+          "Holding your ground",
+          "Academic pride",
+          "Hidden doubt"
+        ]
+      },
+      "summary": {
+        "en": "You struggle through a difficult module and feel the urge to protect your hard work from other students who seem to know more. You hold your position in the seminar room and refuse to let them dismiss your ideas. You eventually win the respect of your peers and feel proud of your grasp of the subject."
+      },
+      "negative": {
+        "en": "Blocking new information because you are too busy defending your current understanding stops real progress. The need to be right often prevents you from learning the simpler, better way."
+      },
+      "advice": {
+        "en": "Ask one question in the next class that shows you are still learning. Stay open to the basics you thought you had mastered."
+      },
+      "reversed": {
+        "first": {
+          "en": "You resist the new material and feel stuck in your old methods. The class moves on while you remain unsure, waiting for permission to advance."
+        },
+        "second": {
+          "en": "You finally understand the topic and feel confident, but you hesitate to show it to the group. You keep your success private and miss the chance to lead."
+        },
+        "both": {
+          "en": "Your learning is stalled and your pride is fragile. Read the chapter once without trying to prove you already know it."
+        }
+      },
+      "jungian": {
+        "en": "The shadow appears as the stubborn refusal to admit what you do not know. This defensive stance protects your self-image from the embarrassment of being a beginner, but it also blocks the flow of new knowledge. You must let go of the need to be right to truly grow."
+      }
+    }
+  ]
+}

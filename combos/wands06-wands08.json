@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "wands08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "wands08",
+      "title": {
+        "en": "Bluster that arrives at truth"
+      },
+      "keywords": {
+        "en": [
+          "Family pride",
+          "Rapid clarification",
+          "Sudden exposure"
+        ]
+      },
+      "summary": {
+        "en": "Your sibling or parent holds a confident story about their success, perhaps a new job or a financial win, but the details feel thin. The news arrives quickly, forcing a rapid exchange where motives are laid bare. You hear the real reason for their behaviour, stripping away the polished image."
+      },
+      "negative": {
+        "en": "The pretence cracks under pressure, leaving a sharp sense of betrayal. You might feel humiliated if the truth reveals their vanity rather than genuine achievement."
+      },
+      "advice": {
+        "en": "Wait for the swift update before reacting. Listen to the facts, not the performance."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family member feels the victory is slipping away but cannot admit it. Their pride is turned inward, causing them to withdraw while the real news still arrives. You sense the doubt beneath their silence."
+        },
+        "second": {
+          "en": "The family member projects their own insecurities onto you. The clarification comes slowly, or the truth is delayed, leaving you guessing about their real motives. The exchange feels stalled and awkward."
+        },
+        "both": {
+          "en": "Both of you are hiding the truth. The family member denies their failure, and you deny your suspicion. Send one direct text to break the stalemate."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, the hidden part of the self that the conscious mind rejects, drives the family member's need for applause. They perform for you to hide their fear of being ordinary. The gift is the raw honesty that follows the crash, but the risk is that they define themselves only by your reaction."
+      }
+    },
+    {
+      "first": "wands08",
+      "second": "wands06",
+      "title": {
+        "en": "Momentum that demands recognition"
+      },
+      "keywords": {
+        "en": [
+          "Business rush",
+          "Clear leadership",
+          "Public validation"
+        ]
+      },
+      "summary": {
+        "en": "The shop moves at a frantic pace, with orders and emails arriving from all sides. You step forward to coordinate the chaos, stating your direction with absolute clarity. The team follows your lead, and you secure the win through decisive action."
+      },
+      "negative": {
+        "en": "The speed outstrips your planning, and you claim credit for work that was mostly luck. The team feels used, and your authority rests on a fragile foundation."
+      },
+      "advice": {
+        "en": "Write down the three most important tasks today. Delegate the rest immediately."
+      },
+      "reversed": {
+        "first": {
+          "en": "The business activity is blocked or delayed. You feel the urge to lead, but the momentum is stuck, and your direction lacks clarity. The team waits for a sign that never comes."
+        },
+        "second": {
+          "en": "The business moves fast, but the recognition is turned inward or denied. You do the work, but the victory feels private or unacknowledged. The reward does not match the effort."
+        },
+        "both": {
+          "en": "The business is stalled, and you are hiding your doubts from the staff. The pace is gone, and the confidence is fake. Publish one clear update to reset expectations."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks validation through external achievement. You drive the business to prove your worth, mistaking speed for progress. The gift is focus, but the shadow is a hollow victory that leaves you empty. You chase the applause rather than the work itself, losing touch with why you started."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "cups08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "cups08",
+      "title": {
+        "en": "Public success meets private distance"
+      },
+      "keywords": {
+        "en": [
+          "External validation",
+          "Internal drift",
+          "Leading alone"
+        ]
+      },
+      "summary": {
+        "en": "You lead the study group with confidence, winning praise from the tutor and your peers. The recognition feels solid, yet you notice the others drifting away to their own projects. You realise the shared goal is fading into separate ambitions."
+      },
+      "negative": {
+        "en": "You chase the applause while the group dissolves. The praise becomes a hollow shield against the silence of working alone."
+      },
+      "advice": {
+        "en": "Check if your leadership is holding the group together or keeping it at arm's length. Ask what they actually need before assuming they follow you."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is delayed or turned inward, so you doubt the praise you deserve. The group moves on without you, leaving you wondering if you were ever truly part of it."
+        },
+        "second": {
+          "en": "The group is successful, but the departure is stalled or turned inward. You feel the distance but stay in the room, waiting for someone else to make the first move."
+        },
+        "both": {
+          "en": "The victory feels unearned and the leaving is stuck in hesitation. Both sides are hiding their true feelings behind polite nods. Write down exactly what you need from the group to stay, or what you need to leave behind."
+        }
+      },
+      "jungian": {
+        "en": "The ego is the part of you that needs to be the centre of attention to feel real, so you lead the group to prove your worth. This drive gives you structure and respect, but it risks making the others feel like supporting actors in your story. You must decide if you value the team as much as your own standing within it."
+      }
+    },
+    {
+      "first": "cups08",
+      "second": "wands06",
+      "title": {
+        "en": "Walking away to claim the crown"
+      },
+      "keywords": {
+        "en": [
+          "Restless exit",
+          "Clear intent",
+          "Leaving the comfort zone"
+        ]
+      },
+      "summary": {
+        "en": "You leave a comfortable dating situation because it no longer feeds your spirit, even though it looks good on paper. You walk towards a new connection where you can state your will clearly. The optimism of this fresh start gives you the confidence to lead the next chapter."
+      },
+      "negative": {
+        "en": "You run from the relationship before checking if the restlessness is really about you. The new confidence might be a bluff to cover the fear of commitment."
+      },
+      "advice": {
+        "en": "Write down the specific reason you are leaving before you make the call. Ensure you are moving towards clarity, not running from a minor inconvenience."
+      },
+      "reversed": {
+        "first": {
+          "en": "The departure is blocked or delayed, so you stay in the comfortable dating scene even though you feel empty. You wait for a sign that never comes, letting the routine drain your will."
+        },
+        "second": {
+          "en": "You leave the old situation, but the new confidence is too little or turned inward. You seek the new person but struggle to show your strength, hiding your needs behind a quiet smile."
+        },
+        "both": {
+          "en": "You are stuck in the exit and uncertain in the new connection. The restlessness is private and the confidence is forced. Call the person you want to meet and say exactly what you want, without embellishment."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that fears being ordinary, so you keep leaving relationships that offer stability for the thrill of the chase. This drive pushes you to seek a worthy aim, but it can also make you mistake excitement for meaning. Integrate the desire for glory with the need for genuine connection."
+      }
+    }
+  ]
+}

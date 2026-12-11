@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "pents14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents14",
+      "title": {
+        "en": "Scramble for lasting value"
+      },
+      "keywords": {
+        "en": [
+          "Competitive testing",
+          "Sorting the finances",
+          "Profit from friction"
+        ]
+      },
+      "summary": {
+        "en": "You weigh whether your current business idea is a genuine desire or a fleeting whim. The chaos of the market forces you to test your assumptions against real numbers. This friction clarifies your path, turning a scramble into a structured plan for profit."
+      },
+      "negative": {
+        "en": "You chase every opportunity until you have none left. The constant comparison with rivals drains the cash you need to build something solid."
+      },
+      "advice": {
+        "en": "Settle your accounts this week. Write down which expenses are essential for growth and which are distractions."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your desire is stuck inside, so the market noise feels like an attack rather than feedback. You miss the practical details because you are too busy doubting your own aim. The lack of clarity stalls your income."
+        },
+        "second": {
+          "en": "You have the structure, but you do not enjoy the result. The business runs smoothly, yet you feel disconnected from the value you create. The joy is missing from the ledger."
+        },
+        "both": {
+          "en": "The competition is dull and the profits are thin. You sit at your desk staring at the spreadsheet without making a decision. Pick one small task to complete today to break the stagnation."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to prove its worth through external contests. You measure your identity by how well you outmanoeuvre the competition. This drives you to build a secure self, but it risks making you rigid and defensive if you lose. You become the winner who has nothing left to share."
+      }
+    },
+    {
+      "first": "pents14",
+      "second": "wands05",
+      "title": {
+        "en": "Stiffness meets play"
+      },
+      "keywords": {
+        "en": [
+          "Stable but closed",
+          "Finding your voice",
+          "Friction in dating"
+        ]
+      },
+      "summary": {
+        "en": "You present a polished, successful face to a new date, hiding your needs behind that composure. They challenge that calm surface with a playful, slightly awkward question. The resulting debate reveals your true preferences, breaking the ice."
+      },
+      "negative": {
+        "en": "You treat the date like a transaction to be managed. The playful exchange turns into a petty argument about who is right, and you walk away feeling annoyed rather than connected."
+      },
+      "advice": {
+        "en": "Admit one small uncertainty to them tonight. Let the conversation wander into a topic you do not have a prepared answer for."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel insecure about your status, so you overcompensate with stiff formality. Their playful attention feels like an intrusion on your space. You miss the chance to connect because you are too busy protecting your image."
+        },
+        "second": {
+          "en": "The date feels chaotic and disorganised. You lose your footing in the conversation and struggle to keep up with their shifting moods. The spark is there, but it lacks direction."
+        },
+        "both": {
+          "en": "You are both hiding behind your masks, so the interaction feels hollow. You wait for the other person to make the first move. Send a simple text to restart the flow."
+        }
+      },
+      "jungian": {
+        "en": "The senex voice inside you demands order and control in every interaction. You treat the date like a project to be managed rather than a connection to be felt. This creates a safe distance, but it kills the spontaneity that makes romance alive. You become the guardian of a door no one enters."
+      }
+    }
+  ]
+}

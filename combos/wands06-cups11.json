@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "cups11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "cups11",
+      "title": {
+        "en": "Pride masking a soft heart"
+      },
+      "keywords": {
+        "en": [
+          "Moving with false bravado",
+          "Seekings comfort in fantasy",
+          "Public face, private doubt"
+        ]
+      },
+      "summary": {
+        "en": "You pack for the new city with a loud laugh and a straight spine, hiding the fact that you do not know anyone there. The move looks like a triumph, but it is really a retreat into safe, familiar comforts to soothe the anxiety of starting over. You are trying to convince yourself that the new life is already working, while you quietly miss the old one."
+      },
+      "negative": {
+        "en": "The bravado cracks when the reality of the new place sets in, leaving you feeling exposed. You might stay in your flat, watching the world go by, because the fantasy is easier than the work of building a real life."
+      },
+      "advice": {
+        "en": "Admit that you are nervous to one trusted friend tonight. Let the perfect picture of your move be imperfect for a few days."
+      },
+      "reversed": {
+        "first": {
+          "en": "You leave the old city with your confidence stuck inside, too shy to claim the new space you deserve. The move happens, but you feel like a fraud who has arrived in the wrong place, waiting for someone to call you out."
+        },
+        "second": {
+          "en": "The move itself is solid, but your coping mechanism is a thin, forced cheerfulness that does not reach your eyes. You keep the fantasy of a happy ending too close to the surface, and it starts to feel like a lie."
+        },
+        "both": {
+          "en": "The whole transition is stalled by a quiet hesitation; you have not truly left the past nor fully embraced the new start. You need to write down one small, real fear about the move and say it out loud to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego constructs a public mask of the confident mover to protect the inner child who is afraid of being lost. This mask allows you to function in the new city, but it keeps your genuine vulnerability hidden from others. The risk is that you become so attached to the image of the successful mover that you forget to actually feel the sadness of leaving."
+      }
+    },
+    {
+      "first": "cups11",
+      "second": "wands06",
+      "title": {
+        "en": "Dreams finding a team"
+      },
+      "keywords": {
+        "en": [
+          "Quiet insight leading the way",
+          "Learning through shared success",
+          "Private hunches made public"
+        ]
+      },
+      "summary": {
+        "en": "A sudden hunch about the material clicks into place while you study, making the complex topic suddenly clear. That personal spark gives you the confidence to speak up in the study group and take the lead on the project. Your classmates listen, and you find that your private understanding becomes a shared victory for the whole group."
+      },
+      "negative": {
+        "en": "Sharing your idea too early can lead to group scepticism and a quick retreat. The confidence you feel in the moment fades fast if the feedback is not immediately praising."
+      },
+      "advice": {
+        "en": "Trust the quiet hunch you had this morning and bring it to the group meeting. Let your insight guide the discussion rather than waiting for permission."
+      },
+      "reversed": {
+        "first": {
+          "en": "The insight is there, but it stays locked inside your head, too fragile to share with the class. You feel the understanding but lack the courage to let it shape the group work, so you stay silent."
+        },
+        "second": {
+          "en": "You have the quiet understanding, but when you try to lead, the group does not follow your vision. The success feels hollow because you are chasing their approval rather than trusting your own clear head."
+        },
+        "both": {
+          "en": "The learning process stalls because you keep half-formed ideas to yourself and wait for perfect conditions. Write your core insight on a piece of paper and read it to one person to test its weight."
+        }
+      },
+      "jungian": {
+        "en": "The intuitive function rises from the unconscious, offering a new image that the conscious mind can use to build a new identity as a leader. This moment of clarity allows the ego to step forward with genuine authority, not borrowed pride. The shadow here is the fear that your inner vision is too strange or too simple for the rational world to accept."
+      }
+    }
+  ]
+}
