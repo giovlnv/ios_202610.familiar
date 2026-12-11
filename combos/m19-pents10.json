@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m19",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m19",
+      "second": "pents10",
+      "title": {
+        "en": "Three generations at one table"
+      },
+      "keywords": {
+        "en": [
+          "New life gathers the family",
+          "Noticing what was always here",
+          "Inherited habits and recipes",
+          "Warmth with its shadows"
+        ]
+      },
+      "summary": {
+        "en": "Your first grandchild is born, and suddenly your mother, your son and his partner are all at your table every Sunday. You notice things you had stopped seeing: your mother's recipes, your son laughing exactly like your late father. The fresh happiness makes the ordinary family feel like the real wealth it always was."
+      },
+      "negative": {
+        "en": "Happiness can paper over old rifts for the sake of the picture. If nobody mentions the brother who was not invited, the Sunday warmth stays thinner than it looks."
+      },
+      "advice": {
+        "en": "Write down three family recipes or stories while your mother is at the table. Ask her which ones she wants passed on."
+      },
+      "reversed": {
+        "first": {
+          "en": "The joy is partly put on, everyone smiling for the baby while old tensions sit underneath. The gatherings can still build something; let one honest conversation happen away from the table."
+        },
+        "second": {
+          "en": "The happiness is real, but after the first months everyone drifts back into their own world: phones out, visits short. Set one fixed family day a month and keep it."
+        },
+        "both": {
+          "en": "The glow fades and the family scatters again, each busy and a little lonely. Send a photo of the baby to everyone with an invitation for a specific date."
+        }
+      },
+      "jungian": {
+        "en": "A birth often wakes the image Jung called the divine child, new life that seems to promise renewal for everyone around it. Here it reconnects the ego to the family line, the long inheritance of gestures, recipes and wounds. Its shadow is idealising the family so completely that the difficult parts are left out of the picture."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m19",
+      "title": {
+        "en": "Clearing grandmother's house"
+      },
+      "keywords": {
+        "en": [
+          "Inheritance sorted by hand",
+          "What to keep and why",
+          "Light through an old home",
+          "Living it your own way"
+        ]
+      },
+      "summary": {
+        "en": "You inherit your grandmother's terraced house, full of sixty years of furniture, letters and tins of buttons. Clearing it room by room with your cousins, you decide what stays and what goes, and the place slowly fills with daylight and your own plans. The family's past becomes a base for a life you choose yourself."
+      },
+      "negative": {
+        "en": "The fresh start can tempt you to throw out too much too fast. Once the letters and the old dresser are gone, they cannot be recovered, and your cousins feel shut out."
+      },
+      "advice": {
+        "en": "Keep one box of things you cannot decide about for a year. Ask each cousin to choose one object before anything is sold."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inheritance comes with a quarrel or a debt, and each relative pulls a different way. The fresh start still comes, but only after an honest family meeting about money."
+        },
+        "second": {
+          "en": "The house is sorted, but the lightness does not arrive; you live among the old things without making the place yours. Paint one room in a colour your grandmother would have hated."
+        },
+        "both": {
+          "en": "The family splits over the house and nobody enjoys it, so it sits empty. Propose a simple written plan to your cousins with a date to decide by."
+        }
+      },
+      "jungian": {
+        "en": "An inheritance carries more than objects: it carries the family's unspoken expectations, part of the inherited material Jung thought each person must sort for themselves. Clearing the house is an outer form of individuation, keeping what is truly yours and letting the rest go. The gift is roots without a cage."
+      }
+    }
+  ]
+}

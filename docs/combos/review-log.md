@@ -30,7 +30,7 @@ Style guide rules (`style-guide.md`), plus what the qwen files got wrong most of
 |---|---|---|---|
 | majors × majors | 231 (`m..-m..`) | claude, reviewed by claude | batches 1–9 + cross-batch pass (commits up to c5424e8) |
 | qwen pass 1 | 908, see below | claude | first review of the qwen files present on 10/12/2026 |
-| qwen pass 2 | 147 + 1 sample, see below | claude | the rest of the 10/12 qwen run: 107 old-prompt, 40 new-prompt files |
+| qwen pass 2 | 162 + 1 sample, see below | claude | the rest of the qwen run up to 11/12 00:25: 107 old-prompt, 55 new-prompt files |
 
 ### qwen pass 1 (10/12/2026)
 
@@ -65,6 +65,7 @@ Batches are runs of ~50 files in file-name order, one reviewer each, then checke
 | 24 | 25 | m18-swords01 … m18-wands14 (old prompt, combos-format 23ae475/09062d5) |
 | 25 | 16 | m19-cups02 … m19-pents04 (new prompt, combos-format d3a0b65/8d9cc3f) |
 | 26 | 24 | m19-swords01 … m19-wands14 (new prompt, combos-format d3a0b65/8d9cc3f) |
+| 27 | 15 | m18-pents13 … m20-wands05 (new prompt, combos-format 3a0457e/f9cc4ee, committed 00:17–00:25 on 11/12) |
 
 Batches 21–26 (10–11/12/2026) are qwen pass 2, below. Reference samples: `wands10-pents04` reviewed in pass 2 (concrete scenes in both summaries, two fragment negatives rewritten; combos-format's few-shot copy is the older text). `cups12-swords14` and `m00-cups01` are still unreviewed (identical on combos-format, so not in scope of pass 2).
 
@@ -90,12 +91,12 @@ Seen in every batch of pass 1, roughly in order of cost to fix:
 
 ### qwen pass 2 (10–11/12/2026): old prompt vs new prompt
 
-Batches 21–24 are the 107 qwen files committed on combos-format between 18:36 and 19:59 on 10/12, written with the old prompt. Batches 25–26 are the 40 Sun files committed at 23:30 and 23:55, written with the new prompt (8e9fc8d: challenge-plane framing, two scenes from two areas of life, no card pictures or names, combo_style.py checks with retries). Same reviewer brief for both (fix what fails, keep what works); change measured word by word against the qwen originals.
+Batches 21–24 are the 107 qwen files committed on combos-format between 18:36 and 19:59 on 10/12, written with the old prompt. Batches 25–27 are the 55 files committed between 23:30 on 10/12 and 00:25 on 11/12 (Sun pairs, two Moon, four Judgement), written with the new prompt (8e9fc8d: challenge-plane framing, two scenes from two areas of life, no card pictures or names, combo_style.py checks with retries). Same reviewer brief for both (batch 27 was reviewed by the lead directly) (fix what fails, keep what works); change measured word by word against the qwen originals.
 
 | | files | combo_style.py hits as generated | layers changed | word similarity to original | readings kept mostly as written |
 |---|---|---|---|---|---|
 | old prompt (21–24) | 107 | 107/107 files | 100% | 0.10 | 0 of 214 |
-| new prompt (25–26) | 40 | 0/40 files | 100% | 0.11 | 0 of 80 |
+| new prompt (25–27) | 55 | 0/55 files | 100% | 0.11 | 0 of 110 |
 
 **Did the prompt fix work?** For what a regex can see, yes: no card names, no "energy", no "Neither"/"You may" openers, no stock glosses or "Here the…" jungian. For what the review is about, no: the new-prompt files needed exactly as much rewriting as the old ones. The faults moved under the regexes instead of going away:
 
@@ -106,6 +107,7 @@ Batches 21–24 are the 107 qwen files committed on combos-format between 18:36 
 - **Generic scene triplets** (~35 of 48 in batch 26): "the job, the relationship, the habit".
 - **New: copying the few-shot examples.** m19-pents03 (the reading that ends on the Sun) was lifted almost word for word from m19-m21; m19-pents01 reused its reversal lines.
 - **Health still leaks in** for majors other than Death/Tower ("medical results are clear", "a diagnosis improves"): the ILLNESS check only applies to m13/m16. Old prompt: ~10 illness examples across Star/Moon.
+- **Batch 27 (Judgement, Moon and Sun pairs, written after 00:00) showed the same faults**: Judgement as "the trumpet sounds" with "thank the universe", gardens, dancing and a cellar; the Moon as "the dark tide" and "the howling dog"; "Health as capital" and "the body that has finally healed" as Sun/Judgement examples; jungian still "the senex, the rigid ruler" and "the wealthy man in the card". The new checks did not catch any of it.
 - Typos survive the retries ("replayting", "Treaching", "analyscing"; old prompt: "surfACING", "Integrting").
 
 Suggestions for the next prompt/run: apply the illness check to every pair; ban each card's own symbols by list per card (sun, child, horse, sunflower, moon, dog, wolf, crayfish, pool, star, ship, blindfold…) outside jungian; tighten the mirror check (shared content words, or require a different life area named per order); add a check for long n-gram overlap with the few-shot files; give the major's challenge bullets explicitly in the user message. Realistically every qwen file still needs a full rewrite, so the review cost per file is the same either way.
