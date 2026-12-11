@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m19",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m19",
+      "second": "wands10",
+      "title": {
+        "en": "Joy that turns into a load"
+      },
+      "keywords": {
+        "en": [
+          "Enthusiasm becoming obligation",
+          "Saying yes to everything",
+          "The cost of a bright start",
+          "Carrying the light"
+        ]
+      },
+      "summary": {
+        "en": "You start the new project with real excitement, or the relationship feels like a fresh beginning. You say yes to every request because you want to keep the good feeling going. By the end of the month, the enthusiasm has settled into a heavy list of duties you cannot put down."
+      },
+      "negative": {
+        "en": "The drive to keep the joy going can make you overcommit. You carry the weight of too many promises until the bright feeling fades into simple exhaustion."
+      },
+      "advice": {
+        "en": "Set a hard limit on how many new things you take on today. Protect your attention by saying no to one extra task, even if you would like to do it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The start feels flat or forced, and you carry the effort out of duty. You are doing the work but the spark is missing, so the load feels heavier than usual."
+        },
+        "second": {
+          "en": "The joy is there, but the burden is held back. You are saving your strength and keeping the pressure low, which is good for now but may delay the finish."
+        },
+        "both": {
+          "en": "The initial spark is dim and the load is stuck in place. You are neither enjoying the start nor making progress on the work. Rest before you add another layer of expectation."
+        }
+      },
+      "jungian": {
+        "en": "The persona is the mask you wear to be liked and admired, and it demands constant performance. You take on extra roles to keep that image bright, while the shadow is the private self that is tired of pretending. Individuation starts when you drop the roles that do not belong to you, even if they keep the audience happy."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "m19",
+      "title": {
+        "en": "The weight lifts into light"
+      },
+      "keywords": {
+        "en": [
+          "Relief after the grind",
+          "Clarity breaking through",
+          "Rest as a reward",
+          "Shedding the heavy coat"
+        ]
+      },
+      "summary": {
+        "en": "You are bent double under a pile of deadlines or family duties. The moment you finally put the last task down, the sun breaks through the clouds and you see the path ahead clearly. The heavy coat of obligation falls away, leaving you free to move."
+      },
+      "negative": {
+        "en": "The relief can feel like shock. You do not know what to do with your hands once the work is done, or you fear that the lightness will not last."
+      },
+      "advice": {
+        "en": "Stand up straight and look at the sky for ten minutes. Do not rush back into the work; let the clarity settle into your body before you move again."
+      },
+      "reversed": {
+        "first": {
+          "en": "The burden is private, so the relief is quiet. You have let go of a worry nobody else knew about, and the joy is a private smile rather than a celebration."
+        },
+        "second": {
+          "en": "The work is done, but the joy is held back. You are waiting for the other shoe to drop, or you feel you do not deserve to relax until everything is perfect."
+        },
+        "both": {
+          "en": "The load is still on your back and the sun is hidden behind grey cloud. You are waiting for permission to rest or for a sign that it is safe to let go. Breathe and trust your own judgement."
+        }
+      },
+      "jungian": {
+        "en": "The ego has been carrying the burden of the persona, the mask worn for the world. Dropping the load allows the Self, the whole psyche, to emerge from behind the defence. The gift is a sense of wholeness that does not depend on external approval. The shadow is the fear that without the burden, you will disappear."
+      }
+    }
+  ]
+}

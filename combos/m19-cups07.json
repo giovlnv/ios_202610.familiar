@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m19",
+    "cups07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m19",
+      "second": "cups07",
+      "title": {
+        "en": "Bright days, cloudy choices"
+      },
+      "keywords": {
+        "en": [
+          "Clarity meeting confusion",
+          "Success without a plan",
+          "Good mood, scattered focus",
+          "Joyful but undecided"
+        ]
+      },
+      "summary": {
+        "en": "Life feels bright and confident, but you start looking at too many options. The joy is real, yet it does not settle into a clear direction. You might take on a new hobby or a side project with enthusiasm, only to find yourself juggling ideas instead of finishing one."
+      },
+      "negative": {
+        "en": "Superficiality hides behind the cheer. You might chase shiny opportunities to keep the good mood going, ignoring the fact that you have no real plan."
+      },
+      "advice": {
+        "en": "Pick one thing you are excited about and do it. Let the rest of the options wait while you see if this one lasts."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is a bit forced, and the options in front of you feel even more scattered. You are trying to convince yourself you are happy with the choices available, but the doubt remains."
+        },
+        "second": {
+          "en": "The clarity is there, but the choices are delayed or hidden. You see what you want but cannot quite reach it, so you stay in a state of comfortable waiting."
+        },
+        "both": {
+          "en": "The joy is muted and the choices are unclear. It is a time to rest your mind and stop looking for new opportunities; the answers will come when you are ready to see them."
+        }
+      },
+      "jungian": {
+        "en": "The ego, the conscious self, basks in the light of the sun but faces the sevenfold nature of the unconscious. Jung saw the seven as a symbol of the psyche's complexity, and here you are trying to map that complexity with a simple, happy mind. The gift is the optimism to face the unknown; the shadow is the fear that you cannot hold all those possibilities at once."
+      }
+    },
+    {
+      "first": "cups07",
+      "second": "m19",
+      "title": {
+        "en": "Dreams finding their light"
+      },
+      "keywords": {
+        "en": [
+          "Fantasy becoming real",
+          "Clarity after the fog",
+          "Choosing the path",
+          "Imagination grounded"
+        ]
+      },
+      "summary": {
+        "en": "A fog of many possibilities lifts, and the right option becomes obvious. You feel a surge of drive to act on what was once unclear. The project you were unsure about finally takes shape, and you know exactly what to do next."
+      },
+      "negative": {
+        "en": "The sudden clarity can feel like a shock, and you might rush into the light without checking the ground. You risk discarding a good idea because it did not look like a fantasy."
+      },
+      "advice": {
+        "en": "Trust the first clear thought that comes to you. Write it down and take one small step towards it today."
+      },
+      "reversed": {
+        "first": {
+          "en": "The confusion is internal, and the clarity arrives slowly. You see the path but hesitate to step onto it, so the light feels distant."
+        },
+        "second": {
+          "en": "The choice is made, but the joy is held back. You might feel unsure if you picked the right dream, and the excitement is dampened by doubt."
+        },
+        "both": {
+          "en": "The fog and the light are both out of reach. You are stuck between dreaming and deciding, so do one small thing that feels real and true to you."
+        }
+      },
+      "jungian": {
+        "en": "The ego, the conscious self, finally makes sense of the seven images of the unconscious. Jung saw the number seven as a symbol of the psyche's wholeness, and here the confusion of the unconscious is finally brought into the light of awareness. The gift is the integration of your dreams into a plan; the shadow is the rigidity of the ego, which might dismiss a dream that does not fit its new order."
+      }
+    }
+  ]
+}
