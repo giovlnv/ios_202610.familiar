@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "swords12",
+      "title": {
+        "en": "Routine driving restless action"
+      },
+      "keywords": {
+        "en": [
+          "Stagnant business routine",
+          "Fear of silence",
+          "Impulsive pivot"
+        ]
+      },
+      "summary": {
+        "en": "Your small business has settled into a comfortable routine that now feels like a cage. Growth has stalled and unresolved inconsistencies in your workflow keep you busy without moving you forward. A sudden fear of being alone with your thoughts drives you to launch a hasty new project or service to keep the momentum going."
+      },
+      "negative": {
+        "en": "You charge at the wrong problem because you cannot bear the quiet. The new venture lacks strategy and burns through your capital before it finds its footing."
+      },
+      "advice": {
+        "en": "Identify one specific bottleneck in your current process and fix it before adding anything new. Sit with the silence for ten minutes to find the real issue."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine is delayed or hidden. You feel the stagnation but cannot see it clearly yet. The enthusiasm for change masks the internal block with visible activity."
+        },
+        "second": {
+          "en": "Your business routine is solid, but your reaction is delayed. You sense the need to act but hesitate, or your enthusiasm is turned inward. The fear of silence stays private, so the impulsive pivot does not happen yet."
+        },
+        "both": {
+          "en": "Both the routine and the impulse are stalled. You are caught in a cycle of unspoken fear and unacted-upon ideas. Write down the one change you are avoiding and take a small step towards it today."
+        }
+      },
+      "jungian": {
+        "en": "The ego is trying to outrun the shadow. The shadow here is the fear of stillness, which you project onto the business as a need for constant motion. By charging at every opportunity, you avoid facing the unresolved inconsistencies within yourself. The risk is that you will exhaust yourself running from a feeling that only stillness can resolve."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m21",
+      "title": {
+        "en": "Charging towards deep connection"
+      },
+      "keywords": {
+        "en": [
+          "Sharp dating skills",
+          "Resistance to intimacy",
+          "Living two lives"
+        ]
+      },
+      "summary": {
+        "en": "You approach new dates with skill and a clear sense of what you want. Your mental agility and drive help you cut through the noise of modern dating quickly. You meet someone who challenges your usual resistance, forcing you to see yourself in them and integrate this new connection into your whole life."
+      },
+      "negative": {
+        "en": "You rush into intimacy before you are ready. The drive to conquer the date can turn into fanaticism, ignoring the other person's pace."
+      },
+      "advice": {
+        "en": "Listen to what the other person is saying without planning your response. Allow the connection to deepen slowly instead of forcing a conclusion."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your dating skills are blocked or turned inward. You feel the drive but cannot express it clearly. The connection you seek feels out of reach because you are holding back your true intentions."
+        },
+        "second": {
+          "en": "You are ready to connect, but the integration is delayed. You meet someone promising but cannot quite merge your life with theirs yet. The wholeness you seek is there but not yet realised."
+        },
+        "both": {
+          "en": "Both your drive and the connection are stalled. You are hesitant to commit and unsure how to integrate a partner. Define what wholeness means to you and share that with the person you are seeing."
+        }
+      },
+      "jungian": {
+        "en": "The inner feminine aspect of your personality draws the ego towards integration. This side appears in the other person to balance your sharp, mental drive. By seeing yourself in them, you begin to live two lives at once: the active self and the receptive self. This union is the path to wholeness, but it requires you to drop your defensive sword."
+      }
+    }
+  ]
+}

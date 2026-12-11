@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "pents06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "pents06",
+      "title": {
+        "en": "The routine that needs new input"
+      },
+      "keywords": {
+        "en": [
+          "Community stagnation",
+          "Weighed contributions",
+          "Club fatigue"
+        ]
+      },
+      "summary": {
+        "en": "Your time in the local group or club has settled into a cage of routine. The same faces and tasks repeat without adding anything new to your life. You start to weigh whether your monthly fee or your weekly shift is actually worth the effort."
+      },
+      "negative": {
+        "en": "You stay because leaving feels like admitting defeat, even though the work no longer fits you. You might resent the others for not seeing the imbalance, but you say nothing."
+      },
+      "advice": {
+        "en": "List what you give and what you get from the group this month. If the balance feels heavy, propose a new role or step down before the next cycle begins."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stagnation is delayed, so you stay in the club a little longer than planned. You feel the weight of the routine but tell yourself it is temporary. The group dynamics stay the same, though you notice less."
+        },
+        "second": {
+          "en": "You weigh your contributions, but you refuse to accept what the group offers in return. You might feel that your time is more valuable than theirs, even when they help you. The exchange becomes a quiet power struggle rather than a fair trade."
+        },
+        "both": {
+          "en": "Both the routine and the exchange are stuck, so you feel invisible in the club. You stop going to the meetings and stop answering their messages. Write a clear email to the secretary to clarify your status or exit properly."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear that without the routine you would not know who you are in the community. You cling to the familiar cage because the open world feels too vast and uncertain. Breaking free means accepting that your value does not depend on being a reliable member."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "m21",
+      "title": {
+        "en": "Generosity that leads home"
+      },
+      "keywords": {
+        "en": [
+          "Reciprocal support",
+          "New city success",
+          "Moving with grace"
+        ]
+      },
+      "summary": {
+        "en": "You are planning a move to a new city, and you have built a network of friends who offer you help. They give you advice on flats and jobs, and you give them your time and attention in return. This mutual support gives you the confidence to step onto the centre stage of your new life."
+      },
+      "negative": {
+        "en": "One friend starts to act like the boss of your move, deciding what is best for you without asking. You might feel that their help comes with a hidden bill, making you hesitate to accept their offer."
+      },
+      "advice": {
+        "en": "Accept the help with gratitude, but make a small gift or favour in return to keep the balance fair. Trust that your new beginning is supported by those who care about you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The support is delayed, so your move starts without the help you expected. You feel a bit lonely in the packing phase, but you find your own rhythm. The lack of outside help forces you to realise you are more capable than you thought."
+        },
+        "second": {
+          "en": "You reach the new city, but the success feels incomplete or delayed. You might feel that you have arrived, but you have not yet found your place. The satisfaction is thin, and you wonder if you made the right choice."
+        },
+        "both": {
+          "en": "Both the support and the success are stalled, so you stay in your old city longer than planned. The move feels like a burden you cannot carry alone. Call your friend to clarify what they can actually do for you this week."
+        }
+      },
+      "jungian": {
+        "en": "The integration of the Self happens when you accept that you need others to become whole. In this move, you learn that receiving help is not weakness, but a way to join your inner strength with the world outside. The gift is community; the risk is losing yourself in the gratitude."
+      }
+    }
+  ]
+}

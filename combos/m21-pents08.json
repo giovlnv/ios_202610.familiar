@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "pents08",
+      "title": {
+        "en": "Stuck in the daily grind"
+      },
+      "keywords": {
+        "en": [
+          "Routine without growth",
+          "Bills piling up",
+          "The joy of repetition"
+        ]
+      },
+      "summary": {
+        "en": "You are trapped in a routine that walls you in, a financial cycle where the same bills arrive but your savings do not grow. The unresolved inconsistencies in your accounts keep you from feeling the fullness of completion. You find yourself doing the same tasks day after day, seeking the small joy of a paid invoice, yet the larger picture remains stagnant."
+      },
+      "negative": {
+        "en": "You treat your income like a treadmill, moving fast but staying in the same place. The pride in your craft becomes a cage that keeps you from exploring better options."
+      },
+      "advice": {
+        "en": "Break the routine now and then by checking one bill or one fee that feels wrong. Do not let the familiar shape of your expenses blind you to a simpler way."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stagnation is delayed, so you feel the pressure of the bills but have not yet addressed the root cause. You keep working hard, hoping the joy of the paycheck will eventually feel like enough."
+        },
+        "second": {
+          "en": "The joy of working turns inward, so you take pride in your effort even when the money does not come. You focus on the craft of your daily tasks, ignoring the fact that your bills are piling up."
+        },
+        "both": {
+          "en": "Both the stagnation and the effort are turned inward, creating a private loop of unpaid bills and unnoticed attention. You feel the weight of the routine but lack the drive to break it. Pick one single bill to pay today to start the movement again."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear that without the routine, you would lose your sense of value. You cling to the familiar grind because it feels like proof that you exist. The risk is that you mistake motion for progress, filling your days with busy tasks to avoid the emptiness of true completion."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m21",
+      "title": {
+        "en": "Learning to finish the cycle"
+      },
+      "keywords": {
+        "en": [
+          "Supportive study group",
+          "Rooted in practice",
+          "The flow of mastery"
+        ]
+      },
+      "summary": {
+        "en": "You join a study group where everyone supports each other's learning, sharing notes and encouragement. This mutual support helps you move from simple practice to a deeper understanding of the subject. You feel rooted in the material, seeing how each small lesson fits into the larger cycle of your education."
+      },
+      "negative": {
+        "en": "You rely too heavily on the group for your confidence, so you hesitate when you have to study alone. The fear of breaking the routine stops you from taking the final step towards independent mastery."
+      },
+      "advice": {
+        "en": "Take one concept you have learned and teach it to a friend this week. This will show you that you have truly integrated the knowledge, notjust borrowed it from the group."
+      },
+      "reversed": {
+        "first": {
+          "en": "The support is blocked, so the study group feels like a competition rather than a helping hand. You feel isolated in your efforts, watching others learn while you struggle to keep up with the basics."
+        },
+        "second": {
+          "en": "The completion is delayed, so you finish the course but feel like you have missed the point. The knowledge feels scattered, and you cannot see how it connects to your life outside the classroom."
+        },
+        "both": {
+          "en": "Both the support and the completion are stalled, leaving you in a long, uncertain phase of learning. You study without direction and feel no real progress. Write down one clear goal for your studies to regain your focus."
+        }
+      },
+      "jungian": {
+        "en": "The individuation process begins here as you integrate your personal effort with the collective wisdom of your teachers. You are notjust a student, but a learner becoming a master. The gift is the confidence to stand on your own, while the risk is losing your humility in the face of new knowledge."
+      }
+    }
+  ]
+}

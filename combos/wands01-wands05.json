@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "wands05",
+      "title": {
+        "en": "Impulse into the crowd"
+      },
+      "keywords": {
+        "en": [
+          "Scattered attention",
+          "Romantic chaos",
+          "Chasing novelty"
+        ]
+      },
+      "summary": {
+        "en": "You catch a spark of attraction and let it pull you into a room full of potential partners. Your enthusiasm runs ahead of your sense, and you start juggling several conversations at once. The initial rush turns into a busy social scramble where you struggle to focus on any one person."
+      },
+      "negative": {
+        "en": "You spread yourself too thin across too many dates. The constant switching makes you seem unreliable and leaves you exhausted by the end of the week."
+      },
+      "advice": {
+        "en": "Pick one person to see this week and ignore the others. Sit down for a proper coffee date instead of swiping or texting everyone."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark feels delayed or stuck inside you while you still chase the crowd. You sense a connection but hesitate to make the first move, leaving the dating scene feeling crowded yet lonely."
+        },
+        "second": {
+          "en": "You start with clear intent but the dating interaction turns inward. You hold back your enthusiasm during the date, making the conversation feel private or withdrawn rather than playful."
+        },
+        "both": {
+          "en": "Both the spark and the social friction feel stalled or hidden. You keep your romantic interests to yourself and avoid the dating scene entirely until you feel ready to act."
+        }
+      },
+      "jungian": {
+        "en": "The ego is inflamed by the promise of new connections and seeks validation through quantity. This drive for attention masks a fear of being alone, so you fill your schedule with dates to prove your desirability. The risk is that you confuse being wanted with being known, mistaking the noise of the crowd for genuine intimacy."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "wands01",
+      "title": {
+        "en": "Playful friction finds focus"
+      },
+      "keywords": {
+        "en": [
+          "Creative contest",
+          "Focused inspiration",
+          "Joyful direction"
+        ]
+      },
+      "summary": {
+        "en": "You spend your evenings competing with friends in a board game or a casual sport. That playful friction wakes up your creative spirit and gives you a clear idea for a new project. The joy of the game channels your scattered will into a single, exciting beginning."
+      },
+      "negative": {
+        "en": "The competition turns petty and you start arguing over small rules. This friction drains the fun out of your hobby before you can even start your new idea."
+      },
+      "advice": {
+        "en": "Join a local club or class where you can test your skills against others. Let the friendly rivalry guide you towards a specific creative goal."
+      },
+      "reversed": {
+        "first": {
+          "en": "The competition feels blocked or turned inward while you pursue the new project. You doubt your ability to compete in your hobby, so you work on your idea in isolation rather than testing it against others."
+        },
+        "second": {
+          "en": "You enjoy the social play but the new project feels delayed or underwhelming. The spark of inspiration arrives but lacks the force to launch your creative work immediately."
+        },
+        "both": {
+          "en": "Both the play and the new start feel private or stuck. You keep your hobbies to yourself and delay launching your project until your creative drive feels more aligned."
+        }
+      },
+      "jungian": {
+        "en": "The shadow appears as a rival in the group, reflecting your own unacknowledged ambition. By competing, you are forced to confront the parts of yourself that want to lead but fear failure. This confrontation clears the path for a more authentic and integrated expression of your will."
+      }
+    }
+  ]
+}

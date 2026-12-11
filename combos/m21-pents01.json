@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "pents01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "pents01",
+      "title": {
+        "en": "Stagnant family routine meets new talent"
+      },
+      "keywords": {
+        "en": [
+          "Family routine",
+          "Siblings holding back",
+          "New financial support"
+        ]
+      },
+      "summary": {
+        "en": "You feel stuck in a familiar family pattern where growth has stalled and inconsistencies linger. Your sister or brother holds a genuine talent but keeps it hidden behind the comfort of the old dynamic. They are finally ready to accept the concrete opportunity that lets them define their own life outside the home."
+      },
+      "negative": {
+        "en": "The family member might cling to the familiar safety net and reject the new chance because it feels risky. You may feel frustrated watching them miss the opening because they are too comfortable in the routine."
+      },
+      "advice": {
+        "en": "Offer steady support without pushing. Let them take the first step towards their new role in their own time."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family pattern feels delayed, so the stagnation is less visible but still present. The relative keeps their talent turned inward, unsure if the moment is right. They wait for a sign before leaving the nest."
+        },
+        "second": {
+          "en": "The family routine is clear, but the new opportunity feels thin or forced. The relative accepts the help but lacks the drive to make it stick, treating it as a temporary fix rather than a real change."
+        },
+        "both": {
+          "en": "The whole situation is stalled, with the family member hiding their talent and the family dynamic refusing to shift. To unstick this, you must ask one direct question about their true desire."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that without the familiar role, the family member does not know who they are. Acceptance of the new talent forces this hidden anxiety into the open, risking a temporary loss of identity. The gift is the chance to build a self that stands on its own merit."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "m21",
+      "title": {
+        "en": "Community prosperity balances limits"
+      },
+      "keywords": {
+        "en": [
+          "Club success",
+          "Defining boundaries",
+          "Awareness of limits"
+        ]
+      },
+      "summary": {
+        "en": "Your local club or neighbourhood group has found a solid source of income or a useful new skill. This prosperity allows the members to define their own circumstances and plan for the future. Now they must balance this success with the reality of their limits, knowing when to stay within the rules and when to step out of line."
+      },
+      "negative": {
+        "en": "The group might become too rigid about the money and lose the spirit of the community. They could ignore their own limits and overextend themselves, leading to a breakdown in trust among the members."
+      },
+      "advice": {
+        "en": "Review the club budget with clear eyes. Decide which traditions are worth keeping and which ones need to change."
+      },
+      "reversed": {
+        "first": {
+          "en": "The club has the talent, but it is blocked, so the new money is not yet visible. The group feels the potential but cannot quite access it, leaving them uncertain about their next move."
+        },
+        "second": {
+          "en": "The group has the money, but the completion feels delayed. They achieve their goal but do not celebrate it properly, or they feel that the success is incomplete because they did not follow their own rules."
+        },
+        "both": {
+          "en": "The success is stalled and the awareness of limits is confused, so the group is stuck in planning without acting. You should schedule one simple meeting to clarify the next concrete step."
+        }
+      },
+      "jungian": {
+        "en": "The ego of the group becomes inflated by its new resources, believing it can do anything. This inflation risks ignoring the natural boundaries of time and effort, leading to burnout. The integration lies in recognising that true wholeness includes knowing when to stop, allowing the group to find a sustainable centre."
+      }
+    }
+  ]
+}

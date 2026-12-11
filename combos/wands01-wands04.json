@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "wands04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "wands04",
+      "title": {
+        "en": "Spark meets settled home"
+      },
+      "keywords": {
+        "en": [
+          "Creative ignition",
+          "Finished work",
+          "Turning vision into habit"
+        ]
+      },
+      "summary": {
+        "en": "You feel a bright surge of love for living that pulls you towards a new creative project. That initial eagerness builds into a steady practice, turning raw ideas into finished pieces you can show to others. You start to treat your art as a reliable part of your daily routine rather than a fleeting whim."
+      },
+      "negative": {
+        "en": "You chase the thrill of the start and leave your sketches half-finished before they earn their keep. The excitement fades when the work demands the quiet discipline of repetition."
+      },
+      "advice": {
+        "en": "Pick one small project and commit to finishing it this month. Celebrate the completion, not the beginning."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark feels delayed or stuck inside you, so you hesitate to begin the project. You wait for inspiration to strike fully before you touch your materials, and the work stays on the shelf."
+        },
+        "second": {
+          "en": "The project reaches a comfortable routine, but you feel the celebration is forced or hollow. You go through the motions of showing your work without really feeling the joy or satisfaction you expected."
+        },
+        "both": {
+          "en": "You feel both the start and the finish blocked, keeping your creative efforts private and stalled. Open a drawer, pull out one piece, and send it to a friend to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego claims the creative spark as its own special gift, mistaking the initial rush of vitality for the whole work. This inflation gives you the confidence to start, but it risks leaving you stranded when the easy joy wears off and the real labour begins."
+      }
+    },
+    {
+      "first": "wands04",
+      "second": "wands01",
+      "title": {
+        "en": "Small business finds new fuel"
+      },
+      "keywords": {
+        "en": [
+          "Feeling overlooked",
+          "Relational spark",
+          "Breaking out of the routine"
+        ]
+      },
+      "summary": {
+        "en": "You run your small business with high expectations, yet you feel sold short by the market and lost in the noise of competitors. The routine settles in, and you realise you have become too comfortable, hiding behind the familiar structure of your daily tasks. A sudden burst of enthusiasm arrives from a partner or key client, reigniting your drive and pushing you to expand beyond your current limits."
+      },
+      "negative": {
+        "en": "You obsess over how small you look compared to bigger rivals, and the pressure makes you rigid. The new spark feels like a distraction from the hard work you think you should be doing."
+      },
+      "advice": {
+        "en": "Call one person who inspires you this week and share your current struggle. Let their response remind you that you are still growing."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling of being small is turned inward, so you blame yourself for the lack of growth instead of looking at the market. You stay inside your comfort zone, convinced you are not ready for the next step."
+        },
+        "second": {
+          "en": "The business hits a routine, but the new spark is delayed or too weak to change anything. You feel the urge to start something new, but you lack the fuel to make it stick."
+        },
+        "both": {
+          "en": "Both the sense of achievement and the new drive are stalled, leaving you in a private loop of doubt. Write down one concrete improvement you can make to your service today, and do it without waiting for permission."
+        }
+      },
+      "jungian": {
+        "en": "You confuse the comfortable routine of your daily work with your true self, letting the habit of celebration mask the lack of real growth. This confusion keeps you safe from failure but also stops you from becoming the whole person you could be if you embraced the uncertainty of change."
+      }
+    }
+  ]
+}

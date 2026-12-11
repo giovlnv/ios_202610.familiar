@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "pents12",
+      "title": {
+        "en": "The routine that walls you in"
+      },
+      "keywords": {
+        "en": [
+          "Stuck in the loop",
+          "Steady repetition",
+          "The creative grind"
+        ]
+      },
+      "summary": {
+        "en": "A cycle feels complete but offers no new growth. The routine that walls you in keeps you safe while your creative spark dims. You apply yourself to the task with patient, methodical effort, treating the hobby like a job to be done rather than a joy to be shared."
+      },
+      "negative": {
+        "en": "You mistake the frame for the art. The work becomes a treadmill that walls you in, where you produce results but feel hollow inside."
+      },
+      "advice": {
+        "en": "Break the routine now and then. Change the medium or the time of day to find the spark again."
+      },
+      "reversed": {
+        "first": {
+          "en": "The completion feels delayed or blocked. You sense the cycle is ending but cannot quite step out of it. The steady work continues, but the sense of fulfilment is missing."
+        },
+        "second": {
+          "en": "You feel the cycle is complete, but your work is turned inward or too rigid. You hold onto the object of your labour too tightly, refusing to let the project breathe or change shape."
+        },
+        "both": {
+          "en": "Both the sense of closure and the steady work are stalled. You are stuck in a private loop of waiting and doing without moving forward. Pick up the tool and make one small, messy mark to unstick the process."
+        }
+      },
+      "jungian": {
+        "en": "The anima, the inner quality of feeling and flow, is blocked by the rigid structure of your daily routine. You are the competent creator who has forgotten how to let the work move through you rather than forcing it. The risk is that the structure becomes a cage, leaving you skilled but emotionally closed off."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m21",
+      "title": {
+        "en": "Calm placidity turning to wide life"
+      },
+      "keywords": {
+        "en": [
+          "Quiet contentment",
+          "Stepping out of line",
+          "The open road"
+        ]
+      },
+      "summary": {
+        "en": "You sit in a quiet house with a simple life and a calm heart. The placidity hides desires you have not yet spoken aloud. A move or a trip begins to pull you out of that stillness, asking you to balance your need for safety with the chance to see the world."
+      },
+      "negative": {
+        "en": "You stay in the armchair too long. The fear of losing your steady role keeps you from packing the bags, and the desire to go turns into quiet discouragement."
+      },
+      "advice": {
+        "en": "Forgive yourself for wanting more. Book the ticket or buy the train pass this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your calm is turned inward or blocked by inertia. You feel the desire to move but cannot find the motivation to pack. The world calls, but you stay put, stuck in the comfort zone."
+        },
+        "second": {
+          "en": "You feel the pull of the wider world, but the integration is delayed or unbalanced. You step out of line but feel disoriented, unsure if you belong in the new place."
+        },
+        "both": {
+          "en": "The desire to move and the sense of belonging are both stalled. You are stuck between the quiet house and the open road. Write down the one city that calls to you and look at maps tonight."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the desire you hide behind your steady role. You are the responsible worker who fears that if you step out of line, you will lose your footing. The gift is discovering that the world can hold you too, and that you are more than your job."
+      }
+    }
+  ]
+}

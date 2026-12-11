@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "wands02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "wands02",
+      "title": {
+        "en": "Fresh fire meets a locked door"
+      },
+      "keywords": {
+        "en": [
+          "New business spark",
+          "Trapped by early wins",
+          "One-sided view"
+        ]
+      },
+      "summary": {
+        "en": "You launch a small shop with a surge of physical vitality and sharp focus. The early success feeds a quiet arrogance that makes you trust only your own instincts. You stand behind the counter, certain your way is the only way, and miss the chance to expand."
+      },
+      "negative": {
+        "en": "Your excitement turns into a rigid routine where you refuse help. You believe your initial success means you know everything, so you stay put and let competitors take the wider market."
+      },
+      "advice": {
+        "en": "Step outside the shop for an hour each day to talk to a stranger. Ask what they wish you offered and listen without defending your current stock."
+      },
+      "reversed": {
+        "first": {
+          "en": "The new business starts with a dull, forced effort rather than a spark. You feel the drag of dryness in your daily routine, yet you still cling to your narrow view of how things should run."
+        },
+        "second": {
+          "en": "You have the initial burst of drive, but your decision-making stalls. You hesitate to commit to a direction, leaving your new venture in limbo while the momentum fades."
+        },
+        "both": {
+          "en": "Your drive is stuck inside and your view is too narrow to see the path. Book a meeting with a local mentor to get an outside perspective on your current plan."
+        }
+      },
+      "jungian": {
+        "en": "The ego inflates when the first success arrives, mistaking a single win for total mastery. This inflation blinds you to other approaches, creating a shadow of stubbornness that blocks further growth. You must recognise that your confidence has become a wall, shutting out the very diversity needed to thrive in the wider world."
+      }
+    },
+    {
+      "first": "wands02",
+      "second": "wands01",
+      "title": {
+        "en": "Stalemate breaks into fresh play"
+      },
+      "keywords": {
+        "en": [
+          "Creative stagnation",
+          "Arrogance in isolation",
+          "Playful restart"
+        ]
+      },
+      "summary": {
+        "en": "Boredom fills your study as you stare at completed sketches, trapped by your own high standards. The world feels small and your view of art is too rigid to allow new ideas. A sudden urge to play with colour breaks the silence and wakes you up."
+      },
+      "negative": {
+        "en": "You judge your work too harshy and stop making it altogether. Your pride keeps you from trying simple things, so the project gathers dust in the corner."
+      },
+      "advice": {
+        "en": "Pick up a cheap brush and paint something ugly on a piece of scrap paper. Do it quickly without thinking about the result to silence your inner critic."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your boredom is turned inward, a private disappointment that you cannot share. You feel the weight of your own expectations but lack the spark to start the next piece."
+        },
+        "second": {
+          "en": "The urge to create is delayed or feels forced, lacking its natural joy. You try to force a new idea into your rigid structure, and it feels like work rather than play."
+        },
+        "both": {
+          "en": "You are stuck in your head and the creative spark is hidden from you. Put your tools away for a day and watch people in the park to find a new angle."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that without your careful control you would lose your identity. This fear keeps you isolated in your high tower, refusing to let the messy, uncontrolled parts of your imagination touch the canvas. You must welcome that chaotic side to find true creativity."
+      }
+    }
+  ]
+}

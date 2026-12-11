@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "wands06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "wands06",
+      "title": {
+        "en": "New venture meets public praise"
+      },
+      "keywords": {
+        "en": [
+          "Fresh business spark",
+          "Public acclaim",
+          "Ego inflation risk"
+        ]
+      },
+      "summary": {
+        "en": "You launch a small business with raw enthusiasm and a clear vision for what you create. The market responds quickly, bringing you early clients and public recognition that feels like a win. Yet the sudden attention inflates your sense of what you can handle, and you start believing your own hype rather than listening to the work."
+      },
+      "negative": {
+        "en": "The initial excitement masks a lack of solid systems behind the scenes. You risk making promises you cannot keep because you are too busy enjoying the applause."
+      },
+      "advice": {
+        "en": "Check your accounts and delivery schedule every morning. Keep your promises small until your processes can support the crowd."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark of the business is delayed or feels stuck inside your head. You have the idea but cannot find the customers to respond to it, leaving you staring at an empty inbox while the days pass."
+        },
+        "second": {
+          "en": "The business starts well, but the recognition you get feels hollow or unearned. You doubt whether the praise is real or if you are being sold a simple lie by eager supporters."
+        },
+        "both": {
+          "en": "Both the start and the recognition are stalled, leaving you in a quiet uncertainty about your worth. Write down one specific skill you can offer this week to break the standstill."
+        }
+      },
+      "jungian": {
+        "en": "The ego expands rapidly when the world applauds the new self you present to them. You mistake the crown of success for your actual character, forgetting that the laurel is tied to the wand, not your soul. This inflation protects you from doubt but blinds you to the real work needed to sustain the lead."
+      }
+    },
+    {
+      "first": "wands06",
+      "second": "wands01",
+      "title": {
+        "en": "Victory turns to physical rigidity"
+      },
+      "keywords": {
+        "en": [
+          "False confidence",
+          "Forced vitality",
+          "Creative block"
+        ]
+      },
+      "summary": {
+        "en": "You study a new skill with a confident air, convinced you have already mastered the basics. The body and mind begin to resist the effort, turning the learning process into a stiff, mechanical exercise. You push your drive until it feels dry and forced, losing the natural flow that makes practice enjoyable."
+      },
+      "negative": {
+        "en": "Your belief in your own talent stops you from asking for help when you struggle. You ignore the physical signals that you are pushing too hard for too long."
+      },
+      "advice": {
+        "en": "Take a break from the practice for two days and rest your body. Return to the basics with a slow, gentle focus on how it feels."
+      },
+      "reversed": {
+        "first": {
+          "en": "The confidence you show is actually a mask for deep insecurity about your abilities. You study in private, afraid that others will see you do not know what you are doing yet."
+        },
+        "second": {
+          "en": "The learning starts, but the spark feels weak or blocked inside your body. You try to force the skill into your muscles, but nothing sticks and the effort feels heavy."
+        },
+        "both": {
+          "en": "Both your confidence and your drive are turned inward, leaving you trapped in a cycle of self-doubt and physical tension. Stretch your limbs and breathe slowly to reconnect with your body."
+        }
+      },
+      "jungian": {
+        "en": "The shadow appears when your conscious will claims a victory you have not truly earned. You hide your lack of skill behind a boastful smile, refusing to admit the gap between who you are and who you pretend to be. This denial preserves your pride but keeps the real self hidden from your own view."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "pents02",
+      "title": {
+        "en": "Stuck routine meets shifting focus"
+      },
+      "keywords": {
+        "en": [
+          "Halted growth in practice",
+          "Shifting priorities",
+          "Agitation from new perspective"
+        ]
+      },
+      "summary": {
+        "en": "You feel your learning has stalled, caught in a routine that walls you in. The new demands push you to juggle these unresolved inconsistencies with a fresh perspective. You are trying to balance your stagnant practice with fresh tasks, and the effort leaves you slightly agitated."
+      },
+      "negative": {
+        "en": "You keep repeating the same steps without seeing progress, while trying to manage too many new angles at once. This scattered focus drains the little drive you have left."
+      },
+      "advice": {
+        "en": "Pick one small contradiction in your study and let it be the focus for a week. Accept that your pace is slower than you wish, but keep moving."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your stagnation is turned inward, so you feel stuck but cannot quite say why. The fresh demands push you to juggle these hidden doubts with your studies. You are managing the surface tasks well."
+        },
+        "second": {
+          "en": "The stagnation remains, but your shift in perspective is delayed or too little. You sense a new way to learn, yet you keep falling back into the same old routine. The potential for fresh understanding is there, but you are not acting on it."
+        },
+        "both": {
+          "en": "Both your growth and your focus are stalled, kept private and unspoken. You are juggling problems you do not even name. Write down the one thing that feels heaviest and tackle that first."
+        }
+      },
+      "jungian": {
+        "en": "The ego faces the shadow of its own inertia, the part that prefers the comfort of a known cage to the risk of real change. Here, the person clings to a familiar study habit even as it stops serving them, mistaking motion for progress. The gift is the awareness that a new perspective can break the pattern, but the risk is spinning in circles without ever landing on a new truth."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "m21",
+      "title": {
+        "en": "Balancing bills brings whole satisfaction"
+      },
+      "keywords": {
+        "en": [
+          "Acceptance of opposing qualities",
+          "Calm financial rapture",
+          "Integration of income and outgo"
+        ]
+      },
+      "summary": {
+        "en": "You accept the opposing qualities of your money life, the steady income and the unexpected bills. This balancing act reaches a full completion, leaving you feeling wide and well. You have integrated your financial responsibilities, and the result is a calm sense of having done your share."
+      },
+      "negative": {
+        "en": "You pretend everything is light and manageable when the bills are actually piling up. This forced juggle eventually drops, leaving you with a sense of having missed the bigger picture until it was too late."
+      },
+      "advice": {
+        "en": "Sit with your bank statement and name the one expense that worries you most. Acknowledge it fully, then move on to the next item with grace."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your acceptance of your financial opposites is turned inward, so you feel the tension but hide it from others. The promise of full completion remains unfulfilled. You are managing the bills quietly."
+        },
+        "second": {
+          "en": "You balance your bills well, but the final satisfaction is delayed or too little. You expect a sense of full completion, yet the numbers do not quite add up to that feeling. The routine is there, but the joy is missing."
+        },
+        "both": {
+          "en": "Both your balancing act and your sense of completion are stalled, kept private and unspoken. You are managing the money, but you do not feel the reward. List the one bill you have been ignoring and pay it this week."
+        }
+      },
+      "jungian": {
+        "en": "The Self emerges from the integration of the conscious ego and the unconscious shadow of financial fear. Here, the person stops fighting the reality of their income and expenses, allowing both to exist as necessary parts of a whole. The gift is the calm rapture of having a complete picture, while the risk is inflation if you believe you have finally mastered the world of money forever."
+      }
+    }
+  ]
+}

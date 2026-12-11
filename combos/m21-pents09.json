@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "pents09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "pents09",
+      "title": {
+        "en": "Routine that walls you in"
+      },
+      "keywords": {
+        "en": [
+          "Stagnant friendship",
+          "Comfortable isolation",
+          "The safe cage"
+        ]
+      },
+      "summary": {
+        "en": "The friendship has stopped growing, repeating the same dinners and small talk without any new depth. You choose to pull back, preferring the quiet safety of your own home to the effort of keeping up appearances. This leaves you financially secure but emotionally distant from the people you used to see as your world."
+      },
+      "negative": {
+        "en": "You hide behind your independence because the social effort feels like a chore you can no longer justify. The routine becomes a wall that keeps new connections out as much as it keeps you safe from disappointment."
+      },
+      "advice": {
+        "en": "Call one friend this week and suggest an activity outside your usual routine. Break the monotony by doing something that requires a bit more effort than ordering takeout."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stagnation feels delayed, as if the friendship is hovering in limbo without quite ending or moving forward. You stay in the comfortable orbit, waiting for a spark that never comes, while your personal space remains a fortress."
+        },
+        "second": {
+          "en": "Your retreat into self-reliance is turned inward, becoming a lonely isolation rather than a chosen peace. You miss the connection, but your pride stops you from reaching out, leaving you with money but no one to share it with."
+        },
+        "both": {
+          "en": "Both the friendship and your independence are stalled, creating a quiet resentment that you keep to yourself. The solution is to send a text to an old friend and ask to meet for coffee."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the childish part of you that refuses to grow up and take real responsibility in relationships, hiding behind a mask of adult self-sufficiency. You build a comfortable exterior to protect this inner child who still craves genuine play, but the mask eventually becomes a cage that separates you from the very connection you desire."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "m21",
+      "title": {
+        "en": "Prosperity that opens the world"
+      },
+      "keywords": {
+        "en": [
+          "Funded move",
+          "Confident integration",
+          "The new home base"
+        ]
+      },
+      "summary": {
+        "en": "You have saved enough money to make the move to the new city without panic, buying yourself time and space to settle. This financial cushion allows you to arrive with calm rapture, ready to join the local community rather than hiding in your flat. You step into the wider world as a whole person, bringing your talents and your peace with you."
+      },
+      "negative": {
+        "en": "You spend your savings on a perfect apartment and forget to actually go outside and meet your neighbours. The comfort of your new home becomes a reason to avoid the messy, uncertain work of making new friends."
+      },
+      "advice": {
+        "en": "Book a class or join a club in your new area this week. Use your resources to create a social routine, not to stay inside."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your financial readiness is blocked, so the move feels rushed and underfunded, leaving you anxious about the costs. You arrive in the new city with a sense of incompleteness, struggling to feel at home in a place that feels too expensive to enjoy."
+        },
+        "second": {
+          "en": "The integration into the new city is delayed, as you keep your head down and focus only on work and bills. You have the money to live there, but you do not yet feel like you belong to the community."
+        },
+        "both": {
+          "en": "Both your funds and your social confidence are low, making the move feel like a burden rather than an opportunity. You need to list three local venues where you can go without spending much money to start connecting."
+        }
+      },
+      "jungian": {
+        "en": "Your ego has built a strong structure of self-reliance, but the move requires you to integrate the anima, the softer, relational side of your nature that thrives in community. By stepping into the world with gratitude, you allow your disciplined self to connect with the wider collective, creating a balanced life that is both secure and alive."
+      }
+    }
+  ]
+}

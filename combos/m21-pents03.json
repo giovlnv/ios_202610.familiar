@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "pents03",
+      "title": {
+        "en": "Stalemate in the local club"
+      },
+      "keywords": {
+        "en": [
+          "Routine that walls you in",
+          "Partnership in projects",
+          "Local stagnation"
+        ]
+      },
+      "summary": {
+        "en": "You feel stuck in a local club or community group where the same small circle does the same tasks. The routine has become a cage that stops your growth and leaves small inconsistencies unresolved. You turn towards skilled collaboration to ask what the wider world wants from you and seek a real partnership in a new project."
+      },
+      "negative": {
+        "en": "You stay in the comfortable loop because breaking it feels too risky. The group misses your specific skills because you are too busy maintaining the status quo."
+      },
+      "advice": {
+        "en": "Propose a specific new task that uses a skill the others do not have. Ask one person to join you and build it together."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stagnation is turned inward; you feel the wall but do not yet see how to step out. The club feels heavy, yet you keep showing up for the same old duties. You still need to find a partner to start the new project."
+        },
+        "second": {
+          "en": "You are still stuck in the routine, but the partnership you seek is delayed. You might look for a collaborator but end up working alone in your head. The external world waits while you hesitate to make the first move."
+        },
+        "both": {
+          "en": "The whole situation is stalled; you are stuck inside and the new project is not yet visible. You need to admit that the current routine is not working before you can plan the next step."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to integrate personal talents with collective life. The shadow is the fear that your unique contribution will not fit the established group rhythm. You find balance when you offer your specific craft to the community, allowing your inner self to meet the outer world in a shared task."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m21",
+      "title": {
+        "en": "Craft leading to completion"
+      },
+      "keywords": {
+        "en": [
+          "Uncovering hidden talents",
+          "Rooted in body and matter",
+          "Creative integration"
+        ]
+      },
+      "summary": {
+        "en": "You are uncoverning a hidden talent through a creative project or hobby that you have been neglect. You go deeper into the work, shaping the material with your hands and mind. The process moves towards a feeling of completion, where your inner drive and the physical result finally join together in a satisfying whole."
+      },
+      "negative": {
+        "en": "You focus too much on the technical details and lose the joy of making. The project stays unfinished because you are afraid to show it or declare it done."
+      },
+      "advice": {
+        "en": "Spend thirty minutes this week shaping the work with your hands. Put the tool down when the piece feels balanced."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your talent is blocked; you have the skill but you are not applying it to the project. The creative flow is thin, and you feel disconnected from the work. You must reconnect with your own ability to make."
+        },
+        "second": {
+          "en": "You are working hard on the craft, but the sense of completion is delayed. You might finish the piece but feel it lacks a certain wholeness. The integration is missing, leaving you with a result that does not quite match your inner standard."
+        },
+        "both": {
+          "en": "The talent is stifled and the completion is out of reach; the project feels like a chore rather than a calling. You need to step back and ask what you actually want to create before you make another mark."
+        }
+      },
+      "jungian": {
+        "en": "Individuation takes place through the concrete act of making. The self is not a distant idea but something shaped by your hands and refined by your focus. The risk is inflation, where you believe the project is your entire worth; the gift is the grounded experience of becoming whole through your own labour."
+      }
+    }
+  ]
+}

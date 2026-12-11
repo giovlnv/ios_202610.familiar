@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "swords13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "swords13",
+      "title": {
+        "en": "Routine meets clear judgement"
+      },
+      "keywords": {
+        "en": [
+          "Stagnant club routine",
+          "Clear-eyed boundary",
+          "Cutting the cord"
+        ]
+      },
+      "summary": {
+        "en": "You feel trapped by the predictable rhythm of your local club or neighbourhood group. The same faces, the same meetings, the same small talk. You need to step back and decide what actually matters to you in this space, perhaps through a sharp conversation with the organiser."
+      },
+      "negative": {
+        "en": "You stay in the group simply because it is familiar, even though it drains you. Your hesitation to speak up allows the routine to wall you in completely."
+      },
+      "advice": {
+        "en": "Write down three things that no longer serve your purpose in this group. Tell one person exactly what you need to change or leave."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stagnation is internal; you feel stuck but cannot find the words to explain it to the group. Your sharp judgement stays inside, so you see the flaw in the routine but do not voice it."
+        },
+        "second": {
+          "en": "The routine continues, but your clear decision to leave is delayed or half-hearted. You waver on whether to cut ties, leaving the club in a state of unresolved tension."
+        },
+        "both": {
+          "en": "The stagnation is private and the decision is stalled. You are not speaking up and not leaving. Book a quiet hour to write your true view before the next meeting."
+        }
+      },
+      "jungian": {
+        "en": "The ego faces the shadow of its own inertia, the part of you that prefers the cage to the unknown. This routine is a mask you wear to avoid the effort of defining yourself anew. Letting go requires acknowledging that the safety of the known is also a form of death, forcing you to confront the vulnerability of starting over."
+      }
+    },
+    {
+      "first": "swords13",
+      "second": "m21",
+      "title": {
+        "en": "Sorrow turns to wholeness"
+      },
+      "keywords": {
+        "en": [
+          "Honest grief",
+          "Friendship limits",
+          "Whole again"
+        ]
+      },
+      "summary": {
+        "en": "You have recently faced a loss or a sharp truth in a close friendship that forced you to grow up. You stripped away the illusions and kept only the honest parts of the bond. Now you feel a sense of completion, as if you have finally integrated that pain into your life."
+      },
+      "negative": {
+        "en": "You mistake the end of drama for the end of all feeling, becoming too detached. The wholeness feels cold if you do not allow yourself to miss what is gone."
+      },
+      "advice": {
+        "en": "Spend an evening doing something simple with your friend that requires no deep talking. Let the silence be comfortable, not heavy."
+      },
+      "reversed": {
+        "first": {
+          "en": "The grief is turned inward; you process the loss privately rather than sharing it with the friend. You feel the completion coming, but it is a quiet, lonely realisation rather than a shared celebration."
+        },
+        "second": {
+          "en": "The wholeness is delayed; you have the clarity but cannot quite step into the new phase of the friendship. You are stuck between the sharp truth of the past and the peace of the future."
+        },
+        "both": {
+          "en": "The processing is private and the integration is stalled. You are not fully letting go of the old pain nor fully accepting the new peace. Write a letter to your friend that you do not send, to release the held emotion."
+        }
+      },
+      "jungian": {
+        "en": "The mask of the strong friend falls away to reveal the wounded self underneath, exposing the private pain you usually hide. This death of the image allows the true self to emerge, whole and integrated. You stop performing strength and start living it, recognising that wholeness includes the scars of past sorrow."
+      }
+    }
+  ]
+}

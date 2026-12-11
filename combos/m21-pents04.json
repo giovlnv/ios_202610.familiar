@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "pents04",
+      "title": {
+        "en": "Stuck in the monthly routine"
+      },
+      "keywords": {
+        "en": [
+          "Halted growth",
+          "Safe but small",
+          "Routine walls you in"
+        ]
+      },
+      "summary": {
+        "en": "A heavy stillness settles over your monthly accounts. The bills arrive on time, and you pay them with the same careful routine you have used for years. You keep what you have because it feels safer than risking a change that might break your stability."
+      },
+      "negative": {
+        "en": "You guard your savings so tightly that you miss the chance to invest in something better. Your home becomes a cage of comfort where nothing new can enter."
+      },
+      "advice": {
+        "en": "Write down one bill you can renegotiate this week. Open that account you have been meaning to check and move a small sum into it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stagnation feels internal, a quiet refusal to look at your bank statement. You hold onto your salary but do not spend or save it, leaving your money in a low-interest account that gathers dust."
+        },
+        "second": {
+          "en": "Your need for security becomes frantic and scattered. You try to hold onto every penny but lose track of where the money goes, creating a chaotic pile of receipts and unpaid notices."
+        },
+        "both": {
+          "en": "You are trapped in a loop of fear and inaction. You know the numbers are wrong, but you cannot bring yourself to face the ledger. Pick up your phone and call the utility company to ask for a review."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a fortress around the self to feel safe in the world. This structure offers comfort, but it also isolates you from the fullness of life outside. You must learn to open the gate without letting the walls fall down completely, allowing others to see your true worth."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "m21",
+      "title": {
+        "en": "Holding on to find your place"
+      },
+      "keywords": {
+        "en": [
+          "Protective posture",
+          "Finding your place",
+          "Integration at work"
+        ]
+      },
+      "summary": {
+        "en": "You sit at your desk and clutch your current role because you fear losing your standing. Slow, you notice how your specific skills fit with the team around you. You begin to see that your security comes from contributing, not from hiding."
+      },
+      "negative": {
+        "en": "You hoard your knowledge so closely that your colleagues cannot help you. You stay in your lane and miss the larger project that could define your career."
+      },
+      "advice": {
+        "en": "Share one idea you have been keeping to yourself in the next team meeting. Ask a colleague how their work connects to yours."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your fear of loss is hidden from your team, who only see your quiet withdrawal. You hold back your contributions until it is too late to be heard."
+        },
+        "second": {
+          "en": "Your attempt to integrate feels forced and awkward. You try to join the circle but end up standing on the edge, watching everyone else work while you hold your own ground."
+        },
+        "both": {
+          "en": "You are afraid to show your true value, so you stay small and separate. Write down three things you do well and send one of them to your manager today."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that feels unworthy unless you hold something tight. In this office, it is the fear that if you share your work, others will take your credit. Integrations happens when you trust your skills enough to let them circulate among colleagues."
+      }
+    }
+  ]
+}
