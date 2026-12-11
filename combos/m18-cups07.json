@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "cups07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "cups07",
+      "title": {
+        "en": "Escape plans instead of statements"
+      },
+      "keywords": {
+        "en": [
+          "Fear breeding fantasies",
+          "Too many ways out",
+          "The unopened bank statement",
+          "Choosing the duller option"
+        ]
+      },
+      "summary": {
+        "en": "Worry about money has kept you up for weeks. Instead of opening the bank statement, you spend evenings on escape plans: a crypto tip from a forum, a café in Lisbon, a course that promises six figures. Fear feeds the daydreams, and each new option feels safer than looking at the numbers."
+      },
+      "negative": {
+        "en": "The more options you collect, the further you drift from the one step that would help. Some of the brightest offers are designed to catch exactly this kind of worry."
+      },
+      "advice": {
+        "en": "Open the statement first and note three real numbers. Then pick one option and check it with someone who has no stake in it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The money fear is pushed out of sight, so the fantasies feel like ambition rather than escape. Ask what you would do if the worry were gone."
+        },
+        "second": {
+          "en": "The worry is faced, and the escape plans thin out to one or two you can actually test. Choose the duller one; it is probably the real one."
+        },
+        "both": {
+          "en": "You neither face the numbers nor commit to a plan, and evenings slip by on half-read articles. Set fifteen minutes on Saturday morning for the statement and nothing else."
+        }
+      },
+      "jungian": {
+        "en": "Anxiety pushes the psyche towards wishful thinking, as if a shiny picture could cancel the fear. Fantasies are the unconscious offering images, but images are raw material, not decisions. The ego's job is to test them against sensation, the function that registers facts. Without that test the pictures multiply and the fear stays exactly where it was."
+      }
+    },
+    {
+      "first": "cups07",
+      "second": "m18",
+      "title": {
+        "en": "Every door open, none chosen"
+      },
+      "keywords": {
+        "en": [
+          "A year of collected plans",
+          "Choosing turned to blur",
+          "The provisional life",
+          "Anxiety from not deciding"
+        ]
+      },
+      "summary": {
+        "en": "You have spent a year collecting plans: retrain as a nurse, start a podcast, move to the coast. None is chosen, and slowly the choosing turns into a blur; you lose track of what you wanted, wake up anxious and feel your life is happening somewhere else. Too many open doors have become a maze."
+      },
+      "negative": {
+        "en": "The longer every option stays open, the less real any of them feels. The anxiety that follows is the price of never deciding, not proof that you need more time."
+      },
+      "advice": {
+        "en": "Cross out all but two plans tonight. Spend one hour this week finding out what the first step of each actually costs."
+      },
+      "reversed": {
+        "first": {
+          "en": "The wishes are half-hearted or borrowed from other people, and the confusion that follows is a sign of that. Ask which plan you would choose if nobody ever saw it."
+        },
+        "second": {
+          "en": "The many dreams remain, but the confusion lifts a little and you see the maze for what it is. Use that clearer moment to rule things out."
+        },
+        "both": {
+          "en": "Plans go quiet and the anxiety goes underground, and a dull sense of drift remains. Pick the smallest of the old ideas and do it this week, just to move."
+        }
+      },
+      "jungian": {
+        "en": "When no choice is made, the drive that should flow into one path pools in the unconscious and comes back as unease. This is the provisional life, lived as if it had not started yet, and the confusion is the psyche protesting against it. Choosing one thing, even imperfectly, gives that drive somewhere to go."
+      }
+    }
+  ]
+}

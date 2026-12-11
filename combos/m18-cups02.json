@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "cups02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "cups02",
+      "title": {
+        "en": "The colleague in the stairwell"
+      },
+      "keywords": {
+        "en": [
+          "Fear said out loud",
+          "An ally found in a panic",
+          "Shared worry, real bond",
+          "Two people, one rumour"
+        ]
+      },
+      "summary": {
+        "en": "For a month you have been suspicious of everyone at work, sure the restructure has a list with your name on it. A colleague finds you shaky in the stairwell, admits she is just as frightened, and you go for a long lunch. Two people saying their fears out loud turns into a real friendship."
+      },
+      "negative": {
+        "en": "Two frightened people can wind each other up. If every lunch becomes a session of rumours and worst cases, the bond holds the fear instead of easing it."
+      },
+      "advice": {
+        "en": "Keep meeting, but agree to talk about one thing besides work each time. Check one rumour with the person who actually knows."
+      },
+      "reversed": {
+        "first": {
+          "en": "The suspicion goes unspoken, so you stay polite and guarded with the colleague who could become an ally. The friendship waits until you admit you are scared too."
+        },
+        "second": {
+          "en": "You open up, but the bond comes out tangled: she repeats what you said, or you lean on her more than she can carry. Keep the trust, and keep some of the worry for yourself."
+        },
+        "both": {
+          "en": "You both keep the fear private and the connection stays at the coffee machine. Suggest the lunch yourself this week, and say plainly why you want it."
+        }
+      },
+      "jungian": {
+        "en": "Projection is what the psyche does with a fear it cannot hold: it lands on the managers, the emails, every closed door. Meeting someone who carries the same fear takes some of that projection back, because now it is shared and spoken. The risk is participation mystique, two people merging into one mood until neither can tell whose fear is whose."
+      }
+    },
+    {
+      "first": "cups02",
+      "second": "m18",
+      "title": {
+        "en": "When the rota changes"
+      },
+      "keywords": {
+        "en": [
+          "Closeness thinned by distance",
+          "Stories in the gaps",
+          "Jealousy without evidence",
+          "Trust turning to guesswork"
+        ]
+      },
+      "summary": {
+        "en": "A year of easy closeness with your partner is the ground you stand on. Then they start night shifts, you pass each other in the hallway, and you fill the gaps with stories: a new name in their messages, the shower they take the moment they get in. Nothing has happened, but trust is turning into guesswork."
+      },
+      "negative": {
+        "en": "Jealousy built on guesses can do the damage that real betrayal would. You test and question until the person you love feels accused of something they never did."
+      },
+      "advice": {
+        "en": "Ask directly about the thing that bothers you, once, at a calm moment. Then plan one evening a week that the rota cannot touch."
+      },
+      "reversed": {
+        "first": {
+          "en": "The closeness was already shaky, and the new distance turns that unease into suspicion faster. Look at what was unresolved before the rota changed."
+        },
+        "second": {
+          "en": "The bond holds, and the doubts stay in your head rather than in the room. You feel them as restless sleep and odd dreams; say them before they harden."
+        },
+        "both": {
+          "en": "Unease on both sides goes unsaid, and you live like careful flatmates. Sit down together with the rota and choose your next free evening now."
+        }
+      },
+      "jungian": {
+        "en": "In a close couple each partner carries the other's projections, and when contact thins those projections grow. The shadow here is your own capacity to drift, placed onto a partner who is simply tired. Trust between two people is won back from the unconscious again and again, not given once. The task is to keep checking the image against the real person in the kitchen."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents08",
+      "title": {
+        "en": "Portuguese for a racing mind"
+      },
+      "keywords": {
+        "en": [
+          "Anxiety without a cause",
+          "Twenty minutes a night",
+          "Repetition as a handrail",
+          "Containing, not suppressing"
+        ]
+      },
+      "summary": {
+        "en": "A season of shapeless anxiety, the kind with no single cause, has left your thoughts racing every evening. You start learning Portuguese, twenty minutes a night with a workbook, and the careful repetition gives the racing mind something to hold. The worry does not vanish, but it learns to sit beside the work."
+      },
+      "negative": {
+        "en": "Work can become a hiding place. If you study only to avoid feeling, you will need more and more of it, and the anxiety waits for the first night off."
+      },
+      "advice": {
+        "en": "Keep the twenty minutes, and once a week spend another twenty simply noticing what you feel. Both count."
+      },
+      "reversed": {
+        "first": {
+          "en": "The anxiety is denied, so you throw yourself into the study with a grim, compulsive edge. Ease off and ask what you are running from."
+        },
+        "second": {
+          "en": "The worry is clear enough, but you cannot settle to the work, and the workbook gathers dust. Start with five minutes and stop there."
+        },
+        "both": {
+          "en": "The unease stays vague and the practice never takes: half a chapter and a forgotten app. Pick one small daily task and tie it to your evening tea."
+        }
+      },
+      "jungian": {
+        "en": "Repetitive work steadies the ego the way ritual once did, giving body and attention a rhythm the psyche can rest on. Steady practice contains what would otherwise flood. The point is containment, not suppression: the fear still gets felt, but from a seat rather than from underneath it."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m18",
+      "title": {
+        "en": "The same bar for an hour"
+      },
+      "keywords": {
+        "en": [
+          "Very good and very tired",
+          "Practice on autopilot",
+          "Dreams of forgotten exams",
+          "Who you play for"
+        ]
+      },
+      "summary": {
+        "en": "Years of careful, hours-long practice at the piano have made you very good and very tired. Lately the practice has started to blur: you play the same bar for an hour without hearing it, dream of exams you forgot, and wonder why you ever started. Discipline pursued for its own sake has drifted into a joyless daze."
+      },
+      "negative": {
+        "en": "Pushing harder will not clear it. More hours on autopilot feed the sense of unreality, and your love of the music gets buried under the routine."
+      },
+      "advice": {
+        "en": "Play one piece this week purely for pleasure, badly if you like. Ask yourself who you have been practising for."
+      },
+      "reversed": {
+        "first": {
+          "en": "The discipline was already empty, kept up for a teacher or a parent, and the confusion is that cost surfacing. Name whose standard you are meeting."
+        },
+        "second": {
+          "en": "The practice holds, and the doubts show up only as restless sleep. Treat the dreams as questions worth answering."
+        },
+        "both": {
+          "en": "Practice slips and the doubts stay unspoken, so the piano stays closed for weeks. Open it, play something you loved at twelve, and stop when it stops being fun."
+        }
+      },
+      "jungian": {
+        "en": "When effort serves only ambition, the unconscious withdraws its interest and the work goes grey. Dreams of forgotten exams show the old fear behind the drive. The psyche is asking about meaning, not technique. Remembering why you loved the work in the first place reconnects the craft to its source."
+      }
+    }
+  ]
+}

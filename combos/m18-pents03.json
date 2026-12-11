@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents03",
+      "title": {
+        "en": "Fixing lamps at the library"
+      },
+      "keywords": {
+        "en": [
+          "Hands that want work",
+          "The Saturday repair café",
+          "A mood finding a task",
+          "Learning from the electrician"
+        ]
+      },
+      "summary": {
+        "en": "A restless feeling has dogged you for months, as if your hands want something your desk job does not give. Following it, you turn up at the Saturday repair café in the library and find yourself fixing lamps beside a retired electrician. The vague longing finds a task and a team."
+      },
+      "negative": {
+        "en": "One good Saturday can be mistaken for a vocation, and you overcommit. Or you hang back as the helper and never let anyone see what you can do."
+      },
+      "advice": {
+        "en": "Go back next Saturday and ask the electrician to show you one thing properly. Tell him what you would like to learn."
+      },
+      "reversed": {
+        "first": {
+          "en": "The restlessness is ignored and you join out of duty, sorting screws. Ask for the work that actually draws you."
+        },
+        "second": {
+          "en": "You follow the urge, but the team is awkward or the work dull at first. Give it three sessions before deciding."
+        },
+        "both": {
+          "en": "The longing stays vague and the Saturdays stay empty. Look up one local workshop this evening and send them an email."
+        }
+      },
+      "jungian": {
+        "en": "Restless hands often point to sensation, the function of the body and of things, neglected in a life of screens. Its call arrives as a mood because it has no other voice. Real work alongside others gives it a form. Craft joins the inner life to the outer world through skill, which is why it settles what talking cannot."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m18",
+      "title": {
+        "en": "Who wrote which section"
+      },
+      "keywords": {
+        "en": [
+          "A good term together",
+          "Rumours before the deadline",
+          "Shared work turning murky",
+          "Agreeing it in writing"
+        ]
+      },
+      "summary": {
+        "en": "Your study group has worked well all term, sharing notes and splitting the dissertation reading. As the deadline nears, things go murky: one section looks copied from another, a rumour says someone complained to the tutor, and nobody is sure who wrote what. Good shared work slides into suspicion."
+      },
+      "negative": {
+        "en": "Suspicion spreads fastest where nobody checks. Acting on a rumour, by cutting someone out or reporting them, can wreck a term's good work."
+      },
+      "advice": {
+        "en": "Call a short meeting and agree in writing who wrote which section. Take anything that worries you straight to the tutor."
+      },
+      "reversed": {
+        "first": {
+          "en": "The teamwork was weaker than it looked, with one person carrying the rest, and the murk now exposes it. Name the imbalance kindly."
+        },
+        "second": {
+          "en": "The group holds, and the doubts stay minor, a few crossed wires. Clear them up in a message before they grow."
+        },
+        "both": {
+          "en": "The group goes quiet and everyone works alone, suspicious and tired. Suggest one last session in the library and bring biscuits."
+        }
+      },
+      "jungian": {
+        "en": "People who work closely develop something like a shared unconscious, and a mood spreads through them quickly. Under deadline pressure each person's fear of being found lacking gets projected onto the others. The rumour is that projection made public. Checking facts together takes it back."
+      }
+    }
+  ]
+}

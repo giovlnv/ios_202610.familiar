@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "cups03",
+      "title": {
+        "en": "Pulled out to the birthday"
+      },
+      "keywords": {
+        "en": [
+          "Winter gloom loosening",
+          "Company against brooding",
+          "The friend who insists",
+          "Laughter that brings you back"
+        ]
+      },
+      "summary": {
+        "en": "Since the clocks went back you have been low for no reason you can name, skipping texts and sleeping badly. A friend insists you come to her birthday, and two hours of daft stories in a crowded kitchen do what weeks of brooding could not. The mood does not vanish, but it loosens among people who know you."
+      },
+      "negative": {
+        "en": "The party can become a mask. You play the funny one all evening and go home feeling worse, because nobody saw the part of you that needed company."
+      },
+      "advice": {
+        "en": "Say yes to the next invitation, and tell one friend there the honest version of how the winter has been."
+      },
+      "reversed": {
+        "first": {
+          "en": "The low mood is buried rather than faced, and you go to the gathering wearing a grin. It helps for the evening; name the gloom to someone before it settles back."
+        },
+        "second": {
+          "en": "You are ready to come out of the slump, but the group does not quite meet you: plans fall through, or the evening feels forced. Ask one friend for a quieter meal instead."
+        },
+        "both": {
+          "en": "The gloom stays private and the invitations go unanswered, so the winter closes in. Reply to one message today with a time and a place."
+        }
+      },
+      "jungian": {
+        "en": "A mood can take over the ego, so that a person is in the mood rather than having it. Company works against that possession by giving the feeling function, the part that values and relates, something outside itself to attach to. Laughter with friends is not avoidance when it brings you back into contact; it becomes avoidance when the cheerful public face does all the talking."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "m18",
+      "title": {
+        "en": "Replaying the wedding seating plan"
+      },
+      "keywords": {
+        "en": [
+          "Glow that turns sour",
+          "Slights found at 2am",
+          "Belonging, then exclusion",
+          "A mood, not a verdict"
+        ]
+      },
+      "summary": {
+        "en": "Your cousin's wedding is all toasts and dancing, and you join in gladly. On the drive home the glow turns: you replay who sat where, the speech that did not mention you, the aunt who looked away. By morning a happy day has become a story about being left out."
+      },
+      "negative": {
+        "en": "A vague impression can harden into a family grievance. Acting on it with a cold message or a skipped visit creates the very distance you imagined."
+      },
+      "advice": {
+        "en": "Wait three days before saying anything about the wedding. Then ask one relative how the day looked from their side."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration was already strained, smiles over old tension, and the doubts afterwards have something real to grip. Separate what actually happened from what you added in the small hours."
+        },
+        "second": {
+          "en": "The good day stays good, and the stray worries fade before they take hold. A small hurt might still be worth mentioning, calmly, rather than buried."
+        },
+        "both": {
+          "en": "The day felt flat and you keep your unease to yourself, so the family drifts a little further apart without a word. Send the couple a warm note this week anyway."
+        }
+      },
+      "jungian": {
+        "en": "After intense togetherness the psyche often swings the other way; Jung called such reversals enantiodromia, a thing turning into its opposite. The belonging of the dance gives way to an equal feeling of exclusion. Neither is the whole truth. Seeing the swing as a swing keeps the ego from treating a midnight mood as a verdict on the family."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents11",
+      "title": {
+        "en": "Lessons in an empty car park"
+      },
+      "keywords": {
+        "en": [
+          "Years on the bus",
+          "Dreams of runaway cars",
+          "Fear as something to study",
+          "A patient instructor"
+        ]
+      },
+      "summary": {
+        "en": "Fear of driving has kept you on buses for years, and lately it has crept into dreams of runaway cars. You book a block of lessons with a patient instructor and start slowly, in an empty supermarket car park on Sunday mornings. The fear becomes something to study, one mirror check at a time."
+      },
+      "negative": {
+        "en": "Eagerness can make you rush, then quit. Expecting to feel fearless by the third lesson sets you up to think you have failed when the nerves return."
+      },
+      "advice": {
+        "en": "Book the next five lessons now, so the decision is already made. Practise once with a calm friend between them."
+      },
+      "reversed": {
+        "first": {
+          "en": "Pushed-down fear makes you treat the lessons lightly and skip the hard parts. Tell the instructor what scares you most."
+        },
+        "second": {
+          "en": "Courage gets you to the first lesson, then the learning stalls: cancelled lessons, too much caution. Being bad at it for a while is part of the course."
+        },
+        "both": {
+          "en": "The fear stays quiet and the lessons stay unbooked. Ring a driving school this week and ask about a first hour."
+        }
+      },
+      "jungian": {
+        "en": "A fear that turns up in dreams is the unconscious offering it up to be worked on. Learning a practical skill lets the ego meet it through sensation, the function of hands, eyes and timing. The beginner's attitude, curious and unashamed, belongs to the child archetype: the readiness to start before you feel ready."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m18",
+      "title": {
+        "en": "A psychology course gets personal"
+      },
+      "keywords": {
+        "en": [
+          "Notes in three colours",
+          "Your mother in chapter four",
+          "Labels instead of feelings",
+          "Letting feeling catch up"
+        ]
+      },
+      "summary": {
+        "en": "You start an evening course in psychology, keen and organised, with notes in three colours. Halfway through the term the reading turns personal: you recognise your mother in one chapter and yourself in the next, and lie awake labelling every memory. Curious study has opened a door onto material you were not ready for."
+      },
+      "negative": {
+        "en": "Half-learnt terms can become a new way to get lost. Labelling yourself and your family from a textbook breeds false certainty and fresh worry."
+      },
+      "advice": {
+        "en": "Keep the course for learning, and take the personal questions to someone you trust. One chapter a week is enough."
+      },
+      "reversed": {
+        "first": {
+          "en": "The enthusiasm was already scattered across too many courses, and the overwhelm follows. Drop all but this one."
+        },
+        "second": {
+          "en": "The study goes on, and the stirred feelings stay mild, a few thoughtful evenings. Note them in the margin and keep going."
+        },
+        "both": {
+          "en": "The course lapses and what it stirred stays unspoken. Tell one friend what the reading brought up, then decide calmly whether to go back next term."
+        }
+      },
+      "jungian": {
+        "en": "Learning about the psyche activates it: reading about complexes, knots of feeling, wakes your own. The eager student wants to master the material, but some of it has to be lived, not learnt. Understanding the unconscious only through concepts keeps it at arm's length. The answer is to let feeling catch up with what thinking has read."
+      }
+    }
+  ]
+}

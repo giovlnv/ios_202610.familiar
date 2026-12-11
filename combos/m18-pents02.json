@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents02",
+      "title": {
+        "en": "Two jobs and a knot"
+      },
+      "keywords": {
+        "en": [
+          "Busyness against unease",
+          "Keeping everything in the air",
+          "A spreadsheet of who owes what",
+          "One ball dropped on purpose"
+        ]
+      },
+      "summary": {
+        "en": "Weeks of anxious mornings, a knot in your stomach you cannot explain, have left you unsure of everything. You answer it by keeping busy: two part-time jobs, the school run, a spreadsheet of who owes what. Juggling becomes the way you stay upright, and some days it even feels light."
+      },
+      "negative": {
+        "en": "Constant juggling can hide the feeling instead of handling it. You keep everything in the air so that you never have to stop and notice what the knot is about."
+      },
+      "advice": {
+        "en": "Drop one commitment for a fortnight. Use the gap to sit quietly once and listen to what the worry says."
+      },
+      "reversed": {
+        "first": {
+          "en": "The anxiety is pushed so far down that you think you are fine, just busy. Check whether you can sit still for ten minutes."
+        },
+        "second": {
+          "en": "You feel the unease, but the juggling slips: a missed pick-up, a double booking. Ask someone to take one thing off you for a while."
+        },
+        "both": {
+          "en": "Nobody hears about the worry and the schedule stays frantic, a treadmill with no end. Cancel one thing this week and do nothing with the hour."
+        }
+      },
+      "jungian": {
+        "en": "Busyness is one of the ego's oldest defences against the unconscious: movement keeps the moods from catching up. The knot is a message that wants a hearing, and the juggling keeps you out of earshot. Real balance includes the inner side, not only the diary, and that means ten minutes of listening as well as ten tasks."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "m18",
+      "title": {
+        "en": "Living out of two flats"
+      },
+      "keywords": {
+        "en": [
+          "Two cities, one week",
+          "Agility wearing thin",
+          "Waking unsure where you are",
+          "A centre you carry"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have split your week between your partner's city and your own: two flats, two sets of friends, trains on Thursdays. It worked through sheer agility, but lately you wake unsure which bed you are in and feel at home in neither. Keeping two lives balanced has blurred into a sense of living nowhere."
+      },
+      "negative": {
+        "en": "The arrangement can drift on because nobody wants to choose. Meanwhile a vague homesickness grows, and your moods swing with every timetable."
+      },
+      "advice": {
+        "en": "Sit down together this week and talk about where you see yourselves in a year. Keep one fixed weekly routine in each place."
+      },
+      "reversed": {
+        "first": {
+          "en": "The balancing was already shaky, with trains missed and plans changed, and the disorientation arrives faster. Simplify the timetable before it simplifies itself."
+        },
+        "second": {
+          "en": "The juggling holds, and the unease surfaces only as the odd strange morning. Notice when it happens; Sundays may be the giveaway."
+        },
+        "both": {
+          "en": "The arrangement stalls and nobody says how tired they are of it. Book one long weekend in the same place, together, and talk there."
+        }
+      },
+      "jungian": {
+        "en": "The psyche needs a centre, what Jung called the Self, and outer life usually gives it a place to anchor. Splitting your days between two homes can leave the ego without a fixed point, and waking unsure where you are is the body saying so. Finding a centre may not mean choosing a city; it may mean choosing a ritual you keep in both."
+      }
+    }
+  ]
+}

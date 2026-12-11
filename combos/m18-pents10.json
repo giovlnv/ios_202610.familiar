@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents10",
+      "title": {
+        "en": "Asking about your father's pension"
+      },
+      "keywords": {
+        "en": [
+          "A dread never raised",
+          "Siblings with the same fear",
+          "Shared family business",
+          "Old roles at the table"
+        ]
+      },
+      "summary": {
+        "en": "Worry about your father's finances has hung over you for months, a vague fear you never raised. At a family lunch you finally ask, and your siblings admit they share it; together you start a plan for his house and pension. A private dread becomes shared family business."
+      },
+      "negative": {
+        "en": "Family plans can stir up old roles, the responsible one and the absent one. If the meetings become a stage for old rivalries, the practical work stalls."
+      },
+      "advice": {
+        "en": "Agree one task each before you leave the table. Include your father in the conversation as well as the decisions."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry was never voiced, so it surfaces as a row at the lunch instead of a question. Apologise, and ask again calmly."
+        },
+        "second": {
+          "en": "You raise the fear, but the family comes together only on the surface: promises, no plan. Set a date to look at the papers."
+        },
+        "both": {
+          "en": "The worry stays private and the family stays scattered, each in their own world. Message your siblings this week and suggest a call."
+        }
+      },
+      "jungian": {
+        "en": "A family has a psyche of its own, with shared fears that each member carries alone. Speaking the fear out loud turns a scattered, unconscious worry into conscious cooperation. The family is the first container of the psyche; here its adult members renew it on their own terms."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m18",
+      "title": {
+        "en": "Taking over the family firm"
+      },
+      "keywords": {
+        "en": [
+          "Three generations of clients",
+          "Dreams of empty offices",
+          "Whose life is this",
+          "An inheritance made your own"
+        ]
+      },
+      "summary": {
+        "en": "The family firm has passed from your grandfather to your mother and now to you, with its old clients and Friday drinks. Taking it on, you sleep badly, dream of empty offices, and cannot tell whether you want the life or only the inheritance. Solid tradition has led into a private uncertainty about whose life this is."
+      },
+      "negative": {
+        "en": "Duty to the family can drown out your own question. Pushing on without asking it can mean years of running something you quietly resent."
+      },
+      "advice": {
+        "en": "Keep a note for one week of what you enjoy in the work and what you do only for the family. Talk it over with your mother."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inheritance was already fraught, with resentful siblings or messier books than anyone said, and the unease has a basis. Go through the accounts with someone independent."
+        },
+        "second": {
+          "en": "You take it on willingly and the doubts stay small, the usual nerves of a new role. Give them a hearing anyway."
+        },
+        "both": {
+          "en": "The handover stalls and nobody says why, while the office runs on habit. Arrange a proper sit-down with your mother and set a date."
+        }
+      },
+      "jungian": {
+        "en": "Inheriting a role can mean inheriting a family's unlived life too, the hopes a parent placed on the next generation. Children often carry what their parents left unlived. The dreams of empty offices ask whether you are filling the firm or yourself. Telling the two apart is the first step towards making the inheritance your own."
+      }
+    }
+  ]
+}
