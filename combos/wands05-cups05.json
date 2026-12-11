@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "cups05",
+      "title": {
+        "en": "Friction that drains the heart"
+      },
+      "keywords": {
+        "en": [
+          "Community squabbles",
+          "Quiet resentment",
+          "Rules left behind"
+        ]
+      },
+      "summary": {
+        "en": "Small disputes in the local club turn petty and personal. The noise of daily friction keeps you from seeing how tired you are. You sit in the corner, feeling the weight of everyone's expectations."
+      },
+      "negative": {
+        "en": "The constant arguing stops you from enjoying the hobby you joined. You stay in the room but stop caring about the outcome."
+      },
+      "advice": {
+        "en": "Leave the meeting early if the voices get too loud. Drink some water and breathe."
+      },
+      "reversed": {
+        "first": {
+          "en": "The club's noise stays inside your head. You nod along to the complaints but feel them in your chest. The sadness comes from holding it all in silence."
+        },
+        "second": {
+          "en": "The arguments happen but you do not take them to heart. You walk away from the noise and keep your own peace. The loss is small and easy to ignore."
+        },
+        "both": {
+          "en": "You avoid the club entirely. The silence outside is heavier than the noise inside. Go back tomorrow and ask one simple question."
+        }
+      },
+      "jungian": {
+        "en": "The ego is the part of you that needs to win every minor argument. It hides the shadow's insecurity behind a mask of lively competition. You clash with the neighbours to prove your place. The risk is that you exhaust yourself defending a small position."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "wands05",
+      "title": {
+        "en": "Grief that sparks movement"
+      },
+      "keywords": {
+        "en": [
+          "Bill disputes",
+          "Physical restlessness",
+          "Turning towards action"
+        ]
+      },
+      "summary": {
+        "en": "A mistake in the monthly accounts leaves you short. You stare at the missing money and feel the sting of the error. The shock pushes you to call three separate banks."
+      },
+      "negative": {
+        "en": "You panic over the small gap in the budget. The stress makes your hands shake as you sign the papers."
+      },
+      "advice": {
+        "en": "Write down the exact amount you need. Make the phone call before the office closes."
+      },
+      "reversed": {
+        "first": {
+          "en": "You pretend the bill is fine but worry at night. The money problem stays hidden from your partner. The anxiety keeps you pacing the floor."
+        },
+        "second": {
+          "en": "You accept the loss but do not have the strength to fix it. The drive is there but it feels heavy. You move slowly to sort the papers."
+        },
+        "both": {
+          "en": "You delay the call until next week. The uncertainty stalls your whole week. Open the envelope and read the number aloud."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that you are not good with numbers. It shows up as a sudden burst of physical activity when the money runs low. You fight the anxiety with busy work. The gift is learning to trust your own hands to fix the mistake."
+      }
+    }
+  ]
+}

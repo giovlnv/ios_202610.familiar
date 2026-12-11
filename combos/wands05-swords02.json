@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "swords02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords02",
+      "title": {
+        "en": "Noise fading to silence"
+      },
+      "keywords": {
+        "en": [
+          "Playful friction",
+          "Defensive stalemate",
+          "Choosing the quiet room"
+        ]
+      },
+      "summary": {
+        "en": "You keep a small room for yourself where the family can visit, but the daily chatter and playful bickering eventually wear you down. The noise becomes too much, so you close the door and refuse to answer the phone. You sit in the silence, protecting your peace by shutting everyone out."
+      },
+      "negative": {
+        "en": "The play turns into pettifogging disputes over small things. You retreat into a cold silence that feels like a rejection rather than a rest."
+      },
+      "advice": {
+        "en": "Set a clear time limit for the gathering. Leave while the mood is still light."
+      },
+      "reversed": {
+        "first": {
+          "en": "The bickering stays inside your head. You replay the same playful arguments in your mind, unable to let them go, while the room outside remains empty."
+        },
+        "second": {
+          "en": "You step out of the noise, but your retreat is hesitant. You keep one eye on the door, waiting for someone to interrupt your quiet moment."
+        },
+        "both": {
+          "en": "The internal noise and the external retreat both feel stuck. You pace around the living room, too tired to fight and too guarded to rest. Put down the phone and sit still for five minutes."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a mask of the playful sibling to keep the family dynamic alive. This public face hides a deep need for solitude to recharge. The risk is that the performance becomes exhausting, and the person forgets how to be alone without feeling lonely."
+      }
+    },
+    {
+      "first": "swords02",
+      "second": "wands05",
+      "title": {
+        "en": "Stalemate sparking conflict"
+      },
+      "keywords": {
+        "en": [
+          "Refused choice",
+          "Friction over money",
+          "Forcing the issue"
+        ]
+      },
+      "summary": {
+        "en": "You have refused to decide which parent gets the family house, keeping the decision locked inside. Now the siblings are arguing over the sale price and who pays for the repairs. The quiet avoidance has broken into open competition over the assets."
+      },
+      "negative": {
+        "en": "The refusal to choose makes the eventual decision feel like a loss for everyone. You rush the process, and the small disputes over money turn into lasting grudges."
+      },
+      "advice": {
+        "en": "Write down the three most important values for the sale. Share them with your siblings before the next meeting."
+      },
+      "reversed": {
+        "first": {
+          "en": "The indecision is hidden from the family. You pretend to be ready to sell, but you are secretly delaying the process, causing confusion about the timeline."
+        },
+        "second": {
+          "en": "The siblings want to move forward, but their arguments are half-hearted. They are bickering about trivial details to avoid the real decision about the house."
+        },
+        "both": {
+          "en": "The whole family is stuck in a private, unspoken standoff. No one is fighting openly, but no one is moving either. Pick one sibling to lead the conversation."
+        }
+      },
+      "jungian": {
+        "en": "The shadow appears as the unspoken resentment that builds when a choice is delayed. By refusing to engage with the material reality of the inheritance, you project your anxiety onto your siblings. The gift is that the conflict eventually forces a clearer view of what you truly value."
+      }
+    }
+  ]
+}

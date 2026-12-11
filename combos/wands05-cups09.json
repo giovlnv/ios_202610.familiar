@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "cups09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "cups09",
+      "title": {
+        "en": "Friction that secures a profit"
+      },
+      "keywords": {
+        "en": [
+          "Petty disputes",
+          "Secure future",
+          "Order from chaos"
+        ]
+      },
+      "summary": {
+        "en": "You run a small business where the team argues over every small detail. Rules get dropped and the friction turns personal, with everyone fighting to hurt rather than to win. Yet this messy contest forces you to order the whole operation, turning the scramble into a secure profit."
+      },
+      "negative": {
+        "en": "The petty arguments consume your attention without producing anything new. You end up exhausted by the lack of a plan, with the profit vanishing into the noise."
+      },
+      "advice": {
+        "en": "Settle the disputes quickly and focus on the final tally. Keep the rules clear so the friction serves the work, not your pride."
+      },
+      "reversed": {
+        "first": {
+          "en": "The disputes are blocked inside, so the team avoids conflict but also avoids progress. You have the secure profit in view, but the hidden tension keeps the business fragile."
+        },
+        "second": {
+          "en": "The business is stable and successful, but the satisfaction feels delayed or thin. You have the profit, yet you cannot quite enjoy it because the internal friction is unresolved."
+        },
+        "both": {
+          "en": "The whole business feels stalled, with the disputes turned inward and the profit unclaimed. Talk to your team about the hidden tensions to unstick the work."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to integrate the competing drives of the will into a single direction. The gift is that you learn to shape these conflicting forces into a coherent whole, but the risk is that the ego inflates by claiming victory without true understanding of the team's needs."
+      }
+    },
+    {
+      "first": "cups09",
+      "second": "wands05",
+      "title": {
+        "en": "Pleasure that invites competition"
+      },
+      "keywords": {
+        "en": [
+          "Well-earned rest",
+          "Creative friction",
+          "Testing the wish"
+        ]
+      },
+      "summary": {
+        "en": "You have finished the hard work on your creative project and now enjoy a well-earned break. The pleasure draws you in, but the desire to share or improve the work pulls you towards a new contest with other creators. This friction keeps your will alive, ensuring the hobby does not become a passive habit."
+      },
+      "negative": {
+        "en": "The comfort lulls you to sleep, so you stop pushing the work forward. You stay in the pleasure zone and avoid the necessary struggle that would make the project truly yours."
+      },
+      "advice": {
+        "en": "Take your rest, but set a date to return to the fray. Let the competition sharpen your skill, not your jealousy."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pleasure is turned inward, so you enjoy the project in isolation. The competition feels distant or blocked, leaving the work feeling safe but untested."
+        },
+        "second": {
+          "en": "The project is complete and satisfying, but the competition is delayed or too little. You have the wish fulfilled, yet the external contest has not yet begun to challenge you."
+        },
+        "both": {
+          "en": "The whole creative process feels private and stalled, with the pleasure unshared and the contest unstarted. Share your work with one trusted peer to break the isolation."
+        }
+      },
+      "jungian": {
+        "en": "The shadow hides the fear that without the work you are nothing, so you cling to satisfaction to avoid facing that void. The gift is that you allow yourself to rest and feel whole, but the risk is that you use pleasure as a defence against the vulnerability of being challenged again."
+      }
+    }
+  ]
+}

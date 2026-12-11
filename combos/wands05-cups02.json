@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "cups02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "cups02",
+      "title": {
+        "en": "Friction in the study group"
+      },
+      "keywords": {
+        "en": [
+          "Competitive curiosity",
+          "Heart-to-heart talks",
+          "Learning through debate"
+        ]
+      },
+      "summary": {
+        "en": "You sit among peers who test each other's ideas with lively debate. The friction of their differing views keeps the group alert and stops anyone from settling for easy answers. This shared struggle draws you together, turning the noise into a genuine connection over your work."
+      },
+      "negative": {
+        "en": "The constant arguing can exhaust you before you finish a single project. You might mistake the heat of the argument for the depth of your understanding."
+      },
+      "advice": {
+        "en": "Write down one question you want to explore this week. Ask your study partner to challenge only that specific point."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your own doubts stay hidden while you nod along in the group. The debate continues outside, but the real learning happens in your quiet head. You feel the pull to join them, but the spark is delayed."
+        },
+        "second": {
+          "en": "The group argues loudly, but the bond between you feels thin. You want to connect over the work, but the other person is distracted or distant. The enthusiasm is there, but it does not land."
+        },
+        "both": {
+          "en": "The debate feels forced and the connection feels hollow. You are all going through the motions of studying and caring without the real spark. Put your notes on the table and suggest a simple walk instead."
+        }
+      },
+      "jungian": {
+        "en": "The conscious mind and the unconscious mind are sparring for control of your focus. This internal contest is necessary to find a new way of seeing the material. If you let the debate become a war, you lose the playful curiosity that makes learning feel alive."
+      }
+    },
+    {
+      "first": "cups02",
+      "second": "wands05",
+      "title": {
+        "en": "Splitting the rent bill"
+      },
+      "keywords": {
+        "en": [
+          "Unequal partnership",
+          "Scrambling for cash",
+          "Trust tested by money"
+        ]
+      },
+      "summary": {
+        "en": "You share a flat with a roommate you trust, but the bills are causing tension. One of you feels the other is not pulling their weight, and the quiet trust turns into a scramble for every pound. The household becomes a place of petty disputes over who paid for what."
+      },
+      "negative": {
+        "en": "The unresolved resentment makes every small expense feel like a betrayal. You stop talking about money and start keeping score in silence."
+      },
+      "advice": {
+        "en": "Open a separate account for the bills this month. Write down exactly what each person owes and pay it by Friday."
+      },
+      "reversed": {
+        "first": {
+          "en": "The resentment stays inside you while you smile at the kitchen table. You do not say anything about the unpaid bill, so the tension builds quietly. The fight is there, but it has not broken out yet."
+        },
+        "second": {
+          "en": "You argue about the bill, but the other person does not really hear you. The drive is scattered and the dispute goes nowhere. You feel drained by the lack of a clear resolution."
+        },
+        "both": {
+          "en": "The money problem is stuck and neither of you wants to pay the full price to fix it. The flat feels like a stalemate of small complaints. Write the total amount due and put it in the centre of the table."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that fears being taken advantage of in a close relationship. This fear makes you treat your roommate like an opponent rather than a partner. You can heal this by admitting your suspicion out loud and seeing if it holds true."
+      }
+    }
+  ]
+}

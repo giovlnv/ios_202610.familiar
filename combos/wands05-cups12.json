@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "cups12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "cups12",
+      "title": {
+        "en": "Friction finding its shape"
+      },
+      "keywords": {
+        "en": [
+          "Creative friction",
+          "Testing the dream",
+          "Shaping the vision"
+        ]
+      },
+      "summary": {
+        "en": "The creative project is in the messy middle, where several people offer conflicting ideas and the work feels unfinished. This friction is not waste; it is the heat that builds your vision into something real. You move from scattered effort towards a clear proposal that finally gives the work its direction."
+      },
+      "negative": {
+        "en": "Keeping the argument with your own tools makes the spark go out. The lack of a plan leaves you running on tired legs."
+      },
+      "advice": {
+        "en": "Pick one idea and test it against the others. Write the proposal while the heat is still rising."
+      },
+      "reversed": {
+        "first": {
+          "en": "The competition turns inward, and you criticise your own drafts instead of finishing them. The vision arrives, but it feels thin because you refused to play the game honestly."
+        },
+        "second": {
+          "en": "The work stays in the scramble phase, and your proposal gets stuck in your head. You have the dream, but the hesitation stops you from sending it out."
+        },
+        "both": {
+          "en": "The project stalls in private doubt, with no external pressure to move. Sit down and write the first sentence of the proposal."
+        }
+      },
+      "jungian": {
+        "en": "The ego faces the shadow of its own scattered will. You must integrate the chaotic impulses of the creative process to form a coherent self-image, or risk dissolving into endless distraction. This integration requires you to accept that the mess is part of the whole, not a flaw to be removed."
+      }
+    },
+    {
+      "first": "cups12",
+      "second": "wands05",
+      "title": {
+        "en": "Fantasy meets the family row"
+      },
+      "keywords": {
+        "en": [
+          "Escaping duty",
+          "Family friction",
+          "Vitality returned"
+        ]
+      },
+      "summary": {
+        "en": "Avoidance of responsibility has led you to retreat into a comfortable fantasy. This escape now triggers a row with your family, who demand you show up in the real world. The argument brings a sudden burst of drive that forces you to face the mess."
+      },
+      "negative": {
+        "en": "Using charm to dodge the blame makes the tension snap. The family sees through the manipulation and the trust breaks."
+      },
+      "advice": {
+        "en": "Admit you were hiding. Join the argument with honesty instead of excuses."
+      },
+      "reversed": {
+        "first": {
+          "en": "The escape is blocked, and you are stuck in the family row without a way out. The frustration builds inside because you cannot retreat to your safe space."
+        },
+        "second": {
+          "en": "The row happens, but the drive fades quickly because you are too tired to care. The conflict resolves without any real change in your behaviour."
+        },
+        "both": {
+          "en": "The family tension is kept quiet, and the resentment grows in silence. Speak your truth at the next dinner."
+        }
+      },
+      "jungian": {
+        "en": "The anima masks a fear of being unloved as you are. You project your ideal partner onto your family, but their demands reveal the childish part that refuses to grow up. This confrontation forces you to acknowledge the gap between who you pretend to be and who you actually are."
+      }
+    }
+  ]
+}

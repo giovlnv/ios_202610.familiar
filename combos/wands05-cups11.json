@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "cups11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "cups11",
+      "title": {
+        "en": "Friction leads to a hunch"
+      },
+      "keywords": {
+        "en": [
+          "Disputed bills",
+          "Mental clarity",
+          "Hunches in the noise"
+        ]
+      },
+      "summary": {
+        "en": "You are caught in a petty row over money, perhaps with a partner or colleague who drops the rules to win the argument. The friction of that contest pushes you to pause and listen to a sudden mental hunch about the real cost. You realise the dispute is not worth the attention, and a new insight offers a way out of the scramble."
+      },
+      "negative": {
+        "en": "Letting the argument drag on drains your money until the insight is forgotten. The lack of a plan turns a small dispute into a heavy financial burden."
+      },
+      "advice": {
+        "en": "Write down the one hunch that feels true. Stick to it while the others keep arguing."
+      },
+      "reversed": {
+        "first": {
+          "en": "The row is stuck inside you, a quiet simmer rather than a loud fight. You still get the hunch, but it arrives late and feels less urgent. You miss the chance to use that insight to settle the money issue."
+        },
+        "second": {
+          "en": "The hunch is delayed or turned inward, so you keep fighting the petty dispute without a new idea. You stay in the friction because the insight has not yet arrived to guide you."
+        },
+        "both": {
+          "en": "The dispute is stalled and your hunch is hidden, leaving you in a grey area of uncertainty. You need to voice the hunch aloud to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego is caught in a battle for position, mistaking the noise of conflict for progress. The challenge here is to let the unconscious mind bring a symbol of clarity into the conscious debate. This integration turns the chaotic will into a focused insight, though the ego may resist if it fears losing control of the argument."
+      }
+    },
+    {
+      "first": "cups11",
+      "second": "wands05",
+      "title": {
+        "en": "Sweet promise meets the scramble"
+      },
+      "keywords": {
+        "en": [
+          "Romantic hunches",
+          "Social friction",
+          "Promises under pressure"
+        ]
+      },
+      "summary": {
+        "en": "You meet someone with a gentle, imaginative charm and feel a light romantic hunch. That soft promise soon meets the friction of daily life, where you both compete for space or argue over small details. The initial sweetness is tested by the need to negotiate your separate wills."
+      },
+      "negative": {
+        "en": "Making a promise you cannot keep erodes trust before the relationship deepens. The friction of competing desires can dry out the initial romance quickly."
+      },
+      "advice": {
+        "en": "State your desire clearly and accept that some friction is normal. Do not force the relationship to be perfect right away."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your romantic hunch is blocked or turned inward, so you feel the connection privately but say little. The external friction still happens, but you lack the words to address it with your new partner."
+        },
+        "second": {
+          "en": "The relationship starts with a clear promise, but the friction is delayed or kept private. You avoid the competition, but the unresolved tension builds up behind the scenes."
+        },
+        "both": {
+          "en": "The promise is unspoken and the friction is stalled, leaving you in a state of vague uncertainty. You need to voice your feelings to stop the stagnation."
+        }
+      },
+      "jungian": {
+        "en": "The anima appears as a gentle, imaginative figure who invites you to follow your heart. This invitation leads you into the world of will, where you must confront the shadow of your own competitiveness. The gift is the integration of feeling and action, though the risk is letting the initial fantasy dissolve when reality demands effort."
+      }
+    }
+  ]
+}

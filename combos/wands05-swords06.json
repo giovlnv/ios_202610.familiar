@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "swords06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords06",
+      "title": {
+        "en": "Friction that drags you away"
+      },
+      "keywords": {
+        "en": [
+          "Playful competition",
+          "Autopilot departure",
+          "Carrying the noise"
+        ]
+      },
+      "summary": {
+        "en": "You turn your move into a game of who gets what room and who sets the rules. The contest feels alive, but it hides a drift into habit. You leave the city with all that noise packed in your bag, still arguing in the quiet."
+      },
+      "negative": {
+        "en": "The play turns into a dull routine where you follow the same old arguments. You cross the river without checking what you are carrying, and the baggage weighs you down."
+      },
+      "advice": {
+        "en": "Pack only what you need for the first week. Leave the petty disputes at the door."
+      },
+      "reversed": {
+        "first": {
+          "en": "The competition feels stuck inside your head while you wait for the move. You hold back your real wishes and let the situation stall. The crossing begins, but you do not yet see where you are going."
+        },
+        "second": {
+          "en": "The move happens, but the quiet crossing feels forced and thin. You arrive at the new place but feel disconnected from the people there. The transition lacks the calm it should have."
+        },
+        "both": {
+          "en": "The contest is stalled and the departure is delayed. You are stuck in the friction without moving towards the new home. Write down the one rule that matters and stick to it."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to separate itself from the crowd. You mistake the noise of the group for your own voice, so you carry their opinions into the quiet of the new place. The gift is learning to hear your own will; the risk is losing yourself in the scramble."
+      }
+    },
+    {
+      "first": "swords06",
+      "second": "wands05",
+      "title": {
+        "en": "Old habits spark new motion"
+      },
+      "keywords": {
+        "en": [
+          "Heavy prejudice",
+          "Youthful vitality",
+          "Waking up the mind"
+        ]
+      },
+      "summary": {
+        "en": "You study with a heavy mind, holding onto old ways of thinking that no longer serve you. The lessons feel like a chore, and you move through them on autopilot. Then the friction of new ideas wakes you up, and the work becomes a lively contest of thoughts."
+      },
+      "negative": {
+        "en": "You keep the old prejudices close, so the new knowledge cannot take root. The attention you finally find is scattered, and you fight with the material instead of using it."
+      },
+      "advice": {
+        "en": "Challenge one old belief in your notes today. Let the disagreement spark your interest."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old prejudices are turned inward, so you doubt your own ability to learn. You feel stuck in the past while the lesson moves on. The transition is private and slow."
+        },
+        "second": {
+          "en": "The move towards new drive is delayed or too little. You want to engage with the study, but the spark does not catch. The vitality is there, but it is hard to reach."
+        },
+        "both": {
+          "en": "The old mind is blocked and the new drive is stuck inside. You are not learning and not playing. Talk to one person who understands the subject to unstick the flow."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the scholar is the fear of being wrong. You carry this doubt across the water, letting it sink the boat of your curiosity. The gift is the playful spirit that breaks the shadow; the risk is letting the play become a distraction from the work."
+      }
+    }
+  ]
+}

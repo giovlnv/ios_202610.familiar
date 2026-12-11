@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "cups08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "cups08",
+      "title": {
+        "en": "Dispute that drains the business"
+      },
+      "keywords": {
+        "en": [
+          "Petty disputes",
+          "Quiet departure",
+          "The founder walking away"
+        ]
+      },
+      "summary": {
+        "en": "You run a small shop where the team argues over minor rules and who does what. The friction stops being playful and becomes a drain on your focus. You realise the noise is louder than the profit, so you pack up your side of the counter and leave the business to go your own way."
+      },
+      "negative": {
+        "en": "You stay in the mess because you are afraid of starting over. The daily bickering eats your joy until you resent the work itself."
+      },
+      "advice": {
+        "en": "Calculate if the stress costs more than the income. If it does, walk away this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The arguments are stuck inside your head while the shop runs fine on the outside. You feel the tension but cannot name it, so you stay put and let the quiet dissatisfaction grow."
+        },
+        "second": {
+          "en": "You leave the shop, but you are not sure why or where you are going. The departure feels like running away rather than a clear choice, leaving you with more questions than answers."
+        },
+        "both": {
+          "en": "The internal noise and the external departure are both stalled. You feel trapped in the shop and too tired to move. Write down the one rule that annoys you most and fix it today."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to separate its own identity from the role of the boss. When the team challenges you, you feel the shadow of your insecurity rise. The gift is learning that you are more than the title; the risk is losing yourself entirely in the daily grind, forgetting who you were before the business started."
+      }
+    },
+    {
+      "first": "cups08",
+      "second": "wands05",
+      "title": {
+        "en": "Leaving home to find your voice"
+      },
+      "keywords": {
+        "en": [
+          "Fading ties",
+          "Playful competition",
+          "Siblings finding their own game"
+        ]
+      },
+      "summary": {
+        "en": "You notice your relationship with your siblings has become comfortable but hollow. The shared history no longer brings joy, so you step back to find your own path. You start a new hobby that brings other people into your life, turning the silence into a lively exchange of ideas."
+      },
+      "negative": {
+        "en": "You drift away without telling anyone, hoping they will notice. The lack of communication creates a cold distance that feels like punishment rather than freedom."
+      },
+      "advice": {
+        "en": "Join a club or class this week where you meet new people. Let the fresh social friction replace the old family routine."
+      },
+      "reversed": {
+        "first": {
+          "en": "You stay in the family routine even though you feel empty inside. The decision to leave is delayed, so you keep pretending everything is fine while your heart pulls elsewhere."
+        },
+        "second": {
+          "en": "You leave home, but you bring the old family drama into your new group. You find yourself competing for attention in the same petty ways, unable to break the pattern."
+        },
+        "both": {
+          "en": "You are stuck in the house and too shy to join the new group. The attention is turned inward, leaving you isolated in both places. Call one sibling to suggest a simple coffee."
+        }
+      },
+      "jungian": {
+        "en": "Individuation is the process of becoming a whole person by separating from the group. You stop playing the role your family expects and start acting on your own desires. This shift can feel lonely at first, but it is necessary for your growth as you discover who you are outside the family unit."
+      }
+    }
+  ]
+}

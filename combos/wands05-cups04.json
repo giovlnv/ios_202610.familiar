@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "cups04",
+      "title": {
+        "en": "Friction that drains the will"
+      },
+      "keywords": {
+        "en": [
+          "Moving house stress",
+          "Exhaustion from the scramble",
+          "Reluctance to unpack"
+        ]
+      },
+      "summary": {
+        "en": "The daily friction of the move leaves you feeling heavy and uninterested in the new space. You wrestle with boxes and compete with your partner over who packs what, until the scramble feels like a burden. You sit on the floor of an empty room, too tired to look at what the city has to offer."
+      },
+      "negative": {
+        "en": "The constant jostling for space and control drains your enthusiasm until the new home feels like a burden. You stop noticing the good aspects of the area because you are too busy surviving the logistics."
+      },
+      "advice": {
+        "en": "Take one evening to do nothing but sit in the main room. Let the boxes wait and let the competition stop so you can see the space clearly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The move feels stalled, as if the boxes are piled up but no one is lifting them. You are holding back your attention, so the move drags on and the weariness sets in without any real progress."
+        },
+        "second": {
+          "en": "The move happens, but you arrive with a sense of apathy that keeps you inside. You miss the chance to explore the new neighbourhood because you are too withdrawn to engage."
+        },
+        "both": {
+          "en": "The whole move is quiet and stuck, with everyone avoiding the hard work and the new place feeling hollow. Start by clearing one single shelf to break the inertia."
+        }
+      },
+      "jungian": {
+        "en": "The ego is caught in a conflict between its desire for autonomy and its need for connection. The friction of the move forces you to negotiate your boundaries, which can lead to a deeper understanding of how you relate to others. However, if you stay in the fight, you risk losing touch with your own feelings."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "wands05",
+      "title": {
+        "en": "Boredom that sparks a fight"
+      },
+      "keywords": {
+        "en": [
+          "Stagnant study routine",
+          "Frustration with peers",
+          "Seek new challenge"
+        ]
+      },
+      "summary": {
+        "en": "You have sat at your desk for weeks, bored with the same material and missing the chance to learn something new. The quiet brooding turns into irritation when your study group starts to disagree on the approach. You join the argument not because you care about the topic, but because you need some action."
+      },
+      "negative": {
+        "en": "Your apathy makes you passive until the noise of the group pushes you into a petty dispute. You end up fighting for attention rather than focusing on the skill you want to master."
+      },
+      "advice": {
+        "en": "Step away from the group and spend an hour on a small project of your own. Reclaim your focus before you let the group's noise dictate your pace."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your boredom is internal, so you withdraw from the study group instead of engaging. The lack of external friction means you stay stuck in your own head, missing the chance to learn through discussion."
+        },
+        "second": {
+          "en": "You leave the quiet study session and join the group, but the friction feels chaotic and distracting. You are too restless to concentrate, so the argument adds to your confusion rather than helping."
+        },
+        "both": {
+          "en": "You sit in a quiet corner while the group argues nearby, feeling neither interested nor involved. Ask a specific question about the text to get a reply."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the boredom that you hide behind a calm study routine. It waits for a trigger to erupt as conflict, revealing that you are not truly engaged with the material. Recognising this lets you choose a challenge that actually excites you, turning passive resentment into active choice."
+      }
+    }
+  ]
+}

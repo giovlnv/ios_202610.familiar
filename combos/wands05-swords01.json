@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands05",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords01",
+      "title": {
+        "en": "Friction that sparks clear truth"
+      },
+      "keywords": {
+        "en": [
+          "Creative friction",
+          "Testing desires",
+          "Surfaced emotion",
+          "Playful clarity"
+        ]
+      },
+      "summary": {
+        "en": "You juggle several creative ideas pulling you in varying directions. This inner debate is not a problem to solve but a way to find out which project truly matters to you. The friction eventually sharpens into a sudden burst of clarity about what you want to create next."
+      },
+      "negative": {
+        "en": "Scattering attention across too many hobbies means you finish nothing. The constant switching leaves you feeling drained rather than inspired."
+      },
+      "advice": {
+        "en": "Pick one small idea and test it for a week. Write down how it feels when you work on it, then decide if you want to keep going."
+      },
+      "reversed": {
+        "first": {
+          "en": "The creative restlessness stays stuck inside you instead of turning into action. You sense what you want to make, but the decision feels heavy and delayed. The project waits while you keep turning it over in your mind."
+        },
+        "second": {
+          "en": "The clarity arrives but feels cold or forced, missing the joy of the play. You see exactly what to do, but the emotional cost feels too high to pay right now."
+        },
+        "both": {
+          "en": "The whole creative process stalls because you cannot decide or feel the pull. Write down the one thing you are avoiding and do it for ten minutes."
+        }
+      },
+      "jungian": {
+        "en": "The ego faces the shadow of its own scattered desires and must distinguish between the need to be busy and the deeper will that wants to create. This distinction brings freedom, but ignoring it leads to exhaustion. You must let the playful chaos reveal what is essential."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "wands05",
+      "title": {
+        "en": "Clarity tested by the group"
+      },
+      "keywords": {
+        "en": [
+          "Confused learning",
+          "Group friction",
+          "Forced progress",
+          "Social testing"
+        ]
+      },
+      "summary": {
+        "en": "You start a new course with a sharp mind, but the material feels confusing and hard to grasp. The frustration builds until you join a study group where everyone argues over the same concepts. The noise of their competing opinions finally helps you see where your own understanding is weak."
+      },
+      "negative": {
+        "en": "Letting the group's confusion make you doubt your own intelligence is a common trap. The constant arguing turns the study session into a waste of time."
+      },
+      "advice": {
+        "en": "Write down the one concept that still confuses you. Ask the group to explain it in their own words, not the textbook's."
+      },
+      "reversed": {
+        "first": {
+          "en": "The initial confusion stays with you, making the new skill feel impossible. You struggle to see the basic logic, and the frustration keeps you from starting."
+        },
+        "second": {
+          "en": "The group dynamic feels petty instead of helpful. You join the discussion but find the others arguing for the sake of winning, not learning."
+        },
+        "both": {
+          "en": "You keep reading the same page without understanding the core argument. Step away from the group and review the notes alone for an hour."
+        }
+      },
+      "jungian": {
+        "en": "The intellect tries to force a unified view of the world, but the shadow of confusion resists this neat categorisation. You must accept that learning is often messy and contradictory before it becomes clear. This tension between order and chaos is where real understanding grows."
+      }
+    }
+  ]
+}

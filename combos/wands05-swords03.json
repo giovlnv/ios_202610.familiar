@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands05",
+    "swords03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords03",
+      "title": {
+        "en": "Friction that breaks the spirit"
+      },
+      "keywords": {
+        "en": [
+          "Creative chaos",
+          "Bitter competition",
+          "Unworked grief"
+        ]
+      },
+      "summary": {
+        "en": "You juggle a creative project with several people, each pushing for their own version of the final piece. The daily friction of competing ideas starts to feel like a personal attack on your worth. You carry that hurt into silence, letting the disagreement turn into a quiet, bitter loss."
+      },
+      "negative": {
+        "en": "The playful contest hardens into a fight where nobody listens. You stop sharing your best ideas because you fear they will be rejected or mocked."
+      },
+      "advice": {
+        "en": "Separate the work from your ego. Agree on one clear goal for the week so the competition serves the project, not your pride."
+      },
+      "reversed": {
+        "first": {
+          "en": "The competition feels stuck or too small for your ambition. You hold your creative drive inside, unsure how to test it against others, while the unresolved tension in the group remains unspoken."
+        },
+        "second": {
+          "en": "The pain from the disagreement stays private and unprocessed. You try to move on with the project, but the old hurt dims your enthusiasm and makes the work feel heavy."
+        },
+        "both": {
+          "en": "The whole creative process is stalled by hidden resentments. You need to name the specific grievance with one person to unstick the group dynamic."
+        }
+      },
+      "jungian": {
+        "en": "The ego fights to prove its individual identity against the collective will of the group, creating a necessary tension. This contest reveals your shadow side: the part of you that believes your worth depends on winning. When you accept the loss, you stop defending a fragile self-image and allow the true self to emerge from the chaos."
+      }
+    },
+    {
+      "first": "swords03",
+      "second": "wands05",
+      "title": {
+        "en": "Grief sparking new motion"
+      },
+      "keywords": {
+        "en": [
+          "Household sorrow",
+          "Restless motion",
+          "Conscious contest"
+        ]
+      },
+      "summary": {
+        "en": "A recent loss or sharp truth hangs over your home, leaving everyone feeling heavy and quiet. That weight eventually pushes the family into noisy, restless activity as you all try to find a new way to live together. You test each other's limits until a fresh, honest rhythm emerges."
+      },
+      "negative": {
+        "en": "The sorrow turns into a bitter pit where every small comment feels like a stab. You keep the house in a state of constant, exhausting argument to avoid sitting with the pain."
+      },
+      "advice": {
+        "en": "Let the family channel their grief into a shared physical task. Move the furniture or clean the kitchen together to burn off the heavy air."
+      },
+      "reversed": {
+        "first": {
+          "en": "The sadness is turned inward, so the house feels quiet but tense. You carry the grief alone, while the family's subsequent activity feels forced and lacks real connection."
+        },
+        "second": {
+          "en": "The family's attempt to move on feels delayed or half-hearted. You try to start a new routine, but the old pain keeps pulling you back into the same arguments."
+        },
+        "both": {
+          "en": "The grief is kept private and the activity feels aimless. You need to speak one honest truth about the loss to break the stalemate."
+        }
+      },
+      "jungian": {
+        "en": "The collective unconscious of the family pushes for expression when the conscious order fails. This disorder forces the conscious mind to integrate what was previously ignored or denied. The resulting chaos is a necessary step towards individuation within the family unit, leading to a more authentic bond."
+      }
+    }
+  ]
+}
