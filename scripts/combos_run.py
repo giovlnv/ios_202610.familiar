@@ -14,18 +14,20 @@ from pathlib import Path
 
 from combo_prompt import build
 from combos_bench import chat, parse
+from combo_style import style_errors
 from validate_combos import CARDS, validate
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'combos'
 LOG = Path.home() / 'combos-runs/full.jsonl'
-RETRIES, MAX_OPENING, BATCH = 2, 8, 20
+RETRIES, MAX_OPENING, BATCH = 3, 8, 20
 REMINDER = ('Hard rules, checked automatically: never write "not just", "journey", "this pairing", "this combination", "these cards", "remember that", '
             '"embrace" or "navigate"; advice and negative are at most 2 sentences each; jungian is 2-4 sentences; '
-            'British spelling (towards, judgement, centre, -ise).')
+            'British spelling (towards, judgement, centre, -ise). Outside jungian: no card names, no "energy". '
+            'negative: full sentences, not "You may…". jungian: no "Here…", no "represents".')
 BRITISH = {r'\btoward\b': 'towards', r'\bjudgment': 'judgement', r'\bcenter': 'centre', r'\btraveling': 'travelling',
            r'\btraveled': 'travelled', r'\bcolor': 'colour', r'\bbehavior': 'behaviour', r'\bfavor': 'favour',
-           r'\bhonor': 'honour', r'\bgray\b': 'grey', r'\b(\w+)iz(e|es|ed|ing|ation)\b': r'\1is\2',
+           r'\bhonor': 'honour', r'\bgray\b': 'grey', r'\bfulfill(?!ed|ing)': 'fulfil', r'\b(\w+)iz(e|es|ed|ing|ation)\b': r'\1is\2',
            '\u2019': "'", '\u2018': "'"}
 BLOCK = ['journey', 'journeys', 'deeply', 'just', 'profound', 'profoundly', 'embrace', 'embraces', 'embracing',
          'navigate', 'navigating', 'realm', 'tapestry', 'delve', 'pairing', 'transformative', 'manifest', 'ultimately']
@@ -93,8 +95,9 @@ def write_pair(url, key, a, b, openings):
             data['by'], data['reviewed'] = 'qwen', False
         errors = [err] if err else validate(data, f'{a}-{b}')
         if not errors:
-            errors = [f'summary starts with "{opening(r)}…", already used {openings[opening(r)]} times: start differently'
-                      for r in data['readings'] if openings[opening(r)] >= MAX_OPENING]
+            errors = style_errors(data) + [
+                f'summary starts with "{opening(r)}…", already used {openings[opening(r)]} times: start differently'
+                for r in data['readings'] if openings[opening(r)] >= MAX_OPENING]
         if not errors:
             return data, attempt + 1, seen
         seen += errors

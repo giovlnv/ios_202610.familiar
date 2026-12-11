@@ -60,9 +60,19 @@ Return exactly this shape:
 }
 
 Before you write, decide for yourself (do not output this):
-1. In {{A_NAME}} → {{B_NAME}}, what is the ground and where does it go? In {{B_NAME}} → {{A_NAME}}?
-2. How are those two stories different? If you cannot say it in one line, find a sharper difference.
+1. What does this card do to the other card's `challenge` plane? Build the pair from that, not from a stock theme of either card.
+2. {{A_NAME}} first: start from its situation and show what it produces. {{B_NAME}} first: start from that card's situation and show how it turns. Two different scenes from two different areas of life (work, money, family, love, body, friends, home); if swapping the summaries still reads fine, start again.
 3. Which study planes do these two cards meet in most clearly?
+
+Rules for the prose (checked automatically; a file that breaks them is sent back):
+- Write about one specific situation in a life (a text left unanswered, a rent rise, a sister's wedding), not the card pictures: no cliffs, chains, cups, swords, wands, pentacles, towers, gardens or riders outside `jungian`; no "break the cycle", "stuck in a loop".
+- Never name either card or say "energy" outside `jungian`; `jungian` names a card once at most. Possessives: "the Page's", "Swords'" (never "Swords's").
+- Court cards: use the study's focus for that court card, not one generic trait.
+- Death and the Tower are never illness, injury or disaster; never tell the reader to leave a partner, a job or anyone.
+- `negative`: one or two full sentences with a subject and a verb; do not start with "You may" or "You might"; one hedge at most.
+- `reversed.first` reverses card 1 (`first` of that reading) and `reversed.second` reverses card 2; each says what that reversed card changes here. `both` does not open with "Neither" and ends on one concrete step.
+- `jungian`: do not open with "Here", "This order" or "This pair"; do not write "represents"; no ready-made glosses (persona as "the public face", anima as "the inner feminine", senex as "the old man"). Pick the concept that fits this pair and say what the person does.
+- Vary first words: no two layers of a file start the same way.
 Then write both readings. Check every word count against the style guide, and reread for grammar, spelling and punctuation.
 ```
 
