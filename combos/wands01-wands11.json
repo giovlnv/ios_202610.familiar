@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "wands11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "wands11",
+      "title": {
+        "en": "Scattered starts, announced news"
+      },
+      "keywords": {
+        "en": [
+          "Undirected drive",
+          "Too many half-finished tasks",
+          "Sudden news of a new course"
+        ]
+      },
+      "summary": {
+        "en": "You have launched several study attempts that never quite settled into a routine. The focus keeps slipping, leaving a pile of unconsolidated notes and abandoned methods. A message arrives today with news of a fresh angle or a new course that finally gives that scattered drive a clear direction."
+      },
+      "negative": {
+        "en": "The risk is that the new news simply adds another project to your desk without fixing the old chaos. You might feel the urge to start again immediately, leaving the previous efforts to gather dust."
+      },
+      "advice": {
+        "en": "Pick one of the unfinished tasks and finish it before you open the new message. Use the fresh news to deepen what you already know, not to escape it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark of learning is stuck inside you, perhaps as anxiety rather than action. You feel the urge to study but cannot find the start. The news still arrives, but it feels delayed or hard to grasp in the moment."
+        },
+        "second": {
+          "en": "The scattered drive is real, but the news of a new direction is vague or confusing. You receive a message that does not quite clarify which path to take, leaving you more unsure than before."
+        },
+        "both": {
+          "en": "Both the drive and the news are stalled or kept private. You are waiting for clarity that is not yet visible. Write down the three things you are currently studying to see what is actually blocking progress."
+        }
+      },
+      "jungian": {
+        "en": "The ego is trying to master the world through sheer volume of starts. It mistakes activity for mastery, collecting facts without integrating them into a coherent whole. The gift is the vitality to begin; the shadow is the fear of committing to one path and missing the others, leading to a fragmented sense of self."
+      }
+    },
+    {
+      "first": "wands11",
+      "second": "wands01",
+      "title": {
+        "en": "Shared joy, sudden creation"
+      },
+      "keywords": {
+        "en": [
+          "Faithful companionship",
+          "Sincere enthusiasm",
+          "Household project begins"
+        ]
+      },
+      "summary": {
+        "en": "You share a warm, faithful connection with the people in your home, built on simple joy and shared laughter. That steady enthusiasm creates a safe space for something new to take root. A sudden impulse strikes to start a household project or a creative enterprise together."
+      },
+      "negative": {
+        "en": "The enthusiasm might outpace the practical planning for the new project. You could promise too much to your housemates and expect them to manage the details while you chase the excitement."
+      },
+      "advice": {
+        "en": "Talk to your housemates about the new idea tonight and ask for their input. Ground the excitement in a small, concrete step you can all do this weekend."
+      },
+      "reversed": {
+        "first": {
+          "en": "The enthusiasm is turned inward, a private joy that your housemates do not see. You feel isolated in your excitement, as if they do not share your vision for the home."
+        },
+        "second": {
+          "en": "The faithful bond is strong, but the new project is delayed or lacks direction. You have the support, but the spark to start the work is not yet clear or ready."
+        },
+        "both": {
+          "en": "The joy is kept private and the new project is stalled in the planning stage. You are waiting for the right moment to begin. Sit down with your housemates and list one small thing you can build together."
+        }
+      },
+      "jungian": {
+        "en": "The relationship invites the integration of the inner child, bringing playful creativity into daily life. This figure brings a sense of wholeness that feels innocent and direct. The risk is that the childlike wonder refuses to do the boring work required to sustain the creation, leaving the project as a fleeting fantasy."
+      }
+    }
+  ]
+}

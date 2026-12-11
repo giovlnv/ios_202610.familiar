@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "wands10",
+      "title": {
+        "en": "Sparks that pile up into weight"
+      },
+      "keywords": {
+        "en": [
+          "Chaotic enthusiasm",
+          "Undirected fire",
+          "Heavy friendship load"
+        ]
+      },
+      "summary": {
+        "en": "Your friend brings a burst of chaotic attention that feels exciting but leaves things unsettled. They start projects and promises with too much force, ignoring what is already there. You end up carrying the heavy weight of their scattered efforts to keep the friendship standing."
+      },
+      "negative": {
+        "en": "Their overbearing enthusiasm becomes a burden you cannot shake. You feel trapped holding up their unfinished plans while they move on to the next spark."
+      },
+      "advice": {
+        "en": "Tell them which project needs your help and drop the rest. Put down the ballast that is not yours to carry."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is stuck inside, so their enthusiasm feels thin and forced. You still carry the heavy load of their unspoken needs, but without the bright promise of a new start."
+        },
+        "second": {
+          "en": "The chaotic start happens, but you drop the load too quickly. You leave their scattered efforts behind instead of helping them consolidate, which breaks the connection."
+        },
+        "both": {
+          "en": "The enthusiasm is blocked and the load is dropped, so the friendship stalls in a quiet limbo. Name the one task you will actually finish together this week."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the friend who keeps starting but never finishes, hiding their lack of focus behind bright promises. You take on the role of the Great Mother, mistaking their chaos for your duty to nurture and hold everything together. This dynamic drains your spirit because you carry what they refuse to own."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "wands01",
+      "title": {
+        "en": "The weight that forces a move"
+      },
+      "keywords": {
+        "en": [
+          "Satisfaction in the grind",
+          "Carrying the load alone",
+          "Sudden physical spark"
+        ]
+      },
+      "summary": {
+        "en": "You have carried the heavy responsibility of moving house entirely on your own for months. The satisfaction of giving your all keeps you going, even as your body grows stiff. Now a sudden burst of drive pushes you out the door, breaking the rigidity of the routine."
+      },
+      "negative": {
+        "en": "You refuse to ask for help until your back gives out. The new spark feels like another demand rather than a relief, making the move feel like a race."
+      },
+      "advice": {
+        "en": "Use this new burst of drive to hire a removal van or ask a friend for a lift. Do not try to carry every box yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "The load is turned inward, so you feel the weight of the move privately without showing it. The sudden spark arrives but feels delayed, keeping you stuck in the old room."
+        },
+        "second": {
+          "en": "You carry the heavy load well, but the new spark is blocked. You reach the new city but feel no drive, only the exhaustion of the effort."
+        },
+        "both": {
+          "en": "The load is kept private and the spark is stuck, so the move feels like a silent burden with no fresh start. Pack the first box with the items you truly need."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the belief that you must suffer alone to be worthy of the goal. You hide your fatigue behind the mask of total commitment, refusing to let anyone see you bend. The spark brings the hero spirit of the quest, reminding you that the move is a trial to be overcome, not a punishment to be endured."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "cups12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "cups12",
+      "title": {
+        "en": "Chaotic spark, drifting dream"
+      },
+      "keywords": {
+        "en": [
+          "Scattered starts",
+          "Unfocused passion",
+          "Business daydreams"
+        ]
+      },
+      "summary": {
+        "en": "You launch a new business venture with a rush of enthusiasm and plenty of raw ideas. The initial drive is strong, but it lacks direction and spreads too thin across too many tasks. You drift into a state of passive dreaming about the future, leaving the daily work unfinished."
+      },
+      "negative": {
+        "en": "You start five projects and finish none because you prefer the excitement of the beginning to the grind of the middle. The business becomes a collection of nice ideas that never turn into income."
+      },
+      "advice": {
+        "en": "Pick one single task and complete it before looking at the next shiny option. Turn off the notifications and focus on the work in front of you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is there, but it feels stuck inside you, so you hesitate to make the first move in the business. The knight still arrives with his romantic vision, but without your active will, it remains a vague hope rather than a plan."
+        },
+        "second": {
+          "en": "Your business drive is steady and focused, but your approach to the market feels delayed or too subtle. You have the motivation, but your message is not reaching people, or you are waiting for the perfect moment that never comes."
+        },
+        "both": {
+          "en": "The whole venture is stalled because you are keeping your vision private and your actions small. You need to share your idea with one trusted person to get the momentum moving again."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to build a reality through sheer force of will, but it meets the anima as a passive observer. The gift is that you can feel the beauty of what you are creating, but the risk is that you become a spectator in your own life, watching the dream float away without ever grasping it."
+      }
+    },
+    {
+      "first": "cups12",
+      "second": "wands01",
+      "title": {
+        "en": "Thoughtful heart, sudden fire"
+      },
+      "keywords": {
+        "en": [
+          "Mental clarity",
+          "Shared belief",
+          "Friendship ignition"
+        ]
+      },
+      "summary": {
+        "en": "You examine your beliefs about friendship with an open and awake mind, checking if the connection is real or fancy. This clarity leads to a sudden, warm spark of genuine enthusiasm between you and your friend. The relationship gains a new fire, fuelled by being your true selves together."
+      },
+      "negative": {
+        "en": "You overthink the friendship until you lose the natural joy of it. The sudden spark could be impulsive, leading to a heated argument that burns out quickly if not grounded."
+      },
+      "advice": {
+        "en": "Tell your friend exactly what you value about them without over-analysying the words. Share a small, concrete plan to meet up this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your examination of the friendship feels turned inward, so you doubt your own feelings instead of trusting them. The spark arrives, but it feels forced or thin, lacking the warmth you hoped for in the connection."
+        },
+        "second": {
+          "en": "You have the clarity about the friendship, but the spark of enthusiasm is delayed or blocked. You know you should reach out, but you hold back, waiting for the other person to make the first move."
+        },
+        "both": {
+          "en": "The friendship is stuck in a pattern of private doubt and unspoken enthusiasm. You need to voice your true feeling to break the silence and let the fire catch."
+        }
+      },
+      "jungian": {
+        "en": "The conscious mind of the thinker meets the shadow of impulsive desire. The gift is the integration of reason and emotion, allowing you to see the friend clearly while feeling the raw truth of the bond. The risk is that the intellect becomes too controlling, analyszing the love until it stops feeling alive."
+      }
+    }
+  ]
+}

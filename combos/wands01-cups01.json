@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "cups01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "cups01",
+      "title": {
+        "en": "Firing up the heart"
+      },
+      "keywords": {
+        "en": [
+          "Undirected spark",
+          "Seek the connection",
+          "Impulse towards intimacy"
+        ]
+      },
+      "summary": {
+        "en": "You meet someone with a restless, overbearing spark that scatters the ground beneath you. That restless drive pushes you to chase a new partner with too much urgency. You find yourself pursuing a connection that feels abundant but lacks a solid foundation."
+      },
+      "negative": {
+        "en": "You chase the wrong person because you confuse intensity with compatibility. The relationship starts with too much noise and not enough substance."
+      },
+      "advice": {
+        "en": "Pause before you commit to the next date. Let the initial excitement settle before you invest your time."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your own spark feels blocked or turned inward, making you shy away from meeting new people. You still want that deep connection, but you hold back your enthusiasm. The date happens, but you feel disconnected from your own desire."
+        },
+        "second": {
+          "en": "The spark is there, but the connection you seek feels delayed or unstable. You meet someone who seems perfect on paper but does not show up consistently. The potential is real, but the timing keeps slipping."
+        },
+        "both": {
+          "en": "You and the other person are both holding back your true feelings. The meeting feels polite but empty, with no real spark or emotional depth. Send a simple message tomorrow to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego rushes into the dating scene with a need to conquer or impress, mistaking activity for love. This mask hides the vulnerability of actually being seen by the other person. You must let the heart lead the way instead of forcing the match to ensure you are building something real."
+      }
+    },
+    {
+      "first": "cups01",
+      "second": "wands01",
+      "title": {
+        "en": "Joy meets the work"
+      },
+      "keywords": {
+        "en": [
+          "Genuine contentment",
+          "Vitality in the office",
+          "Creative drive"
+        ]
+      },
+      "summary": {
+        "en": "You start the week feeling genuinely happy and at peace with your colleagues. That inner calm gives you the physical vitality to tackle a tough project with renewed focus. You bring a creative spark to the team that solves a long-standing problem."
+      },
+      "negative": {
+        "en": "Your good mood might make you seem rigid or dry when the work gets difficult. You could push too hard because you feel invincible."
+      },
+      "advice": {
+        "en": "Share your positive attention with a quiet colleague who needs a lift. Use your good spirits to motivate the team without taking over."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your happiness at work feels forced or thin, like you are wearing a mask. You go through the motions but lack the real drive to contribute. The team feels your lack of genuine engagement."
+        },
+        "second": {
+          "en": "You feel good about the job, but the drive to finish the task is blocked. You have the idea but cannot get off the starting line. The project stalls because you are waiting for the perfect moment."
+        },
+        "both": {
+          "en": "You and the office are stuck in a low-drive loop of polite dissatisfaction. No one is bringing the fire to move things forward. Write down one small task you can complete today to restart the momentum."
+        }
+      },
+      "jungian": {
+        "en": "The feeling function opens you to the collective joy of the group, softening the hard edges of the workplace. This inner warmth fuels the creative will, allowing you to act from a place of integrity rather than fear. You bring the whole self to the desk."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "cups07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "cups07",
+      "title": {
+        "en": "Fire meets the cloudy mind"
+      },
+      "keywords": {
+        "en": [
+          "Domestic spark",
+          "Mental confusion",
+          "Project ideas"
+        ]
+      },
+      "summary": {
+        "en": "A new project arrives at the front door, bringing a surge of will to the home. You stand in the kitchen with your flatmates, weighing the many ways this idea could change your daily routine. The excitement is real, but your mind drifts through a list of possibilities instead of picking one task to start."
+      },
+      "negative": {
+        "en": "The fresh drive dissipates when you try to manage every detail at once. Your flatmates feel the tension of a house full of half-finished plans and shifting expectations."
+      },
+      "advice": {
+        "en": "Pick one small part of the project and do it before dinner. Let the other ideas wait in the drawer for now."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark inside the house is dull or delayed. You feel the urge to start the renovation but lack the will to clear the boxes, so the project sits idle while the family grows restless."
+        },
+        "second": {
+          "en": "The new start happens, but the mental clarity is turned inward. You begin the project in isolation, keeping your specific vision a secret from the people you live with until they ask."
+        },
+        "both": {
+          "en": "The home project is stalled by confusion and a lack of drive. You and your flatmates are all thinking about it but no one is lifting a finger. Clear one shelf together this weekend to break the standstill."
+        }
+      },
+      "jungian": {
+        "en": "The ego faces the collective imagination of the household. You must choose which personal ambition fits into the shared space without overwhelming it. The risk is losing your individual voice in the group's noise, while the gift is learning to lead without demanding total control."
+      }
+    },
+    {
+      "first": "cups07",
+      "second": "wands01",
+      "title": {
+        "en": "Dreams find a friend"
+      },
+      "keywords": {
+        "en": [
+          "Social illusion",
+          "Shared drive",
+          "Friendship test"
+        ]
+      },
+      "summary": {
+        "en": "A friendship is clouded by vague promises and unspoken expectations. You wonder if your companion is truly present or lost in their own fantasies about your bond. Then a sudden burst of honest action cuts through the confusion, revealing whether this person has the fire to back up their words."
+      },
+      "negative": {
+        "en": "The friend's dissatisfaction makes them grab at any sign of support. You feel drained by their need for validation rather than enjoying their company."
+      },
+      "advice": {
+        "en": "Watch what they do this week, not what they say. Ask them to join you for one concrete activity and see if they follow through."
+      },
+      "reversed": {
+        "first": {
+          "en": "The social confusion is turned inward. You keep your doubts about the friendship to yourself, nursing a private sense of disappointment while the other person remains unaware."
+        },
+        "second": {
+          "en": "The sudden action is too little or too late. Your friend tries to make a move to reconnect, but their enthusiasm feels forced or misdirected, missing the mark completely."
+        },
+        "both": {
+          "en": "The friendship is stalled by vague feelings and unacted desires. Neither of you is speaking clearly or doing anything to change the dynamic. Send a direct message to make plans for next Tuesday."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the relationship emerges from the mist of projection. You see your friend as a vessel for your own wishes, ignoring their actual character. The work is to strip away the fantasy and meet the real person, even if they are less exciting than the image you built."
+      }
+    }
+  ]
+}

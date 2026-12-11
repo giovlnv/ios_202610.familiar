@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "cups04",
+      "title": {
+        "en": "Vitality meets the pause"
+      },
+      "keywords": {
+        "en": [
+          "Family spark",
+          "Quiet rest",
+          "Sudden stillness"
+        ]
+      },
+      "summary": {
+        "en": "Your sibling or child brings a bright burst of life into the home, full of new plans and eager optimism. You feel the need to step away from that noise, seeking a quiet corner to simply sit and breathe. The warmth you share turns into a peaceful silence where you recharge by yourself."
+      },
+      "negative": {
+        "en": "The enthusiasm might feel overwhelming, leaving you to hide in your room while they talk. You risk missing their excitement because you are too focused on your own need for quiet."
+      },
+      "advice": {
+        "en": "Take a short walk alone this week. Enjoy the silence without guilt."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark from your family feels delayed or stuck. They have a plan but cannot start it, so their usual drive comes out as restless fidgetiness. You sit by the window, watching their half-finished attempts without joining in."
+        },
+        "second": {
+          "en": "Your need for rest turns inward, becoming a sulk. You ignore their good news because you are too tired to react. The connection stays cold while you refuse to look up."
+        },
+        "both": {
+          "en": "The family drive is stalled and you are hiding. Everyone is waiting for a signal that never comes. Pick up the phone and call them first."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles to balance its own need for rest against the constant activity expected by the family. You withdraw to protect your inner world from being swallowed by their outward fire. This pause is healthy, but it risks making you seem distant to those who only see your busy side."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "wands01",
+      "title": {
+        "en": "Boredom breaks into action"
+      },
+      "keywords": {
+        "en": [
+          "Office apathy",
+          "New project start",
+          "Sudden spark"
+        ]
+      },
+      "summary": {
+        "en": "You sit at your desk, feeling bored and disconnected from the routine tasks in front of you. A colleague suggests a fresh idea, and you feel a sudden surge of interest. You agree to take the lead, turning your dull afternoon into the start of something real."
+      },
+      "negative": {
+        "en": "You stay stuck in your brooding while the opportunity passes. The new project could start, but you will do it with a heavy heart, missing the joy of the work."
+      },
+      "advice": {
+        "en": "Say yes to the first new task that comes up. Start the small thing today."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your apathy is blocked; you feel restless but cannot find a reason to move. You stare at the screen, waiting for a feeling that will not come. The new idea arrives, but you are too numb to catch it."
+        },
+        "second": {
+          "en": "The new project starts, but the drive is scattered or forced. You begin with enthusiasm, but it feels thin. You rush the start because you want to escape your boredom, not because you love the work."
+        },
+        "both": {
+          "en": "You are stuck inside and the new work feels heavy. Nothing moves forward. Write down one small step and do it now."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of routine hides your creative will behind a mask of indifference. You pretend the work does not matter to protect yourself from disappointment. When you finally act, you reclaim that lost power, but you must be honest about why you stayed quiet for so long."
+      }
+    }
+  ]
+}

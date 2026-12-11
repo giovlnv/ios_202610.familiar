@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "cups09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "cups09",
+      "title": {
+        "en": "Fresh spark warms the team"
+      },
+      "keywords": {
+        "en": [
+          "New project launch",
+          "Shared satisfaction",
+          "Vital momentum"
+        ]
+      },
+      "summary": {
+        "en": "A rush of fresh vitality enters the office, perhaps starting a new initiative or reviving an old one. Colleagues respond with genuine warmth and a sense that the workload is finally enjoyable. The team finds common ground in the shared pleasure of doing good work together."
+      },
+      "negative": {
+        "en": "Your sudden burst of drive might overwhelm quieter colleagues who need more time to settle into the change. They may feel left behind by your pace rather than inspired by it."
+      },
+      "advice": {
+        "en": "Invite a colleague to join you for a coffee to discuss the new direction. Keep your enthusiasm open and ask how they see the project fitting into their own goals."
+      },
+      "reversed": {
+        "first": {
+          "en": "The new project feels stuck, as if the initial spark fizzled before it could catch. Your team is present but disconnected, waiting for you to figure out the next step. The work continues, but without the usual excitement or drive."
+        },
+        "second": {
+          "en": "You arrive at work with high drive, but the team is in a mood of quiet complaint or superficial satisfaction. Your enthusiasm meets a wall of indifference, and you feel your efforts are not being truly recognised or valued."
+        },
+        "both": {
+          "en": "The project is stalled and the team is disengaged, with drive held back and pleasure felt only in small, private moments. Write down one small task you can complete today to break the inertia and show the team a path forward."
+        }
+      },
+      "jungian": {
+        "en": "The animus here is the driving force that propels you into action and shapes your professional identity. When this masculine principle is balanced, it brings creative direction and purpose to your work. When it is inflated, it becomes a rigid demand for control that ignores the feelings of others."
+      }
+    },
+    {
+      "first": "cups09",
+      "second": "wands01",
+      "title": {
+        "en": "Comfort leads to creation"
+      },
+      "keywords": {
+        "en": [
+          "Stagnant hobby",
+          "New creative start",
+          "Breaking the routine"
+        ]
+      },
+      "summary": {
+        "en": "Rest in the comfort of your hobby gives way to a restless need to actually do something. That contentment turns restless, pushing you to finally pick up the tools and start something new. You take the first concrete step into a fresh creative endeavour."
+      },
+      "negative": {
+        "en": "You mistake your satisfaction for progress, staying in the armchair while the project gathers dust. The fear of ruining your perfect vision keeps you from starting, leaving you in a cycle of worry and inaction."
+      },
+      "advice": {
+        "en": "Clear a small space on your desk and lay out the materials for your new idea. Commit to ten minutes of making something imperfect, rather than waiting for the perfect moment to begin."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your satisfaction is thin or forced, and you feel a hollow sense of having achieved nothing real. The spark of new drive is there, but it feels scattered or misdirected, lacking the focus to start anything meaningful."
+        },
+        "second": {
+          "en": "You are stuck in your comfortable routine, but the new project feels rushed or chaotic. The fresh start lacks the warmth and personal satisfaction you usually find in your creative space, making the work feel like a chore."
+        },
+        "both": {
+          "en": "The hobby feels stagnant and the new start is delayed, with pleasure turned inward and drive blocked. Put your phone in the other room and spend one hour doing the physical act of creating, without judging the result."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that prefers the safety of the known over the risk of the new. It hides behind your contentment, convincing you that you are safe when you are actually avoiding the challenge of growth. Facing this shadow requires you to leave your comfort zone and trust your ability to handle the unknown."
+      }
+    }
+  ]
+}

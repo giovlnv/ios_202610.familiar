@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "wands13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "wands13",
+      "title": {
+        "en": "New life in a new city"
+      },
+      "keywords": {
+        "en": [
+          "Sudden move",
+          "Building a career abroad",
+          "Fresh start as fuel"
+        ]
+      },
+      "summary": {
+        "en": "A sudden urge to leave your current town prompts you to pack your bags. The drive of this impulse carries you towards a new job or business opportunity in a different place. You arrive with fresh vigour, ready to build a life that feels truly yours."
+      },
+      "negative": {
+        "en": "Chasing the excitement of the move often leads to missing practical details. The new city can feel overwhelming when the initial rush fades."
+      },
+      "advice": {
+        "en": "Check the rental market and job listings before you book your train ticket. Keep your plans simple and focused on the first few weeks."
+      },
+      "reversed": {
+        "first": {
+          "en": "The urge to move feels stuck inside you, but you still have the opportunity waiting. You delay the decision, keeping the potential for a new career in the back of your mind. This hesitation slows your progress towards that fresh start."
+        },
+        "second": {
+          "en": "You make the move, but the new job or business feels underwhelming. You arrive with high hopes, but the reality lacks the spark you expected. The excitement turns into a quiet disappointment."
+        },
+        "both": {
+          "en": "The move feels stalled and the new opportunity seems distant. You wait for a sign that never comes, keeping your bags packed by the door. Book the ticket now to break the loop."
+        }
+      },
+      "jungian": {
+        "en": "The instinct drives you to seek novelty and expansion in the material world. You project your inner vitality onto the new environment, expecting it to reflect your potential. This gives you the courage to act, but you risk ignoring the shadows of your past that you left behind, leaving parts of yourself unacknowledged in your new home."
+      }
+    },
+    {
+      "first": "wands13",
+      "second": "wands01",
+      "title": {
+        "en": "Passion meets new spark"
+      },
+      "keywords": {
+        "en": [
+          "Hidden rivalry",
+          "Showing off for attention",
+          "Igniting a new romance"
+        ]
+      },
+      "summary": {
+        "en": "Jealousy or pride creates tension between you and your partner. You show off your independence or hide your true feelings to protect yourself. A sudden, fresh feeling breaks the stalemate, bringing a playful and eager spark back into the relationship."
+      },
+      "negative": {
+        "en": "Your need to appear strong or perfect keeps you from being vulnerable. Ignoring the deeper issues means the new spark fades into routine."
+      },
+      "advice": {
+        "en": "Put down your guard and tell your partner exactly what you feel. Start a small, fun date that requires no effort or planning."
+      },
+      "reversed": {
+        "first": {
+          "en": "The jealousy feels private and unspoken, but it still affects your partner. You turn your pride inward, sulking instead of showing off. This keeps the new spark of affection from reaching you."
+        },
+        "second": {
+          "en": "You have the pride and the tension, but the new spark feels delayed. You wait for your partner to make the first move, keeping the relationship in limbo. The excitement stays locked inside."
+        },
+        "both": {
+          "en": "The pride is turned inward and the new spark is stuck. You both wait for the other to change, keeping the relationship cold. Send a simple text to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow hides your vulnerability behind a wall of confidence, making you fear rejection. You perform for your partner to secure their affection, believing you must be perfect to be loved. This masks your true self, risking a connection based on pride rather than truth."
+      }
+    }
+  ]
+}

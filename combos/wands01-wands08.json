@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "wands08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "wands08",
+      "title": {
+        "en": "Spark that becomes motion"
+      },
+      "keywords": {
+        "en": [
+          "New venture",
+          "Fast decisions",
+          "Urgent proposals"
+        ]
+      },
+      "summary": {
+        "en": "You feel a sudden love of living that pushes you to start a small business. The market responds quickly, bringing in proposals and offers that arrive in rapid succession. You find yourself accepting deals before you have time to plan the details."
+      },
+      "negative": {
+        "en": "Signing contracts with clients you do not truly know often leads to difficult relationships later. The speed of the business growth outpaces your ability to manage the cash flow."
+      },
+      "advice": {
+        "en": "Check the fine print on the first three offers you receive. Keep a written record of every verbal agreement before you move to the next."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is stuck inside you as doubt about the business idea. You hesitate to launch while the market waits, and the proposals come in slowly, one by one. You miss the window for the best suppliers because you did not act."
+        },
+        "second": {
+          "en": "You start the business with full enthusiasm, but the incoming offers feel delayed or disorganised. The proposals arrive late, or the clients change their minds at the last minute, leaving you waiting in the shop."
+        },
+        "both": {
+          "en": "The business sits in a holding pattern with no clear launch date and no customers calling. You need to call one specific supplier today to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego expands rapidly as you claim this new role in the world. This drive gives you the confidence to pitch your services, but it risks inflation if you believe the hype before you have delivered the work. You must ground your ambition in reality to avoid burning out."
+      }
+    },
+    {
+      "first": "wands08",
+      "second": "wands01",
+      "title": {
+        "en": "Noise that wakes the home"
+      },
+      "keywords": {
+        "en": [
+          "Household chaos",
+          "Sudden clarity",
+          "Renewed spark"
+        ]
+      },
+      "summary": {
+        "en": "The house is loud with arguments and jealousy over who does the chores. You feel lost in the noise of daily demands and petty grievances. Then a sudden burst of honesty breaks the tension, reminding everyone why they chose to live together."
+      },
+      "negative": {
+        "en": "The family members talk past each other, and the arguments escalate into shouting matches. Saying something sharp starts a new cycle of resentment instead of solving the old one."
+      },
+      "advice": {
+        "en": "Speak your true feeling in one clear sentence to the person next to you. Do not add a list of their faults; keep it to your own need."
+      },
+      "reversed": {
+        "first": {
+          "en": "The noise is turned inward as you seethe silently while the others argue. You feel the tension in your chest but say nothing, so the spark of connection stays hidden behind the quiet."
+        },
+        "second": {
+          "en": "The house is full of movement and noise, but the new honesty feels forced or thin. You try to act enthusiastic about the family, but it feels like a mask you have to wear."
+        },
+        "both": {
+          "en": "The household feels stuck in a dull routine with no real conversation or fresh ideas. You need to cook one meal together this week to restart the feeling."
+        }
+      },
+      "jungian": {
+        "en": "The shadow appears as the petty jealousies that hide behind the domestic routine. Recognising these feelings allows you to drop the mask and relate to your family with genuine warmth. You must face the mess to find the love underneath, and that requires honest words."
+      }
+    }
+  ]
+}

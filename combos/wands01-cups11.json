@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "cups11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "cups11",
+      "title": {
+        "en": "Spark meets gentle news"
+      },
+      "keywords": {
+        "en": [
+          "Fresh start",
+          "Creative spark",
+          "Encouraging message"
+        ]
+      },
+      "summary": {
+        "en": "A sudden surge of love for a hobby you have been ignoring wakes you up. That fresh fire pushes you to check your inbox for a project update. You read the kind words from a colleague and realise they want your help."
+      },
+      "negative": {
+        "en": "Rushing into the new task without checking the details leads to errors. The excitement fades before you finish the first draft."
+      },
+      "advice": {
+        "en": "Answer that message today. Take the first small action while the feeling is still bright."
+      },
+      "reversed": {
+        "first": {
+          "en": "The urge to start is stuck inside you, so you feel restless but do nothing. The message arrives and you read it with hesitation, unsure if you want the work."
+        },
+        "second": {
+          "en": "The spark is there but it feels scattered. The news you receive is vague and does not give you the clear direction you hoped for."
+        },
+        "both": {
+          "en": "The project feels stalled and the message is delayed. Write down what you actually want to create before you wait any longer."
+        }
+      },
+      "jungian": {
+        "en": "The ego steps forward to claim a new role, but the shadow hides behind the fear of not being talented enough. You chase the external validation of the message to prove your worth to yourself. This dynamic keeps you focused on the result rather than the joy of the work."
+      }
+    },
+    {
+      "first": "cups11",
+      "second": "wands01",
+      "title": {
+        "en": "Whim turns to passion"
+      },
+      "keywords": {
+        "en": [
+          "Innocent crush",
+          "Fear of depth",
+          "Sudden attraction"
+        ]
+      },
+      "summary": {
+        "en": "You meet someone on a dating app and feel a light, playful curiosity. That curiosity grows into a strong physical pull when you see their photos. You decide to send a bold first message."
+      },
+      "negative": {
+        "en": "Mistaking a passing fancy for a real connection leads to disappointment. The initial spark burns out quickly if you do not get to know them."
+      },
+      "advice": {
+        "en": "Ask one specific question about their interests. Keep the conversation moving forward."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are hiding your true feelings from this new person. The spark comes but it feels forced because you are not being honest."
+        },
+        "second": {
+          "en": "The initial charm is there but the passion is delayed. You wait for them to make the next move instead of acting on your own."
+        },
+        "both": {
+          "en": "You are both holding back and the date feels awkward. Send a text to clear the air."
+        }
+      },
+      "jungian": {
+        "en": "The anima appears as a gentle invitation to feel, but the shadow reveals a fear of being seen as too needy. You use the spark to prove you are desirable rather than to connect. This keeps the relationship in a shallow, performable space where you hide your true self."
+      }
+    }
+  ]
+}

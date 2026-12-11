@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "wands14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "wands14",
+      "title": {
+        "en": "Chaos and scrutiny"
+      },
+      "keywords": {
+        "en": [
+          "Household chaos",
+          "Undirected drive",
+          "Scrutinising motives"
+        ]
+      },
+      "summary": {
+        "en": "Your home feels like a place of too many starts and too little consolidation. Everyone is acting on impulse, leaving a trail of half-finished tasks and scattered belongings. You now look at each person and ask if their actions come from genuine need or simple self-interest."
+      },
+      "negative": {
+        "en": "The constant motion drains everyone's patience. You may end up judging your family members for their lack of focus, which creates tension in the shared space."
+      },
+      "advice": {
+        "en": "Pick one room or one shared habit and tidy it completely this week. Observe the rest without trying to fix it all at once."
+      },
+      "reversed": {
+        "first": {
+          "en": "The chaos is internalised rather than visible. You feel the urge to start something new but hold it back, while the others continue their outward bustle without checking their true reasons."
+        },
+        "second": {
+          "en": "The scrutiny turns inward. You question your own motives for wanting to bring order to the home, suspect you are trying to control the situation rather than understand it."
+        },
+        "both": {
+          "en": "The household drive is stalled and kept private. No one starts anything new, and no one questions why. You clear the kitchen table of old mail to break the stagnation."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to impose its will on the chaotic household environment to gain a sense of stability. This drive for order reveals the shadow side of your need for control, where you demand clarity from others while hiding your own lack of direction. You must distinguish between genuine leadership and mere domination to find balance."
+      }
+    },
+    {
+      "first": "wands14",
+      "second": "wands01",
+      "title": {
+        "en": "Honest love meets fresh passion"
+      },
+      "keywords": {
+        "en": [
+          "Independent action",
+          "Honest partnership",
+          "Love of living"
+        ]
+      },
+      "summary": {
+        "en": "You stand firm in a relationship built on honesty and mutual independence. You face challenges together without losing your own identity. This stable ground allows a fresh spark of joy to rise, reminding you why you chose this person in the first place."
+      },
+      "negative": {
+        "en": "Your strong will might overpower your partner's softer needs. The new excitement could feel like a distraction from the real work of maintaining your long-term bond."
+      },
+      "advice": {
+        "en": "Plan a spontaneous outing this weekend that costs little but requires both of you to be present and playful."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your independence becomes isolation. You act alone in the relationship, ignoring the bond you built, while the new spark fizzles out because it lacks a solid foundation."
+        },
+        "second": {
+          "en": "The honesty is delayed or hidden. You feel the spark of attraction but are unsure if it is genuine or fleeting, keeping your deeper feelings locked away."
+        },
+        "both": {
+          "en": "The relationship feels stuck in a routine of polite dinners and empty conversations. You both want more but neither initiates. Write down one thing you love about them to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The conscious will meets the instinctual life force in a dynamic of creation. This meeting helps you integrate your mature self with your raw vitality, allowing you to act with passion rather than mere habit. You risk ignoring your deeper emotional needs in favour of pure action, leaving parts of yourself unacknowledged."
+      }
+    }
+  ]
+}

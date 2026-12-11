@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands01",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "swords01",
+      "title": {
+        "en": "Eager clarity for the move"
+      },
+      "keywords": {
+        "en": [
+          "Fresh enthusiasm",
+          "Clear decision",
+          "Moving with purpose"
+        ]
+      },
+      "summary": {
+        "en": "A surge of love for living and an eagerness to start fresh fills you. This excitement gives you the mental clarity to weigh your options and choose the best path for a move or a change of city. You pack your bags with confidence, knowing exactly where you want to be."
+      },
+      "negative": {
+        "en": "Your enthusiasm might blind you to the practical costs of the move. You could rush into a new city without checking the details of your lease or job contract."
+      },
+      "advice": {
+        "en": "Use your excitement to make the decision, but double-check the facts before you sign."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your excitement feels delayed or stuck inside you. You want to leave but cannot quite find the focus to pick a new city. The plan remains vague while you wait for the right moment."
+        },
+        "second": {
+          "en": "Your enthusiasm is there, but your decision is clouded by confusion. You pick a city on a whim and realise too late that the job market is weak there. The move happens, but the direction is wrong."
+        },
+        "both": {
+          "en": "You feel the pull to move but lack the clarity to choose. The whole process stalls in hesitation. Write down your top three reasons for leaving to break the logjam."
+        }
+      },
+      "jungian": {
+        "en": "The ego steps forward with a bold claim on its future. This dynamic shows the vital force of the will meeting the sharp edge of conscious choice. You actively shape your destiny rather than drifting along. The risk is that your desire for control becomes rigid, ignoring the messy reality of the new place."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "wands01",
+      "title": {
+        "en": "Cutting through to create"
+      },
+      "keywords": {
+        "en": [
+          "Mental blockage",
+          "Creative spark",
+          "Starting despite doubt"
+        ]
+      },
+      "summary": {
+        "en": "Confused ideas and strong emotions make your creative project feel heavy. You struggle to define what you are making, and the pressure builds until it feels like a disaster waiting to happen. Then a sudden spark of inspiration cuts through the noise, giving you the will to start again."
+      },
+      "negative": {
+        "en": "Your confusion can turn into self-criticism that stops you from working. You might abandon the hobby entirely because you cannot get it right immediately."
+      },
+      "advice": {
+        "en": "Stop trying to fix the whole project. Pick one small part and make a quick, imperfect start."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confusion is internalised; you doubt your own mind too much. You cannot find the drive to start the project because you are waiting for perfect clarity. The hesitation drains your enthusiasm before you begin."
+        },
+        "second": {
+          "en": "You finally see the problem clearly, but your enthusiasm is low. You start the project out of duty rather than joy. The work gets done, but it lacks your usual spark and passion."
+        },
+        "both": {
+          "en": "You feel stuck in your head and lack the drive to act. The project sits unfinished as you overthink every detail. Set a timer for ten minutes and make a mess to break the paralysis."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of confusion blocks the path to the self. You feel that your mind is failing you, creating a sense of inner chaos. The spark of the wand offers a way out, showing that action can heal the mind. You must accept that your initial ideas will be imperfect to find your true creative voice."
+      }
+    }
+  ]
+}
