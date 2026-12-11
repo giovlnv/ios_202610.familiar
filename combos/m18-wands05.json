@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "wands05",
+      "title": {
+        "en": "Bickering over the washing-up"
+      },
+      "keywords": {
+        "en": [
+          "Moods looking for an outlet",
+          "Petty fights at home",
+          "Friction covering fear",
+          "Arguing about the wrong thing"
+        ]
+      },
+      "summary": {
+        "en": "You have been anxious and moody for weeks over something you cannot quite name. At home it comes out sideways: you bicker with your flatmates about the washing-up, the heating, whose turn it is to buy loo roll. Each squabble feels justified, and none of them is really about what is bothering you."
+      },
+      "negative": {
+        "en": "Friction becomes a way to avoid the real feeling. The arguments start to wound, and your flatmates begin to avoid you just when company would help."
+      },
+      "advice": {
+        "en": "Next time you feel the urge to argue, go for a ten-minute walk first. Then tell one flatmate honestly that you have been in a low patch."
+      },
+      "reversed": {
+        "first": {
+          "en": "The moods are bottled up, so the bickering looks like plain irritability to everyone, including you. Ask what you were feeling an hour before the last argument."
+        },
+        "second": {
+          "en": "Uneasy as you are, you swallow every complaint, and the tension in the flat hangs unspoken. Raise one small issue calmly, before it builds."
+        },
+        "both": {
+          "en": "Moods and quarrels have both gone quiet, and the flat feels cold rather than calm. Suggest cooking dinner together one night."
+        }
+      },
+      "jungian": {
+        "en": "Displacement is when a feeling moves from its real cause onto a safer target. The nameless anxiety lands on the washing-up because a mug can be argued about and a vague dread cannot. The shadow, the side of you that you would rather not own, is speaking through irritation; claiming the mood as yours turns the quarrel back into a conversation."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "m18",
+      "title": {
+        "en": "Friendly rivalry turns suspicious"
+      },
+      "keywords": {
+        "en": [
+          "Fun competition at the club",
+          "A loss that stings",
+          "Suspecting foul play",
+          "Back to playing for joy"
+        ]
+      },
+      "summary": {
+        "en": "The chess club tournament starts as good fun, with friendly rivalry and banter over tea. Then you lose a game you were sure to win, and something shifts. You replay it in bed, start to suspect your opponent of checking an app, and walk into the next round feeling watched and wary."
+      },
+      "negative": {
+        "en": "Suspicion without evidence spoils the fun for everyone. If you voice it carelessly, you lose a friend, and if you keep it to yourself, it eats the pleasure of playing."
+      },
+      "advice": {
+        "en": "Ask the organiser how fair play is checked, as a general question. Then play your next game for the joy of it and leave the last one behind."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rivalry was never really friendly, and the unease has older roots. Admit to yourself what you wanted to prove at the club."
+        },
+        "second": {
+          "en": "You lose and refuse to feel upset, shrugging it off loudly while sleeping badly. Admit it stung; that alone lets it pass."
+        },
+        "both": {
+          "en": "The contest goes flat and the suspicion stays muffled, so you simply stop turning up. Go to the next club night and play one casual game."
+        }
+      },
+      "jungian": {
+        "en": "Competition brings the shadow up quickly: the wish to win at any cost, which we would rather see in someone else. After a painful loss the psyche projects that wish onto the opponent, who becomes the cheat. Asking whether you would have been tempted yourself is uncomfortable, and it usually ends the suspicion."
+      }
+    }
+  ]
+}

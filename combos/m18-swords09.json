@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "swords09",
+      "title": {
+        "en": "Unease turns to small-hours replays"
+      },
+      "keywords": {
+        "en": [
+          "A manager gone cool",
+          "Replaying every meeting",
+          "Suspicion built on silence",
+          "Checking the story by day"
+        ]
+      },
+      "summary": {
+        "en": "A vague sense that your manager has gone cold on you sits in the background for weeks. Then it sharpens: at three in the morning you replay every meeting, rewrite every email, and build a whole case for being let go. By breakfast it seems absurd, and by the next night it is back."
+      },
+      "negative": {
+        "en": "Suspicion and self-doubt grow fastest when nothing is checked. Each sleepless night adds detail to a story with no evidence behind it, and you start acting cold yourself."
+      },
+      "advice": {
+        "en": "Ask your manager for a short catch-up this week and ask how you are doing. Meanwhile, keep a notebook by the bed and write the worry down instead of replaying it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The original unease was never felt, so the night worry seems to come from nowhere. Trace it back: when did you first feel uncomfortable at work?"
+        },
+        "second": {
+          "en": "The worry is there by day but you refuse to look at it, so it hums along and never sharpens into a question. Turn it into one question and ask it."
+        },
+        "both": {
+          "en": "You sleep badly without knowing why, and the days feel muffled. Get up at the same time every day this week and see what the steadier routine brings up."
+        }
+      },
+      "jungian": {
+        "en": "Night thoughts belong half to the unconscious: the ego is tired, and old fears speak louder. The small-hours case against yourself is the shadow, the disowned part of you, here a fear of being found inadequate, talking without the ego's filter. It is worth hearing once. It is not worth obeying."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m18",
+      "title": {
+        "en": "Worry gives way to memory"
+      },
+      "keywords": {
+        "en": [
+          "Sleepless over a quiet son",
+          "Too tired to fight",
+          "Old memories coming back",
+          "Feeling instead of fixing"
+        ]
+      },
+      "summary": {
+        "en": "Your teenage son has gone quiet, and for weeks you lie awake running through every disaster. One night, too tired to fight, you let the worry come, and instead of disasters you remember being fifteen yourself, shut in your room and furious with everyone. The dread softens into something older and more understanding."
+      },
+      "negative": {
+        "en": "Once the worry loosens, it is tempting to drift into memory and stop paying attention to the boy in front of you. Your own past is a clue, not a full account of his."
+      },
+      "advice": {
+        "en": "Tell him one true story from when you were his age, without a lesson attached. Then leave the door open and see if he walks through it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry is mostly hidden, even from you, and comes out as strange dreams about losing things. Ask yourself whose loss the dreams are about."
+        },
+        "second": {
+          "en": "You stay in the fear and push away anything softer, sure that worrying is the same as caring. Let one quiet evening go by without checking on him."
+        },
+        "both": {
+          "en": "The worry is shut away and the memories with it, and you and your son pass each other politely. Sit in the kitchen when he comes home and say nothing in particular."
+        }
+      },
+      "jungian": {
+        "en": "The fears a parent has for a child often carry the parent's own unfinished adolescence. When the anxious ego stops fighting the night thoughts, the unconscious offers memory instead of catastrophe, and worry becomes empathy. Your son is still a stranger in some ways, but no longer a screen for your old fears."
+      }
+    }
+  ]
+}

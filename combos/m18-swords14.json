@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "swords14"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "swords14",
+      "title": {
+        "en": "Rumours meet a fair hearing"
+      },
+      "keywords": {
+        "en": [
+          "Rumours in the residents' group",
+          "Facts sorted from fears",
+          "Judgement without cruelty",
+          "Authority that checks itself"
+        ]
+      },
+      "summary": {
+        "en": "Rumours are flying in the residents' association that someone has been taking money from the repairs fund. Everyone has a theory and nobody has a receipt. As chair, you ask for the bank statements, sit down with the treasurer privately, and present plain facts at the next meeting, firmly and without naming anyone until you are sure."
+      },
+      "negative": {
+        "en": "Authority used to calm a panic can slide into control. If you shut down every question to keep order, the rumours go underground and your fairness starts to look like a cover-up."
+      },
+      "advice": {
+        "en": "Share the facts you have and say clearly what you do not know yet. Set a date to report again."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rumours have died down, but suspicion lingers in a quieter form. Report the facts anyway; a clear record now prevents the next round."
+        },
+        "second": {
+          "en": "The confusion is real, but your judgement tips into harshness, and you accuse before the facts are in. Check your own motive: is it fairness, or wanting to look in charge?"
+        },
+        "both": {
+          "en": "The rumours are whispered and nobody in charge acts, so the group grows quietly mistrustful. Put the fund's statement on the agenda for the next meeting."
+        }
+      },
+      "jungian": {
+        "en": "Groups have moods too, and a group panic works like a shared unconscious, full of projection and half-truths. The fair judge is the part of the psyche that can hold a fear long enough to test it against facts. Its shadow is a judge who enjoys judging and uses the panic to gather power."
+      }
+    },
+    {
+      "first": "swords14",
+      "second": "m18",
+      "title": {
+        "en": "The decider starts to doubt"
+      },
+      "keywords": {
+        "en": [
+          "Respected for judgement",
+          "Hesitation out of nowhere",
+          "Dreams of being tested",
+          "Authority learning humility"
+        ]
+      },
+      "summary": {
+        "en": "At work you are the person who makes the hard calls, known for being fair and quick. This season something shifts: you hesitate over simple decisions, dream of sitting exams unprepared, and catch yourself wondering whether your reputation is deserved. The mind that judged everyone else has started judging itself."
+      },
+      "negative": {
+        "en": "Used to being certain, you treat the doubt as weakness and clamp down harder, becoming rigid and short with others. The control hides the unrest but does not quiet it."
+      },
+      "advice": {
+        "en": "Tell one trusted colleague that you are less sure of yourself lately. Ask them which of your recent calls they would have made differently."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your authority is already shaky or used too hard, and the anxious dreams are partly a reaction to that. Look at where you have been too severe."
+        },
+        "second": {
+          "en": "The doubts are there but you refuse to feel them and press on as usual. They come out as tiredness and sharp words; give them an hour of honest thought."
+        },
+        "both": {
+          "en": "You go through the motions of deciding while feeling nothing much about it. Take one decision this week slowly, and notice what you actually feel about it."
+        }
+      },
+      "jungian": {
+        "en": "Inflation, in Jung's sense, is when the ego identifies with a role bigger than itself, here the one who always knows. The unconscious answers with dreams of exams and unpreparedness, cutting the ego back to human size. It is uncomfortable, and it is the cure for the arrogance the role invites."
+      }
+    }
+  ]
+}

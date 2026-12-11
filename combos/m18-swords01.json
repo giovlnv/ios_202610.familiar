@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "swords01",
+      "title": {
+        "en": "The dread gets a name"
+      },
+      "keywords": {
+        "en": [
+          "Weeks of formless unease",
+          "One sentence that cuts",
+          "Fear shrunk to size",
+          "Naming before deciding"
+        ]
+      },
+      "summary": {
+        "en": "For weeks a low dread has followed you round the flat, worse on Sunday evenings, with no clear cause. One morning, writing a to-do list, you put down the sentence you had been avoiding: you are afraid the course you started is the wrong one. Once it is on paper, the fear has edges, and you can decide what to do about it."
+      },
+      "negative": {
+        "en": "Clarity that arrives after a long murky spell can feel like a verdict. You grab the first clean sentence and act on it at once, before checking whether it is the whole truth or only the loudest part."
+      },
+      "advice": {
+        "en": "Write the fear as one plain sentence, then sleep on it for two nights. Decide only when the sentence still reads true on an ordinary morning."
+      },
+      "reversed": {
+        "first": {
+          "en": "The moods are pushed down rather than felt, so the clear thought comes out cold and too quick. You decide something sensible that ignores what was actually bothering you."
+        },
+        "second": {
+          "en": "The dread is fully felt but the words will not come; every attempt to name it slides into something vaguer. Talk it through with one person who asks blunt questions."
+        },
+        "both": {
+          "en": "The unease stays unnamed and the thinking stays muddled, so you spend evenings scrolling instead of deciding. Set a timer for ten minutes and write down, in one sentence, what you are afraid of."
+        }
+      },
+      "jungian": {
+        "en": "A mood with no name belongs to the unconscious; it acts on you without being seen. The moment you put it into words, the ego, the part of you that says \"I\", can finally deal with it. The risk is mistaking that first sentence for the whole content and filing away a fear that still has more to say."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "m18",
+      "title": {
+        "en": "A clean decision, a restless week"
+      },
+      "keywords": {
+        "en": [
+          "Sure in the moment",
+          "Doubt after the decision",
+          "Old family feelings stirred",
+          "Letting the mood pass through"
+        ]
+      },
+      "summary": {
+        "en": "You tell your parents plainly that you will spend the holidays at your own place this year, and the words come out calm and true. Then the week turns strange: vivid dreams, flashes of guilt in the supermarket, a sudden urge to ring and take it back. The clear decision has woken older feelings that were never part of the argument."
+      },
+      "negative": {
+        "en": "The moods that follow a clear choice can feel like proof the choice was wrong. If you treat every wave of guilt as evidence, you undo a sound decision for a feeling that would have passed."
+      },
+      "advice": {
+        "en": "Let the strange week run its course without reversing anything. Note what the dreams and moods keep returning to, and talk about that, not about the decision."
+      },
+      "reversed": {
+        "first": {
+          "en": "The decision is half-said or hedged, so the turmoil that follows has nothing solid to push against. You end up anxious about something you never quite chose."
+        },
+        "second": {
+          "en": "The clear choice stands, but you refuse to feel what it stirs up and keep busy instead. The guilt goes underground and comes out as irritation with everyone else."
+        },
+        "both": {
+          "en": "Nothing has been clearly said and nothing is being felt, so the old family pattern carries on by default. Write the one sentence you would say if you were not afraid of the reaction."
+        }
+      },
+      "jungian": {
+        "en": "A sharp act of conscious will often makes the unconscious answer back; Jung called this compensation, the psyche balancing a one-sided attitude. The guilt and the dreams are not a verdict on the choice. They come from the child in you who still wants the parents' approval, and that child needs hearing, not obeying."
+      }
+    }
+  ]
+}
