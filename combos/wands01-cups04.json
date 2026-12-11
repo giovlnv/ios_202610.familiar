@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands01",
+    "cups04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "cups04",
+      "title": {
+        "en": "Rest after the big effort"
+      },
+      "keywords": {
+        "en": [
+          "Eagerness that earns a pause",
+          "Gratitude, then quiet",
+          "A manuscript left closed",
+          "A weekend with nothing booked"
+        ]
+      },
+      "summary": {
+        "en": "All winter you wrote before work, and by Easter the first draft of your novel was finished: eighty thousand words, written with a joy that surprised you. You are grateful just to have done it. Now the right move is a pause, six weeks with the manuscript closed, slow Sundays and no talk of agents."
+      },
+      "negative": {
+        "en": "Eagerness can turn the next step into a sprint. If you send the draft out next week or start the sequel at once, the tiredness turns into a dull resentment of the book you loved."
+      },
+      "advice": {
+        "en": "Print the draft, seal it in an envelope and write the reopening date on the front. Until then, read other people's books purely for pleasure."
+      },
+      "reversed": {
+        "first": {
+          "en": "The enthusiasm never quite arrived: you finished the draft out of stubbornness, and the pause afterwards feels like collapse rather than rest. Notice which chapters you actually enjoyed writing, since that is what deserves repeating."
+        },
+        "second": {
+          "en": "The pause does not come. You go straight from the last page to revising the first, too restless to sit still, and the gratitude gets buried under notes. Stop for one week before the next draft starts."
+        },
+        "both": {
+          "en": "Joy and rest are both muted, so the book sits half done, neither worked on nor let go. Read your favourite chapter aloud to one friend, and let that be the only work on it this week."
+        }
+      },
+      "jungian": {
+        "en": "Introversion of libido is the movement of psychic drive away from the outer world and back towards the inner one, where it renews itself. After pouring yourself into the draft, the wish to withdraw is not laziness or a loss of nerve. It is the same love of living turning inwards to refill. Override it, and the drive comes back as irritability with a book that did nothing wrong."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "wands01",
+      "title": {
+        "en": "The idea in the drawer"
+      },
+      "keywords": {
+        "en": [
+          "Apathy giving way to an idea",
+          "The staff call you ignored",
+          "Pitching your own tool",
+          "Bored, then building"
+        ]
+      },
+      "summary": {
+        "en": "At the accounts desk every month looks the same, and you have let the company's call for staff ideas go by twice without reading it. Then a colleague forwards it a third time with your name in the subject line. The rota app you sketched last winter comes out of the drawer, and you book ten minutes with the operations manager to show it."
+      },
+      "negative": {
+        "en": "Brooding can pass for realism. You tell yourself nobody funds an idea from accounts, and that story spares you the risk of being seen trying."
+      },
+      "advice": {
+        "en": "Open the sketch tonight and turn it into one page: the problem, the fix and what it would save. Send it before Friday, unpolished."
+      },
+      "reversed": {
+        "first": {
+          "en": "The boredom has not lifted yet, so the idea arrives in a mind that cannot quite care about it. Keep it alive with ten minutes a day until the interest catches up."
+        },
+        "second": {
+          "en": "You notice the chance, but the start stalls: the idea grows into a grand plan for the whole department and never leaves your laptop. Cut it to the smallest version someone could try next month."
+        },
+        "both": {
+          "en": "The flatness and the stalled start keep each other company, and the working days blur. Change one thing in the routine, a different lunch spot or a new desk neighbour, and see which idea surfaces when the sameness breaks."
+        }
+      },
+      "jungian": {
+        "en": "Compensation is the psyche's way of correcting a one-sided attitude by pushing up its opposite. Months of numbness at the accounts desk are a lopsided state, and the sudden pull towards making your own tool is the unconscious balancing it. The apathy was never the whole truth about you; it was the price of a job that used only half of what you can do."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands01",
+    "pents02"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents02",
+      "title": {
+        "en": "Dad's endless new schemes"
+      },
+      "keywords": {
+        "en": [
+          "A retired father's restless starts",
+          "Family chat in uproar",
+          "Holding two truths at once",
+          "A new way of seeing him"
+        ]
+      },
+      "summary": {
+        "en": "Since your father retired he has begun beekeeping, a local history podcast and a shed conversion, and finished none of them. The family group chat swings between pride and exasperation. What helps is a new perspective: he can be inspiring and tiring at once, and you do not have to settle which."
+      },
+      "negative": {
+        "en": "Each new scheme stirs the family up again, and you get pulled into the agitation. Arguments about what he should do replace any real conversation with him."
+      },
+      "advice": {
+        "en": "Visit your father on your own and ask which of his projects matters most to him. Offer help with that one only, and mute the group chat for a week."
+      },
+      "reversed": {
+        "first": {
+          "en": "His spark has gone quiet, and his house is suddenly too tidy. The contradiction to hold is now a different one: you miss the chaos you used to complain about."
+        },
+        "second": {
+          "en": "The schemes keep multiplying, and you cannot hold the mixed feelings any longer. You either cheer him on falsely or snap at him, and both leave you agitated."
+        },
+        "both": {
+          "en": "The starts slow down and so does the family's fretting, which leaves an odd lull. Use it to suggest one shared project with your father, such as a weekend repairing the shed roof together."
+        }
+      },
+      "jungian": {
+        "en": "Your father's restlessness carries both his vitality and his dread of an empty day, and your feelings about him carry pride and irritation together. Holding this tension of opposites, rather than choosing one side too soon, is where growth comes from in Jung's view. Bearing both without forcing an answer lets a third view appear: a man learning how to be retired."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "wands01",
+      "title": {
+        "en": "An email that wakes you up"
+      },
+      "keywords": {
+        "en": [
+          "News that shifts the work",
+          "From two roles to one aim",
+          "Blood running faster at work",
+          "Alert in the body again"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have balanced two part-time roles at the logistics firm, keeping both managers happy. Then an email from the director moves you full-time onto the new depot launch. Reading it, your pulse quickens; you take the stairs two at a time and stay late because you want to, not because you must."
+      },
+      "negative": {
+        "en": "The rush of the new focus can burn through rest and evenings. Within a month the old juggling habit returns in a new form, and the body that woke up goes stiff again."
+      },
+      "advice": {
+        "en": "Reply to the director with one concrete idea for the launch. Block two evenings this week for something physical away from work, so the new drive has somewhere to settle."
+      },
+      "reversed": {
+        "first": {
+          "en": "The news is delayed or comes only as a rumour, so you keep juggling both roles. The restlessness in your body grows with nothing to spend it on yet."
+        },
+        "second": {
+          "en": "The email arrives, yet you feel flat reading it. The new role brings a change of focus without the spark, and you go through the motions at the depot meetings."
+        },
+        "both": {
+          "en": "No decision has come, and your appetite for the work is low. Ask the director directly where you stand, and meanwhile choose one task you enjoy and do it well."
+        }
+      },
+      "jungian": {
+        "en": "The inferior function is the one of the four, thinking, feeling, sensation and intuition, that we use least and that feels most alive when it wakes. Juggling two roles kept you in planning and calculating. The news shifts the weight onto sensation, the plain experience of the body and the moment, and the quickening pulse is that neglected side coming back into play."
+      }
+    }
+  ]
+}

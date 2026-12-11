@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands01",
+    "pents01"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "pents01",
+      "title": {
+        "en": "A cold email, a steady desk"
+      },
+      "keywords": {
+        "en": [
+          "The first move by email",
+          "Showing who you are",
+          "From trial to payslip",
+          "Safe enough to stop daring"
+        ]
+      },
+      "summary": {
+        "en": "You broke your own rule and emailed the small architecture practice you admired, unasked, with three drawings and a joke about your terrible model-making. It worked: a paid trial, then a contract with a salary, a pension and a desk by the window. The spark has turned into something you can count on every month."
+      },
+      "negative": {
+        "en": "Comfort can arrive so quickly that you stop showing who you are. Once the payslips settle, the bold person who sent that email starts keeping quiet in design meetings."
+      },
+      "advice": {
+        "en": "Bring one idea of your own to this week's meeting, unasked, as you did with the email. Treat the steady salary as the ground you can take risks from."
+      },
+      "reversed": {
+        "first": {
+          "en": "The boldness came late or half-hearted, an email you rewrote ten times and sent only after the post was advertised. The job is real, but check that you chose this place and did not simply accept whoever answered."
+        },
+        "second": {
+          "en": "The start is lively, but the solid part does not follow: the trial is extended month after month with no contract. Ask for a date by which they will decide, and get it in writing."
+        },
+        "both": {
+          "en": "The nerve and the wish for stability are both low, so the drawings stay on your laptop. Pick one practice you would love to work for and send them a single page before Friday."
+        }
+      },
+      "jungian": {
+        "en": "Intuition, the function that sees possibilities, wrote that email. Sensation, the function of the solid and present, now runs your days: payslips, the desk, the commute. Neither is better. The trouble starts if the comfort of sensation makes you forget the leap that put you there, and you stop offering ideas nobody asked for."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "wands01",
+      "title": {
+        "en": "Safe post, dry days"
+      },
+      "keywords": {
+        "en": [
+          "A pension guarded closely",
+          "Mistrust of new colleagues",
+          "Volunteering for the pilot",
+          "The pulse picking up"
+        ]
+      },
+      "summary": {
+        "en": "The council post is secure, the pension is good, and you have learnt to protect it: you keep the spreadsheets to yourself and treat every new graduate as a threat. The safety has gone stale. The direction is a return of physical drive, the morning you volunteer for the new housing pilot and walk to work faster than you have in years."
+      },
+      "negative": {
+        "en": "Security can harden into hoarding: nobody learns your methods and you learn nothing new. The dryness then gets blamed on the department, never on your own grip."
+      },
+      "advice": {
+        "en": "Share one of your spreadsheets with a new colleague and show them how it works. Put your name forward for one project outside your usual brief."
+      },
+      "reversed": {
+        "first": {
+          "en": "The comfort is already shaky, with a restructure rumoured, and fear drives the new push more than appetite. Move anyway, but choose the project you would pick if the post were safe."
+        },
+        "second": {
+          "en": "You stay comfortable, and the drive that should follow turns into rigidity: stiff routines, a short temper, no appetite for change. Take a walk at lunch each day this week and notice what you want from the afternoon."
+        },
+        "both": {
+          "en": "The job feels unsafe and the will to move is missing, so the days pass in a holding pattern. Talk to one person outside your team about what they are working on; curiosity is often the first thing to return."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother is the image of everything that feeds and holds us, and also of what holds on too tight. Your secure post has become that kind of mother: it provides, and it keeps you small. The quickening you feel when you volunteer is the part of you ready to step out from under it, without throwing away the security that made it possible."
+      }
+    }
+  ]
+}
