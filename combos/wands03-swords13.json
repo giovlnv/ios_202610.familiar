@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "swords13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "swords13",
+      "title": {
+        "en": "Vision met with clear limits"
+      },
+      "keywords": {
+        "en": [
+          "Focused study",
+          "Quiet discipline",
+          "Clear boundaries in learning"
+        ]
+      },
+      "summary": {
+        "en": "You take the initiative in your studies and find peers who share your goals. This momentum needs sharp focus to cut through the noise and keep your attention steady. You settle into a routine of careful work, ignoring the need for praise or applause."
+      },
+      "negative": {
+        "en": "You isolate yourself in your books, ignoring the social side of learning that brought you here. The drive to be efficient turns into a coldness that pushes away the very people you wanted to connect with."
+      },
+      "advice": {
+        "en": "Set a strict schedule for your revision and stick to it without asking for permission. Keep your social interactions brief and purposeful, so they support your goal rather than distract from it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your initial enthusiasm is delayed, so you stay on the shore while your studies drift away. You watch from the sidelines with clear-eyed criticism but no action. You know what to do, but you are not doing it."
+        },
+        "second": {
+          "en": "Your study routine becomes rigid and overly critical of your own progress. You lose the broader vision of why you started, focusing only on the small errors in your work. The joy of discovery is replaced by a harsh internal judge."
+        },
+        "both": {
+          "en": "Your plans are stalled and your approach is too harsh, leaving you stuck in analysis without moving forward. You need to forgive yourself for the delay and take one small, imperfect step in your studies today."
+        }
+      },
+      "jungian": {
+        "en": "The ego steps into the role of the disciplined scholar, seeking to master the unknown through clear structure. This brings a sense of control and competence, but risks cutting off the emotional connection to the learning process. You must ensure your sharp mind does not leave your heart behind."
+      }
+    },
+    {
+      "first": "swords13",
+      "second": "wands03",
+      "title": {
+        "en": "Bitterness finds new trade"
+      },
+      "keywords": {
+        "en": [
+          "Financial recovery",
+          "Clearer accounts",
+          "Moving on from debt"
+        ]
+      },
+      "summary": {
+        "en": "You carry a sharp resentment about money, perhaps feeling cheated or isolated by your bills. This bitterness acts as a heavy weight, but it pushes you towards a new business opportunity or a wider market. You decide to let go of the old grievance and focus on expanding your income streams."
+      },
+      "negative": {
+        "en": "You force a new venture simply to prove you are right or to escape your financial pain. The lack of emotional balance leads you to overlook practical details in your eagerness to widen your horizons."
+      },
+      "advice": {
+        "en": "Write down exactly what you owe and what you need to earn to feel secure. Use that clear picture to guide your next business step, rather than letting your anger dictate your choices."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your bitterness is turned inward, so you criticise your own financial decisions rather than the situation. You still look for new opportunities, but you doubt your ability to seize them. You are waiting, but your self-doubt holds you back."
+        },
+        "second": {
+          "en": "You have cleared the air about your money issues, but your new plans are delayed or lack direction. The excitement of a new trade feels thin, and you are not sure if it will bring stability. You are looking out, but the horizon is unclear."
+        },
+        "both": {
+          "en": "Your financial frustration is internalised and your new plans are stalled, leaving you in a state of quiet uncertainty. You need to speak your truth about your money needs to a trusted partner to unstick the situation."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the bitter critic is integrated into the enterprising spirit, turning pain into fuel for growth. This creates a powerful drive to prove oneself through material success, but it can also make that success feel like a defence against sorrow. You must distinguish between true ambition and the need to escape your past."
+      }
+    }
+  ]
+}

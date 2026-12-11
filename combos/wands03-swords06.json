@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "swords06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "swords06",
+      "title": {
+        "en": "Flee forward to quiet"
+      },
+      "keywords": {
+        "en": [
+          "Flee forward",
+          "Quiet transition",
+          "Avoided debt"
+        ]
+      },
+      "summary": {
+        "en": "You chase a new financial opportunity to outrun the bills piling up on the desk. You leave the old problems behind and drift towards a calmer bank where the noise fades. The worry stays in your pocket as you move, but the immediate pressure lifts."
+      },
+      "negative": {
+        "en": "You run towards the shiny new project without checking the bank account, so the old debts follow you like a heavy coat. You might find the new plan is not as solid as you hoped."
+      },
+      "advice": {
+        "en": "List the three oldest debts before you sign that new contract. Pay one of them with the first payment you receive."
+      },
+      "reversed": {
+        "first": {
+          "en": "The urge to expand feels stuck or delayed in your business plans. You want to look at new markets but the funds are not ready yet. You wait for a ship that has not arrived, while the bills keep coming."
+        },
+        "second": {
+          "en": "You move away from the money worries, but the transition feels forced or thin. You drift towards a cheaper lifestyle without real relief. The calm is superficial and the old habits return quickly."
+        },
+        "both": {
+          "en": "Both the expansion and the crossing feel private and stalled. You keep your financial troubles to yourself and do not act on them. Write down the one debt you are most afraid to face and call the lender."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to escape the shadow of inadequacy by always looking forward. You build a mask of the enterprising merchant who never looks back at the ledger. The risk is that you become a stranger to your own history, leaving your deeper needs behind."
+      }
+    },
+    {
+      "first": "swords06",
+      "second": "wands03",
+      "title": {
+        "en": "Calm crossing towards expansion"
+      },
+      "keywords": {
+        "en": [
+          "Quiet acceptance",
+          "Making the first move",
+          "New connection"
+        ]
+      },
+      "summary": {
+        "en": "You accept the quiet sadness of a recent split and move towards a stable distance. You take time for yourself and reach out to a new friend who shares your interests. The relationship widens without demanding that you fix the old pain."
+      },
+      "negative": {
+        "en": "You drift away from your partner without saying what is really wrong, making the distance a wall instead of a bridge. You make a new friend to hide the fact that you are still lonely."
+      },
+      "advice": {
+        "en": "Text the new friend you met at the club this week. Tell them you would like to meet for coffee."
+      },
+      "reversed": {
+        "first": {
+          "en": "The acceptance of the breakup feels turned inward or blocked. You hold the sorrow close but do not move away from the ex. You stay in the room, waiting for them to come back, while the silence grows heavy."
+        },
+        "second": {
+          "en": "You leave the sadness behind, but the new connection feels delayed or too little. You reach out for a friend, but they are not ready to reply. The expansion you want is not yet visible."
+        },
+        "both": {
+          "en": "Both the leaving and the reaching feel kept private or stalled. You feel the loss but do not tell anyone, and you hesitate to make the new move. Call that friend and ask to meet."
+        }
+      },
+      "jungian": {
+        "en": "The anima guides you from the hard times towards a new relational centre. You let the inner feminine side lead you to a friend who sees you clearly. The gift is a wider world; the risk is that you seek the new friend to fill the hole left by the old one."
+      }
+    }
+  ]
+}

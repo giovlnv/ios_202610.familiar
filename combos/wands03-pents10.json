@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "pents10",
+      "title": {
+        "en": "Running to build a home"
+      },
+      "keywords": {
+        "en": [
+          "Flee forward",
+          "Inherited wealth",
+          "Dating for status"
+        ]
+      },
+      "summary": {
+        "en": "You rush into a new romance to outrun the quiet loneliness of your own flat. You pick a partner who has a stable job, a good family background, or a solid reputation, hoping their background will anchor yours. The date feels like a transaction: you trade your excitement for the security of their established world."
+      },
+      "negative": {
+        "en": "You ignore the red flags in your own routine because the partner looks good on paper. You might stay in the relationship long after the spark fades, simply because leaving would mean facing your own instability again."
+      },
+      "advice": {
+        "en": "Ask yourself what you are running from before you agree to the second date. Check if you like the person or if you like the safety they offer."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel stuck in your dating routine, unable to look beyond the immediate disappointment. The partner seems perfect on the surface, but you cannot see past your hesitation to commit. You wait for them to make the next move."
+        },
+        "second": {
+          "en": "You run towards a partner who looks stable, but the relationship feels hollow or delayed. You sense the connection is not deepening, yet you keep investing time because the idea of their background looks comfortable. The security feels like a cage you cannot quite leave."
+        },
+        "both": {
+          "en": "You keep chasing stability without finding it. You meet people who look good on paper but feel wrong in person. Write down one thing you actually want in a partner, not what you think you should want."
+        }
+      },
+      "jungian": {
+        "en": "The ego adopts a mask of confidence to hide a fear of being alone. You project the idea of a solid future onto a new partner, using them to fill the gap in your own sense of self. This works until you realise you are loving the idea of security, not the person standing in front of you."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "wands03",
+      "title": {
+        "en": "Community support for a new skill"
+      },
+      "keywords": {
+        "en": [
+          "Shared tradition",
+          "Learning in public",
+          "Maturity in practice"
+        ]
+      },
+      "summary": {
+        "en": "You join a study group or a workshop where the members have been learning together for years. Their shared history gives you a safe space to try out your new skill without fear of judgement. You watch them work with a calm maturity that shows you how to balance discipline with genuine interest."
+      },
+      "negative": {
+        "en": "The group's tradition can feel rigid, making you hesitant to share your own fresh ideas. You might follow their methods blindly, missing the chance to find a way that suits your own mind better."
+      },
+      "advice": {
+        "en": "Ask the group about their favourite part of the process, not their rules. Use their support to test one small idea that feels different from theirs."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group feels exclusive or stuck in its ways, making it hard for you to connect. You join the class, but you feel like an outsider looking in at their established routines. You struggle to find your place in their shared history."
+        },
+        "second": {
+          "en": "You leave the comfort of the group to study on your own, but you feel uncertain about your progress. The familiar support is gone, and you are not sure if your new approach is working. You miss the structure they provided."
+        },
+        "both": {
+          "en": "You feel disconnected from the group and unsure of your own direction. The study feels like a chore rather than a passion. Write down one small goal you can achieve without asking anyone else for help."
+        }
+      },
+      "jungian": {
+        "en": "The anima appears as the intuitive spark that the rigid group structure suppresses. You feel a pull towards a more creative or emotional way of learning, which clashes with their established methods. The gift is finding a balance between the group's wisdom and your own inner voice."
+      }
+    }
+  ]
+}

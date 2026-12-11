@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "pents12",
+      "title": {
+        "en": "Running from the bills"
+      },
+      "keywords": {
+        "en": [
+          "Flee forward",
+          "Ignored debts",
+          "Steady drain"
+        ]
+      },
+      "summary": {
+        "en": "You chase a new income stream to outrun the pressure of the rent and the credit card statements. You ignore the old bills sitting on the kitchen table, hoping the new money will cover everything. The result is a slow, steady leak from your bank account that never quite catches up with the payments you owe."
+      },
+      "negative": {
+        "en": "You treat your income like a life raft instead of a budget. The new project looks exciting but does not pay the heating bill on time."
+      },
+      "advice": {
+        "en": "Look at the unpaid invoices on the table. Pay the oldest one before you sign the new contract."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel stuck at the shore, watching the opportunities leave without you, while the bills pile up. You delay the decision to sell the old furniture or take the extra shift. The money situation stays stuck until you finally pack the boxes."
+        },
+        "second": {
+          "en": "You look forward with vision, but the work feels heavy and uninspired. You keep the job that pays the bills but drains your spirit. The routine becomes a trap you cannot see out of."
+        },
+        "both": {
+          "en": "You are too tired to plan and too stubborn to act. The vision is vague and the work feels pointless. Write down the single biggest bill you can pay today."
+        }
+      },
+      "jungian": {
+        "en": "The ego mistakes movement for progress. You run towards the horizon to avoid the shadow of your own financial habits. This flight keeps you safe from shame but stops you from building a real home. The shadow is the fear that without the load you would not know who you are."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "wands03",
+      "title": {
+        "en": "Stagnation and new horizons"
+      },
+      "keywords": {
+        "en": [
+          "Quiet comfort",
+          "Hidden wants",
+          "Widening reach"
+        ]
+      },
+      "summary": {
+        "en": "You settle into a comfortable routine with your partner, eating dinner together and watching the same shows. You hide your desire for a different life behind this placid routine. The relationship widens when you finally tell him you want to move cities for your career."
+      },
+      "negative": {
+        "en": "You mistake boredom for peace and stay in the relationship because it is safe. The unspoken resentment builds like dust in the corners."
+      },
+      "advice": {
+        "en": "Ask your partner what they truly want, not what they say they accept. Share your own secret wish at the table."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel the weight of the routine but cannot move to change it. You stay in the comfortable but empty relationship. The desire for more stays locked inside you."
+        },
+        "second": {
+          "en": "You want to expand the relationship, but the effort feels like hard work. You look at the horizon but fear the change. The new opportunity feels like a burden rather than a gift."
+        },
+        "both": {
+          "en": "You are both stuck in the rut and afraid to look up. The relationship is quiet but lifeless. Plan one small trip together this weekend."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the anger that grows when you silence your own voice for too long. You hide your true desires behind a mask of contentment to keep the peace. This keeps the relationship stable but stops you from knowing who you really are. The risk is that you become a stranger to yourself in the name of comfort."
+      }
+    }
+  ]
+}

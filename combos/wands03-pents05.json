@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "pents05",
+      "title": {
+        "en": "Flee forward, fall behind"
+      },
+      "keywords": {
+        "en": [
+          "Restless departure",
+          "Unseen shortage",
+          "Moving away from loss"
+        ]
+      },
+      "summary": {
+        "en": "You pack your bags and leave the city without sorting out the debts you owe. You chase the promise of a fresh start in a new apartment, convinced the distance will fix the mess behind you. The move happens, but the bill collectors find your forwarding address and the relief is short-lived."
+      },
+      "negative": {
+        "en": "You treat the move as an escape rather than a solution. The new space feels empty because you brought the same unresolved problems with you."
+      },
+      "advice": {
+        "en": "Call one creditor today and set up a payment plan before you sign the lease."
+      },
+      "reversed": {
+        "first": {
+          "en": "The move is delayed because you are hiding the costs from yourself. You sit in the old flat, staring at the boxes, too afraid to look at the bank statement that would stop the flight."
+        },
+        "second": {
+          "en": "You arrive in the new city, but you refuse to ask for help when the heating breaks. You stand in the cold, proud and isolated, while the landlord's repairman waits outside the door."
+        },
+        "both": {
+          "en": "The relocation stalls completely as you hide from both the past and the future. Open the bank statement, pay the smallest overdue amount, and then call the estate agent to postpone the viewing."
+        }
+      },
+      "jungian": {
+        "en": "The ego performs a flight from the shadow, believing that geography can cure psychology. You project your lack onto the past, convinced that a new postcode will silence the inner critic. This movement offers temporary relief, but the shadow follows, waiting for you to notice that the shortage is internal."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "wands03",
+      "title": {
+        "en": "Solidarity leads to vision"
+      },
+      "keywords": {
+        "en": [
+          "Shared scarcity",
+          "Clear direction",
+          "Turning hardship into strategy"
+        ]
+      },
+      "summary": {
+        "en": "You run a small café with a partner, splitting the bills and the exhaustion when the winter trade slows. You stop fighting over who does the washing up and instead sit at the back table to draft a new marketing plan. The shared struggle clarifies your purpose, and you decide to pivot the business model together."
+      },
+      "negative": {
+        "en": "You stay in the partnership out of habit rather than vision. The comfort of shared burden keeps you from seeing that the business needs a different direction."
+      },
+      "advice": {
+        "en": "Book a meeting with your partner this week to discuss the long-term strategy, not the daily bills."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is internalised, so you carry the weight alone while your partner watches. You feel the isolation of the business failure, but you refuse to speak about it, blocking the clarity that might save the venture."
+        },
+        "second": {
+          "en": "You have the plan, but you lose the will to execute it. The vision for the new direction feels distant, and you retreat into the familiar routine of counting coins instead of reaching for the new market."
+        },
+        "both": {
+          "en": "The business is frozen as you wait for the other person to move first. Write the idea on a piece of paper, put it on the fridge, and ask your partner for one specific task to start tomorrow."
+        }
+      },
+      "jungian": {
+        "en": "The integration of the shadow happens through the other. You find wholeness not in solitude, but in the shared recognition of lack. This partnership becomes the container for your individuation, forcing you to confront your own limitations within the safety of the bond, turning isolation into a bridge."
+      }
+    }
+  ]
+}

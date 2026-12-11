@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "pents04",
+      "title": {
+        "en": "Moving home to hold on"
+      },
+      "keywords": {
+        "en": [
+          "Relocation",
+          "Fleeign forward",
+          "Settling into the old"
+        ]
+      },
+      "summary": {
+        "en": "You pack up your life and move to a new town to escape a difficult project at work. The move itself feels like running away, but you quickly build a rigid routine in your new flat to feel safe. You cling to your savings and keep to yourself, turning the new house into a fortress rather than a home."
+      },
+      "negative": {
+        "en": "You run from the problem and carry it into the new address. The routine becomes a cage that stops you from seeing the people on your street."
+      },
+      "advice": {
+        "en": "Check your motives before you sign the lease. Call your old boss to see what the project really needs."
+      },
+      "reversed": {
+        "first": {
+          "en": "The move happens but feels delayed or stuck. You are not sure why you left, so you stay in the new flat without making any real connections."
+        },
+        "second": {
+          "en": "You move with clear vision but struggle to settle. You keep your savings tight and feel uneasy about the new neighbourhood, unable to relax."
+        },
+        "both": {
+          "en": "The move is stalled and you are too shy to reach out. Pack one box today and look at the contents."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to secure itself by retreating into a small, controlled world. You build a rigid identity to hide your fear of the unknown. This structure protects you but also isolates you from the very community you sought, creating a narrow self that resists change."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "wands03",
+      "title": {
+        "en": "Opening the club door"
+      },
+      "keywords": {
+        "en": [
+          "Community boundary",
+          "Shared control",
+          "Looking inward before sailing"
+        ]
+      },
+      "summary": {
+        "en": "You sit on the committee of a local club and guard your territory against new members. You realise that your strict rules are stopping the group from growing. You decide to share the decision-making power and invite people to bring their own ideas to the table."
+      },
+      "negative": {
+        "en": "You hoard the club's resources and let everyone else do the work. Your need for control kills the spirit of the group."
+      },
+      "advice": {
+        "en": "List the tasks you keep for yourself and let one go. Ask a member what they would change."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel unsure about your role in the club and hide your contributions. The new ideas from members feel like threats to your status."
+        },
+        "second": {
+          "en": "You hold your position tightly but look outward with doubt. You wonder if the new members are worth the effort."
+        },
+        "both": {
+          "en": "The club is stuck in a quiet loop and no one speaks up. Send an email to the group today."
+        }
+      },
+      "jungian": {
+        "en": "The integration of the conscious will with the expanding spirit of the group. You stop seeing the new members as shadows that diminish your value and start seeing them as partners. This balance allows the club to flourish without losing its core identity, merging stability with growth."
+      }
+    }
+  ]
+}

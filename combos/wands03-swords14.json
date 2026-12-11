@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "swords14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "swords14",
+      "title": {
+        "en": "Vision backed by strict logic"
+      },
+      "keywords": {
+        "en": [
+          "Enterprise meeting authority",
+          "Hard-headed expansion",
+          "Cold calculation of risk"
+        ]
+      },
+      "summary": {
+        "en": "You have sent your projects out into the world and are now watching for returns. The manager demands a clear report on why these efforts matter and what they cost. You deliver the facts without emotion, letting the numbers decide the next steps."
+      },
+      "negative": {
+        "en": "You flee forward to avoid checking the details behind you. The boss sees this as a lack of depth and cuts your funding."
+      },
+      "advice": {
+        "en": "Write down the concrete reasons for your expansion before the meeting. Stick to the facts and do not let your enthusiasm blur the budget."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision feels stuck inside the office rather than reaching the market. The manager still expects a report, but you have nothing to show because you are holding back your real plans."
+        },
+        "second": {
+          "en": "You see the opportunities clearly, but the manager's decision comes late or feels out of touch. The logic they apply ignores the practical reality of your work."
+        },
+        "both": {
+          "en": "The plan is stalled and the authority figure is distant or indecisive. You sit at your desk staring at the empty inbox."
+        }
+      },
+      "jungian": {
+        "en": "The senex imposes a rigid hierarchy on your expanding ambitions. You gain stability by submitting your wilder ideas to strict review, forcing them into a clear structure. The risk is that the structure becomes a cage, killing the very spirit you need to move forward. This dynamic demands that your ambition be grounded in a clear hierarchy."
+      }
+    },
+    {
+      "first": "swords14",
+      "second": "wands03",
+      "title": {
+        "en": "Independence opens new horizons"
+      },
+      "keywords": {
+        "en": [
+          "Cold clarity in the bank",
+          "Cutting ties to expand",
+          "Solitary investment"
+        ]
+      },
+      "summary": {
+        "en": "You keep your finances separate and manage the bills with a cool head. This independence gives you the space to look at your savings and see a path towards a new venture. You make the first move to invest in a project that truly belongs to you."
+      },
+      "negative": {
+        "en": "You become so detached from your money that you miss the signs of trouble. The isolation keeps you from asking for help when the bills pile up."
+      },
+      "advice": {
+        "en": "Review your monthly accounts alone to find where you can cut costs. Use that extra room to fund a solo project you have been eye."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your financial independence feels blocked or turned inward. You hold back your money tightly but do not know where it should go next."
+        },
+        "second": {
+          "en": "You are ready to expand your resources, but the move is delayed or feels forced. The new opportunity lacks the spark you expected."
+        },
+        "both": {
+          "en": "Your money is stuck and your plans are private or unclear. You need to speak to someone outside your circle to unstick the situation."
+        }
+      },
+      "jungian": {
+        "en": "The ego asserts its authority over the material world, demanding order in your accounts. This clarity allows the inner drive to find a new direction without interference. You discover that true independence is not isolation, but the freedom to choose your own horizon. The shadow side is a coldness that treats your resources as cold numbers rather than tools for life."
+      }
+    }
+  ]
+}

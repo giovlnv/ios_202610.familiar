@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "pents02",
+      "title": {
+        "en": "Vision meets the daily grind"
+      },
+      "keywords": {
+        "en": [
+          "Enterprise in motion",
+          "The endless treadmill",
+          "Sailing too close to the wind"
+        ]
+      },
+      "summary": {
+        "en": "You look towards a wider horizon at work, expecting your vision to bring rewards. The daily reality becomes a forced juggle of tasks and expectations instead. The vision turns into an endless treadmill where you pretend everything is light while sailing too close to the wind."
+      },
+      "negative": {
+        "en": "You mask your exhaustion with forced cheerfulness at the office. The pressure builds until a single mistake unravels the whole balance."
+      },
+      "advice": {
+        "en": "Check your schedule for one task you can drop this week. Do not promise more than you can deliver without stress."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision is delayed, so you stay stuck in the office routine. You pretend to look forward while your projects stall. The treadmill continues, but you have lost the drive to juggle properly."
+        },
+        "second": {
+          "en": "You have the clear vision, but the daily work feels heavy and unbalanced. You try to keep up the light facade, but the tasks pile up until you drop one."
+        },
+        "both": {
+          "en": "The vision is stuck inside and the daily grind feels like a trap. You are tired of pretending everything is fine. Write down the one task that drains you most and finish it by Friday."
+        }
+      },
+      "jungian": {
+        "en": "The shadow hides the fear that your career is only a series of empty routines. You perform the tasks of the wise old man without feeling their meaning. This mask protects you from vulnerability, but it also stops you from growing into your true potential."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "wands03",
+      "title": {
+        "en": "Balance leads to new horizons"
+      },
+      "keywords": {
+        "en": [
+          "The endless treadmill",
+          "Making the first move",
+          "Widening the circle"
+        ]
+      },
+      "summary": {
+        "en": "You juggle your time and emotions in the relationship, pretending everything is light while the effort mounts. You are tired of the endless treadmill and need a change of direction. You decide to make the first move and invite a new friend into your shared life."
+      },
+      "negative": {
+        "en": "You keep shifting topics to avoid the real issue in the relationship. You widen your circle to avoid dealing with the partner who is right in front of you."
+      },
+      "advice": {
+        "en": "Invite a friend for coffee this weekend. Let the new connection refresh your mood before you return home."
+      },
+      "reversed": {
+        "first": {
+          "en": "The juggling is blocked, so you feel stuck in the relationship routine. You cannot make the first move because you are too tired. The new friend feels like a duty rather than a joy."
+        },
+        "second": {
+          "en": "You are balanced, but your move to widen the circle is delayed. You want to invite that friend, but you keep putting it off until next month."
+        },
+        "both": {
+          "en": "The effort to balance is hidden and the move to new friends is stalled. You are waiting for the perfect moment that never comes. Book the table for the two of you and that friend for next Tuesday."
+        }
+      },
+      "jungian": {
+        "en": "The inner feminine voice calls for deeper connection beyond the surface balance. It urges you to feel the relationship rather than manage it. Ignoring this voice leaves you lonely even when you are with someone, starving your heart and keeping you in a state of emotional suspension."
+      }
+    }
+  ]
+}

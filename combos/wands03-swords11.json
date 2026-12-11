@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "swords11",
+      "title": {
+        "en": "Fleeting forward leaves you thin"
+      },
+      "keywords": {
+        "en": [
+          "Moving house",
+          "Physical exhaustion",
+          "Blind momentum"
+        ]
+      },
+      "summary": {
+        "en": "You are packing boxes and rushing out of your current home to escape the noise of the past. You treat the move as a sprint, ignoring the damage to your body and the bills you still need to pay. The result is a new flat where you sleep on a mattress on the floor, too tired to unpack a single box."
+      },
+      "negative": {
+        "en": "You flee the old situation without sorting out the basics, so the problem follows you into the new city. The physical toll of the move leaves you too drained to enjoy your fresh start."
+      },
+      "advice": {
+        "en": "Check your bank balance before you sign the lease. Take one evening to rest before you carry the last heavy box."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel stuck in the old house, unable to gather the courage to pack. The move happens anyway, but you drag your feet, leaving the boxes half-open in the hallway for days."
+        },
+        "second": {
+          "en": "You have moved, but the new place feels wrong or the details are messy. You stand in the empty kitchen, wondering if the decision was actually a good idea."
+        },
+        "both": {
+          "en": "The move is stalled in limbo; you keep searching for flats but never make an offer. Start by clearing out one drawer to break the inertia."
+        }
+      },
+      "jungian": {
+        "en": "This dynamic shows the ego's refusal to face the shadow. You project your dissatisfaction onto the old house, believing that distance will cure the internal conflict. The risk is that you carry the same unresolved habits into the new address, mistaking geography for growth. You run from yourself rather than integrating your past."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "wands03",
+      "title": {
+        "en": "Clear eyes see the long road"
+      },
+      "keywords": {
+        "en": [
+          "Family boundaries",
+          "Clear direction",
+          "Integrated vision"
+        ]
+      },
+      "summary": {
+        "en": "You watch your sister's erratic behaviour with a calm, detached eye, seeing her pattern clearly for the first time. You decide to step back and focus on your own career path, realising that her chaos does not need to become yours. This clarity gives you the confidence to launch your own project, building a steady future on your own terms."
+      },
+      "negative": {
+        "en": "You become so focused on your own trajectory that you miss the chance to offer real support to your family. You might cut them off too quickly, mistaking your need for peace for their need for help."
+      },
+      "advice": {
+        "en": "Set a clear boundary with your sister this week. Write down the three main goals for your career and share them with one trusted friend."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are too close to the family drama to see it clearly. You react emotionally to your brother's news instead of thinking it through, which pulls you back into the old cycle."
+        },
+        "second": {
+          "en": "You have the clarity to leave, but you lack the drive to follow through. You sit on the sofa, knowing you should call that client, but you do not make the call."
+        },
+        "both": {
+          "en": "You are confused about where your family ends and you begin, so you stay stuck in the middle. Pick one small task you can do alone today."
+        }
+      },
+      "jungian": {
+        "en": "The tension here is between the anima and the active ego. Your sister mirrors the inner feminine aspect of intuition and emotion, which you observe with cold analysis. The gift is balancing logic with feeling; the risk is that you become too detached, treating your own life as a puzzle to be solved rather than experienced."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "pents03",
+      "title": {
+        "en": "Vision meeting unskilled hands"
+      },
+      "keywords": {
+        "en": [
+          "Creative potential",
+          "Unrefined craft",
+          "Local execution"
+        ]
+      },
+      "summary": {
+        "en": "Settled calm follows your acceptance of past creative failures, clearing the way for a new phase. You look towards building this work with care, yet you apply your skill in a way that feels flat or half-hearted. The result is a finished piece that lacks the spark you originally imagined."
+      },
+      "negative": {
+        "en": "You drift into mediocrity because you do not challenge your own standards. The work becomes a routine task rather than an expression of your true capability."
+      },
+      "advice": {
+        "en": "Raise your standard for one small detail in your current project. Focus on the quality of the finish, not the idea behind it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision feels stuck or delayed, so you hesitate to start the creative work at all. The project sits unfinished because you cannot see the way forward."
+        },
+        "second": {
+          "en": "You have the vision, but your execution is blocked or disorganised. You start the craft but lose focus before the piece takes shape."
+        },
+        "both": {
+          "en": "The idea and the work are both stalled, leaving you in a state of quiet inaction. Pick up your tools and make one small mark on the material to break the stillness."
+        }
+      },
+      "jungian": {
+        "en": "The ego expands its horizon but fails to integrate the practical shadow of daily discipline. You project your ideal self onto the project, ignoring the messy, unglamorous work needed to build it. This gap between who you think you are and what you actually do creates a quiet sense of fraudulence."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "wands03",
+      "title": {
+        "en": "Routine pushing towards new friends"
+      },
+      "keywords": {
+        "en": [
+          "Local habit",
+          "Social hesitation",
+          "Community growth"
+        ]
+      },
+      "summary": {
+        "en": "Staying in your local circle means you do your bit for the club or neighbours without showing your full skill. You now feel ready to step out and make the first move with someone new. This shift brings a wider network, though it requires you to leave your comfortable routine behind."
+      },
+      "negative": {
+        "en": "You hide your abilities in your community, waiting for others to notice your worth. You stay in the background while the opportunity for connection slips away."
+      },
+      "advice": {
+        "en": "Send one message to a neighbour or club member you have not spoken to recently. Ask a simple question or offer a small favour to start the conversation."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel undervalued in your local group, so you withdraw your effort. The community work feels like a burden rather than a shared purpose."
+        },
+        "second": {
+          "en": "You are ready to connect, but the new relationship feels delayed or uncertain. You reach out, but the other person is not yet available to receive you."
+        },
+        "both": {
+          "en": "Your local life and your social expansion are both quiet or private. Focus on one small social gesture, like a friendly wave, to signal your presence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the hidden potential you keep buried in your daily routine, refusing to show it to the world. You stay in the background of your community because you fear your true self is not good enough for new connections. This self-protection keeps you safe but lonely, preventing the growth that comes from being seen."
+      }
+    }
+  ]
+}

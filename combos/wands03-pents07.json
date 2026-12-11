@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "pents07",
+      "title": {
+        "en": "Expanding the home front"
+      },
+      "keywords": {
+        "en": [
+          "Household enterprise",
+          "Measuring the return",
+          "Widening the reach"
+        ]
+      },
+      "summary": {
+        "en": "You have set a new project in motion at home, perhaps a renovation or a side business run from the kitchen table. You watch the progress with a mix of pride and irritation, wondering if the effort is yielding enough. The work has grown on its own, but you need to take stock before planting the next crop."
+      },
+      "negative": {
+        "en": "The expansion becomes a trap when you chase new horizons to avoid dealing with the messy reality of the daily grind. You end up exhausted and dissatisfied with the results."
+      },
+      "advice": {
+        "en": "Sit with your family and list the actual costs versus the rewards. Decide if this home project is worth the continued drain."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision for the home feels delayed or stuck behind you. You are not seeing the results of your enterprise clearly, so the pause to assess feels like a waste of time."
+        },
+        "second": {
+          "en": "The assessment of your home life turns inward and private. You feel dissatisfied with the results but keep that irritation to yourself rather than discussing it with those you live with."
+        },
+        "both": {
+          "en": "The home project is stalled in a private loop of doubt and delay. You are neither moving forward nor assessing clearly. Write down one small task to break the inertia."
+        }
+      },
+      "jungian": {
+        "en": "The ego inflates when you focus on the distant horizon and forget the solid ground beneath your feet. You believe your grand vision makes the current discomfort worthwhile, but the spirit starves. This inflation creates a gap between your ambitions and your actual contentment, leaving you restless."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "wands03",
+      "title": {
+        "en": "Assessstng family roots"
+      },
+      "keywords": {
+        "en": [
+          "Meanless family duty",
+          "Worry over loans",
+          "Integrated contradictions"
+        ]
+      },
+      "summary": {
+        "en": "You are worried about money lent to a sibling or parent, feeling that the work of supporting them yields no real return. This endless cycle leaves you unsure which way to turn. You look at the relationship and realise you must know your own motives to survive the strain."
+      },
+      "negative": {
+        "en": "You keep giving because you do not know how to stop, and the worry over the lost money grows. The relationship becomes a meaningless duty that drains your spirit."
+      },
+      "advice": {
+        "en": "Write down exactly how much you have given and how you feel about it. Ask yourself if you are doing this for them or for your own need to be needed."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry over the money lent is blocked or turned inward. You feel the burden but do not articulate it to the family member, so the assessment remains stuck."
+        },
+        "second": {
+          "en": "Your attempt to understand your motives is delayed or too little. You want to set boundaries with your family, but you are not yet ready to look yourself in the face and admit why you stay."
+        },
+        "both": {
+          "en": "The family dynamic is stalled in private worry and unclear motives. You are neither assessing the cost nor moving towards clarity. Talk to one trusted friend to voice your true feelings."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the unexamined duty pulls you into a loop of giving without knowing why. You integrate the contradiction of loving your family while resent their demands. This awareness frees you to choose your involvement rather than being dragged by habit, allowing you to see the relationship clearly."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands03",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "swords09",
+      "title": {
+        "en": "Expanding reach into sleepless doubt"
+      },
+      "keywords": {
+        "en": [
+          "Business horizons",
+          "Nighttime isolation",
+          "Worry about returns"
+        ]
+      },
+      "summary": {
+        "en": "Spreading your resources across several projects leaves you waiting for results to arrive. The waiting period brings a sharp spike of anxiety, leaving you staring at the bank balance long after everyone else has gone to bed. You fear that your new ventures will collapse before they generate any income."
+      },
+      "negative": {
+        "en": "Your focus on the money becomes so intense that you stop making clear decisions. The doubt paralyses the very enterprise you are trying to grow."
+      },
+      "advice": {
+        "en": "Check your accounts once, then close the laptop. Write down the specific worry and put the paper in a drawer until morning."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your expansion feels delayed, as if your goods are stuck in port while the bills keep piling up. The delay creates private anxiety that keeps you awake. You need to accept the slow pace before the worry takes over."
+        },
+        "second": {
+          "en": "The projects are moving forward, but your internal doubt is turned inward, making the success feel hollow. You worry about the money even though the returns are visible. The anxiety is a habit, not a reality."
+        },
+        "both": {
+          "en": "The money is stuck and your mind is stuck with it, creating a loop of waiting and worrying. You need to make one phone call to a creditor to confirm the delay, proving you are still in motion."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear that your external success is a mirage. You project your inner insecurity onto your bank account, believing that if the numbers drop, you will cease to exist. The gift is that this anxiety forces you to distinguish between actual debt and imagined failure."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "wands03",
+      "title": {
+        "en": "Leaving the dark room together"
+      },
+      "keywords": {
+        "en": [
+          "Domestic despair",
+          "Social reconnection",
+          "Shared horizons"
+        ]
+      },
+      "summary": {
+        "en": "Hiding in the bedroom, you feel overwhelmed by suspicion and the feeling that your partner or flatmates are against you. You finally walk out to the kitchen and suggest a simple change, like booking a table or planning a weekend trip. This small step breaks the isolation and brings the household back into the same light."
+      },
+      "negative": {
+        "en": "You mistake a quiet evening for a personal attack and retreat further into the spare room. The other people in the house feel the tension but do not know how to fix it."
+      },
+      "advice": {
+        "en": "Make one phone call to a friend or family member today. Say exactly what you are worried about, then listen to their reply."
+      },
+      "reversed": {
+        "first": {
+          "en": "The domestic tension is blocked, so you sit in the living room but do not speak to anyone. The anxiety is there, but you are too tired to fight for a connection. You need to speak up before the silence becomes permanent."
+        },
+        "second": {
+          "en": "You step out of the dark room, but your social efforts feel forced or half-hearted. You try to reconnect with the household, but you are still carrying the old suspicion. The connection will not stick until you let go of the blame."
+        },
+        "both": {
+          "en": "The house is quiet and the social efforts are stalled, leaving everyone in a state of suspended animation. You need to start a conversation about the future, even if it is small, to show that you are ready to move forward together."
+        }
+      },
+      "jungian": {
+        "en": "The anima here is the inner voice that craves connection but fears rejection. You withdraw because you expect the household to mirror your inner chaos, so you create the distance you dread. The gift is that reaching out helps you integrate your need for love with your need for safety."
+      }
+    }
+  ]
+}
