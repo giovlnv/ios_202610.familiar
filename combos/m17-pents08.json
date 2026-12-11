@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "pents08",
+      "title": {
+        "en": "Scales every night at ten"
+      },
+      "keywords": {
+        "en": [
+          "A dream starting with drills",
+          "Practice over fantasy",
+          "Small daily repetitions",
+          "Loving the slow part"
+        ]
+      },
+      "summary": {
+        "en": "For years you have pictured yourself playing guitar in a pub band, and this autumn you finally buy a second-hand one. The fantasy quickly meets your fingertips: chord changes and scales, twenty minutes a night at the kitchen table. The hope becomes a habit, and to your surprise you start enjoying the drills more than the dream."
+      },
+      "negative": {
+        "en": "Vanity can sneak back in. If every practice has to end in a video for friends, the work stops being for its own sake and slow, unglamorous progress starts to feel humiliating."
+      },
+      "advice": {
+        "en": "Choose one exercise and do it every night this week. Keep a notebook of what is getting easier."
+      },
+      "reversed": {
+        "first": {
+          "en": "The practice is there, but the wish behind it has faded, so you drill out of duty. Play one song you actually love at the end of each session."
+        },
+        "second": {
+          "en": "The dream glows, but the practice is sloppy and rare, so nothing improves and you blame your talent. Book one lesson with a teacher who will set you homework."
+        },
+        "both": {
+          "en": "Uninspired and unpractised, you leave the guitar in its case by the door. Tune it tonight and play for five minutes."
+        }
+      },
+      "jungian": {
+        "en": "The puer, Jung's eternal youth, loves possibility and dreads the commitment that would test it. Practice is the puer's natural opponent, the plain repetition that turns a wish into a skill. Letting the fantasy of the band shrink to twenty minutes a night, the person finds the smaller, real thing more satisfying."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m17",
+      "title": {
+        "en": "Wearing the dress you made"
+      },
+      "keywords": {
+        "en": [
+          "Years of careful stitching",
+          "Work stepping into view",
+          "Your own style noticed",
+          "Pride without apology"
+        ]
+      },
+      "summary": {
+        "en": "Every evening for years you have sewn your own clothes, unpicking seams until they lie flat, and never mentioned it to anyone. At your cousin's wedding you wear a dress you made, and three relatives ask where you bought it. The patient craft steps into the open, and you feel, for once, simply seen for what you do."
+      },
+      "negative": {
+        "en": "Praise can tip you into false modesty or into showing off. Brushing off every compliment, or suddenly needing them, both pull you away from the quiet pleasure that made the work good."
+      },
+      "advice": {
+        "en": "Say 'I made it' plainly when someone asks. Then go home and start the next piece you want to wear."
+      },
+      "reversed": {
+        "first": {
+          "en": "The work has been rushed lately and you know the hem is uneven, so the attention feels undeserved. Accept the compliment and fix the hem next week."
+        },
+        "second": {
+          "en": "The craft is fine, but you hide it: you wear something bought, or deflect every question. Wear one handmade piece on an ordinary day out."
+        },
+        "both": {
+          "en": "The sewing has stopped and so has the wish to be seen. Clear the table and finish the one half-made thing waiting there."
+        }
+      },
+      "jungian": {
+        "en": "Years of private craft build what Jung's followers call ego strength, a self that can rely on its own hands. Being seen brings a different test: can that self be noticed without hiding or inflating? The wedding is a small, very ordinary step of individuation, a true part of the person allowed to be known in public."
+      }
+    }
+  ]
+}

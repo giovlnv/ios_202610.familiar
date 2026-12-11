@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "cups05",
+      "title": {
+        "en": "Grief that waited for the quiet"
+      },
+      "keywords": {
+        "en": [
+          "Relief that makes room",
+          "Sadness arriving late",
+          "The family house sold",
+          "Two truths at once"
+        ]
+      },
+      "summary": {
+        "en": "Calm has finally come after your mother's long move into sheltered housing, and you sleep properly for the first time in months. In that quiet the grief you had no time for arrives: for the family house, now sold, and for the mother she was before. The relief made room for the sadness."
+      },
+      "negative": {
+        "en": "Because things look better, the sadness can feel unreasonable, and you scold yourself for it. Pushed away, it comes out as irritation with your brother or tears at odd moments in the supermarket."
+      },
+      "advice": {
+        "en": "Give the grief one deliberate hour: look through photos of the house, or walk down the old street. Then ring your mother and ask her what she misses."
+      },
+      "reversed": {
+        "first": {
+          "en": "Calm never quite arrived; you are still too tired to feel anything. The grief waits behind the exhaustion, so sleep and eat properly for a week before expecting to sort it out."
+        },
+        "second": {
+          "en": "The sadness is there, but you start to see what remains: your mother is closer now and the visits are easier. Let both be true without forcing one to cancel the other."
+        },
+        "both": {
+          "en": "Exhaustion and unshed sadness sit together, and every day feels grey. Spend Sunday afternoon with your brother and talk about the house."
+        }
+      },
+      "jungian": {
+        "en": "Alchemical images, which Jung borrowed, call the darkening stage the nigredo, the blackening that comes before anything renews. After a long effort, the mind often relaxes just enough to enter it. What helps is letting this stage run its course without labelling it a relapse, since the grief is part of the settling."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "m17",
+      "title": {
+        "en": "From unsold prints to teaching"
+      },
+      "keywords": {
+        "en": [
+          "A shop that folds",
+          "What the failure taught",
+          "Sharing a skill",
+          "Stock turned into material"
+        ]
+      },
+      "summary": {
+        "en": "Your small online shop folds after two years, and for weeks you can only see the unsold stock in the hall. Then a friend asks you to show her how you made the prints, and two more people ask. Teaching turns out to be the part you loved, and the stock in the hall becomes material for a weekend workshop."
+      },
+      "negative": {
+        "en": "Hope after a loss can arrive too neatly, as a story that makes the failure worthwhile. If the workshop becomes a way to skip the disappointment, the old sadness resurfaces the first time a class is half empty."
+      },
+      "advice": {
+        "en": "Count up plainly what the shop cost you, in money and in pride. Then set a date and a price for one small workshop and tell three people."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never quite admit the shop failed; it stays online, unvisited. The new idea then starts on a pretend footing, so close the shop properly first."
+        },
+        "second": {
+          "en": "The opening is there, but you feel too bruised or embarrassed to offer a class. Fear keeps your skill in the hall cupboard; teach the one friend who asked, informally, this week."
+        },
+        "both": {
+          "en": "Denial and faint hope leave the stock gathering dust while the days drift. Clear one shelf in the hall this weekend and decide what to keep."
+        }
+      },
+      "jungian": {
+        "en": "The wounded healer, a figure Jung took from Greek myth, is the one whose own injury becomes the source of what they can give. A failed shop can teach more than a successful one would have. The risk is the ego dressing the wound up as a calling too soon, before it has been felt."
+      }
+    }
+  ]
+}

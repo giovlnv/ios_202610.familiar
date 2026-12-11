@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "cups03",
+      "title": {
+        "en": "Letting friends toast the run"
+      },
+      "keywords": {
+        "en": [
+          "A private win made public",
+          "Dawn training",
+          "Accepting being cheered",
+          "Keeping your own reason"
+        ]
+      },
+      "summary": {
+        "en": "You run your first ten kilometres after a year of slow training, mostly alone at dawn. Afterwards the friends who cheered at the finish drag you to the café, and you let them toast you instead of brushing it off. Sharing the small win makes it real in a way the private training never did."
+      },
+      "negative": {
+        "en": "Being celebrated can become the new reason to run. You start training for the photos and the toasts, the group's plans take over yours, and the quiet dawn runs that steadied you get dropped."
+      },
+      "advice": {
+        "en": "Accept the toast and thank each friend by name. Keep one solo run a week that nobody else hears about."
+      },
+      "reversed": {
+        "first": {
+          "en": "You doubt you earned it, so you skip the café and go home early. False modesty keeps the friends at a distance; stay for one coffee and let them be pleased for you."
+        },
+        "second": {
+          "en": "The win is real, but the friends you hoped would come do not show up, or the café talk drifts to someone else. Mark it anyway: tell one person who will understand what it cost."
+        },
+        "both": {
+          "en": "Doubt and an empty finish line keep the achievement unshared. Ring one friend tonight and tell them your time."
+        }
+      },
+      "jungian": {
+        "en": "Praise from friends can strengthen the persona, the face we show in company, in a healthy way: it lets a private effort be seen. Trouble starts when the person begins living for that face and choosing goals by how they will look over coffee. The solo run keeps the inner reason alive, the one that got them out of bed before anyone was watching."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "m17",
+      "title": {
+        "en": "Old stories found at a wedding"
+      },
+      "keywords": {
+        "en": [
+          "A remark that wakes a wish",
+          "Something chosen for you",
+          "The library writing group",
+          "The first awkward page"
+        ]
+      },
+      "summary": {
+        "en": "At your cousin's wedding you end up talking for an hour with old school friends, and someone remembers how you used to write stories for the class. On the train home the memory will not leave you. That week you sign up for a library writing group, the first thing in years chosen just for you."
+      },
+      "negative": {
+        "en": "The idea can stay up in the glow of a good evening. You picture the finished novel and the launch party, and the size of the dream makes the first awkward page feel pointless."
+      },
+      "advice": {
+        "en": "Write one page before the first group meeting and bring it unfinished. Send a message to the friend who remembered."
+      },
+      "reversed": {
+        "first": {
+          "en": "The wedding was strained, or you spent it performing being fine. The spark that follows is real but fragile; notice what you actually felt at the table before building a plan on it."
+        },
+        "second": {
+          "en": "You enjoyed the night, but by Monday the idea feels silly and you are too tired to start. Fear is dressing up as realism; fill in the library form anyway."
+        },
+        "both": {
+          "en": "The evening felt forced and the old wish stays buried under work. Find the box of school notebooks this weekend and read one story you wrote."
+        }
+      },
+      "jungian": {
+        "en": "Not all of the shadow is dark. Jung's followers speak of a golden shadow, the gifts we disown because they once felt too exposed. A remark at a wedding can hand one back. Taking it up again means accepting a little embarrassment, which is the price of being seen to want something."
+      }
+    }
+  ]
+}

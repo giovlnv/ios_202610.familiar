@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents13"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents13",
+      "title": {
+        "en": "Rice cooker on the dresser"
+      },
+      "keywords": {
+        "en": [
+          "Shelter lost overnight",
+          "Trusting your own hands",
+          "Care as a way through",
+          "Essentials pinned to the door"
+        ]
+      },
+      "summary": {
+        "en": "A fire in the flat below leaves your kitchen smoke-damaged and the family in a rented room for two months. You find yourself doing what you know: a rice cooker on the dresser, school uniforms washed in the sink, a list of essentials pinned to the door. The crisis shows you that you trust your own hands more than you thought."
+      },
+      "negative": {
+        "en": "In the rush to make everyone comfortable, your own shock gets filed under later. Taking care of every detail becomes a way of not feeling, and the tiredness arrives all at once a month on."
+      },
+      "advice": {
+        "en": "Let someone else cook twice this week, and keep the essentials list short. Tell one friend how frightening the night of the fire really was."
+      },
+      "reversed": {
+        "first": {
+          "en": "There is no fire, only a slow sense that the flat is no longer safe: damp, a landlord who ignores emails. You keep compensating with good housekeeping; write the complaint formally instead of scrubbing the mould again."
+        },
+        "second": {
+          "en": "The upheaval happens and your confidence goes with it. You second-guess every small decision, which bus, which shop, and ring your mother for things you already know; pick one routine and run it without asking anyone."
+        },
+        "both": {
+          "en": "The trouble is kept quiet and the care has gone nervous and scattered. Sit down with a pen tonight and write the three things the household truly needs this month."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother, in Jung's sense, is the image of whatever feeds and shelters; in a crisis people often find it in themselves instead of waiting for it from outside. Being able to settle others steadies the ego after the shock. Its other side is the carer who cannot be cared for, warm to everyone and quietly out of reach."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "m16",
+      "title": {
+        "en": "The caterer who never said no"
+      },
+      "keywords": {
+        "en": [
+          "Competence with no limits",
+          "Prices never raised",
+          "Anger kept in storage",
+          "The cancelled weddings"
+        ]
+      },
+      "summary": {
+        "en": "You run a small catering business from your own kitchen, and everyone says you make it look easy. You never raise prices, never refuse a job and never mention how tired you are. One Friday a big client cancels three weddings by email, and the anger that comes out of you surprises everyone, you most of all."
+      },
+      "negative": {
+        "en": "The outburst is real, but it can scorch the wrong people, your assistant or your partner, rather than the client. False modesty kept the anger stored up for years, and now it leaves in one go."
+      },
+      "advice": {
+        "en": "Before Monday, write down the price you should have been charging. Ring the client about the cancellation fee calmly, with the contract in front of you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ease was never as real as it looked: you were already anxious, double-checking orders at night. When the cancellation comes it confirms the fear; treat it as information about the business, not a verdict on you."
+        },
+        "second": {
+          "en": "The cancellation stings, but you swallow it and carry on smiling. The break happens only inside, as a slow loss of pleasure in the cooking; say aloud, to one person, what you are angry about."
+        },
+        "both": {
+          "en": "The worry is hidden and the anger stays bottled, so the business ticks on and you dread each new order. Put your prices up by ten per cent on the next quote you send."
+        }
+      },
+      "jungian": {
+        "en": "Long, quiet competence can hide a shadow: the parts we refuse to show because they do not fit the picture of the one who copes. Anger is often among them. When it breaks out suddenly it seems out of character, but it is the unlived side asking to be counted. Letting it speak plainly, once and to the right person, stops it from erupting at random."
+      }
+    }
+  ]
+}
