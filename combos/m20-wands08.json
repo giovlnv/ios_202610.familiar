@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m20",
+    "wands08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "wands08",
+      "title": {
+        "en": "The call that sets you racing"
+      },
+      "keywords": {
+        "en": [
+          "Awakening into motion",
+          "Deciding and departing",
+          "News of a fresh start",
+          "Leaving the old life behind"
+        ]
+      },
+      "summary": {
+        "en": "You hear the trumpet and decide to get up. The realisation that a chapter is over turns quickly into the need to move. You book the train tickets, send the text that ends the ambiguity, or start the new project with a burst of momentum."
+      },
+      "negative": {
+        "en": "The decision is made but the action is frantic, and you rush out of the old life without a map. The haste can make you drop things or miss the details that matter."
+      },
+      "advice": {
+        "en": "Let the clarity guide your speed. Pack only what you need and move towards the goal you have chosen, rather than running in circles."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call arrives but you keep stalling, so the drive builds up without a clear exit. You feel the urge to change but the decision stays stuck inside, leaving you restless and waiting for permission."
+        },
+        "second": {
+          "en": "You know you need to change, but the movement is slow or delayed. The news you are waiting for is late, or you are hesitating to book the ticket; the delay tests your patience."
+        },
+        "both": {
+          "en": "You are stuck in the space between knowing and doing. The decision has not landed and the movement has not started. Pick one small thing to pack or one message to send to break the standstill."
+        }
+      },
+      "jungian": {
+        "en": "The ego hears the summons of the Self, the central archetype of wholeness, and is compelled to leave its comfortable, limited identity. This is the moment of individuation where the old persona falls away and the psyche rushes towards a new centre. The shadow appears as the fear of the unknown that makes the flight feel like a frantic escape rather than a purposeful return to the whole."
+      }
+    },
+    {
+      "first": "wands08",
+      "second": "m20",
+      "title": {
+        "en": "Speed that leads to reckoning"
+      },
+      "keywords": {
+        "en": [
+          "Rushing towards the truth",
+          "Arrival and assessment",
+          "Fast news, big changes",
+          "The end of the chase"
+        ]
+      },
+      "summary": {
+        "en": "Things happen fast: the offer arrives, the letter comes, the phone rings. The sudden movement brings you face to face with a decision you can no longer ignore. You have to answer for where you have been and choose who you are becoming."
+      },
+      "negative": {
+        "en": "The speed blinds you to the deeper meaning of the news. You react to the event without reflecting on what it demands, leaving the real change for later when the dust has settled."
+      },
+      "advice": {
+        "en": "Pause at the landing. Read the message carefully and ask what it asks of you before you start the next sprint."
+      },
+      "reversed": {
+        "first": {
+          "en": "The movement is blocked or arrives too late, so the reckoning is delayed. You are waiting for the news to arrive, but it stays in the post; the decision hangs in the air without a result."
+        },
+        "second": {
+          "en": "The news arrives but you refuse to let it change you. You dismiss the message or ignore the lesson, keeping the old pattern alive despite the clear signal."
+        },
+        "both": {
+          "en": "The news is stuck and the decision is unclear. You are waiting for the email that will tell you whether to stay or go, but the inbox remains empty. Clear the inbox or make the call yourself to force the issue."
+        }
+      },
+      "jungian": {
+        "en": "The fast-moving drive of the libido crashes into the boundary of the ego, forcing a confrontation with the shadow. The sudden event exposes what you have been avoiding, demanding that you integrate the new information into your sense of self. The challenge is to avoid inflation, where the excitement of the news makes you feel larger than you are, and to let the truth settle."
+      }
+    }
+  ]
+}
