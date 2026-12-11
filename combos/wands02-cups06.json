@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "cups06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "cups06",
+      "title": {
+        "en": "Ambition meets childhood roots"
+      },
+      "keywords": {
+        "en": [
+          "Career nostalgia",
+          "Safe choices",
+          "Staying small at work"
+        ]
+      },
+      "summary": {
+        "en": "You stand at a crossroads in your career, weighing a promotion against the comfort of your current team. The familiar dynamics soothe you, but they also limit your growth. You choose the known quantity over the new challenge, letting your inner child dictate your professional path."
+      },
+      "negative": {
+        "en": "You settle for less because the familiar feels safer than the unknown. Your colleagues notice you are no longer reaching for the bigger goals you once promised them."
+      },
+      "advice": {
+        "en": "Pick one new project this week and lead it without looking back for approval. Trust that you can handle the discomfort of being the new kid again."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your ambition feels stuck inside you, unable to reach the team outside. You want to grow but keep retreating into old habits when pressure mounts. The fear of making a mistake keeps you hovering near the edge of the cliff."
+        },
+        "second": {
+          "en": "You look to your past for comfort, but the memory is fading or feels forced. The nostalgia does not land; it feels like a duty rather than a joy. You try to recreate a past success but miss the mark."
+        },
+        "both": {
+          "en": "Both your drive and your comfort are turned inward, creating a quiet loop of regret. You are stuck in the middle, not moving forward or resting back. Step outside and speak to one colleague about a small change you want to make."
+        }
+      },
+      "jungian": {
+        "en": "The shadow contains the part of you that believes success requires isolation. In this scene, you hide your vulnerability behind a wall of professional competence, refusing to let your team see the uncertainty that drives you. This protects you from rejection, but it also prevents true collaboration and leaves you carrying the weight alone."
+      }
+    },
+    {
+      "first": "cups06",
+      "second": "wands02",
+      "title": {
+        "en": "Nostalgia shapes your view"
+      },
+      "keywords": {
+        "en": [
+          "Friendship echo",
+          "Idealised past",
+          "Holding the line"
+        ]
+      },
+      "summary": {
+        "en": "You meet a friend from your past, and the warmth of old memories colours how you see them now. You hold a specific, idealised version of who they are, ignoring the changes they have made. This fixed view keeps you from seeing the real person standing in front of you."
+      },
+      "negative": {
+        "en": "You treat the friendship like a museum exhibit, keeping it exactly as you left it. Your friend feels unseen because you are talking to a ghost of their younger self, not the person they have become."
+      },
+      "advice": {
+        "en": "Ask your friend one question about their life today that you do not already know the answer to. Listen to the reply without comparing it to what you remember."
+      },
+      "reversed": {
+        "first": {
+          "en": "The memories are blocked or turned inward, making you feel disconnected from your own history. You try to reach out to this old friend, but the connection feels thin. The past does not offer the comfort you expected."
+        },
+        "second": {
+          "en": "You try to take control of the friendship, but your plans feel delayed. You want to set the terms, but your friend is not ready to play their old role. The dynamic stalls because you force a new structure onto an old bond."
+        },
+        "both": {
+          "en": "Your nostalgia is stuck, and your attempt to shape the friendship is also stalled. You are both waiting for the other to make the first move in a game you played years ago. Put down the old script and suggest a new activity."
+        }
+      },
+      "jungian": {
+        "en": "The anima is the inner figure of feeling that you project onto this friend, turning them into a mirror for your own emotional needs. You see them as a nurturing source of comfort rather than an equal partner with their own agenda. This projection keeps the bond warm but fragile, as any change in their behaviour feels like a betrayal of the ideal."
+      }
+    }
+  ]
+}

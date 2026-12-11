@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "swords07",
+      "title": {
+        "en": "Planning a quiet exit"
+      },
+      "keywords": {
+        "en": [
+          "A curated image",
+          "Hidden motives",
+          "Strategic withdrawal"
+        ]
+      },
+      "summary": {
+        "en": "You hold a clear view of the dating scene and decide that your current partner does not fit your long-term plan. You choose to keep your true intentions to yourself rather than risk a messy confrontation. This looks like a smooth but dishonest departure from a date that you already know will not last."
+      },
+      "negative": {
+        "en": "You treat the other person as a step in your own progress rather than a human being. This pride in your own strategy leaves them confused about what actually happened between you."
+      },
+      "advice": {
+        "en": "Tell the truth about your limits before the evening ends. A simple explanation is kinder than a silent fade."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your plan for a new romance feels stuck or delayed, so you retreat into your own head. You hide your boredom from your date, pretending interest while you wait for a better option to appear."
+        },
+        "second": {
+          "en": "You have already made your move and left the situation, but you do it without a clear plan or with too little care. The exit is clumsy and you leave behind more questions than answers."
+        },
+        "both": {
+          "en": "Your strategy is completely turned inward and stalled; you are hiding from the decision entirely. Go for a short walk to clear your head and write down what you actually want before you reply to their message."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a high wall of independence to keep the world at a safe distance. You mistake your solitude for mastery, believing that you do not need anyone to validate your choices. This self-sufficiency protects you from rejection but isolates you from the deep connection you actually crave."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "wands02",
+      "title": {
+        "en": "Stealing a lesson"
+      },
+      "keywords": {
+        "en": [
+          "Quiet observation",
+          "Solo study",
+          "The view from above"
+        ]
+      },
+      "summary": {
+        "en": "You sneak into a lecture or workshop without announcing yourself, wanting to learn without the social effort of joining the group. You watch the teacher and take notes from the back, keeping your distance from the other students. You eventually master the basic skill, but you sit alone in the back row, feeling a hollow success."
+      },
+      "negative": {
+        "en": "You take knowledge from others without giving anything back to the class. This lonely victory feels heavy because you missed the chance to connect with anyone who shares your interest."
+      },
+      "advice": {
+        "en": "Introduce yourself to one person after the session. Share your notes to show you are part of the group now."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your secret study feels blocked or you are too shy to enter the classroom at all. You stay at home, reading the textbook alone, but you hesitate to apply the new skill in front of others."
+        },
+        "second": {
+          "en": "You have learned the skill on your own, but the view from your success feels small and confined. You realise that your solitary study has walled you in, and you now need to choose whether to teach others or go deeper alone."
+        },
+        "both": {
+          "en": "You are hiding your learning process and the resulting success is delayed or kept private. Book a spot in a public class this week to break your isolation and test what you have learned."
+        }
+      },
+      "jungian": {
+        "en": "The intellect becomes a shield against the vulnerability of belonging. You hide your shadow, which is the fear that you are not smart enough to keep up, by watching from the edges rather than participating. This careful distance lets you gather facts, but it keeps your feelings out of reach."
+      }
+    }
+  ]
+}

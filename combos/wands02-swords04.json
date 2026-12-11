@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "swords04",
+      "title": {
+        "en": "Wealth held in quiet retreat"
+      },
+      "keywords": {
+        "en": [
+          "Calculated stillness",
+          "Strategic withdrawal",
+          "Money saved by staying put"
+        ]
+      },
+      "summary": {
+        "en": "You stand at the top of your financial ladder, looking at the view you have earned but feeling trapped by the routine of keeping it. The weight of your assets and the fear of making a wrong move pull you into a deliberate pause. You choose to let your savings sit and your investments wait, trading active growth for a calm conscience and a clear head."
+      },
+      "negative": {
+        "en": "Your caution turns into paralysis, and you miss a real opportunity because you are too busy admiring your safety. The fear of conflict or making a mistake keeps your money frozen, so inflation or simple inaction eats away at your progress."
+      },
+      "advice": {
+        "en": "Take a week to do nothing with your money. Sit with your bank balance and your bills until the anxiety fades, then decide if you truly want to move."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your financial planning feels stuck inside your head, with your plans gathering dust while the bills pile up outside. You want to act on your wealth but lack the clarity to choose a direction, so you stay bored and broke in your safe little world."
+        },
+        "second": {
+          "en": "You try to retreat from your financial responsibilities, but the decision is rushed or incomplete. You pull away from the money problem without solving it, leaving the tension simmered beneath the surface."
+        },
+        "both": {
+          "en": "Your money is locked away in a mental box, and you are too exhausted or indecisive to open it. You need to write down one small financial goal and take a single concrete step towards it to break the stalemate."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a high wall of success to protect itself from the unknown, mistaking this fortress for the whole world. You find comfort in your own limited view of wealth, but this isolation prevents you from engaging with the larger flow of life. The risk is that your safe little kingdom becomes a prison where you are the only citizen."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "wands02",
+      "title": {
+        "en": "Recovery fuels new ambition"
+      },
+      "keywords": {
+        "en": [
+          "Mental recuperation",
+          "Strategic planning",
+          "Vision born from silence"
+        ]
+      },
+      "summary": {
+        "en": "Stepping away from the noisy office and the demanding colleagues allows your tired mind to heal. This quiet period gives you the space to look at your work with fresh eyes and see the bigger picture. You return to your desk with a clear strategy, ready to take control of your projects and steer them towards your own goals."
+      },
+      "negative": {
+        "en": "You confuse your retreat with a permanent exit, and your colleagues assume you no longer care about the team. Your new vision feels grand in your head, but you struggle to communicate it, leaving your plans vague and unexecuted."
+      },
+      "advice": {
+        "en": "Use your next break to sketch out a single project idea. Write down the steps you would take if you had full control, then share that plan with one trusted colleague."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your time off feels heavy and unrefreshed, so you return to work still drained and unable to focus. You try to plan your next move, but your mind is too foggy to see the options clearly, leading to half-hearted efforts."
+        },
+        "second": {
+          "en": "You have the vision and the ambition, but you lack the drive to follow through. Your plans for the office feel distant or unrealistic because you have not yet fully recovered your stamina."
+        },
+        "both": {
+          "en": "You are stuck in a cycle of tired planning and unfulfilled ambition, unable to commit to any course of action. You need to close your laptop and go for a long walk to clear your head before making any more decisions."
+        }
+      },
+      "jungian": {
+        "en": "The mind withdraws its projections from the chaotic outer world to reassemble its scattered thoughts into a coherent whole. This inward turn allows the shadow to surface, revealing the hidden resentments you have been carrying about your colleagues. The gift is clarity, but the risk is that you become so focused on your internal world that you miss the practical needs of your team."
+      }
+    }
+  ]
+}

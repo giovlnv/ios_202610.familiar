@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "cups09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "cups09",
+      "title": {
+        "en": "Pride buys a good meal"
+      },
+      "keywords": {
+        "en": [
+          "Arrogance in the family",
+          "Physical satisfaction",
+          "Success that isolates"
+        ]
+      },
+      "summary": {
+        "en": "You stand firm in your role as the reliable sibling or parent, convinced your way is the only correct one. This pride keeps you apart from your family, who feel shut out by your certainty. You turn to a rich, filling meal to soothe the loneliness, finding comfort in your own company rather than risking another argument."
+      },
+      "negative": {
+        "en": "Your confidence becomes a wall that pushes loved ones away. You tell yourself you are fine alone, but the feast cannot fill the silence in the house."
+      },
+      "advice": {
+        "en": "Put down your certainty for an evening. Sit at the table and listen to what your sister or child actually wants to say."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence wavers and you hesitate to make a decision about the family matter. You wait for the other person to speak first, missing the moment to act. The delay leaves everyone in uncertainty."
+        },
+        "second": {
+          "en": "The satisfaction you seek feels hollow because you never fully committed to the family role. You eat but do not taste, distracted by the fear that you made the wrong choice."
+        },
+        "both": {
+          "en": "You hesitate to decide on the family plan and settle for takeout instead. You need to name the specific family rule that is no longer working and break it."
+        }
+      },
+      "jungian": {
+        "en": "The ego has built a high wall to protect its sense of control, mistaking independence for isolation. This defence keeps the family dynamic safe but sterile, leaving you alone with your own certainty. The risk is that you lose the connection you claim to protect, becoming a stranger in your own home."
+      }
+    },
+    {
+      "first": "cups09",
+      "second": "wands02",
+      "title": {
+        "en": "Comfort turns to restlessness"
+      },
+      "keywords": {
+        "en": [
+          "Private financial ease",
+          "The boredom of plenty",
+          "Fear of the next step"
+        ]
+      },
+      "summary": {
+        "en": "You keep your financial situation private, satisfied with the steady income that covers your bills. This security feels like a cage, and the routine begins to wear on you. You look out at the wider world of opportunity, feeling a mix of envy and fear at the thought of risking your stability for something new."
+      },
+      "negative": {
+        "en": "Your contentment becomes a trap that stops you from planning for the future. You stay in the safe zone while the world moves on without you."
+      },
+      "advice": {
+        "en": "Write down one small financial risk you are avoiding. Calculate the cost of staying exactly where you are for another year."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your financial satisfaction is delayed or incomplete, leaving you feeling unsettled. You worry that you do not have enough, even though you have enough. This anxiety clouds your judgement."
+        },
+        "second": {
+          "en": "The decision to leave your financial comfort zone is blocked by your own fear. You want to change your plans but lack the courage to commit. The opportunity slips away."
+        },
+        "both": {
+          "en": "You are stuck between feeling poor and feeling trapped by your wealth. You need to define what 'enough' actually means for you."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the restless part of you that feels trapped by your own success. You have mastered your material world but neglected the instinct to explore. This part of your nature wants to break the rules but is too scared to pay the price, keeping you trapped in a comfortable but stagnant life."
+      }
+    }
+  ]
+}

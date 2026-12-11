@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "swords08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "swords08",
+      "title": {
+        "en": "Vision held by family duty"
+      },
+      "keywords": {
+        "en": [
+          "Ambition at home",
+          "Adult expectations",
+          "Choosing to stay"
+        ]
+      },
+      "summary": {
+        "en": "You manage the home finances and set the rules, a role that brings respect but also limits. Your family treats you as the steady one, the person who has it all figured out. That reputation keeps you in the house, tying your big plans to their daily needs."
+      },
+      "negative": {
+        "en": "They rely on you too much, so you stay in the room even when you want to leave. You convince yourself that your success belongs to them now, not to you."
+      },
+      "advice": {
+        "en": "Tell one person about a plan that does not include them. Watch how the room feels when you step outside your usual role."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your ambition feels stuck or delayed, so you stay home longer than you planned. The family sees your hesitation and assumes you are happy with the routine, locking you in place."
+        },
+        "second": {
+          "en": "You have the vision, but your family reacts with confusion or mild conflict. They do not understand why you want to change the rules, so you drop your own inhibitions and go along with them instead."
+        },
+        "both": {
+          "en": "Both your drive and their expectations are muddled, creating a stalemate where no one moves. Write down one small task you can do alone this week to break the loop."
+        }
+      },
+      "jungian": {
+        "en": "The ego here is the driver that insists on control to keep the household running smoothly. It mistakes order for freedom, believing that if you stop steering, everything falls apart. The shadow is the fear that without your constant management, you would cease to matter."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "wands02",
+      "title": {
+        "en": "Fear of the empty bank account"
+      },
+      "keywords": {
+        "en": [
+          "Money anxiety",
+          "Paralysed spending",
+          "Cold comfort of savings"
+        ]
+      },
+      "summary": {
+        "en": "Bad news about your bills makes you feel trapped in a cycle of worry. You stare at the spreadsheets and believe you cannot afford to take any risk. This fear keeps you in a safe but dull routine, where the money is there but the joy is gone."
+      },
+      "negative": {
+        "en": "You hoard cash out of panic, treating every pound like a lifeline. The safety feels heavy, and you miss the chance to use your resources for something that actually excites you."
+      },
+      "advice": {
+        "en": "Pay one bill early this week to prove you are in control. Then look at your savings and pick one small thing that brings you genuine pleasure."
+      },
+      "reversed": {
+        "first": {
+          "en": "The financial worry is turned inward, so you feel ashamed but say nothing to anyone. You keep the panic private while the bills pile up, waiting for someone else to notice."
+        },
+        "second": {
+          "en": "You see a way to manage the money, but your excitement is delayed or weak. You look at the future with boredom rather than wonder, wondering if you should even bother planning."
+        },
+        "both": {
+          "en": "The anxiety and the hesitation cancel each other out, leaving your accounts and your spirit in limbo. Open one bank statement and circle the biggest expense to start the conversation."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the belief that you are helpless without a safety net, a fear that keeps your spirit small. It stops you from claiming your own power to create wealth. The gift is that once you remove the blindfold, you realise the cage door was never locked."
+      }
+    }
+  ]
+}

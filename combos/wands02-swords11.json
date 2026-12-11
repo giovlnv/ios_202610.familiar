@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "swords11",
+      "title": {
+        "en": "Planning the home's next chapter"
+      },
+      "keywords": {
+        "en": [
+          "Domestic vision",
+          "Shared future",
+          "Curious cohabitation"
+        ]
+      },
+      "summary": {
+        "en": "Your household map sits in your hands, showing whether the current arrangement fits your long-term aims. A partner or family member brings a fresh, questioning eye to your plans, spotting details you missed. You move from quiet contemplation to active discussion, refining the home's direction together."
+      },
+      "negative": {
+        "en": "You risk staying in your head, treating your loved ones like pieces on a chessboard rather than people. The vigilance feels like scrutiny, turning a simple chat into a grilling about the future."
+      },
+      "advice": {
+        "en": "Ask your housemate for their honest view of the space this week. Use their feedback to adjust your plans, not to defend them."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision for the home is delayed, leaving the daily routine in limbo. The other person brings sharp questions that feel like criticism of your lack of progress. The home becomes a place of waiting rather than building."
+        },
+        "second": {
+          "en": "You have the plan and the control, but the other person's curiosity turns inward. They stop sharing observations and start watching you silently. The decision stays yours alone, and the connection cools."
+        },
+        "both": {
+          "en": "The vision is vague and the conversation is guarded, so the household drifts. You both hold back, afraid to commit to a change. Schedule a short meeting to name one small thing you want to change."
+        }
+      },
+      "jungian": {
+        "en": "The anima appears as the intuitive voice that questions your logical plans for the household. This inner feminine side demands that your domestic structure includes emotional truth, notjust efficiency. When you listen, you create a home that feels alive; when you ignore it, the space feels like a cold museum of your own making."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "wands02",
+      "title": {
+        "en": "Observation turning into ambition"
+      },
+      "keywords": {
+        "en": [
+          "Community watch",
+          "Strategic growth",
+          "Vigilant leadership"
+        ]
+      },
+      "summary": {
+        "en": "You watch your local group or neighbours from a distance, noticing tensions and opportunities you had previously ignored. This sharp awareness pushes you to take charge of a specific project or goal within that community. You move from passive observation to active management, setting your sights on a tangible achievement."
+      },
+      "negative": {
+        "en": "Your suspicion makes you seem aloof or critical to the people you want to lead. You focus so much on spotting flaws in the group that you forget to build the relationships needed to achieve your big goals."
+      },
+      "advice": {
+        "en": "Share one clear idea for the club or street with a neighbour this week. Turn your watchful eye into a concrete proposal they can support."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vigilance is blocked, so you worry about the group without saying why. The ambition to lead feels distant, like you are watching a game you are afraid to join. You stay on the sidelines, analysed but not acting."
+        },
+        "second": {
+          "en": "You see the group's dynamics clearly, but your ambition to lead is delayed. You lack the confidence to step up and claim the role you have been watching. The potential for growth remains locked behind your hesitation."
+        },
+        "both": {
+          "en": "You are overthinking the community's state and underestimating your own ability to shape it. The plans are vague and the observation is paralytic. Pick one small task in the neighbourhood and do it yourself, without waiting for perfect clarity."
+        }
+      },
+      "jungian": {
+        "en": "The shadow acts as the cynical observer who sees only what is wrong with the community. This part of you guards against the vulnerability of leading, preferring the safety of criticism. By integrating this sharp gaze, you stop seeing your neighbours as enemies and start seeing them as partners in your shared ambition."
+      }
+    }
+  ]
+}

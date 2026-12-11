@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "swords12",
+      "title": {
+        "en": "Hesitation then sudden charge"
+      },
+      "keywords": {
+        "en": [
+          "Creative block",
+          "Impulsive execution",
+          "Overriding doubt"
+        ]
+      },
+      "summary": {
+        "en": "You stand back from your painting, measuring the canvas against your own high standards. That quiet self-doubt turns into a sudden, frantic rush to finish before the idea fades. You splash paint across the surface, prioritising speed over the composition you planned."
+      },
+      "negative": {
+        "en": "You rush the work because you cannot bear to sit with the uncertainty. The result is messy and lacks the care you originally intended."
+      },
+      "advice": {
+        "en": "Trust your first instinct and start the piece. Do not wait for the perfect plan to arrive."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hesitation feels internal, a quiet frustration that you cannot quite name. You still charge into the studio with that restless urge to create, but the direction feels aimless and scattered."
+        },
+        "second": {
+          "en": "You have the plan and the vision, but the execution stalls. You keep starting the painting and then stopping, unable to commit to the final stroke."
+        },
+        "both": {
+          "en": "Both the decision and the action are stuck in your head. You need to step away from the canvas and look at it with fresh eyes before you pick up a brush again."
+        }
+      },
+      "jungian": {
+        "en": "The ego tries to control the creative process by forcing a decision, mistaking speed for progress. This rush hides the shadow side of the artist, who fears that the work will not match the grand vision held in the mind. You must let the unconscious emerge without judging it too quickly."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "wands02",
+      "title": {
+        "en": "Clarity then deliberate pause"
+      },
+      "keywords": {
+        "en": [
+          "Sharp insight",
+          "Strategic planning",
+          "Holding the line"
+        ]
+      },
+      "summary": {
+        "en": "You cut through the noise in the community group with a clear, sharp idea that everyone can understand. That clarity gives you the space to step back and consider the long-term impact on your role. You decide to hold your ground for now, waiting to see how the group responds to your point."
+      },
+      "negative": {
+        "en": "You stay in the centre of things for too long, refusing to commit to a new direction. Your sharp words leave others feeling like they must wait for your approval before moving forward."
+      },
+      "advice": {
+        "en": "Share your idea with the group and then let it sit. Do not push for an immediate vote or decision."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your sharp insight feels turned inward, a private criticism of the group rather than a helpful point. You still hold the plan, but you keep it to yourself, unsure if it is worth sharing."
+        },
+        "second": {
+          "en": "You have the clarity, but the pause feels like indecision. You hesitate to take your place in the group, fearing that your contribution might be wrong."
+        },
+        "both": {
+          "en": "The insight is blocked and the decision is delayed. You need to speak your mind clearly to the group before you can decide your next move."
+        }
+      },
+      "jungian": {
+        "en": "The rational mind adopts a cutting stance to protect the self from the messiness of group dynamics. This sharpness hides the vulnerable inner child who simply wants to belong and be heard. By pausing, you allow the intellect to relax and let your true voice emerge."
+      }
+    }
+  ]
+}

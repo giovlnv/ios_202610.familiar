@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "swords05",
+      "title": {
+        "en": "Planning the hard lesson"
+      },
+      "keywords": {
+        "en": [
+          "Academic ambition",
+          "Hollow success",
+          "The cost of ambition"
+        ]
+      },
+      "summary": {
+        "en": "You set your sights on a big degree or a tough certification, treating the goal like a prize to win. You push through the exams and deadlines with cold focus, caring more about the result than the learning. You graduate with the qualification but leave feeling empty, having sacrificed your connections to get there."
+      },
+      "negative": {
+        "en": "You treat your peers as obstacles rather than allies. You win the argument in the tutorial group, but no one will help you when the real work begins."
+      },
+      "advice": {
+        "en": "Check who is left behind when you sprint ahead. Share your notes and ask for help before you need it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your big goal feels stuck inside your head, so you rush into the exam without a real plan. You get the grade, but the hollow victory tastes bitter because you were unprepared and anxious."
+        },
+        "second": {
+          "en": "You have the clear plan and the big goal, but the final result is messy and unsatisfying. You feel confused about why the win did not bring the relief you expected."
+        },
+        "both": {
+          "en": "The goal and the result are both fuzzy, leaving you unsure if you even want the qualification. Write down one small study step you can do tomorrow to regain your footing."
+        }
+      },
+      "jungian": {
+        "en": "The ego builds a rigid mask as the top student, but the shadow is the loneliness that comes with it. You hide your doubts behind perfect answers, fearing that without the grades you are nothing. This isolation blocks the deeper integration of who you really are."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "wands02",
+      "title": {
+        "en": "Moving past the sting"
+      },
+      "keywords": {
+        "en": [
+          "Relocation regret",
+          "Boredom in the new place",
+          "The quiet after the fight"
+        ]
+      },
+      "summary": {
+        "en": "You left your old city after a bitter row with family, thinking the move would fix everything. You arrive in the new flat and realise the silence is heavier than you expected. You look at the map and feel trapped by the very independence you fought for."
+      },
+      "negative": {
+        "en": "You replay the argument in your head while you unpack. You stay in your room and ignore the chance to make new friends in this town."
+      },
+      "advice": {
+        "en": "Put away the old photos and open a window. Visit one local shop this week to claim your new space."
+      },
+      "reversed": {
+        "first": {
+          "en": "The argument is still fresh in your mind, but you are not ready to leave yet. You feel the sting of the loss but stay in the old house, waiting for someone to apologise."
+        },
+        "second": {
+          "en": "You have made the move, but the boredom hits you before you can explore. You feel stuck in the new flat and unable to decide where to go next."
+        },
+        "both": {
+          "en": "The fight and the move are both delayed, leaving you in a limbo of regret. Pack one box of your books to start sorting your new life."
+        }
+      },
+      "jungian": {
+        "en": "The old guardian spirit of the stern survivor tells you that you must stand alone to be safe. You reject the comfort of others because you fear being controlled, yet this rigid independence leaves you cold. You need to soften this old guard to let warmth back into your life."
+      }
+    }
+  ]
+}

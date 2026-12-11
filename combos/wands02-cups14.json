@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "cups14"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "cups14",
+      "title": {
+        "en": "Success that hides your heart"
+      },
+      "keywords": {
+        "en": [
+          "The ledger of success",
+          "Steady emotional control",
+          "A boss who does not feel"
+        ]
+      },
+      "summary": {
+        "en": "A small business runs well but leaves you bored. The success feels like a wall because you have not let anyone see the worry behind the calm. You manage the staff and the accounts with steady hands while your own doubts sit quietly in the office."
+      },
+      "negative": {
+        "en": "The calm becomes a dam that holds back your true needs. You might ignore the staff's concerns because you are too busy keeping your own composure."
+      },
+      "advice": {
+        "en": "Tell one trusted person what is actually worrying you this week. Do not hide your doubt behind the business success."
+      },
+      "reversed": {
+        "first": {
+          "en": "The choice is delayed or stuck in your head. You feel the boredom more acutely but cannot bring yourself to act on it. The business remains a cage you cannot quite see the way out of."
+        },
+        "second": {
+          "en": "Your emotional control slips and you become moody or withdrawn. The steady business facade cracks because you are not feeling your own feelings. You might snap at a customer over a small mistake."
+        },
+        "both": {
+          "en": "The whole venture feels stalled and your emotions are turned inward. You sit at your desk staring at the same spreadsheet all morning. Write down one small risk you can take tomorrow to break the pattern."
+        }
+      },
+      "jungian": {
+        "en": "The senex voice in your head demands that the business be perfect before you allow yourself to feel anything. This gives you a reliable structure but it also keeps your inner child quiet and unheard. You mistake the stability of the accounts for the stability of your soul."
+      }
+    },
+    {
+      "first": "cups14",
+      "second": "wands02",
+      "title": {
+        "en": "Community ambition"
+      },
+      "keywords": {
+        "en": [
+          "The club president",
+          "Big plans for the group",
+          "A leader who wants more"
+        ]
+      },
+      "summary": {
+        "en": "You enjoy the company of your neighbours and the club feels like a home. You have reached a point where you want to expand the group or take on a bigger role. You look at the community and see the potential for a much larger project."
+      },
+      "negative": {
+        "en": "You become domineering in your desire to grow the club. Your friends could feel you are pushing them into a direction they do not want."
+      },
+      "advice": {
+        "en": "Ask the group what they want for the next season before you set your own goals. Listen to their answer before you make your plan."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your calm in the group is turned inward and you feel isolated. You enjoy the company but keep your true ambitions hidden. The club remains small because you are not sharing your vision."
+        },
+        "second": {
+          "en": "Your ambition is delayed or too small for the moment. You want to lead but you hesitate to make the big move. The group stays in the same routine because you are not pushing forward."
+        },
+        "both": {
+          "en": "The community feels stuck and your leadership is unclear. You are both holding back and not quite deciding. Ask one friend for their honest opinion on your next step."
+        }
+      },
+      "jungian": {
+        "en": "The anima guides you to connect with the group but you might use that connection to feed your ego. You seek recognition for your leadership rather than the simple joy of belonging. The group becomes a mirror for your own desire to be seen and validated by others."
+      }
+    }
+  ]
+}

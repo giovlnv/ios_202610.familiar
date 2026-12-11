@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "swords09",
+      "title": {
+        "en": "The loneliness of the club chair"
+      },
+      "keywords": {
+        "en": [
+          "Success without friends",
+          "Suspicion in the group",
+          "The quiet exit"
+        ]
+      },
+      "summary": {
+        "en": "You hold a respected position in your local club, yet the routine feels hollow. You watch the others laugh, wondering if they see through your polished exterior. The weight of their quiet suspicion settles in your chest, turning your safe haven into a place of dread."
+      },
+      "negative": {
+        "en": "You stay on the terrace because you fear the noise inside is worse. Your pride keeps you isolated, waiting for an apology that never comes."
+      },
+      "advice": {
+        "en": "Walk down the steps and join the conversation. Ask a simple question about the upcoming event."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel the club's success draining you, but you cannot bring yourself to leave. Your boredom sits heavy and stuck, while the group's suspicion remains a distant, unspoken thing."
+        },
+        "second": {
+          "en": "You plan to leave the club, but your fear makes you hesitate. You stay on the terrace, letting the decision rot instead of acting on it."
+        },
+        "both": {
+          "en": "You are trapped in the club, too tired to speak and too proud to leave. Put on your coat and walk out the door."
+        }
+      },
+      "jungian": {
+        "en": "The ego clings to the status it has won, mistaking the title for the self. You perform the role of the successful member so well that you forget who you are underneath. This performance keeps you safe, but it also keeps you from being truly known. You must drop the mask to let people see the real you."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "wands02",
+      "title": {
+        "en": "Worry turns to a business plan"
+      },
+      "keywords": {
+        "en": [
+          "Nighttime panic",
+          "The map of the market",
+          "Strategic distance"
+        ]
+      },
+      "summary": {
+        "en": "Your small shop has been losing money, and the debt keeps you awake. You stare at the ceiling, convinced that every customer is judging your failure. By morning, you pull out a notebook and start mapping out a new strategy to save it."
+      },
+      "negative": {
+        "en": "You mistake your fear for a clear view of the market. You build a plan based on worst-case scenarios, ignoring the customers who are still there."
+      },
+      "advice": {
+        "en": "Write down the three biggest costs and cut one. Look at the numbers, not the fear."
+      },
+      "reversed": {
+        "first": {
+          "en": "The anxiety is dull and private, but it still stops you from working. You sit at your desk, unable to focus on the accounts because the worry is too quiet to ignore."
+        },
+        "second": {
+          "en": "You have the plan, but you doubt your ability to execute it. You hold the future of your business in your hand, yet you feel too small to move it."
+        },
+        "both": {
+          "en": "The worry is stuck inside you, and the plan is stuck in your head. Draw a single line on the map to show your next step."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of your business is the fear that you are not enough. You project this insecurity onto the market, seeing enemies where there are only empty shelves. Facing this shadow lets you see the market as it is, not as your fear paints it. You can then make clear choices."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "cups12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "cups12",
+      "title": {
+        "en": "Success that keeps you lonely"
+      },
+      "keywords": {
+        "en": [
+          "High walls",
+          "Romantic escape",
+          "The view from above"
+        ]
+      },
+      "summary": {
+        "en": "Your career success isolates you, leaving you bored and unsure if this is all there is. You stand in a life that looks perfect from the outside but feels like a cage. A romantic partner arrives with a dream, offering a way out of your quiet isolation through deep feeling."
+      },
+      "negative": {
+        "en": "You use your partner as a distraction rather than a true connection. Your arrogance stops you from seeing that you are lonely even when you are together."
+      },
+      "advice": {
+        "en": "Open the gate and let your partner see the real mess behind the walls. Choose to stay and work on the relationship instead of dreaming of something else."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your indecision is stuck inside you, so you cannot make a move towards the partner. You feel the boredom but hide it behind a polite smile. The romance arrives but you treat it like a duty you must perform rather than a chance to connect."
+        },
+        "second": {
+          "en": "You are trapped in your success, but the partner is too passive to help you break free. You offer a grand romantic gesture that lacks the action needed to change your daily life."
+        },
+        "both": {
+          "en": "The whole situation is stalled by private worries and a lack of clear direction. You both want to escape but neither of you knows where to go. Start by having one honest conversation about what you actually need right now."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear that without your achievements you are nobody. You wear your success like a mask to hide the emptiness inside. This mask keeps people away because they love the image, not you. Dropping the mask is the only way to find a real bond."
+      }
+    },
+    {
+      "first": "cups12",
+      "second": "wands02",
+      "title": {
+        "en": "Dreams that meet the bill"
+      },
+      "keywords": {
+        "en": [
+          "Creative vision",
+          "Shared goals",
+          "The cost of ambition"
+        ]
+      },
+      "summary": {
+        "en": "You examine your bank account with a clear head and see where the money goes. Your imagination guides you towards a new financial plan or investment. You take steady steps towards a shared goal, but you must decide how much room to leave for your partner in the budget."
+      },
+      "negative": {
+        "en": "You let your romantic ideals blind you to the actual cost of your lifestyle. You promise a future together but fail to save the money to make it happen."
+      },
+      "advice": {
+        "en": "Write down the exact cost of your dreams before you spend another penny. Sit down with your partner and agree on one small financial target for this month."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your financial thinking is clouded by wishful thinking or hidden debts. You see a beautiful plan on paper, but the numbers do not add up in reality. You need to check the facts before you commit to the shared goal."
+        },
+        "second": {
+          "en": "You have a clear view of the money problem, but you are stuck in indecision. You know you need to make a choice about the budget, but you keep delaying it."
+        },
+        "both": {
+          "en": "The money situation is stalled by private worries and a refusal to face the facts. You both want to move forward but are afraid of the hard choices. List your top three expenses and cut one this week."
+        }
+      },
+      "jungian": {
+        "en": "The ego is inflated by the vision of a perfect future. You believe your imagination is enough to pay the bills, ignoring the material world. This inflation leads to disappointment when the concrete reality does not match the dream. Ground your vision in one small, practical step."
+      }
+    }
+  ]
+}

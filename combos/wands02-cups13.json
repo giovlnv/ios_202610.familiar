@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "cups13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "cups13",
+      "title": {
+        "en": "Budget shaped by feeling"
+      },
+      "keywords": {
+        "en": [
+          "Financial planning",
+          "Creative expense",
+          "Money for comfort"
+        ]
+      },
+      "summary": {
+        "en": "A steady income sits in the bank, but the routine of paying bills feels heavy. The urge to spend on something beautiful or meaningful pulls at you now. You decide to use your savings to buy that comfortable sofa, turning a cold account into a warm home."
+      },
+      "negative": {
+        "en": "Spending on a whim to escape the boredom of the budget leaves the money gone and the routine unchanged. The purchase feels good for a week, then the emptiness returns."
+      },
+      "advice": {
+        "en": "Write down the exact cost of the thing you want. Check if it fits the monthly total before you buy it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The money is there, but you are too afraid to spend it on yourself. You keep the sofa in the catalogue, wondering why you feel so cold at home."
+        },
+        "second": {
+          "en": "The impulse to buy is muted, or you buy something cheap that brings no joy. The budget stays tight, but the comfort you needed is missing."
+        },
+        "both": {
+          "en": "You are stuck between saving too much and spending too little. The sofa sits in your mind, never bought, never enjoyed. Buy one small thing that makes you smile today."
+        }
+      },
+      "jungian": {
+        "en": "The ego, that part of you which manages your daily life and status, meets the inner feminine, the source of feeling and intuition. The ego tries to control the money, but the inner feminine knows that comfort is not a luxury. When you listen to both, you create a home that supports your spirit, not your pride."
+      }
+    },
+    {
+      "first": "cups13",
+      "second": "wands02",
+      "title": {
+        "en": "Gentle steps in the group"
+      },
+      "keywords": {
+        "en": [
+          "Community care",
+          "Quiet leadership",
+          "Planning with others"
+        ]
+      },
+      "summary": {
+        "en": "Your calm, listening presence brings trust to your local community club. The members rely on your good nature, so you take the lead in planning the next charity event. You map out the tasks and invite others to join your vision."
+      },
+      "negative": {
+        "en": "Avoidance of firm decisions stalls the event planning while you wait for perfect agreement. The group loses momentum because you fear upsetting anyone with a direct request."
+      },
+      "advice": {
+        "en": "Choose one task for the event and ask a specific person to do it. Do not wait for the group to decide everything together."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your good nature feels forced, or you are too shy to speak up in the meeting. You stay on the edge of the club, watching the plans unfold without you."
+        },
+        "second": {
+          "en": "The planning becomes too rigid or distant. You push the group towards a goal without checking if they still care about it."
+        },
+        "both": {
+          "en": "The club feels disconnected, and your role in it is unclear. You are too passive to lead but too invested to leave. Send one email to propose a change."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, the part of your personality that holds the ambitions you hide to keep the peace, pushes you towards leadership. You want to be the beloved helper, but you also want to be the boss. Recognising this shadow helps you lead with clarity instead of hiding behind kindness."
+      }
+    }
+  ]
+}

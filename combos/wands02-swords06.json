@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands02",
+    "swords06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands02",
+      "second": "swords06",
+      "title": {
+        "en": "Leaving home after ruling it"
+      },
+      "keywords": {
+        "en": [
+          "Family hierarchy",
+          "Quiet departure",
+          "Unspoken resentment"
+        ]
+      },
+      "summary": {
+        "en": "Your authority in the family feels like a cage, even as your success commands respect. You have built a life that your parents or siblings admire, yet you feel trapped by their high expectations. Now you move away from that high ground, taking your share of the past with you as you seek a quieter life elsewhere."
+      },
+      "negative": {
+        "en": "You carry old prejudices about your role into the move. You leave the house physically but keep the mental load of proving yourself, so the distance brings no real relief."
+      },
+      "advice": {
+        "en": "Write down the three expectations you inherited and decide which one you actually want to keep. Leave the rest behind when you pack."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your authority feels delayed or blocked, so you stay in the family home longer than you planned. The decision to leave is there, but you hesitate, waiting for the right moment to leave."
+        },
+        "second": {
+          "en": "You have left the family structure, but the transition feels messy and unfinished. You are moving towards a new place, but you are unsure of the route or why you are leaving."
+        },
+        "both": {
+          "en": "You feel stuck in the house and unsure of the way out. The decision is delayed and the move is hesitant, leaving you in a state of limbo. You must choose a direction, however small, to break the stall."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the part of you that fears irrelevance if you are no longer the successful one at home. This fear keeps you in the role of the achiever even when it no longer fits. Letting go of that title allows you to meet your true self outside the family story."
+      }
+    },
+    {
+      "first": "swords06",
+      "second": "wands02",
+      "title": {
+        "en": "Profit brings a lonely view"
+      },
+      "keywords": {
+        "en": [
+          "Business expansion",
+          "Founder's isolation",
+          "Cold success"
+        ]
+      },
+      "summary": {
+        "en": "You have navigated the early struggles of your small business and found a reliable route to profit. The work is steady and you know exactly what you are doing. Now you look out from the centre of your operation and realise that the growth has left you feeling bored and alone at the top."
+      },
+      "negative": {
+        "en": "You chase new markets because the current success feels empty. You expand your reach but lose the satisfaction of the work itself, moving further from what originally mattered."
+      },
+      "advice": {
+        "en": "Spend one morning doing the part of the business you used to love, even if it is small. Reconnect with the craft before you look at the horizon."
+      },
+      "reversed": {
+        "first": {
+          "en": "The transition is delayed, so you stay in the old routine even though it is no longer working. You know you need to change direction, but you keep polinging the same boat."
+        },
+        "second": {
+          "en": "You have moved into a new phase of business, but the excitement is missing. The expansion feels forced or thin, and you wonder if you have reached the right destination."
+        },
+        "both": {
+          "en": "You feel stuck in the business and unsure of the next step. The growth is stalled and the vision is cloudy, leaving you in a state of uncertainty. You must clear your mind of old plans to see the new path."
+        }
+      },
+      "jungian": {
+        "en": "The anima is the inner voice of feeling that you have silenced to keep the business running efficiently. This voice longs for connection and joy, notjust profit, but you ignore it in favour of logic and expansion. Listening to it restores the balance between your work and your life."
+      }
+    }
+  ]
+}
