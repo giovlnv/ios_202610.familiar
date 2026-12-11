@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands05",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "pents11",
+      "title": {
+        "en": "A birdsong bet becomes study"
+      },
+      "keywords": {
+        "en": [
+          "Arguing about a song",
+          "A bet that needs proof",
+          "Learning by ear",
+          "Curiosity turning serious"
+        ]
+      },
+      "summary": {
+        "en": "On a walk your friend Moira swore the song in the hedge was a blackcap; you said robin, and put five pounds on it. Settling the bet meant buying a field guide, and now you are out at dawn twice a week, learning songs by ear and filling a notebook. The friendly dispute has turned into a real study."
+      },
+      "negative": {
+        "en": "A study tied to beating Moira turns every walk into a quiz, and the wonder goes. Or you pile up guides and gear and never actually listen."
+      },
+      "advice": {
+        "en": "Learn three songs well this week before trying more. Take Moira with you once and let her be right about something."
+      },
+      "reversed": {
+        "first": {
+          "en": "The bet was less fun than it sounded: Moira gloats, and you want revenge more than knowledge. Study for your own pleasure, and stop keeping score of who names more."
+        },
+        "second": {
+          "en": "The fascination outruns the effort: you buy a recorder, two guides and a course, then never go out at dawn. Or you get so careful you will not name a bird unless certain. Go once, guess, and check."
+        },
+        "both": {
+          "en": "The bet is forgotten and the guide sits unopened on the shelf. Open the window tomorrow morning for ten minutes and write down one song you hear."
+        }
+      },
+      "jungian": {
+        "en": "Sensation is the function that takes in the world through the senses, exactly as it is. The argument with Moira sent you out to listen properly, and your learning grows by ear and eye rather than by theory. The shadow is turning perception back into competition, where you hear a song only to win a point instead of to hear it."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "wands05",
+      "title": {
+        "en": "Solo coder joins a team"
+      },
+      "keywords": {
+        "en": [
+          "Months of learning alone",
+          "A first team contest",
+          "Ideas tested under pressure",
+          "Talent finding company"
+        ]
+      },
+      "summary": {
+        "en": "Your daughter Esme has spent months teaching herself to code in her room, absorbed and quiet, building little games nobody has played. This weekend she enters a youth hackathon at the library and is put in a team of four. The solitary apprentice meets friction, with arguments over ideas, a deadline and someone else's code, and she comes home hoarse and lit up."
+      },
+      "negative": {
+        "en": "She can treat the team as a threat to her way of doing things and either take over or go silent. Either way she misses what the others can teach her."
+      },
+      "advice": {
+        "en": "Ask her about the arguments, as well as the result. Help her find a regular coding club where the contest is weekly and friendly."
+      },
+      "reversed": {
+        "first": {
+          "en": "She goes in underprepared or over-confident, sure her games are better than anyone's, and the first criticism floors her. Help her see feedback as part of learning, not a verdict."
+        },
+        "second": {
+          "en": "The team falls into squabbling and one older boy takes credit for her work. Talk it through with her, and tell the organisers so they know."
+        },
+        "both": {
+          "en": "She signs up, then pulls out the night before, and the games stay on her laptop. Ask her to show you one, play it properly, and suggest she shows a friend next."
+        }
+      },
+      "jungian": {
+        "en": "Initiation is the archetypal passage from the protected world of the learner into the testing world of peers. Esme's months alone were the preparation; the hackathon is the rite, complete with ordeal, rivals and a deadline. It matters less whether her team wins than whether she comes out knowing she can hold her own among others."
+      }
+    }
+  ]
+}
