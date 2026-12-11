@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "swords07",
+      "title": {
+        "en": "The bluff that leads to freedom"
+      },
+      "keywords": {
+        "en": [
+          "Pretentious confidence",
+          "Secret exit",
+          "Leaving the spotlight behind"
+        ]
+      },
+      "summary": {
+        "en": "You stage the move towards a new city with loud declarations, pretending you have everything sorted while quietly feeling the strain. The performance becomes too heavy to carry, so you slip away on your own terms. You take only what fits in your bag and leave the rest for others to sort out."
+      },
+      "negative": {
+        "en": "Your pride keeps you pretending the move is easier than it is until you are actually alone in the new flat. You might avoid asking for help because you fear losing the image of the capable leader."
+      },
+      "advice": {
+        "en": "Admit to one trusted friend that you are struggling with the packing. Use that small act of honesty to give yourself permission to leave the heavy boxes behind."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence feels thin and forced, so you delay the move because you cannot quite believe you deserve the new life. The delay turns into hesitation, and you end up staying in the current city, watching others leave while you stay stuck."
+        },
+        "second": {
+          "en": "The move happens, but you keep your true intentions hidden from everyone you know. You slip away quietly, unsure if you are running towards something new or simply hiding from the expectations you could not meet."
+        },
+        "both": {
+          "en": "The whole process feels stalled, caught between a false sense of grandeur and a quiet desire to disappear. You need to name one specific thing you are afraid of losing in the move to unstick yourself."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that without the load you would not know who you are, so you cling to the heavy boxes to prove your worth. The ego builds a grand public face to impress the community, demanding constant applause for the move. You risk exhausting yourself maintaining the image of the successful migrant, forgetting that the real self prefers a quiet room over a parade."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "wands06",
+      "title": {
+        "en": "Stealing the win"
+      },
+      "keywords": {
+        "en": [
+          "Cunning strategy",
+          "Solo victory",
+          "Taking credit alone"
+        ]
+      },
+      "summary": {
+        "en": "You design a clever plan to bypass the usual office politics and secure the promotion for yourself. You execute the strategy with quiet precision, gathering the evidence you need while your colleagues are distracted. The strategy works perfectly, and you stand on the stage of success, wearing the crown of your private victory."
+      },
+      "negative": {
+        "en": "You take the credit for the team's effort because you believe your cleverness was the only thing that mattered. Your colleagues notice the silence where their names should be, and the trust begins to fray around you."
+      },
+      "advice": {
+        "en": "Send a short email to the team thanking them for their specific contributions to the project. Acknowledge their help even if you are the one receiving the award."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your strategy feels internal and private, so you plot the move for recognition without showing your hand to anyone. You keep the plan in your head, waiting for the perfect moment to reveal it, but the moment passes without you speaking."
+        },
+        "second": {
+          "en": "The victory arrives, but it feels hollow or unearned because you did not share the process. You stand on the stage alone, wondering if the applause is for the real you or for the clever trick you pulled."
+        },
+        "both": {
+          "en": "The whole scheme is kept secret and the resulting success feels isolated rather than celebrated. You need to invite one colleague to coffee to share the story of how you got there."
+        }
+      },
+      "jungian": {
+        "en": "The animus is the inner drive for logic and detachment that cuts through office noise to secure the prize. This sharp focus allows you to see the gaps in the workplace that others miss, but it can also isolate you from the group. You must decide if your cleverness serves the team or simply inflates your own sense of superiority."
+      }
+    }
+  ]
+}

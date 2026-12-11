@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "pents03",
+      "title": {
+        "en": "Pretension meets the bill"
+      },
+      "keywords": {
+        "en": [
+          "Public praise",
+          "Private doubt",
+          "The gap between image and invoice"
+        ]
+      },
+      "summary": {
+        "en": "Your reputation for success feels heavier than your bank account. The boss praises your presentation while the rent payment arrives on the same day. You keep up the confident face because the team needs you to, even though the bills are piling up."
+      },
+      "negative": {
+        "en": "The bluster hides a fear that you cannot afford to lead. You spend on appearance to keep the goodwill, leaving nothing for the actual work."
+      },
+      "advice": {
+        "en": "Check the accounts before the next meeting. Drop one luxury expense to cover the overdue invoice."
+      },
+      "reversed": {
+        "first": {
+          "en": "The victory feels delayed or hollow because the money is stuck. You wait for the promotion pay rise to sort the bills, but the cash does not arrive when promised."
+        },
+        "second": {
+          "en": "You take the credit, but the practical work is done poorly. The invoice gets paid late because the details were not checked."
+        },
+        "both": {
+          "en": "The praise is empty and the cash is gone. You stop checking the bank balance entirely. Open the bill folder and pay the smallest amount first."
+        }
+      },
+      "jungian": {
+        "en": "The ego inflates to cover a lack of material security, creating a mask of confidence that hides genuine financial anxiety. You project the victor to hide the fear that you are actually poor and unable to sustain the lifestyle you display. The shadow is the quiet panic that the money will run out, driving you to seek more external validation rather than fixing the bank balance."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "wands06",
+      "title": {
+        "en": "Skill wins the group's trust"
+      },
+      "keywords": {
+        "en": [
+          "Quiet craft",
+          "Shared victory",
+          "Leading by making"
+        ]
+      },
+      "summary": {
+        "en": "You show your friends what you can do with your hands or your mind. They see the result and suddenly want you to lead the next project. You do not need to shout; the quality of your work makes them follow."
+      },
+      "negative": {
+        "en": "You stay in the background while others take the spotlight. Your quiet competence becomes a trap that keeps you working alone."
+      },
+      "advice": {
+        "en": "Ask your friend group to pick you for the lead role this weekend. Let them see your plan in action."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your talent is hidden or unused, so the group does not see your value. They make the decision without asking you for your input."
+        },
+        "second": {
+          "en": "You lead, but the victory feels thin or unearned. The group follows because they have to, not because they respect you."
+        },
+        "both": {
+          "en": "The work is stalled and the praise feels forced. You stop trying to impress the group. Show them one small thing you made this week."
+        }
+      },
+      "jungian": {
+        "en": "The anima emerges as the inner guide that values creation over status, urging you to find meaning in the act of making. You let the craft speak for you, creating a safe distance between your true self and the public eye. The risk is that you become a tool for others instead of a person they admire, losing your own identity in the work you produce."
+      }
+    }
+  ]
+}

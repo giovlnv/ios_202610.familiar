@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "swords11",
+      "title": {
+        "en": "Pride meets the watchful eye"
+      },
+      "keywords": {
+        "en": [
+          "Family pride",
+          "Sharp observation",
+          "Bluster under scrutiny"
+        ]
+      },
+      "summary": {
+        "en": "Your sibling or parent steps forward with a confident story about their success, perhaps borrowing money or asking for a favour based on that victory. They project an image of having everything under control, expecting you to trust their judgement without question. You notice the gaps in their logic and start asking the practical questions they would rather avoid."
+      },
+      "negative": {
+        "en": "Their confidence can feel like a mask for a shaky situation, and your sharp questions might sting more than they expected. They may interpret your curiosity as doubt, leading to a defensive argument about who knows best."
+      },
+      "advice": {
+        "en": "Ask for the details before you agree to anything. Keep your tone light but firm, focusing on the facts rather than their pride."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family member's success feels hollow or delayed, so their confidence comes across as forced. You watch this performance from a distance, sensing the insecurity beneath the bravado without needing to call it out yet."
+        },
+        "second": {
+          "en": "They present their victory, but your questions land flat or feel like criticism. You turn your scrutiny inward, doubting whether your observation is fair or if you are being too harsh."
+        },
+        "both": {
+          "en": "The whole family dynamic is stalled by unspoken doubts and half-truths. Everyone is watching each other carefully but no one is speaking plainly. Sit down and write down the actual facts of the situation to clear the air."
+        }
+      },
+      "jungian": {
+        "en": "The ego here is inflated by the need for external validation from the family unit, mistaking applause for genuine connection. The shadow is the fear that without this public acclaim, the person is ordinary and forgettable. This dynamic invites you to see past the crown and recognise the vulnerable child who needs to be loved, not admired."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "wands06",
+      "title": {
+        "en": "Curiosity earns the team's applause"
+      },
+      "keywords": {
+        "en": [
+          "Fresh ideas",
+          "Team recognition",
+          "Vigilance rewarded"
+        ]
+      },
+      "summary": {
+        "en": "You introduce a new, experimental idea to the office, standing back to watch how your colleagues react to the change. Your careful analysis and clear communication catch everyone's attention, turning your initial uncertainty into a moment of shared success. The team rallies behind your proposal, giving you the confidence to lead the next phase."
+      },
+      "negative": {
+        "en": "Your initial excitement might outpace your preparation, leaving you exposed to sudden criticism. If you do not ground your innovative thoughts in solid data, the team's applause may fade quickly when the work begins."
+      },
+      "advice": {
+        "en": "Present your idea with clear evidence, notjust enthusiasm. Listen to your colleagues' concerns to refine your plan before the final pitch."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your new idea feels stuck or half-formed, so you hesitate to share it with the team. You watch the project from the sidelines, waiting for someone else to take the lead while your own potential goes unnoticed."
+        },
+        "second": {
+          "en": "You bring your sharp observations to the team, but the recognition feels delayed or unearned. The team's praise seems hollow, or you suspect the victory belongs to someone else, leaving you feeling disconnected from the success."
+        },
+        "both": {
+          "en": "The team's momentum is slowed by internal doubt and a lack of clear direction. Everyone is watching each other for signs of failure rather than celebrating small wins. Draft a simple checklist of completed tasks to rebuild collective confidence."
+        }
+      },
+      "jungian": {
+        "en": "The ego here seeks integration with the collective through intellectual contribution, wanting to be seen as both clever and useful. The shadow is the fear that without constant mental agility, the person is irrelevant. This process helps you balance your need for individual clarity with the group's need for steady, reliable leadership."
+      }
+    }
+  ]
+}

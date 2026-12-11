@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "swords12",
+      "title": {
+        "en": "Shared triumph, faster pace"
+      },
+      "keywords": {
+        "en": [
+          "Public win",
+          "Relational joy",
+          "Leading the charge"
+        ]
+      },
+      "summary": {
+        "en": "The group has voted for you to lead the upcoming charity event, and your friends cheer your decision. You set the pace, pushing the team towards a faster, more exciting schedule for the project. Your confidence inspires them to work harder, though some struggle to keep up with your speed."
+      },
+      "negative": {
+        "en": "The group might feel rushed by your speed. They could resent the pressure if you ignore their need for a steady rhythm."
+      },
+      "advice": {
+        "en": "Check in with the team before you change the deadline. Share the excitement so they move with you, not behind you."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel the victory is hollow or unearned. The group stays supportive, but they wait for you to realise you are not ready to lead."
+        },
+        "second": {
+          "en": "You lead the group well, but the pace feels forced. The joy in the team becomes thin as they struggle to keep up with your drive."
+        },
+        "both": {
+          "en": "The leadership feels stalled and the pace drags. You need to clarify who is actually in charge before moving forward."
+        }
+      },
+      "jungian": {
+        "en": "The ego finds its reflection in the group's applause. This validation feeds your sense of self, but it also risks turning your identity into a performance for others. You must distinguish between your true capability and the role the crowd expects you to play. The shadow is the fear that without the applause you would not know who you are."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "wands06",
+      "title": {
+        "en": "Rushed move, public success"
+      },
+      "keywords": {
+        "en": [
+          "Impulsive departure",
+          "Crowned achievement",
+          "Leaving without looking back"
+        ]
+      },
+      "summary": {
+        "en": "You packed your bags and moved to a new city without saving enough money, charging ahead with reckless courage. The new job offer secured the first week, and you stand on the balcony of your flat, feeling the relief of having made it. The public success feels real, even if the foundation is shaky."
+      },
+      "negative": {
+        "en": "The success feels fragile because the foundation was weak. You might regret the haste when the reality of the new city sets in."
+      },
+      "advice": {
+        "en": "Celebrate the win, but check your bank balance tomorrow. Do not spend the bonus on a celebration party yet."
+      },
+      "reversed": {
+        "first": {
+          "en": "The move felt stuck, like you were running from something rather than towards it. The new job arrives, but you feel unsure about taking the role."
+        },
+        "second": {
+          "en": "You moved quickly, but the new job feels like a disappointment. The success is public, but you feel like an imposter in the office."
+        },
+        "both": {
+          "en": "The move was chaotic and the job feels wrong. You need to sit with your feelings before accepting the next offer."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the move hides a fear of staying still. You charge forward to avoid facing your inner emptiness, using external success to mask internal doubt. The victory proves you can survive, but it does not yet prove you are home. The ego uses the new city as a shield against the quiet voice that asks if you are running towards joy or away from fear."
+      }
+    }
+  ]
+}

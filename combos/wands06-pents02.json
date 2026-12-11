@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "pents02",
+      "title": {
+        "en": "Pride meets the daily juggle"
+      },
+      "keywords": {
+        "en": [
+          "Public victory",
+          "Balancing the books",
+          "Hidden financial strain"
+        ]
+      },
+      "summary": {
+        "en": "Victory brings praise and income, but also rising costs. You juggle the bills and the new expenses with steady hands. The success is real, yet the daily management feels tight."
+      },
+      "negative": {
+        "en": "Pretension can make you spend more than you earn to keep up appearances. The juggle becomes a frantic treadmill where one missed payment unravels the whole display."
+      },
+      "advice": {
+        "en": "Check the bank balance before you buy the next round of drinks. Keep one account strictly for bills so the celebration does not touch the rent money."
+      },
+      "reversed": {
+        "first": {
+          "en": "The victory feels hollow or delayed, so you hesitate to claim the money. You keep the financial juggle going out of habit, but the rhythm is lost and the bills pile up unnoticed."
+        },
+        "second": {
+          "en": "The public win is real, but the money is stuck or delayed. You feel the pressure of the bills while the reward is still out of reach, making the juggle heavier."
+        },
+        "both": {
+          "en": "The pride is turned inward and the cash flow is blocked. You are hiding the true state of your finances from everyone, even yourself. Write down every single expense today to find the leak."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks recognition to feel whole, but the shadow is the fear that the success is a mask. You perform confidence to cover the insecurity of not knowing if you can sustain the lifestyle. The risk is becoming the performance rather than the person."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "wands06",
+      "title": {
+        "en": "Acceptance leads to shared victory"
+      },
+      "keywords": {
+        "en": [
+          "Opposing qualities",
+          "Teamwork triumph",
+          "Leading the group"
+        ]
+      },
+      "summary": {
+        "en": "You accept the contradictions in a close friend, seeing both their strengths and their flaws. This deep acceptance builds a sturdy teamwork that now wins a small victory together. You move forward to lead the next action, and the friend follows with trust."
+      },
+      "negative": {
+        "en": "Taking the friendship for granted assumes the balance will hold itself. The leadership becomes too dominant, pushing the friend into the background until the team spirit fades."
+      },
+      "advice": {
+        "en": "Tell your friend exactly what you appreciate about their support. Let them take the lead on the next decision to keep the balance fair."
+      },
+      "reversed": {
+        "first": {
+          "en": "The acceptance is turned inward, so you hide your own flaws from the friend. You wait for the victory to come to you, but the friendship feels unbalanced and the leadership is weak."
+        },
+        "second": {
+          "en": "The friendship is solid, but the victory is delayed or blocked. You have the teamwork, but the win does not arrive, leaving you in a state of waiting rather than celebrating."
+        },
+        "both": {
+          "en": "The balance is lost and the leadership is uncertain. You and your friend are both holding back, unsure of who should take charge. Sit down and agree on one small task to finish together this week."
+        }
+      },
+      "jungian": {
+        "en": "The personal mask shows only the pleasant side of the friendship, while the shadow holds the irritations you ignore. Individuation here means integrating those irritations to see the whole person. The gift is a deeper bond, but the risk is staying in the comfortable illusion that hides the truth."
+      }
+    }
+  ]
+}

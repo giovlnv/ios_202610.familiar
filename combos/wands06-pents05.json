@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "pents05",
+      "title": {
+        "en": "Pride that blinds you to support"
+      },
+      "keywords": {
+        "en": [
+          "Business success",
+          "Blind spot",
+          "Refusing the hand extended"
+        ]
+      },
+      "summary": {
+        "en": "You announce your small business with clear intent and confident optimism. The market responds, and you secure your first steady clients. You walk through the door feeling self-sufficient, yet you fail to notice the supplier offering a discount or the colleague who could share the load."
+      },
+      "negative": {
+        "en": "Your confidence hardens into isolation, and you miss the help that would save you time. This refusal to accept support leads to unnecessary strain and a quiet sense of ruin as you carry everything alone."
+      },
+      "advice": {
+        "en": "Ask your team for feedback on your schedule. Accept the offer of help without feeling it reduces your achievement."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your initial confidence is delayed, so you hesitate to announce the business properly. The clients arrive eventually, but you remain unsure of your standing. You still miss the support around you because you are too busy doubting your own worth."
+        },
+        "second": {
+          "en": "You start the business with clear intent, but the success feels hollow or forced. You chase the applause but find the clients are not staying, leaving you with a lack of real traction. The victory is thin, and the isolation feels deeper."
+        },
+        "both": {
+          "en": "Your confidence is stuck and the support is hidden, so the business stalls in a quiet limbo. You neither lead nor receive, waiting for the phone to ring. Reach out to one old contact for a simple coffee chat to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego constructs a mask of the self-made victor to protect itself from the vulnerability of need. This mask allows you to command respect in the market, but it also cuts you off from the deeper connection of shared reality. The risk is that the mask becomes the face, and you forget who you are without the applause."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "wands06",
+      "title": {
+        "en": "Family hardship finds its voice"
+      },
+      "keywords": {
+        "en": [
+          "Siblings in need",
+          "Crowned hope",
+          "Voice rising from the cold"
+        ]
+      },
+      "summary": {
+        "en": "Your family is in a season of financial strain, and you have grown used to the cold reality of their struggle. You watch them move through the chill of their daily bills without looking up for the light. Then your sister speaks up, stating her will clearly, and her hope begins to crown her efforts."
+      },
+      "negative": {
+        "en": "You mistake her new confidence for arrogance, or she mistakes your concern for pity. Suspicion breeds discord, and you both end up standing apart in the cold, guarding your pride instead of sharing the burden."
+      },
+      "advice": {
+        "en": "Listen to your sibling's plan for the next month. Offer a specific resource, like a ride or a loan, without attaching conditions."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family hardship is turned inward, so you feel the lack privately rather than as a shared reality. You struggle in silence, not seeing the help that your brother is trying to give. Your sister's subsequent confidence feels like she is moving on without you."
+        },
+        "second": {
+          "en": "The family is in hardship, but the victory that follows is blocked or delayed. Your sister tries to state her will, but her voice is weak, and the support you could give is held back by fear. The win remains out of reach for now."
+        },
+        "both": {
+          "en": "The lack is felt inside, and the confidence is thin, so the family stands in a grey space of mutual uncertainty. You are both too proud to ask and too tired to lead. Write down one thing each of you can do this week."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the sibling relationship is the fear that asking for help makes you weak or dependent. By stating your will clearly, you integrate that shadow and show that strength includes vulnerability. This integration allows the family to move from isolation to a shared victory."
+      }
+    }
+  ]
+}

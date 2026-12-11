@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "pents06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "pents06",
+      "title": {
+        "en": "Victory shared through fair exchange"
+      },
+      "keywords": {
+        "en": [
+          "Shared triumph",
+          "Fair exchange",
+          "Measured generosity"
+        ]
+      },
+      "summary": {
+        "en": "You have secured a win at work or in a group, and the credit is clear. Now you decide who gets a share of that success and how much you keep for yourself. You weigh the needs of your colleagues against your own effort before offering help."
+      },
+      "negative": {
+        "en": "Hoarding the praise leaves the team feeling unvalued. Giving only what you can easily spare creates a quiet resentment among those who did the heavy lifting."
+      },
+      "advice": {
+        "en": "List what everyone contributed to the project. Give credit and resources where they are truly due."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is stuck or you doubt the win you already have. The rest of the group still waits for you to distribute the rewards, so the momentum stalls until you trust your own success."
+        },
+        "second": {
+          "en": "You celebrate your win, but the way you share it feels off. The exchange is delayed or the terms are unclear, leaving your friends unsure if they were truly valued."
+        },
+        "both": {
+          "en": "The victory feels hollow and the sharing feels forced. You keep the good news to yourself and refuse to ask for help. Write down one thing you need and send the message today."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks recognition through the laurel of public approval. Here, that need meets the social instinct to distribute value. The risk is that you become a tyrant of success, demanding loyalty in exchange for your praise, rather than a true leader who empowers others."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "wands06",
+      "title": {
+        "en": "Turning resentment into public pride"
+      },
+      "keywords": {
+        "en": [
+          "Private sting",
+          "Public recognition",
+          "Clear leadership"
+        ]
+      },
+      "summary": {
+        "en": "You live with a housemate who gives less than they take, or a partner who treats your support as a right. You decide to state your needs clearly and claim your own worth. The household shifts as you stop absorbing their neglect and speak up."
+      },
+      "negative": {
+        "en": "Announcing your worth with arrogance makes the other person feel small. The conversation turns into a scorecard rather than a real conversation, leaving everyone defensive."
+      },
+      "advice": {
+        "en": "Write down your contribution to the house for the last month. Read it aloud at dinner and ask for a fairer split."
+      },
+      "reversed": {
+        "first": {
+          "en": "The sting of unfairness is turned inward, so you feel bitter but say nothing. Your housemate keeps taking, and you wait for them to notice, so the tension stays quiet but heavy."
+        },
+        "second": {
+          "en": "You finally speak up, but your confidence wavers or comes out too sharp. The recognition you want feels unsteady, and you doubt if you really deserve the respect you are asking for."
+        },
+        "both": {
+          "en": "You feel both underpaid in effort and unsure how to ask for more. The dynamic is stalled by mutual resentment. Draft a simple list of chores and costs and put it on the fridge."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the giver holds the secret grievance of those who feel used. When you stop giving blindly, you confront this hidden anger that demands payment for love. The gift is learning to lead from your needs, but the risk is letting that need become a weapon against those who love you."
+      }
+    }
+  ]
+}

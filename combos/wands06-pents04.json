@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "pents04",
+      "title": {
+        "en": "Prestige held close"
+      },
+      "keywords": {
+        "en": [
+          "Public acclaim",
+          "Private hoarding",
+          "Status as shelter"
+        ]
+      },
+      "summary": {
+        "en": "You walk into the neighbourhood club with a reputation for winning, expecting the members to cheer your latest achievement. Instead of sharing the spotlight, you retreat to a quiet corner and guard your sense of superiority like a secret asset. You keep the victory to yourself, using the acclaim to build a wall between you and the friends you lead."
+      },
+      "negative": {
+        "en": "Your need to protect your status makes you seem cold and unapproachable. The club members sense your withdrawal and stop offering their support, leaving you isolated in your own success."
+      },
+      "advice": {
+        "en": "Share your win with the group instead of keeping it for your ego. Let your confidence open a door rather than closing it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your reputation feels delayed or hollow, as if the applause was for someone else. You hold onto the structure of the club tightly because you fear losing your place without that external validation."
+        },
+        "second": {
+          "en": "The victory arrives but you struggle to accept it, fearing it is a fluke. You keep your success private, refusing to let the club see your true confidence."
+        },
+        "both": {
+          "en": "The acclaim feels unearned and the security feels fragile, so you stay stuck in the club without truly engaging. Speak one truth to a member to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego inflates when it mistakes public praise for inner worth, creating a fragile self-image. You wear the laurels like armour, hiding the vulnerability that needs the community to feel real. This protection stops failure but also stops you from belonging to the group that could help you grow."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "wands06",
+      "title": {
+        "en": "Secure foundations for a new start"
+      },
+      "keywords": {
+        "en": [
+          "Personal boundaries",
+          "Sovereign space",
+          "Confidence from stability"
+        ]
+      },
+      "summary": {
+        "en": "You move to a new home and keep your rooms tidy and your habits strict to create a safe base. This structure gives you the quiet strength to step out and introduce yourself to locals with genuine self-belief. You carry your stability into the new town, leading your new social circle with calm assurance."
+      },
+      "negative": {
+        "en": "You cling too tightly to your routine and shut out the neighbours who might become friends. Your confidence becomes rigid, and you insist on having your way without listening to others."
+      },
+      "advice": {
+        "en": "Keep your personal space but leave the front door open for a conversation. Let your stability support connection rather than replace it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your new home feels unstable, so you hesitate to claim your place in the community. You keep your boundaries loose and unsure, which makes your new confidence feel forced."
+        },
+        "second": {
+          "en": "You have your secure home but struggle to show it to the world. Your self-belief is delayed, and you hide your achievements behind your closed doors."
+        },
+        "both": {
+          "en": "The move feels stalled and your confidence is turned inward, so you stay in the new area without really living there. Open your window to the street to invite the outside in."
+        }
+      },
+      "jungian": {
+        "en": "The shadow appears when you deny your need for security, treating every new connection as a threat to your stability. You build a solid shell to protect your developing self, which allows your true confidence to emerge without fear. This grounding lets you lead without arrogance, turning private stability into public trust."
+      }
+    }
+  ]
+}

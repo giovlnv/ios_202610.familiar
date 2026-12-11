@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "pents01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "pents01",
+      "title": {
+        "en": "Pretence buys a new home"
+      },
+      "keywords": {
+        "en": [
+          "Family pride",
+          "Shared security",
+          "Buying into the image"
+        ]
+      },
+      "summary": {
+        "en": "You maintain a proud story about your household that hides a quiet insecurity. You project confidence to your family while secretly worrying that you do not measure up. That need for approval drives you to accept a tangible gift, like a larger house or a shared investment, to prove you have arrived."
+      },
+      "negative": {
+        "en": "The house becomes a stage for your ego rather than a place to live. Your family may resent the pressure to perform in this new space."
+      },
+      "advice": {
+        "en": "Show your doubts to one trusted person this week. Use the new space for rest, not for display."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family pride feels stuck inside you, unspoken. Your partner or housemate accepts the new home but senses your hidden anxiety. The security feels heavy because you cannot admit why you need it."
+        },
+        "second": {
+          "en": "The home is solid, but your confidence in it is delayed. You worry the new arrangement will not last. The gift arrives, but you keep it private, unsure if you deserve it."
+        },
+        "both": {
+          "en": "The whole family dynamic stalls in silence. No one admits the insecurity or the fear about the new home. Write down one thing you actually need from the house, not what you think you should need."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear that without the proud image you would not be loved. You build a wall of confidence to keep your vulnerability hidden from your family. The risk is that the people who love you only love the mask. You must let them see the real self to build a genuine connection."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "wands06",
+      "title": {
+        "en": "Community celebrates your gift"
+      },
+      "keywords": {
+        "en": [
+          "Local recognition",
+          "Shared wealth",
+          "Public validation"
+        ]
+      },
+      "summary": {
+        "en": "You have started a small project in your local club or neighbourhood that actually works. The initial effort was quiet and focused on the work itself. Now the group notices your skill and celebrates your success, giving you a boost of confidence."
+      },
+      "negative": {
+        "en": "You start chasing the applause instead of the work. The group may expect you to keep performing, which drains your attention."
+      },
+      "advice": {
+        "en": "Accept the praise but keep your routine simple. Share the credit with one other member this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The local project is underway but feels blocked. Your skill is there, but the group does not see it yet. You keep your success to yourself and do nothing to promote it."
+        },
+        "second": {
+          "en": "The project is solid, but the group's recognition feels thin or forced. You doubt their praise is real. The confidence you expected is missing, leaving you unsure of your place there."
+        },
+        "both": {
+          "en": "The project and the group are both stuck in hesitation. No one celebrates, and no one complains. Ask for specific feedback on your work, not general praise."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear that your worth depends entirely on the group's applause. You project your value outward to avoid facing your own inner critic. The gift is the chance to see that your skill exists even when no one is watching. You must integrate this quiet certainty to stop performing."
+      }
+    }
+  ]
+}

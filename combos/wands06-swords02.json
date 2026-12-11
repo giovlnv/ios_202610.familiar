@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "swords02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "swords02",
+      "title": {
+        "en": "Public success meets private doubt"
+      },
+      "keywords": {
+        "en": [
+          "Outer confidence",
+          "Inner hesitation",
+          "The student's silence"
+        ]
+      },
+      "summary": {
+        "en": "You present a capable face to your tutors and peers while mastering a new skill. Your visible progress draws praise, but you keep your real questions hidden. You protect your image by refusing to look at where you still struggle."
+      },
+      "negative": {
+        "en": "The gap between your performance and your understanding grows wider. Your tutor cannot help with the gaps you do not name."
+      },
+      "advice": {
+        "en": "Ask one hard question in class this week. Let your uncertainty show as part of the learning process."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence feels forced or hollow, and the doubt remains hidden. You perform the role of the student without truly engaging with the material. The fear of being seen as less capable keeps you quiet."
+        },
+        "second": {
+          "en": "You lead with confidence, but your refusal to choose a direction stalls your progress. You keep your head down and avoid the decision that would move you forward. The lack of clarity prevents you from applying your strength."
+        },
+        "both": {
+          "en": "Your success feels unearned and your hesitation is deep. You wait for external validation to tell you who you are. Pick one small area of study and admit you do not know the answer yet."
+        }
+      },
+      "jungian": {
+        "en": "The ego inflates itself with external praise to fill an inner void. You chase the applause of your peers to prove your worth as a student. This reliance on others leaves you hollow when the crowd disperses. The risk is that you become a performer rather than a learner, forgetting that growth requires vulnerability."
+      }
+    },
+    {
+      "first": "swords02",
+      "second": "wands06",
+      "title": {
+        "en": "Closed heart seeks public validation"
+      },
+      "keywords": {
+        "en": [
+          "Defensive stillness",
+          "Need for applause",
+          "The lover's performance"
+        ]
+      },
+      "summary": {
+        "en": "You shut your partner out of your heart to avoid the pain of a difficult choice. You keep the relationship stable but distant, hiding your true feelings behind a polite mask. You look for approval from friends to prove that this quiet arrangement is enough."
+      },
+      "negative": {
+        "en": "Your partner senses the distance and feels unloved despite your steady presence. You trade intimacy for the safety of not having to choose, and the connection grows cold."
+      },
+      "advice": {
+        "en": "Speak your true feelings to your partner today. Risk the argument to find the truth."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel the tension of the stalemate inside, but you do not show it. The choice remains stuck, and you wait for your partner to break the silence first. The lack of movement keeps you both in limbo."
+        },
+        "second": {
+          "en": "You seek validation but feel unworthy of the applause you crave. Your partner sees your effort but doubts your sincerity. The lack of genuine connection leaves the victory feeling empty."
+        },
+        "both": {
+          "en": "You are stuck in private doubt and public pretence. Neither of you knows what the other truly wants. Sit down and ask for the truth without defending yourself."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of unspoken resentment hides behind the mask of the good partner. You keep your true needs buried to maintain the appearance of harmony. This avoidance prevents the relationship from deepening into something real. The risk is that the partner you love becomes a stranger in your own life."
+      }
+    }
+  ]
+}

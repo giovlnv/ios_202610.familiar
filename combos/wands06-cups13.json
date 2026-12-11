@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "cups13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "cups13",
+      "title": {
+        "en": "Pride that craves soft comfort"
+      },
+      "keywords": {
+        "en": [
+          "Public face of success",
+          "Private need for comfort",
+          "Family validation"
+        ]
+      },
+      "summary": {
+        "en": "You present a strong, successful self to your family, masking a deep need to be cherished. Your brother or sister sees your achievements but misses the quiet doubt underneath. They offer you a steady, loving home where you do not have to perform."
+      },
+      "negative": {
+        "en": "You use your family as an audience for your triumphs rather than connecting with them. The love they give feels like a reward for your success instead of a gift for who you are, leaving you lonely in your own kitchen."
+      },
+      "advice": {
+        "en": "Tell your sister one small worry that has nothing to do with work. Sit with your grown-up child and listen to their story without offering a solution."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence feels hollow, like you are pretending to be fine for your parents. The soft comfort still offers a place to land, but you are too busy performing to notice. You need someone to see you without your crown first."
+        },
+        "second": {
+          "en": "You lead with pride, but your family's comfort feels distant or conditional. Their love seems to depend on your continued success rather than your presence. You feel unsupported in your private moments."
+        },
+        "both": {
+          "en": "The whole family dynamic is stalled by unspoken pride and unexpressed needs. Everyone is waiting for the other to show vulnerability first. Speak your fear of failure to your mother today."
+        }
+      },
+      "jungian": {
+        "en": "The hero is the victor riding high on family approval, afraid that without the laurels he is nobody. This drive pushes him to win, but it isolates him from the simple joy of being known. He meets the Great Mother when he stops performing and simply sits with his mother, accepting her love without earning it."
+      }
+    },
+    {
+      "first": "cups13",
+      "second": "wands06",
+      "title": {
+        "en": "Love that seeks public proof"
+      },
+      "keywords": {
+        "en": [
+          "Inner emotional wealth",
+          "Outward declaration",
+          "Relationship visibility"
+        ]
+      },
+      "summary": {
+        "en": "A rich inner life of feelings and intuition defines your relationship now. You want to show your partner your strengths and share your vision for the future. Your love grows when you can stand together and be recognised by others."
+      },
+      "negative": {
+        "en": "You need your partner to admire your emotional depth before you can trust it. The relationship becomes a stage where you perform your feelings for an audience, making your love feel conditional on being seen."
+      },
+      "advice": {
+        "en": "Share one deep feeling with your partner without expecting praise. Plan a small public event that celebrates your shared values, not your status."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your emotional wealth feels hidden or unacknowledged by your partner. You keep your feelings to yourself, fearing they are too much or too strange. Your partner needs you to speak your needs clearly."
+        },
+        "second": {
+          "en": "You feel your emotions clearly, but your partner's response feels like a victory lap. You want connection, but they want credit. This leaves you feeling like a trophy rather than a partner."
+        },
+        "both": {
+          "en": "Both of you are caught in a cycle of hiding feelings and demanding recognition. The relationship feels like a performance without an audience. Sit on the floor with your partner and hold hands in silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that believes you are only lovable when you are celebrated. This hidden fear makes you perform your affection rather than simply giving it. You integrate the shadow by admitting you want the applause, and then choosing to love anyway, without the crowd."
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "swords09",
+      "title": {
+        "en": "Victory shadowed by doubt"
+      },
+      "keywords": {
+        "en": [
+          "Financial confidence",
+          "Hidden anxiety",
+          "The bill that arrives"
+        ]
+      },
+      "summary": {
+        "en": "You state your aim clearly and expect success with your money. That optimism meets a sudden wave of suspicion about the cost. You worry that the bill will not arrive on time and leave you short."
+      },
+      "negative": {
+        "en": "The doubt grows until it stops you from paying. You hide the invoice in a drawer, hoping the creditor forgets you."
+      },
+      "advice": {
+        "en": "Open the letter and look at the amount. Write down the exact date you will pay it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your financial confidence feels delayed or stuck. The money you expected does not come, so the anxiety stays in the background."
+        },
+        "second": {
+          "en": "The success is there, but you doubt it is real. You keep checking your bank balance, afraid the good news was a mistake."
+        },
+        "both": {
+          "en": "The worry is internal and the cash flow is stalled. You need to clear the desk and send one payment today."
+        }
+      },
+      "jungian": {
+        "en": "The ego inflates when the team applauds your budget plan, creating a sense of grandeur. This pride makes you ignore the small errors in the figures, hiding your true competence. The shadow is the quiet fear that you are not as capable as you seem, waiting to expose you when the pressure rises."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "wands06",
+      "title": {
+        "en": "Awakening through shared pride"
+      },
+      "keywords": {
+        "en": [
+          "Nighttime despair",
+          "Public recognition",
+          "Speaking the truth"
+        ]
+      },
+      "summary": {
+        "en": "Suspicion keeps you awake, wondering if your partner still loves you. That doubt turns into a need to show your strength and worth to them. You speak your mind and find they respect your honesty."
+      },
+      "negative": {
+        "en": "You keep your fear inside and let it fester. Your partner thinks you are distant and withdraws in return."
+      },
+      "advice": {
+        "en": "Tell your partner one thing that worries you. Do not hide it behind a smile."
+      },
+      "reversed": {
+        "first": {
+          "en": "The despair is turned inward, so you blame yourself for the relationship trouble. You wait for your partner to fix it."
+        },
+        "second": {
+          "en": "The recognition feels forced or thin. You act confident for your partner but still feel the old doubt underneath."
+        },
+        "both": {
+          "en": "The pain is private and the pride is hollow. You need to have one honest conversation this week."
+        }
+      },
+      "jungian": {
+        "en": "The anima is the inner feeling that seeks connection through vulnerability rather than pride. You project your fear onto your partner, seeing suspicion where there is only love. Sharing your shadow brings you closer, but you must first admit the fear exists to let the love in."
+      }
+    }
+  ]
+}

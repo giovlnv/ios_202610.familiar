@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "swords05",
+      "title": {
+        "en": "The hollow victory"
+      },
+      "keywords": {
+        "en": [
+          "Shared success",
+          "Intellectual clarity",
+          "The cost of winning"
+        ]
+      },
+      "summary": {
+        "en": "You have led your creative team to a clear win, and the good news has reached everyone. Now you step back to examine the result with a cool head, asking whether the prize was worth the friction. You realise that the project succeeded, but the personal cost was a bruised relationship."
+      },
+      "negative": {
+        "en": "You cling to the title while ignoring the resentment building in the room. The win feels heavy because you forgot to care about the collaborators who carried you."
+      },
+      "advice": {
+        "en": "Check in with your collaborators before you celebrate. Ask what they lost in the rush to finish."
+      },
+      "reversed": {
+        "first": {
+          "en": "The victory feels delayed or unearned, as if you are waiting for applause that never arrives. Your team waits for direction that stays stuck in your mind, and the project stalls in limbo."
+        },
+        "second": {
+          "en": "You lead with confidence, but the analysis of the result becomes too critical or petty. You dissect the success until it loses its joy, focusing on minor flaws rather than the achievement."
+        },
+        "both": {
+          "en": "The success feels private and the reflection stays stuck inside you. Share one honest observation with a team member to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The ego claims the crown but fears the shadow of failure. You build a strong public face to keep doubt at bay, yet this mask hides your need for genuine connection. The gift is clear leadership; the risk is becoming a ruler who rules alone and loses their humanity."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "wands06",
+      "title": {
+        "en": "Rising from the ruins"
+      },
+      "keywords": {
+        "en": [
+          "Hard-won lesson",
+          "Clear direction",
+          "The comeback"
+        ]
+      },
+      "summary": {
+        "en": "Your enterprise suffered a bitter defeat, leaving you with bruised pride and a hollow ledger. You decide to use that sharp intellect to find a new, worthwhile aim, cutting through the noise. You state your will clearly, and the confidence returns as you lead the recovery."
+      },
+      "negative": {
+        "en": "You let the memory of the loss make you arrogant or cruel to new customers. You win the argument but lose the client, repeating the pattern that caused the trouble."
+      },
+      "advice": {
+        "en": "Pick one specific goal for next week and announce it to your team. Stop looking back at the loss and start building the next step."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat was turned inward, so you doubt your own judgement instead of learning. You hesitate to state your will, and the clear direction slips away while you stay stuck in self-criticism."
+        },
+        "second": {
+          "en": "You find the right aim, but the confidence to lead feels forced or thin. You announce the plan, yet the team senses your hesitation, and the victory lacks its usual spark."
+        },
+        "both": {
+          "en": "The lesson stays private and the new direction feels stalled or unproven. Write down one concrete win from the past week to remind yourself of your capability."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the defeated self demands recognition before the hero can rise. You gather the scattered swords of your experience, acknowledging the pain to forge a stronger will. This integration allows you to lead again, not from arrogance, but from hard truth and a deeper sense of self."
+      }
+    }
+  ]
+}

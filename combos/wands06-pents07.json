@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "pents07",
+      "title": {
+        "en": "Victory followed by doubt"
+      },
+      "keywords": {
+        "en": [
+          "Public confidence",
+          "Private appraisal",
+          "Sudden hesitation"
+        ]
+      },
+      "summary": {
+        "en": "You state your will clearly in the relationship and expect the partnership to flourish. The optimism you feel creates a shared success that looks certain on the surface. Then you pause to check if the daily work still matters, worrying that the money you lent your partner was wasted."
+      },
+      "negative": {
+        "en": "The public victory hides a private confusion about what you are building. You might walk away from a good relationship because you cannot see the value in the routine."
+      },
+      "advice": {
+        "en": "Check the bank account together this week. Decide if the financial worry is real or a fear of losing control."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is turned inward, so you doubt your standing in the partnership. You feel your partner does not see your worth, even though you have done everything right. The appraisal that follows becomes a search for flaws."
+        },
+        "second": {
+          "en": "The success is real, but the appraisal is delayed. You keep working hard for your partner without seeing if the effort is paying off, giving money and time without checking the result."
+        },
+        "both": {
+          "en": "You are unsure of yourself and unsure of the relationship's direction. You stop talking about the future and focus only on the immediate bill. Write down one thing you both want to achieve next month."
+        }
+      },
+      "jungian": {
+        "en": "The ego seeks recognition from the partner to feel whole and valid. This public validation feels safe because it confirms your worth to others. The shadow is the fear that the love is transactional and depends on your performance. You must separate your true self from the relationship's external success."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "wands06",
+      "title": {
+        "en": "Doubt turning to pride"
+      },
+      "keywords": {
+        "en": [
+          "Meanless routine",
+          "Hidden pride",
+          "Sudden recognition"
+        ]
+      },
+      "summary": {
+        "en": "You spend weeks on a creative project that feels heavy and pointless. You worry about the money spent on supplies and do not know if you should quit or continue. Then you share the work and receive genuine praise, which restores your hope and confidence."
+      },
+      "negative": {
+        "en": "The praise might be shallow, leaving you feeling exposed and vulnerable. You could chase the applause to hide the fact that you still do not love the work itself."
+      },
+      "advice": {
+        "en": "Show your draft to one trusted friend this week. Ask for one specific thing they liked about it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The work is not meaningless, but you are too tired to see it. You delay the appraisal because you fear the result will not match your effort. The confidence that comes later feels forced and insincere."
+        },
+        "second": {
+          "en": "The work is solid, but the recognition is delayed. You keep creating for yourself while waiting for the world to notice, feeling a bit suspicious of any compliment that arrives."
+        },
+        "both": {
+          "en": "You are stuck in the work and stuck in the doubt. You neither finish the project nor accept the small wins. Pack the unused supplies away and start one small piece."
+        }
+      },
+      "jungian": {
+        "en": "The hero must leave the comfort of the known to find true value. Here, the creative labour is the ordeal that tests your worth. Individuation happens when you stop seeking external praise and trust your own judgement. You accept the boring work as part of the whole."
+      }
+    }
+  ]
+}

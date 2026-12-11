@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "wands06",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "swords01",
+      "title": {
+        "en": "Confidence brings physical strength"
+      },
+      "keywords": {
+        "en": [
+          "Shared victory",
+          "Clear physical action",
+          "Standing tall together"
+        ]
+      },
+      "summary": {
+        "en": "You stand with friends who have won a recent success and feel their confidence lift you. That shared belief gives you the physical strength to stand up straight after weeks of slumping in your chair. You join them for a run, feeling your own body respond to the group's momentum."
+      },
+      "negative": {
+        "en": "Leaning too heavily on their praise to keep moving makes the effort shallow. The run feels empty if you only move because they are watching."
+      },
+      "advice": {
+        "en": "Join a group activity where you can move your body alongside others. Let their rhythm guide your pace for now."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group's success feels distant or unearned, so their confidence does not reach you. You stay on the sidelines while they celebrate, keeping your own strength locked away."
+        },
+        "second": {
+          "en": "The group wins, but your physical response is delayed or stiff. You feel the urge to move but your body remains tired and unresponsive."
+        },
+        "both": {
+          "en": "The shared joy is stalled and your body feels disconnected from the celebration. Walk to the shop instead of driving to reconnect your steps with the world."
+        }
+      },
+      "jungian": {
+        "en": "The ego here seeks validation through external achievement, mistaking the applause of others for inner worth and stability. This drive gives you the courage to lead and inspire, yet it risks becoming a fragile structure that collapses if the crowd turns away and you are left with only your own doubts."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "wands06",
+      "title": {
+        "en": "Clarity reveals the bill"
+      },
+      "keywords": {
+        "en": [
+          "Confused spending",
+          "Public recognition of debt",
+          "Showing weakness openly"
+        ]
+      },
+      "summary": {
+        "en": "A sudden, sharp clarity cuts through your confusion about the monthly accounts. You see the exact amount you owe and realise that your previous optimism was hiding the true cost. You tell your partner the bad news, showing your weakness in front of them."
+      },
+      "negative": {
+        "en": "The truth might feel like a blow that paralyses your spending power. You could react with anger towards the person who helped you see the numbers."
+      },
+      "advice": {
+        "en": "Write the total debt on a piece of paper and show it to someone you trust. Say the number out loud to stop hiding from it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your clarity is blocked or turned inward, so you know the bill is high but cannot face the amount. You keep the confusion private, hoping the debt will disappear on its own."
+        },
+        "second": {
+          "en": "You see the bill clearly, but your reaction is delayed or too little. You admit the mistake to your partner, but you do not yet change your spending habit."
+        },
+        "both": {
+          "en": "The truth is stuck inside you and the admission to your partner feels forced. Put the bill in an envelope and leave it on the table to let the tension breathe."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that prefers comfortable lies to uncomfortable facts because the truth feels too heavy to carry. This confrontation forces that hidden part into the light, which brings relief but also the risk of feeling exposed and judged by those you love."
+      }
+    }
+  ]
+}
