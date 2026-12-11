@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m19",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m19",
+      "second": "pents04",
+      "title": {
+        "en": "Joy that holds on too tight"
+      },
+      "keywords": {
+        "en": [
+          "Guarded happiness",
+          "Success with a lock",
+          "Protective of the light",
+          "Fear of losing the high"
+        ]
+      },
+      "summary": {
+        "en": "Life feels bright and clear, but you want to keep that success safe. You treat your good fortune like a fragile heirloom: you count the money in the savings account, you check the door locks, you worry that letting go might let the light out. The joy is real, but it is held in a clenched fist rather than shared."
+      },
+      "negative": {
+        "en": "Clarity becomes a reason to close ranks. You may miss the simple pleasure of the moment because you are busy guarding the result, treating your life like a museum exhibit that must not be touched."
+      },
+      "advice": {
+        "en": "Let the light circulate. Share the good news, spend some of the savings on a real treat, and trust that the sun rises again whether you hold it or not."
+      },
+      "reversed": {
+        "first": {
+          "en": "The clarity is clouded, and the grip on what you have is loosened by doubt. You cannot quite feel the joy, so you hoard the security instead, unsure if the light will last."
+        },
+        "second": {
+          "en": "The joy is open, but the security is unstable. You let the happiness flow, yet you neglect the practical details, leaving yourself exposed to a loss that could dim the sun."
+        },
+        "both": {
+          "en": "Both the light and the lock are stuck. You feel neither the warmth of the sun nor the safety of the bank balance. Step outside to feel the weather, and make one small decision about what to keep."
+        }
+      },
+      "jungian": {
+        "en": "The ego, the part of the psyche that manages our daily identity, tries to secure the Self, the wholeness of the spirit, by putting a lock on it. You mistake the feeling of wholeness for a possession that can be guarded. The shadow here is the fear that without your grip on the success, you will lose the very light that makes you feel alive."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "m19",
+      "title": {
+        "en": "Safety that opens to the light"
+      },
+      "keywords": {
+        "en": [
+          "Structure giving way to joy",
+          "Security as a foundation",
+          "Letting the light in",
+          "Stability becoming freedom"
+        ]
+      },
+      "summary": {
+        "en": "A solid base is in place: a paid-off mortgage, a steady savings goal, a routine that keeps the world out. Once that structure is secure, you finally feel safe enough to take off the armour and enjoy the day. The security does not disappear; it becomes the floor you dance on."
+      },
+      "negative": {
+        "en": "You treat the joy as a reward for the grind, rather than a way of living. The fun is scheduled and contained, so it never quite breaks the boundaries you worked so hard to build."
+      },
+      "advice": {
+        "en": "Keep the structure, but loosen the grip. Use the security you have built to take a risk or simply to relax without feeling like you are wasting what you earned."
+      },
+      "reversed": {
+        "first": {
+          "en": "The security is shaky, but the joy is there. You feel the lightness even though the ground is not yet firm; let the happiness carry you while you rebuild your base."
+        },
+        "second": {
+          "en": "The structure is solid, but the light is blocked. You have done everything right, but you cannot quite step into the warmth; the routine has become a cage that keeps the sun out."
+        },
+        "both": {
+          "en": "The base is insecure and the joy is withheld. You are neither safe nor free. Do one practical thing to stabilise your finances, and then allow yourself a moment of pure play."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the mask you wear for the world, is built on competence and control, but the Self, the inner centre of wholeness, wants to emerge. The careful construction of the ego's territory gives way to a moment where the true self shines. The gift is that a secure ego can hold the light without being burned."
+      }
+    }
+  ]
+}
