@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m19",
+    "wands07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m19",
+      "second": "wands07",
+      "title": {
+        "en": "Holding your ground at lunch"
+      },
+      "keywords": {
+        "en": [
+          "A routine that suits you",
+          "Everyone has an opinion",
+          "Explaining once",
+          "Gladness worth defending"
+        ]
+      },
+      "summary": {
+        "en": "You have found a way of eating and training that makes you feel good, and now everyone has an opinion: your mother worries, colleagues tease, a friend sends articles. You hold your ground politely at every family lunch, explaining once and then changing the subject."
+      },
+      "negative": {
+        "en": "Defending it turns into a crusade, and you start lecturing others about their plates. Then the people who teased you have a point."
+      },
+      "advice": {
+        "en": "Prepare one short, friendly sentence that explains your choice, use it, and move the conversation on."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your enthusiasm for the routine is partly forced, and the criticism hits a nerve. Check privately whether you still enjoy it before defending it."
+        },
+        "second": {
+          "en": "You defend so hard that even friendly questions feel like attacks, and lunches get tense. Not every comment needs an answer."
+        },
+        "both": {
+          "en": "The routine has slipped, the doubts are loud and you argue anyway. Go back to one part you enjoyed, and stop discussing it for a month."
+        }
+      },
+      "jungian": {
+        "en": "A real source of wellbeing makes the ego willing to stand apart from the family's habits, a small act of individuation. The risk is a control complex, a knot of feeling that makes every question sound like a threat. Courage holds one line calmly; the complex fights on every front."
+      }
+    },
+    {
+      "first": "wands07",
+      "second": "m19",
+      "title": {
+        "en": "The figures that end the fight"
+      },
+      "keywords": {
+        "en": [
+          "A year of arguing your case",
+          "Managers who called it waste",
+          "Savings in black and white",
+          "Allowed to stop fighting"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have defended your recycling scheme at the warehouse against managers who called it a waste of time. In June the first figures show the savings, and the same managers ask you to present it at head office. The long stand turns into plain pleasure, and you notice you can stop fighting."
+      },
+      "negative": {
+        "en": "Used to fighting, you keep your guard up after you have won and greet the praise with sarcasm. The habit of resistance spoils the success."
+      },
+      "advice": {
+        "en": "Accept the invitation to present, thank the people who backed you early, and leave the old arguments out of the talk."
+      },
+      "reversed": {
+        "first": {
+          "en": "You nearly gave up halfway, and the win surprises you. Enjoy it, and notice that persistence counted even while you doubted."
+        },
+        "second": {
+          "en": "You win, but the pleasure is short; the year has worn you out. Take a few days off before the presentation."
+        },
+        "both": {
+          "en": "The stand has worn you out and nothing has moved. Gather one month of figures, however small, and show them to one manager."
+        }
+      },
+      "jungian": {
+        "en": "Standing alone against a group strengthens the ego but also tightens it, and the hero archetype, the part that fights for a cause, can forget how to rest. Once the fight is won, the hero needs to lower its guard. The ease that follows is the psyche relaxing out of an emergency it no longer needs."
+      }
+    }
+  ]
+}

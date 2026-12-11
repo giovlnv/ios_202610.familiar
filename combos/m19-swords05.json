@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m19",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m19",
+      "second": "swords05",
+      "title": {
+        "en": "Winning the hedge, losing the street"
+      },
+      "keywords": {
+        "en": [
+          "Confidence looking for a fight",
+          "A point proved at a price",
+          "The neighbours stop waving",
+          "Victory that cools the street"
+        ]
+      },
+      "summary": {
+        "en": "Feeling on top of things after a good year, you take on the neighbours over the shared hedge and win: the council backs you and the hedge is cut. Then the neighbours stop saying hello, and the street party goes ahead without your name on the list. Confidence carried you into a fight you did not need."
+      },
+      "negative": {
+        "en": "You enjoy their defeat more than you admit and tell the story at work with relish. That small pleasure is what makes the street go quiet."
+      },
+      "advice": {
+        "en": "Knock on their door with something small, a plant or a note, and say you are sorry it got so formal."
+      },
+      "reversed": {
+        "first": {
+          "en": "The confidence was partly bluster, so the win feels shaky even before the silence starts. Ask yourself what you were really trying to prove."
+        },
+        "second": {
+          "en": "The fight ends without a clear winner, or you back down before the council letter. Some coolness remains, but a plain apology can still mend it."
+        },
+        "both": {
+          "en": "Both households keep the grudge private and the street stays polite and cold. Say hello first tomorrow, and keep saying it."
+        }
+      },
+      "jungian": {
+        "en": "Inflation, the ego swelling with a feeling of being right, makes small disputes look like matters of principle. The shadow is the satisfaction in someone else's loss, which a good mood hides well. Seeing that satisfaction plainly is what turns an empty win into something you can learn from."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m19",
+      "title": {
+        "en": "Teaching the move you lost with"
+      },
+      "keywords": {
+        "en": [
+          "A final badly lost",
+          "A week of replaying",
+          "A child's question",
+          "Laughing at the blunder"
+        ]
+      },
+      "summary": {
+        "en": "You lose the club chess final badly, and for a week you replay every move and avoid the club. Then a ten-year-old at the Saturday session asks you to show her the opening you lost with, and teaching it makes you laugh at your own blunder. The defeat becomes something you can play with."
+      },
+      "negative": {
+        "en": "You hold on to the loss as an identity and turn every game into a chance to get even. The fun goes out of it, and so do the friends you play with."
+      },
+      "advice": {
+        "en": "Go back to the club this week. Play one game you do not care about winning, and talk to the person across the board afterwards."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat was smaller than it felt, or you never admitted it hurt. Either way, the gladness comes faster once you say aloud that you lost."
+        },
+        "second": {
+          "en": "You return to the club but play stiffly, smiling more than you enjoy it. Give yourself a few weeks; real fun follows good games, not willpower."
+        },
+        "both": {
+          "en": "The loss still stings in private and the pleasure has not come back. Set up one friendly match with a beginner and teach as you play."
+        }
+      },
+      "jungian": {
+        "en": "The puer, the eternal youth in the psyche, cannot bear to lose and so stops playing altogether. A defeat accepted lets that youth grow up a little without losing its pleasure in the game. Teaching is a way of making peace with the shadow of your own clumsiness, by showing it to someone and surviving."
+      }
+    }
+  ]
+}

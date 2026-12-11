@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m19",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m19",
+      "second": "swords11",
+      "title": {
+        "en": "Watching the good news too closely"
+      },
+      "keywords": {
+        "en": [
+          "A child doing well",
+          "The nightly group chat",
+          "Questions like an interview",
+          "Vigilance over gladness"
+        ]
+      },
+      "summary": {
+        "en": "Your daughter is thriving at her new school, and the relief at home is huge. Then you start reading the class group chat every night, checking each message for trouble, and asking questions over breakfast that sound like an interview. The happiness turns into a watch kept from the sidelines."
+      },
+      "negative": {
+        "en": "Your watching tells her you do not trust the good news, and she starts telling you less. The more you check, the less you actually know."
+      },
+      "advice": {
+        "en": "Mute the group chat for a week. Ask her one open question at dinner and accept whatever answer comes."
+      },
+      "reversed": {
+        "first": {
+          "en": "Things at school are less settled than they look, and your watching has picked up on it. Ask her directly instead of searching the chat for clues."
+        },
+        "second": {
+          "en": "The checking turns into suspicion, and you read harmless messages as threats. Talk to her teacher once, then stop investigating."
+        },
+        "both": {
+          "en": "The worry is quiet but constant, and the happiness has thinned out. Spend an afternoon with her doing something she chooses, without asking about school."
+        }
+      },
+      "jungian": {
+        "en": "A watchful mind is a gift of the thinking function, but it can become a way of standing outside life. When anxiety drives it, the watching is a projection: your own old fears placed on your child's days. She answers by sharing less until the watching stops."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m19",
+      "title": {
+        "en": "A name in the county records"
+      },
+      "keywords": {
+        "en": [
+          "Months of digging",
+          "A question that would not rest",
+          "The record that fits",
+          "News to share with your aunt"
+        ]
+      },
+      "summary": {
+        "en": "For months you have chased your family history through archives, forums and old letters. One afternoon at the county records office you find your great-grandmother's name in a register, and the puzzle falls into place. You ring your aunt, and the two of you laugh for an hour over a story nobody in the family knew."
+      },
+      "negative": {
+        "en": "The thrill of the find sends you straight after the next clue, and you never sit with the one you have. The family story stays a list of facts."
+      },
+      "advice": {
+        "en": "Write up what you found as a short story for the family, a page at most, and send it before you start the next search."
+      },
+      "reversed": {
+        "first": {
+          "en": "The digging went round in circles for too long, and the answer arrives almost by accident. Accept it without needing to have earned it."
+        },
+        "second": {
+          "en": "You find the record, and the excitement fades fast because no one else seems interested. Tell it to the one relative who will care."
+        },
+        "both": {
+          "en": "The research has stalled and the pleasure has gone out of it. Spend one hour in a different archive or library, just to change the view."
+        }
+      },
+      "jungian": {
+        "en": "Curiosity, the thinking function at its youngest, prepares the ground but cannot supply the sense of meaning. When a fact suddenly connects to a living person, feeling joins thinking, and the whole psyche takes part. Sharing the story with your aunt brings the find out of the head and into the family."
+      }
+    }
+  ]
+}

@@ -30,6 +30,7 @@ Style guide rules (`style-guide.md`), plus what the qwen files got wrong most of
 |---|---|---|---|
 | majors × majors | 231 (`m..-m..`) | claude, reviewed by claude | batches 1–9 + cross-batch pass (commits up to c5424e8) |
 | qwen pass 1 | 908, see below | claude | first review of the qwen files present on 10/12/2026 |
+| qwen pass 2 | 147 + 1 sample, see below | claude | the rest of the 10/12 qwen run: 107 old-prompt, 40 new-prompt files |
 
 ### qwen pass 1 (10/12/2026)
 
@@ -62,9 +63,10 @@ Batches are runs of ~50 files in file-name order, one reviewer each, then checke
 | 22 | 28 | m17-swords01 … m17-wands14 (old prompt, combos-format ffe74d1–273a5f7) |
 | 23 | 26 | m18-cups01 … m18-pents12 (old prompt, combos-format 23ae475–73314dd) |
 | 24 | 25 | m18-swords01 … m18-wands14 (old prompt, combos-format 23ae475/09062d5) |
-| 25 | 16 | m19-cups02 … m19-pents04 (new prompt, combos-format 8d9cc3f; see "qwen pass 2" below) |
+| 25 | 16 | m19-cups02 … m19-pents04 (new prompt, combos-format d3a0b65/8d9cc3f) |
+| 26 | 24 | m19-swords01 … m19-wands14 (new prompt, combos-format d3a0b65/8d9cc3f) |
 
-Not reviewed (by claude, not qwen, outside this pass): `cups12-swords14`, `m00-cups01`, `wands10-pents04` (the reference samples).
+Batches 21–26 (10–11/12/2026) are qwen pass 2, below. Reference samples: `wands10-pents04` reviewed in pass 2 (concrete scenes in both summaries, two fragment negatives rewritten; combos-format's few-shot copy is the older text). `cups12-swords14` and `m00-cups01` are still unreviewed (identical on combos-format, so not in scope of pass 2).
 
 Since batch 12 the reviewer brief adds two rules, now also in `combos_review_lint.py`:
 
@@ -85,3 +87,27 @@ Seen in every batch of pass 1, roughly in order of cost to fix:
 8. **Court cards flattened** to one trait ("the Knight's steady hands") instead of their study focus; minor meanings drift (Two of Wands as plain planning, Five of Pentacles as plain lack).
 9. **Slips the validator misses:** broken verb forms ("You are still replay the argument"), keyword typos ("Mean leading to mastery"), one reading telling the person to leave a relationship (m07-cups13), stock openers per major ("You have the tools and the will" on every Magician-first reading), repeated titles across files.
 
+
+### qwen pass 2 (10–11/12/2026): old prompt vs new prompt
+
+Batches 21–24 are the 107 qwen files committed on combos-format between 18:36 and 19:59 on 10/12, written with the old prompt. Batches 25–26 are the 40 Sun files committed at 23:30 and 23:55, written with the new prompt (8e9fc8d: challenge-plane framing, two scenes from two areas of life, no card pictures or names, combo_style.py checks with retries). Same reviewer brief for both (fix what fails, keep what works); change measured word by word against the qwen originals.
+
+| | files | combo_style.py hits as generated | layers changed | word similarity to original | readings kept mostly as written |
+|---|---|---|---|---|---|
+| old prompt (21–24) | 107 | 107/107 files | 100% | 0.10 | 0 of 214 |
+| new prompt (25–26) | 40 | 0/40 files | 100% | 0.11 | 0 of 80 |
+
+**Did the prompt fix work?** For what a regex can see, yes: no card names, no "energy", no "Neither"/"You may" openers, no stock glosses or "Here the…" jungian. For what the review is about, no: the new-prompt files needed exactly as much rewriting as the old ones. The faults moved under the regexes instead of going away:
+
+- **One story per major, still** (~70 of 80 Sun readings): "the fog lifts, joy and clarity arrive" with the minor added on; almost none used the Sun's challenge plane (illusion, forced joy, ignoring the shadows), though the prompt asks for it. Old-prompt Star (~106/112) and Moon (~100/102) readings had the same fault.
+- **Card pictures as metaphor** (~68 of 80): the regex bans the words "cups/swords/towers", so qwen writes "the sun breaks through", "the dance", "the boat and far shore", "the blindfold and mud", "balls in the air" instead. Old prompt: ~175 of 214.
+- **Mirrored orders** (~30 of 40 pairs, vs ~72 of 107 old): the second order is still the first turned round; the 0.4 word-overlap check is too loose to catch it.
+- **Stock jungian under new names** (~65 of 80): puer/senex/trickster/divine child/transcendent function/nigredo on nearly every pair, "Jung saw", "the shadow of X with the gift of Y"; the gloss regexes only catch the exact phrases.
+- **Generic scene triplets** (~35 of 48 in batch 26): "the job, the relationship, the habit".
+- **New: copying the few-shot examples.** m19-pents03 (the reading that ends on the Sun) was lifted almost word for word from m19-m21; m19-pents01 reused its reversal lines.
+- **Health still leaks in** for majors other than Death/Tower ("medical results are clear", "a diagnosis improves"): the ILLNESS check only applies to m13/m16. Old prompt: ~10 illness examples across Star/Moon.
+- Typos survive the retries ("replayting", "Treaching", "analyscing"; old prompt: "surfACING", "Integrting").
+
+Suggestions for the next prompt/run: apply the illness check to every pair; ban each card's own symbols by list per card (sun, child, horse, sunflower, moon, dog, wolf, crayfish, pool, star, ship, blindfold…) outside jungian; tighten the mirror check (shared content words, or require a different life area named per order); add a check for long n-gram overlap with the few-shot files; give the major's challenge bullets explicitly in the user message. Realistically every qwen file still needs a full rewrite, so the review cost per file is the same either way.
+
+Left open: four titles repeated across files from earlier passes (m08/m14-swords01, m11-m18/m11-swords09, m03-cups11/12, m03-pents03/08).
