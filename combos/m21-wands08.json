@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "wands08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "wands08",
+      "title": {
+        "en": "Stagnant circle breaks into motion"
+      },
+      "keywords": {
+        "en": [
+          "Routine that walls you in",
+          "Activity in undertakings",
+          "Coordin many tasks"
+        ]
+      },
+      "summary": {
+        "en": "A heavy comfort in a familiar friendship has stopped growing, feeling more like a cage than support. Sudden messages and plans begin to shake that stillness, forcing you to juggle new demands. The routine breaks, but the haste feels like a distraction from the unresolved issues between you."
+      },
+      "negative": {
+        "en": "The haste can feel like a distraction from the unresolved issues between you. You might coordinate many small tasks but miss the deeper need to change the pattern."
+      },
+      "advice": {
+        "en": "Schedule one conversation to name the routine. Let the new activity serve that clarity instead of hiding from it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stagnation is internal, a quiet resentment you keep to yourself while the friendship looks fine on the surface. The incoming messages arrive but feel irrelevant or delayed. You miss the chance to act because you are waiting for permission."
+        },
+        "second": {
+          "en": "The routine holds, but the incoming activity is chaotic or misdirected. The new plans arrive but do not reach the place where you need them. You feel pulled in many directions without any real progress."
+        },
+        "both": {
+          "en": "The friendship is stalled and the incoming news is muddled. You wait for a sign that never quite arrives. Write down one small change you can make today."
+        }
+      },
+      "jungian": {
+        "en": "The ego struggles with the mandala, the wholeness that the friendship once offered. You cling to the known structure because the outer world feels too vast. The risk is that the inner self shrinks to fit the routine, losing its capacity for the new, leaving you stuck in a loop of comfort without growth."
+      }
+    },
+    {
+      "first": "wands08",
+      "second": "m21",
+      "title": {
+        "en": "Swift learning finds its centre"
+      },
+      "keywords": {
+        "en": [
+          "Great hope in study",
+          "Success and satisfaction",
+          "Integration of knowledge"
+        ]
+      },
+      "summary": {
+        "en": "Your excitement about a new skill is high, with ideas flying fast and clear. You coordinate many small lessons and feel the momentum building towards a goal. That speed settles into a deep sense of completion, as if the skill now belongs to you."
+      },
+      "negative": {
+        "en": "The initial rush might lead to scattered notes and shallow understanding. You could mistake the thrill of starting for actual mastery."
+      },
+      "advice": {
+        "en": "Review your notes once a week to find the gaps. Slow down to let the concepts stick before moving to the next."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your hope is turned inward, a private excitement that others do not see. The learning feels delayed or blocked by self-doubt. You wait for a breakthrough that stays hidden."
+        },
+        "second": {
+          "en": "The study moves fast, but the final integration is incomplete. You reach the end of the course but feel unprepared. The knowledge feels loose and unattached."
+        },
+        "both": {
+          "en": "The excitement is stuck and the completion feels distant. You hover between wanting more and not knowing what to do. Write one thing you have actually mastered."
+        }
+      },
+      "jungian": {
+        "en": "The hero claims the prize of knowledge, integrating the new skill into the personality. This is a moment of individuation where the self expands through competence. The shadow is the fear that without the constant activity, you are not enough, so you rush to prove your worth before you have truly arrived."
+      }
+    }
+  ]
+}

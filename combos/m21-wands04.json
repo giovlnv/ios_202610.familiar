@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "wands04"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "wands04",
+      "title": {
+        "en": "Routine breaks into shared joy"
+      },
+      "keywords": {
+        "en": [
+          "Stagnant routine",
+          "Office celebration",
+          "Breaking the cycle"
+        ]
+      },
+      "summary": {
+        "en": "You sense the weight of a routine that walls you in at work, where growth has stalled and inconsistencies linger unresolved. That heavy stillness eventually shifts into a moment of collective relief, as you and your colleagues gather to celebrate a finished project. The joy is simple: a team lunch or a toast that acknowledges the hard work behind the success."
+      },
+      "negative": {
+        "en": "The routine may harden into a cage, making you resent the very people you celebrate with. You might feel small and unappreciated while the party goes on, disconnected from the shared happiness."
+      },
+      "advice": {
+        "en": "Speak up about the unresolved inconsistencies in your current workflow before the next deadline. Let the team know when you feel stuck so you can move together."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stagnation turns inward, becoming a private feeling of being trapped in your role while the work continues around you. Your colleagues still celebrate the project, but you feel delayed in your own recognition, watching the joy from a distance without joining in."
+        },
+        "second": {
+          "en": "The celebration is there, but the joy is forced, lacking the genuine connection you hoped for. You complete the cycle of work, but the gathering feels like an obligation rather than relief, leaving you with unresolved doubts about your place in the wider team."
+        },
+        "both": {
+          "en": "The whole routine feels stalled and the celebration feels empty, as if you are going through the motions without any real growth or joy. To unstick this, write down one specific inconsistency in your workload and ask a colleague for their perspective on it today."
+        }
+      },
+      "jungian": {
+        "en": "The anima is the inner voice of connection that reminds you that work is also about relationships, notjust output. This voice urges you to value the team lunch as much as the finished report, bridging the gap between duty and joy. Enantiodromia appears when the rigid routine flips into a need for spontaneous celebration to restore balance."
+      }
+    },
+    {
+      "first": "wands04",
+      "second": "m21",
+      "title": {
+        "en": "Vitality finds its place"
+      },
+      "keywords": {
+        "en": [
+          "Early passion",
+          "New partner",
+          "Stepping into the light"
+        ]
+      },
+      "summary": {
+        "en": "You meet someone with high drive and vitality, a spark that makes you feel alive and eager to connect. That initial excitement builds towards a deeper sense of satisfaction, where you both step onto centre stage in each other's lives. You realise this relationship has the potential for long-term success and mutual achievement."
+      },
+      "negative": {
+        "en": "The high drive might burn out quickly, leaving you feeling small or sold short when the novelty fades. You could get lost in the excitement and overlook whether this person truly fits into your long-term vision."
+      },
+      "advice": {
+        "en": "Spend time with this person in a public setting to see how they interact with the wider world. Notice if their vitality feels like a gift or a demand on your attention."
+      },
+      "reversed": {
+        "first": {
+          "en": "The initial spark is turned inward, becoming a private crush or a self-conscious hesitation rather than an open connection. You feel the potential for joy, but you hold back your vitality, waiting for the other person to make the first real move before you engage."
+        },
+        "second": {
+          "en": "The connection is there, but the satisfaction is delayed, as if the relationship is stuck in a waiting room. You enjoy the early dates, but the sense of long-term success feels distant, leaving you wondering if this will ever go anywhere concrete."
+        },
+        "both": {
+          "en": "The spark is dim and the future is unclear, with both of you holding back from making a real commitment. To move forward, suggest a specific plan for a date next week instead of leaving the timing vague."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the fear that without the thrill of the chase, you would not know who you are in a relationship. This shadow drives you to seek constant validation through new connections, mistaking intensity for depth. Individuation requires you to accept the quiet satisfaction of being known, notjust admired."
+      }
+    }
+  ]
+}

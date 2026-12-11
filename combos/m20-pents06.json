@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "pents06"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "pents06",
+      "title": {
+        "en": "Debt that refuses to die"
+      },
+      "keywords": {
+        "en": [
+          "Unpaid family loans",
+          "Financial stagnation",
+          "Guilt-driven spending"
+        ]
+      },
+      "summary": {
+        "en": "You have buried a financial mistake or an unpaid debt in the hope it would disappear, but the past keeps calling you back. You now weigh the cost of paying it off against the comfort of staying in the same cycle. The result is a strained relationship with a relative who waits for payment while you calculate every penny."
+      },
+      "negative": {
+        "en": "You keep making excuses about why you cannot pay the money back right now. This delay turns your generosity into a source of resentment for both of you."
+      },
+      "advice": {
+        "en": "Check your bank statement today. Call the person you owe and agree on a small, fixed monthly amount."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call to clear your finances is stuck inside you. You feel the guilt about that unpaid bill but you do not act on it. You keep hoping the problem will solve itself while the interest grows."
+        },
+        "second": {
+          "en": "You are ready to face the debt, but your way of giving or paying feels off. You might overpay to buy forgiveness, or underpay and create new tension. The exchange feels unequal and leaves you both unhappy."
+        },
+        "both": {
+          "en": "The financial awakening is delayed and the exchange is blocked. You are avoiding the conversation about that specific loan while ignoring the bank statement on your desk. Write down exactly what you owe and who owes you to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the part of you that believes you are unworthy of financial peace. You repeat the same money mistake because the guilt feels familiar and safe. Letting go of the debt means accepting that you can be whole without owing anyone, which requires facing the naked truth of your situation rather than hiding from it."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "m20",
+      "title": {
+        "en": "Learning to accept the grade"
+      },
+      "keywords": {
+        "en": [
+          "Skill acquisition",
+          "Mentor feedback",
+          "Ego death in study"
+        ]
+      },
+      "summary": {
+        "en": "You are taking a course where someone holds the knowledge you need, but you struggle to accept their guidance without shame. The lesson forces you to drop your old ideas about how fast you should learn and let the student in you rise. You finally accept the truth of your current level and stop pretending to know more than you do."
+      },
+      "negative": {
+        "en": "You take the advice but hold back your deepest questions because you fear looking weak. The teacher sees this hesitation and assumes you have already mastered the basics, so you miss the core lesson."
+      },
+      "advice": {
+        "en": "Ask one specific question about the part of the skill you find hardest. Admit that you do not know it yet."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are holding back your own potential in this learning space. You wait for the teacher to give you everything instead of doing the practice yourself. The knowledge stays on the page and does not become your skill."
+        },
+        "second": {
+          "en": "The feedback you receive feels delayed or unclear. You want to change your approach to the subject, but the teacher's comments do not give you a clear direction. You feel stuck between wanting to improve and not knowing how."
+        },
+        "both": {
+          "en": "The exchange of knowledge is stalled and the awakening is internal. You feel the need to change your study habits but you cannot find the right mentor or method. Start a small daily practice of ten minutes to unstick your progress."
+        }
+      },
+      "jungian": {
+        "en": "The ego here is the part of you that needs to feel superior to the teacher to feel safe. You accept their help only when it confirms what you already know, rejecting the deeper truth of your ignorance. True growth comes when you let that ego shrink and allow the teacher to guide you without your constant need for control."
+      }
+    }
+  ]
+}

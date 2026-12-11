@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "wands02"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "wands02",
+      "title": {
+        "en": "A routine that holds the move"
+      },
+      "keywords": {
+        "en": [
+          "Stagnant routine",
+          "Boredom at the top",
+          "The map before the move"
+        ]
+      },
+      "summary": {
+        "en": "You have settled into a comfortable routine that has become a cage. The satisfaction of arrival has turned into a dull boredom, leaving you unsure of what lies beyond your current door. You hold the scope of your life but hesitate to step out into the new city or trip you plan."
+      },
+      "negative": {
+        "en": "The routine you built for stability now walls you in. You feel the sadness of having conquered your current situation, yet you lack the courage to leave it for the unknown."
+      },
+      "advice": {
+        "en": "Pack your bags this week. Do not wait for the perfect feeling to arrive; the movement itself will break the stagnation."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine is stuck inside you rather than around you. You feel the stagnation in your body but cannot pinpoint the external cause. You wait for permission to leave a home that no longer fits."
+        },
+        "second": {
+          "en": "The decision to move is delayed or half-formed. You see the new city clearly but keep the plan small, treating the scope as a toy rather than a map. The move feels like a whim, not a plan."
+        },
+        "both": {
+          "en": "The move is stalled by a fear of the unknown and a comfort in the familiar. You are trapped in the waiting room of your own life. Write down one destination and book a ticket to break the loop."
+        }
+      },
+      "jungian": {
+        "en": "The ego faces the tension between the known self and the expanding world. You cling to the completed version of yourself because the new version feels like a loss of identity. Letting go means accepting that you do not yet know who you will be in the new city."
+      }
+    },
+    {
+      "first": "wands02",
+      "second": "m21",
+      "title": {
+        "en": "Choosing the partner and the cycle"
+      },
+      "keywords": {
+        "en": [
+          "Ripe decision",
+          "Model of the relationship",
+          "The body joins the bond"
+        ]
+      },
+      "summary": {
+        "en": "You have weighed the options and chosen your partner with clear eyes. The mental model of your love has ripened into a physical reality, turning a choice into a shared life. You stand together at the centre of a new cycle, ready to move through the seasons of your relationship."
+      },
+      "negative": {
+        "en": "You mistake your idea of the partner for the real person standing before you. The decision feels complete, but you have not yet tested the bond against the daily grind of body and matter."
+      },
+      "advice": {
+        "en": "Touch the reality of the relationship this week. Share a meal or a quiet evening to ground your decision in the physical world."
+      },
+      "reversed": {
+        "first": {
+          "en": "The decision is turned inward, kept private or unspoken. You see the potential for a union but doubt your own judgement. The choice feels heavy, held back by a fear of getting it wrong."
+        },
+        "second": {
+          "en": "The commitment is delayed or feels incomplete. You have chosen the partner but the physical integration is missing; you live parallel lives rather than a shared one. The cycle has not yet closed around you."
+        },
+        "both": {
+          "en": "The decision is stuck in your head and the body is waiting for instruction. You know who you want but cannot move into the shared life. Speak your choice aloud to bridge the gap between mind and matter."
+        }
+      },
+      "jungian": {
+        "en": "The anima and animus meet in the conscious mind before they unite in the body. You project your inner image onto the partner, mistaking the projection for the whole person. The gift is a clear vision; the risk is loving the idea rather than the human being."
+      }
+    }
+  ]
+}

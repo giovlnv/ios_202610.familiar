@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "pents08",
+      "title": {
+        "en": "Avoidance through busywork"
+      },
+      "keywords": {
+        "en": [
+          "Fear of change",
+          "Detail obsession",
+          "Friendship fatigue"
+        ]
+      },
+      "summary": {
+        "en": "You sense the need to reset a long friendship, but the thought of a hard conversation makes you freeze. Instead of answering that call, you bury yourself in small tasks to keep the peace and avoid the real issue. You spend your evenings sorting through old messages or fixing minor things in the house, using the routine to stay safe from the decision."
+      },
+      "negative": {
+        "en": "The constant minor fixing becomes a way to hide your discomfort. You tell yourself you are being helpful, but you are actually running away from the truth that the dynamic has shifted."
+      },
+      "advice": {
+        "en": "Put down the small tool you are holding. Sit with the friend you have been avoiding and say what you really mean, even if your voice shakes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call to change is stuck inside you, creating a low hum of anxiety. You feel the need to reset the friendship but lack the drive to voice it. The friendship feels stagnant because you are holding back your true self."
+        },
+        "second": {
+          "en": "You have the inner clarity to change the friendship, but your attention to detail becomes nitpicking. You focus on their small flaws to avoid the bigger emotional shift. The result is a relationship that feels cold and overly analytical."
+        },
+        "both": {
+          "en": "The need for change is delayed and the daily routine feels pointless. You are trapped in a cycle of checking emails and tidying shelves that do not fix the distance. Start by writing down one thing you want to say to your friend."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that fears being seen as difficult or messy in the relationship, so you present a tidy, useful face instead. This mask keeps the peace, but it keeps your real emotions hidden from your friend. The risk is that they come to love the helpful version of you while the real you remains a stranger."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m20",
+      "title": {
+        "en": "Skill meeting a new direction"
+      },
+      "keywords": {
+        "en": [
+          "Crafted discipline",
+          "Inner awakening",
+          "Creative rebirth"
+        ]
+      },
+      "summary": {
+        "en": "Months of steady practice have honed your skills and built a reliable routine. Now the old rules of your hobby no longer feel like enough, and a new idea calls you to change your approach. You realise you can combine your hard won ability with a fresh vision, letting go of the way you used to practice to make something entirely your own."
+      },
+      "negative": {
+        "en": "You cling to your technical skill as a shield against the uncertainty of this new direction. The fear of failing at the new style could make you overwork the basics instead of trusting the new impulse."
+      },
+      "advice": {
+        "en": "Take one piece of your current project and change its core structure. Trust that your skill is strong enough to support this new, unfamiliar shape."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your practice feels blocked or mechanical, lacking the spark that usually drives you. You go through the motions of your craft without really seeing where it is leading. The new direction feels distant because you are too stuck in the routine."
+        },
+        "second": {
+          "en": "You have the skill, but the change you need is delayed or unclear. You are not sure how to apply your expertise to this new phase of your project. The result is a hesitation that stalls your creative progress."
+        },
+        "both": {
+          "en": "The practice is private and the change is internal, so the outside world sees little difference. You are working on yourself in secret, unsure if the new direction is real or a passing thought. Finish one small piece in the new style."
+        }
+      },
+      "jungian": {
+        "en": "The ego is proud of its mastered technique, but the Self is calling for a deeper expression that goes beyond mere competence. This meeting invites you to let go of the need to be perfect and instead be authentic. The gift is a more meaningful work; the shadow is the fear that without your skill, you have nothing to offer."
+      }
+    }
+  ]
+}

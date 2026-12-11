@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "pents13"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "pents13",
+      "title": {
+        "en": "Awakening the daily rhythm"
+      },
+      "keywords": {
+        "en": [
+          "Refusal to move",
+          "Familiar comfort",
+          "Choosing the safe route"
+        ]
+      },
+      "summary": {
+        "en": "The call to leave your current city rings clear, yet you remain anchored in your old habits. Fear keeps you from packing, as if the familiar routine is safer than the unknown. You choose the comfort of your known streets over the chance for a new start."
+      },
+      "negative": {
+        "en": "You hide behind the excuse that you are not ready, while your life stays exactly the same. The routine becomes a cage that you lock yourself in."
+      },
+      "advice": {
+        "en": "Pack one box today and move it to a new room. Let the physical act of shifting things break the stalemate."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call to leave is there but stuck inside. You feel restless in your current home but cannot bring yourself to book the ticket. The desire for change is real, but the action is delayed."
+        },
+        "second": {
+          "en": "You have decided to move, but you lack the confidence to settle in. You treat the new home like a temporary stop, failing to make it feel like yours."
+        },
+        "both": {
+          "en": "The move is stalled and the settling feels wrong. You are stuck between not wanting to leave and not wanting to arrive. Book the flight to unstick the situation."
+        }
+      },
+      "jungian": {
+        "en": "The ego clings to the known image to avoid the vulnerability of a new identity. This comfort brings stability but risks keeping you in a life that no longer fits. The shadow is the part of you that prefers a comfortable cage to an open door."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "m20",
+      "title": {
+        "en": "Security calls for a reckoning"
+      },
+      "keywords": {
+        "en": [
+          "Comfortable work",
+          "Sudden truth",
+          "Leaving the golden handcuffs"
+        ]
+      },
+      "summary": {
+        "en": "Your career offers steady income and reliable colleagues, creating a strong foundation. Now a clear truth arrives that this security is no longer enough for you. You must answer that call and leave the safe job for a path that feels more true."
+      },
+      "negative": {
+        "en": "You ignore the signs that the job is draining you because the pay is good. You stay in the comfortable role long after it has lost its meaning."
+      },
+      "advice": {
+        "en": "Write down the three things that no longer feel right in your daily tasks. Use that list to decide what to change first."
+      },
+      "reversed": {
+        "first": {
+          "en": "The security is shaky and you feel insecure in your role. You doubt your ability to handle the change that is coming. The foundation feels less solid than it did."
+        },
+        "second": {
+          "en": "You receive the call to change, but you delay accepting it. You know you must leave the job but keep telling yourself to wait a little longer."
+        },
+        "both": {
+          "en": "The job feels both unstable and stuck. You are unsure if you can afford to leave or if you should stay. Talk to a mentor this week."
+        }
+      },
+      "jungian": {
+        "en": "The individuation process demands that you shed the comfortable mask of the reliable worker. This shedding brings clarity but also the fear of losing your social standing. The gift is a truer self; the risk is feeling untethered. You must face the anxiety of becoming someone new rather than staying someone known."
+      }
+    }
+  ]
+}

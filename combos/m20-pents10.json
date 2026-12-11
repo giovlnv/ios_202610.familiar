@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "pents10",
+      "title": {
+        "en": "Waking up to the community"
+      },
+      "keywords": {
+        "en": [
+          "Reluctant awakening",
+          "Neighbourhood inertia",
+          "Clarity in the local group"
+        ]
+      },
+      "summary": {
+        "en": "You have ignored the summons to step out of your usual routine. The call for change arrives through the people around you, perhaps a neighbour or a club member who sees something you miss. You finally accept that your quiet habits have become a comfort zone, and you begin to engage with them openly."
+      },
+      "negative": {
+        "en": "You stay in your house and make excuses about being too busy or too tired. The people in your street or group go by without you, and you miss the chance to connect with anyone who might help you grow."
+      },
+      "advice": {
+        "en": "Reply to the message from the community group today. Step outside for five minutes and talk to one person you usually nod at but never meet."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call comes through, but you feel it only in private. You sense the need to change your social habits, yet you keep the decision locked inside. The people around you wait for you to step out, but you stay behind closed doors."
+        },
+        "second": {
+          "en": "You answer the inner call, but the community feels dull or distant. You want to change, but the people in your street or club seem stuck in their own ways. You feel disconnected from the group you are trying to join."
+        },
+        "both": {
+          "en": "Both the inner call and the outer community feel stalled or muted. You are not hearing the summons, and the people around you seem asleep too. Write a short note to the club secretary to ask about the next meeting."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the fear of being known by the people you live among. You hide your true self because you fear the group will see your flaws. When you drop the mask, you risk being seen, but you also risk finding real connection. This is the work of integrating your social face with your authentic needs."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m20",
+      "title": {
+        "en": "Tradition meeting a new direction"
+      },
+      "keywords": {
+        "en": [
+          "Comfortable routine",
+          "Creative stagnation",
+          "Breaking the mould"
+        ]
+      },
+      "summary": {
+        "en": "You have settled into a comfortable routine with your hobby or project. The familiar tools and the usual way of doing things feel safe, but they also feel a bit dull. A sudden insight arrives, telling you to break the pattern and choose a principle that truly fits your current needs."
+      },
+      "negative": {
+        "en": "You keep using the same old methods because they are easy. The project stays static, and you miss the chance to try something that could make it meaningful again."
+      },
+      "advice": {
+        "en": "Throw away one tool or rule that no longer serves your work. Start the next session with a completely different approach, even if it feels awkward."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your routine feels private or isolated rather than shared. You are working in a way that feels disconnected from the tradition or group you belong to. The comfort is there, but it feels hollow or out of sync."
+        },
+        "second": {
+          "en": "The routine is solid, but the call to change feels delayed or blocked. You know you need to shift your approach, but you cannot quite find the courage or the clarity to do it yet. The change is waiting outside your door."
+        },
+        "both": {
+          "en": "Both the routine and the call to change feel stuck inside your head. You are overthinking the next step while the work gathers dust. Put down your phone and make one small, physical mark on your project."
+        }
+      },
+      "jungian": {
+        "en": "The anima voice in your work craves meaning beyond the technical details. You cling to the familiar tools because they represent safety and control. Letting go requires trusting the childlike curiosity that wants to play with the unknown. This tension between order and innovation drives your creative rebirth."
+      }
+    }
+  ]
+}

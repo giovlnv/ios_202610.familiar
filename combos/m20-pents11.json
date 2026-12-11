@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "pents11",
+      "title": {
+        "en": "Waking up to the bill"
+      },
+      "keywords": {
+        "en": [
+          "Stalled accounts",
+          "Quiet study",
+          "Practical rebirth"
+        ]
+      },
+      "summary": {
+        "en": "You ignore the final notice because you fear the amount is too high to fix. That avoidance keeps the debt alive while the numbers quietly pile up in your bank statements. You need to open the envelope and look at the cold figures to start paying them down."
+      },
+      "negative": {
+        "en": "You keep hoping the bill will vanish if you do not look at it. The interest grows in silence while you pretend the problem is small."
+      },
+      "advice": {
+        "en": "Open the post today and write down every debt in a notebook. Plan one small payment this week to stop the fear from growing."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call to face the money is stuck inside you, so you feel the anxiety but do not open the bank app. The delay keeps the debt growing while you wait for a sign that never comes."
+        },
+        "second": {
+          "en": "You hear the call to clear the debt, but your study of the situation is shallow and scattered. You glance at the balance without understanding the terms. The awakening feels incomplete because you lack the detailed plan to follow through."
+        },
+        "both": {
+          "en": "The debt feels heavy and private, and your study of it is too cautious to change anything. You hide the bills and overthink the payments. Open the drawer and list the amounts to unstick the fear."
+        }
+      },
+      "jungian": {
+        "en": "The ego clings to the old identity of the person who can ignore the problem. This denial protects you from the shame of being in debt, but it keeps you stuck in the past. Facing the numbers allows the self to integrate the reality of your resources."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m20",
+      "title": {
+        "en": "Curiosity that demands a reckoning"
+      },
+      "keywords": {
+        "en": [
+          "Fascinated student",
+          "Family reckoning",
+          "Skillful truth"
+        ]
+      },
+      "summary": {
+        "en": "You are fascinated by the new skill you are learning and it lifts your confidence. That focus draws in family members who want to clear up old misunderstandings about your path. You must forgive their doubts to fully claim your talent without carrying their noise."
+      },
+      "negative": {
+        "en": "You get so lost in the details of your study that you miss the people waiting for you. Their old complaints feel like fresh attacks because you are not ready to forgive them yet."
+      },
+      "advice": {
+        "en": "Call your mother or sibling and listen to their view without arguing. Let that conversation go so you can return to your book with a clear mind."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your fascination with the skill turns inward, so you study in isolation and doubt your own talent. The family reckoning happens anyway, but you feel attacked by their questions. The delay in sharing your progress makes the old arguments feel sharper."
+        },
+        "second": {
+          "en": "You are excited about your learning, but the family reckoning is delayed or unspoken. You avoid the conversation about your future path. The lack of closure keeps the old doubts floating around your head while you try to focus."
+        },
+        "both": {
+          "en": "The skill feels private and the family talk is stuck in the past. You hide your work and avoid their questions. Write a letter to them to say what you need, then close the book and rest."
+        }
+      },
+      "jungian": {
+        "en": "The anima draws the inner world of imagination into the concrete act of learning. This connection brings vitality to your study, but the shadow side is the fear that your family will not value what you find. Bringing these parts together means letting their judgement be the call to your own truth."
+      }
+    }
+  ]
+}

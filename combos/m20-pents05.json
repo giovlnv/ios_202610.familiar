@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m20",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "pents05",
+      "title": {
+        "en": "Refusing the call in the cold"
+      },
+      "keywords": {
+        "en": [
+          "Unanswered summons",
+          "Financial pride",
+          "Ignoring the light"
+        ]
+      },
+      "summary": {
+        "en": "You know the debt has grown and the bills are piling up, yet you keep telling yourself the situation is temporary. That refusal turns into a winter of isolation where you walk past the community centre or the bank's advice desk without looking in. You stay poor and lonely because your pride will not let you ask for the help that is right there."
+      },
+      "negative": {
+        "en": "Denying the financial reality until the cold sets in, you miss the open door that could save you from ruin. You would rather suffer alone than admit you need support."
+      },
+      "advice": {
+        "en": "Walk into the advice centre this week and sit down with a caseworker. Accept the help you have been ignoring."
+      },
+      "reversed": {
+        "first": {
+          "en": "The call to face the debt is delayed or muffled, so you keep ignoring the numbers in your bank account. You feel the pressure inside but do nothing about the bills yet. The isolation continues because you have not yet decided to wake up."
+        },
+        "second": {
+          "en": "You finally answer the call and see the debt clearly, but the help you receive feels thin. The relief is short-lived because the support system is flawed or you cannot quite accept it fully. You are awake, but the warmth has not reached you."
+        },
+        "both": {
+          "en": "The summons is lost and the help is refused, leaving you stuck in a quiet, private struggle with money. You are unaware of the change and unaware of the aid. Call one friend today and admit you are struggling."
+        }
+      },
+      "jungian": {
+        "en": "The ego clings to its old identity as the capable provider, even when the bank account says otherwise. This refusal to integrate the reality of lack keeps the self isolated from the collective. You must let the old 'rich enough' story die to find a truer, simpler self."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m20",
+      "title": {
+        "en": "The project that breaks routine"
+      },
+      "keywords": {
+        "en": [
+          "Creative chaos",
+          "Sudden clarity",
+          "Breaking the mould"
+        ]
+      },
+      "summary": {
+        "en": "Your hobby has become a messy pile of half-finished sketches and tangled wires, and you feel like giving up. Then a sudden idea strikes you that cuts through the clutter and demands a complete rethink of your materials. You stand up, clear the table, and start again with a purpose that feels entirely new."
+      },
+      "negative": {
+        "en": "The chaos of the project stays unresolved, and the sudden change feels more like a panic than a breakthrough. You abandon the work halfway through because the new direction overwhelms you."
+      },
+      "advice": {
+        "en": "Clear your desk of the old mistakes and sketch one bold new shape. Let the new idea guide your next hour."
+      },
+      "reversed": {
+        "first": {
+          "en": "The mess in your studio is stuck; you cannot see the pattern or the way forward. You feel the potential but cannot access it, so the project gathers dust. The change is delayed until you tidy your space."
+        },
+        "second": {
+          "en": "You have the clarity and the new direction, but the execution feels blocked. The inspiration is there, but you lack the tools or the focus to bring it to life. You need to gather your materials before you can begin."
+        },
+        "both": {
+          "en": "The creative block is deep and the inspiration is hidden, leaving your project in limbo. You are not seeing the chaos and not feeling the call. Buy one new supply today to break the inertia."
+        }
+      },
+      "jungian": {
+        "en": "The transcendent function arises when the conscious mind accepts the disorder of the unconscious. Your creative chaos is not a mistake but a necessary stage for a new form to emerge. By welcoming the mess, you allow the self to express itself through the work."
+      }
+    }
+  ]
+}

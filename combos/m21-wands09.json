@@ -1,0 +1,84 @@
+{
+  "pair": [
+    "m21",
+    "wands09"
+  ],
+  "by": "qwen",
+  "reviewed": false,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "wands09",
+      "title": {
+        "en": "Home walls, neighbour guard"
+      },
+      "keywords": {
+        "en": [
+          "Domestic stagnation",
+          "Guarded presence",
+          "Habitual defence"
+        ]
+      },
+      "summary": {
+        "en": "You have settled into a home routine that feels heavy and restrictive, a cage of your own making. The walls are up and the air is still, with no real movement inside. A family member stands nearby, watching you with a quiet, intuitive fear, unsure if you will welcome them or keep them out."
+      },
+      "negative": {
+        "en": "The routine hardens into a wall that blocks affection. You stay behind the barrier, feeling the emotional wound of being misunderstood, while the other person waits for a sign that never comes."
+      },
+      "advice": {
+        "en": "Open one window in the house today. Let the stale air out and show you are ready to breathe again."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stagnation feels delayed, as if the routine is stuck in your throat rather than in the house. The other person sees your hesitation and keeps their distance, unsure if you are truly closed off or simply thinking."
+        },
+        "second": {
+          "en": "The fear turns inward, becoming a private worry about your own worth. You feel the emotional wound but do not show it, leaving the other person guessing whether you are safe to approach."
+        },
+        "both": {
+          "en": "The whole home feels stalled, with everyone holding their breath and waiting for the other to move. Name one small thing you can change in the daily routine to break the silence."
+        }
+      },
+      "jungian": {
+        "en": "The shadow here is the self that prefers the safety of a known routine to the risk of connection. You hide your vulnerability behind a familiar pattern of solitude, mistaking stagnation for peace. The risk is that you become so comfortable in your isolation that you forget how to reach out."
+      }
+    },
+    {
+      "first": "wands09",
+      "second": "m21",
+      "title": {
+        "en": "Community guard, global view"
+      },
+      "keywords": {
+        "en": [
+          "Local vigilance",
+          "Whole world context",
+          "Guarded integration"
+        ]
+      },
+      "summary": {
+        "en": "You stand at the edge of your local group, eyes sharp and ready for conflict. You have learned to watch for trouble in the club, but now you see how your small worries fit into the wider world. You realise your limits and chances are part of a larger, balanced picture."
+      },
+      "negative": {
+        "en": "You see enemies in every face at the meeting, missing the bigger picture. Your defensive posture keeps you from joining the group, leaving you isolated even when you are surrounded by people."
+      },
+      "advice": {
+        "en": "Lower your guard at the next club meeting. Join the conversation without expecting a fight."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vigilance is turned inward, making you doubt your own perception of the group. You feel the tension but cannot name it, leaving you stuck in anxiety while the community moves on without you."
+        },
+        "second": {
+          "en": "The wider view is delayed or unclear, so you stay focused on your local worries. You miss the chance to see how your small role fits into the larger whole, keeping you trapped in the immediate conflict."
+        },
+        "both": {
+          "en": "The tension is private and the wider view is hidden, leaving you unsure of your place. Write down one assumption you hold about the group and test it against the facts."
+        }
+      },
+      "jungian": {
+        "en": "The anima is the inner capacity for connection and feeling, often hidden in the stern, watchful man. You use your sharp awareness to keep the community at a safe distance, avoiding the messiness of true belonging. The gift is your independence, but the risk is that you remain a spectator in your own life."
+      }
+    }
+  ]
+}
