@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "swords11",
+      "title": {
+        "en": "A sharp question wakes you"
+      },
+      "keywords": {
+        "en": [
+          "Apathy",
+          "Curiosity",
+          "Fresh perspective",
+          "Being challenged"
+        ]
+      },
+      "summary": {
+        "en": "After fifteen years teaching history at the same comprehensive, you could deliver the lessons in your sleep. This term a new trainee teacher sits in on your Year 10 class and afterwards asks, politely but pointedly, why you never let the students argue with the sources. You go home irritated, and then spend the evening thinking about it."
+      },
+      "negative": {
+        "en": "A young person's sharp question can sting when you feel stale. If you dismiss it as naivety, you lose the jolt that might bring the work back to life."
+      },
+      "advice": {
+        "en": "Try the trainee's idea in one lesson next week and ask them to sit in again to see how it goes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The irritation is partly embarrassment at being seen going through the motions. Let the embarrassment be useful rather than defensive."
+        },
+        "second": {
+          "en": "The trainee's curiosity is invigorating but a little tactless, and other colleagues bristle. Thank them privately and suggest a gentler approach in staff meetings."
+        },
+        "both": {
+          "en": "You brush off the question and carry on as before, more bored each term. Write the question on a sticky note and keep it on your desk."
+        }
+      },
+      "jungian": {
+        "en": "Stagnation often needs an outside voice to break it. The curious youth, with no stake in the old ways, can ask what the tired mind has stopped asking. The young figure who breaks into a settled life with awkward questions mattered to Jung, even when its manner is clumsy. Letting the question in is a way of making room for your own buried curiosity."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "cups04",
+      "title": {
+        "en": "Curiosity that runs out of steam"
+      },
+      "keywords": {
+        "en": [
+          "Eager start",
+          "Fading interest",
+          "Restlessness",
+          "Finding depth"
+        ]
+      },
+      "summary": {
+        "en": "You started learning to code with great excitement, staying up late with online tutorials and building small apps for friends. Six months in, the tutorials feel repetitive and you have stopped opening your laptop in the evenings. A friend offers you a small paid project, and you find yourself shrugging."
+      },
+      "negative": {
+        "en": "Early enthusiasm can fade into boredom when learning gets harder. If you give up at the first plateau, you may miss the satisfaction that comes with depth."
+      },
+      "advice": {
+        "en": "Say yes to the small project. Real work with a real deadline often brings back interest that tutorials cannot."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fading interest is a sign that you need a challenge, not more of the same. Ask the friend for something slightly beyond you."
+        },
+        "second": {
+          "en": "You fear that the project will expose how little you know. Everyone starts somewhere; ask questions."
+        },
+        "both": {
+          "en": "You drop coding altogether and move on to the next new hobby. Ask what happens every time you reach a plateau."
+        }
+      },
+      "jungian": {
+        "en": "Curiosity can burn brightly and then fade when the easy part ends. The psyche often seeks novelty to avoid the slower work of mastery. Jung understood that true development requires staying with something past the point of excitement, where depth begins. The friend's small paid project is that point arriving, disguised as an inconvenience."
+      }
+    }
+  ]
+}

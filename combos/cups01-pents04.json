@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "pents04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "pents04",
+      "title": {
+        "en": "A heart that wants to give"
+      },
+      "keywords": {
+        "en": [
+          "Emotional generosity",
+          "Caution with money",
+          "Holding on",
+          "Opening up"
+        ]
+      },
+      "summary": {
+        "en": "Your oldest friend is struggling to pay rent since their hours at the warehouse were cut in half, and your heart goes out to them. You have savings, built over fifteen careful years, and the thought of lending a large sum makes your stomach turn. You find yourself caught between the warmth of wanting to help and the instinct to keep what you have safe."
+      },
+      "negative": {
+        "en": "Generous feelings can collide with a fear of loss. If you give out of guilt and then resent it, the friendship may suffer more than if you had said no."
+      },
+      "advice": {
+        "en": "Decide what you can give without fear, perhaps a smaller gift rather than a loan, and say clearly that it is freely given."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your warmth is real but you doubt it, as if you were only pretending to care. Trust the feeling enough to act on it."
+        },
+        "second": {
+          "en": "Your grip on money has more to do with old fears than present need. Look at your savings honestly and ask what they are for."
+        },
+        "both": {
+          "en": "You neither help nor explain, and the friend feels abandoned. Tell them honestly what you can and cannot do."
+        }
+      },
+      "jungian": {
+        "en": "Love and security often pull in opposite directions. The psyche can hold tightly to possessions when it feels vulnerable, while the heart wants to pour out. Reconciling such opposites, in Jung's account, is central to growth. Finding a form of generosity that does not threaten your own stability lets both impulses live."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "cups01",
+      "title": {
+        "en": "Guarded heart, slowly opening"
+      },
+      "keywords": {
+        "en": [
+          "Self-protection",
+          "New feeling",
+          "Trust",
+          "Letting go"
+        ]
+      },
+      "summary": {
+        "en": "Since your business partner cheated you out of half the company, you have been careful with everything: money, trust, even small talk. This summer a neighbour starts leaving tomatoes from her greenhouse on your doorstep. You find yourself, against your better judgement, looking forward to seeing her in the street."
+      },
+      "negative": {
+        "en": "A guarded heart can mistake kindness for manipulation. If you keep the neighbour at arm's length, you may miss a friendship that asks for nothing."
+      },
+      "advice": {
+        "en": "Return one kindness in kind, perhaps a jar of jam or an offer to fix something, and see how it feels."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your caution has become a wall that shuts everyone out. Let one small gesture through."
+        },
+        "second": {
+          "en": "The new feeling is pleasant but you fear it will lead to being used again. Take your time and trust slowly."
+        },
+        "both": {
+          "en": "You refuse the tomatoes and stay behind your locked door. Ask whether the old betrayal deserves to rule your life."
+        }
+      },
+      "jungian": {
+        "en": "After betrayal, the psyche often fortifies itself, and the heart retreats behind practical control. Yet emotion has its own way of returning, often through small, unasked-for kindness. The return of feeling after a long defence is, in Jung's terms, a sign that the psyche is ready to move again. A neighbour's tomatoes can be the first crack in the wall."
+      }
+    }
+  ]
+}

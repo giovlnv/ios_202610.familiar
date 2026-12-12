@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "pents10",
+      "title": {
+        "en": "A new love meets the family"
+      },
+      "keywords": {
+        "en": [
+          "New relationship",
+          "Family welcome",
+          "Belonging",
+          "Tradition"
+        ]
+      },
+      "summary": {
+        "en": "Six months into a relationship that has surprised you with its tenderness, you bring your partner to the annual Boxing Day gathering at your parents' farmhouse, where four generations crowd round one table. Your grandfather, usually gruff, takes your partner out to see the cattle and comes back smiling."
+      },
+      "negative": {
+        "en": "Bringing a new love into a close family can stir old rivalries and expectations. If you need everyone's approval, a single raised eyebrow may feel like a verdict on the relationship itself."
+      },
+      "advice": {
+        "en": "Let your partner find their own place in the family at their own pace, and stay beside them when the in-jokes fly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling between you is still fragile, and the family's scrutiny makes you both self-conscious. Step outside for a walk together when the table gets too loud."
+        },
+        "second": {
+          "en": "The family welcomes your partner warmly but starts talking about weddings and grandchildren. Gently say that you are taking things one season at a time."
+        },
+        "both": {
+          "en": "You keep your partner away from the family for fear of judgement, and both sides feel shut out. Arrange a short, low-key visit before the next big occasion."
+        }
+      },
+      "jungian": {
+        "en": "A new relationship enters a long story when it meets the family. The psyche feels the tug of ancestral expectations, the silent rules about who belongs and how. Jung was interested in how families carry patterns across generations. A partner who is welcomed by the old line can help a person feel both rooted and free to choose."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "cups01",
+      "title": {
+        "en": "An heirloom that rekindles feeling"
+      },
+      "keywords": {
+        "en": [
+          "Family legacy",
+          "Emotional rediscovery",
+          "Inheritance",
+          "Love renewed"
+        ]
+      },
+      "summary": {
+        "en": "When your aunt dies, you inherit the family's old upright piano, which nobody has played since your mother's childhood. You have it tuned and, one rainy evening, your teenage son sits down and picks out a tune your mother used to hum. Everyone in the room goes quiet."
+      },
+      "negative": {
+        "en": "Heirlooms can carry old grief as well as love. If you treat the piano like a shrine, nobody will dare touch it."
+      },
+      "advice": {
+        "en": "Let the piano be used, scratched and played badly. Ask the older relatives for the songs they remember."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inheritance has opened old wounds, and the family argues about who should have had it. Talk about the feelings behind the argument."
+        },
+        "second": {
+          "en": "The piano is beautiful but costly to keep, and you wonder whether to sell. Keep it for one year before deciding."
+        },
+        "both": {
+          "en": "The piano sits silent in the hall and the memories stay locked away. Play one note, then another."
+        }
+      },
+      "jungian": {
+        "en": "Family objects carry emotional memory across generations. When an heirloom is brought back to life, feelings long buried can surface and be shared. Such moments, in Jung's view, reconnect a person to the ancestral layer of the psyche, where love and loss are held together. A tune from a grandmother's childhood, played by a grandson, lets three generations share one room for a few minutes."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "pents03",
+      "title": {
+        "en": "Love poured into a shared build"
+      },
+      "keywords": {
+        "en": [
+          "Heartfelt project",
+          "Teamwork",
+          "Craft",
+          "Emotional investment"
+        ]
+      },
+      "summary": {
+        "en": "You and four old university housemates decide to restore a derelict boathouse on the river as a clubhouse for the rowing club where you all learnt. You volunteer as the one who keeps everyone's spirits up, bringing flasks and stories. The work is hard and the money tight, but every weekend feels like a reunion with a purpose."
+      },
+      "negative": {
+        "en": "Strong feeling can blur the practical side of a group project. If enthusiasm outruns the plan, the roof may leak while everyone is busy feeling good about it."
+      },
+      "advice": {
+        "en": "Ask the most practical member to keep the schedule, and pour your warmth into keeping people turning up."
+      },
+      "reversed": {
+        "first": {
+          "en": "You care more about the reunion than the boathouse, and the others notice. Take one real task and see it through."
+        },
+        "second": {
+          "en": "The work drags and the craft is slipping, with joints that do not quite meet. Bring in a carpenter for a day of teaching."
+        },
+        "both": {
+          "en": "The project stalls and the friends drift back into their separate lives. Arrange one final weekend to finish a small part properly."
+        }
+      },
+      "jungian": {
+        "en": "Feeling can be the glue of collaborative work. A group built on affection often achieves what a contract cannot. Yet the psyche needs both heart and structure, and Jung was clear that unconscious enthusiasm can carry people away from reality. Joining love with careful craft lets the boathouse stand, and the friendships with it."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "cups01",
+      "title": {
+        "en": "Craft that opens the heart"
+      },
+      "keywords": {
+        "en": [
+          "Skilled work",
+          "Unexpected feeling",
+          "Collaboration",
+          "Pride"
+        ]
+      },
+      "summary": {
+        "en": "You are a blacksmith restoring the iron gates of your town's old market hall, working alongside an apprentice and a heritage officer. One morning an elderly woman stops to tell you that her parents walked out through those gates on their wedding day in 1952. Suddenly the work is no longer just a contract, and you find yourself moved by the weight of what you are rebuilding."
+      },
+      "negative": {
+        "en": "Feeling stirred by your work can tempt you to rush the finish, or to cling to it. If you get too attached, you may struggle to hand it over when the job ends."
+      },
+      "advice": {
+        "en": "Let the story shape your care for the detail, and invite the woman to see the finished gates."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have been treating the work as routine and feel a little ashamed. Use that feeling to raise the standard now."
+        },
+        "second": {
+          "en": "The moment is powerful but the deadline is tight. Do not sacrifice quality for sentiment, or sentiment for quality."
+        },
+        "both": {
+          "en": "You brush off the woman's story and finish the job without feeling. Ask yourself what made you shut it out."
+        }
+      },
+      "jungian": {
+        "en": "Skilled work can become a vessel for something larger than the worker. When a personal story touches the craft, it can awaken feeling and meaning that the job alone did not hold. In Jung's picture, the psyche finds purpose when individual effort connects to a collective memory; the gates become a carrier of that memory, and the smith their keeper."
+      }
+    }
+  ]
+}
