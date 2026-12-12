@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups11",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups11",
+      "second": "pents05",
+      "title": {
+        "en": "A free zine runs short"
+      },
+      "keywords": {
+        "en": [
+          "A generous idea",
+          "Printing on your own money",
+          "Costs climbing",
+          "Asking for help"
+        ]
+      },
+      "summary": {
+        "en": "You started a free monthly zine of neighbours' stories and drawings for your town, printing it at your own expense because it felt like a gift. A year on, paper costs have doubled, your savings are thin and you feel too proud to ask for donations. One cold evening you sit with the latest issue and wonder whether to stop."
+      },
+      "negative": {
+        "en": "Pride can make you carry the cost alone until you resent the project, and then you may stop it suddenly, leaving contributors puzzled and hurt."
+      },
+      "advice": {
+        "en": "Put a small note in the next issue asking for help with printing costs, and talk to the library about a shared display."
+      },
+      "reversed": {
+        "first": {
+          "en": "The zine began as a lovely impulse without much thought about money, and now you feel foolish. Make a simple budget for the next six issues and share it with your two most loyal contributors."
+        },
+        "second": {
+          "en": "You struggle in silence and refuse every offer of help, even when a café owner offers to sponsor an issue. Accept the café's offer and give them a small thank-you on the back page."
+        },
+        "both": {
+          "en": "The zine quietly stops, nobody knows why and you avoid the people who loved it. Write a short note explaining what happened and suggesting a fresh start with shared costs; honesty can bring the community back."
+        }
+      },
+      "jungian": {
+        "en": "The lone hero, the part of the psyche that believes it must face every challenge alone, can make you refuse help even when it is freely offered. The zine was meant to bring people together, yet you have been carrying it like a solitary quest. Letting others share the cost is a way of finishing what the hero began without wearing yourself thin."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "cups11",
+      "title": {
+        "en": "A neighbour's note in hard months"
+      },
+      "keywords": {
+        "en": [
+          "Hours cut",
+          "Quietly scraping by",
+          "A note under the door",
+          "Accepting kindness"
+        ]
+      },
+      "summary": {
+        "en": "Since your hours at the call centre were cut, you have been living on tins and cancelled plans, telling friends you are just busy. One Saturday a note comes under your door from the woman two floors down: she runs a weekly supper swap and would love you to join. You hold the note for a long time, unsure whether to be touched or ashamed."
+      },
+      "negative": {
+        "en": "Shame can make you treat the kindness as charity and hide further, so the hardship becomes lonely as well as difficult."
+      },
+      "advice": {
+        "en": "Reply to the note this weekend, go to one supper swap, and take something simple you can share."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have grown so used to coping alone that you no longer notice the help that is already around you. List three people who have offered support in the past month and accept one of their offers."
+        },
+        "second": {
+          "en": "The note is kind but slightly patronising in tone, and your pride flares. Look beyond the wording to the gesture, and decide whether you want the company, not only the food."
+        },
+        "both": {
+          "en": "The note goes in a drawer, no help is asked for, and the winter feels longer and colder. Ring a local advice service to check what support you are entitled to; one practical call can break the silence."
+        }
+      },
+      "jungian": {
+        "en": "In hard times the Great Mother, the image of nourishing care, can show up in ordinary people around you, like a neighbour offering supper. Accepting that care is not a failure but a way of letting the nourishing side of life reach you. It also lets you become, later on, someone who can offer the same to others."
+      }
+    }
+  ]
+}

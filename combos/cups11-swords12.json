@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups11",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups11",
+      "second": "swords12",
+      "title": {
+        "en": "A kind idea turns crusade"
+      },
+      "keywords": {
+        "en": [
+          "A soft spot for a neighbour",
+          "A weekly tea",
+          "A campaign at full speed",
+          "Kindness bulldozed"
+        ]
+      },
+      "summary": {
+        "en": "You start visiting the widower across the road once a week for tea, charmed by his stories of working on the railways. Within two months you have launched a befriending scheme for the whole estate and are pushing neighbours onto its rota whether they want to join or not. He mentions, gently, that he misses the Thursdays when it was just the two of you."
+      },
+      "negative": {
+        "en": "The drive to scale up can trample the very tenderness that started it, and people who feel pushed will quietly avoid the scheme and you."
+      },
+      "advice": {
+        "en": "Protect the Thursday tea as it was, and slow the scheme down to a pace that other volunteers can actually match."
+      },
+      "reversed": {
+        "first": {
+          "en": "The visits were more about your own need to feel useful than about his company, and the campaign is that need at full volume. Ask yourself what you would do with your Thursdays if no one ever thanked you."
+        },
+        "second": {
+          "en": "You launch the scheme with lots of noise and then run out of steam within a month, leaving the rota half filled. Hand the organising to someone steadier and stay on as a volunteer."
+        },
+        "both": {
+          "en": "The tea stops, the scheme stalls and you feel faintly guilty passing his window. Knock on his door this Thursday with a packet of biscuits, no plans and no clipboard, and start again from there."
+        }
+      },
+      "jungian": {
+        "en": "A small act of care can wake the hero in you, the part that wants a great task and a cause to serve. The hero is valuable but impatient, and it tends to overrun the gentle feeling that gave it its reason. Keep the Thursday tea as a kind of anchor: it reminds the hero what the campaign is for."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "cups11",
+      "title": {
+        "en": "The racer gets a drawing"
+      },
+      "keywords": {
+        "en": [
+          "Training at full tilt",
+          "Pushing everyone",
+          "A niece's drawing",
+          "Softness on the road"
+        ]
+      },
+      "summary": {
+        "en": "You are training for a long-distance cycling race, up at five, logging every ride and snapping at anyone who slows the club down. Your eight-year-old niece sends you a drawing of you on your bike with a cape and the words \"my hero\", and you laugh, then feel something give way. That Sunday you ride with the slow group and enjoy it more than any training ride in months."
+      },
+      "negative": {
+        "en": "Once the softness comes in, you can swing to feeling guilty about all the snapping, and either drop your goal entirely or punish yourself with more training."
+      },
+      "advice": {
+        "en": "Keep the race date, but add one slow ride a week with people you enjoy, and pin the drawing above your bike."
+      },
+      "reversed": {
+        "first": {
+          "en": "The relentless training was a way of not feeling something else, perhaps a stale patch in your love life or your work. When you ride slowly, let yourself think about what you have been outrunning."
+        },
+        "second": {
+          "en": "The drawing touches you, but you are embarrassed and tuck it away, and the snapping carries on. Send your niece a photo of the drawing pinned up in your garage; it will mean more to her than you realise."
+        },
+        "both": {
+          "en": "The training stalls, the club stops asking you along and the drawing goes in a drawer. Ring your niece and offer to take her for a slow ride around the park; that afternoon can restart both the cycling and the warmth."
+        }
+      },
+      "jungian": {
+        "en": "When will and speed run your days, feeling becomes the inferior function, the one you use least and so the one that catches you off guard. Your niece's drawing asks for nothing, so it slips past the training plan and reaches it directly. Give that side one slow ride a week and the drive grows less brittle, and the club becomes company again."
+      }
+    }
+  ]
+}

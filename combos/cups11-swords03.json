@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups11",
+    "swords03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups11",
+      "second": "swords03",
+      "title": {
+        "en": "A late-night fantasy breaks"
+      },
+      "keywords": {
+        "en": [
+          "Online flirting",
+          "A story built in your head",
+          "The news that hurts",
+          "Grief for a hope"
+        ]
+      },
+      "summary": {
+        "en": "Most nights you chat with someone from an online chess club, long messages after the games, and you have built a quiet story of where it might lead. Then, mentioning their plans for the summer, they talk about their fiancé. The hurt is sharp and out of proportion to what was ever said, and you spend a weekend feeling foolish and sad."
+      },
+      "negative": {
+        "en": "The shame of having imagined so much can make you cut off a real friendship altogether, or tell yourself you were stupid instead of feeling what you lost."
+      },
+      "advice": {
+        "en": "Give the sadness a few evenings of its own, then decide calmly whether you want to keep playing chess with them as a friend."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fantasy was less about this person and more about filling a lonely stretch of evenings. Let the hurt point you towards what else you want in those hours, not only towards them."
+        },
+        "second": {
+          "en": "You refuse to feel the hurt and play on cheerfully, but your games turn careless and short. Write down what you hoped for, all of it, and let yourself be sad about it for one evening."
+        },
+        "both": {
+          "en": "You keep chatting as if nothing happened and the disappointment sits under every message. Take a week off the chess app; the break will let both the hope and the hurt settle enough to see them."
+        }
+      },
+      "jungian": {
+        "en": "The person in the messages carried a projection, a hope of your own placed onto someone you knew only through a screen. The news breaks the projection, which hurts, but it also hands the hope back to you. Ask what that hope was for: company, being understood, romance. Then you can look for it with real people in daylight."
+      }
+    },
+    {
+      "first": "swords03",
+      "second": "cups11",
+      "title": {
+        "en": "Grief that starts writing letters"
+      },
+      "keywords": {
+        "en": [
+          "A friendship ended",
+          "Months of sore silence",
+          "Unsent letters",
+          "A tender first reply"
+        ]
+      },
+      "summary": {
+        "en": "Last spring a fifteen-year friendship ended in a bitter argument about money, and you have avoided the café where you used to meet ever since. This autumn you start writing letters to your old friend in a notebook, never meaning to send them. In the fourth one you find something you want to say: that you miss them, and that you are sorry for one specific thing."
+      },
+      "negative": {
+        "en": "Once tenderness returns, you can rush to send something before you are ready, and an apology written too early can reopen the wound instead of easing it."
+      },
+      "advice": {
+        "en": "Keep writing the private letters until one feels calm to reread, then send only that short apology, without asking for anything back."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have been avoiding the grief rather than feeling it, so the letters come out bitter. Let them be bitter for a while; the tender one will come after."
+        },
+        "second": {
+          "en": "The tender letter is written, but you are frightened of how it will be received and it stays in the notebook. Copy just two sentences of it into a card and post it before you can talk yourself out of it."
+        },
+        "both": {
+          "en": "The grief sits unmoved and the tenderness stays hidden; you simply avoid the café and change the subject. Walk past the café one afternoon and write down whatever you feel afterwards."
+        }
+      },
+      "jungian": {
+        "en": "After a loss, attention and desire often turn inward for a time, what is called introversion of libido: interest withdraws from the world and goes to work on the wound. The letters you write but do not send are part of that work. When the tender one appears, it is a sign that something has been digested and you can turn outward again."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups11",
+    "pents12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups11",
+      "second": "pents12",
+      "title": {
+        "en": "A novel, three hundred words daily"
+      },
+      "keywords": {
+        "en": [
+          "A romantic idea",
+          "Writing a novel",
+          "A slow routine",
+          "Words adding up"
+        ]
+      },
+      "summary": {
+        "en": "For years you have dreamt of writing a novel, imagining yourself in a café scribbling brilliant pages. This spring you finally start, but not as you pictured it: three hundred words every morning before work, at the kitchen table with cold tea. Some days the words are flat and some days they surprise you, and by autumn you have half a draft."
+      },
+      "negative": {
+        "en": "The slow routine can make you lose sight of why you started, so the writing becomes a chore you do out of duty rather than love."
+      },
+      "advice": {
+        "en": "Keep the daily habit, and once a week reread a favourite passage from your draft to remind yourself why you are writing."
+      },
+      "reversed": {
+        "first": {
+          "en": "The dream of being a novelist was more about the image of the writer than about the stories, and the daily work feels empty. Ask yourself what story you really want to tell, and start that one."
+        },
+        "second": {
+          "en": "The routine hardens into rigidity, and you refuse any change even when the story needs it. Allow yourself one morning a week to write something unplanned."
+        },
+        "both": {
+          "en": "The notebook stays closed, the alarm is reset for later, and the novel becomes an old ambition you mention at parties. Write fifty words tomorrow morning, about anything at all, and build from there."
+        }
+      },
+      "jungian": {
+        "en": "A dream of literary brilliance can carry a touch of inflation, the ego swelling with an image of greatness it has not yet earned. The slow daily routine brings it back to earth. What grows from the steady work is not fame but a real story, and a writer who has found their own voice."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "cups11",
+      "title": {
+        "en": "A biscuit tin at number 14"
+      },
+      "keywords": {
+        "en": [
+          "A steady routine",
+          "The same streets daily",
+          "A note in a tin",
+          "Your wave mattered"
+        ]
+      },
+      "summary": {
+        "en": "You have driven the same delivery route for eight years and know every gate and dog by name. One morning a tin waits on the front wall of number 14 with your name on it: a homemade biscuit and a note from the woman who lives there alone, saying your wave is the only hello she gets some days. You sit in the cab for a minute, absurdly moved."
+      },
+      "negative": {
+        "en": "Your steady habits can make you treat the tin as a pleasant oddity and keep to the schedule, missing what it says about the meaning of your work."
+      },
+      "advice": {
+        "en": "Knock next time you pass, thank her for the biscuit, and keep the note in the cab where you can see it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your routine has slid into inertia, and you no longer notice the people you deliver to. Speak to one customer on every round, even briefly, and learn a name or two."
+        },
+        "second": {
+          "en": "Embarrassed, you push the note into the glovebox and say nothing at number 14. Put it on the dashboard instead; there is no shame in being moved by kindness."
+        },
+        "both": {
+          "en": "You drive on autopilot and the tin rides unopened on the passenger seat under the scanner. Slow down on one street tomorrow and look at the houses as if for the first time; small attention can bring back meaning."
+        }
+      },
+      "jungian": {
+        "en": "Some roles are older than any job. The messenger, the one who carries word between people and places, turns up in stories everywhere, a shared pattern of the kind called an archetype. You have been living it for eight years while thinking only of parcels. The note tells you the wave mattered as much as the deliveries, so give it the same care as the scanner."
+      }
+    }
+  ]
+}
