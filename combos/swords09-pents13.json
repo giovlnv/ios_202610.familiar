@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords09",
+    "pents13"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords09",
+      "second": "pents13",
+      "title": {
+        "en": "Bringing the fear down to earth"
+      },
+      "keywords": {
+        "en": [
+          "News at midnight",
+          "A worried mind",
+          "Simple daily care",
+          "A street that cooks together"
+        ]
+      },
+      "summary": {
+        "en": "Every night you lie awake scrolling the news, wars and floods and rising prices, until the world feels unbearable. One evening you put the phone in the kitchen and cook a pot of soup for the elderly couple next door. By spring three neighbours are swapping meals every Thursday, and you sleep better on those nights."
+      },
+      "negative": {
+        "en": "Care taken up to quiet your fear can turn into busyness, organising the whole street so you never have to sit still with what frightens you."
+      },
+      "advice": {
+        "en": "Keep the Thursday meals, leave the phone out of the bedroom, and read the news once a day at lunchtime."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your night fear is less visible than you think; it shows as irritability by day. Name it, and the cooking can start."
+        },
+        "second": {
+          "en": "The care turns nervous: you over-plan the meals and lose your rhythm with the neighbours. Let one Thursday be simple and imperfect."
+        },
+        "both": {
+          "en": "The scrolling goes on, the soup never gets made, and the street stays a row of separate doors. Knock on one of them with a pot of something."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother is the image of nourishing care, the one who feeds and holds. When the world feels too large, that image offers a way back to the human scale: one pot, one doorstep. Cooking for the couple next door, you become a small instance of it, and your fear finds something to hold."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "swords09",
+      "title": {
+        "en": "A calm carer, nervous at night"
+      },
+      "keywords": {
+        "en": [
+          "Running a childminding business",
+          "A parent's complaint",
+          "Self-doubt at night",
+          "Words for a reply"
+        ]
+      },
+      "summary": {
+        "en": "You run a childminding business from home, and parents praise your calm. Last week a mother complained that her son came home with a scraped knee and nobody told her. Since then you lie awake replaying the afternoon, sure the other families will leave, and you start doubting every small decision."
+      },
+      "negative": {
+        "en": "Self-doubt at night can make you anxious by day, hovering over the children and losing the steady calm parents trust you for."
+      },
+      "advice": {
+        "en": "Write the mother a short, honest reply about what happened and what you will do differently, and keep your routines as they are."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your calm was partly an effort to look perfect, and the complaint has punctured it. Let some imperfection show; the families will cope."
+        },
+        "second": {
+          "en": "The doubt stays private and you sleep, but you are stiff and quiet with the mother at pick-up. Say one warm sentence to her."
+        },
+        "both": {
+          "en": "You avoid the mother and the reply, and your confidence drains away without anyone noticing. Draft the reply tonight and send it in the morning."
+        }
+      },
+      "jungian": {
+        "en": "A complex is a cluster of feeling around one theme that switches on by itself, faster than thought. Yours is the need to be the perfect carer, and one scraped knee touches it. The nights of doubt are the complex speaking, not the facts. Answering the mother honestly, and keeping your routines as they are, lets it shrink back to its proper size."
+      }
+    }
+  ]
+}
