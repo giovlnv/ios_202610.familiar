@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups13",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups13",
+      "second": "pents11",
+      "title": {
+        "en": "Imagination finds a patient student"
+      },
+      "keywords": {
+        "en": [
+          "Creative intuition",
+          "Study",
+          "Grounded learning",
+          "A dream taking form"
+        ]
+      },
+      "summary": {
+        "en": "Since childhood you have dreamed in images, filling notebooks with sketches of imaginary buildings. At forty you finally enrol on a part-time architecture course, sitting in lectures with students half your age and spending nights on technical drawings. The dreaming has not stopped, but now it has rules, materials and a set of skills that let your buildings stand."
+      },
+      "negative": {
+        "en": "Study can feel like it squashes the dream. You might lose patience with the technical side and miss the deadlines that would let you qualify."
+      },
+      "advice": {
+        "en": "Keep a separate notebook for wild ideas, and give the coursework the steady attention it needs, one module at a time."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your imagination runs ahead of your study, and you sketch grand towers while the assignments on drainage pile up. Do the dull work first."
+        },
+        "second": {
+          "en": "The study becomes anxious and perfectionist, and you lose sleep over every grade as if one mark could end the dream. Ask your tutor what really matters."
+        },
+        "both": {
+          "en": "Both dreaming and studying stall, and the notebooks and the textbooks gather dust together. One evening sketching a building you love, then reading one chapter about how it was made, would restart both."
+        }
+      },
+      "jungian": {
+        "en": "A strong intuition sees whole buildings before a single brick is laid, complete and shining. That is the puer in you, the young dreamer who loves the vision and hates the drainage. The course asks for patience with foundations, rules and load tables, and the dreamer learns that limits can make a vision more beautiful rather than less."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "cups13",
+      "title": {
+        "en": "Study that finds its feeling"
+      },
+      "keywords": {
+        "en": [
+          "Diligent study",
+          "Curiosity",
+          "Emotional insight",
+          "A calling forming"
+        ]
+      },
+      "summary": {
+        "en": "You take an evening course in Portuguese because your logistics firm trades with Brazil, and you treat it like any other qualification. For practice, your tutor sends you to help translate letters for families at a refugee drop-in centre. Reading a grandmother's message to a grandson she has not seen for six years, you find your voice catching, and by spring you are looking into training as a community interpreter."
+      },
+      "negative": {
+        "en": "A new calling can make you rush. You might give notice before you have finished the course or tested whether the work suits you week after week."
+      },
+      "advice": {
+        "en": "Finish the course while keeping your job, and volunteer at the centre one evening a week to test the pull."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your study has been about collecting certificates rather than people, and the letters unsettle that habit. Let them, and notice what the certificates were protecting you from."
+        },
+        "second": {
+          "en": "The letters move you so much that you carry the families' stories home and lie awake over them. Ask the centre how its volunteers look after themselves, and follow their advice."
+        },
+        "both": {
+          "en": "The course turns into routine homework and the feeling fades under deadlines. An evening with a working interpreter, asking what the job is really like, would show you whether the pull is real."
+        }
+      },
+      "jungian": {
+        "en": "Learning often begins as a tool and only later reaches the person holding it. A language opens another people's inner world, and translating a grandmother's longing lets feeling into a mind trained for freight schedules. A vocation is forming here, the Self pointing towards work that would use your whole personality instead of one tidy part of it."
+      }
+    }
+  ]
+}
