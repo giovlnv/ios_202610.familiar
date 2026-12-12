@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups14",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups14",
+      "second": "swords05",
+      "title": {
+        "en": "Fair chair, unfair vote"
+      },
+      "keywords": {
+        "en": [
+          "Calm chairing",
+          "An underhand win",
+          "Losing gracefully",
+          "Learning the rules"
+        ]
+      },
+      "summary": {
+        "en": "As chair of the parents' association at your children's school, you run meetings calmly and let everyone speak, even about the car park. This month a parent who wants a new uniform supplier packs the meeting with proxy votes nobody else knew were allowed. The motion passes, and you walk home shaken, realising your fairness left the door open to someone who never meant to play fair."
+      },
+      "negative": {
+        "en": "Defeat can turn your calm into bitterness. If you spend the next months trying to catch that parent out, you become the very kind of player you dislike."
+      },
+      "advice": {
+        "en": "Read the association's constitution properly this weekend, propose a rule on proxy votes for the next meeting, and keep your tone polite with the parent."
+      },
+      "reversed": {
+        "first": {
+          "en": "The calm chairing had been hiding a temper, and you snap at the parent in front of everyone after the vote. Write a short apology to the meeting, then raise the proxy issue in writing."
+        },
+        "second": {
+          "en": "The loss feels so humiliating that you think of resigning as chair. Hold on for one more meeting, explain what went wrong, and let the members decide whether they want you to continue."
+        },
+        "both": {
+          "en": "The new supplier goes ahead, nobody discusses the vote, and attendance at meetings falls. Putting a single item on the next agenda, \"how we vote\", would bring the grievance into the open without naming anyone."
+        }
+      },
+      "jungian": {
+        "en": "A fair person often assumes others share their fairness, and the shock of being outplayed is partly a shock about their own innocence. Projection works this way: we see in others the good faith we carry ourselves. Withdrawing that assumption is painful, but it lets you protect what you care about without turning cynical."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "cups14",
+      "title": {
+        "en": "Bitter final, gracious captain"
+      },
+      "keywords": {
+        "en": [
+          "A dirty defeat",
+          "Anger cooling",
+          "A captain's composure",
+          "Shaking hands"
+        ]
+      },
+      "summary": {
+        "en": "Your five-a-side team loses the league final after the other side wins a penalty with an obvious dive. In the changing room your teammates are shouting about the referee. You let them shout for five minutes, then walk back out, shake hands with the opposing captain and book the pitch for the first training session of next season."
+      },
+      "negative": {
+        "en": "Swallowing the anger can look mature while it festers. If you never admit how cheated you felt, it leaks out later as sharp tackles or sniping at your own players."
+      },
+      "advice": {
+        "en": "Tell your team honestly that you are furious too, then set one thing to practise before the new season, such as defending set pieces."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat has started a feud, and someone on your team is posting about the dive online. Ask them privately to take it down, and send the league a factual complaint instead."
+        },
+        "second": {
+          "en": "Your gracious handshake is a front, and you go home and replay the dive for hours. Go for a long run that evening and write the anger out before you see your team again."
+        },
+        "both": {
+          "en": "The team stops turning up on Thursdays after the final, and nobody says why. Sending a message offering a relaxed kickabout with no score kept would bring people back before the season starts."
+        }
+      },
+      "jungian": {
+        "en": "Losing unfairly invites a choice between revenge and resignation. Enantiodromia, the swing of a strong attitude into its opposite, is the danger: today's fury can become next season's indifference. A captain who feels the anger and still shakes hands keeps both ends in view, and that is what the team learns from."
+      }
+    }
+  ]
+}
