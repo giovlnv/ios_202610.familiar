@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords07",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords07",
+      "second": "pents03",
+      "title": {
+        "en": "The jig leaves the garage"
+      },
+      "keywords": {
+        "en": [
+          "Tinkering in private",
+          "A cleverer jig",
+          "Showing the team",
+          "Better together"
+        ]
+      },
+      "summary": {
+        "en": "Evenings in your garage, you have been building a jig that cuts dovetails for the joinery firm's sash windows in half the time, telling no one in case it failed. When you finally bring it to the workshop, the master joiner spots a flaw, the apprentice suggests a fix, and within a week the three of you have a tool the whole firm uses."
+      },
+      "negative": {
+        "en": "Private pride in the idea can bristle when others change it. If you guard the original design, you lose what the team could have added."
+      },
+      "advice": {
+        "en": "Write up how the jig works, credit the joiner's and the apprentice's changes, and ask the boss whether the firm will pay for a second one."
+      },
+      "reversed": {
+        "first": {
+          "en": "You held the jig back too long, polishing it alone, and someone else at the firm reached a similar idea first. Share what you have now and combine the two."
+        },
+        "second": {
+          "en": "You bring the jig in but the team shrugs, too busy to try it, and it gathers dust on a shelf. Use it yourself on the next order and show the time saved."
+        },
+        "both": {
+          "en": "The jig stays in the garage and the team never hears of it. Bring it in on a quiet Friday and ask the apprentice to try it with you."
+        }
+      },
+      "jungian": {
+        "en": "Introversion of libido means interest withdrawing inward, into private effort, often to brew something new. Your garage evenings were that inward turn, and the jig is what came out of it. The second movement is returning it to the world, where others can improve it. Inventions that stay inside too long become private trophies instead of shared tools."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "swords07",
+      "title": {
+        "en": "A night repaint on the mural"
+      },
+      "keywords": {
+        "en": [
+          "A shared mural",
+          "Five painters",
+          "A panel you dislike",
+          "Changing it alone at night"
+        ]
+      },
+      "summary": {
+        "en": "Five of you are painting a mural in the underpass by the primary school, each responsible for one panel. You think Gethin's panel of the old market hall is clumsy, and one evening you return with your own paint and quietly redo the brickwork and the clock. In the morning it looks better, and he is furious."
+      },
+      "negative": {
+        "en": "Fixing someone else's part in secret tells the group that collaboration only lasts until you disagree. Even a better result loses its value once trust is gone."
+      },
+      "advice": {
+        "en": "Apologise to Gethin directly, offer to restore his version if he wants it back, and suggest the group agrees how changes are proposed."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collaboration was shaky from the start, with no agreed plan, so your night repaint filled a vacuum. Propose a simple sketch that everyone signs before the next wall."
+        },
+        "second": {
+          "en": "You consider repainting but never do, and stew silently about the panel every time you pass. Tell Gethin, kindly, what you think and ask what he intended."
+        },
+        "both": {
+          "en": "The mural stalls half-finished and nobody says why. Call a meeting in the underpass, look at the wall together, and agree who finishes what."
+        }
+      },
+      "jungian": {
+        "en": "Inflation is the feeling of being the one who truly knows, larger than the group around you. Painting over Gethin's clock at night is that feeling acting alone. The craft you love is shared here, and the skill that matters most is helping five pairs of hands make one picture. Coming down from that height lets the mural belong to everyone again."
+      }
+    }
+  ]
+}
