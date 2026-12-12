@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "cups07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "cups07",
+      "title": {
+        "en": "Too many invitations"
+      },
+      "keywords": {
+        "en": [
+          "A busy social life",
+          "Endless options",
+          "Scattered attention",
+          "Choosing friends"
+        ]
+      },
+      "summary": {
+        "en": "Since you moved to the city, your social calendar is packed: book clubs, pub quizzes, birthday drinks, gallery openings. You say yes to everything and wake up most Sundays feeling oddly empty, unsure which of these people actually knows you."
+      },
+      "negative": {
+        "en": "A full diary can hide loneliness. If you keep spreading yourself across every invitation, you may never form the deeper friendships you want."
+      },
+      "advice": {
+        "en": "Choose two groups you enjoy most and give them your Thursdays and Saturdays. Let the rest go gently."
+      },
+      "reversed": {
+        "first": {
+          "en": "The friendships are thinner than they look, and some are more about networking than company. Notice which ones leave you tired."
+        },
+        "second": {
+          "en": "The options blur together and you cannot remember who said what. Keep a short diary of what you enjoyed each week."
+        },
+        "both": {
+          "en": "You withdraw from everything at once and the loneliness gets worse. Keep one regular gathering going while you sort out the rest."
+        }
+      },
+      "jungian": {
+        "en": "Many choices can keep the psyche on the surface, moving from one gathering to the next without settling. Friendship needs depth as well as breadth. Choosing fewer people, and seeing them more often, lets the self be known. A crowded calendar can be a way of never being seen closely; a smaller circle asks you to show more of who you are, which is both the risk and the reward."
+      }
+    },
+    {
+      "first": "cups07",
+      "second": "cups03",
+      "title": {
+        "en": "Out of fantasies, a real circle"
+      },
+      "keywords": {
+        "en": [
+          "Daydreams",
+          "Finding your people",
+          "Real friendship",
+          "Celebration"
+        ]
+      },
+      "summary": {
+        "en": "For years you imagined the friends you would have if you lived somewhere else: artists in Lisbon, writers in Berlin. This year you start a monthly supper club in your own flat in Swindon, and six people you barely knew become a circle you look forward to all month."
+      },
+      "negative": {
+        "en": "Old daydreams can make real friends seem dull by comparison. If you keep comparing the supper club to your fantasy, you may miss how good it is."
+      },
+      "advice": {
+        "en": "Keep the supper club going for a full year, and notice what you enjoy about these particular people."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fantasies were a way of avoiding the risk of real friendship. Let them go."
+        },
+        "second": {
+          "en": "Even with the circle in place you keep wondering whether better friends exist somewhere else. Stay with what you have built for one more year."
+        },
+        "both": {
+          "en": "You stop hosting after a flat evening and drift back into daydreams. Send one invitation for next month."
+        }
+      },
+      "jungian": {
+        "en": "Fantasy can protect us from the disappointments of real relationships. When the psyche risks real friendship, it often finds something richer than the dream. The supper club is a small act of choosing life as it is, in Swindon, with these six people, rather than waiting for a life that exists only in imagination."
+      }
+    }
+  ]
+}

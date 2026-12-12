@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "cups11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "cups11",
+      "title": {
+        "en": "A circle hears a shy voice"
+      },
+      "keywords": {
+        "en": [
+          "Friendship",
+          "A sensitive message",
+          "Listening",
+          "Encouragement"
+        ]
+      },
+      "summary": {
+        "en": "At your monthly writing group, the quietest member finally reads aloud a short story she has been working on for a year. The room goes still, and when she finishes, everyone claps. You can see on her face that something has changed."
+      },
+      "negative": {
+        "en": "Group praise can overwhelm someone shy. If everyone rushes to give advice at once, she may never read again."
+      },
+      "advice": {
+        "en": "Thank her privately afterwards and tell her one specific line you loved."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group has been dominated by louder voices for months, and she has felt left out. Notice who else is quiet."
+        },
+        "second": {
+          "en": "The story is moving but she dismisses the praise. Encourage her gently to keep writing."
+        },
+        "both": {
+          "en": "She stops coming and the group loses something. Write to her and ask her to come back."
+        }
+      },
+      "jungian": {
+        "en": "A shy voice in a group often carries something the group needs. Making room for it is an act of care that strengthens the whole circle. The psyche, too, has quiet parts that speak only when the louder ones are still. A writing group that learns to listen for them becomes a place where everyone can risk more."
+      }
+    },
+    {
+      "first": "cups11",
+      "second": "cups03",
+      "title": {
+        "en": "A tender message gathers friends"
+      },
+      "keywords": {
+        "en": [
+          "Sensitivity",
+          "A message shared",
+          "Friends respond",
+          "Community of care"
+        ]
+      },
+      "summary": {
+        "en": "After a lonely year in a new city, hiding how isolated you feel, you post a short, honest message in your old university group chat. Within an hour, five friends you have not seen in years reply, and one of them organises a weekend away for all of you."
+      },
+      "negative": {
+        "en": "Opening up can feel exposing, and the rush of response may overwhelm you. If you retreat after posting, the chance for connection may fade."
+      },
+      "advice": {
+        "en": "Say yes to the weekend, and let your friends look after you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The message says more than you meant it to about how lonely the year has been. Talk to one friend about it directly."
+        },
+        "second": {
+          "en": "The friends respond warmly but the chat moves on to other news within a day. Keep the conversation going yourself."
+        },
+        "both": {
+          "en": "You delete the message before anyone answers and stay silent. Send a short reply to the one friend who saw it."
+        }
+      },
+      "jungian": {
+        "en": "Vulnerability is often the doorway to real connection. When the psyche risks showing its tender side, it gives others permission to do the same. Friendships renewed this way can be closer than they were before, because they now rest on something true rather than on the cheerful updates people usually share."
+      }
+    }
+  ]
+}

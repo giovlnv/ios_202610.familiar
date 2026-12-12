@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "cups05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "cups05",
+      "title": {
+        "en": "A celebration touched by loss"
+      },
+      "keywords": {
+        "en": [
+          "Friends gather",
+          "Grief",
+          "Joy and sorrow together",
+          "Remembering"
+        ]
+      },
+      "summary": {
+        "en": "Your book club planned its tenth-anniversary dinner months ago, but a week before it, one of the founding members dies. You decide to go ahead, setting a place for her at the table and reading her favourite passage aloud. The evening is full of laughter and tears at once."
+      },
+      "negative": {
+        "en": "Celebration after a death can feel disrespectful to some. If one member stays away, do not take it as rejection."
+      },
+      "advice": {
+        "en": "Make the dinner partly a celebration of her life, and give everyone a chance to speak if they wish."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group has been held together by her more than you realised, and without her it feels fragile. Talk about how you will continue."
+        },
+        "second": {
+          "en": "The grief is heavier for some than others, and they struggle to join in. Make space for quiet as well as laughter."
+        },
+        "both": {
+          "en": "The dinner is cancelled and the group drifts apart. Meet for a simple coffee in her memory next month."
+        }
+      },
+      "jungian": {
+        "en": "Communities often find that grief shared is grief made bearable. A celebration that includes loss honours both the life and the bond of the group. The psyche, held by others, can mourn and rejoice at once, which is a form of wholeness. Setting a place for her says that the group is bigger than any one evening, and that she remains part of it."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "cups03",
+      "title": {
+        "en": "Grief that finds company"
+      },
+      "keywords": {
+        "en": [
+          "Mourning",
+          "Friends gather",
+          "Comfort",
+          "Joy returns slowly"
+        ]
+      },
+      "summary": {
+        "en": "Since your mother died in the spring, you have kept to yourself, unable to face company. In August your cousins insist on taking you to the seaside town where you all spent childhood holidays, and on the second night, eating chips on the harbour wall, you find yourself laughing about her with them."
+      },
+      "negative": {
+        "en": "Laughter after a death can feel like betrayal. If you push it away out of guilt, you may stay alone with grief longer than you need."
+      },
+      "advice": {
+        "en": "Let the laughter come, and tell your cousins one story about your mother that they do not know."
+      },
+      "reversed": {
+        "first": {
+          "en": "The grief is not finished, and the trip is a brief rest from it. Expect harder days when you get home."
+        },
+        "second": {
+          "en": "Your cousins mean well but rush you towards feeling better. Tell them gently that you need more time."
+        },
+        "both": {
+          "en": "You stay home and the grief stays private. Ring one cousin and talk about her."
+        }
+      },
+      "jungian": {
+        "en": "Grief often needs company to move. Shared memory can turn private sorrow into a story told among people who loved the same person. That telling is a form of healing, and the psyche begins to carry the loss more lightly. Your cousins knew her in a way your friends never could, and their memories return parts of her you had forgotten."
+      }
+    }
+  ]
+}
