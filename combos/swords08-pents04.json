@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords08",
+    "pents04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords08",
+      "second": "pents04",
+      "title": {
+        "en": "Cash in envelopes"
+      },
+      "keywords": {
+        "en": [
+          "A fear of losing everything",
+          "Distrusting the bank",
+          "Envelopes in the wardrobe",
+          "Holding too tight"
+        ]
+      },
+      "summary": {
+        "en": "Ever since your bank account was frozen for a week by a fraud check, you have believed you could lose everything at any moment. So you withdraw cash every Friday and keep it in labelled envelopes in the wardrobe: rent, food, emergencies. The money is safe from banks, but you now sleep badly and check the wardrobe twice a night."
+      },
+      "negative": {
+        "en": "Holding cash at home makes you feel safe and leaves you exposed to theft, fire and your own anxiety. The fear has moved from the bank into the bedroom."
+      },
+      "advice": {
+        "en": "Keep one envelope for emergencies, and put the rest back in a bank account with a simple budgeting app."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fear is older than the frozen account; you grew up in a house where money vanished. Name that, and the wardrobe will matter less."
+        },
+        "second": {
+          "en": "You put everything back in the bank and then check the app every hour. Set one time each day to look, and leave it there."
+        },
+        "both": {
+          "en": "The envelopes multiply and the bank account empties, and you tell no one. Tell your sister, and ask her to come with you to the bank."
+        }
+      },
+      "jungian": {
+        "en": "A frightening loss can lock the psyche into a defensive stance, guarding against a repeat at any cost. The envelopes are a small fortress, but the fortress holds you too. Letting the money live in the world again is a test of trust you can pass one envelope at a time."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "swords08",
+      "title": {
+        "en": "Keeping the car keys"
+      },
+      "keywords": {
+        "en": [
+          "The family car",
+          "Refusing to lend it",
+          "Driving your son everywhere",
+          "Trapped by control"
+        ]
+      },
+      "summary": {
+        "en": "You refuse to let your twenty-year-old son drive the family car, though he passed his test a year ago and pays for his own insurance. So you drive him everywhere: to work, to his girlfriend's, to football at eleven at night. You feel in control, and you also feel trapped in the driver's seat of his life."
+      },
+      "negative": {
+        "en": "Holding the keys keeps your son dependent and keeps you on call. The more you protect the car, the more you lose your own evenings."
+      },
+      "advice": {
+        "en": "Let your son drive the car twice a week for a month, with an agreed set of rules, and see what happens."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your fear is less about the car than about him growing up. Seeing that makes the keys easier to give."
+        },
+        "second": {
+          "en": "You hand over the keys completely in a burst of guilt, with no rules at all. Agree a few simple conditions first."
+        },
+        "both": {
+          "en": "The keys stay in your pocket, the late-night lifts continue, and the two of you start to argue on every drive. Ask your partner to help you agree a plan with him."
+        }
+      },
+      "jungian": {
+        "en": "Holding on to control can be a way of holding on to a role: the parent at the wheel, needed every evening. The car is the object, but the real grip is on a stage of life that is ending as your son becomes a man. Handing him the keys with a few rules lets you both cross into the next stage, and gives you your evenings back."
+      }
+    }
+  ]
+}
