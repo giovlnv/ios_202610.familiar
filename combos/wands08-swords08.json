@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands08",
+    "swords08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands08",
+      "second": "swords08",
+      "title": {
+        "en": "A rumour that keeps you indoors"
+      },
+      "keywords": {
+        "en": [
+          "Gossip spreading overnight",
+          "The playgroup kitty question",
+          "Feeling there is no way out",
+          "Bad news you did not make"
+        ]
+      },
+      "summary": {
+        "en": "One message in the village group chat suggests the playgroup kitty went missing while you were treasurer, and by morning half the street has read it. Lorna, who posted it, has already moved on, but you stop going to the shop and rehearse defences in your head. The rumour moves fast; you feel unable to move at all."
+      },
+      "negative": {
+        "en": "Believing you cannot answer makes the story true by default. Hiding at home looks like guilt to people who barely know the facts, and the shame grows heavier than the accusation."
+      },
+      "advice": {
+        "en": "Post the playgroup accounts in the chat with one calm sentence. Then knock on Lorna's door and ask her, plainly, where the idea came from."
+      },
+      "reversed": {
+        "first": {
+          "en": "The gossip moves slowly, a muttered word here and there, so you can never quite catch it. That makes the trapped feeling worse; ask two friends what they have heard and answer that."
+        },
+        "second": {
+          "en": "The rumour spreads, but you do not freeze. You walk into the playgroup meeting with the bank statements, and the confinement lasts a day instead of a month."
+        },
+        "both": {
+          "en": "Nothing is said aloud, and you stay half hidden, avoiding certain people. Make one move into the open this week: go to the shop at the busy hour and say hello first."
+        }
+      },
+      "jungian": {
+        "en": "The scapegoat is the figure a group loads its own unease onto, so that everyone else can feel clean. A playgroup short of money wants someone to blame, and you were the name nearest the kitty. Standing up with the accounts refuses the role. Look too at why you were so ready to accept it: part of you already believed you are the one who gets blamed."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "wands08",
+      "title": {
+        "en": "Driving test on Friday afternoon"
+      },
+      "keywords": {
+        "en": [
+          "Forty-one and never behind the wheel",
+          "An old belief about cars",
+          "Lessons every day for a week",
+          "A test booked at last"
+        ]
+      },
+      "summary": {
+        "en": "For twenty years you have said you are not a driver, and your mother, who never drove, agreed. This spring you notice that the belief is the only thing stopping you, and you book an intensive course with Maureen, a calm instructor. Five days of roundabouts and reverse parking later, you sit the test on Friday afternoon."
+      },
+      "negative": {
+        "en": "Rushing out of a long confinement can set you up to fail: if the test goes badly, the old belief gets its proof. Speed suits some learners and frightens others."
+      },
+      "advice": {
+        "en": "Book the course, and book a second test date in advance so one result is not the final word. Tell Maureen how long you have believed you could not do this."
+      },
+      "reversed": {
+        "first": {
+          "en": "The belief has already loosened, so the course is less dramatic than you feared. The danger is moving so quickly that you skip the practice you need; add two extra hours on quiet roads."
+        },
+        "second": {
+          "en": "You see the belief for what it is, but the lessons keep being postponed: a busy month, an instructor on leave. Pick a date and pay the deposit today."
+        },
+        "both": {
+          "en": "The idea of driving stays at the back of your mind, neither dropped nor acted on. Sit in a friend's parked car this weekend, adjust the mirrors and find out how it feels."
+        }
+      },
+      "jungian": {
+        "en": "A mother complex is a knot of feelings and beliefs formed around one's mother that keeps acting long after childhood. Your mother's fear of cars became your certainty that you are not a driver. In Maureen's passenger seat the complex meets a real road, and its claims can be checked one roundabout at a time. That is how such knots loosen: by action, not argument."
+      }
+    }
+  ]
+}
