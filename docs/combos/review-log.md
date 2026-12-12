@@ -31,6 +31,7 @@ Style guide rules (`style-guide.md`), plus what the qwen files got wrong most of
 | majors × majors | 231 (`m..-m..`) | claude, reviewed by claude | batches 1–9 + cross-batch pass (commits up to c5424e8) |
 | qwen pass 1 | 908, see below | claude | first review of the qwen files present on 10/12/2026 |
 | qwen pass 2 | 162 + 1 sample, see below | claude | the rest of the qwen run up to 11/12 00:25: 107 old-prompt, 55 new-prompt files |
+| claude pass | 269 leftovers + new pairs, see below | claude, reviewed by a separate claude read | review batches 1–9, then claude batches 1–23 (wands03–wands14, then cups01) on combos-claude, PR #30 |
 
 ### qwen pass 1 (10/12/2026)
 
@@ -113,3 +114,21 @@ Batches 21–24 are the 107 qwen files committed on combos-format between 18:36 
 Suggestions for the next prompt/run: apply the illness check to every pair; ban each card's own symbols by list per card (sun, child, horse, sunflower, moon, dog, wolf, crayfish, pool, star, ship, blindfold…) outside jungian; tighten the mirror check (shared content words, or require a different life area named per order); add a check for long n-gram overlap with the few-shot files; give the major's challenge bullets explicitly in the user message. Realistically every qwen file still needs a full rewrite, so the review cost per file is the same either way.
 
 Left open: four titles repeated across files from earlier passes (m08/m14-swords01, m11-m18/m11-swords09, m03-cups11/12, m03-pents03/08).
+
+### claude pass (11/12/2026, branch combos-claude, PR #30)
+
+Mars chose Claude, not qwen, to write the remaining pairs. Every file here is `"by": "claude"`, written from scratch (no qwen text), English only.
+
+- **Review batches 1–9:** the 269 Claude-written files an earlier run left uncommitted (245 unreviewed, 7 failing the validator), reviewed against "what the review checks" above and committed.
+- **Claude batches 1–23:** new pairs, about 25–30 per batch, grouped by first card (wands03 … wands14 and cups01 so far; 597 new pairs, 832 still missing). Each batch is written (by the lead or a helper), then read by a different Claude instance before `"reviewed": true`, then the validator and `combo_style.py` hints, then committed.
+
+What the separate review read fixed most often in Claude's own drafts:
+
+- **Thin second readings.** The reading with card 2 first came out shorter and more generic than the first (short jungian, "the job, the family, the habit" scenes). Rewritten with their own scene.
+- **Reversal templates across a batch.** With one card fixed against 30 others, the same reversal shape repeats: "The load is heavy, but you deny it…" as the `second` reversal of ~20 Ten of Wands readings, "The X was partly…" opening `first`, "[adjective] and [adjective], you…" opening `both`. Varied using the four readings (blocked, inward, too much/too little, delayed).
+- **Third-person readings.** A few summaries told the story of a named person ("Ines works two jobs…") instead of "you". Rewritten in the second person.
+- **Concept repetition.** Shadow, projection, complex and inflation drift to 5–8 uses per batch; capped at about 3 and replaced with ideas that fit (compensation, the four functions, enantiodromia, introversion of libido, identification with a role…).
+- **Repeated settings and stock frames.** Across files the same scene came back (pottery classes in 40+ files, climbing gyms, hardware shops, swimming-pool campaigns, festivals) and a closing "X is the ground; Y is the direction" sentence spread through one writer's summaries. Settings were swapped and the sentence removed.
+- **Small slips:** "burn out" as health wording, gendering the reader, "energy", titles over six words, banned phrases ("remember that", "not just", "unlock").
+
+Left open: "this week" closes a large share of advice and reversal lines; worth a sweep when the pass is complete. First-two-word openers are capped per batch, so across neighbouring batches some (e.g. "You have" in summaries) still recur.
