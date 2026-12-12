@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups07",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups07",
+      "second": "pents03",
+      "title": {
+        "en": "From reverie to workbench"
+      },
+      "keywords": {
+        "en": [
+          "Vague talent",
+          "Collaboration",
+          "Choosing a craft",
+          "Shared work"
+        ]
+      },
+      "summary": {
+        "en": "Making furniture has always appealed to you, and you have collected a hundred images of chairs you could build one day. This year you join a community woodshop and work alongside an older joiner on a single bench. The hundred chairs fade; the one bench, finished with someone's help, is better than any of them."
+      },
+      "negative": {
+        "en": "Working with others can make you shelve your own taste to fit in. You might end up building someone else's dream instead of your own."
+      },
+      "advice": {
+        "en": "Ask the joiner to teach you one technique a month, and keep one small project that is entirely yours."
+      },
+      "reversed": {
+        "first": {
+          "en": "The images were never connected to any real wish to make things; you liked the idea of being a maker. Find out by finishing one piece."
+        },
+        "second": {
+          "en": "You find the workshop, but you cannot bear to be a beginner among skilled people, so you hang back. Ask a question every session."
+        },
+        "both": {
+          "en": "The dream stays on the screen and the workshop stays a place you walk past. Going in once to look around would be enough to start."
+        }
+      },
+      "jungian": {
+        "en": "Fantasies of craft are often images of the Self, the whole person you could become, projected onto an activity. Work with real tools and real people tests the image and gives it substance. Joining others brings in the relational side too, so the dream grows a community around it."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "cups07",
+      "title": {
+        "en": "Good teamwork, wandering minds"
+      },
+      "keywords": {
+        "en": [
+          "Collaboration",
+          "Skill",
+          "Distraction",
+          "Too many directions"
+        ]
+      },
+      "summary": {
+        "en": "Your small team at a design studio has finally clicked, and your last project won praise. Now everyone is excited and full of new ideas, and meetings turn into brainstorming sessions with no decisions. The skill and goodwill are there, but the work starts to wander."
+      },
+      "negative": {
+        "en": "A successful team can confuse brainstorming with progress. Deadlines may slip while everyone enjoys imagining the next big thing."
+      },
+      "advice": {
+        "en": "Agree that each meeting ends with one decision and one owner. Keep the rest of the ideas in a shared list for later."
+      },
+      "reversed": {
+        "first": {
+          "en": "The team spirit was thinner than it looked, and the ideas hide unspoken tensions. Talk about how you work together before choosing the next project."
+        },
+        "second": {
+          "en": "The team works well, but the new ideas are mostly copies of what won elsewhere, chosen to impress the client. Ask which idea anyone in the room would pursue unpaid."
+        },
+        "both": {
+          "en": "Skill goes slack and the brainstorms stop; people do their part and leave at five. A short away day with one clear brief could bring back both the craft and the appetite."
+        }
+      },
+      "jungian": {
+        "en": "A group can slip into participation mystique, a shared mood so strong that each member stops telling their own judgement apart from the room's. After a win, that mood is pure hope, and every idea feels good because everyone is excited. Each of you keeps a private sense of what good work is, and says it aloud before the vote."
+      }
+    }
+  ]
+}

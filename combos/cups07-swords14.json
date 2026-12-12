@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups07",
+    "swords14"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups07",
+      "second": "swords14",
+      "title": {
+        "en": "Facts over vivid stories"
+      },
+      "keywords": {
+        "en": [
+          "Competing versions",
+          "Fair judgement",
+          "Evidence first",
+          "Standing by a decision"
+        ]
+      },
+      "summary": {
+        "en": "Four people on your shift give you four versions of how cash went missing from the till, each vivid and certain. You set the stories aside, pull the rota and the camera log, and decide on facts alone. Someone is unhappy with the outcome, but everyone can see how you reached it."
+      },
+      "negative": {
+        "en": "Judging by facts alone can make you deaf to what the stories reveal. Someone who told a muddled version may have been frightened rather than dishonest."
+      },
+      "advice": {
+        "en": "Explain your decision to each person privately, and ask what made their version feel true to them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stories are thinner than they sound; most people barely remember the evening. Gather what can be checked before you ask anyone to explain."
+        },
+        "second": {
+          "en": "You decide, but with a heavy hand and a suspicion of everyone, and the whole team feels accused. Firmness without fairness only breeds new stories."
+        },
+        "both": {
+          "en": "Nothing is decided, and rumours fill the gap where the decision should be. Set a date, share the process, and keep to it."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the old judge in the psyche, keeps order by trusting what can be checked over what can be imagined. Its gift here is fairness: nobody wins by telling the better story. Its risk is coldness, so once the facts are settled, listen again to what the frightened people were trying to say."
+      }
+    },
+    {
+      "first": "swords14",
+      "second": "cups07",
+      "title": {
+        "en": "Authority tempted by grand visions"
+      },
+      "keywords": {
+        "en": [
+          "Power",
+          "Overreaching",
+          "A seductive plan",
+          "Staying grounded"
+        ]
+      },
+      "summary": {
+        "en": "Your agency has run well under you for years, and lately you have fallen for a consultant's vision: a merger, a new brand, expansion abroad. The plan flatters you, so you begin to imagine yourself as a much bigger figure in your industry. Your directors look uneasy."
+      },
+      "negative": {
+        "en": "Grand visions can corrupt sound judgement. You may risk what you built for a dream that mostly feeds your vanity."
+      },
+      "advice": {
+        "en": "Ask your directors for written objections to the plan and read them carefully before any decision."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your authority has weakened, and the fantasy is a way to feel powerful again. Look at what is happening inside the agency."
+        },
+        "second": {
+          "en": "Sensible as ever, you reject the consultant's plan, then quietly start a smaller version of it without telling the board. Bring it into the open, or let it go."
+        },
+        "both": {
+          "en": "Leadership shrinks to maintenance and no idea survives the agenda. A board away day with one open question would bring fresh thought."
+        }
+      },
+      "jungian": {
+        "en": "Power invites inflation, the ego's swelling when it identifies with a role or a great idea. The consultant's vision feeds that inflation. You need to return to the plain questions: does it serve the people who work for you? Does it serve your own values?"
+      }
+    }
+  ]
+}
