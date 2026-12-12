@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords11",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords11",
+      "second": "pents11",
+      "title": {
+        "en": "Two kinds of curiosity"
+      },
+      "keywords": {
+        "en": [
+          "A restless mind",
+          "A steady learner",
+          "Ideas and patience",
+          "Learning that lasts"
+        ]
+      },
+      "summary": {
+        "en": "You and your sister both sign up for an evening course in archaeology. You ask clever questions in every class and skim the reading; she says little but takes careful notes and goes on every dig. By spring she is invited to join a real excavation, and you realise you never got your hands dirty."
+      },
+      "negative": {
+        "en": "Comparison can turn into envy, and you might dismiss the course rather than learn from how your sister learns."
+      },
+      "advice": {
+        "en": "Ask your sister how she studies, then join the next dig and do the slow work yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your cleverness was less complete than you thought; you missed the basics. Go back to the first module."
+        },
+        "second": {
+          "en": "You start working steadily but lose the joy of asking. Keep one question a week just for fun."
+        },
+        "both": {
+          "en": "You both drop the course, and the subject fades. Sign up for one dig together."
+        }
+      },
+      "jungian": {
+        "en": "Siblings often divide the family's ways of being between them, and long ago you cast your sister as the plodding one. That projection kept your own patience out of view, the slow, careful self who takes notes and kneels in the mud. Her invitation to the excavation shows you the half you handed her, and joining the next dig is how you take some of it back."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "swords11",
+      "title": {
+        "en": "A practical learner asks why"
+      },
+      "keywords": {
+        "en": [
+          "Hands-on study",
+          "A new question",
+          "Thinking more widely",
+          "A second kind of learning"
+        ]
+      },
+      "summary": {
+        "en": "You are training as a gas engineer, good with your hands and quick on the tools. One day a tutor asks you why the rules on flue checks changed, and you realise you have never asked why about anything. You start reading the history of the safety rules on the bus home, and find it fascinating."
+      },
+      "negative": {
+        "en": "New curiosity can make you look down on practical work, as if understanding theory made you better than the trade."
+      },
+      "advice": {
+        "en": "Keep your hands on the tools, and give one evening a week to reading the reasons behind what you do."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your practical skill was less solid than you thought; you have been copying, not understanding. Slow down."
+        },
+        "second": {
+          "en": "The new reading turns into collecting facts you never use. Bring one idea back to your work each week."
+        },
+        "both": {
+          "en": "The question goes unanswered and the learning stays mechanical. Ask your tutor for one book to start with."
+        }
+      },
+      "jungian": {
+        "en": "A one-sided attitude tends to call up its compensation, a pull from the neglected side of the psyche. Years of pure doing have made you quick with tools and incurious about reasons, and the tutor's question lets the other side in. Reading the history of the rules on the bus is that balance arriving, and it makes you the engineer who can explain a job to a worried customer as well as do it."
+      }
+    }
+  ]
+}

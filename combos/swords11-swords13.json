@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords11",
+    "swords13"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords11",
+      "second": "swords13",
+      "title": {
+        "en": "An investigation finished cleanly"
+      },
+      "keywords": {
+        "en": [
+          "Curious digging",
+          "A hidden story",
+          "Deciding what to publish",
+          "Clear limits"
+        ]
+      },
+      "summary": {
+        "en": "For your local history blog you research the Victorian workhouse that stood behind the library, and in the archive you find the name of a woman sent there who turns out to be the great-grandmother of a well-known local family. You could post it tonight. Instead you write to the family first and decide what is fair to say."
+      },
+      "negative": {
+        "en": "Curiosity can override care: a scoop about the dead can still hurt the living. Publishing for the clicks makes you the gossip, not the historian."
+      },
+      "advice": {
+        "en": "Send the family your draft, invite their corrections, and publish only what the records show, plainly and without drama."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your digging was less thorough than it felt; one record may not prove the link. Check a second source before writing to anyone."
+        },
+        "second": {
+          "en": "Clarity turns cold and you strip the woman of her story to avoid any risk. Tell what happened to her, with care."
+        },
+        "both": {
+          "en": "The research stalls and the decision stalls with it, and the archive notes sit in a folder. Choose one finding you are sure of and write that up first."
+        }
+      },
+      "jungian": {
+        "en": "The young investigator in the psyche wants to know everything; the mature judge decides what knowing is for. Finding the woman in the workhouse records rouses both. Writing to her descendants first is how curiosity grows into conscience, so that the past is told truthfully and the people it touches are treated as people, not as material."
+      }
+    },
+    {
+      "first": "swords13",
+      "second": "swords11",
+      "title": {
+        "en": "A firm line, a watchful eye"
+      },
+      "keywords": {
+        "en": [
+          "A limit set kindly",
+          "Watching what follows",
+          "Curiosity or surveillance",
+          "Asking instead of checking"
+        ]
+      },
+      "summary": {
+        "en": "After years of lending your brother money, you tell him once, calmly, that the loans stop, and you mean it. Since then you notice everything he posts: a new phone, a weekend in Lisbon, a van with his name on the side. One evening you stop scrolling and ring him to ask, plainly, how the new business is going."
+      },
+      "negative": {
+        "en": "A limit kept by watching can turn into keeping score, so that every photo of him becomes evidence and the calm decision sours into private suspicion."
+      },
+      "advice": {
+        "en": "Mute his posts for a month, ask him about his life directly when you next speak, and listen to the answer."
+      },
+      "reversed": {
+        "first": {
+          "en": "The limit was less settled than you claimed; you still send him twenty pounds when he sounds low. Decide which rule you are actually keeping."
+        },
+        "second": {
+          "en": "Curiosity turns into checking his accounts at midnight and reading his friends' comments for clues. Close the app and ask him one honest question instead."
+        },
+        "both": {
+          "en": "The limit wobbles, the watching turns quiet and sour, and the two of you stop speaking. Arrange a plain meal with him this month, with money off the table."
+        }
+      },
+      "jungian": {
+        "en": "Years of lending have built a complex around your brother, a knot of old hurt and duty that fires at every sight of his name. Setting the limit was clear; the watching afterwards is the complex still running, scanning his posts for proof that he took advantage. The phone call turns that sharp attention from a case against him into an honest question, and the knot starts to loosen."
+      }
+    }
+  ]
+}
