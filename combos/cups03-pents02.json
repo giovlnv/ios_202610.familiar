@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "pents02"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents02",
+      "title": {
+        "en": "Friends who juggle together"
+      },
+      "keywords": {
+        "en": [
+          "Busy lives",
+          "Shared support",
+          "Balancing commitments",
+          "Friendship as a lifeline"
+        ]
+      },
+      "summary": {
+        "en": "Four of you met at antenatal classes eight years ago, and now you juggle jobs, school runs and ageing parents. You have built a rota: you cover each other's pickups, share dinners, and meet once a month for a long breakfast where nobody is allowed to talk about logistics."
+      },
+      "negative": {
+        "en": "A practical support system can crowd out the friendship. If every conversation is about who is covering Tuesday, the warmth may fade."
+      },
+      "advice": {
+        "en": "Protect the monthly breakfast as fiercely as any school run, and keep it free of rota talk."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group has a quiet imbalance, and one of you does far more than the others. Talk about it before resentment sets in."
+        },
+        "second": {
+          "en": "The juggling slips and a child is left waiting at school. Do not blame each other; adjust the rota calmly."
+        },
+        "both": {
+          "en": "Everyone is exhausted and the breakfasts lapse. Book the next one and keep it, even if only two can come."
+        }
+      },
+      "jungian": {
+        "en": "Friendships formed in a shared stage of life can become lifelines. The psyche under strain needs both practical help and simple company. Keeping both alive is what turns a support network into a friendship that lasts beyond the busy years, when the children are grown and the rota is only a memory."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "cups03",
+      "title": {
+        "en": "A busy life finds its circle"
+      },
+      "keywords": {
+        "en": [
+          "Balancing work and life",
+          "Finding friends",
+          "Lightening the load",
+          "Joy in company"
+        ]
+      },
+      "summary": {
+        "en": "Between two part-time jobs and caring for your grandchildren two days a week, you rarely stop. This autumn a neighbour invites you to her ukulele group on Wednesday evenings, and you find yourself laughing among fifteen people who play badly and do not care. It becomes the one fixed point in your week."
+      },
+      "negative": {
+        "en": "A busy person can treat leisure as another commitment. If you start organising the group, it may become another job."
+      },
+      "advice": {
+        "en": "Go every Wednesday, sit at the back, and let someone else run things."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your juggling has been a way of avoiding stillness. Notice how hard it is to just sit and play."
+        },
+        "second": {
+          "en": "The group is fun but you feel guilty taking the time. Let yourself have it."
+        },
+        "both": {
+          "en": "You miss a few weeks because of work and quietly stop going. Go back next Wednesday, even late."
+        }
+      },
+      "jungian": {
+        "en": "A full life can leave no room for play, which the psyche needs as much as work. A group that meets only for enjoyment offers that room. Laughter in company restores balance in ways rest alone cannot, because it reminds you that you are more than the jobs you do for other people."
+      }
+    }
+  ]
+}

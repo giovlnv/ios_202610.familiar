@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "cups10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "cups10",
+      "title": {
+        "en": "Sunday lunches you nearly refused"
+      },
+      "keywords": {
+        "en": [
+          "Listlessness",
+          "Family welcome",
+          "Belonging",
+          "Accepting warmth"
+        ]
+      },
+      "summary": {
+        "en": "Since moving to Bristol for work, you have spent most weekends on the sofa, turning down invitations without quite knowing why. Your older sister, who lives twenty minutes away with her partner and three children, keeps asking you to Sunday lunch. One week you finally go, and a long board game with the children after pudding pulls you back into the world."
+      },
+      "negative": {
+        "en": "Listlessness can make warm invitations feel like obligations. If you keep saying no, the family may stop asking, and the distance will set like concrete."
+      },
+      "advice": {
+        "en": "Accept the next invitation and stay for the whole afternoon. Offer to bring dessert so that you arrive with something to give."
+      },
+      "reversed": {
+        "first": {
+          "en": "Part of you feels you have nothing to contribute and so stays away. Your presence is the contribution; the children only want an uncle or aunt on the floor with them."
+        },
+        "second": {
+          "en": "The family is warm, but you compare their full house with your empty flat and come home sadder. Let their happiness be a place to visit, not a verdict on your life."
+        },
+        "both": {
+          "en": "You turn down every lunch and then feel hurt when the invitations stop. Send your sister a message this week and ask when you can come."
+        }
+      },
+      "jungian": {
+        "en": "When interest in life has gone quiet, a household full of ordinary love can wake it again. The psyche responds to belonging before it responds to argument. The family, in Jung's view, is the first container of psychic life; returning to that kind of container, even in someone else's home, can rekindle a sense of being part of something larger than one's own flat moods."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "cups04",
+      "title": {
+        "en": "Watching the family through glass"
+      },
+      "keywords": {
+        "en": [
+          "Detachment",
+          "Family routine",
+          "Unspoken longing",
+          "Rediscovering desire"
+        ]
+      },
+      "summary": {
+        "en": "Your home is busy and loving: two teenagers, a partner who cooks on Fridays, grandparents ten minutes away. Yet at the long Sunday table you catch yourself drifting, as if watching the scene from behind a window. When your partner suggests a weekend away for just the two of you, you shrug and say you do not mind either way."
+      },
+      "negative": {
+        "en": "Feeling distant in a happy home can bring guilt, and the guilt deepens the distance. If you hide the feeling behind a pleasant face, it may harden into resentment no one understands."
+      },
+      "advice": {
+        "en": "Tell your partner honestly that you feel far away, without blaming anyone, and say yes to the weekend away."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have given so much to the household that you lost track of your own wishes. Find one evening a week that belongs only to you."
+        },
+        "second": {
+          "en": "The family is happy, but the role you play in it no longer fits. Roles can be renegotiated when you name what has changed."
+        },
+        "both": {
+          "en": "You withdraw further, spending evenings alone with headphones in the spare room. Let one person in before the gap becomes the new normal."
+        }
+      },
+      "jungian": {
+        "en": "Even in a contented household, a person can lose contact with their own desires by living entirely for others. The centre of the psyche, the Self in Jung's language, is larger than any role in a family. The blankness at the Sunday table may be that larger centre asking to be heard, not a sign that the love has gone."
+      }
+    }
+  ]
+}

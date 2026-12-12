@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "swords09",
+      "title": {
+        "en": "Laughter by day, worry by night"
+      },
+      "keywords": {
+        "en": [
+          "Friendship",
+          "Hidden anxiety",
+          "Sharing fears",
+          "Support from friends"
+        ]
+      },
+      "summary": {
+        "en": "You are the life and soul of your running club, organising the post-race breakfasts and the Christmas party. At night, though, you lie awake worrying about money and whether your marriage is quietly ending. Nobody in the club knows."
+      },
+      "negative": {
+        "en": "Keeping up a cheerful front can make the worry heavier. If you never let your friends see the night side of you, you carry it alone."
+      },
+      "advice": {
+        "en": "Tell one friend from the club, on a long run when it is easy to talk, what has been keeping you awake."
+      },
+      "reversed": {
+        "first": {
+          "en": "The club's friendships are thinner than they look, and you are not sure anyone would listen. Test one of them gently."
+        },
+        "second": {
+          "en": "The worries are smaller in daylight, and some of them are fears rather than facts. Write them down before bed and look at them at breakfast."
+        },
+        "both": {
+          "en": "The cheerfulness cracks in public, and you are embarrassed. Let the friend who notices take you for a coffee."
+        }
+      },
+      "jungian": {
+        "en": "The night mind often compensates for a bright daytime attitude, bringing back at three in the morning whatever the day refused to feel. The more cheerful you are at the club, the louder the worry becomes in the dark. Letting a friend see the night side is a relief for the psyche, because it no longer has to keep two selves apart."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "cups03",
+      "title": {
+        "en": "Worry eased by company"
+      },
+      "keywords": {
+        "en": [
+          "Anxiety",
+          "Friends gather",
+          "Comfort",
+          "Sleep returns"
+        ]
+      },
+      "summary": {
+        "en": "For weeks you have lain awake worrying about a planning dispute with your neighbour that might cost you thousands. When you finally mention it at your Saturday walking group, three of them have been through something similar and offer advice, names and a spare evening to help you write the letters. That night you sleep for eight hours."
+      },
+      "negative": {
+        "en": "Relief can make you lean too hard on the group. If you bring the dispute to every walk, the friends may tire of it."
+      },
+      "advice": {
+        "en": "Accept the help on the letters, and then make the walks about something else."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry is not entirely gone, and you still wake at three. Keep a notebook by the bed for the thoughts that come."
+        },
+        "second": {
+          "en": "The group's advice is kind but contradictory, and you feel more confused. Choose one adviser and follow their lead."
+        },
+        "both": {
+          "en": "You keep the worry to yourself and the nights stay long. Mention it on the next walk, even briefly."
+        }
+      },
+      "jungian": {
+        "en": "Anxiety thrives in isolation and shrinks in company. When friends share their own experiences, the psyche learns that the feared thing is survivable. That knowledge does more for sleep than any reassurance, because it comes from people who have already crossed the same ground and are still walking every Saturday."
+      }
+    }
+  ]
+}

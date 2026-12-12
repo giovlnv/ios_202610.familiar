@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "pents14"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents14",
+      "title": {
+        "en": "A patron for friends"
+      },
+      "keywords": {
+        "en": [
+          "Generosity",
+          "Shared success",
+          "Responsibility",
+          "Investing in others"
+        ]
+      },
+      "summary": {
+        "en": "Your consultancy has done well and three old friends are struggling to launch a theatre company. You offer to pay for their first season's rehearsal space, and when the opening night sells out you stand at the back of the hall, prouder than you have ever been of your own work."
+      },
+      "negative": {
+        "en": "Money given between friends can change the friendship. If you start offering notes on the scripts, they may feel they owe you their creative freedom."
+      },
+      "advice": {
+        "en": "Give the money freely and make clear that it carries no say in the work. Enjoy the show as an audience member."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your success has made you feel distant from the old friends. Funding them is good, but spend time with them too."
+        },
+        "second": {
+          "en": "The friends are grateful but nervous of disappointing you. Reassure them that the risk is yours to carry."
+        },
+        "both": {
+          "en": "You hold back the money, afraid of losing it, and the theatre company folds. Ask yourself what the money is for."
+        }
+      },
+      "jungian": {
+        "en": "Wealth carries a symbolic weight beyond its value. The psyche can use it to dominate or to bless. In Jung's terms the king archetype is a figure of order and generosity, whose shadow is hoarding and control. Giving to friends without strings is a way of letting that archetype serve life rather than the ego."
+      }
+    },
+    {
+      "first": "pents14",
+      "second": "cups03",
+      "title": {
+        "en": "The boss who throws the party"
+      },
+      "keywords": {
+        "en": [
+          "Leadership",
+          "Celebration",
+          "Responsibility",
+          "Team bonds"
+        ]
+      },
+      "summary": {
+        "en": "You run a family haulage firm, and after a hard year of rising diesel prices, the company has finally broken even. You hire a function room, pay for a buffet and a band, and spend the evening thanking each driver by name. For the first time in months, people are laughing."
+      },
+      "negative": {
+        "en": "A boss who parties with staff can blur lines. If you drink too much and make promises you cannot keep, the next Monday will be awkward."
+      },
+      "advice": {
+        "en": "Thank people sincerely and keep any promises about pay or bonuses for the working day, in writing."
+      },
+      "reversed": {
+        "first": {
+          "en": "The party covers up worries about the future. Be honest with your team about what next year holds."
+        },
+        "second": {
+          "en": "The celebration is warm but you hold yourself apart, as if leadership forbids joy. Join in."
+        },
+        "both": {
+          "en": "You cancel the party to save money, and morale drops further. A small thank-you still matters."
+        }
+      },
+      "jungian": {
+        "en": "Leaders carry the group's projections, and a celebration can show whether they rule from fear or from care. Jung's king archetype, when healthy, holds the group together and lets it flourish. Sharing joy with those who work under you is a way of humanising authority without giving it up."
+      }
+    }
+  ]
+}

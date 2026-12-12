@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "cups09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "cups09",
+      "title": {
+        "en": "Content, yet strangely flat"
+      },
+      "keywords": {
+        "en": [
+          "Satisfaction",
+          "Complacency",
+          "Hidden longing",
+          "Taking for granted"
+        ]
+      },
+      "summary": {
+        "en": "Everything you once wished for is yours: a good job in software, a flat by the canal, friends for every occasion. Yet on Sunday afternoons you sit on the sofa feeling oddly blank. A neighbour mentions the Saturday bell-ringing practice at the church and you hear yourself say you are fine as you are."
+      },
+      "negative": {
+        "en": "Comfort can dull curiosity. If you dismiss every new invitation because life is already good, you may miss what would make it feel alive."
+      },
+      "advice": {
+        "en": "Accept one invitation that seems unnecessary, simply to see what stirs in you."
+      },
+      "reversed": {
+        "first": {
+          "en": "You fear that wanting more would seem ungrateful to the people who helped you. Gratitude and desire can live together."
+        },
+        "second": {
+          "en": "The contentment is real but has become a habit. Shake the routine slightly, perhaps a new route to work."
+        },
+        "both": {
+          "en": "You chase new excitements to escape the flatness and end up more restless. Sit with the blankness for a while first."
+        }
+      },
+      "jungian": {
+        "en": "Fulfilment can bring a strange emptiness. When outer wishes are met, the psyche may turn its attention inward, towards needs that were not part of the original plan. Jung met many people at midlife who had achieved everything they set out to do and still felt their lives lacked meaning. The flatness may be an invitation to a deeper kind of growth."
+      }
+    },
+    {
+      "first": "cups09",
+      "second": "cups04",
+      "title": {
+        "en": "The wish granted, the heart elsewhere"
+      },
+      "keywords": {
+        "en": [
+          "Achievement",
+          "Anticlimax",
+          "Reassessing",
+          "Quiet discontent"
+        ]
+      },
+      "summary": {
+        "en": "Your novel, after nine years of rejections, is finally published, and the launch party is everything you hoped. But in the weeks that follow you feel only a dull tiredness. Your agent asks about the next book, and you realise you have no wish to write another."
+      },
+      "negative": {
+        "en": "Anticlimax can tempt you to give up the very thing you love. If you decide too quickly that writing is over, you may lose a lifelong companion."
+      },
+      "advice": {
+        "en": "Give yourself a season without writing, and notice whether the urge returns."
+      },
+      "reversed": {
+        "first": {
+          "en": "The success has not filled the gap you hoped it would. Ask what you were really seeking through it."
+        },
+        "second": {
+          "en": "You are tired after years of effort. Rest is not the same as giving up."
+        },
+        "both": {
+          "en": "You refuse to celebrate and refuse to rest, pushing on to another book out of fear. Pause."
+        }
+      },
+      "jungian": {
+        "en": "Achieving a long-held goal can trigger a quiet crisis. The psyche, having organised itself around one aim for nine years, suddenly finds the aim gone. Jung thought that a finished creative work takes on a life of its own and leaves its maker emptied for a time. The tiredness may be the fallow season before the next book announces itself."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "pents04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents04",
+      "title": {
+        "en": "Twenty years of Tuesdays"
+      },
+      "keywords": {
+        "en": [
+          "Friendship",
+          "Holding on",
+          "Fear of change",
+          "Opening the circle"
+        ]
+      },
+      "summary": {
+        "en": "Your group of four friends has met every Tuesday at the same pub for twenty years. When one of you suggests inviting a new neighbour, the others resist, saying it would spoil the dynamic. You notice how closed the group has become."
+      },
+      "negative": {
+        "en": "A group that guards itself too closely can become stale. If you refuse every newcomer, the friendships may wither from lack of fresh air."
+      },
+      "advice": {
+        "en": "Invite the neighbour once, and see how the evening goes before anyone decides."
+      },
+      "reversed": {
+        "first": {
+          "en": "Warmth has turned into habit around the table, and nobody admits they are a little bored. Say it first."
+        },
+        "second": {
+          "en": "The others' resistance to the neighbour is fear of change, not a real preference. Name that gently over the next pint."
+        },
+        "both": {
+          "en": "The group closes ranks and one member drifts away. Ring them and ask them back."
+        }
+      },
+      "jungian": {
+        "en": "Groups, like individuals, can cling to what feels safe. The psyche needs both stability and renewal. Letting a new person in tests whether the group's bond is alive or merely habitual. A friendship that can absorb a newcomer usually comes out of it livelier, with new stories to tell and old ones heard by fresh ears."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "cups03",
+      "title": {
+        "en": "Opening grandmother's house"
+      },
+      "keywords": {
+        "en": [
+          "Holding on",
+          "Opening the doors",
+          "A gathering in her memory",
+          "Letting the house live"
+        ]
+      },
+      "summary": {
+        "en": "Since your grandmother died five years ago, you have kept her house exactly as she left it, curtains drawn, her coat still on the hook. On what would have been her hundredth birthday, you finally open it up for a party: cousins, her old neighbours, the vicar, and a cake made from her own recipe. The house fills with noise for the first time in years."
+      },
+      "negative": {
+        "en": "Opening a guarded place can stir more feeling than you expect. If you hover over every object, the guests will feel like intruders rather than family."
+      },
+      "advice": {
+        "en": "Choose three of her things to keep exactly as they are, and let people touch and use everything else."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your guarding of the house has been a way of not grieving. Expect the party to bring the grief up, and let it."
+        },
+        "second": {
+          "en": "The celebration is warm but some cousins start talking about selling, and it stings. Leave that conversation for another day."
+        },
+        "both": {
+          "en": "The party is cancelled at the last minute and the curtains stay closed. Invite just two cousins for tea in her kitchen next month."
+        }
+      },
+      "jungian": {
+        "en": "Holding on to a dead person's things can be a way of keeping them alive, and it can also freeze the mourning in place. Opening the house to a celebration lets the memory move from objects into stories, where it can be shared. The psyche needs that movement to let the dead become ancestors rather than ghosts."
+      }
+    }
+  ]
+}
