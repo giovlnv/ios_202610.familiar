@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords02",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords02",
+      "second": "pents10",
+      "title": {
+        "en": "Two sides in one album"
+      },
+      "keywords": {
+        "en": [
+          "A blended family",
+          "Never picking a side",
+          "A photo archive",
+          "Bridging the branches"
+        ]
+      },
+      "summary": {
+        "en": "Since your mother remarried, you have hovered between her side and your stepfather's at every gathering, never quite belonging to either. This year you start digitising the old family photos and ask both sides for theirs. The shared album draws in cousins and stepbrothers, and the gatherings start to feel like one family."
+      },
+      "negative": {
+        "en": "Building the archive can become a way to avoid real conversations. If old tensions are left untouched, the album only covers them."
+      },
+      "advice": {
+        "en": "Ask each family member for a story to go with their photo, and share the album at the next gathering."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hovering was not neutrality but a way of not being hurt. Seeing that makes the bridging work more honest."
+        },
+        "second": {
+          "en": "The project grows too large, and you chase every cousin until the album becomes a chore. Keep it to a size you can finish."
+        },
+        "both": {
+          "en": "Belonging nowhere and bridging nothing, you avoid gatherings altogether. Send one message to each side suggesting a small meal together."
+        }
+      },
+      "jungian": {
+        "en": "Participation mystique is the unconscious bond in which a person cannot tell their own feelings from the group's. In a blended family it splits loyalties: you felt each side's tension as your own. Gathering the photos gives the bond a conscious form, shared faces and stories that you choose to hold."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "swords02",
+      "title": {
+        "en": "The shop that expects you"
+      },
+      "keywords": {
+        "en": [
+          "Three generations",
+          "A family chip shop",
+          "Assumed to take over",
+          "Answers postponed"
+        ]
+      },
+      "summary": {
+        "en": "Your family has run the same fish-and-chip shop on the seafront for three generations, and everyone assumes you will take over when your father retires next year. You have neither agreed nor refused, and at every Sunday dinner you steer the talk to football. The family's whole plan rests on an answer you have not given."
+      },
+      "negative": {
+        "en": "Leaving the question open keeps everyone guessing and makes the handover impossible to plan. In a family this close, silence is quickly taken as a yes."
+      },
+      "advice": {
+        "en": "Ask your father for an evening alone, tell him honestly what you feel, and suggest a year working beside him before anything is signed."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition is weaker than it looks: your father is tired and would quietly be glad to sell. Ask him straight out, and much of the pressure lifts."
+        },
+        "second": {
+          "en": "Instead of freezing, you say yes at a birthday dinner to avoid disappointing anyone, and regret it by the drive home. Take the yes back gently and ask for time to choose properly."
+        },
+        "both": {
+          "en": "With the family and you both avoiding it, the handover drifts until your father's patience wears thin. A frank family meeting with a clear agenda would bring it into the open."
+        }
+      },
+      "jungian": {
+        "en": "Identification with an inherited role happens when a person cannot tell where the family's wishes end and their own begin. It is why the shop already feels like your fate before you have chosen anything. Separating your own wish from theirs, even just on paper, is the first step to a real decision, whichever way it goes."
+      }
+    }
+  ]
+}

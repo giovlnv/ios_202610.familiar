@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords02",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords02",
+      "second": "swords11",
+      "title": {
+        "en": "Research breaks the stalemate"
+      },
+      "keywords": {
+        "en": [
+          "A car undecided",
+          "Spreadsheets and questions",
+          "Three test drives",
+          "Curiosity over fear"
+        ]
+      },
+      "summary": {
+        "en": "For a year you could not decide whether to replace your old diesel with an electric car, so you did nothing. This spring the stalemate turns into curiosity: you build a spreadsheet of running costs, book three test drives and question owners at the supermarket chargers. The choice is not made yet, but it is finally alive."
+      },
+      "negative": {
+        "en": "Research can become its own hiding place. The spreadsheet grows a new column every week, and the decision is still postponed, only now it looks productive."
+      },
+      "advice": {
+        "en": "Give the research a deadline, the end of next month, and decide with the figures you have by then."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stalemate was practical, not fearful: you could not afford either car last year. Look at the budget first, and the research will be shorter and more honest."
+        },
+        "second": {
+          "en": "Curiosity sours into suspicion: every review looks biased and every owner seems to be selling something. Trust two sources you respect and stop reading forums late at night."
+        },
+        "both": {
+          "en": "Nothing researched and nothing decided, you keep the diesel and grumble at every repair bill. Book one test drive, just one, to get something moving."
+        }
+      },
+      "jungian": {
+        "en": "The four functions are the ways we take in and judge the world: thinking, feeling, sensation and intuition. Stuck, you relied on a vague feeling that nothing was right. Switching to thinking and sensation, figures and real test drives, gives the decision fresh ground, as long as you let feeling back in at the end."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "swords02",
+      "title": {
+        "en": "The junior who saw the error"
+      },
+      "keywords": {
+        "en": [
+          "A first job",
+          "Eager questions",
+          "A manager's mistake",
+          "Afraid to speak up"
+        ]
+      },
+      "summary": {
+        "en": "Three months into your first job as a junior analyst, you ask questions about everything and love it. Checking a report, you spot that your manager's quarterly figures count one large client twice. Now you freeze: raise it and risk looking arrogant, or stay quiet and let the report go to the board."
+      },
+      "negative": {
+        "en": "Staying quiet out of politeness protects your image for a week and harms the work for longer. If the error is found later, your silence can count against you."
+      },
+      "advice": {
+        "en": "Send your manager a short private message asking whether you have read the figures correctly, framed as a question rather than a correction."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your eagerness ran ahead of you, and the figures are actually right. Check the method once more before deciding there is anything to raise at all."
+        },
+        "second": {
+          "en": "Instead of freezing, you blurt it out in the team meeting, and your manager is caught off guard. Next time, take findings to the person privately first so they can correct their own work."
+        },
+        "both": {
+          "en": "The doubt and the curiosity both go quiet, and you stop checking things closely. Keep asking questions; the habit is worth far more than one awkward conversation."
+        }
+      },
+      "jungian": {
+        "en": "Your ego, the part of you that says 'I' and wants to belong, is still finding its feet in the team, and belonging feels more urgent than being right. That is why a small correction feels like a risk to your place. The ego grows sturdier each time it says something true and finds the place still holds."
+      }
+    }
+  ]
+}
