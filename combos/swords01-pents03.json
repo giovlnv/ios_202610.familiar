@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords01",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords01",
+      "second": "pents03",
+      "title": {
+        "en": "An idea that needs many hands"
+      },
+      "keywords": {
+        "en": [
+          "Clear vision",
+          "Collaboration",
+          "Shared craft",
+          "Building together"
+        ]
+      },
+      "summary": {
+        "en": "As a junior architect, you see a clear, simple design for the new village hall: timber, daylight, one big room that can be divided. To make it real, you spend a year working with a carpenter, a heating engineer and a committee of retired farmers who argue about every door. The finished hall is better than your drawing, because so many people shaped it."
+      },
+      "negative": {
+        "en": "Holding a clear idea among many voices can make you defensive. You might fight over every change and wear the team out."
+      },
+      "advice": {
+        "en": "Decide early which two features are essential to your idea, and let the team shape everything else."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your design answers your own taste more than the village's needs, and the farmers sense it. Ask them what they really use a hall for."
+        },
+        "second": {
+          "en": "The team never quite gels, and the carpenter and engineer work against each other. Bring them together for one long meeting with the drawings on the table."
+        },
+        "both": {
+          "en": "The design stays on your screen, and the committee settles for a cheaper prefab. Presenting one clear model at the next village meeting would revive the project."
+        }
+      },
+      "jungian": {
+        "en": "A drawing belongs to one person; a hall belongs to everyone who uses it. Placing your vision inside something larger is part of individuation, becoming whole by meeting what you are not: here the carpenter's hands and the farmers' stubborn sense. Clarity grows richer, not weaker, when other hands touch it, and the hall shows it."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "swords01",
+      "title": {
+        "en": "Shared work brings a sharp insight"
+      },
+      "keywords": {
+        "en": [
+          "Teamwork",
+          "Craft",
+          "A sudden understanding",
+          "Clear direction"
+        ]
+      },
+      "summary": {
+        "en": "For three years you have spent Saturdays with a volunteer team restoring vintage buses at a transport museum, learning welding and wiring from people who have done it for decades. One afternoon, tracing a fault in a 1950s double-decker, you suddenly understand how the whole electrical system fits together. The insight is so clear that you offer to lead the next restoration yourself."
+      },
+      "negative": {
+        "en": "Leading too soon could leave the old hands feeling sidelined, and they hold forty years of knowledge you have only begun to tap."
+      },
+      "advice": {
+        "en": "Lead the next project with the most experienced volunteer as your partner, and keep asking questions as you go."
+      },
+      "reversed": {
+        "first": {
+          "en": "Years of deferring to the team have made you doubt your own judgement, and you almost talk yourself out of the insight. Test it on one circuit and trust what you find."
+        },
+        "second": {
+          "en": "You understand the wiring but hesitate to put yourself forward in a group where seniority matters. Mention it to the museum's coordinator and let the team decide."
+        },
+        "both": {
+          "en": "The Saturdays become routine, the restorations drag and no new understanding comes. Asking the oldest volunteer to walk you through a whole bus, wire by wire, would bring the curiosity back."
+        }
+      },
+      "jungian": {
+        "en": "Long collaborative craft builds understanding below the surface, in the hands before the head. When it suddenly becomes conscious, the ego experiences a moment of clarity that feels like a gift. It is really the result of hundreds of patient Saturdays, and it can grow into leadership if it keeps the humility that came with the apprenticeship."
+      }
+    }
+  ]
+}
