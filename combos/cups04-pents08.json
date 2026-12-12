@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "pents08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "pents08",
+      "title": {
+        "en": "Twenty minutes of scales"
+      },
+      "keywords": {
+        "en": [
+          "Apathy",
+          "Diligent practice",
+          "Routine",
+          "Recovering interest"
+        ]
+      },
+      "summary": {
+        "en": "Since the jazz quartet you played in for a decade broke up, your double bass has stood in the corner gathering dust, and the evenings feel long and empty. A friend suggests twenty minutes of scales every night, nothing more, just to keep your fingers moving. You start reluctantly, and by the third week you notice that you are looking forward to it."
+      },
+      "negative": {
+        "en": "Repetitive practice can feel pointless when your heart is not in it. If you wait to feel inspired before you begin, you may wait a very long time while the calluses soften."
+      },
+      "advice": {
+        "en": "Keep the twenty minutes every night, and once a week play one tune you love purely for the pleasure of it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The practice is partly a way of not thinking about losing the quartet. Let yourself miss the other three as well as practise."
+        },
+        "second": {
+          "en": "You practise so diligently that it becomes another chore on a list. Leave one evening a week for playing badly and freely."
+        },
+        "both": {
+          "en": "You give up the scales after a week and the bass goes back to the corner. Start again with five minutes, which is too short to dread."
+        }
+      },
+      "jungian": {
+        "en": "When the heart is flat, the hands can lead. Jung recognised that disciplined activity can lift the psyche out of apathy, because doing creates feeling as surely as feeling creates doing. Twenty minutes of scales is a small ritual that keeps a door open, so that when interest returns, it finds the fingers ready."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "cups04",
+      "title": {
+        "en": "Diligence that has lost its point"
+      },
+      "keywords": {
+        "en": [
+          "Repetitive work",
+          "Boredom",
+          "Loss of meaning",
+          "Finding purpose"
+        ]
+      },
+      "summary": {
+        "en": "For twelve years you have worked on the line at a car plant in Sunderland, fitting the same dashboard panel every two minutes. You are good at it and rarely make mistakes, but lately the work feels utterly empty. When the union offers a free evening course in engineering design, you shrug and say it is not for you."
+      },
+      "negative": {
+        "en": "Repetitive work can drain interest from the rest of life too. If you dismiss every chance to learn something new, you may feel trapped inside the same two minutes for years to come."
+      },
+      "advice": {
+        "en": "Sign up for the course, even half-heartedly, and give it until Christmas before deciding whether it suits you."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your skill has become a cage you know every bar of. Notice how much you already understand about how a car goes together, and how much more you could learn."
+        },
+        "second": {
+          "en": "The boredom is a signal that something needs to change, not a flaw in your character. Listen to it before it turns sour."
+        },
+        "both": {
+          "en": "You walk off the line one day without a plan and regret it within a month. Explore the course and other options while you still have the wage."
+        }
+      },
+      "jungian": {
+        "en": "Diligent work without meaning can produce a deep flatness, even in someone who does it well. Jung believed the psyche needs a sense of purpose as much as a pay packet, and that a new skill can restore it. The design course is a way of moving from fitting the panel to understanding why it is shaped as it is."
+      }
+    }
+  ]
+}
