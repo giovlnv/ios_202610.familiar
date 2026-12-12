@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands11",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands11",
+      "second": "pents10",
+      "title": {
+        "en": "The joiner's toolbox comes down"
+      },
+      "keywords": {
+        "en": [
+          "News of a carpentry place",
+          "Family stories surfacing",
+          "A great-grandfather's tools",
+          "Your start, their pride"
+        ]
+      },
+      "summary": {
+        "en": "You phone your grandparents with the news that you have a place on a carpentry course, expecting polite interest. Instead your grandfather brings a battered toolbox down from the loft: his father was a joiner, and nobody had mentioned it. Your eager news has opened a family story, and the new start now carries the weight and the warmth of generations."
+      },
+      "negative": {
+        "en": "Family pride can quickly become pressure. If everyone starts expecting you to carry on the joiner's name, you will find it hard to fail, change course or simply enjoy learning."
+      },
+      "advice": {
+        "en": "Use one of the old tools in your first project and tell your grandfather how it went. Keep the course yours by choosing that project yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "You almost did not tell the family, afraid they would find carpentry a strange choice. The toolbox shows they were ready to hear it; share news sooner next time."
+        },
+        "second": {
+          "en": "The family reacts, but each in their own way: some delighted, some dismissive, nobody talking to each other. Tell your grandfather first, separately, and let the rest catch up."
+        },
+        "both": {
+          "en": "The news stays unspoken and the toolbox stays in the loft. Visit your grandparents and ask what their own parents did for work; the story can start there."
+        }
+      },
+      "jungian": {
+        "en": "Projection also works within families: relatives place their own hopes or regrets on the youngest person who shows a sign of them. Your grandfather sees in you the craft his father had and he never took up. That is touching and also heavy. Take the tools gratefully and keep the course for your own reasons, so the hope stays his and the choice stays yours."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "wands11",
+      "title": {
+        "en": "Recording the family's Sunday stories"
+      },
+      "keywords": {
+        "en": [
+          "Sunday lunch, everyone on phones",
+          "Boredom in a full house",
+          "A recorder on the table",
+          "News that gathers people"
+        ]
+      },
+      "summary": {
+        "en": "Every Sunday the whole family gathers at your parents' house, a comfortable ritual where everyone ends up on their phone. One week you put a small recorder on the table and announce a new project: your grandmother Zofia will tell one story per Sunday, and you will keep them all. The settled family life is stirred by an eager idea, and people start leaning in to listen."
+      },
+      "negative": {
+        "en": "Boredom in a secure family can push people towards risky thrills, and your idea could become one more thing to argue about. If it turns into a debate over who tells it right, Zofia stops talking."
+      },
+      "advice": {
+        "en": "Ask Zofia which story she wants to tell first and let her choose. Keep the recordings short and share each one in the family chat."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family bond is thinner than the ritual suggests, with old quarrels under the politeness. Expect resistance to the recorder and start with the one or two people who are keen."
+        },
+        "second": {
+          "en": "The idea arrives, but you lose interest after two Sundays. Set a modest goal of five stories and finish it before planning anything bigger."
+        },
+        "both": {
+          "en": "Sundays stop happening and nobody suggests anything new. Invite Zofia for tea on her own, record one story, and send it round."
+        }
+      },
+      "jungian": {
+        "en": "Families carry a shadow too, the feelings and facts nobody mentions at the table. In yours it is boredom, and probably a few stories that were never told. Zofia's recordings will bring some of that out, which is part of their value. Let the family hear the awkward ones as well; a household that can listen to its shadow stays more connected than one that hides it."
+      }
+    }
+  ]
+}
