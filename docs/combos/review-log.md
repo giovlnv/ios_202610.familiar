@@ -31,7 +31,7 @@ Style guide rules (`style-guide.md`), plus what the qwen files got wrong most of
 | majors × majors | 231 (`m..-m..`) | claude, reviewed by claude | batches 1–9 + cross-batch pass (commits up to c5424e8) |
 | qwen pass 1 | 908, see below | claude | first review of the qwen files present on 10/12/2026 |
 | qwen pass 2 | 162 + 1 sample, see below | claude | the rest of the qwen run up to 11/12 00:25: 107 old-prompt, 55 new-prompt files |
-| claude pass | 269 leftovers + new pairs, see below | claude, reviewed by a separate claude read | review batches 1–9, then claude batches 1–28 (wands03–wands14, then cups01–cups04) on combos-claude, PR #30 |
+| claude pass | 269 leftovers + new pairs, see below | claude, reviewed by a separate claude read | review batches 1–9, then claude batches 1–34 (wands03–wands14, then cups01–cups10) on combos-claude, PR #30 |
 
 ### qwen pass 1 (10/12/2026)
 
@@ -120,7 +120,9 @@ Left open: four titles repeated across files from earlier passes (m08/m14-swords
 Mars chose Claude, not qwen, to write the remaining pairs. Every file here is `"by": "claude"`, written from scratch (no qwen text), English only.
 
 - **Review batches 1–9:** the 269 Claude-written files an earlier run left uncommitted (245 unreviewed, 7 failing the validator), reviewed against "what the review checks" above and committed.
-- **Claude batches 1–28:** new pairs, about 25–30 per batch, grouped by first card (wands03 … wands14 and cups01 … cups04 so far; 727 new pairs, 702 still missing). Each batch is written (by the lead or a helper), then given a separate review read before `"reviewed": true`, then the validator and `combo_style.py` hints, then committed. Batches 1–23 were read by a different Claude instance; batches 24–28 were written and then re-read by the lead alone, because the run's helper budget was spent, so they are the ones most worth a spot check.
+- **Claude batches 1–28:** new pairs, about 25–30 per batch, grouped by first card (wands03 … wands14 and cups01 … cups10 so far; 934 new pairs, 495 still missing). Each batch is written (by the lead or a helper), then given a separate review read before `"reviewed": true`, then the validator and `combo_style.py` hints, then committed. Batches 1–23 were read by a different Claude instance; batches 24–28 were written and then re-read by the lead alone, because the run's helper budget was spent, so they are the ones most worth a spot check.
+
+- **Claude batches 29–34 (12/12/2026):** cups05 … cups10, 207 files. Each batch was written by one Claude and read by another: cups05, cups06 and cups09 were written by a helper and read by the lead; cups07, cups08 and cups10 were written by the lead and read by a helper. The reads of helper drafts mostly stripped name-drops ("Jung called…", "in Jung's sense", "Jungians call"), about 35 per batch, which are now banned in the writer brief. The reads of the lead's drafts mostly fixed opener templates (27 of 32 Ten of Cups `reversed.first` lines opened "The family…"; "You stay" opened 23 Eight of Cups `both` lines), thin second readings and repeated "leave the job to find meaning" stories (about 25 of 68 Eight of Cups readings, now given other things to leave: a chess circuit, a church, a forum, a degree).
 
 What the separate review read fixed most often in Claude's own drafts:
 
