@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents05",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents05",
+      "second": "pents11",
+      "title": {
+        "en": "Bookkeeping from library books"
+      },
+      "keywords": {
+        "en": [
+          "A tight month again",
+          "Free books, free time",
+          "A new skill discovered",
+          "Need that turns to study"
+        ]
+      },
+      "summary": {
+        "en": "Between cleaning jobs that barely cover the rent, you have plenty of time and no money, and the library is warm and free. You borrow a bookkeeping guide almost by accident and find that the columns calm you. Three months later you are doing the accounts for the charity shop on your road, unpaid for now, but with a reference and a skill you did not know you had."
+      },
+      "negative": {
+        "en": "Getting used to scarcity can make the new skill feel like a hobby you have no right to, so you never ask to be paid for it."
+      },
+      "advice": {
+        "en": "Ask the library about a free certificate course in bookkeeping, and put a modest price on your next set of accounts."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship was partly a habit of saying no to yourself. Notice how quickly the study changed your mood, and let that guide the next step."
+        },
+        "second": {
+          "en": "You get so careful about doing it perfectly that you never finish a set of accounts. Do the charity shop's books by the deadline, imperfect if necessary."
+        },
+        "both": {
+          "en": "The guide goes back unread and the tight months continue. Borrow it again this week and do one exercise a day with a pencil."
+        }
+      },
+      "jungian": {
+        "en": "The inferior function is the way of meeting the world you use least, and it often carries surprising life when you finally turn to it. If you always thought of yourself as hopeless with figures, sensation, the patient handling of facts, was that function. Hardship forced you near it, and finding pleasure in columns of numbers is a sign that a neglected part of you is waking up."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "pents05",
+      "title": {
+        "en": "A trading course costs dear"
+      },
+      "keywords": {
+        "en": [
+          "Fascinated by markets",
+          "A course promising quick returns",
+          "Savings spent on hope",
+          "Asking for advice in time"
+        ]
+      },
+      "summary": {
+        "en": "You got hooked on the idea of investing after a few podcasts, and spent most of your savings on an online trading course with a charming tutor and screenshots of big wins. Six months later the account is down by two thirds. Rent is tight, and you are ashamed to tell your sister, who warned you, or anyone at all."
+      },
+      "negative": {
+        "en": "False hopes can turn into a stubborn refusal to admit the loss, and you keep trading to win it back while the hardship deepens."
+      },
+      "advice": {
+        "en": "Stop trading for now, book a free session with a debt adviser, and tell one person you trust exactly what happened."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your interest in investing was more about escaping a dull job than about markets. Name that, and find a safer way to feel excited."
+        },
+        "second": {
+          "en": "Stopping now leaves enough savings to cover the rent. Pause, and if you trade again, do it later with sums you can afford to lose."
+        },
+        "both": {
+          "en": "Shame shuts down the learning and the admitting, and the account sits frozen. Telling your sister would ease the shame and open real options."
+        }
+      },
+      "jungian": {
+        "en": "The puer is the youthful spirit of the psyche, charming and quick, always one step from a grand future. It found a perfect partner in the course's promises of easy returns. Bringing it down to earth does not mean killing its curiosity; it means putting that eagerness into slow learning, with small sums, where mistakes cost a lesson rather than a home."
+      }
+    }
+  ]
+}

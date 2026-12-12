@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents03",
+    "pents08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents03",
+      "second": "pents08",
+      "title": {
+        "en": "One sauce a hundred times"
+      },
+      "keywords": {
+        "en": [
+          "A place in a famous kitchen",
+          "Glamour gives way to practice",
+          "The same task daily",
+          "Learning from the inside"
+        ]
+      },
+      "summary": {
+        "en": "You get a place in the kitchen brigade of a restaurant you have admired for years, and the first week feels like being picked for a national team. Then the head chef puts you on one veal stock and nothing else. For three months you make it every morning, tasting, adjusting, starting again, until one day she nods without saying a word."
+      },
+      "negative": {
+        "en": "If you joined for the name on your apron, the repetition will feel like a demotion, and you will rush the stock to get to the dishes that get noticed."
+      },
+      "advice": {
+        "en": "Keep a small notebook of what you change in the stock each morning and why; let the progress be something you can see."
+      },
+      "reversed": {
+        "first": {
+          "en": "The brigade is less of a team than you hoped, more shouting than teaching. Find one cook who will show you things, and learn from them."
+        },
+        "second": {
+          "en": "You make the stock by rote, with no curiosity, and it never improves. Taste it as if it were the first time and change one thing."
+        },
+        "both": {
+          "en": "The excitement has gone and the practice has gone flat, and you are counting shifts. Ask the head chef what the next skill to earn is, and aim at that."
+        }
+      },
+      "jungian": {
+        "en": "The psyche tends to balance itself through compensation: when the conscious attitude leans one way, something pulls the other. Your excitement at being chosen was all glory; the endless stock is its counterweight, bringing you down to the floor of the craft. Taking the dull mornings seriously turns a borrowed prestige into a skill that is really yours."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "pents03",
+      "title": {
+        "en": "Letters at the kitchen table"
+      },
+      "keywords": {
+        "en": [
+          "Practice nobody sees",
+          "A quiet private discipline",
+          "A museum comes asking",
+          "From the table to a team"
+        ]
+      },
+      "summary": {
+        "en": "For two years you have practised calligraphy alone in the evenings, filling pad after pad with the same capital letters until your hand stopped shaking. You never showed anyone except a few followers online. Then the town museum emails: they are relettering their gallery labels by hand, and the designer wants you on the team that does it."
+      },
+      "negative": {
+        "en": "Solitary practice can make you so private about your skill that you turn down the first real chance to use it alongside other people."
+      },
+      "advice": {
+        "en": "Reply to the museum, ask to see the designer's brief, and bring three sample labels to the first meeting rather than apologising for being an amateur."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your practice has been more about perfect pages than about learning, and you are afraid of mistakes in public. Let the museum's deadline loosen that."
+        },
+        "second": {
+          "en": "You join the team but keep your head down and copy the designer's style instead of offering yours. Show them one alphabet of your own."
+        },
+        "both": {
+          "en": "The pads have gathered dust and the museum email sits unanswered. Write one line of letters tonight, then answer the email while your hand still remembers."
+        }
+      },
+      "jungian": {
+        "en": "Repeating the same letters night after night works like a mandala, a circle the mind draws around a centre to steady itself. The practice was never only about calligraphy; it was a way of gathering yourself. The museum's invitation tests whether that inner order can hold up among other people, and it usually can, once you stop hiding it."
+      }
+    }
+  ]
+}

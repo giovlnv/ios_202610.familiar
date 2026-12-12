@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents03",
+    "pents09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents03",
+      "second": "pents09",
+      "title": {
+        "en": "A chair of your own"
+      },
+      "keywords": {
+        "en": [
+          "Years in a busy salon",
+          "Skill learnt among others",
+          "Setting up alone",
+          "Independence that was earned"
+        ]
+      },
+      "summary": {
+        "en": "You spent nine years cutting hair in a busy salon, learning from the senior stylists and building a loyal list of clients. Last month you converted the spare room into a small studio with one chair and a booking app. Your diary is full, you set your own hours, and for the first time you can see exactly what your skill is worth."
+      },
+      "negative": {
+        "en": "Independence can turn into carelessness once there is no team around you: late starts, skipped training, and clients quietly drifting back to the salon."
+      },
+      "advice": {
+        "en": "Keep one habit from the salon that made you good, such as the Monday technique hour, and set it in your own calendar as firmly as a client."
+      },
+      "reversed": {
+        "first": {
+          "en": "You left the salon before you had really learnt the harder cuts. Book a short course now, so the independence rests on solid skill."
+        },
+        "second": {
+          "en": "The studio is running, but you let the discipline slip and the bookings thin out. Treat Monday morning as a working day, not a lie-in."
+        },
+        "both": {
+          "en": "You half-leave the salon and half-start the studio, doing neither properly. Pick a date for the move, and tell your clients in person."
+        }
+      },
+      "jungian": {
+        "en": "Individuation means becoming more fully yourself, and it often involves stepping out of the group that formed you. The salon taught you the craft; the studio asks whether you can carry it alone. The gift is a quiet pride in standing on your own; the risk is mistaking isolation for freedom and losing the discipline the team once supplied."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "pents03",
+      "title": {
+        "en": "Building a house for two"
+      },
+      "keywords": {
+        "en": [
+          "A contented single home",
+          "Love asks for shared plans",
+          "Two sets of skills",
+          "Self-reliance learns teamwork"
+        ]
+      },
+      "summary": {
+        "en": "Fifteen years of living alone have given you a home run exactly your way, everything chosen and paid for by you. Now your partner of two years proposes buying a plot together and building a timber house, your knack for budgets and their eye for design. Saying yes means letting someone else's taste into rooms you have always decided alone."
+      },
+      "negative": {
+        "en": "Long self-reliance can make every joint decision feel like a loss, so you end up controlling the budget and leaving your partner with no real say."
+      },
+      "advice": {
+        "en": "Draw the plan together on paper, and give your partner the final word on two rooms while you take the final word on the money."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your independence was partly a defence against being let down again. Admit that to your partner before you sign anything."
+        },
+        "second": {
+          "en": "You agree to build but then do everything yourself, from planning to paint, and your partner feels like a guest. Hand over real decisions."
+        },
+        "both": {
+          "en": "You talk about the house for months and nobody calls the architect. Spend one Sunday looking at plots together, with no commitment, and see what stirs."
+        }
+      },
+      "jungian": {
+        "en": "Holding the tension of opposites means keeping two true things in view without dropping one: you love your own space, and you want a shared one. Resolving it early, by giving in or by refusing, would be easier. Staying with the discomfort through the planning is what lets a third shape appear, a house with room in it for both of you."
+      }
+    }
+  ]
+}

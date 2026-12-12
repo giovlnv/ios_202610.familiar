@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents03",
+    "pents04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents03",
+      "second": "pents04",
+      "title": {
+        "en": "The recipe nobody else may touch"
+      },
+      "keywords": {
+        "en": [
+          "Success made together",
+          "Guarding the formula",
+          "Partners pushed aside",
+          "Control after collaboration"
+        ]
+      },
+      "summary": {
+        "en": "You and two friends started a dumpling pop-up in the old market hall, each bringing a skill: you the dough, one the sauces, one the bookings. Two years of Saturday queues later, you quietly register the recipe in your own name and start making every decision alone. The thing you built as three is turning into something you guard as one."
+      },
+      "negative": {
+        "en": "Fear of losing what the team made can turn into pettiness, so you end up owning a recipe that nobody wants to cook with you any more."
+      },
+      "advice": {
+        "en": "Sit down with both partners, say what you are afraid of losing, and write the agreement together instead of registering it behind their backs."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collaboration was never quite equal; you did most of the cooking and resented it in silence. Say so openly before you start locking things up."
+        },
+        "second": {
+          "en": "Instead of grabbing control, you swing the other way and refuse to claim any credit at all. Ask for your fair share in writing, no more and no less."
+        },
+        "both": {
+          "en": "The pop-up stays shut while nobody wants to talk about who owns what. A neutral friend chairing one honest meeting is enough to get the stoves lit again."
+        }
+      },
+      "jungian": {
+        "en": "Pride in good shared craft has a shadow: the grasping wish to be the only one who matters, which you would never admit to. It shows up as paperwork done alone and decisions taken without asking. Seeing that wish as yours, and not as prudence, lets you protect the business without shutting out the two people who made it with you."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "pents03",
+      "title": {
+        "en": "Sharing the only key"
+      },
+      "keywords": {
+        "en": [
+          "Knowledge kept close",
+          "Indispensable at a cost",
+          "A colleague who asks",
+          "Hoarding turned into teamwork"
+        ]
+      },
+      "summary": {
+        "en": "For six years you have been the only person in the office who understands the old payroll system, and you have liked it that way: nobody can replace you. Then a new colleague asks, politely and twice, to learn it. You agree, and within a month the two of you are rebuilding the whole process together, better than you ever managed alone."
+      },
+      "negative": {
+        "en": "If you keep the know-how to yourself for safety, you become the bottleneck everyone resents, and the colleague who wanted to help goes elsewhere."
+      },
+      "advice": {
+        "en": "Write down one part of what only you know and teach it to the colleague who asked, starting with the bit you are proudest of."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your grip on the system is looser than you pretend; you have forgotten half of how it works. Admitting that makes the teaching easier, not harder."
+        },
+        "second": {
+          "en": "You share the knowledge but then do the rebuild half-heartedly, settling for a patch that works well enough. Give the new process your real skill."
+        },
+        "both": {
+          "en": "Nobody is learning anything and the system creaks on as before, with you as its nervous keeper. Book two afternoons in the diary to start the handover."
+        }
+      },
+      "jungian": {
+        "en": "Being the only one who knows has grown into a small complex, a knot of feeling around being needed that tightens whenever someone asks a question. It keeps you safe and lonely at once. When you let the colleague in, the knot loosens and you find you are valued for what you can build with others, not for what you withhold."
+      }
+    }
+  ]
+}
