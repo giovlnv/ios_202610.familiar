@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups08",
+    "swords14"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups08",
+      "second": "swords14",
+      "title": {
+        "en": "A searcher meets a fair judge"
+      },
+      "keywords": {
+        "en": [
+          "Walking away",
+          "Seeking guidance",
+          "Firm counsel",
+          "Deciding with care"
+        ]
+      },
+      "summary": {
+        "en": "Halfway through a nursing degree you walk out, after a year of quiet unhappiness on the wards, unsure what comes next. An old teacher, now retired from the bench, agrees to meet you. Over three long lunches she asks hard, fair questions, and by the end you know you want to study social policy rather than drift."
+      },
+      "negative": {
+        "en": "Strong counsel can replace your own search. You may follow the teacher's advice so closely that you end up living her idea of your life."
+      },
+      "advice": {
+        "en": "Take notes from the lunches, then spend a week alone deciding which parts of the advice truly fit you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The course still has you: the uniform hangs in the wardrobe, and you feel guilty each time a classmate posts from placement. Settle that first, or the guilt will steer every plan."
+        },
+        "second": {
+          "en": "The counsel turns cold and a little self-serving, steering you towards her own old field, and you sense it. Trust your own judgement over hers on that point."
+        },
+        "both": {
+          "en": "Too proud to ask anyone, you drift from week to week without direction. One honest lunch with someone whose judgement you respect would give the search a shape."
+        }
+      },
+      "jungian": {
+        "en": "The wise old figure, an archetype found in many stories, appears when the ego is lost and needs orientation. The teacher's questions help you think clearly. The risk is projection, handing her the authority that belongs to your own inner judge, so use her questions and keep the answers yours."
+      }
+    },
+    {
+      "first": "swords14",
+      "second": "cups08",
+      "title": {
+        "en": "Leaving the seat of judgement"
+      },
+      "keywords": {
+        "en": [
+          "Authority",
+          "Stern responsibility",
+          "Disillusion",
+          "A quieter search"
+        ]
+      },
+      "summary": {
+        "en": "For fifteen years you have chaired the disciplinary panel of a professional body, known for fairness and firmness. Lately the cases feel like an endless queue of human failure, and you find yourself longing for something with more warmth. You decide not to stand again and begin looking for voluntary work with young people."
+      },
+      "negative": {
+        "en": "Leaving a position of authority can leave a vacuum. The panel will struggle for a while, and you may miss the respect more than you expect."
+      },
+      "advice": {
+        "en": "Help recruit and train your successor, then give yourself a few months before committing to anything new."
+      },
+      "reversed": {
+        "first": {
+          "en": "Lately your rulings have been more weary than fair, and part of the wish to leave is shame about that. Admit it to yourself before you go, so it does not follow you."
+        },
+        "second": {
+          "en": "You announce you are going but keep a seat as adviser, unable to let go of control. Step back fully and let your successor make their own mistakes."
+        },
+        "both": {
+          "en": "Colder and more tired with each hearing, you carry on and the longing goes quiet. Spend one afternoon at a youth project as a visitor, with no role and no file, and notice how you feel."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the old judge in the psyche, keeps order but can grow rigid and joyless. Leaving the seat of judgement makes room for warmth and feeling, the qualities the role had pushed aside. The search that follows, such as mentoring teenagers in trouble, is for a way to serve fairness with heart rather than with a rulebook."
+      }
+    }
+  ]
+}

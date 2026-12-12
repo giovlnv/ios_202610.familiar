@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups08",
+    "swords07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups08",
+      "second": "swords07",
+      "title": {
+        "en": "Slipping away without a word"
+      },
+      "keywords": {
+        "en": [
+          "A secret departure",
+          "Strategy",
+          "Avoiding confrontation",
+          "Alone with the choice"
+        ]
+      },
+      "summary": {
+        "en": "You have decided to leave the band you co-founded, but instead of telling the others, you quietly line up a new project and stop answering the group chat. It feels clever and painless. Then the drummer finds out from a mutual friend, and the silence you chose turns into a story about you."
+      },
+      "negative": {
+        "en": "Leaving in secret saves you one hard conversation and costs you many. Old friends may remember the way you left longer than anything you made together."
+      },
+      "advice": {
+        "en": "Call the drummer and the singer this week, tell them plainly why you are going, and accept that it will be awkward."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have not really decided to leave; the secrecy is a way of keeping both options. Be honest with yourself first."
+        },
+        "second": {
+          "en": "You plan the exit carefully but cannot bring yourself to do it, staying on while plotting. Either tell them or stop the plans."
+        },
+        "both": {
+          "en": "Resentful and scheming, you keep playing in the band, and every rehearsal gets colder. One honest meeting over a drink could clear the air for everyone."
+        }
+      },
+      "jungian": {
+        "en": "Leaving in secret lets the shadow choose for you: the side of yourself you would rather not see, here the coward who slips out to avoid a hard conversation. It feels clever, but it treats people as obstacles. Facing the others, even badly, lets you take your leave as a whole person, so that coward does not follow you into the next band."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "cups08",
+      "title": {
+        "en": "Clever workarounds, then the exit"
+      },
+      "keywords": {
+        "en": [
+          "Quiet strategy",
+          "Working alone",
+          "Seeing it is pointless",
+          "Going for good"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have been quietly working around your manager's poor decisions at the logistics depot, rerouting orders and fixing rotas before anyone notices. It works, and it wears you out. One night shift you realise the cleverness itself is the problem: you are propping up a system you no longer believe in, so you start looking for other work."
+      },
+      "negative": {
+        "en": "Working around people in secret makes you indispensable and invisible at once. When you go, the depot may stumble, and some will blame you for the mess you were hiding."
+      },
+      "advice": {
+        "en": "Write down every workaround you have been doing and give the list to your manager, so the problems are finally seen, whatever you decide."
+      },
+      "reversed": {
+        "first": {
+          "en": "The scheming was less effective than you thought, and some of the fixes caused new trouble. Look honestly at what happened before you tell yourself you held the place up."
+        },
+        "second": {
+          "en": "The wish to go is clear, but pride keeps you patching, unwilling to admit the problems beat you. Say out loud, to one person, what you can no longer fix."
+        },
+        "both": {
+          "en": "More tired and secretive every month, you keep patching the depot alone. Stop one workaround on purpose and let the problem show; what happens next will tell you where you stand."
+        }
+      },
+      "jungian": {
+        "en": "Being the one who secretly holds the depot together is a quiet inflation, the ego swelling into a role bigger than any person can carry. It achieves a great deal at the cost of isolation, and it hides the real problem from the people who could fix it. Whatever you do next, let that part rest and practise asking for help in the open."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups08",
+    "pents09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups08",
+      "second": "pents09",
+      "title": {
+        "en": "A rent paid by you"
+      },
+      "keywords": {
+        "en": [
+          "Walking away",
+          "Self-reliance",
+          "A home built alone",
+          "Quiet contentment"
+        ]
+      },
+      "summary": {
+        "en": "You end a long, comfortable dependency on your parents, who have paid your rent and planned your weekends well into your thirties. The first year alone is frugal and uncertain. By the second you have a small flat you pay for yourself, a balcony of herbs and a routine you chose, and a pride you never felt when everything was given."
+      },
+      "negative": {
+        "en": "Hard-won independence can turn into refusing all help. You may push your parents away so firmly that they feel punished for loving you."
+      },
+      "advice": {
+        "en": "Invite your parents to dinner in your flat, and let them see the life you built without letting them run it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Anger more than growth carried you out, and the independence is partly defiance. Make peace with why you needed to go."
+        },
+        "second": {
+          "en": "The new life is solitary to the point of loneliness, and the contentment is thin. Add one regular social commitment to the week."
+        },
+        "both": {
+          "en": "Half dependent and half resentful, you can neither leave nor settle. A frank talk with your parents about money would clear the way."
+        }
+      },
+      "jungian": {
+        "en": "Leaving the parental home is the hero's oldest task in the stories, and when it is delayed it can still be taken later. Paying your own rent is that departure made real, and the pride you feel is the ego standing on its own ground. The risk is over-insistence on independence; real self-reliance includes the freedom to accept help without losing yourself."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "cups08",
+      "title": {
+        "en": "A lovely cottage that echoes"
+      },
+      "keywords": {
+        "en": [
+          "Comfort earned alone",
+          "Polished solitude",
+          "Quiet emptiness",
+          "Searching for company"
+        ]
+      },
+      "summary": {
+        "en": "Over ten years you have built a beautiful independent life: a renovated cottage, a translation business run from the spare room, weekends of reading and long walks. Lately the silence that once felt like luxury has begun to echo. You catch yourself browsing community choirs, residential courses, a co-housing scheme two counties away, anything with other people and a shared purpose."
+      },
+      "negative": {
+        "en": "The search can become a restless shopping for belonging, where you sign up for six groups and commit to none. Then the echo follows you from one introduction to the next."
+      },
+      "advice": {
+        "en": "Choose one community, perhaps the choir that meets nearest, and promise it a full year before you judge whether you belong."
+      },
+      "reversed": {
+        "first": {
+          "en": "Some of the independence was a defence against old hurts, and the longing now points straight at them. Look gently at what the solitude was protecting you from."
+        },
+        "second": {
+          "en": "The longing is there, but you stay home and tell yourself you are perfectly content. Say yes to the next invitation that arrives, whatever it is."
+        },
+        "both": {
+          "en": "The cottage grows quieter and the longing fades into resignation, and you stop answering the phone. A friend coming to stay for a weekend could remind you what company feels like."
+        }
+      },
+      "jungian": {
+        "en": "Self-sufficiency is a real achievement, but the psyche is also made for relationship. The echo in the cottage is your extraverted side, the part that comes alive turned outward among people, left unfed by years of happy introversion. Leaving the solitary life even partly, one evening a week, completes what independence began instead of undoing it."
+      }
+    }
+  ]
+}
