@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents01",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents01",
+      "second": "pents10",
+      "title": {
+        "en": "New money for an old firm"
+      },
+      "keywords": {
+        "en": [
+          "A new idea",
+          "Three generations",
+          "Fresh capital",
+          "Building to last"
+        ]
+      },
+      "summary": {
+        "en": "Your family has run a fabric wholesale business in Leicester since your grandfather's time, slowly shrinking. You win a regional innovation award of fifteen thousand pounds for an online ordering system you built in the evenings. At Sunday lunch you show your father the certificate, and for once he asks you to explain it."
+      },
+      "negative": {
+        "en": "New money in an old family firm can stir rivalry: your uncle resents the attention and the award becomes a fight about who leads next."
+      },
+      "advice": {
+        "en": "Present the plan formally to the whole family, with figures, and ask your uncle to oversee one part of it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The award is smaller than the hopes now pinned on it; fifteen thousand will not save the business alone. Say so early."
+        },
+        "second": {
+          "en": "The family takes the money but not the idea, spending it on the old loading-bay roof. Ring-fence it for what it was given for."
+        },
+        "both": {
+          "en": "You keep the award quiet and the firm keeps shrinking. Show the plan to one family member who might listen, and start there."
+        }
+      },
+      "jungian": {
+        "en": "Your father runs the firm by sensation, the function that trusts what can be counted on the shelves; you came to it by intuition, seeing a system nobody had built. His question at lunch is the first time those two ways of knowing have spoken across the table. Offering your system as a contribution to the old firm rather than a takeover lets his counting check your leap, and your leap renew his counting."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "pents01",
+      "title": {
+        "en": "An inheritance put to new use"
+      },
+      "keywords": {
+        "en": [
+          "Family money",
+          "A sense of duty",
+          "A first venture",
+          "Making it your own"
+        ]
+      },
+      "summary": {
+        "en": "Your grandmother leaves each grandchild twenty thousand pounds, with a note asking you to build something that lasts. Your cousins buy cars. You use yours to put down a deposit on a lease for a small picture-framing workshop in Bradford, and paint her initials above the door."
+      },
+      "negative": {
+        "en": "Family money can carry family expectation, so that every decision feels like it must honour the dead, and you cannot take an ordinary risk."
+      },
+      "advice": {
+        "en": "Write down what you think she meant by lasting, then run the workshop by your own judgement and not her imagined voice."
+      },
+      "reversed": {
+        "first": {
+          "en": "The legacy was less clear than the note suggests; your parents think it should have gone into a pension. Listen, then decide."
+        },
+        "second": {
+          "en": "The workshop opens but you spend nothing more, afraid of wasting her gift. Invest in one good tool and a proper sign."
+        },
+        "both": {
+          "en": "The money sits in a savings account while you agonise. Visit three premises before the end of the month and choose one."
+        }
+      },
+      "jungian": {
+        "en": "An inheritance can bind as well as free. Her note calls up the wise old woman, the inner figure who seems to know what you ought to do, and it is easy to let that imagined voice run the workshop. Making it your own, her initials above the door but your judgement inside, honours the line without being ruled by it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords14",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords14",
+      "second": "pents03",
+      "title": {
+        "en": "The foreman who judges the work"
+      },
+      "keywords": {
+        "en": [
+          "Exacting standards",
+          "A restoration team",
+          "Fair criticism",
+          "Craft lifted by judgement"
+        ]
+      },
+      "summary": {
+        "en": "You lead the team restoring the Victorian bandstand in the park, known for your exacting eye and blunt verdicts. When the young blacksmith's first railings come in uneven, you tell her exactly why, in front of nobody, and show her what the original maker did. Her next batch is the best work on the site, and the whole team starts asking for your eye."
+      },
+      "negative": {
+        "en": "Sharp judgement can freeze a team if every piece is met with a verdict. People stop trying new things when they expect only correction."
+      },
+      "advice": {
+        "en": "Praise one piece of good work out loud at each site meeting, and keep the hard criticism for one-to-one talks."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your standards have turned into arrogance; you redo other people's work instead of teaching them. Stop, and explain instead."
+        },
+        "second": {
+          "en": "The team takes your criticism too much to heart and stops taking any risk. Ask each person to try one new thing on the next section."
+        },
+        "both": {
+          "en": "Criticism turns to sniping and the work slows to a crawl. Call the team together, admit your part, and agree how feedback will be given."
+        }
+      },
+      "jungian": {
+        "en": "An exacting mind serves the craft of others when it judges the work and not the person. Showing the blacksmith what the Victorian maker did puts the standard outside you both, in the railings themselves, which is fairer than a verdict from above. The risk is a critic who cannot praise, and a team led that way stops taking the risks good restoration needs."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "swords14",
+      "title": {
+        "en": "Craftspeople need a fair arbiter"
+      },
+      "keywords": {
+        "en": [
+          "A woodworking co-operative",
+          "A dispute over credit",
+          "Someone to judge",
+          "Fairness restores the team"
+        ]
+      },
+      "summary": {
+        "en": "The woodworking co-operative you belong to has split over who gets the credit and the fee for a church screen made by four members. Everyone turns to you, the one known for fairness, to judge. You hear each person separately, look at the work, and divide the fee by hours and by skill, with your reasons written down."
+      },
+      "negative": {
+        "en": "Acting as judge among peers can leave you isolated. If your ruling is seen as favouring one side, the co-operative may split anyway."
+      },
+      "advice": {
+        "en": "Share your reasoning with all four members at once, and ask the co-operative to agree a rule for future joint work."
+      },
+      "reversed": {
+        "first": {
+          "en": "The team was never really united; old rivalries were there before the screen. Name them, gently, before you rule."
+        },
+        "second": {
+          "en": "Your ruling is too rigid, counting hours to the minute and ignoring the design work. Include judgement of quality as well as time."
+        },
+        "both": {
+          "en": "Nobody accepts the ruling and you withdraw, hurt. Ask an outside craftsman to review it, and stay in the conversation."
+        }
+      },
+      "jungian": {
+        "en": "A team doing fine work together still needs a way to settle disputes, and a fair mind can be that. The four functions show it: thinking weighs the hours, but feeling must also weigh the craft and the people. A judgement that includes both is one the team can live with."
+      }
+    }
+  ]
+}

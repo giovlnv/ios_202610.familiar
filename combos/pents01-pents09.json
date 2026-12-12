@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents01",
+    "pents09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents01",
+      "second": "pents09",
+      "title": {
+        "en": "Means of your own"
+      },
+      "keywords": {
+        "en": [
+          "A first home",
+          "Independence",
+          "Quiet pleasure",
+          "Earned comfort"
+        ]
+      },
+      "summary": {
+        "en": "After years of renting rooms, you buy a small flat with a balcony in Leith, the deposit saved from eight years of nursing shifts. The first evening you sit on the balcony with a glass of wine and watch the gulls, and realise nobody can tell you to leave."
+      },
+      "negative": {
+        "en": "Hard-won independence can turn defensive, so that you guard the flat as a fortress and stop letting people into it."
+      },
+      "advice": {
+        "en": "Enjoy the flat on your own terms, and invite one friend for supper within the first month."
+      },
+      "reversed": {
+        "first": {
+          "en": "The flat is less secure than you hoped; the service charges are higher than you budgeted. Check the accounts before you settle in."
+        },
+        "second": {
+          "en": "You move in but keep living as if you rent, nothing on the walls. Hang one picture this week."
+        },
+        "both": {
+          "en": "The joy and the safety both stay out of reach while you keep counting the mortgage. Sit on the balcony one evening without your phone and let the place be yours."
+        }
+      },
+      "jungian": {
+        "en": "A home of your own can work like a mandala, an image of the self with a centre and a boundary: what you keep inside it and whom you let in both say who you are. Eight years of shifts built these walls, and the risk is that the boundary hardens into a moat. The balcony, open to the gulls and the street, is the part that keeps the circle from closing."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "pents01",
+      "title": {
+        "en": "Comfort you choose to share"
+      },
+      "keywords": {
+        "en": [
+          "A settled life",
+          "Ease and plenty",
+          "A new venture",
+          "Sharing the gift"
+        ]
+      },
+      "summary": {
+        "en": "You retired early from engineering with a good pension and a house paid off. This year you offer your skills free to a charity that builds wheelchair ramps, and within months you are running their workshop on Thursdays. Your comfortable life has found something to carry."
+      },
+      "negative": {
+        "en": "Comfort shared from a height can become patronising, the expert who arrives to fix things and never listens."
+      },
+      "advice": {
+        "en": "Ask the charity's longest-serving volunteer what they need before you change anything in the workshop."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your comfort is less solid than it looks; the pension has been hit by fees you did not notice. Check it before you give more time."
+        },
+        "second": {
+          "en": "You start the work but treat it as a hobby, leaving when it bores you. Commit to a fixed day."
+        },
+        "both": {
+          "en": "You stay at home with the crossword and the offer never gets made. Ring the charity and ask to visit the workshop on a Thursday."
+        }
+      },
+      "jungian": {
+        "en": "Years of easy comfort can call up compensation, the psyche's push against a life grown one-sided: the free weeks start to feel flat, and an urge to be useful arrives. The charity's workshop answers that urge with skills you already own. Listening to the longest-serving volunteer first keeps the engineer's habit of fixing from drowning out what the ramps are actually for."
+      }
+    }
+  ]
+}

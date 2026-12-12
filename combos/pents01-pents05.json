@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents01",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents01",
+      "second": "pents05",
+      "title": {
+        "en": "Locked out of what you need"
+      },
+      "keywords": {
+        "en": [
+          "A comfortable start",
+          "Cold outside",
+          "A door closed",
+          "Asking at another door"
+        ]
+      },
+      "summary": {
+        "en": "Your plan for a laundrette with a mending counter won a bank's start-up prize last spring, and you felt untouchable. Now the bank has declined the loan you were counting on, the landlord wants a deposit you do not have, and you stand outside the empty unit in the rain, peering in at the row of machines you had already pictured."
+      },
+      "negative": {
+        "en": "Rejection after early success can make you bitter, blaming the bank and refusing to knock on any other door. Pride then keeps you outside longer than the bank did."
+      },
+      "advice": {
+        "en": "Ask the bank exactly why they said no, then take the answer to a community lender or a credit union."
+      },
+      "reversed": {
+        "first": {
+          "en": "The early win was thinner than it felt: the prize was publicity, not capital, and you planned as if it were money in the bank. Build the next budget from what you actually hold."
+        },
+        "second": {
+          "en": "The setback is less final than it feels: the bank said not yet, not never. Read the letter again before you give up."
+        },
+        "both": {
+          "en": "You stay outside the door and stop asking anyone at all, while the idea slowly goes cold. Book one meeting with a business adviser this month."
+        }
+      },
+      "jungian": {
+        "en": "The shadow side of good fortune is the belief that it was earned and will last. The prize fed that belief, and the bank's refusal shows its edge: you are as exposed as anyone. Standing in the rain without self-pity, you can find out what the plan really needs and ask for it humbly."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "pents01",
+      "title": {
+        "en": "A grant in a lean winter"
+      },
+      "keywords": {
+        "en": [
+          "A real opportunity",
+          "Money that is short",
+          "Doubting you deserve it",
+          "Taking the help"
+        ]
+      },
+      "summary": {
+        "en": "You have been out of work since the furniture factory closed, counting coins for the gas meter. Then a letter comes: the council's enterprise scheme will give you three thousand pounds to start the sign-painting business you mentioned once at the job centre. Your first thought is that someone has made a mistake."
+      },
+      "negative": {
+        "en": "Hardship can teach you to expect nothing, so that when something good arrives you hide from it. Unclaimed help is the cruellest kind of poverty."
+      },
+      "advice": {
+        "en": "Ring the scheme tomorrow, confirm the grant, and ask what support comes with it besides the money."
+      },
+      "reversed": {
+        "first": {
+          "en": "You take the money but keep acting poor, refusing to buy the brushes and boards you need. Spend what the plan requires."
+        },
+        "second": {
+          "en": "The offer is smaller than it looked; the grant comes in stages tied to targets. Read the terms before you plan around the full sum."
+        },
+        "both": {
+          "en": "The letter sits unopened under the meter card for weeks. Open it, and ring the number before the deadline passes."
+        }
+      },
+      "jungian": {
+        "en": "Long hardship can form a poverty complex, a knot of feeling that says good things belong to other people. When a real chance arrives, the complex calls it a mistake. Taking the grant, and spending it on the brushes, is a small act against that knot: you let yourself be someone a gift can reach."
+      }
+    }
+  ]
+}
