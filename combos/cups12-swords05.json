@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups12",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups12",
+      "second": "swords05",
+      "title": {
+        "en": "A grand gesture that backfires"
+      },
+      "keywords": {
+        "en": [
+          "Romantic impulse",
+          "Public display",
+          "Humiliation",
+          "Learning from it"
+        ]
+      },
+      "summary": {
+        "en": "Convinced it will sweep your partner off their feet, you propose at their sister's wedding reception, in front of a hundred guests. They say yes in a small voice, and afterwards in the car they tell you they felt cornered. The sister has not spoken to you since, and you are left wondering how something so heartfelt went so wrong."
+      },
+      "negative": {
+        "en": "Defeat after a romantic gesture can make you defensive. You might insist your intentions were good and refuse to see how the moment looked to others."
+      },
+      "advice": {
+        "en": "Apologise to the sister without excuses, and ask your partner how they would have liked to be asked."
+      },
+      "reversed": {
+        "first": {
+          "en": "The proposal was more about your own idea of romance than about your partner, and part of you knows it. Ask yourself whose dream it was."
+        },
+        "second": {
+          "en": "You refuse to accept that anything went wrong, blaming the sister for overreacting. Let the hurt you caused be real before you defend yourself."
+        },
+        "both": {
+          "en": "Nobody mentions the wedding again, but the hurt lingers at every family gathering. A simple apology, made in person, would clear the air for everyone."
+        }
+      },
+      "jungian": {
+        "en": "A grand gesture can carry inflation, a swelling of the ego that confuses its own fantasy with the other person's wishes. The humiliation that follows is painful but corrective. It brings the dreamer back to earth, where love has to be negotiated with real people. The next proposal, if there is one, can be quiet and private."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "cups12",
+      "title": {
+        "en": "After defeat, a gentler offer"
+      },
+      "keywords": {
+        "en": [
+          "A lost battle",
+          "Bruised pride",
+          "A kind approach",
+          "Starting again"
+        ]
+      },
+      "summary": {
+        "en": "You lose a bitter custody dispute over the family dog after your separation, and for weeks you are angry and ashamed of how you behaved in mediation. Then your former partner messages, unexpectedly kind, offering that you take the dog every other weekend. You accept, and the first Saturday walk in the park feels like a peace treaty."
+      },
+      "negative": {
+        "en": "Relief after a hard fight can make you over-grateful and agree to anything. You might accept terms that do not suit you just to keep the peace."
+      },
+      "advice": {
+        "en": "Accept the offer warmly, and put the arrangement in writing so neither of you has to fight again."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have not finished being angry, and the kindness feels suspicious. Give yourself time to let the resentment settle before you trust it."
+        },
+        "second": {
+          "en": "The kind offer turns out to be charm without follow-through: the first Saturday is cancelled the night before, then the second. Put the dates in a shared calendar and see whether they are kept."
+        },
+        "both": {
+          "en": "The fight ends with no winner and no truce, and both of you avoid each other. A short, polite message proposing one shared walk could start a new chapter."
+        }
+      },
+      "jungian": {
+        "en": "After a defeat the ego can stay locked in its grievance, replaying the battle. An unexpected gesture of goodwill can break the spell. Eros, the principle of relatedness, offers a way out of the war: not winning, but finding a form in which both people can live with what happened. A walk in the park every other weekend is such a form, modest and real."
+      }
+    }
+  ]
+}
