@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups10",
+    "swords04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups10",
+      "second": "swords04",
+      "title": {
+        "en": "A full house, two nights away"
+      },
+      "keywords": {
+        "en": [
+          "Family fullness",
+          "Too much togetherness",
+          "Retreat to restore",
+          "Coming back warmer"
+        ]
+      },
+      "summary": {
+        "en": "Your house has been full for months: your partner's parents staying while their kitchen is rebuilt, your teenagers' friends sleeping over, Sunday lunches for twelve. You love them all, and you are worn thin. One Friday you book yourself into a quiet guesthouse in the hills for two nights, and come home on Sunday able to enjoy the noise again."
+      },
+      "negative": {
+        "en": "Retreat from a loving household can be read as rejection. If you slip away without explaining, someone may take it personally and the return becomes awkward."
+      },
+      "advice": {
+        "en": "Tell the family plainly that you are taking two nights for yourself, and ask them to manage the Sunday lunch without you."
+      },
+      "reversed": {
+        "first": {
+          "en": "Joy in the full house ran out weeks ago, and the retreat also lets you dodge a tension with your in-laws. Look at it when you come back."
+        },
+        "second": {
+          "en": "You go away but cannot settle, checking the family group chat every hour. Leave the phone in the drawer for one whole day."
+        },
+        "both": {
+          "en": "The house stays full and you stay worn, smiling through. Even one afternoon alone in a library would let you breathe."
+        }
+      },
+      "jungian": {
+        "en": "Extraverted family life, all warmth and movement, needs balancing with introversion, a turning inward that restores the psyche. A brief retreat is not a betrayal of love but its condition: you return able to give again because you have been given to. The family, in turn, learns that your care is a choice rather than a fixture."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "cups10",
+      "title": {
+        "en": "Hermit winter, loud Easter"
+      },
+      "keywords": {
+        "en": [
+          "A long withdrawal",
+          "Work done in solitude",
+          "Welcomed back",
+          "Joy in a busy house"
+        ]
+      },
+      "summary": {
+        "en": "All winter you have lived like a hermit to finish your dissertation, seeing almost no one, eating at your desk. The day you hand it in, your sister invites you to spend Easter with her family. You arrive pale and quiet, and within a day your nephews' chatter at breakfast has filled you with a happiness you had forgotten you could feel."
+      },
+      "negative": {
+        "en": "Warmth after isolation can make you cling, overstaying your welcome or letting your sister's family become your entire social life. Their household cannot replace friendships of your own."
+      },
+      "advice": {
+        "en": "Enjoy Easter without guilt, and before you leave, arrange to see two friends of your own in the following fortnight."
+      },
+      "reversed": {
+        "first": {
+          "en": "The winter of solitude went on too long, and you arrive more withdrawn than rested, flinching at the noise. Let the warmth reach you slowly, one meal at a time."
+        },
+        "second": {
+          "en": "The house is loving but tense underneath, with your sister and her partner snapping when they think no one hears. Do not make yourself responsible for fixing it."
+        },
+        "both": {
+          "en": "You decline the invitation and stay in the empty flat, telling yourself you need more quiet. Going for even one night would show you what you have been missing."
+        }
+      },
+      "jungian": {
+        "en": "Withdrawal can be a necessary incubation, the psyche turning inward to finish a piece of work. But introversion of libido, interest drawn away from the world, has to flow back out again. A warm, chaotic family is the bridge back, reminding you through children and noise that connection is a pleasure and not only a demand."
+      }
+    }
+  ]
+}

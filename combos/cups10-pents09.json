@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups10",
+    "pents09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups10",
+      "second": "pents09",
+      "title": {
+        "en": "A box room becomes a study"
+      },
+      "keywords": {
+        "en": [
+          "Family joy",
+          "Personal independence",
+          "Self-made comfort",
+          "Balance of both"
+        ]
+      },
+      "summary": {
+        "en": "After twenty years of raising children and running a lively household, you finally convert the box room into a study of your own: a desk, your books, a comfortable chair, a lock on the door. The family teases you about your \"office\". You spend two evenings a week there writing, and come downstairs happier to be part of the noise."
+      },
+      "negative": {
+        "en": "Claiming space in a busy family can trigger guilt or resentment. If anyone sees the room as a rejection, it may become a battleground."
+      },
+      "advice": {
+        "en": "Explain to the family why the room matters, and invite them in occasionally so it feels part of the house rather than a fortress."
+      },
+      "reversed": {
+        "first": {
+          "en": "Running a lively household drained you more than you admitted, and the room is a refuge from exhaustion rather than a pleasure. Look at what else needs to change."
+        },
+        "second": {
+          "en": "The room becomes a hiding place and you spend more and more time there. Keep it to the two evenings."
+        },
+        "both": {
+          "en": "The room stays a box room full of old toys, and you stay always available to everyone. Claim one evening a week for yourself, even if it is only at the kitchen table with the door shut."
+        }
+      },
+      "jungian": {
+        "en": "A life given entirely to family can leave the individual unlived, a person who exists mainly as a function for others. Claiming a room of your own is a small act of individuation, honouring the self inside the family rather than outside it. Balanced well, it enriches both: you come downstairs with more to give because some of you has been fed."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "cups10",
+      "title": {
+        "en": "Independent success, family welcomed in"
+      },
+      "keywords": {
+        "en": [
+          "Self-made prosperity",
+          "Chosen solitude",
+          "Opening the door",
+          "Warmth shared"
+        ]
+      },
+      "summary": {
+        "en": "Alone, you built a comfortable, independent life: your own flat, a career you love, holidays wherever you like. This year your sister and her children start staying with you for weekends, and you discover the pleasure of a full house. Your neat flat gets noisy and your diary less free, and you find you do not mind."
+      },
+      "negative": {
+        "en": "Opening a self-made life to others can feel like losing control. You may set so many rules that the visits become tense."
+      },
+      "advice": {
+        "en": "Keep a few things just for you, and let the rest of the flat be shared."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your independence was partly loneliness in good clothes, and the noisy weekends show you how much you missed. Let yourself enjoy the company without apologising for needing it."
+        },
+        "second": {
+          "en": "The weekends turn a little forced, more duty than delight, and you start dreading Friday evenings. Be honest with your sister about how often really works for you."
+        },
+        "both": {
+          "en": "You find excuses, close the door and go back to quiet weekends that now feel slightly empty. Inviting your sister and the children for one Sunday lunch could reopen it on easier terms."
+        }
+      },
+      "jungian": {
+        "en": "Self-sufficiency is a real achievement, but the psyche also needs relationship, and a life arranged entirely around one person can grow small without noticing. Welcoming family into a solitary flat completes it rather than diminishes it. The ego loses a little control and the Self, the whole personality, gains a little warmth."
+      }
+    }
+  ]
+}
