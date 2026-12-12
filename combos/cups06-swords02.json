@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups06",
+    "swords02"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups06",
+      "second": "swords02",
+      "title": {
+        "en": "Old loyalty, stalled answer"
+      },
+      "keywords": {
+        "en": [
+          "Loyalty to a childhood friend",
+          "Avoiding the decision",
+          "Feelings fenced off",
+          "An offer left hanging"
+        ]
+      },
+      "summary": {
+        "en": "Your best friend from primary school asks you to go into business with them, opening a café in the town where you both grew up. Sentiment says yes and your spreadsheet says no, so you stop answering their messages and tell yourself you are thinking it over."
+      },
+      "negative": {
+        "en": "Not choosing is still a choice, and silence can hurt the friendship more than a clear no. The longer you wait, the more strain the old bond has to carry."
+      },
+      "advice": {
+        "en": "Tell your friend honestly what draws you and what worries you, and give a date by which you will answer."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old closeness is not what it was, and you hesitate because you are unsure you like who they have become. Admit that to yourself first."
+        },
+        "second": {
+          "en": "The stalemate breaks suddenly, and you answer in a rush to end the discomfort. Slow down enough to say yes or no for the right reasons."
+        },
+        "both": {
+          "en": "You both avoid the subject and meet only for nostalgic drinks. Ask one direct question about money next time and see what happens."
+        }
+      },
+      "jungian": {
+        "en": "Feeling, which weighs what the friendship is worth, stands here against thinking, which weighs the numbers; both belong to the four functions of the psyche. Each is valid and neither can win alone. You look for an answer that respects both, perhaps a smaller trial, so that loyalty and judgement can sit at the same table."
+      }
+    },
+    {
+      "first": "swords02",
+      "second": "cups06",
+      "title": {
+        "en": "A truce softened by memory"
+      },
+      "keywords": {
+        "en": [
+          "Defended feelings",
+          "Stalemate at home",
+          "A shared childhood memory",
+          "Lowering the guard"
+        ]
+      },
+      "summary": {
+        "en": "You and your flatmate have kept a polite, cold truce for weeks since the row about bills, passing in the hall without a word. One night you both reach for the same battered tin of custard powder, discover you grew up two streets apart, and end up laughing on the kitchen floor about school dinners."
+      },
+      "negative": {
+        "en": "Nostalgia can be a pleasant way to skip the real disagreement. If the laughing replaces the talk about bills, the truce will return."
+      },
+      "advice": {
+        "en": "Enjoy the thaw, then sit down together in the next few days and settle the bills question plainly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The truce had already cracked, and the memory arrives in a more open space. Use the goodwill quickly before old habits return."
+        },
+        "second": {
+          "en": "The shared memory turns awkward, too personal too soon, and you both retreat. Keep it light and let the warmth grow slowly."
+        },
+        "both": {
+          "en": "You both stay behind closed doors, and nothing personal is shared. A note on the fridge offering tea is enough to start."
+        }
+      },
+      "jungian": {
+        "en": "The ego, your conscious sense of who you are, builds defences against conflict, and those same defences keep out tenderness. A shared memory slips past them because it belongs to neither side of the argument. It reaches the child in each of you, and the stiff role of the wronged flatmate loosens."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups06",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups06",
+      "second": "swords11",
+      "title": {
+        "en": "Digging into the family tree"
+      },
+      "keywords": {
+        "en": [
+          "Nostalgia turning to research",
+          "Curious questions",
+          "Archives and records",
+          "Checking the family legends"
+        ]
+      },
+      "summary": {
+        "en": "Your grandmother's stories about a great-uncle who sailed to Argentina have always been family legend. This winter you join the local history society, learn to search shipping records, and spend evenings chasing dates and names, half hoping the romantic tale holds and half eager to find out what really happened."
+      },
+      "negative": {
+        "en": "Curiosity about the past can turn into suspicion of everyone in it. If you treat every family story as a lie to expose, relatives will stop telling you anything."
+      },
+      "advice": {
+        "en": "Share what you find with the relatives who told the stories, and ask what they remember before you present your conclusions."
+      },
+      "reversed": {
+        "first": {
+          "en": "Little was ever said about your family's past, so the research becomes a way to keep feelings at arm's length. Notice when facts start to stand in for grief."
+        },
+        "second": {
+          "en": "Curiosity flags after a few dead ends, or you grow suspicious of every source. Set a modest question you can actually answer."
+        },
+        "both": {
+          "en": "The project stays an idea, and the stories stay unchecked and half remembered. Booking one evening at the records office would start it."
+        }
+      },
+      "jungian": {
+        "en": "Curiosity here is intuition and thinking working together: intuition senses there is more to the story, thinking checks it. The family legend works as a personal myth, and myths matter to the psyche even where they are not factual. You look for the truth without stripping the story of the meaning it gave you."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "cups06",
+      "title": {
+        "en": "The wry guest is disarmed"
+      },
+      "keywords": {
+        "en": [
+          "Detached observation",
+          "Irony giving way",
+          "Moved despite yourself",
+          "Childhood friendship remembered"
+        ]
+      },
+      "summary": {
+        "en": "At your oldest friend's wedding you stand at the edge with a glass, quietly scoring the speeches and the table decorations. Then the best man tells a story about the den you and the bride built in her parents' shed when you were eight, and your irony gives way to sudden, embarrassing tears."
+      },
+      "negative": {
+        "en": "Watching from a distance keeps you safe but outside. If you hurry back into jokes, you miss the closeness the moment offers."
+      },
+      "advice": {
+        "en": "Find your friend before the night ends, tell them what that story meant to you, and stay at the table for the rest of the evening."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your guard is already down, and the observing feels more like loneliness than wit. Let someone you trust know you feel out of place."
+        },
+        "second": {
+          "en": "The tears come but you laugh them off at once and go back to your seat. Let one sincere sentence through before the joke."
+        },
+        "both": {
+          "en": "You leave the wedding early, untouched and a little lonely. Sending your friend a warm message the next day would bring you back in."
+        }
+      },
+      "jungian": {
+        "en": "Participation mystique is the old name for a state of unconscious closeness, where the boundary between people blurs. Children live in it easily, while observers guard against it. At the wedding the old closeness returns, and you allow a moment of shared feeling without losing yourself in it."
+      }
+    }
+  ]
+}
