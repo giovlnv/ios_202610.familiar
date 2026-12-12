@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands10",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands10",
+      "second": "swords09",
+      "title": {
+        "en": "Lying awake over the load"
+      },
+      "keywords": {
+        "en": [
+          "Too much on your plate",
+          "Three in the morning",
+          "Worry that magnifies",
+          "Morning puts it in proportion"
+        ]
+      },
+      "summary": {
+        "en": "Between your job at the garage, the evening course and helping your son with his flat, every day is full. Now you wake at three each night, going over invoices and deadlines in your head, sure something will fall apart. By morning things look smaller, but the nights are wearing you down."
+      },
+      "negative": {
+        "en": "Night thinking turns every task into a disaster. If you start making decisions at three in the morning, you will make them out of fear."
+      },
+      "advice": {
+        "en": "Keep a notebook by the bed and write the worry down instead of solving it. Drop one commitment this month to give your nights some room."
+      },
+      "reversed": {
+        "first": {
+          "en": "The load keeps growing because you only ever add to the list and never cross anything off. Strike out three items before bed tonight and keep them struck out."
+        },
+        "second": {
+          "en": "The worries are there, but you push them away in the day and they return at night. Give them ten minutes each evening before bed."
+        },
+        "both": {
+          "en": "Worn out and sleeping badly, you hide the worry from everyone. Tell your partner this week what keeps you up."
+        }
+      },
+      "jungian": {
+        "en": "At three in the morning the ego's defences are down, and the shadow, what we keep out of sight, comes forward. The fears that come at three in the morning are not only about the invoices; they are about being enough. Facing them in daylight, with a pen, takes away some of their power."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "wands10",
+      "title": {
+        "en": "Worry that grows into duties"
+      },
+      "keywords": {
+        "en": [
+          "Anxiety about the future",
+          "Preparing for every disaster",
+          "Lists, plans, backups",
+          "Carrying what might never happen"
+        ]
+      },
+      "summary": {
+        "en": "Since your partner lost his job last year, you have been terrified of money running out. You have taken a second job, made budgets for every scenario and filled the cupboards just in case. The worry has turned into a heavy daily load, even though he has now found work."
+      },
+      "negative": {
+        "en": "Fear can keep you preparing for disasters that never come. If you keep the second job out of fear, you will miss the chance to rest now the worst is over."
+      },
+      "advice": {
+        "en": "Sit down with your partner this week and look at your actual finances. Decide together whether the second job is still needed."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never let yourself feel how frightened you were the week he lost his job; you went straight to spreadsheets. Sit with that fright for an evening before you decide anything."
+        },
+        "second": {
+          "en": "You give up the second job overnight, but the worry has nowhere to go and fills the free evenings instead. Give those evenings a use you choose on purpose."
+        },
+        "both": {
+          "en": "You are anxious and overloaded, and you cannot tell which is which. Talk to someone outside the family this week about what you carry."
+        }
+      },
+      "jungian": {
+        "en": "Libido, in Jung's sense, is your whole store of attention and desire, and anxiety pulls all of it into defence: the second job, the budgets, the full cupboards. While the danger was real this kept the house safe. Now that he is working again, your attention is still on guard duty with nothing left for him or for pleasure. Calling it back is a decision made at the table with the real figures."
+      }
+    }
+  ]
+}
