@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords10",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords10",
+      "second": "pents10",
+      "title": {
+        "en": "The pub shuts, family nearby"
+      },
+      "keywords": {
+        "en": [
+          "A social circle breaks",
+          "Friday nights gone",
+          "The cousin four streets away",
+          "Bonds already here"
+        ]
+      },
+      "summary": {
+        "en": "Your social life ran for fifteen years through one pub and the friends who met there, and when it closes the group scatters within a season. The Fridays empty out, and you feel more alone than you have since university. Then your cousin Marit, who lives four streets away, asks you round for dinner, and you notice the family you had been too busy to see."
+      },
+      "negative": {
+        "en": "Leaning on family to fill the gap can bring back old roles: the younger cousin, the one who never settles. If you slip back into them, the new closeness will chafe."
+      },
+      "advice": {
+        "en": "Host Marit and her children at your place next, and ask your grandmother to bring the photo albums she keeps offering to show you."
+      },
+      "reversed": {
+        "first": {
+          "en": "You try to keep the pub group alive on a group chat that no one answers. The family dinners start without you; go to one, even while the chat stays open."
+        },
+        "second": {
+          "en": "You go to the dinners, but everyone is on their phones and the talk stays on the surface. Bring a question for your grandmother about how the family came to the town; old stories fill new silences."
+        },
+        "both": {
+          "en": "Fridays stay empty and you tell yourself the family would find you dull. Send Marit one message saying you miss seeing her."
+        }
+      },
+      "jungian": {
+        "en": "When a chosen circle falls apart, the psyche turns back to older bonds, the ground you came from that holds you whether or not you notice it. Rediscovering it is part of individuation, the slow work of becoming whole: not a return to childhood roles, but finding where you belong now, as the adult you have become, at a table you used to walk past."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "swords10",
+      "title": {
+        "en": "The family match ends"
+      },
+      "keywords": {
+        "en": [
+          "Sixty years of tradition",
+          "Two branches of the family",
+          "Nobody turns up",
+          "The trophy handed on"
+        ]
+      },
+      "summary": {
+        "en": "Every August for sixty years the two branches of your family have played a cricket match on the village green, and for the last decade you have organised it. This summer only you and two cousins arrive, the others busy, bored or no longer speaking. The tradition ends that afternoon, and you hand the battered trophy to the village club, which will play for it in its junior league."
+      },
+      "negative": {
+        "en": "Blaming the absent relatives can turn into a grudge you carry to every wedding. The match ended because it had stopped meaning something to most of them."
+      },
+      "advice": {
+        "en": "Write a short history of the matches with photos and send it to everyone, the absent ones included, without a word of reproach."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family had been drifting apart for years, and the match was the last thread. Its ending only shows what was already true; ask yourself which of those relatives you want to see anyway."
+        },
+        "second": {
+          "en": "You cannot bear to end it and book the green for next year regardless. Ask everyone, plainly, whether they want to continue, and accept the answer."
+        },
+        "both": {
+          "en": "Nobody calls the match off and nobody plays it; the date simply passes. Ring the two cousins who came and plan something smaller for the three of you."
+        }
+      },
+      "jungian": {
+        "en": "A tradition can work as a container for a family's bonds, holding people together even when they have little to say. When it empties, enantiodromia, the turn of anything held too long into its opposite, shows: the match meant to unite the two branches had become the clearest sign of how far apart they were. Handing the trophy to the juniors lets the old form end and its spirit carry on in children who never knew your family."
+      }
+    }
+  ]
+}
