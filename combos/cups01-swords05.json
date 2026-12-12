@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "swords05",
+      "title": {
+        "en": "Kindness after a bitter fight"
+      },
+      "keywords": {
+        "en": [
+          "An open heart",
+          "A hollow win",
+          "Making peace",
+          "Love over pride"
+        ]
+      },
+      "summary": {
+        "en": "You won the long argument with your neighbour about the shared fence, and the council ruled in your favour. A week later, you see him wrestling a heavy delivery up his steps, and something softens in you. You take the bags and, for the first time in a year, you talk about something other than the fence."
+      },
+      "negative": {
+        "en": "Kindness after a win can look like gloating if it is not sincere. If you bring up the ruling while you help, the peace will not last."
+      },
+      "advice": {
+        "en": "Keep the conversation away from the dispute. Invite him for a cup of tea next week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The softening is partly guilt about how you fought. Let it be honest guilt, and say sorry for one thing."
+        },
+        "second": {
+          "en": "The win still matters more to you than you admit, and the kindness is thin. Notice that before you speak."
+        },
+        "both": {
+          "en": "The bitterness stays and the kind moment passes. Leave a note through his door saying you would like to put the fence behind you."
+        }
+      },
+      "jungian": {
+        "en": "Victory over another person can leave the ego hollow, especially when the fight was about pride. A small act of kindness lets the urge to connect repair what the conflict damaged. Choosing relationship over winning is one of the quieter ways the psyche grows, and it costs you nothing but pride."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "cups01",
+      "title": {
+        "en": "Beaten, then asked to teach"
+      },
+      "keywords": {
+        "en": [
+          "A painful defeat",
+          "Humility",
+          "Feeling returns",
+          "A bond from rivalry"
+        ]
+      },
+      "summary": {
+        "en": "You lost the county chess final to a sixteen-year-old in forty moves, and for a week you replayed every one of them, sour and ashamed. Then she emails to ask whether you would help her prepare for the national rounds, because she admired how you defended."
+      },
+      "negative": {
+        "en": "Pride can make you refuse, or accept only to prove you are still the better player. If coaching becomes a rematch, neither of you will learn much."
+      },
+      "advice": {
+        "en": "Say yes to three sessions and teach her the opening you know best. Tell her honestly that the loss stung."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat still stings more than you admit, and part of you suspects the request is pity. Take it at face value once."
+        },
+        "second": {
+          "en": "The warmth is real but brief, and after one session the emails stop. Send her a puzzle you think she would enjoy and leave it there."
+        },
+        "both": {
+          "en": "You stay bitter, ignore the email and stop going to the club on Tuesdays. Reply with a short note of thanks and a game you liked."
+        }
+      },
+      "jungian": {
+        "en": "Defeat can soften the ego enough to let in feelings it usually keeps out, admiration among them. When a rival reaches out, the old competition can turn into a relationship of teacher and student, one of the oldest bonds there is. Accepting it changes what the loss means: not only something taken from you, but something you can pass on."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "swords03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "swords03",
+      "title": {
+        "en": "Love that brings old pain"
+      },
+      "keywords": {
+        "en": [
+          "New love",
+          "Old heartbreak",
+          "Fear of hurt",
+          "Healing through love"
+        ]
+      },
+      "summary": {
+        "en": "Three months into a happy new relationship, your partner says something careless about your ex, and an old hurt flares up out of nowhere. You realise the new love has reached a place in you that has not healed. You go quiet for an evening and then decide to tell them about it."
+      },
+      "negative": {
+        "en": "The old wound can make you see danger where there is none. If you treat your new partner as if they were your ex, you may hurt the relationship you want to keep."
+      },
+      "advice": {
+        "en": "Tell your partner the story behind your reaction, simply and without blame."
+      },
+      "reversed": {
+        "first": {
+          "en": "The new feeling is shakier than you thought, and the old pain has more power. Go slowly."
+        },
+        "second": {
+          "en": "The pain is smaller than it seemed and passes after a good talk. Let it go once it has been heard."
+        },
+        "both": {
+          "en": "You hide the hurt and the joy fades with it. Talk to a friend first if telling your partner feels too hard."
+        }
+      },
+      "jungian": {
+        "en": "New love often brings old wounds to the surface. The psyche seems to use the safety of a good relationship to bring up what still needs healing. Meeting the wound with honesty, rather than protecting it, can turn the relationship into a place of real repair."
+      }
+    },
+    {
+      "first": "swords03",
+      "second": "cups01",
+      "title": {
+        "en": "After heartbreak, a heart reopens"
+      },
+      "keywords": {
+        "en": [
+          "Grief",
+          "Slow healing",
+          "A new feeling",
+          "Opening again"
+        ]
+      },
+      "summary": {
+        "en": "Two years after a painful break-up, you had decided love was not for you. Then, on a Saturday birdwatching walk, you find yourself laughing easily with the person sharing your binoculars, and you feel the old wariness loosen."
+      },
+      "negative": {
+        "en": "Fear of being hurt again can make you hold the new feeling at arm's length. If you keep testing it, you may push away something good."
+      },
+      "advice": {
+        "en": "Let the friendship grow at its own pace. Tell them a little of your story when you feel ready."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old hurt is not finished, and you are rushing past it. Allow yourself some sad days."
+        },
+        "second": {
+          "en": "The new feeling is real but quiet, more like ease than fireworks. Do not ask it to be grand."
+        },
+        "both": {
+          "en": "The hurt holds you and the new feeling fades. Talk to a friend about why you are afraid."
+        }
+      },
+      "jungian": {
+        "en": "The psyche heals in its own time, and often signals readiness through a small new opening. A heart that was broken can still open, and in doing so it becomes larger, able to hold both loss and joy. The wariness you built served a purpose once; now it can soften, a little at a time, as trust is earned."
+      }
+    }
+  ]
+}

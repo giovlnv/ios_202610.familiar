@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "pents01"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "pents01",
+      "title": {
+        "en": "A gift with solid ground"
+      },
+      "keywords": {
+        "en": [
+          "Love",
+          "Material security",
+          "A home for feeling",
+          "Practical care"
+        ]
+      },
+      "summary": {
+        "en": "Your parents give you and your partner the deposit for your first flat, an act of love you never expected. The feeling of being cared for comes with something solid: a place to live, a key in your hand. The challenge is to let the gift be love and not a debt."
+      },
+      "negative": {
+        "en": "Generous money can come with unspoken strings. If you feel you must repay it by doing what your parents want, the gift turns into control."
+      },
+      "advice": {
+        "en": "Thank them properly and talk openly about any expectations, so that the gift stays clean."
+      },
+      "reversed": {
+        "first": {
+          "en": "The love comes with an anxious edge; your parents fear for you more than they say. Reassure them without letting it run your choices."
+        },
+        "second": {
+          "en": "The flat brings unexpected costs and the joy fades into worry. Make a budget together before you move in."
+        },
+        "both": {
+          "en": "You hesitate to accept and the gift sits unused, an awkward subject at every Sunday lunch. Talk with your parents openly about what it means to them."
+        }
+      },
+      "jungian": {
+        "en": "A material gift can carry emotional meaning that runs deeper than money. Accepting it well means receiving the love in it while staying free to live your own life. This is the work of growing up in relation to parents: taking what they give without becoming bound by it."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "cups01",
+      "title": {
+        "en": "Security that opens the heart"
+      },
+      "keywords": {
+        "en": [
+          "Financial stability",
+          "Feeling safe",
+          "Love grows",
+          "Generosity"
+        ]
+      },
+      "summary": {
+        "en": "After years of tight money, you finally have a steady salary and a little in the bank. For the first time you buy flowers for no reason, send a cousin money for her wedding, and feel your heart loosen."
+      },
+      "negative": {
+        "en": "New security can make you spend to feel loved. If you give too freely, you may slip back into the old worry."
+      },
+      "advice": {
+        "en": "Set aside a giving budget each month and enjoy spending it fully."
+      },
+      "reversed": {
+        "first": {
+          "en": "The security is newer and thinner than it feels. Keep a reserve before you give more."
+        },
+        "second": {
+          "en": "Your generosity is received awkwardly, and you feel hurt. Give for the pleasure of giving, not for thanks."
+        },
+        "both": {
+          "en": "You hold on to every penny and the warmth never flows. Give one small gift this week."
+        }
+      },
+      "jungian": {
+        "en": "Money and feeling are often linked in the psyche. Security can free the heart from fear, so that generosity becomes possible. Watching that it does not become a way to buy love keeps the generosity genuine. The old years of scarcity are worth remembering too: they taught you what a small gift can mean to someone who has little, and that knowledge makes your giving kinder."
+      }
+    }
+  ]
+}
