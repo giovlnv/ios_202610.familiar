@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups14",
+    "pents08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups14",
+      "second": "pents08",
+      "title": {
+        "en": "Calm hands learn a trade"
+      },
+      "keywords": {
+        "en": [
+          "A new craft",
+          "Patient practice",
+          "Violin repair",
+          "Mastery slowly built"
+        ]
+      },
+      "summary": {
+        "en": "In your amateur orchestra you have always been the calm one, the cellist who settles everyone's nerves before concerts. This year you start learning violin repair from an instrument maker, spending Saturday mornings shaping ribs and fitting pegs. The patience you bring to people turns out to suit the bench, and your first restored instrument sounds better than you dared hope."
+      },
+      "negative": {
+        "en": "A craft can become a place to hide from people. If you spend every free hour in the repair shop, the friends who valued your steadiness will notice you are never there."
+      },
+      "advice": {
+        "en": "Keep the Saturday mornings sacred, but bring your first restored violin to the next rehearsal and let the orchestra hear it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your calm with others has been covering a perfectionism that now shows in the craft, and you redo every peg four times. Set a limit of two attempts, then move on to the next task."
+        },
+        "second": {
+          "en": "The craft becomes a chore, repeated without curiosity, and you stop learning anything new. Ask your teacher to set you a harder repair, one that scares you a little."
+        },
+        "both": {
+          "en": "The lessons lapse, the tools gather dust, and you tell yourself you have no time. Booking the next three Saturday sessions in advance would get your hands back on an instrument."
+        }
+      },
+      "jungian": {
+        "en": "The alchemists called their long labour the opus, work on matter that was also work on the person doing it. Repairing violins is that kind of labour: each careful hour on the wood also steadies something in you. The calm you show others gains a practice, and it deepens because your hands are learning it too."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "cups14",
+      "title": {
+        "en": "Years of practice, steady signing"
+      },
+      "keywords": {
+        "en": [
+          "Skill built over years",
+          "Interpreting",
+          "Charged meetings",
+          "Calm presence"
+        ]
+      },
+      "summary": {
+        "en": "For eight years you have practised sign language interpreting, building speed and accuracy through evening classes and dull training days. Now you are booked for a heated public meeting about a factory closure. As angry voices rise, your hands stay steady, and the deaf residents get every word, including the anger, without your own feelings getting in the way."
+      },
+      "negative": {
+        "en": "Skill can turn into a wall. If you never let yourself feel anything after these meetings, the emotion you carry for others stays stored in you with nowhere to go."
+      },
+      "advice": {
+        "en": "After each charged booking, take half an hour to talk it through with another interpreter or note down what moved you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The skill is solid, but you have been building it mostly to prove you are indispensable. Ask yourself what you enjoy in interpreting, and seek more of those bookings."
+        },
+        "second": {
+          "en": "The calm turns flat, and deaf clients notice the anger in the room is missing from your signing. Let the speakers' emotion show in your face and hands, as the job requires."
+        },
+        "both": {
+          "en": "You start declining difficult bookings, and the skills you built get rusty. Accepting one demanding booking next month, with a trusted colleague as backup, would get you back in practice."
+        }
+      },
+      "jungian": {
+        "en": "Carrying other people's words without being carried away by them takes years of practice. Participation mystique, an unconscious merging with the feelings of others, is the trap: you would sign your own anger instead of theirs. Your steadiness lets the feeling pass through you to the people who need it, and the half hour afterwards lets it leave."
+      }
+    }
+  ]
+}

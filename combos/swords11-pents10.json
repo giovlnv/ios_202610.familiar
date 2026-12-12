@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords11",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords11",
+      "second": "pents10",
+      "title": {
+        "en": "Asking about the family's money"
+      },
+      "keywords": {
+        "en": [
+          "A curious grandchild",
+          "Family wealth",
+          "Old silences",
+          "A clearer inheritance"
+        ]
+      },
+      "summary": {
+        "en": "At your grandfather's ninetieth birthday you ask, half joking, how he paid for the farm, and the table goes quiet. Later your aunt tells you about a loan from a cousin that was never repaid, and a rift that split the family for forty years. You start writing the story down before the people who know it are gone."
+      },
+      "negative": {
+        "en": "Curiosity about family money can stir old grievances, and a question asked lightly can reopen a quarrel everyone thought was buried."
+      },
+      "advice": {
+        "en": "Ask each older relative privately for their side, record what they say, and share the story only with their agreement."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family history was less hidden than it felt; your mother knew it all along. Ask her first."
+        },
+        "second": {
+          "en": "The question stirs anger and you drop it at once, leaving the hurt open. Follow up gently with your aunt."
+        },
+        "both": {
+          "en": "Nobody speaks and nobody asks, and the story goes to the grave with your grandfather. Record one conversation before the year is out."
+        }
+      },
+      "jungian": {
+        "en": "Families carry their own unconscious: stories and wounds handed down without ever being spoken, shaping who visits whom at Christmas. Your question at the birthday table touched one. Writing the loan and the rift down makes the hidden known, and gives the next generation a past they can understand, and perhaps mend, rather than a silence they inherit without knowing why."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "swords11",
+      "title": {
+        "en": "A tradition meets a sharp question"
+      },
+      "keywords": {
+        "en": [
+          "A family business",
+          "Long tradition",
+          "A young voice",
+          "Willing to change"
+        ]
+      },
+      "summary": {
+        "en": "Your family has run a funeral directors' in Swansea for four generations, and you took it over from your father. Your nineteen-year-old daughter, working Saturdays, asks why you still print notices in the paper when everyone looks online. You bristle, then admit you do not know, and ask her to show you what other firms do."
+      },
+      "negative": {
+        "en": "A family firm can treat every new question as disloyalty, and a sharp young voice can be silenced to keep the peace."
+      },
+      "advice": {
+        "en": "Give your daughter a small budget to try one online change for three months, and review it together."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition was less fixed than it looks; your father changed half the procedures himself in the eighties. Ask him what he changed and why."
+        },
+        "second": {
+          "en": "You let her change things but resent each change. Say what matters most to you before she starts."
+        },
+        "both": {
+          "en": "The question gets no answer and your daughter stops asking, while the business slowly falls behind. Bring it up at the next family meal yourself."
+        }
+      },
+      "jungian": {
+        "en": "The ancestors hand down unanswered questions along with property, and a firm passed through four generations carries theirs; the printed notices feel like their handwriting. Your first bristle is that inheritance speaking, a voice that hears every new question as disrespect to the dead. Asking your daughter to show you what other firms do lets the old and the young sit at one desk: the care is the real inheritance, and the form can change with each generation."
+      }
+    }
+  ]
+}

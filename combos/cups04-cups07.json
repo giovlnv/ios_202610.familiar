@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "cups07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "cups07",
+      "title": {
+        "en": "Too many options, none appealing"
+      },
+      "keywords": {
+        "en": [
+          "Indecision",
+          "Fantasy",
+          "Apathy",
+          "Paralysis by choice"
+        ]
+      },
+      "summary": {
+        "en": "You inherited a modest sum and could do almost anything with it: retrain as a furniture maker, travel through South America, put down a deposit on a flat. Instead you spend evenings reading about each option and feeling nothing. Months pass and the money sits untouched in a savings account."
+      },
+      "negative": {
+        "en": "When every path seems possible, none may feel real. The longer you drift, the more each option shrinks into a daydream."
+      },
+      "advice": {
+        "en": "Pick the option that makes you even slightly curious and take one concrete step, such as booking a taster weekend."
+      },
+      "reversed": {
+        "first": {
+          "en": "The money brings a pressure to choose perfectly. Accept that any choice will have losses."
+        },
+        "second": {
+          "en": "You imagine each option in glowing detail but never test it. Reality is the only way to find out."
+        },
+        "both": {
+          "en": "You spend the money on small things without deciding anything. Put a portion aside and set a date."
+        }
+      },
+      "jungian": {
+        "en": "Too much possibility can be as paralysing as none. The psyche spins fantasies that protect it from the risk of commitment. Jung warned of the provisional life, lived as if the real one has not yet begun. Choosing one path, however imperfect, turns fantasy into experience."
+      }
+    },
+    {
+      "first": "cups07",
+      "second": "cups04",
+      "title": {
+        "en": "Dreams that lose their shine"
+      },
+      "keywords": {
+        "en": [
+          "Disillusion",
+          "Withdrawal",
+          "Daydreams fade",
+          "Return to reality"
+        ]
+      },
+      "summary": {
+        "en": "For two years you planned a move to Lisbon, pinning flats and cafés to a board and learning Portuguese on your phone. Now that the chance has come, the plan feels strangely flat. You sit in your kitchen in Leeds and wonder whether the dream was ever really yours."
+      },
+      "negative": {
+        "en": "Disillusion can make you reject the whole idea in one sulk. If you give up now, you may regret it when the mood lifts."
+      },
+      "advice": {
+        "en": "Separate the dream from the reality: list what you would really gain in Lisbon, and what you only imagined."
+      },
+      "reversed": {
+        "first": {
+          "en": "The dream was partly an escape from something here. Look at what you were escaping."
+        },
+        "second": {
+          "en": "The apathy is temporary, a reaction to the plan becoming real. Wait a week before deciding."
+        },
+        "both": {
+          "en": "You chase a new daydream instead of facing this one. Finish deciding before starting another plan."
+        }
+      },
+      "jungian": {
+        "en": "Fantasy and apathy often travel together. The psyche invests heavily in an imagined future, and when that future arrives, the investment can collapse. Jung understood fantasy as a necessary stage of psychic life, but warned that it must eventually meet reality. Disenchantment can be a doorway to a more grounded choice."
+      }
+    }
+  ]
+}

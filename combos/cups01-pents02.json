@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "pents02"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "pents02",
+      "title": {
+        "en": "New love in a crowded diary"
+      },
+      "keywords": {
+        "en": [
+          "Fresh affection",
+          "Juggling",
+          "Making room",
+          "Balance"
+        ]
+      },
+      "summary": {
+        "en": "You meet someone at a friend's barbecue in June and, within a fortnight, you are texting every evening. The difficulty is that you already run a market stall on Saturdays, coach under-tens football on Sundays and work full time in a call centre. Somewhere in that week you have to find space for a feeling that has arrived with no regard for your schedule."
+      },
+      "negative": {
+        "en": "A new attachment squeezed into an overfull life can start to feel like one more obligation. If every date is rushed between commitments, the warmth will thin before it has had a chance to grow."
+      },
+      "advice": {
+        "en": "Give one commitment a short rest for the next two months, so the new person meets you when you are not checking the time."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling is real but you keep it at the edges, half afraid of how much it might ask. Let it have one full evening a week with no phone."
+        },
+        "second": {
+          "en": "The juggling has become a way of staying in control, and the new person senses there is no room for them. Drop one ball on purpose and see what happens."
+        },
+        "both": {
+          "en": "Both the busy week and the new bond fray, and you end up apologising to everyone. Sit down with a calendar and choose what matters most this season."
+        }
+      },
+      "jungian": {
+        "en": "A new love tends to arrive as an interruption. Its emotional pull runs against the careful order of a life already full, and the ego naturally tries to schedule it like any other task. In Jung's typology, the feeling function cannot be managed by timetables alone. Giving it real space, even at the cost of efficiency, is how a beginning becomes something that can last."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "cups01",
+      "title": {
+        "en": "Balance that finds its heart"
+      },
+      "keywords": {
+        "en": [
+          "Juggling roles",
+          "Unexpected joy",
+          "Emotional renewal",
+          "Flexibility"
+        ]
+      },
+      "summary": {
+        "en": "For three years you have balanced a part-time accountancy course, shifts at a builders' merchant and looking after your younger brother after school. It works, mostly, though nothing feels like yours. Then your brother, now fourteen, asks you to teach him to cook, and the Tuesday evenings in the kitchen become the best hours of your week."
+      },
+      "negative": {
+        "en": "A life spent balancing obligations can forget how to feel. If you treat the cooking lessons as one more duty, you may miss how much they are giving back to both of you."
+      },
+      "advice": {
+        "en": "Protect Tuesday evenings as fiercely as any exam date, and let the cooking stay messy and unhurried."
+      },
+      "reversed": {
+        "first": {
+          "en": "The balancing act has left you tired and guarded, and joy feels like a risk you cannot afford. Allow yourself to enjoy the evenings without counting their cost."
+        },
+        "second": {
+          "en": "The new closeness is lovely but your brother starts leaning on you for everything else too. Welcome the bond while gently sharing the load with other adults."
+        },
+        "both": {
+          "en": "You drop the cooking lessons when exams loom and the household goes quiet again. Pick them back up after the last paper, even once a fortnight."
+        }
+      },
+      "jungian": {
+        "en": "Someone who has carried many responsibilities can live entirely in the practical sphere, with feeling set aside for later. Life often reopens the heart through ordinary moments rather than grand events. Jung valued such moments as compensation, the psyche restoring what one-sided effort has left out. A shared meal can be the place where duty turns back into love."
+      }
+    }
+  ]
+}

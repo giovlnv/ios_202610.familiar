@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups14",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups14",
+      "second": "swords12",
+      "title": {
+        "en": "Patience that turns to action"
+      },
+      "keywords": {
+        "en": [
+          "Long tolerance",
+          "A neighbour's noise",
+          "Sudden resolve",
+          "Acting fast"
+        ]
+      },
+      "summary": {
+        "en": "For two years you have put up with the upstairs neighbour's late-night music, knocking politely and leaving friendly notes. One Tuesday at two in the morning, with an interview the next morning, your patience snaps into action. By lunchtime you have logged the noise with the council, written to the landlord and asked three other tenants to sign a joint letter."
+      },
+      "negative": {
+        "en": "Patience held for too long can come out as a charge that flattens everything. If you go straight to official complaints without one honest conversation, you lose the neighbours who might have backed a calmer approach."
+      },
+      "advice": {
+        "en": "Knock on the neighbour's door once more, in daylight, say exactly how the noise affects you, and keep the council log going in case nothing changes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The politeness was a lid on anger you never voiced, and the action now feels like revenge. Write the letter, wait a day, and cut every sentence that is about punishing rather than fixing."
+        },
+        "second": {
+          "en": "The resolve fades by the evening, and you go back to knocking and hoping. Set a date, such as the end of the month, after which you file the complaint whatever happens."
+        },
+        "both": {
+          "en": "The music continues, you get used to earplugs, and you tell friends it is not that bad. Asking the tenant below you whether they are bothered too would give you an ally and a reason to act."
+        }
+      },
+      "jungian": {
+        "en": "Calm that is really suppression does not vanish; it waits. Enantiodromia, the swing of an attitude into its opposite when pushed too far, is what happens at two in the morning: the patient tenant becomes a crusader overnight. The task is to keep the drive while giving it a fair shape, so that action serves the goal rather than the grievance."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "cups14",
+      "title": {
+        "en": "Headlong drive, steadier hand"
+      },
+      "keywords": {
+        "en": [
+          "Rushing ahead",
+          "A short film",
+          "Learning to listen",
+          "Calm direction"
+        ]
+      },
+      "summary": {
+        "en": "You throw yourself into directing a short film with friends, booking locations, rewriting scenes at midnight and overruling everyone on set. By the third shoot, two actors stop answering your messages. You call a meeting in your kitchen, listen to what each person found hard, and agree a slower schedule with room for everyone's ideas."
+      },
+      "negative": {
+        "en": "The new calm can be a tactic to get your way more smoothly. If you listen politely and then change nothing, the crew will feel managed rather than heard."
+      },
+      "advice": {
+        "en": "Let the actors choose how one scene is played, and keep to the slower schedule even when you feel the old urge to rush."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rush was fear that the project would collapse if you stopped pushing. Name that fear to your co-producer, and agree together which deadlines truly matter and which can slip."
+        },
+        "second": {
+          "en": "You calm down so much that you stop directing at all, and the shoots lose shape. Keep the final say on two things, the script and the edit, and share everything else."
+        },
+        "both": {
+          "en": "The film stalls after the meeting, nobody books the next shoot, and the footage sits on a hard drive. Sending everyone a short rough cut of what exists would remind them why they joined."
+        }
+      },
+      "jungian": {
+        "en": "Drive without listening is the hero in its youngest form, charging at every obstacle as if it were an enemy. Maturing means the drive stays but gains a sense of who else is in the scene. The kitchen meeting is that shift: you still want the film made, but now you want it made together."
+      }
+    }
+  ]
+}

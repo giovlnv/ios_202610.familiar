@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups09",
+    "swords08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups09",
+      "second": "swords08",
+      "title": {
+        "en": "Comfort that becomes a cage"
+      },
+      "keywords": {
+        "en": [
+          "A well-paid routine",
+          "Satisfaction",
+          "Golden handcuffs",
+          "Feeling stuck"
+        ]
+      },
+      "summary": {
+        "en": "Your job in a software team at an insurer pays well, the hours are kind and you have everything you once wanted: the car, the holidays, the nice flat. Lately, though, you catch yourself saying you could never do anything else, and the thought lands like a locked door. The comfort that pleased you now feels like the reason you cannot move."
+      },
+      "negative": {
+        "en": "Satisfaction can slowly turn into a belief that you have no options. You then stop looking at the real choices in front of you and call it realism."
+      },
+      "advice": {
+        "en": "Write down three things you could change without leaving, a project, a team or a course, and test the smallest one within a month."
+      },
+      "reversed": {
+        "first": {
+          "en": "The contentment was more resignation than pleasure from the start, and you dressed it up as gratitude. Name what you settled for."
+        },
+        "second": {
+          "en": "You feel stuck, but you refuse to say so and tell everyone you are perfectly happy. Admit it to one friend; saying it out loud already loosens it."
+        },
+        "both": {
+          "en": "Half content and half trapped, you drift through the weeks on autopilot. One conversation with a colleague who changed path would show you more room than you think."
+        }
+      },
+      "jungian": {
+        "en": "Comfort can quietly turn into a complex, a knot of feeling with its own logic, here \"people like me do not change course\". Because the knot feels like plain fact, you do not question it. Seeing it as a belief instead of a law is the first step; then small experiments show you which limits are real and which are only habit."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "cups09",
+      "title": {
+        "en": "Out of the trap, into delight"
+      },
+      "keywords": {
+        "en": [
+          "A self-imposed limit",
+          "Fear of looking foolish",
+          "The first lesson",
+          "A wish come true"
+        ]
+      },
+      "summary": {
+        "en": "For thirty years you have told everyone you are simply not a driver, too nervous and too old to learn, and you have arranged your whole life around buses and lifts. At fifty-two you book one lesson to prove yourself right. Eight months later you pass your test and drive alone to see your aunt in the next county, singing badly, astonished at what you can do."
+      },
+      "negative": {
+        "en": "Escaping a long-held limit can make you scornful of your old self. You might forget how real the fear felt and push others too hard to do the same."
+      },
+      "advice": {
+        "en": "Write down the story you used to tell about yourself, and next to it one other \"I can't\" that is worth testing."
+      },
+      "reversed": {
+        "first": {
+          "en": "You only half believe you are free, and the old fear rides along as a passenger. Drive somewhere new each month until it gets bored."
+        },
+        "second": {
+          "en": "You pass, yet the pleasure is muted because you think anyone could have done it. Let yourself be proud of something many people find hard."
+        },
+        "both": {
+          "en": "The lessons stop after a few tries and the pleasure stays imaginary. Booking a block of five with an instructor who specialises in nervous learners would get you going again."
+        }
+      },
+      "jungian": {
+        "en": "A long-held \"I can't\" often guards a shame from childhood, a moment when someone laughed, and the ego builds a whole way of life around avoiding it. Each lesson weakens that guard, and a piece of unlived life, everything you shut out to stay safe, comes back within reach. The delight of the solo drive is that return: you feel younger at fifty-two than you did at twenty."
+      }
+    }
+  ]
+}

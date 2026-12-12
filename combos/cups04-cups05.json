@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "cups05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "cups05",
+      "title": {
+        "en": "Sulking over what was lost"
+      },
+      "keywords": {
+        "en": [
+          "Apathy",
+          "Grief",
+          "Missed offers",
+          "Looking only backwards"
+        ]
+      },
+      "summary": {
+        "en": "Your amateur theatre company folded last spring after eight years, and since then you have turned down every part. A friend offers you a role in a radio play at the community station, and another asks you to run drama at the youth club, but you shrug and go back to rewatching old videos of your productions."
+      },
+      "negative": {
+        "en": "Disappointment can become a comfortable place to hide. If you keep refusing offers to protect the memory, the stage itself may leave your life."
+      },
+      "advice": {
+        "en": "Accept one small offer, even half-heartedly, and see whether acting again stirs anything."
+      },
+      "reversed": {
+        "first": {
+          "en": "The loss is real and you have not grieved it properly. Let yourself feel it before deciding what comes next."
+        },
+        "second": {
+          "en": "You can see the offers still standing but cannot bring yourself to want them. Wanting may return once you begin."
+        },
+        "both": {
+          "en": "You pretend you never cared about the company. Admitting that you did is the first honest step."
+        }
+      },
+      "jungian": {
+        "en": "When a loss is not mourned, the psyche can freeze into indifference. The flatness protects against pain but also blocks new life. Libido, in Jung's broad sense, is simply psychic interest; after a loss it sinks out of sight and returns only when the grief has been honoured. The radio play and the youth club are waiting, but the mourning comes first."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "cups04",
+      "title": {
+        "en": "Grief that turns inward"
+      },
+      "keywords": {
+        "en": [
+          "Regret",
+          "Withdrawal",
+          "Reflection",
+          "Slow recovery"
+        ]
+      },
+      "summary": {
+        "en": "The bid for the café you had saved for went to someone else, and for weeks you replayed every number on the spreadsheet. Now the sharp regret has dulled into a strange numbness. Your sister suggests a smaller premises on the high street, and you hear yourself saying you are not interested in anything."
+      },
+      "negative": {
+        "en": "After a setback, the mind can refuse all comfort. If you dismiss every alternative, the numbness may stretch into months of drift."
+      },
+      "advice": {
+        "en": "Visit the smaller premises without committing, simply to notice how it feels to stand in it."
+      },
+      "reversed": {
+        "first": {
+          "en": "You keep reliving the lost bid. Write down what you learned from it, then close the file."
+        },
+        "second": {
+          "en": "The numbness is a pause, not a decision. Give it a few weeks, then look again with fresher eyes."
+        },
+        "both": {
+          "en": "You throw yourself into a different plan to avoid feeling anything. Slow down long enough to mourn the café."
+        }
+      },
+      "jungian": {
+        "en": "Regret that is not worked through can sink below awareness and return as apathy. The psyche, overwhelmed, simply stops caring. This is a protective response, but it can last too long. Reflection helps the capacity to want things flow back: acknowledging the loss, naming what mattered about it, and then turning, slowly, towards what is still possible."
+      }
+    }
+  ]
+}

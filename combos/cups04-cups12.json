@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "cups12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "cups12",
+      "title": {
+        "en": "Flowers left unanswered"
+      },
+      "keywords": {
+        "en": [
+          "Indifference",
+          "Courtship",
+          "Invitation",
+          "Wariness"
+        ]
+      },
+      "summary": {
+        "en": "Someone you met at a friend's wedding sends flowers to your office with an invitation to dinner. You are flattered, yet strangely unmoved, and you tell yourself you are far too busy. The card sits by your keyboard for a week while colleagues ask, with growing curiosity, whether you have replied."
+      },
+      "negative": {
+        "en": "Indifference can be a mask for fear. If you never look at why you hold back, you may keep refusing warmth out of habit rather than choice."
+      },
+      "advice": {
+        "en": "Ask yourself whether you are uninterested or simply wary, and answer the invitation honestly either way."
+      },
+      "reversed": {
+        "first": {
+          "en": "The courtship is charming but rushed, and your reserve is sensible. Suggest a coffee on a weekday instead of a candlelit dinner."
+        },
+        "second": {
+          "en": "You distrust grand gestures and suspect a performance behind them. Look for steadiness and kindness under the flowers before you judge."
+        },
+        "both": {
+          "en": "You accept out of politeness and feel nothing all evening. It is kinder to both of you to be clear afterwards."
+        }
+      },
+      "jungian": {
+        "en": "Romance can stir longing and resistance at once. A person who has been let down may meet even a sincere approach with cool detachment. In Jung's picture, the inner image of the beloved draws us towards others; when that image has been bruised, it may go quiet for a while. Coolness is information, not a final answer."
+      }
+    },
+    {
+      "first": "cups12",
+      "second": "cups04",
+      "title": {
+        "en": "After the grand gestures"
+      },
+      "keywords": {
+        "en": [
+          "Romance settles",
+          "Restlessness",
+          "Doubt",
+          "Looking deeper"
+        ]
+      },
+      "summary": {
+        "en": "Last year you threw yourself into a passionate relationship full of surprise trips and midnight phone calls. Now the excitement has settled into ordinary weeks, and you feel restless, wondering whether the spark was ever real. When your partner suggests moving in together, you go quiet."
+      },
+      "negative": {
+        "en": "When the first rush fades, you can mistake calm for the end of love. Deciding too soon could cost you something steadier growing underneath."
+      },
+      "advice": {
+        "en": "Talk honestly about how you feel now that the excitement has calmed, and see what remains when you both look closely."
+      },
+      "reversed": {
+        "first": {
+          "en": "You crave excitement and grow bored easily once the chase is over. Ask yourself whether that pattern has served you well in the past."
+        },
+        "second": {
+          "en": "The relationship has settled and the calm feels dull to you. Calm can also be the place where real depth begins to form."
+        },
+        "both": {
+          "en": "You make a dramatic decision in a restless week and regret it a month later. Wait until the mood passes before deciding anything big."
+        }
+      },
+      "jungian": {
+        "en": "Romantic idealism tends to fade into ordinary life. A psyche used to intensity may read this as loss. Jung understood that projection draws us into love and that withdrawing projection is painful but necessary. What remains after the glow can be a real relationship with a real person, which is quieter and more interesting."
+      }
+    }
+  ]
+}

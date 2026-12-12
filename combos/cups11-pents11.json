@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups11",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups11",
+      "second": "pents11",
+      "title": {
+        "en": "A soft spot becomes study"
+      },
+      "keywords": {
+        "en": [
+          "Loving birds",
+          "Joining a survey",
+          "Learning patiently",
+          "Wonder turned into knowledge"
+        ]
+      },
+      "summary": {
+        "en": "Ever since childhood you have loved watching birds at the feeder from the kitchen window, with no idea what most of them were. This winter you join a local bird survey and start learning in earnest: bird guides, recordings of songs, early-morning walks with a notebook. Slowly the blur of brown shapes turns into wrens, dunnocks and song thrushes."
+      },
+      "negative": {
+        "en": "The joy of learning can turn into a hunt for rare sightings, so you start judging your mornings by numbers and lose the quiet pleasure of watching."
+      },
+      "advice": {
+        "en": "Keep a simple notebook of what you see each week, and once a month just sit and watch without recording anything."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your love of birds has been more fantasy than attention, and the survey feels too demanding. Start with ten minutes a day at the window, naming one bird you are not sure of."
+        },
+        "second": {
+          "en": "You study so carefully that the bird guides become the point, and you spend more time reading than watching. Leave the books at home for one walk and trust your eyes and ears."
+        },
+        "both": {
+          "en": "The survey forms pile up and you stop going out in the mornings. Join one guided walk with the local group; learning alongside others can bring back both the knowledge and the joy."
+        }
+      },
+      "jungian": {
+        "en": "Patient learning can be a small heroic task, the hero being the part of the psyche that takes on a challenge and grows through it. Here the quest is to turn wonder into knowledge without losing the wonder. Every bird you learn to name is a small victory, and the reward is a richer way of seeing the world."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "cups11",
+      "title": {
+        "en": "A careful coder makes a game"
+      },
+      "keywords": {
+        "en": [
+          "A junior developer",
+          "Learning the codebase",
+          "A playful side project",
+          "A cat in pixels"
+        ]
+      },
+      "summary": {
+        "en": "As a junior developer you are careful and diligent, working through documentation and fixing small bugs with quiet pride. One evening, half bored, you start a tiny side project: a pixel game where your cat chases socks around a flat. Within a week you are sketching levels on the bus and laughing at your own jokes in the code comments."
+      },
+      "negative": {
+        "en": "The side project can swallow your evenings and leave you tired at work, and you may start resenting the patient learning your job requires."
+      },
+      "advice": {
+        "en": "Give the game two evenings a week, and bring one thing you learnt from it into your work."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your diligence has become anxious perfectionism, and the game is a relief from the fear of mistakes at work. Notice what makes coding fun in the game, and bring a little of that ease to your job."
+        },
+        "second": {
+          "en": "The game becomes a fantasy of fame, and you spend more time imagining downloads than writing code. Finish one level and share it with friends before planning anything bigger."
+        },
+        "both": {
+          "en": "The cat game stalls at level one, and at work you only do what the tickets ask. Spend one Saturday morning making the cat jump higher, just for the fun of it; small play can restart both curiosity and skill."
+        }
+      },
+      "jungian": {
+        "en": "Play has a drive of its own, as basic as hunger or curiosity, sometimes called the creative instinct: the urge to make something new for no reason but the making. The cat game gives it a safe place after days of careful tickets. Let it run two evenings a week and it tends to bring fresh ideas back into your job, making you a more inventive developer rather than a distracted one."
+      }
+    }
+  ]
+}

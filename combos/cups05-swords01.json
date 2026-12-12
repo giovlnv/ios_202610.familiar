@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups05",
+    "swords01"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups05",
+      "second": "swords01",
+      "title": {
+        "en": "Failure that clears the head"
+      },
+      "keywords": {
+        "en": [
+          "Disappointment sharpening sight",
+          "A plain truth",
+          "Owning your part",
+          "A fresh decision"
+        ]
+      },
+      "summary": {
+        "en": "You fail the accountancy exam for the second time, and for two weeks you can barely open the textbook. Then, going through the marked paper, you see plainly what went wrong: you memorised rules and never practised enough questions against the clock. The disappointment gives way to a sharp, almost relieving clarity about what to change."
+      },
+      "negative": {
+        "en": "Clarity after a failure can turn harsh, and you judge yourself so precisely that the insight becomes a stick. A clear mind without kindness turns on its owner."
+      },
+      "advice": {
+        "en": "Book the next sitting, and change one thing in the way you study: two timed practice papers each week."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never let the failure hurt, and the insight comes too fast, so it stays in your head. Feel the disappointment for a day, so the change has weight."
+        },
+        "second": {
+          "en": "The clarity is muddled by excuses: the exam was unfair, the room was cold. Separate the facts from the feelings on one sheet of paper."
+        },
+        "both": {
+          "en": "You avoid the marked paper entirely and tell yourself you will look at it later. Open it with a friend who has passed, and let them help you read it."
+        }
+      },
+      "jungian": {
+        "en": "Blame is often a projection, a fault of our own seen first in someone else: the harsh examiner, the unfair paper. Grief softens that defence, and once it falls you can look at your own method with a clear eye. The insight is a gift because it puts the power to change back in your hands."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "cups05",
+      "title": {
+        "en": "A truth that costs something"
+      },
+      "keywords": {
+        "en": [
+          "Facts that hurt",
+          "Disillusion",
+          "Sudden clarity, then sorrow",
+          "Mourning an illusion"
+        ]
+      },
+      "summary": {
+        "en": "Sorting out your late mother's papers, you find bank statements showing that your sister has been taking money from the account for years. The facts are clear and there is no arguing with them. What follows is not anger at first but grief, for the sister you thought you had and the trust you will not get back."
+      },
+      "negative": {
+        "en": "Once you see the truth, you replay every family memory as evidence and lose the good years along with the illusion."
+      },
+      "advice": {
+        "en": "Speak to your sister calmly, with the statements in hand, and ask for her side before you decide anything further."
+      },
+      "reversed": {
+        "first": {
+          "en": "The truth arrives muddled, half rumour and half fact, so the grief has nothing solid to land on. Check the records properly before you mourn."
+        },
+        "second": {
+          "en": "You see the facts but refuse to feel the loss, staying in cold, efficient anger. Allow some sadness, or the anger will set hard."
+        },
+        "both": {
+          "en": "You put the statements back in the box and say nothing, unwilling to know and unable to forget. Telling one trusted person what you found would start to move it."
+        }
+      },
+      "jungian": {
+        "en": "Disillusion is the loss of an image we lived by, and in families those images run deep: the reliable sister, the shared story. Such moments are a step out of participation mystique, an unconscious fusion with a group, towards seeing people as they are. It hurts because part of your identity was woven into the old picture."
+      }
+    }
+  ]
+}

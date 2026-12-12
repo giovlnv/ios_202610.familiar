@@ -1,0 +1,85 @@
+{
+  "pair": [
+    "cups07",
+    "swords04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups07",
+      "second": "swords04",
+      "title": {
+        "en": "Quiet that clears the head"
+      },
+      "keywords": {
+        "en": [
+          "Overwhelm",
+          "Solitude",
+          "Sorting dreams",
+          "Clarity after stillness"
+        ]
+      },
+      "summary": {
+        "en": "All year you have been chasing every idea: a side business, a course, three volunteering roles. Now you are tired and muddled. You book a week alone in a rented cottage with no internet, and on the fourth day the noise settles: you know which two commitments to keep."
+      },
+      "negative": {
+        "en": "Retreat can turn into another fantasy of escape. If you stay away too long, the real decisions pile up waiting for you."
+      },
+      "advice": {
+        "en": "Before you leave, write down the decisions you need to make, and give yourself the last day of the retreat to make them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ideas were never yours; they were what you thought you should be doing. A quiet week will show you what remains."
+        },
+        "second": {
+          "en": "You withdraw, but the fantasies follow you into the quiet. Put the phone in a drawer and let the boredom work."
+        },
+        "both": {
+          "en": "You keep busy and confused, choosing nothing and never stopping. One evening alone, phone off, would be a start."
+        }
+      },
+      "jungian": {
+        "en": "When the outer world becomes overwhelming, the psyche turns inward, the introversion of libido, interest drawn back from the world. Your attention was scattered across too many things, and in the quiet it gathers again around the two commitments that truly matter to you, and the rest can be let go without regret."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "cups07",
+      "title": {
+        "en": "A sabbatical full of daydreams"
+      },
+      "keywords": {
+        "en": [
+          "Recovery",
+          "Idle imagination",
+          "A pleasant trap"
+        ]
+      },
+      "summary": {
+        "en": "After a demanding year, you take a sabbatical month to recover. The first week you sleep; by the second you are sitting on the back step planning a dozen new lives. By the end of the month you have rested, but you also feel strangely lost among plans you will never follow."
+      },
+      "negative": {
+        "en": "A long break can drift into endless dreaming. When you return, you may feel restless and dissatisfied with a job that is actually fine."
+      },
+      "advice": {
+        "en": "In the last week of the break, choose one idea to try in small form alongside your job, and let the others go."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never really switched off, so the fantasies are anxious ones. Sleep and slow walks first; plans later."
+        },
+        "second": {
+          "en": "The break helps, but every plan you make is grand and none is small enough to start on Monday. Shrink one to a single evening a week."
+        },
+        "both": {
+          "en": "The break ends with you neither refreshed nor inspired. Plan a second, shorter break with a clear purpose."
+        }
+      },
+      "jungian": {
+        "en": "A period of retreat allows inner images to surface, and active imagination, a conscious dialogue with those images, works best in exactly this kind of quiet. Images left unexamined only multiply, so use the final week to engage one fantasy seriously and let the others dissolve."
+      }
+    }
+  ]
+}

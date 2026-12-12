@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "swords13"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "swords13",
+      "title": {
+        "en": "A frank friend names the slump"
+      },
+      "keywords": {
+        "en": [
+          "Apathy",
+          "Honest feedback",
+          "Clear sight",
+          "Being seen"
+        ]
+      },
+      "summary": {
+        "en": "A whole year of coasting has left you half-hearted at work and absent with friends, insisting you are fine. Over lunch, your oldest friend, a solicitor known for saying what others will not, puts down her fork and tells you that you have become dull, and that she misses you. It stings, and it is the first thing in months that has."
+      },
+      "negative": {
+        "en": "Honest words can feel like an attack when you are low. If you defend yourself instead of listening, you lose the chance to hear something true from someone who cares."
+      },
+      "advice": {
+        "en": "Thank her for saying it, ask what she has noticed, and choose one thing to change before your next lunch."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your apathy has been a way of avoiding a disappointment you have not named. Her bluntness might help you name it."
+        },
+        "second": {
+          "en": "Her honesty is fair but delivered without much warmth, and you feel judged. Tell her how it landed, and listen to what she meant."
+        },
+        "both": {
+          "en": "You laugh it off and change the subject, and the lunch ends early. Call her a week later and admit that she had a point."
+        }
+      },
+      "jungian": {
+        "en": "Sometimes a clear, unsentimental voice is what breaks apathy. The psyche can hide behind a haze of its own making until someone names it plainly. Jung valued honest relationship as a mirror in which the self can be seen; painful as it is, such a mirror can return us to ourselves."
+      }
+    },
+    {
+      "first": "swords13",
+      "second": "cups04",
+      "title": {
+        "en": "Clear judgement, gone cold"
+      },
+      "keywords": {
+        "en": [
+          "Sharp mind",
+          "Detachment",
+          "Emotional flatness",
+          "Reconnecting"
+        ]
+      },
+      "summary": {
+        "en": "You are a respected barrister, admired for your incisive arguments and calm under pressure. Lately you notice that you feel nothing in court, not even satisfaction at winning. A former pupil invites you to mentor young advocates from poorer backgrounds, and you find yourself saying you are too busy."
+      },
+      "negative": {
+        "en": "A sharp mind can become a fortress against feeling. If you keep relying only on clarity, life may grow cold and meaningless."
+      },
+      "advice": {
+        "en": "Take on the mentoring role. Seeing the work through young eyes may restore your feeling for it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your detachment has protected you through harrowing cases, but it has also cut you off from what made the work matter. Notice what you have stopped feeling."
+        },
+        "second": {
+          "en": "You are bored by work you once loved, and you hide the boredom behind efficiency. Ask which part of it still matters to you, even a little."
+        },
+        "both": {
+          "en": "You grow cynical about the law altogether and start talking about early retirement. Remember the case that made you choose it."
+        }
+      },
+      "jungian": {
+        "en": "Thinking cut off from feeling can leave a brilliant mind quite empty. Jung's model of the psyche includes four functions, and when one dominates for too long, the others wither from neglect. Reconnecting with feeling often needs new relationships, and young advocates who still care fiercely about fairness can lend back some of what the courtroom took."
+      }
+    }
+  ]
+}

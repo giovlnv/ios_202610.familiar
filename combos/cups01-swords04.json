@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "swords04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "swords04",
+      "title": {
+        "en": "Joy that needs a quiet room"
+      },
+      "keywords": {
+        "en": [
+          "An overflowing heart",
+          "Time to rest",
+          "Taking it in slowly",
+          "Stillness after joy"
+        ]
+      },
+      "summary": {
+        "en": "Your first novel has just been accepted by a publisher, and for a week your phone has not stopped: friends, family, people you have not heard from in years. You are thrilled and exhausted at once. You switch the phone off for a weekend and sit in the quiet, letting the news sink in."
+      },
+      "negative": {
+        "en": "Joy can be spent too fast when everyone wants a piece of it. If you never stop to feel it yourself, the moment passes in a blur of calls."
+      },
+      "advice": {
+        "en": "Take the weekend offline, and write a page about what this means to you before you answer anyone else."
+      },
+      "reversed": {
+        "first": {
+          "en": "The joy is mixed with fear about the next book, and the quiet lets the fear in. Write the fear down too."
+        },
+        "second": {
+          "en": "The rest becomes a retreat, and you stop answering your editor. Set a day to come back."
+        },
+        "both": {
+          "en": "You neither celebrate nor rest, and the news turns into a list of tasks. Take one evening to do nothing but enjoy it."
+        }
+      },
+      "jungian": {
+        "en": "Great joy, like great grief, needs time to be taken in. The psyche digests big events slowly, and constant company can keep the feeling on the surface. A quiet weekend lets the news reach the deeper layers, where it becomes part of who you are rather than an event that happened to you."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "cups01",
+      "title": {
+        "en": "Rest that opens the heart"
+      },
+      "keywords": {
+        "en": [
+          "Recovery",
+          "Quiet time",
+          "Feeling returns",
+          "A gentle opening"
+        ]
+      },
+      "summary": {
+        "en": "After a hard year running your restaurant, you close it for August and spend the month at your aunt's cottage on the coast, sleeping late and reading. In the third week you wake one morning feeling a simple gladness you had forgotten."
+      },
+      "negative": {
+        "en": "The gladness can make you want to change everything at once. If you come back and rebuild the restaurant on a holiday mood, the first busy week may knock it out of you."
+      },
+      "advice": {
+        "en": "Write down what you felt that morning and keep the note in the kitchen. Plan one small change for the autumn."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rest was restless, full of worry about the restaurant. Admit that, and plan a real break next year."
+        },
+        "second": {
+          "en": "The gladness is fragile and fades when you return. Find small ways to protect it, like a walk before service."
+        },
+        "both": {
+          "en": "You cut the holiday short and the feeling never comes. Take one full day off every week for the next month."
+        }
+      },
+      "jungian": {
+        "en": "Rest is not empty time for the psyche; it is when what has been pushed aside has room to return. Feeling often comes back last, after the body and mind have settled. Noticing it, and protecting it, keeps you in touch with why you do the work at all."
+      }
+    }
+  ]
+}

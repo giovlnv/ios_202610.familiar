@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups08",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups08",
+      "second": "swords05",
+      "title": {
+        "en": "Leaving the fight unfinished"
+      },
+      "keywords": {
+        "en": [
+          "Leaving a conflict",
+          "Choosing your battles",
+          "Bruised pride",
+          "A wiser path"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have argued with the committee of your allotment society about a pesticide ban, and the meetings have turned nasty. One evening you see that winning would cost more than it is worth. You resign from the committee, keep your plot, and start a small organic growing group of your own."
+      },
+      "negative": {
+        "en": "Walking away can look like defeat to others, and some will gloat. If you let that sting, you might return to the fight just to prove a point."
+      },
+      "advice": {
+        "en": "Write a short, civil note to the committee explaining your reasons, then put your effort into the new group."
+      },
+      "reversed": {
+        "first": {
+          "en": "You resigned in a temper, mid-meeting, and the new group is partly revenge. Let it grow for its own sake, not to outshine the committee."
+        },
+        "second": {
+          "en": "You leave, but you keep fighting in your head, replaying every insult. Let the old battle end."
+        },
+        "both": {
+          "en": "Bitter and silent, you keep your committee seat, losing slowly and never leaving. A frank coffee with the one member you still like could show you a way out."
+        }
+      },
+      "jungian": {
+        "en": "Choosing which battles to fight is a sign of a mature ego, one that knows its values and does not need every victory. The danger here is inflation, the ego swelling with the conviction that it is right about everything, pesticides included. Leaving the fight while keeping your values intact is a quiet but real victory."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "cups08",
+      "title": {
+        "en": "Beaten, then setting out"
+      },
+      "keywords": {
+        "en": [
+          "A lost contest",
+          "Wounded pride",
+          "The search begins",
+          "Starting over"
+        ]
+      },
+      "summary": {
+        "en": "You run for chair of the local business association and lose badly to a rival who spread half-truths about you. The defeat burns for weeks, until the day you cancel your membership and feel something lift: you never wanted to spend your evenings on committees. You start looking for a way to put your time into training young apprentices instead."
+      },
+      "negative": {
+        "en": "Humiliation can make any departure look like flight to you, and you may refuse to leave out of pride. Or you go, but carry the grudge into the next place."
+      },
+      "advice": {
+        "en": "Note, honestly, what you learnt about how you campaign and what you actually enjoy, and let that list choose your next commitment."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat was smaller than it felt, and you are dramatising it to justify leaving. You can go without needing it to be a tragedy."
+        },
+        "second": {
+          "en": "Unable to stop watching your rival, you keep attending every meeting of the association. The longer you watch, the less you live."
+        },
+        "both": {
+          "en": "The loss stays raw and unspoken, and no new direction appears. Telling one friend the whole story, including your part, would loosen it."
+        }
+      },
+      "jungian": {
+        "en": "Defeat can serve the psyche by stripping away a role the ego had wanted for the wrong reasons: status rather than service. What remains is closer to the Self, the deeper centre that knows what you actually care about. The search that follows is less a flight from shame than a return to that centre."
+      }
+    }
+  ]
+}

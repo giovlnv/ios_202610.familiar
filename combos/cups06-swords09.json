@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups06",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups06",
+      "second": "swords09",
+      "title": {
+        "en": "Night thoughts about an old friend"
+      },
+      "keywords": {
+        "en": [
+          "Memories turning to worry",
+          "Sleepless regret",
+          "Old guilt in the small hours",
+          "Naming the fear"
+        ]
+      },
+      "summary": {
+        "en": "Scrolling through old photos one evening, you find a picture of the friend you dropped in secondary school when the cool crowd invited you in. That night you lie awake replaying it, sure they still remember and that you were a terrible person then and are one now."
+      },
+      "negative": {
+        "en": "Night magnifies an old mistake into a verdict on your whole character. Endless replaying changes nothing and costs you sleep."
+      },
+      "advice": {
+        "en": "In daylight, write down what you regret in plain words, then decide whether a short, honest message to that friend would help them as well as you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The memory itself is vague, and the anxiety is really about something current that you avoid. Ask what is worrying you this month."
+        },
+        "second": {
+          "en": "The worry fades by morning and you dismiss it entirely. Give it ten minutes of daylight attention before you do."
+        },
+        "both": {
+          "en": "You keep the photo hidden and the regret buried, and sleep stays shallow. Talking it through with one trusted person would lighten it."
+        }
+      },
+      "jungian": {
+        "en": "Night is when the unconscious presses hardest on an ego too tired to sort what it brings. An old memory becomes a judge because nobody else is in the room. You carry it into daylight, the ego's home ground, where it can be weighed, apologised for if needed, and set down."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "cups06",
+      "title": {
+        "en": "Sleepless nights, childhood books"
+      },
+      "keywords": {
+        "en": [
+          "Night anxiety",
+          "Comfort from old stories",
+          "Soothing the frightened child",
+          "Gentle routines"
+        ]
+      },
+      "summary": {
+        "en": "Revising for your accountancy exams, you have spent weeks waking at three with your heart racing over formulas and fees. One night you pull your childhood copy of a favourite adventure story off the shelf, read three chapters by torchlight, and fall asleep before you notice."
+      },
+      "negative": {
+        "en": "Comfort reading can become a way to avoid facing what keeps you up. If the old books replace revision, the panic will be worse next month."
+      },
+      "advice": {
+        "en": "Keep a short bedtime ritual of the old stories, and in the morning tackle the topic that frightened you most the night before."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry is lighter than it feels at night, and the books show it. Trust the calmer daytime view of your preparation."
+        },
+        "second": {
+          "en": "The comfort is too sweet, and you start dreaming of dropping the course to go back to simpler days. Notice the wish without acting on it at three in the morning."
+        },
+        "both": {
+          "en": "You neither sleep nor read, and lie scrolling until late. Put the phone in another room and a book by the bed."
+        }
+      },
+      "jungian": {
+        "en": "The comfort of a story read in bed belongs to the Great Mother, the archetype of holding and soothing that any of us can call on. You give it to yourself instead of waiting for someone else to, and the frightened part settles enough for the adult to study."
+      }
+    }
+  ]
+}

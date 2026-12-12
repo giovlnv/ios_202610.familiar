@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords09",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords09",
+      "second": "swords12",
+      "title": {
+        "en": "Shame at night, action by morning"
+      },
+      "keywords": {
+        "en": [
+          "Silent witness",
+          "Nights of regret",
+          "Going straight in",
+          "Speaking up at last"
+        ]
+      },
+      "summary": {
+        "en": "For weeks you lie awake replaying meetings where the design lead mocked your junior colleague Rhosyn and you said nothing. The shame is worst around three. One Monday you stop waiting to feel ready, walk into the director's office and describe the three meetings, dates and words included."
+      },
+      "negative": {
+        "en": "Shame that has waited too long can come out as a charge rather than a report. Going in hot, you risk making the conversation about your anger instead of Rhosyn's treatment."
+      },
+      "advice": {
+        "en": "Ask Rhosyn first whether she wants this raised and how, then go to the director with dates, quotes and one clear request."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shame stays below the surface; you sleep, but you avoid the design lead and Rhosyn alike. Notice the avoidance, then talk to Rhosyn before deciding what to do."
+        },
+        "second": {
+          "en": "You rush in, accuse the design lead in front of the team and turn a fair complaint into a scene. Slow down: a written account to the director does more than a public stand."
+        },
+        "both": {
+          "en": "You lie awake and still do nothing, and the guilt cools into a story that it was not your business. Write the three meetings down while you still remember them; the page makes action easier."
+        }
+      },
+      "jungian": {
+        "en": "The hero in the psyche is the part that leaves the safe place to face what threatens the group. For you it rises out of the night, not out of courage felt in advance: shame becomes the push. Its risk is that the hero falls in love with the fight. Keep the aim fixed on Rhosyn's safety, not on beating the design lead."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "swords09",
+      "title": {
+        "en": "Fierce posts, sleepless aftermath"
+      },
+      "keywords": {
+        "en": [
+          "Charging in public",
+          "A name in the thread",
+          "Waking to the cost",
+          "Finding words to correct"
+        ]
+      },
+      "summary": {
+        "en": "You charge into the fight over the plan to build flats on the playing fields, posting a long thread that names the developer and a local councillor. It spreads fast. Three days later the councillor's daughter messages you to say her father voted against the plan, and now you lie awake rereading every word you wrote."
+      },
+      "negative": {
+        "en": "Night guilt can push you into a second charge, deleting everything in a panic or posting a grovelling apology that reopens the argument. Correcting the record needs calm, not another rush."
+      },
+      "advice": {
+        "en": "Post a short, factual correction under the original thread, message the councillor directly, and keep campaigning on the plan itself."
+      },
+      "reversed": {
+        "first": {
+          "en": "You were less fierce than you feared, the thread only stated public facts, yet you lie awake as if you had lied. Check what you actually wrote before you apologise for something you did not say."
+        },
+        "second": {
+          "en": "The anguish stays private and wordless, and the wrong claim about the councillor stays online. Name the mistake in two sentences, publicly, and the nights shorten."
+        },
+        "both": {
+          "en": "You meant to charge, held back, and now you lie awake over what you might have done. Put that unspent fight into a single, factual letter to the planning office instead."
+        }
+      },
+      "jungian": {
+        "en": "Inflation is the ego swelling with a larger force, here the righteousness of the campaign, until it acts as if it cannot be wrong. The thread was written from that height. The sleepless nights are the fall back to human size, painful but useful. From there you can correct one error without abandoning the cause."
+      }
+    }
+  ]
+}

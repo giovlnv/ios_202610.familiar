@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups13",
+    "pents08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups13",
+      "second": "pents08",
+      "title": {
+        "en": "Feeling poured into practice"
+      },
+      "keywords": {
+        "en": [
+          "Emotional depth",
+          "Dedicated practice",
+          "Craft",
+          "Expressing what you feel"
+        ]
+      },
+      "summary": {
+        "en": "Since your father died two years ago, you have been teaching yourself the cello he played, practising an hour every evening after work. The progress is slow and the sound often scratchy, but slowly the pieces he loved begin to come through your hands. One night you play his favourite Bach suite all the way through, and it feels like a conversation with him."
+      },
+      "negative": {
+        "en": "Pouring grief into practice can make every mistake feel like failing him. You might push yourself too hard and lose the joy in the music."
+      },
+      "advice": {
+        "en": "Find a teacher who understands why you are learning, and let some practice sessions be purely for pleasure."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling behind the practice is more grief than love, and some evenings the cello brings only sadness. Let those evenings be short."
+        },
+        "second": {
+          "en": "The practice becomes mechanical, scales without soul, and you forget why you started. Play one of his pieces each week, however roughly."
+        },
+        "both": {
+          "en": "The cello goes back into its case and the grief stays unspoken. Playing for a family member, just one piece, would reopen both."
+        }
+      },
+      "jungian": {
+        "en": "Learning a dead parent's instrument is mourning through the body, a ritual repeated every evening until it becomes a kind of conversation. Your father lives on as an imago, the inner image of a person that stays alive in the psyche and can still be spoken to. Patient practice gives the grief a shape, and the music becomes a way to carry the relationship forward rather than leave it behind."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "cups13",
+      "title": {
+        "en": "Precision finds a purpose"
+      },
+      "keywords": {
+        "en": [
+          "Diligent work",
+          "Routine",
+          "Emotional discovery",
+          "Purpose found"
+        ]
+      },
+      "summary": {
+        "en": "For ten years you have made aircraft parts as a precision engineer, proud of your accuracy but unmoved by the work itself. This year you volunteer to teach evening classes at a prison workshop, showing men how to use a lathe. When one of them shows you the first perfect piece he has ever made, his face lights up, and you feel something shift in you."
+      },
+      "negative": {
+        "en": "A sudden sense of purpose can make your day job feel empty. You might grow restless and resentful in the work that pays the bills."
+      },
+      "advice": {
+        "en": "Keep both commitments, and let the teaching change how you value the parts you make each day."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine had dulled you more than you realised, and the rush of feeling in the workshop almost knocks you over. Let it settle for a few weeks before you make any big decisions."
+        },
+        "second": {
+          "en": "The teaching turns into another job, lesson plans and security forms, and the warmth drains out of Tuesday evenings. Ask the men what they want to make next and let that set the course."
+        },
+        "both": {
+          "en": "The engineering and the teaching both go flat, and you drive home from each without remembering the day. Asking the workshop instructor to show you the men's progress folder would remind you what you are part of."
+        }
+      },
+      "jungian": {
+        "en": "Precise work trains the hand and the measuring mind, and can leave feeling asleep for years. Teaching changes that through projection, seeing your own buried content in someone else: the man's pride in his first true piece shows you your own early love of making things, long buried under tolerances. Taking that recognition back as yours brings the craft and the person into contact again."
+      }
+    }
+  ]
+}

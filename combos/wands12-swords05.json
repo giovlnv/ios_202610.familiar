@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands12",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands12",
+      "second": "swords05",
+      "title": {
+        "en": "Winning the race, losing the team"
+      },
+      "keywords": {
+        "en": [
+          "Pushing hard for a promotion",
+          "Getting there first",
+          "Colleagues left behind",
+          "A hollow trophy"
+        ]
+      },
+      "summary": {
+        "en": "When the regional sales manager post opened, you went for it at full tilt: longer days, every client meeting, sharp elbows in the team chat. In June you get the job, ahead of Wilhelmina, who trained you. The congratulations are polite and brief, and on your first Monday nobody saves you a seat at lunch."
+      },
+      "negative": {
+        "en": "Winning fast can leave a trail of people who feel run over. If you treat their coolness as jealousy and push on regardless, you will lead a team that only obeys you."
+      },
+      "advice": {
+        "en": "Take Wilhelmina for coffee and thank her for what she taught you, without apologising for applying. Ask the team what they need from you in the first month."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rush was more about proving yourself than wanting the job, and you are not sure you like it now. Give it three months before you decide."
+        },
+        "second": {
+          "en": "The win sits badly with you, and you avoid the team out of guilt. Lead anyway; hiding helps no one."
+        },
+        "both": {
+          "en": "The promotion goes sour and you feel neither proud nor welcome. Hold one honest team meeting and listen more than you talk."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of ambition is often a quiet cruelty we do not notice while we are racing. Your drive was real, but the sharp elbows belonged to that shadow. Seeing it now, in the empty seat at lunch, is uncomfortable and useful. A leader who knows their own shadow is easier to follow."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "wands12",
+      "title": {
+        "en": "A defeat that makes you bolt"
+      },
+      "keywords": {
+        "en": [
+          "A lost argument",
+          "Wounded pride",
+          "Leaving in a hurry",
+          "Starting over somewhere else"
+        ]
+      },
+      "summary": {
+        "en": "After a bitter row on the residents' committee, where Fergus and his friends voted down your plan for a children's corner, you resign that evening. Within a month you have joined a different group across town and thrown yourself into their projects. You tell everyone you have moved on, but the old defeat still burns."
+      },
+      "negative": {
+        "en": "Rushing away from a defeat can turn into a pattern. If every lost argument sends you galloping to a new group, you never learn how to stay and work through a disagreement."
+      },
+      "advice": {
+        "en": "Write down what you would have done differently in the vote. Send Fergus a short, civil note to close it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat was partly your own doing; you pushed the plan without consulting anyone. Notice that before you do it in the new group."
+        },
+        "second": {
+          "en": "You stay on the old committee and sulk through every meeting in silence. Either speak up at the next one or step down cleanly."
+        },
+        "both": {
+          "en": "You resign from both groups in the same month and tell yourself committees are a waste of time. Pick one cause you still care about and go back to it."
+        }
+      },
+      "jungian": {
+        "en": "A complex can form around humiliation, a knot of shame that makes us flee anything that echoes the old wound. The vote against the children's corner touched it, and the resignation that same evening was the complex acting before you could think. The new group is a fresh start and also a place where the knot may be waiting. Seeing the pattern is how you avoid repeating it."
+      }
+    }
+  ]
+}

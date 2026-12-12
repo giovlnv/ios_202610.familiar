@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "cups13"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "cups13",
+      "title": {
+        "en": "The aunt with the toolbox"
+      },
+      "keywords": {
+        "en": [
+          "Withdrawal",
+          "Compassionate presence",
+          "Being met",
+          "Slow opening"
+        ]
+      },
+      "summary": {
+        "en": "Since your bookshop closed in the spring, you have stayed in most days, uninterested in anything. Your aunt, always the steady one in the family, turns up with a box of your late uncle's tools and asks for help sorting them. Neither of you mentions the shop, and after an hour of labelling chisels you find yourself talking."
+      },
+      "negative": {
+        "en": "When you feel flat, even kindness can seem like effort. If you keep turning people away, you may lose the very company that could bring you back to yourself."
+      },
+      "advice": {
+        "en": "Let someone sit with you without needing explanations, and accept small offers of company and help."
+      },
+      "reversed": {
+        "first": {
+          "en": "Part of you feels you do not deserve such care after the shop failed. Allow it anyway, and let your aunt decide what you deserve."
+        },
+        "second": {
+          "en": "Her presence helps, but you start relying on her visits for everything. Find one or two other people to share the load and the conversation."
+        },
+        "both": {
+          "en": "You stop answering the door to her and to everyone else. Open it a crack this week, even if you only manage a cup of tea on the step."
+        }
+      },
+      "jungian": {
+        "en": "Indifference often follows a loss that has not yet been absorbed. The psyche needs warm, undemanding presence before it can face what happened. The mother archetype, in Jung's account, appears in anyone who offers that kind of holding. Practical tasks done side by side let feeling return without being forced, which is often how people find their way back."
+      }
+    },
+    {
+      "first": "cups13",
+      "second": "cups04",
+      "title": {
+        "en": "The friend who always answers"
+      },
+      "keywords": {
+        "en": [
+          "Emotional labour",
+          "Weariness",
+          "Unappreciated care",
+          "Turning inward"
+        ]
+      },
+      "summary": {
+        "en": "You are the friend everyone calls at midnight, ready with tea and a patient ear. Lately you notice a new heaviness when the phone lights up with yet another crisis. When your oldest friend rings for the third time this week, you let it go to voicemail and feel a flicker of resentment."
+      },
+      "negative": {
+        "en": "Caring without limits wears a person thin. Giving with no rest can end in not caring at all, which hurts you and everyone who relies on you."
+      },
+      "advice": {
+        "en": "Set clear limits on how much you give, and ask your friends for some care in return."
+      },
+      "reversed": {
+        "first": {
+          "en": "You fear that saying no will make you less loved. The friends who matter will understand, and some will be relieved to give back."
+        },
+        "second": {
+          "en": "Your care is valuable, but you need to refill your own cup first. Take a weekend with your phone switched off."
+        },
+        "both": {
+          "en": "You withdraw from everyone suddenly, and friends are confused and hurt. Explain why you need a pause before you take it."
+        }
+      },
+      "jungian": {
+        "en": "People who care for others can lose touch with their own needs. Jung thought the psyche seeks balance; when one function dominates, others go hungry and eventually protest. The heaviness when the phone rings is that protest. Turning some of the compassion inward is not selfish; it keeps the well from running dry."
+      }
+    }
+  ]
+}

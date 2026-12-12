@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups02",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups02",
+      "second": "swords09",
+      "title": {
+        "en": "Lying awake beside someone you love"
+      },
+      "keywords": {
+        "en": [
+          "Love",
+          "Anxiety",
+          "Shared worry",
+          "Comfort in the dark"
+        ]
+      },
+      "summary": {
+        "en": "Your partner sleeps soundly while you lie awake every night worrying about the mortgage, your job and whether you are good enough for them. You have not told them any of it, because you do not want to burden the person you love."
+      },
+      "negative": {
+        "en": "Hiding anxiety from a partner can create distance. If they sense something is wrong and you deny it, they may imagine something worse."
+      },
+      "advice": {
+        "en": "Tell your partner about the night worries in daylight, simply and without asking them to fix anything."
+      },
+      "reversed": {
+        "first": {
+          "en": "Part of the night worry is a fear of losing them, hidden under the mortgage. Name that to yourself first."
+        },
+        "second": {
+          "en": "The worries are smaller than they feel at three in the morning. Write them down before bed."
+        },
+        "both": {
+          "en": "Both of you are awake, each worrying alone. Talk about it over breakfast this weekend."
+        }
+      },
+      "jungian": {
+        "en": "Night worries often grow in silence and shrink in company. Sharing them with a partner turns private fear into shared weight, which is lighter. The psyche often needs to hear its fears spoken aloud before it can let them go, and a partner who hears them usually feels trusted rather than burdened."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "cups02",
+      "title": {
+        "en": "After sleepless nights, a comforting bond"
+      },
+      "keywords": {
+        "en": [
+          "Anxiety",
+          "Someone to lean on",
+          "Comfort",
+          "Love that calms"
+        ]
+      },
+      "summary": {
+        "en": "For months you lay awake worrying about the business debts your younger brother had run up in your name, sure that the bailiffs would come. A friend who once went through the same thing invites you for coffee, listens for an hour, and tells you what helped her. You sleep through the night for the first time in weeks."
+      },
+      "negative": {
+        "en": "Relying on one friend for comfort can make you anxious when they are not available. If you call them every time the worry rises, the friendship may strain."
+      },
+      "advice": {
+        "en": "Meet your friend once a fortnight and keep a notebook for the worries in between."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry is not fully gone, and you hide it from your friend. Be honest."
+        },
+        "second": {
+          "en": "The comfort is real but brief, and the worry returns at night. Find a routine that calms you before bed."
+        },
+        "both": {
+          "en": "The friendship fades and the worry grows again in the dark. Ring her and ask for another coffee."
+        }
+      },
+      "jungian": {
+        "en": "Anxiety isolates the psyche; companionship brings it back into the world. A friend who has walked the same path can reassure in a way no one else can. That reassurance helps the ego trust that it can bear what it fears, and that the worst outcome imagined at night is rarely the one that comes."
+      }
+    }
+  ]
+}

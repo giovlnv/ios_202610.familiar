@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups08",
+    "cups10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups08",
+      "second": "cups10",
+      "title": {
+        "en": "Leaving to find a home"
+      },
+      "keywords": {
+        "en": [
+          "Departure",
+          "Searching",
+          "Belonging found",
+          "A new family"
+        ]
+      },
+      "summary": {
+        "en": "At thirty you leave your home town, with its tight circle of school friends and family expectations, because you no longer recognise yourself there. In the new city you are lonely for a year. Slowly you build a household of chosen people: a flatmate who becomes a sister, neighbours who share Sunday dinner, a partner who meets you as you are."
+      },
+      "negative": {
+        "en": "A new chosen family can make you dismiss the old one completely. You may cut ties that could have been repaired, out of pride in your new life."
+      },
+      "advice": {
+        "en": "Invite one person from your home town to visit the new life you have built, and let them see it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Anger, not search, carried you out of town, and the new home holds some of it. Make peace with why you went before you ask the new household to fill the gap."
+        },
+        "second": {
+          "en": "You find warm people, but you hold them at arm's length, afraid of being trapped again. Let them closer one step at a time."
+        },
+        "both": {
+          "en": "Half in the old town and half in the new, you belong to neither. Decide where you want to spend the next two years."
+        }
+      },
+      "jungian": {
+        "en": "Leaving the family you were born into is often a step of individuation, the slow work of becoming who you are rather than who you were expected to be. The household you gather is that work made visible: the flatmate, the Sunday dinners, people chosen rather than given. The task is to let it feed you without letting it become a second script."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "cups08",
+      "title": {
+        "en": "Family happiness that you outgrow"
+      },
+      "keywords": {
+        "en": [
+          "Domestic joy",
+          "Familiar comfort",
+          "Quiet longing",
+          "Searching beyond"
+        ]
+      },
+      "summary": {
+        "en": "Your family life is warm: weekend lunches with your parents, nephews running in and out, a partner who loves you. Yet you feel a pull to do something that has nothing to do with family: learn to sail, study archaeology, spend a summer in Peru. Saying so out loud feels almost like betrayal."
+      },
+      "negative": {
+        "en": "Keeping the longing secret can turn it into resentment of the people you love. They may sense you pulling away without knowing why."
+      },
+      "advice": {
+        "en": "Say the longing aloud to your partner, and plan one solo project for the year that you will not give up for family duties."
+      },
+      "reversed": {
+        "first": {
+          "en": "The harmony is partly pretend, and the urge to search is the unhappiness talking. Look at what at home needs honest attention."
+        },
+        "second": {
+          "en": "The pull is there, yet you refuse to go anywhere and stay for everyone's sake. A short solo trip would not break the family."
+        },
+        "both": {
+          "en": "The warmth thins and the longing goes quiet too, and life becomes routine. Rekindle one shared pleasure and one private one."
+        }
+      },
+      "jungian": {
+        "en": "When a life is all warmth and togetherness, the psyche compensates, sending up a longing for solitude and strangeness: a dig, a sailing course, a summer in Peru. Compensation is that balancing move of the unconscious, and the longing is balance rather than disloyalty. You can honour it without leaving anyone behind by giving it a season of its own inside the life you love."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords12",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords12",
+      "second": "pents05",
+      "title": {
+        "en": "Rushing past those left behind"
+      },
+      "keywords": {
+        "en": [
+          "Fast ambition",
+          "A promotion",
+          "A struggling colleague",
+          "Turning back to help"
+        ]
+      },
+      "summary": {
+        "en": "You win a promotion to team leader at a call centre after a year of chasing targets harder than anyone. The same week your former desk partner, a single dad, is put on a performance plan and quietly told he might lose his job. You are too busy with your new role to notice until he stops coming to the canteen."
+      },
+      "negative": {
+        "en": "Speed can make you blind to the people who cannot keep up, and a team leader who leaves the struggling behind soon leads a team that does not trust them."
+      },
+      "advice": {
+        "en": "Meet him before the plan's first review, find out what is going on, and use your new role to give him the support the plan does not."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your ambition was less ruthless than it looks; you have noticed, and pretended not to. Act on what you saw."
+        },
+        "second": {
+          "en": "You help him, but grudgingly and in public, and he feels shamed. Offer help in private."
+        },
+        "both": {
+          "en": "You keep charging ahead and he leaves the firm without a word. Write to him and ask how he is."
+        }
+      },
+      "jungian": {
+        "en": "Ambition can make the shadow very convenient: the colleague who is struggling becomes the part of yourself you are running from, the one who might fail. Not noticing him is a way of not noticing that fear. Turning back for him is a moment of conscience, and it changes the meaning of the promotion from a prize you won into a responsibility you carry for the whole team."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "swords12",
+      "title": {
+        "en": "Hardship that sharpens the will"
+      },
+      "keywords": {
+        "en": [
+          "Hard times",
+          "Exclusion",
+          "Sudden resolve",
+          "Fighting for a fair share"
+        ]
+      },
+      "summary": {
+        "en": "After the factory where you worked for eighteen years closes, you spend a winter on universal credit, turned away from jobs as too old. One morning a letter cuts your benefit for a missed appointment you were never told about. Something hardens in you, and by afternoon you are at the welfare rights office with every letter in a folder."
+      },
+      "negative": {
+        "en": "Anger born of hardship can become a war on every official, exhausting you and alienating the people who could help."
+      },
+      "advice": {
+        "en": "Let the welfare rights adviser lead the appeal, and channel your anger into getting every letter and date in order."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship was worse than you let anyone see; the heating has been off since November. Tell the adviser everything, including what you are going without."
+        },
+        "second": {
+          "en": "The fight starts but you give up after the first refusal. Appeal again; most sanctions are overturned on review."
+        },
+        "both": {
+          "en": "You stay angry at home and never go to the office. Ring the welfare rights line tomorrow morning."
+        }
+      },
+      "jungian": {
+        "en": "Years of quiet endurance can store up a force that the psyche releases only when a line is crossed. The sanction letter crosses it. What comes up is a fierce, fighting resolve you did not know you still had. Used with the adviser's help, it becomes advocacy rather than a war on every official, and someone turned away as too old finds a voice again."
+      }
+    }
+  ]
+}

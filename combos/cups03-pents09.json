@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "pents09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents09",
+      "title": {
+        "en": "A table you paid for yourself"
+      },
+      "keywords": {
+        "en": [
+          "Hosting friends",
+          "Independence",
+          "Generosity",
+          "Hard-won comfort"
+        ]
+      },
+      "summary": {
+        "en": "After a decade of renting rooms with strangers, you finally own a small flat with a kitchen big enough for six. The first Saturday, you cook a long lunch for the friends who helped you move, and the wine and laughter last until the street lamps come on."
+      },
+      "negative": {
+        "en": "Pride in your new comfort can tip into showing off. If every toast turns back to your achievement, the friends may leave feeling like an audience rather than guests."
+      },
+      "advice": {
+        "en": "Let the lunch be about thanking them. Ask about their lives and keep the tour of the flat short."
+      },
+      "reversed": {
+        "first": {
+          "en": "The friendships have thinned during the years of saving, and the table feels emptier than you hoped. Invite people back slowly, one at a time."
+        },
+        "second": {
+          "en": "The flat is yours, but you are anxious about spending on anything that is not the mortgage. A simple meal shared costs little and returns a great deal."
+        },
+        "both": {
+          "en": "You keep the flat to yourself, worried that guests will mark the floors or judge the furniture. A home that no one visits can start to feel like a safe with a bed in it."
+        }
+      },
+      "jungian": {
+        "en": "Independence and belonging are often set against each other, as if one must be bought at the price of the other. The psyche can hold both. A self-made comfort that is opened to others becomes a hearth rather than a fortress. Jung linked relatedness to Eros, the principle that joins people; a home built by one's own effort is a good place for it to work."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "cups03",
+      "title": {
+        "en": "The quiz team next door"
+      },
+      "keywords": {
+        "en": [
+          "Contented solitude",
+          "Opening up",
+          "New circle",
+          "Late friendship"
+        ]
+      },
+      "summary": {
+        "en": "For years you have lived comfortably on your own: a paid-off cottage, a good pension, books and long walks with the dog. When the neighbour asks you to make up the numbers for the pub quiz, you go reluctantly. Six months later the team has a name, a winning streak and a standing Thursday you would not miss."
+      },
+      "negative": {
+        "en": "Independence can make it hard to accept invitations. If you keep refusing to protect your routine, the offers will stop and the comfort may quietly turn to isolation."
+      },
+      "advice": {
+        "en": "Say yes to the next invitation that mildly interests you, and give it three tries before you decide."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your self-sufficiency has become a habit of keeping people at arm's length. Let the team see a little of your life beyond the quiz answers."
+        },
+        "second": {
+          "en": "The new friendships are lively but you are unsure where you fit after so many years alone. Belonging takes time; keep turning up on Thursdays."
+        },
+        "both": {
+          "en": "You stay at home with the books and the dog, and the evenings lengthen. One small outing a week can change the shape of a whole season."
+        }
+      },
+      "jungian": {
+        "en": "A person who has built a good life alone may treat friendship as an intrusion. Yet the psyche often keeps a part that longs for company, held back because solitude felt safer. Opening to a group in later life is a late flowering of relatedness. Individuation, in Jung's view, does not isolate a person; it makes room for more honest connection with others."
+      }
+    }
+  ]
+}

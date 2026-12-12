@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "swords01"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "swords01",
+      "title": {
+        "en": "Boredom cut by a clear thought"
+      },
+      "keywords": {
+        "en": [
+          "Apathy",
+          "Sudden clarity",
+          "Insight",
+          "Decision"
+        ]
+      },
+      "summary": {
+        "en": "For months you have drifted through your job as an insurance claims handler, feeling nothing much about anything. Then, at a dull training day about new regulations, a single sentence from the speaker lands like a bell: you realise you want to retrain to teach adults who never learnt to read, the work your grandmother did for thirty years."
+      },
+      "negative": {
+        "en": "A sudden insight can make you impatient with everything around you. If you resign on the spot without a plan, you may swap boredom for panic."
+      },
+      "advice": {
+        "en": "Write the insight down that evening, then spend a month testing it: talk to people working in adult literacy and look at courses and training."
+      },
+      "reversed": {
+        "first": {
+          "en": "The boredom ran deeper than the job, and you hoped a new idea would fix it. Ask what else in your life has gone flat."
+        },
+        "second": {
+          "en": "The clarity feels thrilling but brittle, and you fear it will fade. Act on it in one small way within a week so it has something to hold on to."
+        },
+        "both": {
+          "en": "The insight fades into another dull week and you tell yourself it was nothing. Reread what you wrote and see whether it still rings true."
+        }
+      },
+      "jungian": {
+        "en": "Apathy can be the psyche's way of saying that the present path has gone dead. A clear thought arriving out of the blue often comes from the unconscious, which has been working on the problem all along. Jung trusted such intuitions, but he also insisted that they be tested in life. The bell needs to be followed by footsteps."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "cups04",
+      "title": {
+        "en": "Clarity that leaves you flat"
+      },
+      "keywords": {
+        "en": [
+          "Clear judgement",
+          "Disillusion",
+          "Withdrawal",
+          "Reassessing"
+        ]
+      },
+      "summary": {
+        "en": "You are a sharp analyst at an investment bank, and this year you finally see the numbers behind the firm's new fund clearly: it is designed to look ethical while doing very little good. Having seen it, you cannot unsee it. You keep working, but the job that once excited you now feels dull and slightly sour."
+      },
+      "negative": {
+        "en": "Clear sight can turn into cynicism. If you decide that nothing anywhere is honest, you may sink into a weariness that blocks any real change."
+      },
+      "advice": {
+        "en": "Raise your concerns with someone you trust inside the firm, and start looking at organisations whose work you can believe in."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your clear mind has been cutting through everything, including your own enthusiasm. Notice what you still care about."
+        },
+        "second": {
+          "en": "The disillusion is real, but you are using it as an excuse to do nothing. Choose one action, however modest."
+        },
+        "both": {
+          "en": "You suppress the insight and carry on as before, more tired each week. The truth will not go away; decide what to do with it."
+        }
+      },
+      "jungian": {
+        "en": "Insight can strip away illusions that once gave life its shine. The psyche, deprived of a comfortable story, may withdraw into flatness. Disillusion, for Jung, is a necessary stage: an old picture of the world has to die before a truer one can form. What follows depends on whether the clear mind can find something worth caring about again."
+      }
+    }
+  ]
+}

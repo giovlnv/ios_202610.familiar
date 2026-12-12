@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "cups06"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "cups06",
+      "title": {
+        "en": "Bored, looking back fondly"
+      },
+      "keywords": {
+        "en": [
+          "Nostalgia",
+          "Restlessness",
+          "Old comforts",
+          "Present dullness"
+        ]
+      },
+      "summary": {
+        "en": "Your job in insurance is secure and dull, and lately you spend lunch breaks scrolling through photographs of the summers you spent working on a campsite in France at nineteen. A colleague invites you to join the company's new volunteering scheme, but you barely look up."
+      },
+      "negative": {
+        "en": "Nostalgia can be a way of refusing the present. If you keep comparing everything to an idealised past, nothing now will ever seem worth trying."
+      },
+      "advice": {
+        "en": "Ask what you loved about those summers, the outdoors, the variety, the people, and look for one of those things in your life today."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your boredom is a signal that something important is missing. Do not dismiss it as laziness."
+        },
+        "second": {
+          "en": "You romanticise the past and forget its hardships. Remember the cold showers as well as the sunsets."
+        },
+        "both": {
+          "en": "You refuse both the memories and the new offer, and the days blur together. Try one small change to the routine this week."
+        }
+      },
+      "jungian": {
+        "en": "Boredom often hides a longing that has not found its object. The psyche reaches back to times when life felt vivid, and the memory carries a clue to what is wanted now. Jung valued fantasy and memory as messengers from the unconscious. The task is to read the message rather than live inside it."
+      }
+    },
+    {
+      "first": "cups06",
+      "second": "cups04",
+      "title": {
+        "en": "Childhood comforts grown stale"
+      },
+      "keywords": {
+        "en": [
+          "Outgrown pleasures",
+          "Dissatisfaction",
+          "Seeking newness",
+          "Home ties"
+        ]
+      },
+      "summary": {
+        "en": "Every Sunday for twenty years you have gone back to your parents' house for roast lunch, the same chair, the same jokes. Lately you sit through it feeling oddly empty. An old school friend suggests joining a Sunday cycling club, and you find yourself hesitating at the thought of breaking the ritual."
+      },
+      "negative": {
+        "en": "Loyalty to old comforts can trap you in a role you have outgrown. If you keep going out of duty alone, resentment will creep into the lunch itself."
+      },
+      "advice": {
+        "en": "Talk to your parents about changing the rhythm, perhaps lunch every other week, and try the cycling club on the free Sundays."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ritual still matters to your parents more than you admit. Change it gently, with their feelings in mind."
+        },
+        "second": {
+          "en": "You fear that changing the routine will make you a stranger at home. You can grow and still belong."
+        },
+        "both": {
+          "en": "You keep every old ritual and accept every new offer, and end up with no Sundays to yourself. Choose the one that matters most."
+        }
+      },
+      "jungian": {
+        "en": "Childhood patterns give security, but the psyche keeps growing. When old comforts begin to feel hollow, it is often a sign that a new stage is asking to begin. The pull back towards the parental home, in Jung's account, is natural but limiting; moving forward means honouring the past while stepping into an adult life of one's own making."
+      }
+    }
+  ]
+}

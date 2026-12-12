@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups09",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups09",
+      "second": "swords05",
+      "title": {
+        "en": "Smugness that costs friends"
+      },
+      "keywords": {
+        "en": [
+          "Winning streak",
+          "Self-satisfaction",
+          "A hollow victory",
+          "Lost goodwill"
+        ]
+      },
+      "summary": {
+        "en": "Your pub quiz team wins the league for the third year running, and you enjoy it more than you admit. You start correcting other teams' answers out loud and posting the league table in the group chat. By spring the landlord mentions that two teams have quit, and the trophy on your shelf feels a little less shiny."
+      },
+      "negative": {
+        "en": "Satisfaction can harden into gloating without your noticing. The win then costs you the very company that made the evenings fun."
+      },
+      "advice": {
+        "en": "Buy a round for the team that came second, and offer to set the questions one week so someone else can win."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are less confident than you appear, and the gloating covers a fear of losing the one place you shine. Notice what else in your life gives you that feeling."
+        },
+        "second": {
+          "en": "The other teams' resentment stays hidden, and you sense it only as a cooler welcome at the bar. Ask the landlord honestly what people are saying."
+        },
+        "both": {
+          "en": "The league fizzles and nobody quite says why. A friendly mixed-team night, with teams drawn at random, could bring the fun back for everyone."
+        }
+      },
+      "jungian": {
+        "en": "When pleasure in winning turns into scorn for those who lose, inflation is at work: the ego swells with a success and starts to identify with it. Inflation feels good until it isolates you. The deflation that follows, two teams quitting, is painful but useful, because it shows you the difference between enjoying a win and needing others to lose."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "cups09",
+      "title": {
+        "en": "Losing the vote, finding enough"
+      },
+      "keywords": {
+        "en": [
+          "A lost contest",
+          "Humiliation",
+          "Choosing your battles",
+          "Contentment regained"
+        ]
+      },
+      "summary": {
+        "en": "You lose the election for chair of the residents' association by four votes, to a neighbour you consider far less capable, and for weeks you replay every conversation. Slowly you stop rehearsing the defeat. You keep running the tool library you started in the basement, and one evening, lending a drill to a grateful student, you feel happier than any title would have made you."
+      },
+      "negative": {
+        "en": "Contentment after defeat can become a story you tell to save face. If you secretly hope the new chair fails, the peace you claim is not yet real."
+      },
+      "advice": {
+        "en": "Offer the new chair one specific piece of help, such as the list of contacts you built, and keep your own project for yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "You keep fighting the result in private, and that makes the small pleasures harder to feel. Say once, to someone you trust, how much it stung."
+        },
+        "second": {
+          "en": "You find a good place for yourself, then belittle it as a consolation prize. Let the tool library count as a real achievement."
+        },
+        "both": {
+          "en": "The defeat still smarts and nothing else feels worth doing. Lend one tool or do one useful job for a neighbour; that tends to turn the mood."
+        }
+      },
+      "jungian": {
+        "en": "Losing a contest for position can free Eros, the side of the psyche that seeks connection instead of rank. While you wanted the chair, neighbours were voters; lending a drill, they become people again. The tool library is that change in practice: modest, useful, and a source of warmth that no title could have given you."
+      }
+    }
+  ]
+}

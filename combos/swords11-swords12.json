@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords11",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords11",
+      "second": "swords12",
+      "title": {
+        "en": "A hunch you chase too fast"
+      },
+      "keywords": {
+        "en": [
+          "A sharp eye",
+          "A suspicion forming",
+          "Rushing to act",
+          "Checking before charging"
+        ]
+      },
+      "summary": {
+        "en": "As the newest member of the sailing club committee, you read the minutes more closely than anyone and notice the same boatyard wins every repair job. By Thursday you have drafted a motion accusing the commodore of favouritism and sent it to the local paper. On Friday the secretary shows you the three open quotes, all properly scored."
+      },
+      "negative": {
+        "en": "Quick eyes and a quick temper together can turn a good question into a public accusation. Once the paper prints it, the apology never travels as far."
+      },
+      "advice": {
+        "en": "Next time, put the question to the secretary in writing and wait a full week for the answer before you take it anywhere else."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your noticing was shallower than it felt; you read one year of minutes and filled in the rest. Read three years before you judge a pattern."
+        },
+        "second": {
+          "en": "The urge to charge goes inward and you fume at every meeting without saying a word. Ask one plain question at the next session."
+        },
+        "both": {
+          "en": "The suspicion lingers half-formed and the motion half-written, while you avoid the commodore at the bar. Either ask the question properly or put the draft in the bin."
+        }
+      },
+      "jungian": {
+        "en": "Intuition runs ahead of the facts and sees a pattern before it can prove one. That is its gift and its danger. Here it jumps from one boatyard's name to a whole story of favouritism, and the rush of the chase carries you past the slower work of checking. Pairing the hunch with patient sensation, the plain reading of the records, would have kept both your instinct and your reputation."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "swords11",
+      "title": {
+        "en": "A crusade that needs a scout"
+      },
+      "keywords": {
+        "en": [
+          "A bold campaign",
+          "Moving fast",
+          "Missing information",
+          "Sending someone to look"
+        ]
+      },
+      "summary": {
+        "en": "You launch a campaign to stop the bus company cutting the night route from the estate, with banners, a petition of two thousand names and a march to the depot. The company replies that the route carries six people a night. You realise you never checked the figures, and your fourteen-year-old nephew offers to count passengers for a week."
+      },
+      "negative": {
+        "en": "Charging without information can leave a fair cause looking foolish. If you dismiss the count because it might hurt the campaign, you stop campaigning for the truth."
+      },
+      "advice": {
+        "en": "Let your nephew do the count, add the shift workers who would use a reliable service, and take both numbers back to the company."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your campaign was quieter than you feel; most of the signatures came in one afternoon. Find out who actually rides the bus before the next march."
+        },
+        "second": {
+          "en": "The count comes back low and you hide it, afraid it ends the fight. Publish it alongside your case for why the route matters anyway."
+        },
+        "both": {
+          "en": "The momentum stalls and nobody gathers facts, so the campaign drifts until the route is cut. Hand the counting to someone curious and let the evidence lead."
+        }
+      },
+      "jungian": {
+        "en": "The hero who charges and the young observer who watches are two halves of one mind. Your campaign has the hero's courage and lacks the observer's patience, so it fights the company with feeling alone. Your nephew's notebook brings the missing half: careful attention to what is actually happening on the late buses. United, the two make a campaign that can win."
+      }
+    }
+  ]
+}

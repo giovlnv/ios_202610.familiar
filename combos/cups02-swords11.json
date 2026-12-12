@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups02",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups02",
+      "second": "swords11",
+      "title": {
+        "en": "A bond tested by suspicion"
+      },
+      "keywords": {
+        "en": [
+          "Love",
+          "Watchfulness",
+          "Doubting a partner",
+          "Trust under pressure"
+        ]
+      },
+      "summary": {
+        "en": "You have been happily together for three years, but lately you find yourself checking your partner's phone when they are in the shower. Nothing has happened; their new colleague is simply friendly, and you cannot stop watching."
+      },
+      "negative": {
+        "en": "Suspicion without cause can poison a good bond. If you keep checking, you may find nothing and still feel uneasy, or be found out and lose trust."
+      },
+      "advice": {
+        "en": "Tell your partner about the jealousy, simply and without accusation, and ask them to talk about the colleague openly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The jealousy comes from an older wound than this relationship. Look at where it began."
+        },
+        "second": {
+          "en": "Your watchfulness has tipped into spying, and your partner can feel the change in you. Stop checking now."
+        },
+        "both": {
+          "en": "The suspicion grows on both sides, and you each start watching the other. Talk honestly about what is happening between you."
+        }
+      },
+      "jungian": {
+        "en": "Jealousy often grows from projection, where we place our own fears onto another person. The colleague may carry an image of something you fear losing, or something you wish you had. Seeing that clearly lets you separate your partner's actions from your own anxiety, and talk about the real fear instead of policing the phone."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "cups02",
+      "title": {
+        "en": "A watchful mind learns to trust"
+      },
+      "keywords": {
+        "en": [
+          "Vigilance",
+          "A new bond",
+          "Lowering the guard",
+          "Learning to trust"
+        ]
+      },
+      "summary": {
+        "en": "You have always been careful with people, watching for signs of deception after a childhood with an unreliable father. A new friend at your gym is simply kind, without any agenda, and slowly you begin to trust them."
+      },
+      "negative": {
+        "en": "An old habit of watchfulness can make you test new friends too often. If you keep looking for the catch, you may push away someone who is genuine."
+      },
+      "advice": {
+        "en": "Let the friendship grow at its own pace, and notice when your guard goes up without reason."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your watchfulness has been a protection you still need in some places. Let it soften slowly, not all at once."
+        },
+        "second": {
+          "en": "You doubt your gym friend whenever they are busy, reading a cancelled coffee as rejection. Give it more time before you decide."
+        },
+        "both": {
+          "en": "You withdraw and the friendship fades. Invite them for a coffee after your next session."
+        }
+      },
+      "jungian": {
+        "en": "A watchful mind is often the legacy of an early hurt. New relationships can be a chance to rewrite that story, showing the psyche that not everyone is dangerous. The work is slow, but each act of trust that is rewarded builds a different foundation."
+      }
+    }
+  ]
+}

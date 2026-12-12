@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups07",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups07",
+      "second": "pents05",
+      "title": {
+        "en": "Schemes that emptied the purse"
+      },
+      "keywords": {
+        "en": [
+          "Wishful spending",
+          "Hard times",
+          "Facing the lack",
+          "Asking for help"
+        ]
+      },
+      "summary": {
+        "en": "Over two years you put money into one bright scheme after another: a crypto tip, a franchise course, a stall at the Christmas market, and none paid off. Now the rent is late, and the fantasies that felt like plans have left you counting change for the bus."
+      },
+      "negative": {
+        "en": "Shame about the lost money can keep you from asking for help. You may hide the trouble until it is much harder to fix."
+      },
+      "advice": {
+        "en": "Tell one person close to you exactly how things stand, and book a free appointment with a money adviser."
+      },
+      "reversed": {
+        "first": {
+          "en": "The schemes were never really dreams; they were ways of escaping a job you hated. The lack points to what needs to change at work."
+        },
+        "second": {
+          "en": "The money is tight, but you are not as alone as you feel. A friend has offered help twice; accepting it is not a defeat."
+        },
+        "both": {
+          "en": "You keep the trouble secret and stop imagining any way out. One honest conversation would let some warmth in."
+        }
+      },
+      "jungian": {
+        "en": "Fantasy and lack go together when the ego hopes for magic to solve real problems. The hard landing ends an inflation, the ego's swelling with borrowed greatness, and brings a humbling contact with reality. From that low ground, practical help and honest planning can start, and they tend to work precisely because nobody is promising magic any more."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "cups07",
+      "title": {
+        "en": "Out in the cold, dreaming warm"
+      },
+      "keywords": {
+        "en": [
+          "Hardship",
+          "Comforting fantasies",
+          "Not seeing help",
+          "Reaching out"
+        ]
+      },
+      "summary": {
+        "en": "Since losing your job, you have been walking the streets in the evenings to save on heating at home. On these walks you imagine a sudden rescue: a lottery win, a phone call from an old boss, a rich stranger. Meanwhile, the local job club two streets away holds an open session every Tuesday."
+      },
+      "negative": {
+        "en": "Fantasies of rescue can blind you to the modest help nearby. Waiting for a miracle can keep you out in the cold for longer."
+      },
+      "advice": {
+        "en": "Go to the job club this Tuesday, and let the people there know what you are good at."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is easing, but the fear of lack keeps you dreaming of rescue. Notice the improvements already there."
+        },
+        "second": {
+          "en": "Help is near, but your imagination has dried up and every option looks grey. Ask someone at the job club to help you picture what you could do next."
+        },
+        "both": {
+          "en": "Hardship and hopelessness keep each other company. One visit to a community centre would break the pattern."
+        }
+      },
+      "jungian": {
+        "en": "When the outer world is harsh, the psyche turns to fantasies of rescue, often around a powerful parental figure who will make everything right. Recognising that longing, without shame, lets you look for real support, which tends to come in humbler forms than the fantasy."
+      }
+    }
+  ]
+}

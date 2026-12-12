@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups05",
+    "swords02"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups05",
+      "second": "swords02",
+      "title": {
+        "en": "Hurt behind a polite wall"
+      },
+      "keywords": {
+        "en": [
+          "Grief held at bay",
+          "Refusing to decide",
+          "A truce with yourself",
+          "Feelings fenced off"
+        ]
+      },
+      "summary": {
+        "en": "A colleague gets the promotion you had worked towards for three years. You congratulate them warmly, then go numb: you neither look at other posts nor ask your manager what went wrong. Weeks pass in a careful, polite truce, with the disappointment shut behind a door you will not open."
+      },
+      "negative": {
+        "en": "The truce feels like calm but costs a great deal to keep up, and decisions about your future are postponed while the hurt goes stale."
+      },
+      "advice": {
+        "en": "Ask your manager for honest feedback in a short meeting, then give yourself a month to decide your next step at work."
+      },
+      "reversed": {
+        "first": {
+          "en": "You barely register the loss and go straight to keeping the peace, so the numbness has no clear cause. Let yourself say, at least at home, that you wanted that job."
+        },
+        "second": {
+          "en": "The truce breaks, and the hurt spills out as a sharp remark in a team meeting. Take the feeling to someone safe before it chooses the moment for you."
+        },
+        "both": {
+          "en": "Everything stays frozen: no feeling, no choice, no conversation. Writing two honest lists, of what you want and what you fear, would loosen the stalemate."
+        }
+      },
+      "jungian": {
+        "en": "Holding the tension of opposites, staying with both \"I want to stay\" and \"I want to go\" without choosing too soon, can be fruitful. Numbness is different: it stops feeling altogether, so no answer can form. Let the disappointment back in, and the tension becomes alive enough to produce a decision you can stand behind."
+      }
+    },
+    {
+      "first": "swords02",
+      "second": "cups05",
+      "title": {
+        "en": "The choice made for you"
+      },
+      "keywords": {
+        "en": [
+          "Avoidance with a cost",
+          "A co-writer who stopped waiting",
+          "Loss after stalemate",
+          "Regret over silence"
+        ]
+      },
+      "summary": {
+        "en": "For a year you and a friend have half-written a novel together, and you keep avoiding the question of whether you are truly committed to it. You change the subject, reply late, promise to read chapters next month. Then your co-writer emails to say they are going on alone, and you feel the loss of something you never fully chose."
+      },
+      "negative": {
+        "en": "Regret turns into blaming your co-writer for giving up, when the silence was yours. Then the lesson about avoidance is lost."
+      },
+      "advice": {
+        "en": "Reply honestly, acknowledging your part, and ask whether there is a smaller project you could still do together."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your indecision was louder than you thought, with clear signs of reluctance your friend could read. Admit to yourself that you did not really want the project."
+        },
+        "second": {
+          "en": "You shrug off the loss and say it was never serious, but the ease is false. Allow yourself to miss the work you did share."
+        },
+        "both": {
+          "en": "The project and the friendship both drift into silence, with nobody saying anything. One short message asking to meet would stop the drift."
+        }
+      },
+      "jungian": {
+        "en": "The inferior function is the one we use least and trust least, and it often decides by default when we refuse to. For someone who lives in their head, feeling is often that function, and it was quietly saying no to the novel all along. The loss is its message, arriving late and asking to be heard sooner next time."
+      }
+    }
+  ]
+}

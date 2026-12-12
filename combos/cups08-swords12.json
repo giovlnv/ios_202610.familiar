@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups08",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups08",
+      "second": "swords12",
+      "title": {
+        "en": "Leaving, then charging ahead"
+      },
+      "keywords": {
+        "en": [
+          "Walking away",
+          "Sudden zeal",
+          "Rushing the new",
+          "Pacing the search"
+        ]
+      },
+      "summary": {
+        "en": "The week after you leave the amateur theatre company where you spent fifteen years in the same farces, you throw yourself into staging your own play at fierce speed: a script in ten days, a hall booked, posters printed, a cast begged from friends. The quiet search you meant to take has become a sprint. Within a month you have spent your savings on a show nobody has seen."
+      },
+      "negative": {
+        "en": "Charging into the first idea after a departure can repeat the old mistake at higher speed. You may end up trapped in debt and rehearsals instead of in old farces."
+      },
+      "advice": {
+        "en": "Hold one read-through for friends before you spend another pound, and ask them honestly what would make them buy a ticket."
+      },
+      "reversed": {
+        "first": {
+          "en": "Still helping the old company with its sets, you never quite closed that chapter, and the rush is guilt talking. Finish the old season before you sprint."
+        },
+        "second": {
+          "en": "The drive is there but you hold it back, waiting for perfect conditions. Start small, but start."
+        },
+        "both": {
+          "en": "Stuck between leaving and launching, you let both plans gather dust. A mentor who has started a business could help you take one step."
+        }
+      },
+      "jungian": {
+        "en": "A departure frees a great deal of drive, and the hero archetype is quick to grab it and charge. That charge is useful but can skip the slower work of finding out what you really seek. The search and the action need each other: the first gives direction, the second makes it real."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "cups08",
+      "title": {
+        "en": "A long fight losing its heart"
+      },
+      "keywords": {
+        "en": [
+          "Drive",
+          "Fierce ambition",
+          "Exhaustion of purpose",
+          "Turning away"
+        ]
+      },
+      "summary": {
+        "en": "Ten years of campaigning have made you the one who is first into every fight, for a cause you believed in. This winter you realise the fight has become your identity, and the cause itself feels distant. You step back from the campaign and begin, uncertainly, to look for a quieter way to serve."
+      },
+      "negative": {
+        "en": "Leaving after a long fight can feel like betrayal of your comrades. You may also lose your sense of who you are without the struggle."
+      },
+      "advice": {
+        "en": "Explain to your closest allies why you are stepping back, and spend a season doing something with no enemy in it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive has slowed for reasons you have not faced, such as grief or doubt about the cause. Look at that before you go."
+        },
+        "second": {
+          "en": "Afraid of the quiet, you keep charging out of habit. Let yourself stop for one week and see what is left when the fight is absent."
+        },
+        "both": {
+          "en": "You keep turning up to every action without heart and without leaving, and the bitterness grows. A friend outside the movement could help you see what you need now."
+        }
+      },
+      "jungian": {
+        "en": "The warrior can become so identified with the fight that the person underneath disappears. Stepping back lets the ego recall that it was serving a value, not the battle itself. The search that follows, mentoring younger campaigners or working on one local issue, is for a way to serve that value without losing yourself in the battle again."
+      }
+    }
+  ]
+}

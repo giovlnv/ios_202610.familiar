@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups09",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups09",
+      "second": "swords11",
+      "title": {
+        "en": "Contentment turned watchful"
+      },
+      "keywords": {
+        "en": [
+          "A happy street",
+          "Vigilance",
+          "Suspicion",
+          "Watching from behind glass"
+        ]
+      },
+      "summary": {
+        "en": "You love your new street, the friendly neighbours, the quiet evenings on the front step. Then you join the neighbourhood group chat and start reading every post about a strange van or an open gate. Within weeks you are checking the doorbell camera before bed, and the street that pleased you now feels full of things to watch."
+      },
+      "negative": {
+        "en": "Vigilance that grows out of comfort can turn into suspicion of the very people who made the place pleasant. You stop chatting on the step and start observing."
+      },
+      "advice": {
+        "en": "Mute the group chat for a fortnight, and spend that time talking to two neighbours face to face instead."
+      },
+      "reversed": {
+        "first": {
+          "en": "You were never as relaxed as you seemed, and the group chat gives your worry a focus. Ask what else you have been anxious about."
+        },
+        "second": {
+          "en": "You sense something is off but stay silent, only watching, and the feeling sours. If something worries you, raise it plainly with the neighbour concerned."
+        },
+        "both": {
+          "en": "Days pass behind the curtain, with the street neither enjoyed nor properly noticed. Inviting the next-door neighbours for tea would bring the place back to life."
+        }
+      },
+      "jungian": {
+        "en": "An over-alert mind often guards against an unspoken fear of losing what you love. The thinking function, the part of the mind that observes and analyses, takes over from feeling and turns neighbours into data. Feeling needs to come back in: you know these people by name, and that is worth more than any camera."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "cups09",
+      "title": {
+        "en": "Checking up, then delight"
+      },
+      "keywords": {
+        "en": [
+          "Keeping an eye",
+          "Sharp questions",
+          "Seeing for yourself",
+          "Shared pleasure"
+        ]
+      },
+      "summary": {
+        "en": "Since your son moved to Manchester you have kept a close eye on him, scanning his posts and asking sharp questions about money and flatmates on every call. This spring you finally visit, ready to inspect, and find a tidy flat, a job he likes and friends who cook you dinner. You spend the evening laughing and travel home lighter, curious now instead of anxious."
+      },
+      "negative": {
+        "en": "Relief can make you swing from scrutiny to blind praise. If you stop asking any real questions, you miss it when he does need help."
+      },
+      "advice": {
+        "en": "Replace one checking call a week with a call where you only ask what he enjoyed, and let him bring problems to you."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your watching was more fear than interest, and some of it remains after the visit. Notice the urge to check and wait a day before acting on it."
+        },
+        "second": {
+          "en": "You visit and see that all is well, yet you go on finding small faults. Let one good evening be enough evidence."
+        },
+        "both": {
+          "en": "You neither visit nor let go, and the worry hums along unspoken. Booking a train ticket for a weekend together would replace guessing with knowing."
+        }
+      },
+      "jungian": {
+        "en": "Watching from afar is a way of staying in control of what you cannot control. Often it carries a projection: you see in your son your own fear of not coping at his age, and you guard against it in him. Seeing him as he is, competent and loved, takes that fear back to where it belongs, and pleasure takes its place."
+      }
+    }
+  ]
+}

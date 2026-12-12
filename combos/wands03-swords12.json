@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands03",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands03",
+      "second": "swords12",
+      "title": {
+        "en": "The relay that became a crusade"
+      },
+      "keywords": {
+        "en": [
+          "A charity run charging ahead",
+          "Volunteers pushed too hard",
+          "Speed over the people",
+          "Big plan, short temper"
+        ]
+      },
+      "summary": {
+        "en": "You planned a charity relay along the coast path, two hundred miles in a weekend, and the idea won a local sponsor. Now it is moving at full tilt: you ring the volunteers every evening, change the route twice and snap at Hester when she asks for a rest day. The drive is impressive and the team is running out of breath."
+      },
+      "negative": {
+        "en": "Charging ahead turns helpers into obstacles. If you keep raising the target and cutting the planning, the volunteers will drop out one by one, and the relay will fail for lack of runners."
+      },
+      "advice": {
+        "en": "Hold one meeting where the volunteers speak first and you take notes. Fix the route this week and do not change it again."
+      },
+      "reversed": {
+        "first": {
+          "en": "The plan came from wanting to prove yourself rather than from the charity, and the hurry gives that away. Ask yourself who the relay is for, and let the answer slow you down."
+        },
+        "second": {
+          "en": "The plan is sound, but the push behind it stalls; you start strong and lose interest once the work turns into forms and road closures. Ask Hester to take on the permits and keep your part to the running."
+        },
+        "both": {
+          "en": "The relay neither moves nor gets cancelled, and the sponsor stops answering. Decide this week whether to run it next year instead; a clear later date is better than a frantic or silent one."
+        }
+      },
+      "jungian": {
+        "en": "Possession is being taken over by an archetype until there is no room left for ordinary judgement. Your plan has been seized by the charging hero who must arrive first, and the people around you have become terrain. Noticing the takeover gives the steering back to you, and the relay can become something the whole team runs."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "wands03",
+      "title": {
+        "en": "From angry letters to alliances"
+      },
+      "keywords": {
+        "en": [
+          "A fighter learning to build",
+          "The youth centre campaign widening",
+          "Neighbouring towns as partners",
+          "Charge turned into reach"
+        ]
+      },
+      "summary": {
+        "en": "When the council closed the town's youth centre, you wrote furious letters every week and spoke at every meeting, and they started to dread your name. The fight has courage, but it is not winning. This month you change tack: with Ruben from the next town you start a joint campaign across four villages, with a shared youth worker and minibus as the goal."
+      },
+      "negative": {
+        "en": "The new reach can hide the old temper. If you bring the same fury into the alliance, the other towns will treat you as a liability rather than a leader."
+      },
+      "advice": {
+        "en": "Write to two neighbouring parish councils this week with a short, calm proposal. Agree with Ruben that he speaks first at the next joint meeting."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fight was never quite about the youth centre; it was anger looking for a target. The wider plan feels empty until you see that. Ask yourself what made you so angry, then go to the meeting."
+        },
+        "second": {
+          "en": "You stop attacking, but the step outward is slow; the letters to other towns wait until you feel certain. Send them now. An imperfect alliance moves more than a perfect plan in a drawer."
+        },
+        "both": {
+          "en": "The anger has burnt out and the campaign is silent. Visit the closed building with Ruben and take a photo for the first joint leaflet; a small concrete task brings back the will without the rage."
+        }
+      },
+      "jungian": {
+        "en": "The transcendent function is the psyche's way of producing a third option out of two opposites held long enough. You held both your fury at the council and your wish for a place the teenagers can go, refusing to drop either. The joint campaign is that third thing: it keeps the fight and adds the patience your letters lacked."
+      }
+    }
+  ]
+}

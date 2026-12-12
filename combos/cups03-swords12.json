@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "swords12",
+      "title": {
+        "en": "A cause that sweeps up friends"
+      },
+      "keywords": {
+        "en": [
+          "Friendship",
+          "A campaign",
+          "Charging ahead",
+          "Keeping the group together"
+        ]
+      },
+      "summary": {
+        "en": "When the council announces it will close the library where your book group meets, you throw yourself into the campaign, and your friends follow: petitions, a protest outside the town hall, a stall at the market every Saturday. It is exhilarating, and the group has never felt closer."
+      },
+      "negative": {
+        "en": "A cause can swallow a friendship group. If every meeting becomes a planning session, the friendships may become only about the fight."
+      },
+      "advice": {
+        "en": "Keep one evening a month for the book group as it was, with no talk of the campaign."
+      },
+      "reversed": {
+        "first": {
+          "en": "Much of the closeness was the thrill of the fight, and it may fade when the campaign ends. Notice which friendships are about each other."
+        },
+        "second": {
+          "en": "The campaign turns reckless, and someone insults a councillor at a public meeting. Slow down and agree a strategy together."
+        },
+        "both": {
+          "en": "The fight stalls and the group fractures over tactics. Call a meeting to remember what you were fighting for."
+        }
+      },
+      "jungian": {
+        "en": "Collective action can create intense bonds, a participation mystique in which the group feels like one body. That intensity is powerful but temporary. Keeping some ordinary friendship alive alongside the cause lets the bonds survive after the fight is over, whichever way the council decides."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "cups03",
+      "title": {
+        "en": "A fierce drive finds a team"
+      },
+      "keywords": {
+        "en": [
+          "Charging forward",
+          "Ambition",
+          "Finding allies",
+          "Celebration of shared effort"
+        ]
+      },
+      "summary": {
+        "en": "You have always worked fast and alone, a freelance photographer who chases every job. This year you join a collective of six photographers sharing a studio, and for the first time your speed has a team behind it. When the collective wins a big commission, you celebrate together in the studio with cheap prosecco."
+      },
+      "negative": {
+        "en": "A fast worker can push a team too hard. If you drive everyone at your pace, the collective may tire of you."
+      },
+      "advice": {
+        "en": "Agree with the others how decisions are made, and let someone else lead the next pitch."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your speed has been a way of avoiding collaboration. Notice how hard it is to wait for others."
+        },
+        "second": {
+          "en": "The collective's celebrations are fun but you feel you carry more of the work. Say so calmly."
+        },
+        "both": {
+          "en": "You go back to working alone and the collective drifts. Offer to share one job with a member."
+        }
+      },
+      "jungian": {
+        "en": "Solitary drive can find new meaning in a team. The psyche that has always relied on itself learns that others can carry part of the load. The celebration is a sign that the effort is now shared, and shared effort tends to last longer than solitary sprints."
+      }
+    }
+  ]
+}

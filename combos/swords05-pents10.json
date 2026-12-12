@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords05",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords05",
+      "second": "pents10",
+      "title": {
+        "en": "From the Easter row, recipes"
+      },
+      "keywords": {
+        "en": [
+          "A family feud",
+          "Who hosts Easter",
+          "A shared project",
+          "Bonds rebuilt"
+        ]
+      },
+      "summary": {
+        "en": "The row over who hosts Easter split your family in two, with cousins taking sides and your grandmother in tears. A year on, you suggest a family recipe book, asking every household for one dish and the story behind it. The project slowly draws people back together over emails about lamb and lemon cake."
+      },
+      "negative": {
+        "en": "A project can paper over a feud without healing it. If nobody ever talks about the row, the old sides will form again next Easter."
+      },
+      "advice": {
+        "en": "Ask your grandmother to write the introduction, and send the first draft to everyone with a warm note."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feud was less serious than it felt; most people have already moved on. Let that make the project lighter."
+        },
+        "second": {
+          "en": "The book is started but runs out of steam, with half the recipes missing. Set a date for it to be printed and send one gentle reminder."
+        },
+        "both": {
+          "en": "Easter arrives with two separate lunches and a book that never got going. Call the cousin you are closest to and ask for her recipe first."
+        }
+      },
+      "jungian": {
+        "en": "Family feuds often repeat patterns older than anyone at the table. The recipe book works like a mandala, a circle that holds many parts around one centre, and here the centre is the shared meal. Asking every household for a dish and its story lets the family see itself whole again, cousins on both sides included."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "swords05",
+      "title": {
+        "en": "Closing the third shop"
+      },
+      "keywords": {
+        "en": [
+          "A family bakery name",
+          "The branch you ran",
+          "Figures read aloud",
+          "Dishonour at the table"
+        ]
+      },
+      "summary": {
+        "en": "Your family's name has been over bakeries in the county for three generations, and you were given the newest branch to run. In two years it lost money every month and closed in March. At the summer gathering your uncle reads out the figures over lunch, and you sit there feeling you have shamed four generations at once."
+      },
+      "negative": {
+        "en": "Shame in front of the family can harden into staying away from it. If you skip every gathering from now on, the closure becomes the only story told about you."
+      },
+      "advice": {
+        "en": "Ask your uncle for an hour with the books, and go through with him what went wrong at the branch, line by line."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family name was carrying less than everyone believed; two of the older branches are struggling too. Say so calmly, so the closure is seen as part of a wider problem."
+        },
+        "second": {
+          "en": "Nobody says a word at lunch, but you turn down every role the family offers you afterwards. Accept one small job in the business and do it well."
+        },
+        "both": {
+          "en": "The family stops mentioning the branch and you stop coming to Sunday lunch, so the silence does the shaming for them. Go to the next one and raise the closure yourself, first."
+        }
+      },
+      "jungian": {
+        "en": "In a family with a name to keep, each member lives in a kind of participation mystique, a blurring of the single person with the clan, so one closed shop feels like four generations shamed. That is why the figures over lunch land as dishonour and not as accounts. Going through the books with your uncle separates a business mistake from your worth, so the name can carry a failure without losing you."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents01",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents01",
+      "second": "pents11",
+      "title": {
+        "en": "A scholarship and the first lecture"
+      },
+      "keywords": {
+        "en": [
+          "An unexpected place",
+          "A new subject",
+          "Eager study",
+          "Opening a door"
+        ]
+      },
+      "summary": {
+        "en": "At thirty-four, after years as a postal worker, you are offered a full scholarship to study geology at Aberystwyth. On the first morning you sit in the lecture theatre with a new notebook and realise you are the only person who has chosen this. You write down every word the lecturer says."
+      },
+      "negative": {
+        "en": "Late study can tip into anxious perfectionism: every essay rewritten, every lecture recorded, and no pleasure left in the subject."
+      },
+      "advice": {
+        "en": "Join the first field trip and let the rocks teach you as much as the notes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The scholarship covers less than you thought, and the rent is a worry. Speak to the student finance office before the term gets going."
+        },
+        "second": {
+          "en": "You start eagerly but lose heart after the first marked essay. Ask your tutor how to improve, not whether you belong."
+        },
+        "both": {
+          "en": "You defer the place for a year and then another. Write to the department and ask what you would need to start next September."
+        }
+      },
+      "jungian": {
+        "en": "At thirty-four the puer wakes in you: the young part that loves fresh starts and has no patience for rent or timetables. In the lecture theatre it writes down every word. Letting that curiosity learn without hurrying, while the adult in you pays the bills and reads the small print, is how a late beginning becomes a real one rather than a brief escape."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "pents01",
+      "title": {
+        "en": "A student's first paid job"
+      },
+      "keywords": {
+        "en": [
+          "Learning to earn",
+          "Practical study",
+          "A real client",
+          "Skill becomes income"
+        ]
+      },
+      "summary": {
+        "en": "You are in the second year of a horticulture course when a neighbour asks you to redesign the bare patch in front of her house for five hundred pounds. It is your first paid commission. You draw three plans, cost every plant, and on the day she pays you, you buy a proper pair of secateurs."
+      },
+      "negative": {
+        "en": "Early earnings can pull you away from study, chasing more paid jobs and letting the course slip just before you finish."
+      },
+      "advice": {
+        "en": "Take on one paid job a term, and use each to practise something you are learning in class."
+      },
+      "reversed": {
+        "first": {
+          "en": "The job was less of a success than it looked; two of the plants died in the first frost. Learn why before the next client."
+        },
+        "second": {
+          "en": "Paid work stays rare and you start to doubt you will ever make a living. Ask your tutor about apprenticeships."
+        },
+        "both": {
+          "en": "You keep studying and never charge, giving the work away. Set a fair price for the next job and stick to it."
+        }
+      },
+      "jungian": {
+        "en": "Earning from what you study grounds the learning in the world, where the ego meets real limits: frost, budgets and a client's taste. Knowledge that never touches the earth stays abstract and a little grand. Your five hundred pounds and the new secateurs are the seed of a working life, and the dead plants are the first lesson in humility that every practical skill eventually teaches."
+      }
+    }
+  ]
+}

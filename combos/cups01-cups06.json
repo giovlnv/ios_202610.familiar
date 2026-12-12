@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "cups06"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "cups06",
+      "title": {
+        "en": "New love, old songs"
+      },
+      "keywords": {
+        "en": [
+          "A fresh feeling",
+          "Memories return",
+          "Childhood tenderness",
+          "Sharing the past"
+        ]
+      },
+      "summary": {
+        "en": "Three months into a new relationship, you take your partner to the seaside town where you spent every childhood summer. Walking past the old ice-cream kiosk, you find yourself telling stories you have not told anyone in years. The new love opens a door back to a younger, softer you."
+      },
+      "negative": {
+        "en": "Nostalgia can make the new love a stage for the past. If every outing becomes a tour of your childhood, your partner may feel like an audience rather than a companion."
+      },
+      "advice": {
+        "en": "Ask your partner to take you somewhere from their own past next. Let the two histories meet."
+      },
+      "reversed": {
+        "first": {
+          "en": "The new feeling is shakier than it looks, and the trip is a way of testing it. Notice what you are hoping to hear."
+        },
+        "second": {
+          "en": "The past pulls too hard, and you spend the weekend sad for what is gone. Talk about the sadness instead of hiding it."
+        },
+        "both": {
+          "en": "You keep the stories to yourself and the trip stays polite. Share one memory that still matters to you."
+        }
+      },
+      "jungian": {
+        "en": "New love often stirs the child archetype, the part of us that is fresh, open and unguarded. Returning to a childhood place with someone new lets that inner child be seen. Being met there can heal old loneliness, as long as the present partner is loved for themselves and not as a key to the past."
+      }
+    },
+    {
+      "first": "cups06",
+      "second": "cups01",
+      "title": {
+        "en": "Childhood kindness, returned"
+      },
+      "keywords": {
+        "en": [
+          "Memories of care",
+          "A gift passed on",
+          "Simple generosity",
+          "The heart opens again"
+        ]
+      },
+      "summary": {
+        "en": "Your grandmother used to bake bread for the whole street every Friday. Years after she has gone, you find her recipe in a drawer, bake a batch and leave loaves on your neighbours' doorsteps. The memory of her kindness becomes a new feeling of your own, warm and outward."
+      },
+      "negative": {
+        "en": "Living through a beloved person's habits can keep you from finding your own. If you only ever repeat what she did, the gift stays hers."
+      },
+      "advice": {
+        "en": "Bake her bread once a month, and add one thing of your own to it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The memory is softer than the truth, and she had harder sides too. Let the real person be remembered, not only the kind one."
+        },
+        "second": {
+          "en": "The gesture feels forced, and you start to dread Fridays. Make it occasional and keep it joyful."
+        },
+        "both": {
+          "en": "The recipe stays in the drawer and the feeling fades. Bake one loaf this weekend, for yourself."
+        }
+      },
+      "jungian": {
+        "en": "The ancestors live on in the psyche as images and habits that shape us without our noticing. Taking up your grandmother's ritual consciously turns an inheritance into a choice. The love she gave you becomes a source you can draw on, and pass to others, in your own way."
+      }
+    }
+  ]
+}

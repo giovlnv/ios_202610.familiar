@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords01",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords01",
+      "second": "pents05",
+      "title": {
+        "en": "Seeing clearly in lean times"
+      },
+      "keywords": {
+        "en": [
+          "Honest assessment",
+          "Hardship",
+          "Facing facts",
+          "Asking for help"
+        ]
+      },
+      "summary": {
+        "en": "Your small catering business has been losing money for months, and you have avoided looking closely. One evening you lay every bill and bank statement across the kitchen table and see the truth: you will run out of money by March. The clarity is frightening and also a relief, and the next morning you ring a business support charity for advice."
+      },
+      "negative": {
+        "en": "Seeing the full extent of a problem can tip you into panic. You might close the business overnight instead of looking for ways to save it."
+      },
+      "advice": {
+        "en": "Take the advice session, write a three-month survival plan and tell your two biggest clients honestly what is happening."
+      },
+      "reversed": {
+        "first": {
+          "en": "The figures look worse than they are because you counted one large payment twice. Check the sums with someone else before you make any final decision."
+        },
+        "second": {
+          "en": "The hardship makes you too proud to accept help, and you cancel the advice session at the last minute. Go; asking is the clearest thing you can do now."
+        },
+        "both": {
+          "en": "The bills stay in the drawer, and the business slides towards March unexamined. Opening the most urgent envelope with a friend beside you would be the first step."
+        }
+      },
+      "jungian": {
+        "en": "For months you protected yourself by not looking, and the fear grew where it was not seen, as a complex does: a knot of feeling that steers you from behind. Laying every bill across the kitchen table brings it into the light. What can be seen can be handled, and ringing the charity becomes a choice rather than a defeat."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "swords01",
+      "title": {
+        "en": "Out of hardship, a clear plan"
+      },
+      "keywords": {
+        "en": [
+          "Lack",
+          "Struggle",
+          "Clarity",
+          "A way forward"
+        ]
+      },
+      "summary": {
+        "en": "After losing your job at the steelworks, you spend a winter on very little money, too ashamed to tell your old colleagues how hard it is. One day at the jobcentre, a careers adviser asks you a simple question about what you enjoyed most, and the answer comes out clearly: training apprentices. Within a month you have applied for a teaching assistant post at the local technical college."
+      },
+      "negative": {
+        "en": "After a lean winter, the first offer looks like rescue. Taking it without checking the pay or the hours could trap you in a post you chose out of fear."
+      },
+      "advice": {
+        "en": "Apply widely, compare offers and keep in touch with the adviser who helped you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hard winter has left a fear that bends your judgement, and you nearly apply for a night-shift warehouse job you would hate. Let the plan be guided by what you want, not by what you fear."
+        },
+        "second": {
+          "en": "The answer is real, but you doubt yourself, sure the college wants degrees rather than thirty years on the shop floor. Ring and ask what training they offer before deciding you are not good enough."
+        },
+        "both": {
+          "en": "The hardship drags on, the curtains stay closed and no plan comes. One honest pint with a former colleague, telling the truth about the winter, would break the isolation."
+        }
+      },
+      "jungian": {
+        "en": "Hardship strips away the ego's old certainties, and losing work is often losing an identity too. The adviser's simple question reaches past that loss to a wish already there: passing on what your hands know. Acting on it turns the worker into the elder who teaches, a change of role rather than a defeat, and that is the first step out of the cold."
+      }
+    }
+  ]
+}

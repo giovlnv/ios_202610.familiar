@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups08",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups08",
+      "second": "swords11",
+      "title": {
+        "en": "Setting out with sharp eyes"
+      },
+      "keywords": {
+        "en": [
+          "Leaving a closed circle",
+          "Curiosity",
+          "Checking the facts",
+          "A new direction"
+        ]
+      },
+      "summary": {
+        "en": "For years you spent your nights on an online forum where everyone was sure of the same hidden truths, until one thread made you ashamed and you logged out for good. Your curiosity did not go with the forum. Now you spend evenings in the library learning to check sources, and a new aim is forming: helping older relatives sort true stories from false."
+      },
+      "negative": {
+        "en": "Curiosity can turn into restless suspicion of every source. You may trade one certainty for another and grow as sure of your doubts as you once were of the forum."
+      },
+      "advice": {
+        "en": "Sit down with one relative this month and check one story together, slowly, without making them feel foolish."
+      },
+      "reversed": {
+        "first": {
+          "en": "Boredom with the forum, not doubt, made you log out, and your curiosity is scattered. Decide what you actually want to understand."
+        },
+        "second": {
+          "en": "Your new watchfulness tips into suspicion of everyone, even the librarian, and you trust no source at all. Let one careful person close enough to change your mind about something."
+        },
+        "both": {
+          "en": "The questions dry up, and on lonely nights you drift back to reading the forum without posting. Take one library book on how rumours spread and read it slowly; the questions come back when you feed them."
+        }
+      },
+      "jungian": {
+        "en": "Participation mystique is the old term for merging with a group so fully that its beliefs feel like your own thoughts. Logging out breaks it, and the curious mind wakes up. Its risk is distance, the observer who never joins anything again, so let the questions lead somewhere you are willing to stay."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "cups08",
+      "title": {
+        "en": "Watching until you have to leave"
+      },
+      "keywords": {
+        "en": [
+          "Vigilance",
+          "Seeing through",
+          "Disenchantment",
+          "Walking on"
+        ]
+      },
+      "summary": {
+        "en": "As the newest member of your school's parent-teacher association, you keep quiet and watch. Over six months you notice how decisions are made in the pub before meetings, how money moves, who is never asked. One evening, without drama, you resign and start searching for a group that works in the open, such as the reading scheme run by the library."
+      },
+      "negative": {
+        "en": "Sharp observation can turn into suspicion of every group. You may leave each one before giving it a fair chance."
+      },
+      "advice": {
+        "en": "Before joining the next group, ask a member openly how decisions are made, and give it at least a year."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your watching was more anxious than clear, and you have probably misread some of what you saw. Check your impressions with someone you trust before you go."
+        },
+        "second": {
+          "en": "You see clearly that you should go, but you keep attending to keep an eye on things. Watching is not the same as belonging; let it go."
+        },
+        "both": {
+          "en": "The vigilance fades into indifference and you stay without caring. A single honest conversation could tell you whether there is anything left to stay for."
+        }
+      },
+      "jungian": {
+        "en": "Watchfulness is the thinking function at its youngest: quick to see how decisions are really made, and what it sees strips a group of its glamour. That disenchantment is valuable, but it can harden into a habit of never belonging. The search that follows asks you to find a place where you can watch less and take part more."
+      }
+    }
+  ]
+}

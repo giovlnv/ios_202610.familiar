@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands05",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands05",
+      "second": "swords05",
+      "title": {
+        "en": "A bake-off win nobody enjoys"
+      },
+      "keywords": {
+        "en": [
+          "Banter that turned sour",
+          "Rules bent for a trophy",
+          "Winning alone in the canteen",
+          "Choosing fair play"
+        ]
+      },
+      "summary": {
+        "en": "The office bake-off has been a good-natured feud between your floor and the accounts team for two years. This spring Gwen enters a shop-bought lemon tart as her own, your floor wins the trophy, and accounts stops speaking to you. The friendly rivalry has become a victory nobody wants to celebrate."
+      },
+      "negative": {
+        "en": "Once one person bends the rules, the whole team shares the win and the blame. Keeping quiet to protect the result costs you the friendship that made the contest worth entering."
+      },
+      "advice": {
+        "en": "Hand the trophy back or give it to accounts. Tell their captain plainly what happened, before the gossip does it for you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The friendly feud was already fraying, with snide remarks and disputed judging every year, so the cheating feels like the logical next step. Ask whether you still enjoy the baking, or only the scoreboard."
+        },
+        "second": {
+          "en": "The bad win hurts quietly rather than publicly: nobody finds out, but you feel it each time you pass the trophy. That private discomfort is useful. Let it change how your floor competes, and tell Gwen you would rather lose."
+        },
+        "both": {
+          "en": "Nobody admits anything, the two floors eat lunch apart and the bake-off loses its spark for everyone. Propose mixed teams next year, half from each floor, so the old rivalry can restart on fair terms."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of you that you would rather not see, here the small pleasure in watching the other team lose by any means. While the rivalry stayed playful, that wish had a safe outlet; the moment Gwen cheated, it was acted out for real. Owning that you enjoyed the win, even briefly, is what stops it happening again."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "wands05",
+      "title": {
+        "en": "Back into the game after losing"
+      },
+      "keywords": {
+        "en": [
+          "A loss that still stings",
+          "Re-entering the contest",
+          "Losing as part of play",
+          "Learning to shake hands"
+        ]
+      },
+      "summary": {
+        "en": "Your daughter Maya lost the school council vote by six votes and spent weeks saying she would never stand for anything again. This term she has joined the debating club, where losing a round happens every Friday and nobody takes it personally. The defeat becomes training: she learns to argue hard, shake hands and come back next week."
+      },
+      "negative": {
+        "en": "If the old humiliation is not talked through, she will treat every debate as revenge for the vote. Winning then becomes a way to settle a score rather than to enjoy the argument."
+      },
+      "advice": {
+        "en": "Ask her what she learnt from the vote, without fixing it for her. Go to one debate and cheer the good arguments on both sides, not only hers."
+      },
+      "reversed": {
+        "first": {
+          "en": "The loss is still raw, so she enters the club defensive and sulks after each round. Do not push her harder into competing. Let her talk about the vote first, then go back when she can laugh about it."
+        },
+        "second": {
+          "en": "She takes the defeat well, but the debating club is cut-throat: older pupils mock mistakes and the teacher looks away. Help her find a kinder place to practise, a youth theatre or a junior quiz league."
+        },
+        "both": {
+          "en": "She stops trying anything and you stop asking, so the loss sits unspoken in the house. Suggest a low-stakes contest at home, a family quiz night where everyone loses at least once, to make losing ordinary again."
+        }
+      },
+      "jungian": {
+        "en": "A complex is a knot of feeling around an old hurt that switches on whenever something touches it. Maya's lost vote could have settled into one, a quiet certainty that putting herself forward ends in shame. Weekly friendly defeats at the club loosen the knot: each round lost and survived shows her that exposure is bearable, and losing slowly loses its charge."
+      }
+    }
+  ]
+}

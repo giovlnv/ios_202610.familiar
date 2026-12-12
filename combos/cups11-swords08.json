@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups11",
+    "swords08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups11",
+      "second": "swords08",
+      "title": {
+        "en": "A song you won't let out"
+      },
+      "keywords": {
+        "en": [
+          "A secret wish to sing",
+          "Signing up",
+          "Talking yourself out",
+          "One song away from freedom"
+        ]
+      },
+      "summary": {
+        "en": "All year you have sung in the car and the shower, imagining a small stage and a room of strangers listening. You finally put your name down for an open-mic night at a bar near work, and as the date approaches you build a cage of reasons: your voice is untrained, colleagues might come, you would forget the words. The night before, you write a message cancelling."
+      },
+      "negative": {
+        "en": "Every time you talk yourself out of the wish, the reasons get more convincing and the next attempt harder, until you believe the cage is real."
+      },
+      "advice": {
+        "en": "Do not send the cancellation; go and sing one song, even badly, and leave straight afterwards if you need to."
+      },
+      "reversed": {
+        "first": {
+          "en": "The wish to sing came in a rush after a good evening and was never fully yours, so the fear is partly relief. Ask yourself, sober and on a weekday, whether you still want the stage."
+        },
+        "second": {
+          "en": "You go and sing, but tell yourself it was terrible before anyone has said a word, and refuse to go back. Ask one person who was there what they actually heard, and believe their answer."
+        },
+        "both": {
+          "en": "You neither cancel nor go; you simply do not turn up, and tell no one. Sing the song you chose to one friend in your kitchen; a small audience breaks the spell better than a big one."
+        }
+      },
+      "jungian": {
+        "en": "The voice that lists reasons not to sing belongs to a complex, a cluster of old shame (a teacher's remark, a family joke) that acts as if it were your own judgement. It speaks most loudly just before you act. Naming it as an old hurt rather than as the truth lets you walk past it and find out what your voice is really like."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "cups11",
+      "title": {
+        "en": "The letter you dared to open"
+      },
+      "keywords": {
+        "en": [
+          "Debt avoided",
+          "Unopened envelopes",
+          "Surprising news",
+          "A way out appears"
+        ]
+      },
+      "summary": {
+        "en": "For months a pile of letters from your bank has sat unopened on the hall shelf, and the debt has grown into a story of total helplessness in your mind. One Sunday, almost by accident, you open the newest one. Inside is an offer of a payment plan with a frozen interest rate and a phone number to call, kinder news than anything you had imagined."
+      },
+      "negative": {
+        "en": "Relief can make you swing from despair to carelessness, agreeing to the plan without reading it and then avoiding the next letters as you did before."
+      },
+      "advice": {
+        "en": "Open every other letter in the pile today, write down the totals, and ring the number on Monday morning with the list in front of you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The helplessness was real, but some of it was a way of not looking at spending you still enjoy. Make an honest list of what goes out each month before you agree to anything."
+        },
+        "second": {
+          "en": "The good news feels too good, and you suspect a trick, so the letter goes back on the pile. Ring a free debt advice service to check it; an outside voice can confirm what is real."
+        },
+        "both": {
+          "en": "The pile stays unopened and the dread stays vague. Ask a friend to sit with you while you open just the first envelope; company makes the first envelope far easier than courage alone."
+        }
+      },
+      "jungian": {
+        "en": "Debt that grows in the imagination is often avoided by someone whose strongest functions are feeling and intuition, while sensation, the plain facts of numbers and dates, is the inferior function they neglect. The unopened letters hold exactly what that weak side needs. Facing the figures one by one is uncomfortable, but it is also where the way out appears."
+      }
+    }
+  ]
+}

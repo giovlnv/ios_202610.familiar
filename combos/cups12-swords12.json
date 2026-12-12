@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups12",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups12",
+      "second": "swords12",
+      "title": {
+        "en": "Romance at full speed"
+      },
+      "keywords": {
+        "en": [
+          "Passionate pursuit",
+          "Impatience",
+          "Rushing in",
+          "Learning to wait"
+        ]
+      },
+      "summary": {
+        "en": "You meet someone at a pub quiz and within a week you have booked a trip to Rome together, introduced them to your parents and started talking about moving in. Your friends watch in alarm. The romance is thrilling, and also moving faster than either of you can really keep up with."
+      },
+      "negative": {
+        "en": "Rushing into love can skip the slow knowing that makes it last. You might discover differences only after you have made commitments that are hard to undo."
+      },
+      "advice": {
+        "en": "Enjoy the trip, but agree to wait six months before any big decisions like moving in."
+      },
+      "reversed": {
+        "first": {
+          "en": "What thrills you is the chase more than the person, and the speed hides that. Notice what you feel on quiet days together."
+        },
+        "second": {
+          "en": "You slow down out of fear, cancelling the Rome trip and going quiet for days, and the other person feels rejected. Tell them what pace you can manage and keep one date a week."
+        },
+        "both": {
+          "en": "The romance stalls after the first rush, and neither of you knows what to say. A long, slow walk together would let you meet again at a gentler pace."
+        }
+      },
+      "jungian": {
+        "en": "Love at full speed can be a kind of possession by an affect, a strong emotion that takes over the ego and starts making its decisions. The speed itself is the sign: there is no gap between feeling and act. Slowing down lets you see the real person under the image, and gives the relationship a chance to become a meeting between two people with their own histories."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "cups12",
+      "title": {
+        "en": "Charging ahead, then a gentler path"
+      },
+      "keywords": {
+        "en": [
+          "Drive",
+          "Conflict",
+          "A change of heart",
+          "Following feeling"
+        ]
+      },
+      "summary": {
+        "en": "As a campaigning journalist you have spent years chasing stories and fighting for exposure with relentless drive. After a bruising court case, you are offered a chance to write a memoir about your childhood on a hill farm, and you find yourself saying yes. The slower, gentler writing feels strange and unexpectedly right."
+      },
+      "negative": {
+        "en": "Leaving a life of fighting for one of reflection can make you feel you have gone soft. You might rush the memoir to get back to the battle."
+      },
+      "advice": {
+        "en": "Give yourself a year for the memoir, write a page a day and keep one small campaign going on the side."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fighting drive was partly an escape from older pain, and the memoir will bring it up. Line up someone to talk to before you write the chapters about the farm."
+        },
+        "second": {
+          "en": "You start the memoir but cannot settle, turning every chapter into an argument with someone. Write one scene of the hill farm purely for its beauty, with no enemy in it."
+        },
+        "both": {
+          "en": "The campaigns lapse and the memoir stalls at chapter two, and you feel lost between them. Talking with an editor about a realistic schedule would set you on a path."
+        }
+      },
+      "jungian": {
+        "en": "A life of combat can leave the feeling side of the personality undeveloped. When the hero tires of battle, the psyche often turns towards memory and inner life, the quest for meaning rather than victory. The memoir is that turn: a different kind of courage, the courage to look inward and find the child on the hill farm who started all the fighting."
+      }
+    }
+  ]
+}

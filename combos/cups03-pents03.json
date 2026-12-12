@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents03",
+      "title": {
+        "en": "Friends build something together"
+      },
+      "keywords": {
+        "en": [
+          "Shared project",
+          "Teamwork",
+          "Skill and joy",
+          "Community craft"
+        ]
+      },
+      "summary": {
+        "en": "Your street decides to turn an empty corner plot into a play area for the children. Over six weekends, neighbours who barely spoke before dig, build benches and paint a mural, each bringing what they can: a joiner, a retired engineer, a teenager who draws. At the opening, everyone feels they made it."
+      },
+      "negative": {
+        "en": "Group projects can stall when a few people do all the work. If the same three neighbours carry it every weekend, they will tire and resent the rest."
+      },
+      "advice": {
+        "en": "Make a simple list of tasks and ask each household to choose one, however small."
+      },
+      "reversed": {
+        "first": {
+          "en": "The neighbourliness is thinner than the opening day suggests, and some households never joined. Invite them personally to the next project."
+        },
+        "second": {
+          "en": "The craft is rushed, and one bench is already wobbling. Fix it before someone gets hurt, and take more time next time."
+        },
+        "both": {
+          "en": "The project stalls after two weekends and the plot goes back to weeds. Call a short meeting and agree one small goal for the next month."
+        }
+      },
+      "jungian": {
+        "en": "Working together on something physical can bind a community in a way talk never does. Each person's skill becomes part of a shared creation, and the psyche of the group is expressed in the thing they built. The play area becomes a small monument to cooperation."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "cups03",
+      "title": {
+        "en": "Skilled hands find a circle"
+      },
+      "keywords": {
+        "en": [
+          "Craftsmanship",
+          "Recognition",
+          "A community of makers",
+          "Belonging through work"
+        ]
+      },
+      "summary": {
+        "en": "You have made furniture alone in your garage for years, careful and unseen. This spring you join a makers' collective in an old mill, sharing tools and lunches with glassblowers, weavers and a blacksmith. For the first time your work is admired by people who understand it."
+      },
+      "negative": {
+        "en": "Solitary craftspeople can find a group overwhelming. If you keep to your bench and avoid the shared lunches, you will miss what the collective offers."
+      },
+      "advice": {
+        "en": "Bring one piece to the collective's open day and talk about how you made it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your craft has become perfectionism, and you hide work you think is not good enough. Show something unfinished."
+        },
+        "second": {
+          "en": "The collective is lively but full of egos, and you feel overshadowed. Find one maker you respect and learn from them."
+        },
+        "both": {
+          "en": "Months pass in the garage and the collective forgets you. Go to one lunch this month."
+        }
+      },
+      "jungian": {
+        "en": "Craft can be a solitary path, but the psyche also needs to be seen. A community of makers offers recognition from people who understand the work. That recognition can deepen the craft and widen the self. Years of solitary work have given you skill; the collective gives that skill a place among others, and a chance to learn from crafts you never tried."
+      }
+    }
+  ]
+}

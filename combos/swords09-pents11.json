@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords09",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords09",
+      "second": "pents11",
+      "title": {
+        "en": "A course begun at two"
+      },
+      "keywords": {
+        "en": [
+          "Fear of being replaced",
+          "Night worry",
+          "A free course",
+          "Curiosity returns"
+        ]
+      },
+      "summary": {
+        "en": "You have done page layout for a regional newspaper for twenty years, and new software is doing more of it every month. You lie awake sure you will be let go. One night at two you sign up for a free online course in mapping data, and by the third week you are staying up late for the right reason."
+      },
+      "negative": {
+        "en": "Study taken up in panic can become a frantic collection of certificates, chasing every new skill without finishing any."
+      },
+      "advice": {
+        "en": "Finish this one course, then show your editor the first map you make and ask where it could fit in the paper."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fear never quite reaches you, and you carry on as if nothing were changing. Look honestly at what the software already does in your job."
+        },
+        "second": {
+          "en": "Curiosity flares and fades: you start three courses and abandon each by week two. Pick the one you enjoyed most and set a weekly hour for it."
+        },
+        "both": {
+          "en": "You lie awake and do nothing, and the course sits in your bookmarks. Watch the first lesson tomorrow at lunch; starting small is enough."
+        }
+      },
+      "jungian": {
+        "en": "At two in the morning the fear of being replaced sends you back to a curiosity you had as a child about maps and patterns. When life's drive is blocked it flows backwards, regressing to older layers of the psyche, and this retreat can bring up exactly what is needed next. The course is that old interest returning to the present as a new skill."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "swords09",
+      "title": {
+        "en": "The ballet school ledger"
+      },
+      "keywords": {
+        "en": [
+          "Learning a new skill",
+          "Keen to help",
+          "A mistake found",
+          "Owning it"
+        ]
+      },
+      "summary": {
+        "en": "Halfway through an evening course in bookkeeping, you offered to keep the accounts for your friend Ilse's ballet school, glad to practise. Last week you found that you entered a whole term's fees twice, and the school looks healthier than it is. Since then you lie awake rehearsing how to tell her."
+      },
+      "negative": {
+        "en": "Night fear can push you to fix the error quietly and hope she never notices, which turns a beginner's slip into a secret."
+      },
+      "advice": {
+        "en": "Correct the figures, then tell Ilse in person what happened and show her the check you will add to stop it happening again."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your learning was less steady than you let on: you skipped the module on reconciliation. Go back to it before you touch the books again."
+        },
+        "second": {
+          "en": "The worry stays inward, and you keep working on the accounts while avoiding Ilse. Ring her before you open the spreadsheet again."
+        },
+        "both": {
+          "en": "You put the books aside and do not mention them, and the wrong figure sits there. Fix the entry tonight and send her a short message tomorrow."
+        }
+      },
+      "jungian": {
+        "en": "The inferior function is the one we use least, and it is where we feel clumsy. For you, careful detail with numbers is still new and fragile. The mistake hits that tender spot, and the night magnifies it. Owning it openly lets the weak function learn, which is the only way it ever grows stronger."
+      }
+    }
+  ]
+}

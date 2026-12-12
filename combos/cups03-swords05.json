@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "swords05",
+      "title": {
+        "en": "A win that splits the team"
+      },
+      "keywords": {
+        "en": [
+          "Celebration",
+          "Conflict",
+          "A hollow victory",
+          "Restoring the group"
+        ]
+      },
+      "summary": {
+        "en": "Your amateur football team wins the league for the first time in twenty years, but the final match ends in a fight after your striker mocks the other side. Back at the clubhouse, the celebration is split: half the team are toasting, half are embarrassed."
+      },
+      "negative": {
+        "en": "Celebrating a tainted victory can divide the group. If you ignore the fight, the resentment will fester."
+      },
+      "advice": {
+        "en": "Talk to the striker privately, and send an apology to the other team on behalf of the club."
+      },
+      "reversed": {
+        "first": {
+          "en": "The team's harmony was already strained, and the fight exposed it. Talk about what kind of club you want to be."
+        },
+        "second": {
+          "en": "The conflict is smaller than it seemed, and the other team accepts the apology. Let it go."
+        },
+        "both": {
+          "en": "The club splits over the summer and some players leave for other teams. Hold a meeting of everyone before next season."
+        }
+      },
+      "jungian": {
+        "en": "Groups can share a collective shadow, the aggressive or petty side that comes out in competition. A hollow victory can make that shadow visible. Facing it together, rather than pretending, can make the group more honest and more united. A trophy won badly is still a trophy, but how the club speaks about that final will shape what kind of club it becomes."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "cups03",
+      "title": {
+        "en": "After the quarrel, a party"
+      },
+      "keywords": {
+        "en": [
+          "Conflict",
+          "Making peace",
+          "Celebration",
+          "Restored friendship"
+        ]
+      },
+      "summary": {
+        "en": "For a year two halves of your friendship group have not spoken, after a row over a holiday that went wrong. When one of them turns fifty, she invites everyone, both sides, to her party, and by midnight the old jokes are back."
+      },
+      "negative": {
+        "en": "A party can paper over a quarrel without resolving it. If nobody talks about what happened, the rift may return."
+      },
+      "advice": {
+        "en": "Find a quiet moment with the person you fell out with and say sorry for your part."
+      },
+      "reversed": {
+        "first": {
+          "en": "The conflict left wounds that are not healed. Do not expect one party to fix everything."
+        },
+        "second": {
+          "en": "The reconciliation is warm but brief, and by January the old sides are forming again. Follow it up with a smaller gathering."
+        },
+        "both": {
+          "en": "The party is awkward and the two sides stay at opposite ends of the room. Make the first move yourself."
+        }
+      },
+      "jungian": {
+        "en": "Celebration can be a bridge across conflict, because shared joy reminds people of what they have in common. The psyche often needs such moments to let go of grudges. The real work, though, is in the conversations afterwards, when the music has stopped and someone has to say sorry first. Her invitation opened the door; walking through it is up to each guest."
+      }
+    }
+  ]
+}

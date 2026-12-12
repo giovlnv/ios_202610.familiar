@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords11",
+    "pents12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords11",
+      "second": "pents12",
+      "title": {
+        "en": "Bright ideas, slow delivery"
+      },
+      "keywords": {
+        "en": [
+          "Quick insight",
+          "A plan that needs time",
+          "Learning patience",
+          "Seeing it through"
+        ]
+      },
+      "summary": {
+        "en": "At the logistics firm where you plan delivery routes, you spot a way to save every driver twenty minutes a day. Your manager agrees, then asks you to test it on one depot for six months before rolling it out. You are bored by week three, already chasing the next idea, while the trial needs logging every single day."
+      },
+      "negative": {
+        "en": "A sharp mind that hates the slow part can abandon a good idea halfway, so that nobody ever learns whether it worked."
+      },
+      "advice": {
+        "en": "Set a ten-minute slot at the end of each shift to log the trial, and keep a separate notebook for new ideas until the six months are up."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your insight was less original than it felt; another depot tried something similar years ago. Ask what they learned."
+        },
+        "second": {
+          "en": "You log the trial but stop thinking about it, and miss a problem in month four. Read the figures each Friday."
+        },
+        "both": {
+          "en": "The trial drifts and the next idea never starts, so both stall. Finish one month of logging properly before anything else."
+        }
+      },
+      "jungian": {
+        "en": "Inflation is the swelling of the ego when it identifies with a bright idea, as if seeing the twenty minutes were the whole achievement. That is why the daily logging feels beneath you by week three. The drivers only gain the time if the trial runs its six months, and staying with the dull log brings the idea back to its proper size: yours, useful, and still unproven."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "swords11",
+      "title": {
+        "en": "Steady hands start to notice"
+      },
+      "keywords": {
+        "en": [
+          "Years in one job",
+          "A pattern spotted",
+          "Asking why",
+          "Watching without suspicion"
+        ]
+      },
+      "summary": {
+        "en": "For twelve years you have run the stores at a council depot, reliable and unhurried, every bolt in its place. This winter you notice that the grit orders arrive a fortnight after the first frost every year. You start a notebook of dates and deliveries, and by spring you have a case for ordering in October."
+      },
+      "negative": {
+        "en": "Fresh watchfulness after years of routine can turn on the people around you, so that a missing box of bolts becomes a suspicion about a colleague."
+      },
+      "advice": {
+        "en": "Take your notebook to the depot manager with the dates laid out, and keep your questions about the system, not the drivers."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your routine was less solid than you believed; three orders went astray last year and you never chased them. Start the notebook there."
+        },
+        "second": {
+          "en": "The noticing turns into checking every van and every signature, and the drivers stop chatting at the counter. Watch the figures and trust the people."
+        },
+        "both": {
+          "en": "Habit and silence win, and the grit arrives late again while the notebook stays blank. Write down the date of this year's first frost, and nothing else."
+        }
+      },
+      "jungian": {
+        "en": "Twelve years in one stores can make you identify with the role, so that you are the person who orders on the usual form and never asks. The notebook loosens that identification from the inside: the same steady worker turns out to have a sharp eye for patterns, a part of you the routine had no use for. Letting it work for the depot shows you were always more than the paperwork."
+      }
+    }
+  ]
+}

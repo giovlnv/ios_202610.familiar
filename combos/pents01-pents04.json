@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents01",
+    "pents04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents01",
+      "second": "pents04",
+      "title": {
+        "en": "A clever system kept locked"
+      },
+      "keywords": {
+        "en": [
+          "A rota that works",
+          "Guarding the credit",
+          "A password nobody knows",
+          "Indispensable and stuck"
+        ]
+      },
+      "summary": {
+        "en": "At the bus depot you build a spreadsheet that plans the drivers' shifts in an hour instead of a day, and the manager notices how smoothly the rota now runs. Instead of sharing it, you lock the file with a password and do every rota yourself, afraid someone will take the credit. By summer you alone can do the job, and you cannot take a week off."
+      },
+      "negative": {
+        "en": "Guarding a talent can turn it into a cage you built for yourself. If nobody else can use what you made, it never grows past you, and neither do you."
+      },
+      "advice": {
+        "en": "Show one colleague how the spreadsheet works, and ask your manager to note in writing that the design is yours."
+      },
+      "reversed": {
+        "first": {
+          "en": "The idea is less original than you let yourself admit; a version of it is already online. Knowing that, you can stop guarding it and start improving it."
+        },
+        "second": {
+          "en": "You let go too fast, emailing the file to the whole depot without a word of explanation, and it breaks within a week. Teach it properly to one person first."
+        },
+        "both": {
+          "en": "The file stays locked, the rota stays yours alone, and you start to resent the job you made yourself indispensable in. Book a week's leave and train a cover before it starts."
+        }
+      },
+      "jungian": {
+        "en": "A gift that comes through you can feel like the only proof of your worth, so you guard it as if losing it would leave you with nothing. That is identification with a possession: the spreadsheet has become the part of you that counts. Sharing it tests whether your value lives in the file or in the mind that made it, and only one of those can be copied."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "pents01",
+      "title": {
+        "en": "Holding tight, then a door opens"
+      },
+      "keywords": {
+        "en": [
+          "Years of careful saving",
+          "Protecting every pound",
+          "A chance to invest",
+          "Daring to begin"
+        ]
+      },
+      "summary": {
+        "en": "For fifteen years you have saved carefully, never touching the money, proud of the security it gives you. This spring your friend asks you to invest in her small brewery, and you surprise yourself by saying yes. Five thousand pounds leaves the account, and you feel both frightened and alive."
+      },
+      "negative": {
+        "en": "Loosening your grip after years can make you swing too far. If you start saying yes to every venture, the savings you built will vanish."
+      },
+      "advice": {
+        "en": "Ask your friend for a written agreement and a clear plan, and decide in advance how much more you would ever put in."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your savings were never quite secure; you kept them out of fear, not wisdom. Let this step be a choice, not a panic."
+        },
+        "second": {
+          "en": "You invest but then check the brewery's figures every day, unable to trust. Agree a monthly report and leave it at that."
+        },
+        "both": {
+          "en": "The money stays locked away and the brewery opens without you; you feel relieved and oddly sad. Tell your friend honestly why you said no, and raise a glass at the opening."
+        }
+      },
+      "jungian": {
+        "en": "Fifteen years of saving can turn into hoarding, the psyche guarding against a loss that never arrives. Saying yes to a friend's venture is a step from possession to participation, and the fear you feel is the old guard protesting. Letting the money do something in the world is how security becomes a foundation rather than a wall."
+      }
+    }
+  ]
+}

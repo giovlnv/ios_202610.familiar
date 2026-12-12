@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords08",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords08",
+      "second": "pents03",
+      "title": {
+        "en": "No skills, then the repair bench"
+      },
+      "keywords": {
+        "en": [
+          "Years out of work",
+          "Believing you have nothing",
+          "The repair workshop",
+          "Hands that know"
+        ]
+      },
+      "summary": {
+        "en": "After four years out of work you had come to believe you had no skills worth anything, and the belief kept you from even applying. A neighbour drags you along to the Saturday repair workshop at the community hall, where volunteers fix toasters, lamps and torn coats. By the third week you are the one people bring the tricky radios to, and you are part of a team again."
+      },
+      "negative": {
+        "en": "Being needed at the workshop can become the only place you feel useful. If it stays a hiding place from the job market, the old belief survives in a smaller cage."
+      },
+      "advice": {
+        "en": "Ask the workshop organiser for a reference, and write down the five repairs you are proudest of to use in an application."
+      },
+      "reversed": {
+        "first": {
+          "en": "The belief has deep roots, and some Saturdays you nearly stay home. Tell the neighbour who brought you, so she can knock on your door those mornings."
+        },
+        "second": {
+          "en": "The teamwork sours when you start correcting everyone's repairs. Share what you know, but let others learn their own way."
+        },
+        "both": {
+          "en": "The workshop moves to a new hall and you do not follow, back behind the closed door. Ring the organiser and ask where they meet now."
+        }
+      },
+      "jungian": {
+        "en": "Four years of being told, and telling yourself, that you have nothing to offer can leave the ego, the conscious self, with no picture of its own worth. Shared work supplies one without argument: a radio that plays again, a neighbour's thanks. Being asked for by name at the workshop is a small, real fact that the old story cannot explain away."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "swords08",
+      "title": {
+        "en": "Indispensable, and so stuck"
+      },
+      "keywords": {
+        "en": [
+          "A small theatre company",
+          "The box-office database",
+          "Everyone relies on you",
+          "No holiday possible"
+        ]
+      },
+      "summary": {
+        "en": "In the small touring theatre company where you have worked for six years, you are the only one who understands the box-office database you built. The team relies on you, and you liked that, until you realised you cannot take a holiday, miss a Monday or even switch off your phone on a Sunday. The craft that made you valued has become a cage."
+      },
+      "negative": {
+        "en": "Being indispensable feels like security and works like a trap. If you keep the knowledge to yourself, you will never be free to step away."
+      },
+      "advice": {
+        "en": "Write a simple guide to the database and spend two afternoons teaching it to a colleague before your next holiday."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your colleagues offered to learn long ago; you said it was easier to do it yourself. Accept their help now."
+        },
+        "second": {
+          "en": "You panic about being replaceable and refuse to share the system at all. Teach one person; being shareable is not being disposable."
+        },
+        "both": {
+          "en": "Holiday after holiday is cancelled while the phone stays on, and resentment grows on both sides. Book a week off for the autumn and start the handover now."
+        }
+      },
+      "jungian": {
+        "en": "Being the only one who knows feeds a sense of importance, and importance can quietly become identity. Beneath it often lies a fear of being ordinary, of being one of the team rather than the one the team cannot do without. Teaching a colleague breaks that spell and lets the craft belong to everyone, including the person who built it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands14",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands14",
+      "second": "pents11",
+      "title": {
+        "en": "A leader takes on an apprentice"
+      },
+      "keywords": {
+        "en": [
+          "Experience meets eagerness",
+          "Mentoring",
+          "A promising beginner",
+          "Investing in the future"
+        ]
+      },
+      "summary": {
+        "en": "As the founder of a small solar installation company, you have built a strong reputation through bold bids and long hours. This year you take on a school-leaver as an apprentice, eager and slow, full of questions. Teaching someone the trade from scratch tests your patience and reminds you why you started."
+      },
+      "negative": {
+        "en": "A driven leader can be impatient with a beginner's pace. If you keep taking the tools out of their hands, the apprentice will learn only to stand and watch."
+      },
+      "advice": {
+        "en": "Give the apprentice one small job each day to do from start to finish, and check it together at the end."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence slips into showing off, and the apprentice learns to admire rather than to do. Let them see you make and fix a mistake."
+        },
+        "second": {
+          "en": "The apprentice's eagerness fades after a few hard weeks. Ask what they find hardest and adjust the plan."
+        },
+        "both": {
+          "en": "The two of you stop investing in each other, and the placement ends early. Set a three-month plan with clear skills to learn."
+        }
+      },
+      "jungian": {
+        "en": "Mentoring can wake up the archetype of the wise elder in someone who has always been the young hero. The ego that charged forward now has to make room for another person's growth. That shift often brings an unexpected satisfaction, the sense of the work continuing beyond you."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "wands14",
+      "title": {
+        "en": "A student with a big idea"
+      },
+      "keywords": {
+        "en": [
+          "Learning the basics",
+          "Ambition arrives",
+          "From study to enterprise",
+          "Growing into leadership"
+        ]
+      },
+      "summary": {
+        "en": "You are in the second year of an agriculture course, careful and curious, with notebooks full of soil tests. A visiting speaker who runs a large organic farm sees your project and invites you to help pitch a new cooperative to local growers."
+      },
+      "negative": {
+        "en": "A beginner pushed into leading too soon may overpromise. If you pretend to know more than you do, the growers will test you and find the gaps."
+      },
+      "advice": {
+        "en": "Present what your soil tests actually show and say plainly what you still do not know."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your study has been an excuse to stay in the background. Accept the speaking part, even if your voice shakes."
+        },
+        "second": {
+          "en": "You are swept up by the speaker's ambition and lose your own judgement. Check every claim in the pitch against your data."
+        },
+        "both": {
+          "en": "The idea stays on paper and the cooperative goes ahead without you. Email the speaker this week to say you are still interested."
+        }
+      },
+      "jungian": {
+        "en": "The student and the leader can live in one psyche, and each needs the other. The student keeps the leader honest; the leader gives the student a reason to learn. Growing into the role without losing curiosity is the balance to look for, so that the leader you become still asks questions as freely as the student did."
+      }
+    }
+  ]
+}

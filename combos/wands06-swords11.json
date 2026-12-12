@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands06",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands06",
+      "second": "swords11",
+      "title": {
+        "en": "The boss on every thread"
+      },
+      "keywords": {
+        "en": [
+          "New leader, watchful eye",
+          "Copied into everything",
+          "Oversight turned suspicion",
+          "Trust left unsaid"
+        ]
+      },
+      "summary": {
+        "en": "You have just been made head of a team of six at the council planning office, and you start with confidence and real ideas. Within weeks you are copied into every email and you read each one at night. What began as a leader keeping an overview is becoming a watcher who trusts nobody."
+      },
+      "negative": {
+        "en": "Your vigilance tells the team you expect them to fail. They start writing defensively and stop taking decisions, and you end up with more to check, not less."
+      },
+      "advice": {
+        "en": "Ask to be copied only on decisions over a set budget. Hold one short weekly catch-up instead of reading every thread."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never felt sure you deserved the role, so you watch everyone to catch problems before they catch you. Tell your own manager what you are unsure of."
+        },
+        "second": {
+          "en": "You lead well, but you have lost the overview entirely: you trust so completely that you miss what is going wrong. Read one sample of each person's work every Friday."
+        },
+        "both": {
+          "en": "You keep out of the work and out of view, and the team stops expecting anything from you. Walk round on Monday and ask each person what is blocking them."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is everything we refuse to see in ourselves, and suspicion of others is one of its favourite disguises. Your fear of being found out as a new leader shows up as watching your team for mistakes. Once you own that fear, the late-night reading loses its urgency, and you can lead from trust instead of from alarm."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "wands06",
+      "title": {
+        "en": "The junior with a better drawing"
+      },
+      "keywords": {
+        "en": [
+          "Keen eyes, quiet desk",
+          "An idea shown to the partners",
+          "Noticing becomes proposing",
+          "Taking your place"
+        ]
+      },
+      "summary": {
+        "en": "As the newest at a small architecture practice, you watch clients get lost in the site plans and keep a notebook of their questions. One weekend you sketch a simpler drawing that answers them all. On Friday you ask to show it to the partners, and by the next month it goes out with every scheme."
+      },
+      "negative": {
+        "en": "Pleased with the idea, you start correcting senior colleagues in meetings. Curiosity turns into point-scoring, and the partners begin to see you as clever rather than useful."
+      },
+      "advice": {
+        "en": "Ask a client to try the new drawing and note where they still struggle. Bring that evidence to the partners rather than your opinion."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have watched for so long that you trust nothing you see, and the idea feels half-baked to you. Show it to one colleague first and let a second pair of eyes test it."
+        },
+        "second": {
+          "en": "The idea is good, but you never step forward with it, or you present it so hedged that nobody notices. Put your name on the drawing and say once what it fixes."
+        },
+        "both": {
+          "en": "The notebook fills and nothing comes of it. Pick the single most common client question in it and sketch an answer this weekend."
+        }
+      },
+      "jungian": {
+        "en": "The thinking function is the part of us that orders the world through observation and logic. For months you have used it as a watcher, taking notes from the edge. Presenting the drawing is thinking that steps into the room and takes responsibility, which means risking being wrong in front of others, something a watcher never has to do."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups05",
+    "pents14"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups05",
+      "second": "pents14",
+      "title": {
+        "en": "Success built on an old failure"
+      },
+      "keywords": {
+        "en": [
+          "Loss turned into solid work",
+          "Rebuilding with care",
+          "Prosperity earned",
+          "Enjoying what you made"
+        ]
+      },
+      "summary": {
+        "en": "Ten years ago your first garage went bankrupt and took your savings with it. You mourned it hard, then started again with one ramp and a secondhand van. Today your repair firm employs six mechanics, the books are sound, and on Fridays you finally let yourself sit back with a mug of tea and enjoy what you have rebuilt."
+      },
+      "negative": {
+        "en": "The old loss drives you to protect the business at any cost, working every Saturday and measuring your worth only by the figures."
+      },
+      "advice": {
+        "en": "Take one Saturday a month off, and tell your staff the story of the first garage. Let it become part of the firm's history."
+      },
+      "reversed": {
+        "first": {
+          "en": "The first failure has never been fully mourned, and fear still runs the business behind the success. Talk about it with someone you trust."
+        },
+        "second": {
+          "en": "Success makes you cautious and controlling, and you stop investing in your people. Give one mechanic a real responsibility."
+        },
+        "both": {
+          "en": "Pride and old grief both stay hidden, and you work on as if bankruptcy could return tomorrow. A day away from the workshop would show you how solid things are."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the side of the psyche that values order, endurance and the long view, grows strong in people who have survived a collapse. It built this firm. Its risk is that it never lets you enjoy what it guards; the Friday tea is a sign that a lighter, pleasure-loving side is being let back in."
+      }
+    },
+    {
+      "first": "pents14",
+      "second": "cups05",
+      "title": {
+        "en": "Rich, and missing it all"
+      },
+      "keywords": {
+        "en": [
+          "Success completed",
+          "Emptiness after the sale",
+          "Missing the people",
+          "Value beyond money"
+        ]
+      },
+      "summary": {
+        "en": "You sell the software company you spent twenty years building, and the money is more than you ever imagined. Three months later you wander a quiet, expensive house, missing the Monday meetings, the arguments, the colleagues who were half your social life. The success is complete, and you grieve as though something had been taken from you."
+      },
+      "negative": {
+        "en": "You try to buy your way out of the sadness with cars and trips, and the money that was meant to free you starts to feel pointless."
+      },
+      "advice": {
+        "en": "Meet two former colleagues for lunch, and look for a way to use your skills for others, such as mentoring young founders."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never mourned the long hours and lost years that went into the firm, and they surface now. Let that grief in too."
+        },
+        "second": {
+          "en": "Wealth becomes a wall, and you avoid old friends who might want something from you. Trust one of them with how you feel."
+        },
+        "both": {
+          "en": "The money sits untouched, and so do your feelings, while you drift between rooms. Committing to one weekly activity with other people would end the drift."
+        }
+      },
+      "jungian": {
+        "en": "When a lifelong goal is reached, the libido that drove it, the psychic interest behind every effort, has nowhere left to go, and the psyche feels this as loss. It is common in successful people at midlife. The task now is to find a new aim worthy of that drive, one that values people as well as results."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands12",
+    "swords04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands12",
+      "second": "swords04",
+      "title": {
+        "en": "Nowhere to be on Monday"
+      },
+      "keywords": {
+        "en": [
+          "Running at full speed",
+          "The project cancelled",
+          "Sudden empty time",
+          "Learning to stop"
+        ]
+      },
+      "summary": {
+        "en": "For eighteen months you have led the launch of a new app at your start-up, working weekends and flying between cities. In March the investors pull out and the project is shelved. You are left with a quiet flat, a severance cheque and nowhere to be on Monday."
+      },
+      "negative": {
+        "en": "Someone used to speed can treat rest as an emergency. If you apply for ten jobs in the first week, you will carry the same exhaustion into the next role."
+      },
+      "advice": {
+        "en": "Take four weeks with no job applications. Spend the time sleeping, walking and sorting out what you actually want to build next."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rush had already gone sour, and you were secretly relieved when it stopped. Admit that before you go looking for the same pace again."
+        },
+        "second": {
+          "en": "The rest turns into hiding, and you stop answering friends' messages. Keep one appointment a week with someone you like."
+        },
+        "both": {
+          "en": "Restless but unable to rest, you spend the weeks pacing and checking job sites. Close the laptop for three days in a row and see what happens."
+        }
+      },
+      "jungian": {
+        "en": "Introversion of libido is the turning inward of interest that the psyche needs after long outward effort. Your drive has gone outward for so long that inner life has been starved. The forced stop lets your interest flow back towards yourself. The danger is mistaking this for failure; the gift is a clearer sense of what you want to chase next."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "wands12",
+      "title": {
+        "en": "A competition entry after the break"
+      },
+      "keywords": {
+        "en": [
+          "A long rest",
+          "Strength returns",
+          "Setting off again",
+          "Momentum rebuilt"
+        ]
+      },
+      "summary": {
+        "en": "After a year of career break looking after your newborn, you felt you had stood still while everyone else moved on. This spring you return to the architecture firm and, to your surprise, throw yourself into a competition entry within a month. The quiet year gave you something you did not expect: a sharp idea of what you want to build."
+      },
+      "negative": {
+        "en": "Returning with fresh appetite can make you take on too much too soon. If you try to catch up on a whole year in a month, you may find yourself just as tired as before."
+      },
+      "advice": {
+        "en": "Choose one project to give yourself to fully, and say no to the rest for now."
+      },
+      "reversed": {
+        "first": {
+          "en": "The year away was harder than you admit, and the rush back is partly to prove you have not lost your edge. Give yourself time."
+        },
+        "second": {
+          "en": "The momentum stalls after the first weeks, and you wonder if you have lost your touch. Keep going with one small task a day."
+        },
+        "both": {
+          "en": "You return tired and unsure, and nothing seems to move. Take an afternoon off and remind yourself what you love about the work."
+        }
+      },
+      "jungian": {
+        "en": "Interest that sinks inward for a season, a regression of libido, later rises again as progression and carries something new up with it. A year of nappies and slow days felt like standing still, yet under it your attention was sorting what mattered in your work and what did not. The competition entry is that interest coming back up; trusting it, rather than racing to prove you never stopped, keeps the clarity you brought back."
+      }
+    }
+  ]
+}

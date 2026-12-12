@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents05",
+      "title": {
+        "en": "Friends who notice who is missing"
+      },
+      "keywords": {
+        "en": [
+          "Community",
+          "Hardship",
+          "Inclusion",
+          "Sharing what you have"
+        ]
+      },
+      "summary": {
+        "en": "Your darts team's Christmas meal is booked at an expensive restaurant, and one member quietly says she cannot afford it. Instead of letting her stay home, the team moves the meal to the back room of the pub, everyone brings a dish, and it becomes the best Christmas dinner the team has ever had."
+      },
+      "negative": {
+        "en": "Kindness to someone in hardship can embarrass them. If the change of plan is made too publicly, she may feel singled out."
+      },
+      "advice": {
+        "en": "Make the change sound like everyone's idea, and keep the reason private."
+      },
+      "reversed": {
+        "first": {
+          "en": "Past celebrations have often left some members out without anyone noticing. Check who else has quietly stopped coming."
+        },
+        "second": {
+          "en": "Her hardship is deeper than money, and she is struggling in other ways. Make sure someone checks on her after Christmas."
+        },
+        "both": {
+          "en": "Nobody notices and she stays home alone. Ring her before the meal and offer to cover the cost discreetly."
+        }
+      },
+      "jungian": {
+        "en": "A community is tested by how it treats those on its edges. Including someone who is struggling, without fuss, strengthens the whole group. The psyche of a community, like that of a person, is healthier when it does not exclude its poorer parts. The meal in the back room is a small act of that wholeness."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "cups03",
+      "title": {
+        "en": "Left out, then welcomed in"
+      },
+      "keywords": {
+        "en": [
+          "Exclusion",
+          "A warm welcome",
+          "Belonging",
+          "Joy after hardship"
+        ]
+      },
+      "summary": {
+        "en": "After losing your job last year, you stopped going to the social events at your old workplace, ashamed of having nothing to say. This Christmas a former colleague rings to insist you come to the team's party, and when you arrive everyone greets you as if you never left."
+      },
+      "negative": {
+        "en": "After hardship, a warm welcome can feel undeserved. If you spend the evening apologising for yourself, you will miss the warmth."
+      },
+      "advice": {
+        "en": "Go, stay for at least two hours, and say yes when someone asks you for coffee in the new year."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shame is deeper than you admit, and you still feel like an outsider. Talk to one friend honestly about it."
+        },
+        "second": {
+          "en": "The welcome is warm but the conversation keeps turning to work. Find someone to talk to about something else."
+        },
+        "both": {
+          "en": "You decline the invitation and stay home. Send a message to the colleague who rang, thanking them."
+        }
+      },
+      "jungian": {
+        "en": "Exclusion, real or imagined, can make the psyche withdraw. A welcome from former colleagues challenges the story that you no longer belong. Accepting it is a step back into community, and the shame loosens when it meets kindness. Your old colleagues remember the person, not the job title, and that is worth letting yourself hear."
+      }
+    }
+  ]
+}

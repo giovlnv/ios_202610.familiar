@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands01",
+    "wands13"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands01",
+      "second": "wands13",
+      "title": {
+        "en": "Alone at the trade fair"
+      },
+      "keywords": {
+        "en": [
+          "Volunteering for Milan",
+          "Lost samples, open laptop",
+          "Obstacle turned opportunity",
+          "A career outgrowing its shape"
+        ]
+      },
+      "summary": {
+        "en": "You put your hand up to run the company stand at the Milan trade fair alone, because you wanted to see who you are away from the team. The samples never arrive. You set up a laptop on a borrowed table, talk to everyone who passes, and fly home with the biggest client of the year and a new sense of where your career could go."
+      },
+      "negative": {
+        "en": "A good win abroad can make you overreach. If every obstacle becomes a stage for your talent, colleagues at home start to feel like an audience rather than a team."
+      },
+      "advice": {
+        "en": "Write up what worked in Milan and share it with the team before the praise settles on you alone. Request one larger responsibility from your manager, specifically."
+      },
+      "reversed": {
+        "first": {
+          "en": "You went more to escape the team than to find yourself, and the success feels oddly lonely. Take one colleague to lunch and tell them the whole story, including the panic."
+        },
+        "second": {
+          "en": "The trip goes well, but the career step does not follow: the client is handed to someone more senior and you say nothing. Put your case to your manager this week, with numbers."
+        },
+        "both": {
+          "en": "The trip feels like a chore and the business side is slow, so you return with little to show. Pick one contact you made and follow up properly; one real lead is enough to restart."
+        }
+      },
+      "jungian": {
+        "en": "Individuation is the lifelong process of becoming the whole person you are, rather than the one others expect. Volunteering to go alone was a step in it: you tested yourself away from the team's picture of you. The lost samples forced you to rely on warmth and wit, and that discovery belongs to you, whatever the company does with the client."
+      }
+    },
+    {
+      "first": "wands13",
+      "second": "wands01",
+      "title": {
+        "en": "Bright in public, dim at home"
+      },
+      "keywords": {
+        "en": [
+          "The life of every party",
+          "Posting the perfect couple",
+          "Flirting to feel admired",
+          "Gratitude back at home"
+        ]
+      },
+      "summary": {
+        "en": "At every party you are the bright one, and online the two of you look perfect, while at home last month's row has never been talked about. A colleague's attention has started to feel better than your partner's. The direction is a simpler joy: gratitude for what you already have, and eagerness turned back towards the person who waits up for you."
+      },
+      "negative": {
+        "en": "Showing off a relationship can become a way of not living it. If admiration from outside keeps filling the gap, the jealousy and the unsaid row grow in the dark."
+      },
+      "advice": {
+        "en": "Turn down one party this weekend and spend the evening at home with your partner, phones in a drawer. Bring up last month's row yourself, kindly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The brilliance has already dimmed; you are tired of performing and quietly bitter that life seems unfair. Let that tiredness show at home instead of only at work."
+        },
+        "second": {
+          "en": "You do turn back towards home, but the eagerness is forced, a sudden burst of romantic gestures that skips the conversation. Have the talk first; the flowers can wait."
+        },
+        "both": {
+          "en": "The shine is gone and the joy is low, so you and your partner share a flat more than a life. Cook together this week and tell each other one thing you miss from the early days."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is everything we prefer not to see in ourselves, and the brighter we show ourselves, the darker it grows behind us. Your public sparkle keeps the unsaid row, the jealousy and the flirting out of sight, even from you. Gratitude for your partner is the turning point: it lets you look at what was hidden without having to lose what you love."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands13",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands13",
+      "second": "swords09",
+      "title": {
+        "en": "Cheerful by day, awake at three"
+      },
+      "keywords": {
+        "en": [
+          "Running the school fair",
+          "Marek's exams",
+          "Worry after midnight",
+          "Doubt given a daylight hour"
+        ]
+      },
+      "summary": {
+        "en": "By day you are a confident, lively parent, the one who runs the school fair and keeps everyone laughing. At night you lie awake worrying about your son Marek's exams and whether you push him too hard. The bright daytime self and the anxious night self have stopped talking to each other."
+      },
+      "negative": {
+        "en": "The daytime cheer hides the worry, so it grows unchecked. You can end up checking Marek's marks every evening and calling it support."
+      },
+      "advice": {
+        "en": "Ask Marek how he feels about the exams and listen to the whole answer. Write the night's worries down before bed so they can wait for morning."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your daytime confidence has been brittle for a while, and the night worries are the unspoken half catching up. Let a friend hear both halves."
+        },
+        "second": {
+          "en": "The worry breaks when you finally talk to Marek, who turns out to be calmer than you. Let his calm teach you something."
+        },
+        "both": {
+          "en": "Cheerful by day, sleepless by night, and nobody says a word. Sit with Marek over a weekend breakfast and ask one open question."
+        }
+      },
+      "jungian": {
+        "en": "The night mind often compensates the day mind: what you refuse to feel in daylight comes back after midnight. Your school-fair self has no room for doubt, so doubt takes the night shift. Giving it a few minutes in daylight, on paper or in talk with Marek, lets it stop shouting at three in the morning."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "wands13",
+      "title": {
+        "en": "Opening the bindery doors"
+      },
+      "keywords": {
+        "en": [
+          "Months of sleepless dread",
+          "A bookbinding workshop",
+          "Linnea, the first customer",
+          "Fear shrunk to its real size"
+        ]
+      },
+      "summary": {
+        "en": "Fear of failing kept you awake for months before you opened your bookbinding workshop. On opening day the first customers arrive, and as you show Linnea how a spine is sewn, you talk about your craft with an ease you did not know you had. The fear shrinks to its real size and the place starts to feel like yours."
+      },
+      "negative": {
+        "en": "Having beaten the fear once, you can dismiss every later worry as nonsense and miss the real warnings in the cash flow."
+      },
+      "advice": {
+        "en": "Keep a small notebook of worries and read it monthly. Cross out the ones that were noise and act on the ones that were not."
+      },
+      "reversed": {
+        "first": {
+          "en": "The nights of dread had already begun to ease; opening was the last step, not a miracle. Notice how you got through, so you can do it again."
+        },
+        "second": {
+          "en": "You open but hide behind the counter, apologising for your prices, and the confidence never shows. Tell Linnea the story of one binding you love."
+        },
+        "both": {
+          "en": "Fear wins and the opening date keeps moving. Open the doors for one afternoon to friends only, as a rehearsal."
+        }
+      },
+      "jungian": {
+        "en": "The confrontation with the unconscious means turning to face the fears that come at night instead of running from them. Your months of sleepless worry were that confrontation in rough form. Opening the workshop is the day's answer to the night: not proof the fears were wrong, but proof you can act with them in the room."
+      }
+    }
+  ]
+}

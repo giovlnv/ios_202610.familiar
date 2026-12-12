@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "swords04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "swords04",
+      "title": {
+        "en": "Stepping back from the crowd"
+      },
+      "keywords": {
+        "en": [
+          "Busy social life",
+          "Need for rest",
+          "Quiet time",
+          "Returning refreshed"
+        ]
+      },
+      "summary": {
+        "en": "All summer your weekends have been full: weddings, festivals, birthday weekends away. By September you are exhausted, and you tell your friends you are taking October off from everything to rest. You spend it reading, sleeping and walking alone by the river."
+      },
+      "negative": {
+        "en": "Stepping back can be taken as rejection. If you vanish without explanation, friends may wonder what they did wrong."
+      },
+      "advice": {
+        "en": "Send a short message to your closest friends explaining the break, and arrange one quiet coffee in the middle of the month."
+      },
+      "reversed": {
+        "first": {
+          "en": "The social whirl was partly a way of avoiding being alone. Notice what comes up in the quiet."
+        },
+        "second": {
+          "en": "The rest turns into withdrawal, and you do not want to go back. Set a date to rejoin."
+        },
+        "both": {
+          "en": "You keep going, exhausted, and enjoy none of it. Cancel one weekend and stay home."
+        }
+      },
+      "jungian": {
+        "en": "The psyche needs rhythms of gathering and withdrawing, extraversion and introversion. A summer of constant company can starve the inner life. A month of quiet lets it recover, so that you return to friends with something to give rather than only a tired smile. The friendships that matter will still be there in November, and you will be better company for them."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "cups03",
+      "title": {
+        "en": "After rest, a joyful return"
+      },
+      "keywords": {
+        "en": [
+          "Recovery",
+          "Returning to friends",
+          "Celebration",
+          "Renewed connection"
+        ]
+      },
+      "summary": {
+        "en": "After a year away from your social life while you finished your PhD, you finally submit it. Your friends throw a surprise party in the pub where you used to meet every Friday, and walking in to the cheers feels like coming home."
+      },
+      "negative": {
+        "en": "Returning after a long absence can feel awkward. If you expect everything to be the same, you may be hurt by how the group has changed."
+      },
+      "advice": {
+        "en": "Ask each friend what has happened in their lives this year, and listen."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rest was not really rest; you were working the whole time. Take a proper break before jumping back in."
+        },
+        "second": {
+          "en": "The party is lovely but some friendships have faded. Accept that and focus on the ones that remain."
+        },
+        "both": {
+          "en": "You stay away out of habit and the invitations stop. Send a message to the group saying you are back."
+        }
+      },
+      "jungian": {
+        "en": "A long withdrawal can feel like leaving the world, and the return can feel like rebirth. Friends who welcome you back help the psyche reconnect with the outer life. Celebrating the return marks the end of one phase and the beginning of another, and the cheers in the old pub are a way of telling you that you were missed, which is worth hearing after a solitary year."
+      }
+    }
+  ]
+}

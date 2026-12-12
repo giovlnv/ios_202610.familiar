@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups08",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups08",
+      "second": "swords09",
+      "title": {
+        "en": "Leaving and lying awake"
+      },
+      "keywords": {
+        "en": [
+          "A hard departure",
+          "Night fears",
+          "Doubt",
+          "Light in the morning"
+        ]
+      },
+      "summary": {
+        "en": "You end a long engagement that had become a habit rather than a love. In daylight you know it was right; at three in the morning, though, the doubts gather: you will be alone forever, you threw away the best you will ever have. Your flatmate leaves a note by the kettle reminding you of your reasons."
+      },
+      "negative": {
+        "en": "Night fears can push you back towards what you left, just to make them stop. If you return out of panic, the same unhappiness will be waiting."
+      },
+      "advice": {
+        "en": "Put a list of your reasons by the bed and read it when the fears come. Talk to someone you trust in the daytime."
+      },
+      "reversed": {
+        "first": {
+          "en": "You still message each other most nights, so the parting is only half made, and the small hours are worse for it. Decide what contact you can truly live with, and say it plainly."
+        },
+        "second": {
+          "en": "The fear is quieter than you expected, and you hardly let yourself feel it, which makes the days strangely numb. Let it in a little; it passes faster when it is felt."
+        },
+        "both": {
+          "en": "Half in the old relationship, you never let the fear be heard, so it whispers day and night. A few sessions with a counsellor could help you see what you actually want."
+        }
+      },
+      "jungian": {
+        "en": "Anxiety at night is often the voice of the shadow, the part of us that holds the fears the day refuses to look at. After a departure it speaks loudly, in the language of catastrophe. Listening to it without obeying it, writing the fears down and reading them again at breakfast, is how the ego learns to live with loss."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "cups08",
+      "title": {
+        "en": "Sleepless until you walk away"
+      },
+      "keywords": {
+        "en": [
+          "Night worry",
+          "Dread at the desk",
+          "The decision to go",
+          "Calm after choosing"
+        ]
+      },
+      "summary": {
+        "en": "For months you have lain awake over your job at a regional newspaper that cuts staff every quarter, rehearsing the meeting where your name is read out. One night, wide awake again, you realise you would rather leave on your own terms than wait. In the morning you feel calmer than you have in a year and start looking at courses in data journalism."
+      },
+      "negative": {
+        "en": "Leaving to escape fear can make the next choice hasty. You may grab the first job that promises safety and find yourself lying awake there too."
+      },
+      "advice": {
+        "en": "Give yourself six weeks to look carefully, and use the calm you feel now to ask what work you would want even if nothing were at risk."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fear was larger than the facts; the paper is more stable than your nights suggested. Check the figures before you decide anything."
+        },
+        "second": {
+          "en": "The decision is made but keeps being postponed, and the dread creeps back each evening. Act while the calm lasts: spend one hour on the data course you looked at."
+        },
+        "both": {
+          "en": "Fear grows and you stay put, too tired to choose anything. A friend who has been through redundancy could help you see that the options are wider than they look at night."
+        }
+      },
+      "jungian": {
+        "en": "Anxiety can be the psyche's self-regulation at work, an alarm saying that something has gone wrong in your situation rather than in you. Acting on it, instead of numbing it, gives the ego back its say. The calm that follows the decision is the psyche agreeing: the fear has done its job and can step back."
+      }
+    }
+  ]
+}

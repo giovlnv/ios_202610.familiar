@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "swords08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "swords08",
+      "title": {
+        "en": "Boredom that builds its own walls"
+      },
+      "keywords": {
+        "en": [
+          "Apathy",
+          "Self-made limits",
+          "Excuses",
+          "Unseen exits"
+        ]
+      },
+      "summary": {
+        "en": "You have complained for three years that your town has nothing to offer. Each time a friend mentions the walking group, the Spanish class at the library or the folk night at the Crown, you find a reason it would not suit you. Lately you notice that the reasons have started to sound like bars."
+      },
+      "negative": {
+        "en": "Dismissing every offer can harden into a belief that there is no way out. If you keep saying the world is dull, you may stop noticing the doors you have closed yourself."
+      },
+      "advice": {
+        "en": "Write down every excuse you gave this month, then pick the weakest one and go to that event anyway."
+      },
+      "reversed": {
+        "first": {
+          "en": "The boredom is real, but it has become a comfortable story that saves you from trying and failing. Notice how safe the story feels."
+        },
+        "second": {
+          "en": "You feel trapped by circumstances, yet most of the ropes are opinions about yourself. Test one of them in public."
+        },
+        "both": {
+          "en": "You stay indoors and the list of excuses grows longer. Ask a friend to drag you to one thing, and let them."
+        }
+      },
+      "jungian": {
+        "en": "Apathy can become self-reinforcing, building walls out of habits and excuses. The psyche, protecting itself from disappointment, decides in advance that nothing will help. Jung's idea of the complex fits here: a cluster of feeling that organises perception around itself, so that every offer looks pointless. Seeing the complex at work is the first loosening of the walls."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "cups04",
+      "title": {
+        "en": "Stuck so long you stop looking"
+      },
+      "keywords": {
+        "en": [
+          "Feeling trapped",
+          "Resignation",
+          "Missed openings",
+          "Slow release"
+        ]
+      },
+      "summary": {
+        "en": "Nine years in the same damp rented flat have left you sure you could never afford to move. When your cousin mentions a housing co-operative with a vacancy across town, you barely listen, already certain it would not work out. Weeks later you learn that someone else got the place."
+      },
+      "negative": {
+        "en": "Long confinement can make you blind to real chances. If you have decided that nothing will change, you may miss exactly the help you were waiting for."
+      },
+      "advice": {
+        "en": "Next time an opening appears, follow it up for a single day before dismissing it, and ask questions instead of predicting the answer."
+      },
+      "reversed": {
+        "first": {
+          "en": "The trap is partly real, rent and wages being what they are, but your resignation makes it tighter. Separate the facts from the despair."
+        },
+        "second": {
+          "en": "Your indifference protects you from hope, which feels dangerous after so many disappointments. Let a little hope back in, carefully."
+        },
+        "both": {
+          "en": "You stay in the flat out of habit, and the years slip by. Make one enquiry this week, whatever you expect the outcome to be."
+        }
+      },
+      "jungian": {
+        "en": "When people feel trapped for a long time, the psyche can withdraw interest from possibility itself. This resignation protects against further disappointment but keeps the trap closed. In Jung's view, the way forward often begins with a small act of attention, a willingness to look again at what one has stopped seeing, and to let the future be undecided."
+      }
+    }
+  ]
+}

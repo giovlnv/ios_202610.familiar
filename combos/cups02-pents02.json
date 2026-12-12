@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups02",
+    "pents02"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups02",
+      "second": "pents02",
+      "title": {
+        "en": "Two people juggle together"
+      },
+      "keywords": {
+        "en": [
+          "Partnership",
+          "Balancing demands",
+          "Flexibility",
+          "Shared load"
+        ]
+      },
+      "summary": {
+        "en": "You and your partner both work shifts, one at the bus depot and one at the call centre, and with two children the weekly calendar is a puzzle. You have become a team that juggles: swapping shifts, passing children at the door, eating dinner at different times. The bond is what stops the week from falling apart."
+      },
+      "negative": {
+        "en": "Constant juggling can turn partners into colleagues who only discuss logistics. If you never spend time together without the calendar, the warmth may fade."
+      },
+      "advice": {
+        "en": "Find one evening a month when you are both off, and book a babysitter."
+      },
+      "reversed": {
+        "first": {
+          "en": "One of you is juggling far more, and the tiredness has a sharp edge now. Talk about fairness before the next rota."
+        },
+        "second": {
+          "en": "The juggling slips and a pickup is missed. Do not blame each other; adjust the plan."
+        },
+        "both": {
+          "en": "Both of you are exhausted and the warmth has gone. Ask family for help one weekend so you can rest."
+        }
+      },
+      "jungian": {
+        "en": "A partnership that juggles well can become a smooth machine and forget it is a relationship. Eros needs time that serves no purpose but connection. Protecting that time is how the bond stays alive under pressure, so that the two of you remain partners and not only a well-run rota. The children notice the difference too."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "cups02",
+      "title": {
+        "en": "A busy life finds a partner"
+      },
+      "keywords": {
+        "en": [
+          "Juggling",
+          "Flexibility",
+          "A new bond",
+          "Sharing the load"
+        ]
+      },
+      "summary": {
+        "en": "You run two part-time jobs and look after your mother at weekends, always balancing. At the library you meet someone in a similar position, and you start swapping lifts and recipes. A friendship forms, built on the practical help you give each other."
+      },
+      "negative": {
+        "en": "A practical friendship can stay at the level of favours. If you never talk about anything else, it may not become the closeness it could be."
+      },
+      "advice": {
+        "en": "Make time for one coffee together that has nothing to do with lifts or chores."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your juggling has been a way to avoid closeness. Notice whether you keep the friendship busy on purpose."
+        },
+        "second": {
+          "en": "You do more favours than you receive, and a small grudge is growing behind the recipes. Say so kindly."
+        },
+        "both": {
+          "en": "The juggling overwhelms you and the friendship fades. Ask your friend for help this week."
+        }
+      },
+      "jungian": {
+        "en": "Practical help can be the first language of friendship. The psyche often trusts deeds before words. A bond built on help can grow into something deeper once both people feel safe enough to ask for more than lifts. For someone who always balances, being helped in return is a small lesson in letting the load be shared."
+      }
+    }
+  ]
+}

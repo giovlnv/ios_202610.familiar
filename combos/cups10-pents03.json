@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups10",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups10",
+      "second": "pents03",
+      "title": {
+        "en": "A happy family builds together"
+      },
+      "keywords": {
+        "en": [
+          "Family joy",
+          "Shared work",
+          "Craft and cooperation",
+          "Building a home"
+        ]
+      },
+      "summary": {
+        "en": "The old farmhouse your grandparents left needs everything, so the family decides to renovate it themselves over two summers. Your father lays floors, your sister paints, the cousins strip wallpaper, and you learn plastering from a neighbour. By the second autumn the house is habitable, and the family feels closer for having built it with their own hands."
+      },
+      "negative": {
+        "en": "Shared projects can bring out old rivalries about who works hardest. If one person feels taken for granted, the harmony can turn sour."
+      },
+      "advice": {
+        "en": "Keep a simple record of who has done what, and celebrate each finished room with a meal together."
+      },
+      "reversed": {
+        "first": {
+          "en": "Old tensions about who did more for the grandparents are still raw under the shared work, and two summers of it bring them out. Talk about them before the second summer starts."
+        },
+        "second": {
+          "en": "The work drags and the finish is sloppy, with everyone deciding and nobody in charge. Agree on who has the final say on each room."
+        },
+        "both": {
+          "en": "The renovation stalls after one wet summer and the family drifts back to its separate lives. Booking one weekend working there together, with a big meal at the end, could restart it."
+        }
+      },
+      "jungian": {
+        "en": "Building a house together can work as a family ritual, a shared work that gives form to belonging. The mandala of the home, a centre that holds everyone, becomes concrete. The risk is that the work replaces the feeling, so leave time to enjoy each other."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "cups10",
+      "title": {
+        "en": "Good teamwork becomes family"
+      },
+      "keywords": {
+        "en": [
+          "Collaboration",
+          "Skill shared",
+          "Warmth at work",
+          "Chosen family"
+        ]
+      },
+      "summary": {
+        "en": "Five years in a small restaurant kitchen have made the team unusually close. This year, when the chef's daughter is born, the whole kitchen helps: meals delivered, shifts covered, a cot built by the dishwasher. You realise your colleagues have become a kind of family, and you are part of it."
+      },
+      "negative": {
+        "en": "A team that feels like family can blur boundaries. Hard feedback may be avoided, and leaving the job can feel like betrayal."
+      },
+      "advice": {
+        "en": "Enjoy the closeness, and keep some friendships and plans outside work so the kitchen is not your only home."
+      },
+      "reversed": {
+        "first": {
+          "en": "The team spirit is less complete than it looks, and the new waiter and the night porter are never quite included. Notice who is left out of the warmth, and invite them in."
+        },
+        "second": {
+          "en": "That sense of kinship turns a little forced, with the chef expecting unpaid extra shifts as proof of love. Keep your own boundaries, kindly but clearly."
+        },
+        "both": {
+          "en": "People leave, the new staff never gel, and the warmth fades into ordinary work. A shared staff meal after a busy Saturday service could begin to rekindle it."
+        }
+      },
+      "jungian": {
+        "en": "Groups that work closely under pressure can develop a shared identity, a collective family with its own loyalties and jokes. That gives belonging but also pressure to conform. Individuation inside a group means keeping your own sense of self, your own plans and friends, while still sharing in the warmth of the kitchen."
+      }
+    }
+  ]
+}
