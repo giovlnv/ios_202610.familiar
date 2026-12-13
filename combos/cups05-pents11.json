@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups05",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups05",
+      "second": "pents11",
+      "title": {
+        "en": "An evening class after the closure"
+      },
+      "keywords": {
+        "en": [
+          "Loss opening curiosity",
+          "Becoming a student again",
+          "Small discoveries",
+          "Looking after a talent"
+        ]
+      },
+      "summary": {
+        "en": "The bank branch where you worked for twelve years closes, and the first months at home are grey. On a whim you sign up for an evening class in geology at the local college. Soon you spend weekends on beaches with a notebook, delighted by every fossil, and the sadness has a new companion: curiosity."
+      },
+      "negative": {
+        "en": "The new hobby becomes a hiding place, and the practical questions about work and money go unanswered while you study rocks."
+      },
+      "advice": {
+        "en": "Stay with the class, and give one morning a week to the job search. See whether the two could meet, in a museum or a survey firm."
+      },
+      "reversed": {
+        "first": {
+          "en": "The closure hurt more than you let on, and the enthusiasm is partly a brave face. Give the sadness a little room as well."
+        },
+        "second": {
+          "en": "The curiosity fades quickly, and the notebook stays half empty. Ask your teacher for one small project to keep you going."
+        },
+        "both": {
+          "en": "Sadness and interest both flatten, and the days go by indoors. One walk on the beach, looking for stones, would wake the curiosity again."
+        }
+      },
+      "jungian": {
+        "en": "The puer is the youthful spirit that loves beginnings and finds the world new. After a loss it can return in unexpected forms, such as a fascination with stones. Welcome it, and give it some ground to stand on, so the enthusiasm grows into a skill rather than another flight."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "cups05",
+      "title": {
+        "en": "Eager start, first setback"
+      },
+      "keywords": {
+        "en": [
+          "Enthusiasm meeting failure",
+          "A failed assessment",
+          "Doubting the new path",
+          "Learning from mistakes"
+        ]
+      },
+      "summary": {
+        "en": "At thirty-four you start an apprenticeship as an electrician, fascinated by every circuit and keen to learn. Then you fail your first practical assessment, wiring a consumer unit the wrong way under the assessor's eye. On the drive home you feel foolish and sad, wondering whether you were wrong to change course at all."
+      },
+      "negative": {
+        "en": "One failure convinces you that you are too old to learn, and the enthusiasm that carried you here gets thrown away with the bad result."
+      },
+      "advice": {
+        "en": "Ask the assessor exactly what went wrong, and practise that task three times before the resit."
+      },
+      "reversed": {
+        "first": {
+          "en": "You started with less preparation than the others and hoped enthusiasm would cover it. Add an hour of study each week."
+        },
+        "second": {
+          "en": "The disappointment is kept from your family, and you say all went well. Tell them the truth; they will help you prepare."
+        },
+        "both": {
+          "en": "College is skipped for a week, and nobody asks why. Ringing your tutor to say you want to continue would set things moving."
+        }
+      },
+      "jungian": {
+        "en": "Adults who change course often carry an inner critic who expects instant mastery. The critic is a one-sided attitude that the psyche tries to compensate. The sadness after the assessment is part of that balance: it asks for patience with the beginner you have chosen to be again."
+      }
+    }
+  ]
+}

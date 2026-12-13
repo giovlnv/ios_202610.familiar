@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "pents12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents12",
+      "title": {
+        "en": "The steady friend at the party"
+      },
+      "keywords": {
+        "en": [
+          "Reliable friendship",
+          "Showing up",
+          "Quiet loyalty",
+          "Routine"
+        ]
+      },
+      "summary": {
+        "en": "Every year the same group of school friends gathers for a long weekend in a rented cottage. You are the one who books it in January, collects the deposits and arrives first with the shopping. Nobody thanks you much, but the weekend would not happen without you."
+      },
+      "negative": {
+        "en": "Doing the dull work can breed quiet resentment. If you never say you are tired of organising, you may end up dreading the weekend you made possible."
+      },
+      "advice": {
+        "en": "Ask someone else to book the cottage next year, and enjoy simply arriving as a guest."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group takes your reliability for granted and lets you carry everything. Ask for help plainly."
+        },
+        "second": {
+          "en": "You plan so carefully that spontaneity has gone. Leave one evening open for whatever happens."
+        },
+        "both": {
+          "en": "Nobody books the cottage and the weekend lapses. Notice whether you miss it or feel relieved."
+        }
+      },
+      "jungian": {
+        "en": "Every group needs a keeper of continuity, someone who does the dull work that lets the joy happen. Jung noted that the psyche often relies on such inner figures too, the parts of us that keep routines going while other parts celebrate. Valuing this steady function, in others and in oneself, keeps it from turning into silent martyrdom."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "cups03",
+      "title": {
+        "en": "Fun in its proper place"
+      },
+      "keywords": {
+        "en": [
+          "Discipline",
+          "Balance",
+          "Earning leisure",
+          "Steady progress"
+        ]
+      },
+      "summary": {
+        "en": "You are halfway through an apprenticeship as an electrician, and your old friends still want you out every Friday. You start going once a month instead, and on the other Fridays you revise wiring regulations. When you pass the exam, the night out you finally take is the best in years."
+      },
+      "negative": {
+        "en": "Steady discipline can become rigidity. If you refuse every invitation, the friends may stop asking even when you are free."
+      },
+      "advice": {
+        "en": "Plan your celebrations as part of the schedule rather than as interruptions, and tell your friends the plan."
+      },
+      "reversed": {
+        "first": {
+          "en": "The friends tease you for being dull and you feel the pull to give in. Hold your course, kindly."
+        },
+        "second": {
+          "en": "You have worked so steadily that you forget how to relax. When the chance comes, let go a little."
+        },
+        "both": {
+          "en": "You go out every week and the studying slips. A pass mark is worth one quiet month."
+        }
+      },
+      "jungian": {
+        "en": "The psyche needs both rhythm and release. Work without play turns grey, and play without work loses its meaning. The tension of opposites, in Jung's account, drives growth; holding steady effort and joyful company together is a small daily practice of that balance, and the night out after the exam is its reward."
+      }
+    }
+  ]
+}

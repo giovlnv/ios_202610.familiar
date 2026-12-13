@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "wands14"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "wands14",
+      "title": {
+        "en": "Patience grows into authority"
+      },
+      "keywords": {
+        "en": [
+          "Slow years, solid lead",
+          "Practice becomes command",
+          "Earned responsibility",
+          "A reputation for calm"
+        ]
+      },
+      "summary": {
+        "en": "Years of patient practice come first: night classes, small contracts done properly, a reputation for not losing your temper. That steadiness now turns into authority, and people ask you to run the team or open the new branch. You lead well because you already know how to pace a long project and mix competing demands."
+      },
+      "negative": {
+        "en": "Patience can become a reason never to claim the role. You keep preparing and balancing while a louder colleague takes the lead you were ready for."
+      },
+      "advice": {
+        "en": "Say yes to the responsibility when it is offered, and set the long-term goal down in writing. Keep the habits that got you here."
+      },
+      "reversed": {
+        "first": {
+          "en": "The groundwork is uneven, so the leadership arrives before you are ready. You are put in charge while your own life lurches between extremes, and decisions come out rushed or harsh."
+        },
+        "second": {
+          "en": "The steadiness is there, but the authority turns stern. You expect everyone to match your discipline and lose patience with the slow learner who reminds you of your earlier self."
+        },
+        "both": {
+          "en": "Your days are uneven and you have no clear aim, so plans get started and dropped. Pick the one long project that matters most and give it a fixed weekly slot before taking on anything else."
+        }
+      },
+      "jungian": {
+        "en": "Individuation, becoming the person you actually are rather than the one expected, shows here as ambition that grew slowly enough to be your own. The measured years tested which goals were borrowed. Such authority does not need to shout. Watch only for impatience with anyone still finding their mix; it took you years too."
+      }
+    },
+    {
+      "first": "wands14",
+      "second": "m14",
+      "title": {
+        "en": "The leader slows to listen"
+      },
+      "keywords": {
+        "en": [
+          "Vision meets other people's pace",
+          "Drive blended with care",
+          "Weekends given back",
+          "Softer route, same goal"
+        ]
+      },
+      "summary": {
+        "en": "You already run things, a business, a household, a project everyone depends on, and you decide fast. Now the drive needs blending with other people's pace. A partner asks for weekends back, a team needs time to learn the new system, and you start mixing your vision with their limits instead of pushing straight through."
+      },
+      "negative": {
+        "en": "You treat balance as a tactic rather than a change. The meetings get gentler but the decisions stay yours alone, and people notice the difference."
+      },
+      "advice": {
+        "en": "Ask one person who works with you what pace would suit them, and move a real deadline to match. Keep the goal; soften the route."
+      },
+      "reversed": {
+        "first": {
+          "en": "The will underneath has become domineering, and moderation arrives as a correction from outside: a resignation, a complaint, a partner who stops cooperating. Listen to it before it is forced on you."
+        },
+        "second": {
+          "en": "The ambition is clear but will not take a measure. You keep promising to slow down while the diary stays full of extremes: sixty-hour weeks, then a crash."
+        },
+        "both": {
+          "en": "The drive has gone stubborn and the days have no rhythm, so you work hard at the wrong things. Stop for a week of plain routine, then decide which goal is still truly yours."
+        }
+      },
+      "jungian": {
+        "en": "The four functions (thinking, feeling, sensation, intuition) describe how a person takes in life, and a strong leader often runs on intuition alone. Moderation here means letting feeling and sensation back in: noticing how people are and what the body needs. A vision others can follow without strain comes from that, provided you do not call your own pace balance and everyone else's lazy."
+      }
+    }
+  ]
+}

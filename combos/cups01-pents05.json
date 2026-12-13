@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "pents05",
+      "title": {
+        "en": "Love that comes in hard times"
+      },
+      "keywords": {
+        "en": [
+          "New affection",
+          "Hardship",
+          "Shared struggle",
+          "Warmth in scarcity"
+        ]
+      },
+      "summary": {
+        "en": "You lose your job in January, and the same month you meet someone at the food bank where you both volunteer. Neither of you has money for dinners out, so you walk along the canal and share chips on a bench. The romance grows in a season when everything else is going wrong."
+      },
+      "negative": {
+        "en": "Hardship can make a new bond feel like a lifeboat. If you cling to each other out of fear, the relationship may carry more weight than it can bear."
+      },
+      "advice": {
+        "en": "Enjoy the warmth, but keep your own job search moving and let the bond grow at its own pace."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling is real but you are wary, afraid that your circumstances make you unworthy. Let yourself be loved as you are."
+        },
+        "second": {
+          "en": "Money worries keep spoiling the time you spend together. Agree to talk about them one evening a week and keep the walks free of them."
+        },
+        "both": {
+          "en": "Shame keeps you from seeing them and the hardship feels heavier. Send a message and suggest a walk."
+        }
+      },
+      "jungian": {
+        "en": "Love found in hard times can be especially tender, because it is not dressed up by comfort. The psyche learns that it can be valued without success or money. Jung understood that the deepest feelings often arise in darkness. A romance on a canal bench can be truer than one in a restaurant."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "cups01",
+      "title": {
+        "en": "Warmth through the window"
+      },
+      "keywords": {
+        "en": [
+          "Exclusion",
+          "Kindness",
+          "Emotional opening",
+          "Reaching out"
+        ]
+      },
+      "summary": {
+        "en": "After a long run of bad luck, you have stopped going to the community centre because you feel embarrassed about your shabby coat. One evening a volunteer you barely know calls to say the craft group misses you, and offers to drive you there. You almost refuse, then put on the coat and go."
+      },
+      "negative": {
+        "en": "After hardship, accepting kindness can feel humiliating. If you keep refusing help, you may lock yourself out of the very community that wants you."
+      },
+      "advice": {
+        "en": "Accept the lift, and at the craft group let people see you as you are."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your shame is stronger than the kindness, and you stay home. Call the volunteer back and say yes."
+        },
+        "second": {
+          "en": "The warmth is lovely but you fear becoming dependent on it. Find one small way to give back."
+        },
+        "both": {
+          "en": "You refuse the call and the isolation deepens. A single visit can break the pattern."
+        }
+      },
+      "jungian": {
+        "en": "Exclusion can feel like a cold wind, and the psyche closes down to survive. An unexpected kindness opens a door that we did not think was there. In Jung's view, compassion from others can awaken our own capacity for feeling. Saying yes to that door is the first step back inside."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "wands03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "wands03",
+      "title": {
+        "en": "Wreckage opens the horizon"
+      },
+      "keywords": {
+        "en": [
+          "The wall falls, the view clears",
+          "Far plans after a loss",
+          "Looking beyond the old life",
+          "A wider world appears"
+        ]
+      },
+      "summary": {
+        "en": "A shock knocks down the structure that framed your life: a relationship ends, a factory closes, a long certainty dissolves. With the wall gone, you see further than you have in years, a job in another city, a course abroad, a way of living you had never considered. The loss turns into a vantage point."
+      },
+      "negative": {
+        "en": "The new horizon can become a fantasy that delays practical recovery. You dream of distant plans while the bills and the grief sit untouched at home."
+      },
+      "advice": {
+        "en": "Pick one far-off possibility and take one real step towards it this week, an enquiry, a call, a saved amount."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel the loss but will not admit it, so the view stays narrow. Accept what has ended, and the wider options come into focus."
+        },
+        "second": {
+          "en": "The upheaval is real, but the bigger vision will not come yet. You can only see the next few days; that is enough for now."
+        },
+        "both": {
+          "en": "The break is held back and the horizon is hazy. Visit somewhere you have never been, even nearby; new places help the mind imagine new futures."
+        }
+      },
+      "jungian": {
+        "en": "A sudden collapse can be the beginning of what Jung called individuation, the slow work of becoming who you are. The person who loses the old life and feels a pull towards the distant is being led out of a too-small identity. The gift is a larger life. The shadow is escaping instead of growing."
+      }
+    },
+    {
+      "first": "wands03",
+      "second": "m16",
+      "title": {
+        "en": "Expansion on shaky ground"
+      },
+      "keywords": {
+        "en": [
+          "Big plans, weak foundation",
+          "The ships set sail too soon",
+          "Growth meets the storm",
+          "Overreach"
+        ]
+      },
+      "summary": {
+        "en": "You plan with confidence: opening a second shop, investing abroad, taking the bigger job across the country. As the plans unfold, an unseen weakness gives way, a supplier fails, a contract has a flaw, the partnership was never as solid as it looked. The future you were steering towards falls apart while you are still on the quay."
+      },
+      "negative": {
+        "en": "Over-confidence blinds you to warnings. You commit savings and reputation to a vision without checking the ground beneath your feet."
+      },
+      "advice": {
+        "en": "Before committing further, ask someone sceptical to review the plan. Fix the weakest link first, even if it slows the growth."
+      },
+      "reversed": {
+        "first": {
+          "en": "The vision is unclear, so the collapse comes from building in all directions at once. Focus on one direction and the ground steadies."
+        },
+        "second": {
+          "en": "The expansion is solid, and the shock is mild: a setback, not a ruin. Treat it as a stress test and strengthen the plan before the next step."
+        },
+        "both": {
+          "en": "Growth has paused and nothing has fallen yet. Use the stillness to check every foundation and rest before the next push."
+        }
+      },
+      "jungian": {
+        "en": "Flushed with success, the ego can identify with its plans as if they were the whole self. When those plans collapse, the person meets the parts of reality they had ignored. What survives is a vision tested and made honest, and the price of it is some pride."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands10",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands10",
+      "second": "pents11",
+      "title": {
+        "en": "A student who takes the spanner"
+      },
+      "keywords": {
+        "en": [
+          "Doing every repair yourself",
+          "A nephew who wants to learn",
+          "Slow hands, patient teaching",
+          "A skill passed down"
+        ]
+      },
+      "summary": {
+        "en": "For years every repair in the family has landed on you: your mother's boiler, your sister's car, the neighbour's wobbly gate. This summer your nephew Teodor, fifteen and bored, asks if he can come along and watch. You hand him the spanner on the second job, and by August he is fixing bicycle brakes for half the street on his own."
+      },
+      "negative": {
+        "en": "Teaching slowly can feel like extra work when you are already behind. If you grab the tools back every time he fumbles, Teodor will lose interest and the load stays entirely yours."
+      },
+      "advice": {
+        "en": "Give Teodor one small job a week that is fully his, from start to finish. Bite your tongue while he works and praise the result."
+      },
+      "reversed": {
+        "first": {
+          "en": "You do not really want to give the jobs away; being the family's fixer is how you feel useful. Notice the pang when he does something without you."
+        },
+        "second": {
+          "en": "Teodor's interest is quick and shallow, and he drifts off after a fortnight. Do not take it personally; leave the offer open and let him come back when he is ready."
+        },
+        "both": {
+          "en": "You stay the only one who fixes anything, and Teodor goes back to his phone. Ask him to help with the next concrete job, and pay him for it."
+        }
+      },
+      "jungian": {
+        "en": "The child archetype is the psyche's image of what is still to come, and it often turns up when an old attitude has gone stale. Here it is very ordinary: a bored teenager asking to watch. For the person who carries every repair, that request is a door out of a lonely duty. Welcoming him means letting your skill become something that grows in someone else, rather than a weight only you can lift."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "wands10",
+      "title": {
+        "en": "A small talent buried under jobs"
+      },
+      "keywords": {
+        "en": [
+          "A gift found young",
+          "Everyone wants a piece",
+          "The hobby becomes a service",
+          "Protecting what you love"
+        ]
+      },
+      "summary": {
+        "en": "At twenty you discovered you were good at restoring old radios, and you loved the quiet evenings with a soldering iron. Word got round: the antiques shop sent you work, then a museum, then friends of friends. Now there is a queue of twenty radios on the shelf, deadlines on half of them, and the evenings feel like a factory shift."
+      },
+      "negative": {
+        "en": "A talent turned into a service can lose what made it a joy. If you keep accepting every radio out of politeness, you will start to dread the very bench you used to run to."
+      },
+      "advice": {
+        "en": "Close the queue until the shelf is clear. Keep one radio each month that you restore only for yourself, with no deadline."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never quite trusted the talent, so you took on work to prove it was real. Look at one radio you are proud of and let it be proof enough."
+        },
+        "second": {
+          "en": "The queue has not formed yet; the museum has only hinted at sending a batch. Decide now how many radios you will take, before the boxes arrive and politeness decides for you."
+        },
+        "both": {
+          "en": "The love of it has faded and the shelf is still full. Return three radios with an apology and keep only the jobs you would choose."
+        }
+      },
+      "jungian": {
+        "en": "Introversion of libido is the turning of interest inward, towards the private work that feeds us. Your quiet evenings at the bench were exactly that, and turning them outward into a service has drained them. Protecting one radio a month for yourself is protecting the inner source the talent came from."
+      }
+    }
+  ]
+}

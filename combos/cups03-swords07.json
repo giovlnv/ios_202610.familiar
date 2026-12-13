@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "swords07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "swords07",
+      "title": {
+        "en": "A surprise party kept secret"
+      },
+      "keywords": {
+        "en": [
+          "Friendship",
+          "Secret planning",
+          "Celebration",
+          "Trust and surprise"
+        ]
+      },
+      "summary": {
+        "en": "For three months you and four friends have been secretly planning a surprise fortieth for your oldest friend, inventing excuses and hiding a group chat. On the night she walks into the village hall to find everyone she loves, and she cries before she can speak."
+      },
+      "negative": {
+        "en": "Secrets among friends can backfire. If she hates surprises and nobody checked, the evening may embarrass her."
+      },
+      "advice": {
+        "en": "Make sure one person close to her has quietly checked she would enjoy it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group's secrecy has a less kind edge, and someone has been left out of the planning. Include them before the night."
+        },
+        "second": {
+          "en": "The secret leaks a week early through a careless message and she guesses. Let her enjoy it anyway."
+        },
+        "both": {
+          "en": "The plan falls apart and the party is cancelled. Take her out for a simple dinner instead."
+        }
+      },
+      "jungian": {
+        "en": "Secrecy in the service of love is one of the gentler uses of cunning. The psyche enjoys surprise because it breaks routine and shows care in an unexpected form. The party becomes a gift of attention, which is often what friendship most needs, and the three months of hiding it are part of the gift."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "cups03",
+      "title": {
+        "en": "A secret shared with friends"
+      },
+      "keywords": {
+        "en": [
+          "Hidden plans",
+          "Revealing",
+          "Celebration",
+          "Trust"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have been secretly training to swim the Channel in a relay team, telling no one in case you failed. The night before the swim, you finally tell your friends, and they drive down to Dover to cheer from the harbour."
+      },
+      "negative": {
+        "en": "Keeping a big plan secret can make friends feel shut out. If they find out from someone else, they may be hurt."
+      },
+      "advice": {
+        "en": "Tell your friends why you kept it quiet, and thank them for coming."
+      },
+      "reversed": {
+        "first": {
+          "en": "The secrecy was fear of failing in front of people more than modesty. Notice that before the next challenge."
+        },
+        "second": {
+          "en": "The friends' excitement feels like pressure on the night before, with banners and phone calls. Ask them to keep it low-key."
+        },
+        "both": {
+          "en": "You keep it secret to the end and swim without anyone you know on the harbour. Tell one friend afterwards how it went."
+        }
+      },
+      "jungian": {
+        "en": "Secrets protect fragile plans, but they can also isolate. Sharing them at the right moment turns private effort into a shared story. The friends who drive to Dover become part of the swim, and the achievement, which you guarded alone for a year, becomes something you can celebrate with them for years. A secret kept well can end in a gift of trust."
+      }
+    }
+  ]
+}

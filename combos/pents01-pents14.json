@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents01",
+    "pents14"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents01",
+      "second": "pents14",
+      "title": {
+        "en": "A patent that changes the table"
+      },
+      "keywords": {
+        "en": [
+          "A real invention",
+          "Money to build it",
+          "Learning to lead",
+          "A business that endures"
+        ]
+      },
+      "summary": {
+        "en": "You designed a folding pram wheel in your garage over three winters. Last month a manufacturer in Coventry offers you a licensing deal worth eighty thousand pounds a year. Suddenly you are sitting across a boardroom table from people in suits, and they want you to lead the design team."
+      },
+      "negative": {
+        "en": "Sudden success can tempt you to play the part of the confident boss before you know the business, signing what you do not understand."
+      },
+      "advice": {
+        "en": "Hire a solicitor who knows licensing, read every clause with her, and agree to lead only once you understand the terms."
+      },
+      "reversed": {
+        "first": {
+          "en": "The deal is less generous than it sounds; royalties drop sharply after year two. Ask for a longer guaranteed term."
+        },
+        "second": {
+          "en": "You sign but never step up, leaving the decisions to the manufacturer. Ask for a seat on the design committee and use it."
+        },
+        "both": {
+          "en": "You turn the deal down out of fear and keep tinkering alone. Meet them once more, with an adviser, before you decide."
+        }
+      },
+      "jungian": {
+        "en": "The king in the psyche is the image of rightful authority, the one who rules what has been built. Moving from garage to boardroom calls that figure up in you before you are ready for it. Growing into it slowly, learning the terms before taking the chair, keeps the image from inflating you into a boss you only play, and lets it ground you instead."
+      }
+    },
+    {
+      "first": "pents14",
+      "second": "pents01",
+      "title": {
+        "en": "Wealth that starts something new"
+      },
+      "keywords": {
+        "en": [
+          "Established success",
+          "Steady means",
+          "Backing a young talent",
+          "Seeding the future"
+        ]
+      },
+      "summary": {
+        "en": "You built a chain of four opticians in Norfolk over thirty years and now work three days a week. A former apprentice comes to you with a plan for a mobile eye-test service for villages without a high street. You read the plan twice, ask hard questions, and offer to back it with fifty thousand pounds."
+      },
+      "negative": {
+        "en": "Backing someone else's venture can turn into control, so that you run their business by proxy and never let them make their own mistakes."
+      },
+      "advice": {
+        "en": "Put your money in with a clear agreement, then step back and meet her monthly as an adviser, not a boss."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your success was less solid than it looks; one of the four shops has been struggling. Check your own books before backing another."
+        },
+        "second": {
+          "en": "You back the service and then question every decision she makes. Agree in advance which choices are hers alone."
+        },
+        "both": {
+          "en": "You admire the plan but never commit, and she finds another backer. Decide within the month, yes or no."
+        }
+      },
+      "jungian": {
+        "en": "Thirty years of building shops can make you the senex of your own small world: wise and solid, the one whose word settles things, and in danger of hardening. Your apprentice's plan brings that authority face to face with something young. Backing it while keeping your hands off the wheel is the best use of what you built: giving it to what is not yet built."
+      }
+    }
+  ]
+}

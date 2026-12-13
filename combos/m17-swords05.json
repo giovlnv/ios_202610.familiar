@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "swords05",
+      "title": {
+        "en": "Winning the rehearsal"
+      },
+      "keywords": {
+        "en": [
+          "Confidence that tips over",
+          "An idea pushed through",
+          "A win that costs a friend",
+          "Self-belief without listening"
+        ]
+      },
+      "summary": {
+        "en": "You have been writing again and feel more sure of yourself than you have in years. At rehearsal you bring a new song and argue for every detail of it until the others give in. You get your arrangement, but the drummer packs up early, and the evening ends with a win nobody else enjoys."
+      },
+      "negative": {
+        "en": "Fresh confidence can stop listening. You mistake the others' silence for agreement and keep the win while the band quietly loses its warmth."
+      },
+      "advice": {
+        "en": "Ring the person who went quiet and ask what they would change. Keep the parts of your idea that matter and let one go."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is shaky, so you fight harder to prove the song is good. The argument is less about the music than about your fear of not being taken seriously."
+        },
+        "second": {
+          "en": "You hold back the fight and let the others decide, then replay the rehearsal in your head all week. Say what you wanted once, calmly, at the next practice."
+        },
+        "both": {
+          "en": "Low spirits and an old grudge colour every rehearsal, and no one says what is wrong. Suggest one evening where you only play covers and talk afterwards."
+        }
+      },
+      "jungian": {
+        "en": "Inflation is Jung's word for the ego swelling with something larger than itself, such as a burst of inspiration it takes as personal proof. The inflated person feels generous and right at the same time, which makes disagreement feel like an attack. The cure is humbling rather than humiliating: letting others shape what came through you."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m17",
+      "title": {
+        "en": "After losing the hedge dispute"
+      },
+      "keywords": {
+        "en": [
+          "A fight you did not win",
+          "Letting the grudge go",
+          "Peace over the fence",
+          "Hope without being right"
+        ]
+      },
+      "summary": {
+        "en": "The long row with your neighbour over the boundary hedge ended with a letter from the council, and you lost. For weeks you rehearsed what you should have said. Then one Saturday you take over a bowl of plums from your tree, she invites you in, and the street feels easier than it has for two years."
+      },
+      "negative": {
+        "en": "Peace offered too soon can look like a tactic. If part of you still wants to be proved right, the gesture lands as a move in the old game."
+      },
+      "advice": {
+        "en": "Let the result stand without explaining yourself again. Do one friendly, ordinary thing and expect nothing back."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat keeps replaying, and hope only arrives in the gaps between rounds of the old argument. Each time you tell the story, end it with what you learnt rather than what she did."
+        },
+        "second": {
+          "en": "You have stopped fighting, but you have not opened up either. You nod at the neighbour and look away; the war is over without any peace."
+        },
+        "both": {
+          "en": "Resentment and tiredness keep you behind the curtain, watching her side of the hedge. Say a plain good morning the next time you see her."
+        }
+      },
+      "jungian": {
+        "en": "Losing a fight brings the shadow close: the pettiness and wish to win that a person prefers not to own. Admitting it without self-punishment loosens its grip. The healing that follows is less about forgiving her than about accepting the side of yourself that wanted to crush her, and that acceptance lets ordinary friendliness back in."
+      }
+    }
+  ]
+}

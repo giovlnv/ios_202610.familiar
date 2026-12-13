@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m19",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m19",
+      "second": "pents12",
+      "title": {
+        "en": "One good race, then steady mornings"
+      },
+      "keywords": {
+        "en": [
+          "Enthusiasm given a schedule",
+          "Slow and steady progress",
+          "Keeping the reason in sight",
+          "Joy that becomes habit"
+        ]
+      },
+      "summary": {
+        "en": "A cheerful charity five-kilometre run with your colleagues leaves you happier than you have felt in months. You decide to keep that feeling and plan three slow runs a week for a year, rain or not. The bright moment becomes a steady, unglamorous routine that keeps paying you back."
+      },
+      "negative": {
+        "en": "The plan can harden into rigid duty. If you run through every cold and refuse a rest day, you lose the reason you started and the pleasure drains out."
+      },
+      "advice": {
+        "en": "Write the reason you started on the first page of your training log. Allow one rest week every two months without guilt."
+      },
+      "reversed": {
+        "first": {
+          "en": "The first run felt good partly because everyone else was cheering. The routine still helps, but find out whether you enjoy it alone on a grey Tuesday."
+        },
+        "second": {
+          "en": "The gladness is real, but the follow-through stalls: the trainers sit by the door, and inertia wins most mornings. Lay your kit out the night before and aim for one run this week."
+        },
+        "both": {
+          "en": "The good mood fades and the routine never starts, so the race stays a nice memory. Sign up for another event in two months, so the next step has a date."
+        }
+      },
+      "jungian": {
+        "en": "Joy is quick and steadiness is slow, and the ego needs both. In Jung's terms the sensation function, attention to the body and the concrete, gives the bright mood something to stand on. The shadow is identifying with the routine so fully that you forget it was meant to make you glad."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m19",
+      "title": {
+        "en": "The last mortgage payment"
+      },
+      "keywords": {
+        "en": [
+          "Years of steady duty",
+          "A debt finally cleared",
+          "Lightness after the long haul",
+          "Remembering why you worked"
+        ]
+      },
+      "summary": {
+        "en": "For eighteen years you have worked the same steady night shifts at the depot, paying the mortgage a little early each month. This spring the final payment goes through, and the house is yours. You stand in the kitchen at noon on a weekday, laughing, with no plan for the afternoon at all."
+      },
+      "negative": {
+        "en": "Habit can outlast its reason. If you sign up for extra shifts out of reflex, the freedom you worked for slips past unused."
+      },
+      "advice": {
+        "en": "Book one ordinary day off a month for something with no purpose at all. Tell your family the debt is gone and celebrate together."
+      },
+      "reversed": {
+        "first": {
+          "en": "The steady years were partly inertia, staying in the same job because change felt like too much. The relief still comes; use it to ask what work you would choose now."
+        },
+        "second": {
+          "en": "The debt is gone, but the gladness is muted, and you feel oddly flat. Give the feeling a few weeks, and talk about it with someone rather than filling the gap with work."
+        },
+        "both": {
+          "en": "The routine has turned rigid and the relief never quite lands, so nothing changes. Change one small thing this week: a new route home, a morning shift, a lie-in."
+        }
+      },
+      "jungian": {
+        "en": "Long patience builds the ego's strength, but it can also fuse the ego with a role, until you are only the reliable worker. The release brings the puer, the eternal youth in us that wants freedom and play, back into the room. Welcoming it without guilt is part of individuation."
+      }
+    }
+  ]
+}

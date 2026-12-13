@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords01",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords01",
+      "second": "pents11",
+      "title": {
+        "en": "A sharp mind starts to study"
+      },
+      "keywords": {
+        "en": [
+          "Clear interest",
+          "Study",
+          "Patient learning",
+          "Foundations first"
+        ]
+      },
+      "summary": {
+        "en": "Reading a newspaper article about how bridges are designed, you feel a sudden, clear pull: you want to understand engineering properly. At forty-one, with no science since school, you sign up for an evening maths course as a first step, sitting at a desk with a calculator and a stack of worksheets every Tuesday and Thursday. Slowly, the numbers begin to make sense."
+      },
+      "negative": {
+        "en": "Algebra worksheets can feel like a detour from bridges. Skipping ahead to the exciting parts would leave you lost by spring."
+      },
+      "advice": {
+        "en": "Accept that the first year is foundations, and reward yourself with one engineering book a month alongside the maths."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pull was more romantic than practical, and the reality of algebra deflates it. Decide whether you love the subject or only the idea of it."
+        },
+        "second": {
+          "en": "The study becomes anxious and perfectionist, and every wrong answer feels like proof you are too old. Ask your tutor how others in your position have done."
+        },
+        "both": {
+          "en": "The interest fades before the course begins, and the worksheets stay in their envelope. Reading one chapter of an engineering book for pleasure would remind you why you wanted this."
+        }
+      },
+      "jungian": {
+        "en": "Arriving at forty-one, the pull towards engineering is often a piece of unlived life asking for its turn. Study grounds it in practice, the slow work of foundations. Patience with yourself as a beginner is the price of growth, and it lets curiosity become knowledge that can one day stand as firmly as the bridges that started it."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "swords01",
+      "title": {
+        "en": "A careful student sees clearly"
+      },
+      "keywords": {
+        "en": [
+          "Diligent study",
+          "Learning",
+          "Sudden understanding",
+          "Clear purpose"
+        ]
+      },
+      "summary": {
+        "en": "Two years into a part-time law degree, you study diligently but without much passion. In a lecture on housing law, the tutor describes a family wrongly evicted, and suddenly you see exactly why you are doing this: you want to help tenants. The purpose changes how you study, and you start volunteering at a legal advice clinic."
+      },
+      "negative": {
+        "en": "Purpose can narrow your sight, and contract law starts to feel like an obstacle rather than a tool you will one day use for tenants."
+      },
+      "advice": {
+        "en": "Keep studying the whole syllabus, and let the volunteering give it meaning."
+      },
+      "reversed": {
+        "first": {
+          "en": "Two years of dutiful study have made you wary of enthusiasm, and you half dismiss the insight as a mood. Let it stay for a month and see whether it still feels true."
+        },
+        "second": {
+          "en": "The purpose fades when the exams arrive and the revision timetable takes over. Keep the eviction case written on a card above your desk, and do one clinic shift even in exam term."
+        },
+        "both": {
+          "en": "The study stays dutiful and no purpose emerges, each module ticked off like a chore. Sitting in on one morning at a housing advice clinic would show you what the law does to real lives."
+        }
+      },
+      "jungian": {
+        "en": "Learning without purpose can feel like carrying bricks for a building you cannot see. The eviction case gives you a vocation, the sense of being called to a task, and with it the same textbooks suddenly matter. The clinic is where that call will be tested against real lives, and where the dutiful student becomes someone with a reason."
+      }
+    }
+  ]
+}

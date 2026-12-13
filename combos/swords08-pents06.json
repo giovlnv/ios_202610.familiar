@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords08",
+    "pents06"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords08",
+      "second": "pents06",
+      "title": {
+        "en": "A debt between friends, untied"
+      },
+      "keywords": {
+        "en": [
+          "Owing a friend",
+          "Avoiding her",
+          "A fair repayment plan",
+          "Even again"
+        ]
+      },
+      "summary": {
+        "en": "Two years ago your friend Ruth lent you fifteen hundred pounds for a deposit, and since then you have felt so ashamed that you avoid her calls. One evening you finally ring her and suggest a plan: fifty pounds a month, and you will cook her dinner every first Friday. She laughs, says yes, and the friendship starts to breathe again."
+      },
+      "negative": {
+        "en": "A repayment plan can turn into a new kind of guilt if you miss a month. Paying in shame rather than as a friend keeps the debt between you heavier than the money."
+      },
+      "advice": {
+        "en": "Set up a standing order for the fifty pounds, and keep the Friday dinners even after the debt is paid."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shame was larger than the debt; Ruth had almost forgotten. Let her kindness in rather than arguing with it."
+        },
+        "second": {
+          "en": "The exchange tips: you overpay, buy her gifts and apologise every visit. Stick to the plan and let the friendship be equal."
+        },
+        "both": {
+          "en": "Calls unanswered and the debt untouched, the friendship thins to a birthday message. Send her a short note with the first fifty pounds and an invitation to dinner."
+        }
+      },
+      "jungian": {
+        "en": "Shame over a debt can bind more tightly than the money itself, and avoiding the friend makes the shame grow. A fair exchange, money one way and dinners the other, restores the balance between equals. The Friday dinners are giving and receiving made visible, and they mend more than the account between you."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "swords08",
+      "title": {
+        "en": "Paying his rent, unable to stop"
+      },
+      "keywords": {
+        "en": [
+          "Covering a brother's rent",
+          "Help with no end date",
+          "Afraid to say enough",
+          "The giver caught"
+        ]
+      },
+      "summary": {
+        "en": "When your younger brother lost his job two years ago, you offered to cover his rent until he was settled, and it felt good to help. He found work last spring, but the standing order still leaves your account on the first of every month. Now you feel caught: stop and he might lose the flat, carry on and your own savings never grow."
+      },
+      "negative": {
+        "en": "A gift with no end date turns both of you into its prisoners. The longer it runs unspoken, the more your brother leans on it and the more you resent him for it."
+      },
+      "advice": {
+        "en": "Tell your brother the payments will taper over three months, give him the dates in writing, and stick to them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The help was never quite free: you liked being the one who rescued him, and part of you fears not being needed. Notice that before you talk to him."
+        },
+        "second": {
+          "en": "Resentment snaps and you cancel the standing order overnight without a word. He hears it from his landlord, and the row outlasts anything the rent would have cost."
+        },
+        "both": {
+          "en": "The money keeps going out and neither of you mentions it, so the arrangement hardens into habit. Ask him for coffee and put the bank statement on the table between you."
+        }
+      },
+      "jungian": {
+        "en": "Giving can bind the giver when it carries a hidden need: to be the strong one, the sibling who holds the family up. Identification with the rescuer's role makes stopping feel like betrayal. A taper with dates lets the generosity end as generosity, and lets your brother meet you as an equal rather than as a debtor."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "swords10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "swords10",
+      "title": {
+        "en": "The tour that ended twice"
+      },
+      "keywords": {
+        "en": [
+          "Band breaks up on the road",
+          "The last blow lands",
+          "Rock bottom reached",
+          "Only up from here"
+        ]
+      },
+      "summary": {
+        "en": "Your band splits in the middle of a tour after a row in a service station, and the next morning the van is towed with all the gear inside. It is the lowest point of a bad year. Lying on a friend's sofa, broke and exhausted, you notice that nothing else can go wrong, and that is oddly freeing."
+      },
+      "negative": {
+        "en": "You turn the low point into a story you tell over and over, and it becomes the identity you build around."
+      },
+      "advice": {
+        "en": "Make a list of what you still have and what you can do with it this week. Ring one person from the old band who you still trust."
+      },
+      "reversed": {
+        "first": {
+          "en": "The break is softened or kept private, and the low point is felt inwardly before anyone sees it. Admit how bad it is, and the climb can start."
+        },
+        "second": {
+          "en": "The worst is not quite reached; something still holds, and you keep pushing on a dead project. Let it end so the new day can begin."
+        },
+        "both": {
+          "en": "The break is denied and the low point is half reached, so you limp on in a grey middle. Admit the ending aloud, and you can start again."
+        }
+      },
+      "jungian": {
+        "en": "Jung wrote of the nigredo, the blackening stage of the old alchemists, where everything is broken down before anything new forms. Two blows in a row bring the ego to that point. It is painful, yet it strips away the illusions that kept the old life going. The danger is refusing to climb out and making a home in the dark."
+      }
+    },
+    {
+      "first": "swords10",
+      "second": "m16",
+      "title": {
+        "en": "The library vote"
+      },
+      "keywords": {
+        "en": [
+          "Years given to a lost cause",
+          "Clinging until the end",
+          "The final decision",
+          "Freedom after defeat"
+        ]
+      },
+      "summary": {
+        "en": "For six years you have fought to save the local library, running petitions, meetings and late-night emails long after most supporters drifted off. On the night of the council vote, it is closed for good. The cause you refused to call lost is ended publicly, and you go home to a strange, quiet evening with nothing left to fight for."
+      },
+      "negative": {
+        "en": "You keep fighting long past the point of hope, and the final blow takes you down with the cause instead of freeing you from it."
+      },
+      "advice": {
+        "en": "Ask honestly whether the fight is still winnable. If not, decide what part of it you could carry into something new."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your belief in the cause has already died, and you are only going through the motions. The ending, when it comes, is closer to a release than a defeat."
+        },
+        "second": {
+          "en": "The decisive blow is delayed; the vote is postponed, and you are left fighting on. Use the pause to plan what happens if you lose."
+        },
+        "both": {
+          "en": "The cause is neither won nor lost, and the effort continues on exhausted habit. Decide on an end date yourself."
+        }
+      },
+      "jungian": {
+        "en": "A lost cause can hold the hero archetype hostage: the part of us that will not accept defeat makes the fight its whole identity. When the fight is finally lost, that hero has to die so a more ordinary self can live. What it leaves is freedom, as long as you do not go looking for the next cause to disappear into."
+      }
+    }
+  ]
+}

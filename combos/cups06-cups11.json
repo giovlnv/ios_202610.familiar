@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups06",
+    "cups11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups06",
+      "second": "cups11",
+      "title": {
+        "en": "Letter from an old pen pal"
+      },
+      "keywords": {
+        "en": [
+          "Message from the past",
+          "Tender news",
+          "Imagination reawakened",
+          "Writing back"
+        ]
+      },
+      "summary": {
+        "en": "An envelope arrives with handwriting you know instantly: your pen pal from school has found your address after twenty years. Reading about their life, you start remembering the drawings you used to send, and that night you sketch for the first time in a decade."
+      },
+      "negative": {
+        "en": "A sweet message can set off fantasies about a friendship that no longer exists. One letter is not enough to build a whole story on."
+      },
+      "advice": {
+        "en": "Write back honestly about who you are now and include a small drawing, without expecting the old closeness straight away."
+      },
+      "reversed": {
+        "first": {
+          "en": "The past it stirs up is uncomfortable, and you hesitate to answer. A short reply is enough; you do not have to reopen everything."
+        },
+        "second": {
+          "en": "You feel the urge to reply and to draw, then let both slide. Put the letter on your desk where you will see it each morning."
+        },
+        "both": {
+          "en": "The envelope stays unopened on the shelf, half wanted and half feared. Open it on a quiet evening when nothing else is pressing."
+        }
+      },
+      "jungian": {
+        "en": "Images that rise unbidden can be met on purpose, which is called active imagination: you let the picture speak and you answer it. A message from childhood can open that door. You draw whatever comes up without deciding yet what it means, and let the conversation with your younger self continue on paper."
+      }
+    },
+    {
+      "first": "cups11",
+      "second": "cups06",
+      "title": {
+        "en": "News that sends you back"
+      },
+      "keywords": {
+        "en": [
+          "A small message stirs memories",
+          "Sensitivity to the past",
+          "Farewell to a school",
+          "Tender curiosity"
+        ]
+      },
+      "summary": {
+        "en": "A text from the village group says your old primary school will close in the summer. The news is minor, yet all day you feel soft and strange, and you end up signing up for the farewell open day to walk the corridors where you learnt to read."
+      },
+      "negative": {
+        "en": "A light piece of news can tip you into sentiment out of all proportion. If you only mourn the building, you miss what the memories are saying about now."
+      },
+      "advice": {
+        "en": "Go to the open day, notice which room moves you most, and ask what you were learning there that you still need."
+      },
+      "reversed": {
+        "first": {
+          "en": "You brush the news off as silly and refuse to feel anything. The feeling will find another way in, so let it come now."
+        },
+        "second": {
+          "en": "The visit turns into wallowing, and you come home low. Balance it by calling one friend from those years and laughing together."
+        },
+        "both": {
+          "en": "You mean to go and keep forgetting the date. Put it in the calendar today, or write down three memories of the place instead."
+        }
+      },
+      "jungian": {
+        "en": "A complex, a charged knot of memory and feeling, is constellated when an outer event touches it and it suddenly fills the room. A small piece of news can constellate the whole of childhood. Rather than being swept along, you name what has been touched: safety, learning, being known by a small world. Once named, it becomes something you can carry forward."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups02",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups02",
+      "second": "pents03",
+      "title": {
+        "en": "Two people learn a craft together"
+      },
+      "keywords": {
+        "en": [
+          "Partnership",
+          "Shared work",
+          "Skill and care",
+          "Building something together"
+        ]
+      },
+      "summary": {
+        "en": "You and your grown-up daughter decide to restore a run-down Victorian terrace together, learning plastering and joinery from evening classes and a patient builder named Callum. Weekends are spent side by side, covered in dust, arguing over cornices and laughing at your mistakes. The bond deepens through the work."
+      },
+      "negative": {
+        "en": "Working together can turn every disagreement about the house into a disagreement about being parent and child. If you cannot separate the two, the restoration will become a battleground."
+      },
+      "advice": {
+        "en": "Agree that Callum has the final word on technical questions, so that you two do not have to."
+      },
+      "reversed": {
+        "first": {
+          "en": "Old parent-and-child tensions come out over the plastering, mostly about who is in charge. Name them before the next big job."
+        },
+        "second": {
+          "en": "The work drags and the house becomes a burden rather than a shared joy. Finish one room fully and celebrate it."
+        },
+        "both": {
+          "en": "The project stalls and you stop working together. Book Callum for a day and do one job side by side again."
+        }
+      },
+      "jungian": {
+        "en": "Working with your hands alongside your grown child can create a bond that words cannot. The craft becomes a third presence in the relationship, demanding patience and cooperation. A parent and an adult child who build something together often find a new relationship being built at the same time, one between two adults rather than a parent and a child."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "cups02",
+      "title": {
+        "en": "Skilled work meets a kindred spirit"
+      },
+      "keywords": {
+        "en": [
+          "Craftsmanship",
+          "A new bond",
+          "Shared values",
+          "Respect between makers"
+        ]
+      },
+      "summary": {
+        "en": "You have worked as a stonemason on cathedral repairs for fifteen years, careful and proud of your craft. On a new job you are paired with a younger mason who works with the same care, and you discover a friendship built on shared respect for the stone."
+      },
+      "negative": {
+        "en": "Pride in a craft can make you critical of a newcomer. If you correct every chisel stroke, the younger mason may stop learning from you."
+      },
+      "advice": {
+        "en": "Let the younger mason lead one section of the work, and praise what they do well."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your craft has become rigid, and you resist new methods. Learn one technique from the younger mason."
+        },
+        "second": {
+          "en": "You teach the younger mason far more than you let them teach you. Ask for their view on the next awkward joint."
+        },
+        "both": {
+          "en": "Rivalry replaces respect and the friendship fades. Share a lunch on the scaffolding and talk about something other than stone."
+        }
+      },
+      "jungian": {
+        "en": "Shared work can be a quiet path to friendship, built on respect rather than words. The psyche finds meaning in work done well, and meeting someone who shares that meaning can feel like recognition. Such bonds often last because they rest on something both people value more than praise."
+      }
+    }
+  ]
+}

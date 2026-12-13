@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords08",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords08",
+      "second": "pents11",
+      "title": {
+        "en": "A course behind the walls"
+      },
+      "keywords": {
+        "en": [
+          "A prison sentence",
+          "Days that do not move",
+          "A distance-learning course",
+          "Study as a way out"
+        ]
+      },
+      "summary": {
+        "en": "Eighteen months into a three-year sentence, the days had started to feel like one long locked room. Then the education officer signs you up for a distance-learning course in geography, and you begin to read in your cell every evening, writing essays by hand. The walls are the same, but your mind has somewhere to go."
+      },
+      "negative": {
+        "en": "Study can become the only thing you live for, and a poor mark can feel like a disaster. If every essay carries your whole worth, the course becomes another kind of pressure."
+      },
+      "advice": {
+        "en": "Write to your tutor about how you work best in prison conditions, and set a small goal for each month."
+      },
+      "reversed": {
+        "first": {
+          "en": "The confinement inside your head was heavier than the sentence; you had decided your life was over. Let the course challenge that belief."
+        },
+        "second": {
+          "en": "You throw yourself into the course so hard that you burn through it, then lose interest. Pace yourself, one module at a time."
+        },
+        "both": {
+          "en": "After one low mark you stop writing, and the evenings shrink back to the cell and the television. Ask the education officer for a different subject to try, something with numbers or languages."
+        }
+      },
+      "jungian": {
+        "en": "Confinement can convince the psyche that nothing will ever change, which is a second sentence on top of the first. Study is a quiet act of freedom: each essay on a river delta or a mountain range is the mind going where the body cannot. The Self, the wider centre of the personality, often finds its way out through the smallest opening, here a library card and a pencil."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "swords08",
+      "title": {
+        "en": "A keen student frozen by exams"
+      },
+      "keywords": {
+        "en": [
+          "Loving to learn",
+          "Fear of tests",
+          "A resit looming",
+          "Trapped by panic"
+        ]
+      },
+      "summary": {
+        "en": "You love your evening accountancy course: the puzzles, the tutor's dry jokes, the late nights with a textbook and tea. But every exam turns your mind blank, and after failing the first one you now believe you will never pass. The resit is in six weeks, and the fear is louder than everything you know."
+      },
+      "negative": {
+        "en": "Expecting to fail can make it happen. If you avoid revision because it reminds you of the fear, the trap tightens with each week."
+      },
+      "advice": {
+        "en": "Ask your tutor for two practice papers, and sit them under exam conditions at home this month."
+      },
+      "reversed": {
+        "first": {
+          "en": "The first exam went badly because you had slept four hours after a double shift, not because you cannot do it. Sleep properly before the resit and see what you know."
+        },
+        "second": {
+          "en": "You revise so hard that you are worn out a week before the exam, reading the same page at midnight. Keep a steady plan with two rest days a week."
+        },
+        "both": {
+          "en": "Fear wins and you stop going to class, telling yourself the course was never for you. Go to the next session, and tell the tutor plainly what is happening."
+        }
+      },
+      "jungian": {
+        "en": "Exam panic works like a complex, a charged knot of fear that takes over the moment it is touched: the ego knows the material but cannot reach it through the noise. Arguing with the fear rarely helps. Practice papers at the kitchen table are rehearsals the fear can survive, so that on the day the knowledge can come through."
+      }
+    }
+  ]
+}

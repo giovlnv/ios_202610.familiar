@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "wands02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "wands02",
+      "title": {
+        "en": "A fair look, then a choice"
+      },
+      "keywords": {
+        "en": [
+          "Facts before the plan",
+          "Choosing from honest ground",
+          "Owning the last decision",
+          "A route that fits your values"
+        ]
+      },
+      "summary": {
+        "en": "An honest look at the last two years comes first: what the freelance work actually paid, what it cost your evenings. Once the numbers are plain, the choice in front of you stops being a vague wish. You pick one direction, a single client base or a proper salary, and commit to it with your whole strength."
+      },
+      "negative": {
+        "en": "The audit turns into a verdict on yourself, and the plan that follows is a penance rather than a choice. Bold moves made to escape guilt rarely hold."
+      },
+      "advice": {
+        "en": "Write down what the past really shows, then make one decision that follows from it. Give that route a month of full effort before you judge it."
+      },
+      "reversed": {
+        "first": {
+          "en": "You avoid the honest look, so the plan rests on a story you tell yourself about what went wrong. The choice gets made, but on shaky facts."
+        },
+        "second": {
+          "en": "The facts are clear, yet the decision stalls. You know which way is right and keep standing at the window, telling yourself you need more information."
+        },
+        "both": {
+          "en": "The truth goes unspoken and the plan stays on paper. Start by saying the one fact you keep avoiding to someone you trust; the choice gets easier once it is out loud."
+        }
+      },
+      "jungian": {
+        "en": "Integrity, in Jung's sense of the ego answering to something larger than its wishes, is the gift here: the person chooses a path that matches what they know. The shadow side is rigidity, treating one past mistake as a law that forbids every bold step."
+      }
+    },
+    {
+      "first": "wands02",
+      "second": "m11",
+      "title": {
+        "en": "A bold plan meets the books"
+      },
+      "keywords": {
+        "en": [
+          "Ambition asked to account",
+          "The view checked against facts",
+          "Success that must be fair",
+          "Plans meeting old promises"
+        ]
+      },
+      "summary": {
+        "en": "Success has given you room to choose: a promotion offered, savings enough to start something of your own. Before you take the leap, the plan meets its accounting, a contract clause, a promise made to a partner, the real hours it would take. What survives that check is a plan you can stand behind."
+      },
+      "negative": {
+        "en": "Ambition hears every check as an attack. You defend the plan instead of testing it, and a small unfairness built into it grows with the project."
+      },
+      "advice": {
+        "en": "Show the plan to the person it affects most and ask what it costs them. Adjust it before you sign anything."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive to expand is low or doubtful, so the reckoning feels like confirmation that you should not try. Treat the check as information, not a sentence."
+        },
+        "second": {
+          "en": "You move ahead, but the accounting is skipped or skewed in your favour. The plan works for now while a debt to someone quietly grows."
+        },
+        "both": {
+          "en": "The plan sits in a drawer and nobody asks hard questions about it. Pick one figure, the cost or the deadline, and make it honest; the rest moves from there."
+        }
+      },
+      "jungian": {
+        "en": "The ego at the height of its success tends towards inflation, the sense that the plan is right because it is yours. Here the psyche asks for balance: the person brings the bold idea into daylight and lets it be weighed. Ambition that accepts this grows a conscience; ambition that refuses it resents every limit."
+      }
+    }
+  ]
+}

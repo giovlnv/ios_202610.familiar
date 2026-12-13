@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "pents03",
+      "title": {
+        "en": "Your idea on the centre wall"
+      },
+      "keywords": {
+        "en": [
+          "Offering what you can do",
+          "Skill joined with others",
+          "Your part in a bigger job",
+          "Credit shared fairly"
+        ]
+      },
+      "summary": {
+        "en": "At the residents' meeting you finally speak up and offer to design a mural for the community centre wall. Within a week you are working with the caretaker who knows the plaster and a teenager who mixes colours better than you. A private wish to contribute becomes a job three people share, each with their own skill."
+      },
+      "negative": {
+        "en": "Pride can creep into the offer. If you treat the mural as your vision and the others as helpers, the teenager stops coming and the caretaker does the minimum."
+      },
+      "advice": {
+        "en": "Ask each person what they are good at before you hand out tasks. Put their names on the plan next to yours."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collaboration is on offer, but you hold back your idea, sure it is not good enough, and someone else designs the wall. Bring a rough sketch to the next meeting anyway."
+        },
+        "second": {
+          "en": "The idea is bright, but the work around it is sloppy or solitary: no plan for the plaster, nobody asked to help. Find out what the job actually needs before buying paint."
+        },
+        "both": {
+          "en": "The wish to contribute stays private and the skill goes unused. Go to one residents' meeting and simply listen for where a hand is needed."
+        }
+      },
+      "jungian": {
+        "en": "The persona is the face we wear for others; it is partial rather than false. When someone stops hiding a gift and offers it to a shared task, that face starts to carry something real from inside. The mural is a small piece of individuation done in public: the person is seen for what they actually do, with others alongside."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m17",
+      "title": {
+        "en": "Fixing kettles, finding nerve"
+      },
+      "keywords": {
+        "en": [
+          "Skill learnt among others",
+          "Praise that lands",
+          "Confidence rebuilt by hand",
+          "A future you can picture"
+        ]
+      },
+      "summary": {
+        "en": "Every second Saturday you help at the repair café, fixing kettles and lamps beside two retired electricians who explain everything twice. Slowly the low mood of the past year lifts, because your hands are useful and someone notices. By spring you are filling in the form for an evening electrician course, hopeful in a way that feels earned."
+      },
+      "negative": {
+        "en": "The hope rests heavily on other people's approval. If one of the retired men is sharp with you on a bad day, you could decide the whole plan was foolish and quietly not send the form."
+      },
+      "advice": {
+        "en": "Send the application before the next session, whatever your mood that week. Ask one of the volunteers to be your referee."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group work is patchy: sessions cancelled, nobody showing you the next step. Hope still flickers, but it has little to stand on. Look for a second place to practise alongside others."
+        },
+        "second": {
+          "en": "The skill grows, but you will not let yourself picture a future with it. You stay the helpful volunteer because wanting more feels presumptuous. Ask what the course costs, just to know."
+        },
+        "both": {
+          "en": "The Saturdays lapse and the low mood comes back to fill the gap. Go to the next session for one hour, even if you only sort screws."
+        }
+      },
+      "jungian": {
+        "en": "Hope that comes from doing rather than thinking belongs to what Jung called the sensation function, knowing the world through the senses and the hands. Someone who has lived too long in worried thought can find their way back through a screwdriver and a working lamp. This renewal grows from the workbench outwards, which is why it holds."
+      }
+    }
+  ]
+}

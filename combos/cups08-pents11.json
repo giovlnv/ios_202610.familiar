@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups08",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups08",
+      "second": "pents11",
+      "title": {
+        "en": "A student again at forty-five"
+      },
+      "keywords": {
+        "en": [
+          "Walking away",
+          "Beginner's mind",
+          "Study and discovery",
+          "A new subject"
+        ]
+      },
+      "summary": {
+        "en": "At forty-five you leave a senior post in retail management and enrol on a horticulture course, surrounded by students half your age. You are clumsy with the Latin names and slow with the soil tests, and you love it. Every week you discover something about plants, and something about yourself, that twenty years of meetings never showed you."
+      },
+      "negative": {
+        "en": "Being a beginner again can bruise your pride. You may compare yourself with the young students and give up before your skill has had time to grow."
+      },
+      "advice": {
+        "en": "Start a learning diary, and once a month write down three things you can do now that you could not do before."
+      },
+      "reversed": {
+        "first": {
+          "en": "Exhaustion, not curiosity, ended your retail years, so the course is partly a refuge from the shops. Give yourself idle weeks as well as study, and the interest will become your own."
+        },
+        "second": {
+          "en": "The studying is half-hearted; you skip practicals and daydream in lectures. Choose one module to throw yourself into fully."
+        },
+        "both": {
+          "en": "Retail keeps you, and horticulture stays a night-time read. Booking one open day at the college would make the wish concrete."
+        }
+      },
+      "jungian": {
+        "en": "Curiosity and humility, the beginner's gifts, are easily lost with seniority, when the ego grows used to knowing. Becoming a student again wakes the child archetype, the part of the psyche that learns by play and is not ashamed to fumble. Silent for twenty years of meetings, it finally gets soil under its nails and makes mistakes in public."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "cups08",
+      "title": {
+        "en": "The apprentice outgrows the lessons"
+      },
+      "keywords": {
+        "en": [
+          "Diligent study",
+          "New skills",
+          "Restlessness",
+          "Seeking a wider path"
+        ]
+      },
+      "summary": {
+        "en": "Three years of training as a pastry chef in a respected kitchen have taught you every technique, patiently, one at a time. Now you can make anything on the menu, and the lessons feel small. You start looking at kitchens abroad, at small bakeries for sale, at the idea of a food truck of your own."
+      },
+      "negative": {
+        "en": "Restlessness after training can make you leave before you have consolidated your skill. You may chase a bigger dream on foundations that are still setting."
+      },
+      "advice": {
+        "en": "Stay one more season and ask the head chef to give you responsibility for a section; then decide."
+      },
+      "reversed": {
+        "first": {
+          "en": "The training was less complete than you think, and the restlessness is impatience. Ask the head chef honestly what you still need to learn."
+        },
+        "second": {
+          "en": "Fear of losing your safe place in the kitchen holds you at the same station. Arrange a week's placement elsewhere to test the waters."
+        },
+        "both": {
+          "en": "Dutiful and bored, you stop imagining anything beyond the pass. Bake one thing at home each week that is not on the menu, purely for yourself."
+        }
+      },
+      "jungian": {
+        "en": "An apprenticeship is a container, a vessel that holds a young skill until it can stand, and every vessel is outgrown in time. The restlessness is a sign that the psyche is ready for the next step, not a flaw in your loyalty. Leaving well, with gratitude to the head chef and the kitchen that shaped you, carries their skill forward into your own path rather than away from it."
+      }
+    }
+  ]
+}

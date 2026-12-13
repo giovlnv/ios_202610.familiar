@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "pents10",
+      "title": {
+        "en": "The family secret as foundation"
+      },
+      "keywords": {
+        "en": [
+          "What the family will not say",
+          "Inherited habits",
+          "Wealth built on silence",
+          "Breaking the pattern at home"
+        ]
+      },
+      "summary": {
+        "en": "A hidden pattern runs through the family: the grandfather's drinking no one mentions, the money that came from a business everyone was ashamed of, the rule that feelings stay behind closed doors. You inherit the house and the habits together. The comfort is real, and so is the silence holding it up."
+      },
+      "negative": {
+        "en": "Loyalty to the family story keeps the pattern alive. You pass on the same silence to your own children because naming it feels like betraying the people who raised you."
+      },
+      "advice": {
+        "en": "Ask an older relative one honest question about the family's past. Write down what you learn, and decide which part of the inheritance you will not hand on."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family pattern stays buried, so you feel its weight without knowing its name: a tension at every Christmas, an odd dread around money. Curiosity is the first key."
+        },
+        "second": {
+          "en": "The pattern is clear to you, but the inheritance itself is thin or contested. Arguments over a will or a house bring the old silence into the open, painful but honest."
+        },
+        "both": {
+          "en": "The secret has lost its grip and the family ties feel loose. This is a chance to build new traditions of your own, a shared meal, a story told openly, that the next generation can keep."
+        }
+      },
+      "jungian": {
+        "en": "Children often live out what their parents left unlived, as Jung observed. A family shadow, the drinking, the shame about money, is passed down as surely as the furniture. The person who names it does the ancestors a service. Once spoken, the inheritance can be chosen rather than simply endured."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m15",
+      "title": {
+        "en": "Comfort that starts to suffocate"
+      },
+      "keywords": {
+        "en": [
+          "The settled life feels tight",
+          "Restlessness under the roof",
+          "Duty to the family name",
+          "A craving for something else"
+        ]
+      },
+      "summary": {
+        "en": "Everything is in place: the family home, the steady job in the firm your father built, the Sunday lunches. Under all that settled comfort a hunger grows, for risk, for a different kind of love, for a life not handed to you. It shows up as late nights out, secret plans, a sudden expensive hobby."
+      },
+      "negative": {
+        "en": "The restlessness goes underground instead of being spoken. You keep up appearances at home while the craving finds its outlet in ways that could cost you the very stability you resent."
+      },
+      "advice": {
+        "en": "Say out loud, to someone at home, one thing you want that the family life does not give you. Look for a way to have it in the open."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family security is shakier than it looks, an inheritance in doubt or a business in trouble. The craving that follows is really fear dressed as appetite."
+        },
+        "second": {
+          "en": "The home is solid, and the restless hunger stays mostly inside. You notice it, with some guilt, and still have time to shape it into a project rather than an escape."
+        },
+        "both": {
+          "en": "The family bonds feel distant and the restless urge has faded. Visit one relative simply to listen, and let the old ties show you what you still value in them."
+        }
+      },
+      "jungian": {
+        "en": "Too much order invites its opposite. The person comfortable inside an inherited life can find their shadow, the part that wants risk and wildness, pushing up through the floorboards. Its gift is a sign of life where there was only routine. Its shadow is the secret affair or the reckless bet that burns the house down."
+      }
+    }
+  ]
+}

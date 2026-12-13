@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "pents05",
+      "title": {
+        "en": "Calm that walks into hardship"
+      },
+      "keywords": {
+        "en": [
+          "Steadiness tested by lack",
+          "Balance meets a lean season",
+          "Patience through scarcity",
+          "Measured, yet left out"
+        ]
+      },
+      "summary": {
+        "en": "You have found a good balance, a steady routine and a fair budget, and then hardship arrives anyway: a layoff, an unpaid invoice, a health scare that eats your savings. The calm you built does not stop the loss, but it helps you get through it without panic, one bill and one week at a time."
+      },
+      "negative": {
+        "en": "Staying so composed that you do not ask for help. You manage the hardship alone and quietly, while support is close by."
+      },
+      "advice": {
+        "en": "Tell one person exactly what you are short of this month, money, time or company, and accept what they offer."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your footing was already thin before the trouble came, so the hardship hits harder. Steady the basics: food, rent, sleep. Bigger plans can wait."
+        },
+        "second": {
+          "en": "Your calm holds, but the lack is felt mostly inside, as shame or a sense of not belonging. Check the facts; you may be more supported than you feel."
+        },
+        "both": {
+          "en": "Steadiness and resources both run low, and it is hard to see a way through. Seek one practical source of help, a benefits office, a food bank, a friend, and use it without apology."
+        }
+      },
+      "jungian": {
+        "en": "The nigredo, the dark first stage in alchemy, is the season when things fall apart. Here someone who has learnt balance must bring it into that darkness. The gift is resilience that does not depend on comfort. The shadow is pride: preferring to struggle alone rather than be seen in need."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m14",
+      "title": {
+        "en": "Healing after the lean time"
+      },
+      "keywords": {
+        "en": [
+          "Hardship slowly mends",
+          "Recovery at a gentle pace",
+          "Finding the middle again",
+          "Coming in from the cold"
+        ]
+      },
+      "summary": {
+        "en": "A hard season has knocked you down: debt, illness, being left out of a group or a family. Slowly you find the middle again, taking on part-time work, repaying a little each month, letting a friend back in. Recovery is not dramatic; it is a patient mixing of what you have with what you need."
+      },
+      "negative": {
+        "en": "A rushed recovery invites a relapse. One good month becomes a reason to overspend or overcommit, and the lean time returns."
+      },
+      "advice": {
+        "en": "Make a simple plan for the next three months, money and rest included, and keep it modest."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship runs deeper than it looks, perhaps old shame about money or worth. Healing has to start there, with someone you trust, before the practical steps can hold."
+        },
+        "second": {
+          "en": "The worst is over, but the mending is slow or keeps slipping. Expect setbacks; recovery that wobbles is still recovery."
+        },
+        "both": {
+          "en": "The trouble and the healing both stay hidden, and you get by without telling anyone. Let one person see how things really are; support begins with being known."
+        }
+      },
+      "jungian": {
+        "en": "The wounded healer is an old image in the psyche: the one who recovers learns how to help. Here the patient work after a loss slowly turns hardship into care. Out of this comes compassion born from experience. Less helpful is defining yourself by the lean time long after it has passed."
+      }
+    }
+  ]
+}

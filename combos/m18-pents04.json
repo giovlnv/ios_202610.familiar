@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents04",
+      "title": {
+        "en": "Savings against a vague dread"
+      },
+      "keywords": {
+        "en": [
+          "Fear turned into thrift",
+          "Heating off, plans cancelled",
+          "Control over what can be counted",
+          "Supper for one friend"
+        ]
+      },
+      "summary": {
+        "en": "After months of grim headlines and a friend's sudden redundancy, you are frightened in a way you cannot pin down. You answer it by holding tight: no meals out, the heating off, savings moved into an account nobody else knows about. Fear of the unknown turns into a grip on every pound."
+      },
+      "negative": {
+        "en": "The grip can cost more than it saves. You turn down a friend's birthday dinner and a chance to help your sister, and the isolation feeds the fear."
+      },
+      "advice": {
+        "en": "Set a modest budget for pleasure and keep to it. Spend some of it with other people."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fear is never spoken, so the tightness looks like prudence even to you. Ask what exactly you are saving against."
+        },
+        "second": {
+          "en": "Your fear is real, but the grip is loose or swings between extremes: tight for weeks, then a splurge. Aim for one steady rule instead."
+        },
+        "both": {
+          "en": "The fear stays vague and the money stays locked away while life quietly shrinks. Invite one person round for a cheap supper this week."
+        }
+      },
+      "jungian": {
+        "en": "When the unconscious stirs, the ego often grabs for control of whatever it can count, and money becomes a stand-in for safety. The attitude turns rigid on the outside because something inside feels formless. Loosening the grip a little lets the fear be felt rather than managed."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "m18",
+      "title": {
+        "en": "Every key on your ring"
+      },
+      "keywords": {
+        "en": [
+          "Control that costs sleep",
+          "Dreams of not locking up",
+          "The only reliable one",
+          "Handing over one key"
+        ]
+      },
+      "summary": {
+        "en": "You have kept a firm hold on your small business: every invoice, every key, every decision runs through you. This year that grip has started costing you sleep, with dreams of forgetting to lock up and a jolt of dread whenever the phone rings. Holding everything has left you alone with fears that have nowhere else to go."
+      },
+      "negative": {
+        "en": "The tighter you hold, the more there is to lose. Checking and rechecking becomes its own trap and eats evenings that used to be yours."
+      },
+      "advice": {
+        "en": "Hand one task and one key to the person you trust most at work this week. Notice that the business survives it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The control is already slipping, a missed invoice or a lost key, and the anxiety rises to match. Admit you need help before the next slip."
+        },
+        "second": {
+          "en": "The grip stays, but the worry is muted; you are tense rather than sleepless. Use the calmer spell to delegate one thing."
+        },
+        "both": {
+          "en": "Control loosens while the fear stays hidden, so things drift and nobody is told. Make a list of who does what, and share it with the team."
+        }
+      },
+      "jungian": {
+        "en": "Holding everything consciously leaves no room for trust, and the unconscious answers with dreams of loss. Such dreams compensate, in Jung's sense, for an attitude that has become too one-sided. The belief underneath is that you are the only reliable person. Letting go of one key is how the psyche learns it is not alone."
+      }
+    }
+  ]
+}

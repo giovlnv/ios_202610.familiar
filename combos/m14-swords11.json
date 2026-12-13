@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "swords11",
+      "title": {
+        "en": "A settled mind starts asking"
+      },
+      "keywords": {
+        "en": [
+          "Steady days, sharp questions",
+          "Room to be curious",
+          "Learning without alarm",
+          "The calm observer"
+        ]
+      },
+      "summary": {
+        "en": "Life has settled into a fair balance, so your mind has spare room for the first time in months. You start asking questions: how the payroll system works, why your team keeps missing deadlines, what that new field at the library is about. Because you are not anxious, your curiosity stays open instead of suspicious."
+      },
+      "negative": {
+        "en": "You watch and question without ever committing to anything, gathering facts and opinions but never using them to decide."
+      },
+      "advice": {
+        "en": "Take the question you keep coming back to and spend an hour this week finding a real answer."
+      },
+      "reversed": {
+        "first": {
+          "en": "Unsettled underneath, your curiosity turns into nervous scanning for threats, checking emails, reading the news at night. Rest first; then learn."
+        },
+        "second": {
+          "en": "Settled now, you let the curiosity slide into gossip or spying on other people's business. Point the questions at your own work instead."
+        },
+        "both": {
+          "en": "When neither rest nor interest takes hold, the mind feels dull and flat. Read or listen to something far outside your usual interests this week."
+        }
+      },
+      "jungian": {
+        "en": "Thinking, one of Jung's four functions, can serve fear or serve learning. Here a temperate life lets it serve learning, like a young scout given safe ground to explore. The gift is a mind that stays fresh and open. The shadow is collecting information forever so you never have to make a choice."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m14",
+      "title": {
+        "en": "Restless thoughts learn to settle"
+      },
+      "keywords": {
+        "en": [
+          "Vigilance finds its rest",
+          "Questions narrow to one",
+          "From scanning to attention",
+          "A quick mind slows down"
+        ]
+      },
+      "summary": {
+        "en": "Your mind is restless and watchful: checking messages at midnight, reading every review before buying a kettle, studying a colleague for signs of trouble. Over time you learn to pace it, choosing which questions matter and letting the rest go. The alert mind becomes a calm, useful one."
+      },
+      "negative": {
+        "en": "Calm can go so far that the curiosity goes with it. You stop asking the questions that would actually help you."
+      },
+      "advice": {
+        "en": "Pick one important question to focus on this month and write the others on a list for later."
+      },
+      "reversed": {
+        "first": {
+          "en": "The vigilance is driven by fear, so calm is hard to reach. Ask what you are afraid of missing, and look at that directly."
+        },
+        "second": {
+          "en": "You want to settle, but the mind keeps racing. Use a simple practice, writing at night or a walk without your phone, to slow it."
+        },
+        "both": {
+          "en": "Curiosity and calm both stall, and thinking feels foggy. Get outside and let your senses wake up before you try to solve anything."
+        }
+      },
+      "jungian": {
+        "en": "When thinking is driven by fear it never rests, scanning for danger like a sentry who cannot leave his post. Here patience relieves that sentry, and attention becomes steady instead of jumpy. Focus you can rely on is the fruit. Mistaking dullness for peace, and losing the spark of curiosity altogether, is the cost if you overdo it."
+      }
+    }
+  ]
+}

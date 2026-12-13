@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "pents06"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "pents06",
+      "title": {
+        "en": "A gift left unanswered"
+      },
+      "keywords": {
+        "en": [
+          "Apathy",
+          "Generous offer",
+          "Hesitation",
+          "Receiving help"
+        ]
+      },
+      "summary": {
+        "en": "Your old college tutor offers to pay for you to attend a summer masterclass in literary translation, having heard that you stopped working on your book of translated Portuguese poems. You thank him politely and then leave the email unanswered for a month, unable to say why you cannot summon any enthusiasm."
+      },
+      "negative": {
+        "en": "Indifference can turn a generous offer into an awkward silence. If you leave it too long, the tutor may assume you are not interested, and a rare chance will quietly close."
+      },
+      "advice": {
+        "en": "Reply honestly, saying you have been feeling flat but would like to accept, and ask by when you need to confirm."
+      },
+      "reversed": {
+        "first": {
+          "en": "Part of you feels you do not deserve such help, and the apathy hides that shame. Let yourself be given to without first proving you are worth it."
+        },
+        "second": {
+          "en": "The gift seems to come with expectations you are not sure you can meet, such as finishing the book by autumn. Ask the tutor plainly what he hopes for."
+        },
+        "both": {
+          "en": "You never reply, the place goes to another student and you tell yourself it did not matter. Write a short note of thanks anyway, and mean it."
+        }
+      },
+      "jungian": {
+        "en": "Receiving can be hard when the psyche feels unworthy, and apathy is sometimes a defence against hope. A mentor's generosity reflects back a value the person has stopped seeing in themselves. Jung understood that such recognition from outside can wake what has gone to sleep inside, but only if the person lets it in; replying to the email is the first step."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "cups04",
+      "title": {
+        "en": "The giver grows weary"
+      },
+      "keywords": {
+        "en": [
+          "Generosity",
+          "Weariness",
+          "Volunteering",
+          "Renewing purpose"
+        ]
+      },
+      "summary": {
+        "en": "For ten years you have run a free bicycle repair stall in the market square every Saturday, fixing children's bikes and teaching teenagers to mend punctures. Lately you feel nothing much when the queue forms. A keen new volunteer offers to take over the Saturday rota, and you are surprised by how relieved you feel at the idea."
+      },
+      "negative": {
+        "en": "Giving that has become routine can drain the feeling out of it. If you keep turning up from habit alone, your weariness may spread to the volunteers who look up to you."
+      },
+      "advice": {
+        "en": "Let the new volunteer run the rota for a season, and come back on the first Saturday of each month to help without being in charge."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your weariness is a sign that you have given more than one person can sustain for a decade. Accept help without treating it as defeat."
+        },
+        "second": {
+          "en": "You fear that stepping back will look like abandoning the stall and the children who rely on it. Handing it on well is a way of keeping it alive."
+        },
+        "both": {
+          "en": "You stop entirely one week, feel guilty for months and never quite return. Stay involved in a lighter way rather than all or nothing."
+        }
+      },
+      "jungian": {
+        "en": "Generosity that becomes a fixed duty can drain the very person who gives. The psyche needs a balance between giving and receiving, and when one side is neglected, flatness follows. Jung recognised that the urge to help can harden into a role that no longer serves the helper. Stepping back for a season lets the giving become a choice again."
+      }
+    }
+  ]
+}

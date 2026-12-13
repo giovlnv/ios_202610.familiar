@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "cups12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "cups12",
+      "title": {
+        "en": "Two tickets to Edinburgh"
+      },
+      "keywords": {
+        "en": [
+          "New love",
+          "A romantic proposal",
+          "Following the feeling",
+          "Grace and invitation"
+        ]
+      },
+      "summary": {
+        "en": "A few weeks after you meet at a friend's barbecue, the person you have been seeing turns up at your door with two train tickets to Edinburgh and a guidebook full of their notes. The feeling between you is new and bright, and the invitation asks you to step into it rather than wait to be sure."
+      },
+      "negative": {
+        "en": "An opened heart can say yes to the gesture rather than the person. If you fall for the romance of the trip, you may not notice whether you actually enjoy each other's company on an ordinary day."
+      },
+      "advice": {
+        "en": "Go, and on the second day suggest something unplanned, like a wet afternoon in a café, to see how you are together without the script."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling is more hope than warmth; you want to be swept away more than you want them. Ask yourself honestly which it is."
+        },
+        "second": {
+          "en": "The gesture is charming but the follow-through is thin, with changed plans and late replies. Notice whether the courting is steady or only grand."
+        },
+        "both": {
+          "en": "The spark goes unanswered and the tickets expire in a drawer. Send one honest message saying what you felt when you saw them at the door."
+        }
+      },
+      "jungian": {
+        "en": "Romantic love can carry a projection of the inner opposite, the figure that holds qualities we have not yet lived. In the first rush, the other person seems to be that figure. The gift is real, but the relationship begins when the projection starts to fall away and you meet the person who planned the trip, with their own fears and habits."
+      }
+    },
+    {
+      "first": "cups12",
+      "second": "cups01",
+      "title": {
+        "en": "The romantic is courted"
+      },
+      "keywords": {
+        "en": [
+          "A romantic quest",
+          "Grace arrives",
+          "Opening to receive",
+          "Love that comes unasked"
+        ]
+      },
+      "summary": {
+        "en": "For years you have thrown yourself into grand gestures for others: surprise parties, long letters, flowers sent across the country. This spring a colleague you barely know leaves a small potted lemon tree on your desk with a note saying they noticed you looked tired."
+      },
+      "negative": {
+        "en": "Someone used to giving romance can feel awkward being given it, and brush it off with a joke. If you treat the gift as a debt to repay at once, you miss the feeling in it."
+      },
+      "advice": {
+        "en": "Thank them simply and do not rush to give something back. Let the lemon tree stay on your desk."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your gestures were partly a way to be loved without being seen. Notice how uncomfortable it is to be noticed."
+        },
+        "second": {
+          "en": "The gift is kind but you read too much into it. Let it be a kindness first, and see what grows."
+        },
+        "both": {
+          "en": "You keep giving and refuse to receive, and the moment passes. Ask the colleague for coffee and let them pay."
+        }
+      },
+      "jungian": {
+        "en": "Eros moves in both directions, giving and receiving, and many people are skilled at only one. For the habitual romantic, the harder task is to be the one who is loved. Letting the gift in, without performing gratitude, brings the other half of Eros into your life."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "swords07",
+      "title": {
+        "en": "Nobody gets told anything now"
+      },
+      "keywords": {
+        "en": [
+          "The leak that burnt you",
+          "Working alone in secret",
+          "Strategy after humiliation",
+          "Trust kept to a minimum"
+        ]
+      },
+      "summary": {
+        "en": "A private message you sent about your manager is screenshotted and shared around the office, and the humiliation is total. Afterwards you tell nobody anything, work late on your own and quietly plan your next move. The shock has taught you to keep your cards hidden, and it is both a defence and a trap."
+      },
+      "negative": {
+        "en": "Secrecy becomes a habit long after it stops protecting you. Colleagues who could help never hear what you need, and you grow lonelier and more suspicious."
+      },
+      "advice": {
+        "en": "Keep your plans private where it is wise, and choose one colleague to trust with something small. Watch how they handle it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The humiliation stays inside; nobody knows how much it hurt, and the secrecy that follows looks odd to others. Say once, calmly, what happened, and the hiding can ease."
+        },
+        "second": {
+          "en": "Instead of quiet strategy, you overshare or pick an open fight with the people involved. Some discretion, and a plan you keep to yourself for a while, would serve you better."
+        },
+        "both": {
+          "en": "The hurt is unspoken and the plans never start, so you sit at your desk watchful and stuck. Choose one quiet move you can make on your own this week."
+        }
+      },
+      "jungian": {
+        "en": "After a public exposure, the ego often splits off its trust and keeps it hidden, a defence Jung would see as the shadow guarding against further harm. The cunning that follows can be wise. It can also isolate. Watch for the moment self-protection turns into a habit of hiding from everyone, including friends."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m16",
+      "title": {
+        "en": "The letter that came home"
+      },
+      "keywords": {
+        "en": [
+          "Quiet plans kept secret",
+          "Acting alone out of pride",
+          "The secret comes out",
+          "Exposure all at once"
+        ]
+      },
+      "summary": {
+        "en": "For months you have been applying for jobs abroad without telling your partner, waiting until something was certain. Then an offer letter arrives at the home address, and your partner opens it by mistake. The secret plan becomes a household crisis in one evening, and the conversation you avoided has to happen at the worst possible moment."
+      },
+      "negative": {
+        "en": "Pride or fear keeps you acting alone, and when it comes out the hurt is less about the plan than about the hiding."
+      },
+      "advice": {
+        "en": "Tell the people who would be affected what you are considering, before it is decided. Let them be part of it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The secret is half told already, or your partner has guessed, so the letter lands on ground that is already uneasy. It is a smaller shock than it would have been."
+        },
+        "second": {
+          "en": "The secret holds a while longer, but the pressure builds. You know it will come out; choose the moment yourself."
+        },
+        "both": {
+          "en": "You keep the plan secret and nothing comes of it, so it sits between you as a silence. Saying it aloud would either end it or begin it."
+        }
+      },
+      "jungian": {
+        "en": "Keeping a plan secret can protect the ego from a disagreement it fears, and Jung would call the hidden plan a split-off part of the psyche, living a life of its own. When it is exposed, the person has to bring it back into the open life. The result is honesty, forced but real, unless a defensive anger turns the exposure into another fight."
+      }
+    }
+  ]
+}

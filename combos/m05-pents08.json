@@ -4,82 +4,82 @@
     "pents08"
   ],
   "by": "qwen",
-  "reviewed": false,
+  "reviewed": true,
   "readings": [
     {
       "first": "m05",
       "second": "pents08",
       "title": {
-        "en": "Tradition in the making"
+        "en": "Practice by the master's method"
       },
       "keywords": {
         "en": [
-          "Apprentice to the master",
-          "Discipline within the rules",
-          "Learning the old ways",
-          "Skill as devotion"
+          "Exercises repeated faithfully",
+          "Learning the canon",
+          "Discipline handed down",
+          "Hours at the workbench"
         ]
       },
       "summary": {
-        "en": "You accept a system, a curriculum, or a set of values that has stood the test of time. The discipline follows naturally: the evening shift at the workshop, the daily language lessons, the strict rehearsal schedule. The structure gives your effort shape, and your competence grows through steady, repetitive practice."
+        "en": "You accept a teacher's method: the scales before the sonata, the stitches before the dress, the code reviews before the launch. You show up every day and repeat the basics until your hands know them. A year later the work is cleaner, and you can feel the difference that steady, humble practice has made."
       },
       "negative": {
-        "en": "You may confuse obedience with understanding, doing exactly what you are told without asking why. The work becomes a ritual performed by rote, and you stop looking for your own voice within the rules."
+        "en": "Following the method exactly can kill curiosity. Without a question of your own, practice becomes a routine you perform to please the teacher."
       },
       "advice": {
-        "en": "Master the basics before you try to break them. Find the teacher or the manual, and let the routine build your skill until you can trust your own hands."
+        "en": "Keep the daily practice, and once a week try one exercise your own way. Note what you learn."
       },
       "reversed": {
         "first": {
-          "en": "The tradition feels outdated or rigid, making the daily practice feel like a chore. You follow the rules out of habit rather than belief, and the work loses its meaning."
+          "en": "The method was taught badly, yet you practise anyway and find your own way in. Trust what your hands are telling you."
         },
         "second": {
-          "en": "The learning is real, but it lacks a clear guide. You pick up skills in isolation, without a teacher or a system to check your progress, leaving you unsure if you are on the right path."
+          "en": "You know the rules, but the practice slips into vanity or shortcuts. Go back to one basic exercise and do it slowly."
         },
         "both": {
-          "en": "The rules feel heavy and the effort feels aimless. You are working hard without a clear purpose or a mentor to point the way. Step back to see if the tradition still fits your life."
+          "en": "Both the teaching and your discipline have lapsed. Set a modest daily slot, twenty minutes, and keep it for a week before judging."
         }
       },
       "jungian": {
-        "en": "The persona is the social role you play, and here it is the dutiful apprentice who earns their place through conformity. The ego finds security in the collective standards, learning to channel its energy into a recognised craft. The shadow is the hidden resentment against authority, the part of you that wants to strike the chisel in a different direction but fears the master's disapproval."
+        "en": "Jung saw rituals and repeated forms as containers in which the psyche can change without falling apart. Here a person submits to a tradition of practice and is shaped by it. The gift is mastery grounded in humility. The shadow is perfectionism, measuring yourself only against the master and never against the joy of the work."
       }
     },
     {
       "first": "pents08",
       "second": "m05",
       "title": {
-        "en": "Skill finding its place"
+        "en": "The diligent worker is ordained"
       },
       "keywords": {
         "en": [
-          "Craftsmanship gaining recognition",
-          "Learning the master's code",
-          "Vocational initiation",
-          "Mastery meets tradition"
+          "Craft earning recognition",
+          "From student to examiner",
+          "Skill becomes credential",
+          "Passing the work on"
         ]
       },
       "summary": {
-        "en": "Years of quiet practice lead to a moment of recognition: you are invited to join the guild, appointed to a senior role, or married into a family business. The skill you honed in the workshop now meets a larger structure that validates your effort. Your individual competence becomes part of a lasting legacy."
+        "en": "You have put in the hours on your own: welding, baking, translating, learning every detail. Then the work is noticed by an institution. You sit the exam and pass, become a certified teacher of your craft, or are invited onto the board that sets the standards, and the private discipline becomes a public trust."
       },
       "negative": {
-        "en": "You may cling to your title or your rank as proof of your worth, fearing that without the label you are nothing. The tradition can become a cage if you value the status more than the work itself."
+        "en": "Recognition can make you stop learning. Once you are the one who grades, it gets harder to admit the parts of the craft you still have not got right."
       },
       "advice": {
-        "en": "Let your work speak for itself until it is time to step into the light. Accept the mentorship or the alliance, and use the stability to deepen your craft."
+        "en": "Keep one area of your craft where you are still a beginner. Practise it alongside your new role."
       },
       "reversed": {
         "first": {
-          "en": "The skill is there, but the recognition is delayed or denied. You feel overlooked by the institution, wondering if your hard work will ever be officially acknowledged."
+          "en": "Your skill is less solid than the credential suggests, and the gap worries you. Use the new role to fill it rather than hiding it."
         },
         "second": {
-          "en": "You seek a teacher or a system, but you are not ready to commit to the discipline. The apprenticeship feels like a compromise, and you wonder if you truly belong in this tradition."
+          "en": "You have the skill, but the institution delays or withholds recognition. Keep working; reputation built on good work holds without the badge."
         },
         "both": {
-          "en": "Neither the work nor the recognition feels secure. You are drifting between your own practice and the expectations of others. Decide what you actually want to build before you seek approval."
+          "en": "The practice has stalled and no recognition is coming. Return to the craft for its own sake, one piece at a time."
         }
       },
       "jungian": {
-        "en": "This is the hero's return, bringing the hard-won skill back to the community to claim its place. The ego integrates the persona, moving from the solitary worker to the recognised master within the collective. The shadow is the senex, the rigid authority who uses the tradition to keep you small, mistaking the map for the territory."
+        "en": "Jung described the persona as the mask that fits us into society. When a craftsperson gains a title, the persona grows. The gift is skill that can be trusted and taught. The shadow is identifying with the title, the master, the examiner, so that the actual work becomes secondary to the dignity of the role."
       }
     }
   ]

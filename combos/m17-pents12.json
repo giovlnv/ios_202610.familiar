@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "pents12",
+      "title": {
+        "en": "Fifty pounds every payday"
+      },
+      "keywords": {
+        "en": [
+          "Hope with a standing order",
+          "Slow saving towards a wish",
+          "Patience with a purpose",
+          "Small amounts, kept up"
+        ]
+      },
+      "summary": {
+        "en": "Once the hard spring is behind you, you decide to visit your brother in Canada next autumn, the first trip you have wanted in years. You set up a standing order of fifty pounds every payday and pack sandwiches for work. The wish turns into a slow, plain routine, and each payslip carries a little of the hope that started it."
+      },
+      "negative": {
+        "en": "The routine can outlive its reason. Months in, the saving becomes the goal, and when the time comes to book, you find excuses to keep the money in the account."
+      },
+      "advice": {
+        "en": "Pin a photo of your brother's town by the calendar. Book the flight as soon as the account reaches the fare, not later."
+      },
+      "reversed": {
+        "first": {
+          "en": "Saving without believing the trip will happen feels like a punishment. Ring your brother and agree a rough date to make it real."
+        },
+        "second": {
+          "en": "The wish is lively, but the saving stalls; you skip a month, then two. Move the standing order to the day after payday so it goes before you notice."
+        },
+        "both": {
+          "en": "The trip has become a vague someday, and the account sits untouched. Ask your brother which month suits him and write it on the calendar."
+        }
+      },
+      "jungian": {
+        "en": "Hope without routine tends to evaporate; routine without hope tends to harden into a role. Jung warned against identifying with a role so fully that the person disappears behind it, here the dutiful saver. The standing order stays healthy only while it still carries your brother's face and the autumn trip."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m17",
+      "title": {
+        "en": "The postman's photographs"
+      },
+      "keywords": {
+        "en": [
+          "Twelve years on one round",
+          "Duty that hid a gift",
+          "Showing what you noticed",
+          "Purpose remembered"
+        ]
+      },
+      "summary": {
+        "en": "You have walked the same postal round for twelve years, reliable in all weathers and proud of never missing a day. Along the way you have taken hundreds of phone photos of doorways and cats, shown to no one. When the corner café offers you a wall for a month, you realise the dull years were also years of looking, and something in you wakes up."
+      },
+      "negative": {
+        "en": "Habit can talk you out of it. If you see yourself only as the postman, the exhibition feels like pretending, and the date keeps sliding into next year."
+      },
+      "advice": {
+        "en": "Choose twenty photos this weekend and get them printed. Keep doing the round; it is where the pictures come from."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine has gone stale and you are tired of the round, so the exhibition looks like an escape hatch. Show the photos, but do not decide your whole future from one month on a wall."
+        },
+        "second": {
+          "en": "The work is steady, but you keep the photos hidden, sure nobody would care. Show ten of them to one friend and listen to what they say."
+        },
+        "both": {
+          "en": "Weary and stuck in the routine, you stop taking photos at all. Take one picture on tomorrow's round, of anything that makes you slow down."
+        }
+      },
+      "jungian": {
+        "en": "Dependable work over many years can fuse a person with their persona, the role they show the world, until the uniform feels like the whole self. The psyche keeps its unused capacities anyway, and they slip out sideways, as photos taken between deliveries. The café wall lets that unlived side into daylight without asking the postman to stop being one."
+      }
+    }
+  ]
+}

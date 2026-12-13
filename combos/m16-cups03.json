@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "cups03",
+      "title": {
+        "en": "Friends gather after the fall"
+      },
+      "keywords": {
+        "en": [
+          "Support after the shock",
+          "A circle that shows up",
+          "Laughter in hard times",
+          "Belonging without status"
+        ]
+      },
+      "summary": {
+        "en": "The engagement is called off a month before the wedding, and you expect to hide for a while. Instead your friends turn up with food, help you cancel the venue and drag you out on the night the party should have been. What fell apart makes room for a looser, kinder kind of company."
+      },
+      "negative": {
+        "en": "The group can keep you so busy that you never sit with what happened. Nights out are good medicine for a while, and a poor substitute for grieving."
+      },
+      "advice": {
+        "en": "Accept the help and the invitations, and keep one evening a week to be alone with what you lost."
+      },
+      "reversed": {
+        "first": {
+          "en": "The break is muffled, a slow unravelling instead of a sudden end. Friends sense something is off and gather round, but you keep laughing and say very little about it."
+        },
+        "second": {
+          "en": "The collapse happens and the support you hoped for does not come. Some friends vanish, others turn it into gossip, and you learn which ties were real."
+        },
+        "both": {
+          "en": "The trouble stays private and the friendships stay polite. Ring the one friend you would call at three in the morning and tell them the truth; the rest of the circle can follow later."
+        }
+      },
+      "jungian": {
+        "en": "A shock can push the ego back towards the group, where a shared mood holds us when our own footing is gone. Jung warned that a group can also swallow the individual, so the help is real but not the whole cure. Leaning on friends works well here. Losing your own grief inside the collective cheer does not."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "m16",
+      "title": {
+        "en": "The toast before the row"
+      },
+      "keywords": {
+        "en": [
+          "Party that turns sour",
+          "Group harmony cracks",
+          "Secrets at the table",
+          "Too much shared too fast"
+        ]
+      },
+      "summary": {
+        "en": "Your circle of friends rents a house together for the summer, and the first week is a joy. Then, a few drinks in, a resentment that has been building for years comes out at dinner, and two people stop speaking. The fun of the group was real, but it was standing on things no one had said."
+      },
+      "negative": {
+        "en": "Once the row breaks out, everyone is pushed to pick a side. The friendship group that felt like home can split along lines you never chose."
+      },
+      "advice": {
+        "en": "Speak to the people involved one at a time, away from the group, and refuse to carry messages between them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration was already forced, a façade of fun. When it breaks, few people are surprised, and the end is quieter than you feared."
+        },
+        "second": {
+          "en": "The tension rises at the party, but nobody lets it explode. The evening ends early, everyone goes home uneasy, and the conflict waits for another occasion."
+        },
+        "both": {
+          "en": "The cheer is thin and the quarrel stays bottled up. One honest conversation with the person who annoys you most would let air into the whole group."
+        }
+      },
+      "jungian": {
+        "en": "A crowd can carry a shared shadow, feelings everyone has but no one owns. At a party that shadow is held back by goodwill and drink, until it is not. When it erupts, you finally see where the group was pretending. The shadow side is scapegoating, letting one person carry the blame for what all of you avoided."
+      }
+    }
+  ]
+}

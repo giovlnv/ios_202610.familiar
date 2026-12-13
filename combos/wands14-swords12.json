@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands14",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands14",
+      "second": "swords12",
+      "title": {
+        "en": "The commander's charge"
+      },
+      "keywords": {
+        "en": [
+          "Clear authority",
+          "A crisis at work",
+          "Charging in",
+          "Will meets speed"
+        ]
+      },
+      "summary": {
+        "en": "As head of the IT team at a county council, you have always led calmly. When ransomware hits the payroll system on a Friday evening, you take command at once, calling everyone in, cutting off networks and driving the team through the weekend. By Monday the system is back, and you have barely slept."
+      },
+      "negative": {
+        "en": "Charging in, you can forget that the team is not made of the same steel. If you keep the pace after the crisis, you will lose good people."
+      },
+      "advice": {
+        "en": "Give the team Monday afternoon off and thank them by name. Write down what worked and what you would do differently."
+      },
+      "reversed": {
+        "first": {
+          "en": "The crisis shows how little the team was trusted to act alone. Build their independence before the next emergency."
+        },
+        "second": {
+          "en": "The charge turns reckless, and you cut off a system that did not need cutting. Slow down long enough to check before the next big call."
+        },
+        "both": {
+          "en": "Unsure and slow, you hesitate and the problem spreads. Run a practice drill this month so the team knows what to do."
+        }
+      },
+      "jungian": {
+        "en": "The hero archetype rises fast in a crisis, and it can save the day. The danger is staying in the hero's armour after the battle is over, treating every Monday as an emergency. Taking it off is how you return to being a leader who can also rest."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "wands14",
+      "title": {
+        "en": "Hot pursuit, then steady rule"
+      },
+      "keywords": {
+        "en": [
+          "Charging at a goal",
+          "Winning it",
+          "Now having to govern",
+          "Speed into steadiness"
+        ]
+      },
+      "summary": {
+        "en": "You fought hard for two years to get your community radio station a broadcast licence, writing letters and lobbying councillors at a pace that exhausted everyone. The licence comes through in May, and suddenly you are the station manager, with rotas, budgets and twenty volunteers. The fight is won; now you have to lead."
+      },
+      "negative": {
+        "en": "A campaigner who becomes a manager can keep campaigning against the people they now lead. If you treat every disagreement as a battle, volunteers will drift away."
+      },
+      "advice": {
+        "en": "Ask each volunteer what they want to do at the station and plan the schedule around their answers. Keep one hour a week for planning, not fighting."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fight was more about anger than vision, and you are lost without an enemy. Ask what you want to build now."
+        },
+        "second": {
+          "en": "With the licence won, you run the volunteers like a campaign, with deadlines nobody agreed to. Let the volunteers shape one programme each."
+        },
+        "both": {
+          "en": "The fight ends and the fire goes out with it; rotas slip and you stop answering emails. Hand one task to a volunteer this week and see how it feels."
+        }
+      },
+      "jungian": {
+        "en": "The move from warrior to ruler is one of the oldest stories in the psyche: the one who wins the land must then learn to govern it. Two years of lobbying built the warrior in you, quick and combative. A station of twenty volunteers needs the ruler, who plans, listens and lets others shine. The task is to keep the fire that won the licence while learning a patience the fight never asked of you."
+      }
+    }
+  ]
+}

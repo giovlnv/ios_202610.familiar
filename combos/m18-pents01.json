@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents01",
+      "title": {
+        "en": "Sourdough for the café"
+      },
+      "keywords": {
+        "en": [
+          "Baking to calm the nerves",
+          "A talent someone pays for",
+          "Pricing it properly",
+          "Letters finally opened"
+        ]
+      },
+      "summary": {
+        "en": "Money worries have kept you awake for weeks, and you have stopped opening the post. Then a neighbour tastes the sourdough you bake to calm your nerves and asks for two loaves a week for her café. The thing you did to soothe the fear turns out to be a talent someone will pay for."
+      },
+      "negative": {
+        "en": "Fear can make you refuse the opportunity or undersell it. Agreeing to a price that barely covers the flour turns a real start into one more worry."
+      },
+      "advice": {
+        "en": "Work out what one loaf costs you this weekend and charge properly. Open the post at the same sitting."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry is pushed out of sight, so you treat the offer as a fluke and wave it off. Take it seriously enough to say yes for one month."
+        },
+        "second": {
+          "en": "The fear is faced, but the opportunity comes out smaller or slower: one loaf, not two, or a trial that keeps being postponed. Start anyway."
+        },
+        "both": {
+          "en": "The worry stays unspoken and the talent stays a private habit, baked and eaten at home. Give a loaf to one more neighbour this week and see who asks."
+        }
+      },
+      "jungian": {
+        "en": "In anxious times the psyche often turns to sensation, the function rooted in the body and the concrete, to steady itself. Kneading dough is exactly that, hands on something real. What calms us often points to a buried talent. The fear did not create the gift, but it sent you looking in the right place."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "m18",
+      "title": {
+        "en": "A pay rise, then nightmares"
+      },
+      "keywords": {
+        "en": [
+          "A solid step up",
+          "Dreams of being found out",
+          "Mistrust of a rival",
+          "The old voice of not enough"
+        ]
+      },
+      "summary": {
+        "en": "A promotion with a real pay rise is the solid start you worked for. Within weeks it is keeping you up: you dream of being found out, suspect the colleague who missed out, and check your bank balance three times a day. The secure ground has opened a seam of old fear about not deserving what you have."
+      },
+      "negative": {
+        "en": "Mistrust can sour the gain. Guarding the new role against imagined rivals makes you hard to work with and cuts you off from the people who could help."
+      },
+      "advice": {
+        "en": "List three things you did to earn the role and keep the list in your desk. Have a coffee with the colleague who missed out."
+      },
+      "reversed": {
+        "first": {
+          "en": "The promotion came on shaky ground, rushed or not fully wanted, and the unease is partly a fair warning. Ask your manager what success looks like in six months."
+        },
+        "second": {
+          "en": "The new role is real and the fears stay small: a couple of odd dreams, quickly gone. Let them pass without building a story on them."
+        },
+        "both": {
+          "en": "The promotion feels unreal and the worry stays wordless, so you work late to prove something to no one. Leave on time twice this week."
+        }
+      },
+      "jungian": {
+        "en": "The impostor fear is a shadow figure: the part of you that learnt long ago that you were not quite enough. New success provokes it, because now the ego has something to lose. Any gain the ego makes stirs what it left behind. The answer is not more proof but a conversation with that old voice."
+      }
+    }
+  ]
+}

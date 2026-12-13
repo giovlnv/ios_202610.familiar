@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords09",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords09",
+      "second": "pents10",
+      "title": {
+        "en": "Telling the family at lunch"
+      },
+      "keywords": {
+        "en": [
+          "Dread of disappointing",
+          "A family firm",
+          "Speaking at the table",
+          "An old story revealed"
+        ]
+      },
+      "summary": {
+        "en": "Three generations of your family have run the driving school in Wrexham, and everyone assumes you will take it over next year. You lie awake for months dreading the Sunday you tell them you want to train as a surveyor instead. When you finally say it over lunch, your grandfather laughs and admits he once refused his own father too."
+      },
+      "negative": {
+        "en": "Night dread can make the family's reaction loom larger than it is, and the longer you wait, the more plans they build around you."
+      },
+      "advice": {
+        "en": "Tell your parents first, privately, then sit with your grandfather and ask him how his refusal went."
+      },
+      "reversed": {
+        "first": {
+          "en": "The dread was muffled: you knew for years and simply avoided Sunday lunch. Go back to the table before you announce anything."
+        },
+        "second": {
+          "en": "The family hears you but cannot let go, and every gathering circles back to the school. Offer to help find a successor; it lets them grieve the plan."
+        },
+        "both": {
+          "en": "Nobody speaks and nobody plans, and the school drifts towards a handover that will not happen. Ask your father outright what he expects, and answer him."
+        }
+      },
+      "jungian": {
+        "en": "The hero leaves the inherited house to find a road of their own, and the leaving always costs something. Your nights are that cost paid in advance. Your grandfather's laugh shows the family's own hero story was there all along, waiting to be told. Your break with tradition turns out to be part of it."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "swords09",
+      "title": {
+        "en": "A second family in the letters"
+      },
+      "keywords": {
+        "en": [
+          "A family archive",
+          "An old secret",
+          "Lying awake over it",
+          "Finding the words"
+        ]
+      },
+      "summary": {
+        "en": "Sorting your grandparents' letters for the family history you promised your cousins, you find proof that your grandfather had a first wife and a daughter in Malta. Nobody alive has mentioned them. Since then you lie awake wondering whether to tell your mother, and what she will make of her father."
+      },
+      "negative": {
+        "en": "Night anguish can make you burn the letters or blurt it out at the next family meal, both choices made by fear rather than care."
+      },
+      "advice": {
+        "en": "Write down what the letters actually say, separate from what you imagine, then choose a quiet afternoon to show them to your mother."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family history was never as tidy as everyone told it; small hints were always there. Mention one of them to your mother before you show her the letters."
+        },
+        "second": {
+          "en": "The secret stays with you alone and the nights grow longer. Tell one cousin you trust, so you are no longer carrying it by yourself."
+        },
+        "both": {
+          "en": "The project stalls and the box goes back in the loft, and the question goes with it. Take one letter out and read it aloud to yourself; the first words are the hardest."
+        }
+      },
+      "jungian": {
+        "en": "The shadow can belong to a family as well as a person: what nobody speaks of, but everyone half-knows. Your grandfather's first family is part of that shadow. Lying awake, you carry it alone. Bringing it into words, carefully, lets the family hold it together, and gives a forgotten aunt back her place in the story."
+      }
+    }
+  ]
+}

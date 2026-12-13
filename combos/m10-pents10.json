@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "pents10",
+      "title": {
+        "en": "Luck settles into the family"
+      },
+      "keywords": {
+        "en": [
+          "A break that lasts generations",
+          "Fortune finds a home",
+          "Chance becomes legacy",
+          "Roots after the turn"
+        ]
+      },
+      "summary": {
+        "en": "A turn of luck lands where it can stay: a sibling sells a business and helps everyone with deposits, an aunt leaves you her house, a job transfer brings you back near your parents. What started as chance becomes a shared base. Something passing turns into something your family can build on."
+      },
+      "negative": {
+        "en": "If the family argues over the windfall, it divides the people it was meant to hold together. The money settles, and the relationships do not."
+      },
+      "advice": {
+        "en": "Talk openly with the people involved about what the gain is for. Write down any agreement about money or property before memories start to differ."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change is resisted or arrives slowly, so the family keeps its old arrangement a while longer. Stability holds, though it rests on habit rather than renewal."
+        },
+        "second": {
+          "en": "The luck comes but the inheritance is tangled: wills, debts or old resentments around the money. Expect to sort out paperwork and feelings before anything settles."
+        },
+        "both": {
+          "en": "The family stays as it is and nothing new arrives. Have the conversation everyone avoids about the house, the care of the parents, or the business; that unblocks more than luck would."
+        }
+      },
+      "jungian": {
+        "en": "Families carry a collective story, what Jung saw as the ancestral side of the unconscious, and fortune often turns inside it. When a gain becomes a shared base, you rejoin a lineage on your own terms. The gift is belonging that is chosen. The shadow is becoming the family's role without asking whether it fits you."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m10",
+      "title": {
+        "en": "Tradition meets the turning point"
+      },
+      "keywords": {
+        "en": [
+          "Old wealth faces change",
+          "The family home shifts",
+          "Heritage on the move",
+          "Cycles in the lineage"
+        ]
+      },
+      "summary": {
+        "en": "You stand on something long built: the family firm, the house everyone returns to at Christmas, a way of doing things your grandparents set. Then the cycle turns, a parent retires, the firm is sold, or the house has to go. The tradition ends one form and has to find another."
+      },
+      "negative": {
+        "en": "You hold on to a family ritual or property past its life because letting go feels like betrayal. The duty outlives the love that made it."
+      },
+      "advice": {
+        "en": "Ask what the tradition was for and keep that part. Let the shape change, and tell your family plainly what you are willing to carry."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old structure is already cracking and the change only reveals it. Quarrels about money or care come out into the open before they can be settled."
+        },
+        "second": {
+          "en": "The sale stalls or the parent hesitates, so the shift has not landed yet. Use the pause to talk through what everyone wants rather than reacting when it happens."
+        },
+        "both": {
+          "en": "The family holds still, and the change stays unspoken. Ask one direct question about the future of the house or business; silence is what keeps it stuck."
+        }
+      },
+      "jungian": {
+        "en": "Every lineage moves through cycles of building and letting go, and the individual is asked to find a place inside that larger pattern. Accepting that the family form changes is part of individuation, becoming yourself rather than your inheritance. The gift is continuity without rigidity. Guilt is the snag: the feeling that any change betrays the ancestors."
+      }
+    }
+  ]
+}

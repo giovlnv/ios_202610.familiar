@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents06",
+    "pents07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents06",
+      "second": "pents07",
+      "title": {
+        "en": "The tool library's first audit"
+      },
+      "keywords": {
+        "en": [
+          "A street tool library",
+          "Lending freely",
+          "Counting what came back",
+          "Deciding what to keep giving"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have run a tool library from your garage, lending drills, ladders and a carpet cleaner to anyone on the street who asks. In January you sit down with the logbook and count: forty loans, two tools lost, a dozen new friendships. Now you choose what is worth continuing and what you were only giving out of habit."
+      },
+      "negative": {
+        "en": "Generosity can harden into a quiet ledger, where you remember every ladder that came back scratched and start lending only what you would not miss. The scheme keeps running, but nobody enjoys it, including you."
+      },
+      "advice": {
+        "en": "Ask three regular borrowers what they would add or drop, then trim the list to the tools people actually use and the hours you can honestly give."
+      },
+      "reversed": {
+        "first": {
+          "en": "The giving was lopsided from the start: you lent and lent while refusing every offer of help with the repairs. The stocktake shows it plainly, so let someone else take the Saturday mornings."
+        },
+        "second": {
+          "en": "The lending still works, but the review turns into fretting over the hedge trimmer that never came back. Write it off, post a note in the street chat, and stop letting one loss decide the whole year."
+        },
+        "both": {
+          "en": "Tools go out unrecorded, the logbook disappears and you avoid looking at the shelves. One evening spent sorting what works from what is broken would restart both the lending and the review."
+        }
+      },
+      "jungian": {
+        "en": "In projection you see in others what belongs to you. Borrowers who keep things too long start to carry your own fear of being taken for granted, and you resent them for it. The stocktake is a chance to take that back: to notice which irritation is about the hedge trimmer and which is about your wish to be thanked, and to say the second out loud."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "pents06",
+      "title": {
+        "en": "Three years of verbs, given back"
+      },
+      "keywords": {
+        "en": [
+          "Patient study",
+          "Taking stock of a skill",
+          "A conversation hour",
+          "Help that flows both ways"
+        ]
+      },
+      "summary": {
+        "en": "Three years of evening Portuguese, flashcards on the bus and podcasts while cooking, and one night you follow a whole film without subtitles. Looking back at how far you have come, you see what the language could be for. You offer a free Thursday conversation hour at the library for families newly arrived from Brazil and Angola, and they teach you their slang in return."
+      },
+      "negative": {
+        "en": "Help offered from a position of having made it can turn into correcting people, so the hour becomes about your grammar and their mistakes. Families then come once and do not return."
+      },
+      "advice": {
+        "en": "Let the newcomers choose the topics, keep your own textbook closed, and accept their corrections of your accent as readily as you give yours."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stocktake is missing: you doubt the three years were worth anything and keep postponing the offer until you feel fluent. Start the Thursday hour anyway; your hesitations will put people at ease."
+        },
+        "second": {
+          "en": "Your skill is real, but you offer help only when it costs nothing, cancelling sessions whenever a better plan comes up. Commit to six Thursdays in a row before deciding anything else."
+        },
+        "both": {
+          "en": "Study lapses, the hour never starts, and the language slides quietly back. A single conversation in Portuguese with one family at the library would show you how much is still there."
+        }
+      },
+      "jungian": {
+        "en": "The wounded healer helps others out of a hurt of their own that has not fully closed. You remember the awkwardness of every wrong verb and the shame of not being understood, and that memory is exactly what makes the newcomers trust you. Keep it visible: tell them which words still trip you up, so the help runs both ways and nobody has to perform being competent."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups14",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups14",
+      "second": "swords09",
+      "title": {
+        "en": "Calm by day, awake at three"
+      },
+      "keywords": {
+        "en": [
+          "Daytime composure",
+          "Worries after midnight",
+          "Irregular income",
+          "Fear put into numbers"
+        ]
+      },
+      "summary": {
+        "en": "As a freelance translator, you sound relaxed on every client call, even when invoices are two months late. At night the composure goes, and you lie awake at three working out how long your savings would last if the agency stopped sending jobs. By morning you are smiling again, and nobody, not even your partner, knows how frightened you are."
+      },
+      "negative": {
+        "en": "Keeping the worry for the night means it never meets daylight. The fear grows bigger in private, and your partner has no chance to help or to tell you the numbers are not as bad."
+      },
+      "advice": {
+        "en": "Sit down with your partner one evening, open the spreadsheet of income and savings together, and work out how many months you actually have."
+      },
+      "reversed": {
+        "first": {
+          "en": "The relaxed tone on client calls has been hiding real anger at late payers. Add a late-payment clause to your invoices and chase the two oldest debts by phone the next morning."
+        },
+        "second": {
+          "en": "The night worries are easing, but you replace them with constant checking of your bank app during the day. Choose two fixed times a week to look at the account and leave it alone otherwise."
+        },
+        "both": {
+          "en": "The money worries stay unspoken, and evenings at home grow quieter and tenser. Telling one friend who also works freelance exactly what is going on would let the fear out without a scene."
+        }
+      },
+      "jungian": {
+        "en": "What is kept out of the day returns at night, often louder. Compensation, the psyche balancing an attitude that leans too far one way, is at work: the more relaxed you sound to clients, the more frightened you feel at three in the morning. Letting some of the worry into daytime conversation lowers the volume of the nights."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "cups14",
+      "title": {
+        "en": "A long night, a steady breakfast"
+      },
+      "keywords": {
+        "en": [
+          "Worry for a son",
+          "A night of worst cases",
+          "Calm the next morning",
+          "Listening first"
+        ]
+      },
+      "summary": {
+        "en": "Your son rings late to say he has failed his second-year exams and has to resit in August. You spend the night imagining the worst and wondering where you went wrong. By breakfast you have decided to stop guessing, and when he calls back, you listen for twenty minutes before saying a word about plans."
+      },
+      "negative": {
+        "en": "Your own fear can take over his crisis. If you arrive at the call with a ready-made rescue plan, he learns that his setbacks are about your feelings."
+      },
+      "advice": {
+        "en": "Ask him what he thinks went wrong and what he needs from you, and offer practical help only if he asks for it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The night was filled with blame aimed at yourself rather than worry for him. Notice that, and save the self-reproach for a conversation with a friend, not with your son."
+        },
+        "second": {
+          "en": "The calm you show him is so controlled that he hears it as disappointment. Tell him plainly that you love him whatever the results, before you say anything about resits."
+        },
+        "both": {
+          "en": "Nobody mentions the exams on the family calls, and the resit date gets closer. Sending him a short message asking whether he wants help with a revision timetable would open the subject without pressure."
+        }
+      },
+      "jungian": {
+        "en": "A parent's fear for a child often carries the parent's own old fears. The night of worst cases is the unconscious throwing up everything at once; the morning calm is the ego choosing which of it is true. What your son needs is the second, and you can only offer it after living through the first."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "pents02",
+      "title": {
+        "en": "Juggling to stay chained"
+      },
+      "keywords": {
+        "en": [
+          "Moving money between cards",
+          "Clever balance, same debt",
+          "Smiling over the overdraft",
+          "The act that hides the habit"
+        ]
+      },
+      "summary": {
+        "en": "A dependency sits underneath: a spending habit, a partner who controls the money, a debt from years ago. To keep it going you start juggling, moving money between cards, paying one bill late to cover another, smiling at work as if all is fine. The balancing act looks skilful and keeps the chain exactly where it is."
+      },
+      "negative": {
+        "en": "The juggling becomes the habit. You get so good at keeping everything in the air that you never ask why there is so much to juggle."
+      },
+      "advice": {
+        "en": "Put every debt and bill on one page this week. Choose one to close completely rather than moving them around again."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old hold is loosening, so the juggling now has a point: you are rearranging money to get out, not to stay in. Keep it light and keep going."
+        },
+        "second": {
+          "en": "The balancing act fails: a payment bounces and the hidden debt shows. It is painful, and it is also the first honest moment in a while."
+        },
+        "both": {
+          "en": "Nothing moves: the debt stays, the bills stay unopened and you stop juggling because it is too tiring. Opening the envelopes, one a day, is enough to start."
+        }
+      },
+      "jungian": {
+        "en": "The trickster is the part of us that slips round rules and keeps things moving with sleight of hand. Here it serves a dependency, juggling accounts so that nobody, including you, has to see the whole picture. The gift is real resourcefulness under pressure. The shadow is cleverness spent on avoiding the one sum that matters."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "m15",
+      "title": {
+        "en": "The crutch for a busy life"
+      },
+      "keywords": {
+        "en": [
+          "Two jobs and a habit",
+          "Coping that hardens",
+          "Balance bought with a crutch",
+          "Rhythm turning into need"
+        ]
+      },
+      "summary": {
+        "en": "Life is a balancing act: two jobs, a rota that changes weekly, an elderly parent to visit on the side. To keep the rhythm you start leaning on something: coffee by the litre, a glass of wine every night, a phone game in every gap. What helped you juggle becomes the thing you cannot put down."
+      },
+      "negative": {
+        "en": "The crutch hides how unsustainable the schedule is. You keep adding shifts because the habit keeps you going, and both grow together."
+      },
+      "advice": {
+        "en": "Drop one commitment before you drop the crutch. Then cut the crutch by half and see how the week feels."
+      },
+      "reversed": {
+        "first": {
+          "en": "The balance was already failing, with missed shifts and late rent, and the habit arrives as a way to bear the mess rather than fix it."
+        },
+        "second": {
+          "en": "You lean on something to cope but catch it before it sets. Noticing that you need it every day is enough to change the schedule instead."
+        },
+        "both": {
+          "en": "The juggling has stalled and the crutch is used in secret; you feel worn out and a little ashamed. Telling your manager or your family what is too much is the move that frees both."
+        }
+      },
+      "jungian": {
+        "en": "One-sidedness is Jung's term for a life tilted too far one way. Constant adapting to other people's timetables tilts you towards the outside, and the neglected inner life comes back as craving. The gift is real adaptability. The shadow is a habit that quietly does the resting you never allow yourself."
+      }
+    }
+  ]
+}

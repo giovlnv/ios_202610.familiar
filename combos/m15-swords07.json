@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "swords07",
+      "title": {
+        "en": "The habit needs a cover"
+      },
+      "keywords": {
+        "en": [
+          "Hiding the receipts",
+          "A cover story to maintain",
+          "Lies that serve the need",
+          "Alone with the secret"
+        ]
+      },
+      "summary": {
+        "en": "A habit has its hooks in you: betting, a stash of cigarettes, a second credit card nobody knows about. To keep it going you start working round people, hiding receipts, telling small lies about where you were, managing everyone like a strategist. The dependency now needs a cover story, and the cover story becomes a second job."
+      },
+      "negative": {
+        "en": "The secrecy isolates you more than the habit does. Each lie needs another, and you trust no one because no one knows the truth."
+      },
+      "advice": {
+        "en": "Tell one person the thing you have been hiding. Stop managing the story and let them see the real numbers."
+      },
+      "reversed": {
+        "first": {
+          "en": "The habit is easing, but the cover-ups continue out of reflex. You keep hiding things that no longer need hiding; drop the secrecy while it is easy."
+        },
+        "second": {
+          "en": "The cover story falls apart: your partner opens a statement, or a colleague notices. Being caught is hard, and it also ends the double life."
+        },
+        "both": {
+          "en": "The habit is kept small and the secrecy kept tight, so nothing moves and nobody knows. A quiet confession to one safe person starts the change."
+        }
+      },
+      "jungian": {
+        "en": "A double life is a split between what the ego shows and what the shadow does, and keeping the split going takes most of your attention. Here the person becomes a clever manager of their own secret. The gift is real resourcefulness. The shadow is pride: preferring to manage a lie alone rather than be helped with the truth."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m15",
+      "title": {
+        "en": "The shortcut that binds"
+      },
+      "keywords": {
+        "en": [
+          "Fiddling the expenses",
+          "Getting away with it",
+          "Cleverness turning compulsive",
+          "Watching your back"
+        ]
+      },
+      "summary": {
+        "en": "It starts as a clever shortcut: fiddling expenses, taking credit for a colleague's idea, a white lie to dodge a family duty. It works, so you do it again, and soon you depend on the shortcut and on not being found out. The trick that freed you becomes the thing you cannot stop."
+      },
+      "negative": {
+        "en": "Getting away with it becomes the thrill. The risk grows each time, and the fear of exposure starts to shape every choice at work."
+      },
+      "advice": {
+        "en": "Undo one shortcut this week: repay, correct the record or credit the right person. Do the next task the long way."
+      },
+      "reversed": {
+        "first": {
+          "en": "The trick was half-known from the start; people suspected and said nothing. Their silence lets the pattern settle in, and you mistake it for having got away with it."
+        },
+        "second": {
+          "en": "The pull to keep cheating fades. You feel how tiring it is to watch your back and start choosing the honest route, even when it is slower."
+        },
+        "both": {
+          "en": "The secret stays buried and the habit stays small, so nothing is fixed and nothing explodes. Owning up to one minor thing would loosen the rest."
+        }
+      },
+      "jungian": {
+        "en": "Inflation is the ego swelling up and believing it stands above the ordinary rules. Each successful shortcut feeds it, until the person needs the feeling of being cleverer than everyone else. Quick wits become a dependence on outwitting others, and you end up guarding the very trick that traps you."
+      }
+    }
+  ]
+}

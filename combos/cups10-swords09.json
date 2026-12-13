@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups10",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups10",
+      "second": "swords09",
+      "title": {
+        "en": "Sleepless in a happy house"
+      },
+      "keywords": {
+        "en": [
+          "Family contentment",
+          "Night worries",
+          "Fear of losing it",
+          "Trusting the good"
+        ]
+      },
+      "summary": {
+        "en": "Life at home has never been better: the children are thriving, your marriage is warm, the house finally feels like home. And yet you lie awake at three in the morning imagining disasters: a car accident, a redundancy, a fire. The happier you are by day, the more anxious you become at night."
+      },
+      "negative": {
+        "en": "Fear of losing happiness can spoil it while you have it. You may become controlling or overprotective, making the family tense."
+      },
+      "advice": {
+        "en": "Write down the night fears in a notebook by the bed, and in the morning read them over breakfast with a sense of proportion."
+      },
+      "reversed": {
+        "first": {
+          "en": "The night fears are answering a real worry, perhaps about money or a child, that the cheerful days leave no room for. Talk to your partner about it in daylight."
+        },
+        "second": {
+          "en": "The worries are softer than they were, and you begin to sleep better. Notice what helps and keep doing it."
+        },
+        "both": {
+          "en": "You stop enjoying the family and stop sleeping well, worn out by vague dread. Talk to a counsellor about the anxiety."
+        }
+      },
+      "jungian": {
+        "en": "Happiness can activate the shadow, the part of us that does not trust good things. The night fears are its voice. Naming them, and refusing to let them rule the day, allows the happiness to be enjoyed without denial. Good things do not need to be paid for in sleepless nights; they need to be noticed."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "cups10",
+      "title": {
+        "en": "Night worry shared at last"
+      },
+      "keywords": {
+        "en": [
+          "Anguish",
+          "Waking up",
+          "Family support",
+          "Light returning"
+        ]
+      },
+      "summary": {
+        "en": "For months you have lain awake over your widowed mother's loneliness and your sister's silence. One night you finally ring your sister and pour it all out, and she drives over the next weekend and you sit together with your mother over lunch, laughing about childhood holidays. The fear does not vanish, but it now has company."
+      },
+      "negative": {
+        "en": "Relief can make you hand everything to your sister and step back too far. The burden needs sharing, not passing."
+      },
+      "advice": {
+        "en": "Agree with your sister on a simple rota for visiting your mother, with weekends shared fairly between you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry ran deeper than you admitted, and one phone call cannot carry all of it. Keep ringing your sister every week, even when there is nothing new to say."
+        },
+        "second": {
+          "en": "The lunch is warm but strained, with old tensions between you and your sister showing in small digs. Keep the focus on your mother for now, and save your own quarrel for a calmer day."
+        },
+        "both": {
+          "en": "Alone with the worry, you let your sister stay distant and your mother's Sundays stay empty. A single message to your sister, saying you are struggling, could change that."
+        }
+      },
+      "jungian": {
+        "en": "Night anguish often comes from carrying something alone, when the ego insists it must manage everything. Sharing the load with family changes its weight, and the Great Mother, the archetype of shelter and feeding, appears in the simplest forms: a shared lunch, old stories, someone else at the table. The fear remains, but it is held by more than one pair of hands."
+      }
+    }
+  ]
+}

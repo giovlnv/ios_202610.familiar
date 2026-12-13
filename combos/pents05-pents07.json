@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents05",
+    "pents07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents05",
+      "second": "pents07",
+      "title": {
+        "en": "Counting who stayed"
+      },
+      "keywords": {
+        "en": [
+          "A club that lost its pitch",
+          "A hard season survived",
+          "Taking stock in May",
+          "Choosing what to rebuild"
+        ]
+      },
+      "summary": {
+        "en": "Your Sunday league football club lost its pitch lease in September, half the squad left for other teams, and you played a whole season on borrowed grass with eleven tired players. Now it is May and, as captain, you sit in the pub with the fixture list and the subs book. The question is no longer how to survive but what is worth building next year."
+      },
+      "negative": {
+        "en": "After a hard season it is easy to judge everything by the losses, so you fold the club just as the few who stayed were ready to rebuild it."
+      },
+      "advice": {
+        "en": "Ask each remaining player what kept them coming, and plan next season around those reasons rather than around the players who left."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship was partly self-made; the club stopped recruiting years ago. Count that honestly before you blame the landlord."
+        },
+        "second": {
+          "en": "You cannot decide what to do next and keep postponing the end-of-season meeting. Set a date now, with three options on the table."
+        },
+        "both": {
+          "en": "Nobody admits how bad the season was and nobody plans, and the club drifts into summer. A barbecue for the remaining players would get people talking honestly."
+        }
+      },
+      "jungian": {
+        "en": "All season you played the hero, the figure who carries the tribe through the dark and does not put the load down. Eleven tired players kept turning up partly because you did. Taking stock in May is the hero's harder task: setting the club down long enough to see which plans are its own and which are your pride, so next season is built on what the club needs."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "pents05",
+      "title": {
+        "en": "Six months in a new town"
+      },
+      "keywords": {
+        "en": [
+          "Reviewing a big move",
+          "The budget does not stretch",
+          "Feeling shut out",
+          "A neighbour's open invitation"
+        ]
+      },
+      "summary": {
+        "en": "You moved to Leeds for a promotion and promised yourself an honest review after six months. Sitting down with the numbers, you see that rent ate the raise, the weekends have been empty and the job is fine but no more. It feels like hardship, though your neighbour has invited you to her quiz team three times and you have said no each time."
+      },
+      "negative": {
+        "en": "Taking stock in a low mood can turn every fact into proof of failure, so you miss the small offers of company that are already on your doorstep."
+      },
+      "advice": {
+        "en": "Say yes to the next quiz night, and redo the budget with a friend who knows the city before you decide anything about the move."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never actually reviewed the move; you have been brooding instead. Write down the real figures and the real feelings, separately."
+        },
+        "second": {
+          "en": "Money is tight rather than short, and the loneliness is the bigger lack. Treat them as two problems and start with the people."
+        },
+        "both": {
+          "en": "You avoid the numbers and avoid people, and the months drift. One evening out this week, anywhere, would start to change the picture."
+        }
+      },
+      "jungian": {
+        "en": "After a move, the introversion of libido, attention turning inward, is natural: you are adjusting. When it goes on too long, it becomes a circle of solitary weighing that confirms its own gloom. Letting some of that attention go outward, to one quiz team or one neighbour, is what gives the review new facts to work with."
+      }
+    }
+  ]
+}

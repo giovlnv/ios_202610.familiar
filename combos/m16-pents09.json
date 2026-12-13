@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents09",
+      "title": {
+        "en": "Your own hours at last"
+      },
+      "keywords": {
+        "en": [
+          "Falling out with the family firm",
+          "Independence after the blow",
+          "A life built carefully alone",
+          "Discipline that steadies you"
+        ]
+      },
+      "summary": {
+        "en": "A public row at the family firm ends with you clearing your desk in front of your uncle. Within a year you are working for yourself from a small flat, setting your own hours and tending a balcony of herbs. The break you dreaded turns into a self-reliance that suits you better than the old place ever did."
+      },
+      "negative": {
+        "en": "Independence can become a wall. After the blow, you build a life so self-contained that nobody from the old world is allowed back in, even those who stood by you."
+      },
+      "advice": {
+        "en": "Keep the routines that steady you, and send one message to someone from before who was on your side."
+      },
+      "reversed": {
+        "first": {
+          "en": "The break is quiet and internal: you stay at the firm but stop believing in it. The independent life is there in plans and spreadsheets, waiting for you to admit you have already left in spirit."
+        },
+        "second": {
+          "en": "Your freedom arrives with no shape to the days, so discipline slips and projects get started and dropped. A few fixed working hours would let the new life grow."
+        },
+        "both": {
+          "en": "You neither break away nor build anything of your own, and the comfort you have is borrowed. Start one piece of your own work, however small, on your own time."
+        }
+      },
+      "jungian": {
+        "en": "An ego that has lived inside a family role can mistake the role for the self. A sudden rupture throws it out, and individuation, becoming a separate whole person, starts in earnest. The steady self-made life is its outer sign. Its shadow is a self-sufficiency that never lets anyone close enough to matter again."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "m16",
+      "title": {
+        "en": "The adviser was lying"
+      },
+      "keywords": {
+        "en": [
+          "A comfortable, self-made life",
+          "Trusting the wrong steward",
+          "The deception surfaces",
+          "Security rebuilt on truth"
+        ]
+      },
+      "summary": {
+        "en": "You built your comfort carefully: a paid-off flat, a pension, a garden you love. For years an adviser managed the investments while you enjoyed the result. When a letter reveals the figures he sent you were invented, the calm life you made is shaken from below by something you never checked."
+      },
+      "negative": {
+        "en": "Pride in what you built stops you looking closely at who else had their hands on it. The shock turns into self-blame instead of action."
+      },
+      "advice": {
+        "en": "Go through your money and papers yourself this month, line by line. Ask for proof, not reassurance, from anyone who handles them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The comfort is already slipping: discipline has lapsed, bills pile up unopened. When the deception surfaces, it finds a life with its guard already down."
+        },
+        "second": {
+          "en": "The deception comes out slowly or only in part, so you can still dismiss it. Follow up the small inconsistency before it becomes a large one."
+        },
+        "both": {
+          "en": "You stop tending your affairs and the truth stays buried, which leaves you comfortable and exposed. Open the envelopes you have been avoiding this week."
+        }
+      },
+      "jungian": {
+        "en": "Comfort can lull the ego into handing its watchfulness to someone else. Jung saw that what we refuse to look at often comes back to us from outside, in the shape of a betrayal. Its gift is a sharper, more grown-up relationship with money and trust. Its shadow is cynicism, deciding that no one can ever be relied on again."
+      }
+    }
+  ]
+}

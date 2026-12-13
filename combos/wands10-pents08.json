@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands10",
+    "pents08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands10",
+      "second": "pents08",
+      "title": {
+        "en": "One chair at a time"
+      },
+      "keywords": {
+        "en": [
+          "Swamped by orders",
+          "Rushing every job",
+          "Slowing down to do it well",
+          "Pride in the detail"
+        ]
+      },
+      "summary": {
+        "en": "Your upholstery business took off after a magazine feature, and for a year you have rushed chairs out of the door to keep up with the list. A customer, Mrs Adebayo, returns a wing chair with a crooked seam and a polite note. It stings, and you decide to take fewer orders and do each one properly again."
+      },
+      "negative": {
+        "en": "Cutting the order list can feel like failing the business. If you slow down without telling customers why, they may think you have lost interest."
+      },
+      "advice": {
+        "en": "Close the waiting list for two months and finish the current orders with care. Ring Mrs Adebayo and fix her chair yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "Being in demand flattered you more than the work did, and you said yes to every order to stay in the magazine's glow. Ask which chairs you actually enjoyed."
+        },
+        "second": {
+          "en": "You slow down, but the care turns into fussing, and each chair takes three times as long. Set a fair time for each job and keep to it."
+        },
+        "both": {
+          "en": "Complaints keep coming and you answer each one by rushing harder. Turn down two new orders this week and spend the time on one chair you are proud of."
+        }
+      },
+      "jungian": {
+        "en": "Sensation, one of the four functions, is the one that loves texture, seam and stitch. Under pressure it was pushed aside by the need to keep up, and the crooked seam is sensation protesting. Giving it back its place at the bench returns you to the pleasure that started the business."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "wands10",
+      "title": {
+        "en": "Diligence that turned into overload"
+      },
+      "keywords": {
+        "en": [
+          "A love of careful work",
+          "Taking on more and more",
+          "Every detail must be perfect",
+          "When craft becomes weight"
+        ]
+      },
+      "summary": {
+        "en": "You have always loved careful work, and at the library you are known for the beautiful archive catalogue you built. Now the head librarian keeps giving you more: digitising photos, training volunteers, writing grant bids. Each task you do perfectly, and the list keeps growing until the craft you loved feels like a weight."
+      },
+      "negative": {
+        "en": "Being reliable can make you a magnet for extra work. If you keep doing everything to the same high standard, you will run out of hours and start to resent the job you loved."
+      },
+      "advice": {
+        "en": "Tell the head librarian which two tasks you want to keep doing well. Ask for the grant bids to go to someone else."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your care over details has become a way to be indispensable rather than a pleasure. Notice which part of the work you would do for free."
+        },
+        "second": {
+          "en": "You drop everything abruptly when you cannot cope, and the archive stalls. Hand tasks back one at a time with clear notes."
+        },
+        "both": {
+          "en": "The work has lost its meaning and the list keeps growing. Spend Friday afternoon on the catalogue alone, the task you first loved."
+        }
+      },
+      "jungian": {
+        "en": "The shadow holds what we refuse to be, and for someone known for beautiful work it holds the sloppy, the half-done, the good enough. Because you cannot bear to be that person, every new task gets the archive standard, and the list grows. Letting one grant bid go out merely adequate is a small meeting with that shadow, and it gives you back the hours for the catalogue."
+      }
+    }
+  ]
+}

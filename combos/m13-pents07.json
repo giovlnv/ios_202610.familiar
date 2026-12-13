@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "pents07",
+      "title": {
+        "en": "Counting what the ending left"
+      },
+      "keywords": {
+        "en": [
+          "Taking stock after a loss",
+          "What is still growing",
+          "Gathering the ripe part",
+          "A pause before replanting"
+        ]
+      },
+      "summary": {
+        "en": "The shop has closed, the band has split, or the long contract has run out. Once the shock settles, you walk the ground and count what survived it, the clients who stayed, the skills you kept, the savings that held. The ending turns into an honest appraisal of what is worth planting again."
+      },
+      "negative": {
+        "en": "The appraisal can become a hiding place. You keep reviewing the figures from the old venture because deciding what to grow next feels like a second loss."
+      },
+      "advice": {
+        "en": "Write two lists this week, what the ending took and what it left you. Pick one thing from the second list and give it a first hour of work."
+      },
+      "reversed": {
+        "first": {
+          "en": "Part of you still refuses the loss, so the stock-taking is lopsided. You count only the damage and miss the client or friend who is still there."
+        },
+        "second": {
+          "en": "You accept that it is over, but you will not look at the results yet. The accounts stay unopened, and the next season gets planned on guesswork."
+        },
+        "both": {
+          "en": "Nobody counts anything and the old thing lingers, so the months drift. Set a date to sit down with the real numbers; seeing them usually makes letting go easier."
+        }
+      },
+      "jungian": {
+        "en": "Jung called the first, dark stage of inner change the nigredo, when an old form breaks down and nothing new is visible yet. Here a person sits in that dark stage with a notebook, sorting the ruins for seed. The gift is patience that turns loss into material. The shadow is lingering in the ashes, reviewing the end so often that nothing new is ever planted."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "m13",
+      "title": {
+        "en": "The appraisal that calls time"
+      },
+      "keywords": {
+        "en": [
+          "Results that say stop",
+          "Honest figures, hard choice",
+          "Pruning after the review",
+          "The season is over"
+        ]
+      },
+      "summary": {
+        "en": "You pause to look at years of effort: the allotment, the side business, a friendship you keep watering. The review is calm, but the answer is plain: this has given what it can. What follows is a decision to end it on purpose, closing the shop or the plot so the time and money can go somewhere alive."
+      },
+      "negative": {
+        "en": "Dragging out the review delays the ending until it happens badly. The plot goes to weeds or the business loses money for another year because nobody wanted to say the word."
+      },
+      "advice": {
+        "en": "Set one clear test for the project, a figure or a date, and honour the result. If it fails, close it cleanly and thank what it taught you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The review is skipped or rushed, so the ending comes as a surprise. You find out the side business is finished from the bank statement rather than from your own eyes."
+        },
+        "second": {
+          "en": "The figures are clear, but you cannot bring yourself to stop. You keep paying for the stall and turning up out of habit, long after the reason has gone."
+        },
+        "both": {
+          "en": "The review never happens and the decision never comes, so the old project sits half alive. Ask someone outside it to look at the numbers with you; another pair of eyes makes the call easier."
+        }
+      },
+      "jungian": {
+        "en": "Enantiodromia is Jung's word for anything pushed far enough turning into its opposite. Patient tending, carried on past its season, becomes a way of avoiding change, and the honest review is what reverses it. The gift is the maturity to stop at the right moment. The shadow is pride in endurance, carrying on with dead work because quitting feels like failure."
+      }
+    }
+  ]
+}

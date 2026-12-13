@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords06",
+    "swords07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords06",
+      "second": "swords07",
+      "title": {
+        "en": "The tractor sale nobody knew"
+      },
+      "keywords": {
+        "en": [
+          "Moving your father",
+          "The farmhouse emptied",
+          "A sale kept quiet",
+          "Sparing your siblings"
+        ]
+      },
+      "summary": {
+        "en": "You have steered your father's move from the farmhouse to a flat in town, and it went more calmly than anyone expected. Now, with the house empty, you start arranging the sale of the old tractor and tools on your own, telling your brother and sister nothing. You say it is to spare them the hassle, but the plan is entirely yours."
+      },
+      "negative": {
+        "en": "Acting alone after a shared transition can look like taking control of what is not only yours. If your siblings hear about the sale from a neighbour, the calm of the move will be forgotten."
+      },
+      "advice": {
+        "en": "Send your siblings the list of what you plan to sell and the prices, and ask if either wants anything kept before you call a dealer."
+      },
+      "reversed": {
+        "first": {
+          "en": "The move was rougher than it looked; your father still asks when he is going home. Attend to him first, and let the sale wait a month."
+        },
+        "second": {
+          "en": "The private plan stalls: you take photos of the tools but never list them, unsure if you have the right. Raise it at the next family call and decide together."
+        },
+        "both": {
+          "en": "The farmhouse sits empty and the tools rust while you wait for someone else to act. Book one Saturday with your brother to sort the barn side by side."
+        }
+      },
+      "jungian": {
+        "en": "A smooth passage can leave the person who managed it feeling they own what comes next. The hero who carried the family through the move now wants to finish the job alone, and that is where cunning creeps in. Sharing the list lets the work stay a family act instead of a quiet seizure."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "swords06",
+      "title": {
+        "en": "A secret audition"
+      },
+      "keywords": {
+        "en": [
+          "An audition told to no one",
+          "A place at drama school",
+          "Breaking the news",
+          "Leaving the office calmly"
+        ]
+      },
+      "summary": {
+        "en": "Without telling anyone, you auditioned for a drama school at thirty-eight, and a letter offering you a place has arrived. Now the secret has to become a crossing: telling your partner, working out the fees, giving notice at the insurance office. You feel calm about the change, but the people around you are hearing it all at once."
+      },
+      "negative": {
+        "en": "A plan hatched alone can leave hurt behind. If you treat the change as purely practical, your partner may feel they were never part of the decision."
+      },
+      "advice": {
+        "en": "Tell your partner before anyone else, at home and without hurry, and give them room to ask every question about the money."
+      },
+      "reversed": {
+        "first": {
+          "en": "The secrecy was less strategic than fearful; you did not want to be talked out of it. Admit that to the people you tell."
+        },
+        "second": {
+          "en": "Fees, forms and notice periods crowd out any feeling about what you are leaving. Give yourself one evening to say goodbye to the person who sold insurance for fifteen years."
+        },
+        "both": {
+          "en": "Word of the audition leaks before you tell anyone, and the plan stalls in guilt and awkward calls. Sit down with your partner, explain why you kept it quiet, and set the start date together."
+        }
+      },
+      "jungian": {
+        "en": "A plan made alone protects a wish from other people's doubts, which is sometimes necessary. Fifteen sensible years built up a compensation: the more the office asked you to be careful, the louder the part of you that wanted a stage. Telling people properly now lets that part come out in daylight, carrying their blessing rather than their shock."
+      }
+    }
+  ]
+}

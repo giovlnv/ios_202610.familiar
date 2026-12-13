@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "cups12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "cups12",
+      "title": {
+        "en": "A proposal for Paris"
+      },
+      "keywords": {
+        "en": [
+          "Celebration",
+          "A romantic gesture",
+          "Friends involved",
+          "Love in public"
+        ]
+      },
+      "summary": {
+        "en": "At your best friend's thirtieth birthday, her shy flatmate stands up and asks her, in front of everyone, to come with him to Paris for the weekend. The whole room cheers, and you find yourself caught up in the romance, hugging strangers. The friendship circle becomes the stage for a love story."
+      },
+      "negative": {
+        "en": "A public romantic gesture can put pressure on the person receiving it. If she feels she cannot say no in front of everyone, the joy may be hollow."
+      },
+      "advice": {
+        "en": "Find her later in the kitchen and ask quietly how she really feels about Paris."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration is more about the crowd's excitement than about her. Make sure her voice is heard."
+        },
+        "second": {
+          "en": "The romantic gesture is charming but impulsive, and he has not thought through the details. Let them sort it out between themselves."
+        },
+        "both": {
+          "en": "The moment falls flat and the party feels awkward for everyone, the flatmate most of all. Change the music, cut the cake and move the evening on."
+        }
+      },
+      "jungian": {
+        "en": "Love in public can carry the weight of the group's hopes, as if the friends were living a romance through the couple. The psyche of a group often projects its longings onto a pair. Letting the couple find their own way, beyond the cheers, gives the love a chance to be their own."
+      }
+    },
+    {
+      "first": "cups12",
+      "second": "cups03",
+      "title": {
+        "en": "A romantic brings friends together"
+      },
+      "keywords": {
+        "en": [
+          "Charm",
+          "Invitation",
+          "Gathering people",
+          "Joy shared"
+        ]
+      },
+      "summary": {
+        "en": "You have always been the romantic in your group, the one who plans surprise picnics and writes long birthday cards. This year you organise a midsummer supper for twenty friends in a borrowed barn, with candles and folk music, and for one night everyone feels part of something lovely."
+      },
+      "negative": {
+        "en": "A romantic host can try too hard to make every moment perfect. If you spend the evening fussing over details, you may miss the joy you created."
+      },
+      "advice": {
+        "en": "Let one friend take charge of the food, and spend the evening at the table."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your gestures have been partly a way of being loved. Notice how much you need the thanks."
+        },
+        "second": {
+          "en": "The supper is lovely but some friends feel it was a show. Ask for their honest feedback."
+        },
+        "both": {
+          "en": "The supper never happens, the barn is let to someone else and the group drifts. Plan something smaller, just for six."
+        }
+      },
+      "jungian": {
+        "en": "The romantic gathers people around beauty and feeling, and a group can be renewed by that. The risk is that the gatherer stays outside the circle, organising rather than belonging. Sitting down at the table lets the romantic be part of what was made, a guest at their own party."
+      }
+    }
+  ]
+}

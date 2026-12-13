@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords01",
+    "swords14"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords01",
+      "second": "swords14",
+      "title": {
+        "en": "Clarity given authority"
+      },
+      "keywords": {
+        "en": [
+          "Clear thinking",
+          "Fair judgement",
+          "Responsibility",
+          "Using power well"
+        ]
+      },
+      "summary": {
+        "en": "As the newest member of a housing association board, you see at your first meeting that the repairs budget is being quietly diverted to the chief executive's pet project. The figures are plain. Within a year you are elected chair, and your first act is a transparent review of every budget line, with tenants invited to see the results."
+      },
+      "negative": {
+        "en": "Gaining authority on the strength of being right can make you rigid. You might treat every disagreement on the board as a challenge to your integrity."
+      },
+      "advice": {
+        "en": "Publish the review, invite challenge to your own decisions as well, and keep a tenant on every finance subcommittee."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your first clarity was sharper than the facts, and part of the diversion had been approved years earlier. Acknowledge that publicly."
+        },
+        "second": {
+          "en": "Authority makes you controlling, and you start overruling board members on small things. Let others lead where they know more."
+        },
+        "both": {
+          "en": "The insight never reaches the board, and the budget problem continues for another year. Writing a short, factual note to the chair would set things in motion."
+        }
+      },
+      "jungian": {
+        "en": "Clear thinking that rises into authority carries the archetype of the just ruler, the one who sees truly and judges fairly. Its dark twin is the tyrant who mistakes clarity for the right to command. Inviting challenge, even to your own decisions, keeps the ruler honest and the power in service of the tenants rather than of your reputation for being right."
+      }
+    },
+    {
+      "first": "swords14",
+      "second": "swords01",
+      "title": {
+        "en": "Authority meets a fresh truth"
+      },
+      "keywords": {
+        "en": [
+          "Established power",
+          "Fixed judgement",
+          "A new insight",
+          "Changing your mind"
+        ]
+      },
+      "summary": {
+        "en": "Twenty years as a senior partner at an engineering practice have made you known for confident decisions. When a graduate engineer shows you calculations proving that your preferred design for a new footbridge is less safe than her alternative, your first instinct is to dismiss her. Instead you go through her figures overnight and, in the morning, tell the whole team that she is right."
+      },
+      "negative": {
+        "en": "Admitting a mistake as an authority can feel like a loss of standing. You might overcompensate by deferring to the graduate on everything."
+      },
+      "advice": {
+        "en": "Thank her publicly, adopt her design, and keep using your experience to check her work as you would anyone's."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your authority has hardened into habit, and you came within a night of dismissing a better design. Look at where else in the practice you have stopped listening to junior staff."
+        },
+        "second": {
+          "en": "The figures are clear, but you resist them for a week, unwilling to lose face in front of the team. Ask an outside reviewer to check both designs and let the numbers decide."
+        },
+        "both": {
+          "en": "The graduate's calculations sit unread in your inbox, and the weaker design moves towards planning. Booking an hour with her to go through the figures together would catch the error before it is built."
+        }
+      },
+      "jungian": {
+        "en": "Authority grounded in experience can become a fortress against new ideas. A clear insight from a junior challenges the part of you that rules by precedent and reputation. Accepting it is a small enantiodromia, certainty turning into openness, and it shows the team that real authority serves the truth of the bridge rather than the status of the person who drew it."
+      }
+    }
+  ]
+}

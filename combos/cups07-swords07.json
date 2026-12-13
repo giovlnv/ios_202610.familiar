@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups07",
+    "swords07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups07",
+      "second": "swords07",
+      "title": {
+        "en": "Secret plans in many directions"
+      },
+      "keywords": {
+        "en": [
+          "Hidden wishes",
+          "Scheming",
+          "Overreaching",
+          "Choosing openly"
+        ]
+      },
+      "summary": {
+        "en": "Without telling your manager, you are quietly applying to five different companies, and each interview spins a new fantasy of a better life. You have started telling slightly different stories to each employer. The secrecy that felt clever now leaves you unsure which version of yourself is true."
+      },
+      "negative": {
+        "en": "Hidden plans multiply lies. If two interviewers compare notes or your manager hears, you may lose trust you cannot easily rebuild."
+      },
+      "advice": {
+        "en": "Pick the two applications that match what you actually want and withdraw the others politely."
+      },
+      "reversed": {
+        "first": {
+          "en": "The plans were vague from the start, and the secrecy is covering for confusion. Talk openly with a mentor about what you want."
+        },
+        "second": {
+          "en": "You dream openly but do not want to scheme, so you stall. A careful plan is not deceit; you can be strategic and honest."
+        },
+        "both": {
+          "en": "Scheming and dreaming both stop; you stay in the job and stew. One honest talk with your manager could open a path you had not seen."
+        }
+      },
+      "jungian": {
+        "en": "Secrecy can serve the ego's wish to keep every option open, but it splits the personality into roles that do not meet. Each interview asks for a slightly different you, and the roles stop meeting in the middle. Fragmentation of this kind tires the ego, which has to remember who it told what. Choosing fewer paths lets you become one self again, with one story you can tell anyone."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "cups07",
+      "title": {
+        "en": "Clever escape, cloudy aims"
+      },
+      "keywords": {
+        "en": [
+          "A quiet getaway",
+          "Strategy",
+          "Daydreams",
+          "Which way now"
+        ]
+      },
+      "summary": {
+        "en": "You slip out of a shared flat that had become tense, arranging the move secretly so there would be no arguments. It works. But now, in a room of your own, you realise you never planned beyond the escape, and you drift among ideas of where to live and what to do next."
+      },
+      "negative": {
+        "en": "A neat getaway can leave the real question untouched. You may repeat the same pattern of quiet escape in the next place."
+      },
+      "advice": {
+        "en": "Write a short letter to your old flatmates explaining why you left, then make a plan for the next six months."
+      },
+      "reversed": {
+        "first": {
+          "en": "The escape was clumsy, and some of the fallout follows you. Address it rather than dreaming it away."
+        },
+        "second": {
+          "en": "You got away cleanly, but the next home exists only in perfect pictures, and every real flat you view falls short. Pick one that is good enough for a year."
+        },
+        "both": {
+          "en": "The move unravels and plans stay murky. A frank talk with someone you trust would clear both."
+        }
+      },
+      "jungian": {
+        "en": "Quiet cunning that avoids every argument tends to swing into its opposite: once the escape succeeds, the planning mind goes slack and drifting takes over. That swing between opposites is called enantiodromia. You steady it by bringing a little of the old strategy to the new question of where you want to live, and for how long."
+      }
+    }
+  ]
+}

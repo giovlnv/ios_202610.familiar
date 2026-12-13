@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "swords12",
+      "title": {
+        "en": "Hope with its sleeves rolled up"
+      },
+      "keywords": {
+        "en": [
+          "A cause worth fighting for",
+          "Hope turned into a campaign",
+          "Charging at the council",
+          "Conviction that overruns"
+        ]
+      },
+      "summary": {
+        "en": "Hearing that the local library could close, you feel a surge of hope that the town can save it. Within a week you have started a petition, emailed every councillor and booked a slot at the next meeting. You argue fast and well, and people sign, but you are also starting to snap at anyone who doubts the plan."
+      },
+      "negative": {
+        "en": "A good cause can turn into a crusade. If you treat doubters as enemies, you lose the very neighbours you need on your side."
+      },
+      "advice": {
+        "en": "Keep the drive and add one listening meeting. Ask the doubters what would make them sign, and use what they say."
+      },
+      "reversed": {
+        "first": {
+          "en": "The cause becomes about you and about being the one who saved it. Let someone else speak at the meeting, and notice how that feels."
+        },
+        "second": {
+          "en": "The push stalls even though the hope is there, and the petition sits half-signed. Pick three dates and keep them before starting anything new."
+        },
+        "both": {
+          "en": "Discouraged and scattered, you drop the campaign after one email. Give it one more clear action: deliver the signatures you already have."
+        }
+      },
+      "jungian": {
+        "en": "The hero is the archetype of the one who rides out to save something. Hope can call him up, and he brings courage and speed. His shadow is fanaticism: a hero needs a dragon, so he starts seeing dragons in anyone who disagrees. A person who knows this keeps the courage and checks who the real opponent is."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m17",
+      "title": {
+        "en": "After the dash to the deadline"
+      },
+      "keywords": {
+        "en": [
+          "Months at full speed",
+          "Handing it in",
+          "Slowing down to feel",
+          "Pride without armour"
+        ]
+      },
+      "summary": {
+        "en": "For six months you charged at your dissertation, working nights, arguing with your supervisor and cutting out anything that slowed you down. The day you hand it in, the urgency drains out of you. You sleep, call friends you neglected, and find yourself quietly hopeful about what comes next."
+      },
+      "negative": {
+        "en": "After a sprint, stopping can feel empty. You look for the next thing to charge at instead of letting the rest do its work."
+      },
+      "advice": {
+        "en": "Take a full week with no new goal. Apologise to one person you were short with during the rush."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rush ended in a crash, a late hand-in or a row with your supervisor. Hope comes more slowly because there is some repair to do first."
+        },
+        "second": {
+          "en": "The work is done, but you feel flat and drained instead of hopeful. That is normal after so much drive; let your body catch up."
+        },
+        "both": {
+          "en": "Burnt out and still restless, you can neither rest nor start again. Go for a long walk without your phone and take nothing else on until you are back."
+        }
+      },
+      "jungian": {
+        "en": "A long charge runs on outward will, all attention pointed at the target. When the target is reached, libido, the life interest, has nowhere to go and swings inwards, which can feel like emptiness. Allowed, that swing becomes reflection and fresh hope. Resisted, it turns into a hunt for the next battle."
+      }
+    }
+  ]
+}

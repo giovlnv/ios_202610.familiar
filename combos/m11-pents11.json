@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "pents11",
+      "title": {
+        "en": "A clear lesson, a new skill"
+      },
+      "keywords": {
+        "en": [
+          "Learning from honest mistakes",
+          "Fair feedback, fresh study",
+          "A student after the verdict",
+          "Starting again properly"
+        ]
+      },
+      "summary": {
+        "en": "An honest look at a mistake comes first: you failed an exam, botched a project, or lost money through ignorance. Instead of hiding, you start learning properly, signing up for a course, reading the manual, asking someone who knows. The fair reckoning becomes the start of a real skill."
+      },
+      "negative": {
+        "en": "Studying out of guilt rather than interest drains the work. You learn to prove a point and lose the curiosity that makes learning stick."
+      },
+      "advice": {
+        "en": "Choose one practical skill that would have prevented the mistake. Book a class or find a tutor this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "Avoid looking at the mistake and the new learning lacks focus. Face it first; it shows what to learn."
+        },
+        "second": {
+          "en": "The lesson is clear, but you are slow to start. Begin with fifteen minutes a day."
+        },
+        "both": {
+          "en": "You stop reflecting and stop studying. Write down one thing you want to understand better and look for one resource today."
+        }
+      },
+      "jungian": {
+        "en": "The inner student, the curious and humble part of the psyche, often appears after a fair reckoning. The gift is learning from mistakes without shame. The shadow is the inner judge who keeps you studying forever, never feeling qualified enough to act on what you have learnt."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m11",
+      "title": {
+        "en": "A student meets the review"
+      },
+      "keywords": {
+        "en": [
+          "Learning under assessment",
+          "Fair grades, honest effort",
+          "Apprentice put to the test",
+          "Practice judged fairly"
+        ]
+      },
+      "summary": {
+        "en": "Study comes first: you are learning a trade, training as a nurse, saving towards a certification. Then the assessment comes, an exam, a probation review, feedback from a mentor. The result reflects your effort, and you learn where to focus next."
+      },
+      "negative": {
+        "en": "Fear of the review grows until you avoid it altogether. You keep studying but never take the test."
+      },
+      "advice": {
+        "en": "Book the exam or assessment now. Prepare honestly and accept the result as a guide."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your studies were patchy, so the review is disappointing. Use it to build a clear plan."
+        },
+        "second": {
+          "en": "The learning is solid, but results are slow to come. Keep practising while you wait for results."
+        },
+        "both": {
+          "en": "Without a test in sight, study drifts. Set a date for a practice test; seeing your level clearly gets you moving."
+        }
+      },
+      "jungian": {
+        "en": "The ego needs feedback from the outer world to grow. A fair assessment gives the student honest information. The gift is growth based on reality. Fear of being judged is the danger, since it can keep the student from ever stepping into the role of practitioner."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups08",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups08",
+      "second": "pents03",
+      "title": {
+        "en": "From solo desk to workbench"
+      },
+      "keywords": {
+        "en": [
+          "Walking away",
+          "Seeking meaning",
+          "A shared craft",
+          "Belonging in work"
+        ]
+      },
+      "summary": {
+        "en": "For years you worked alone as a freelance web designer, earning well and talking to nobody. This year you close the business and join a small studio restoring stained-glass windows, where three people share one workbench and argue happily about colour. The pay is lower; the mornings are better."
+      },
+      "negative": {
+        "en": "Joining a team after years alone can make you defer to everyone. You may lose your own eye in your eagerness to belong."
+      },
+      "advice": {
+        "en": "Bring one idea of your own to the bench each week, even a small one, and see how it is received."
+      },
+      "reversed": {
+        "first": {
+          "en": "Loneliness, more than search, took you to the studio, and the team becomes a refuge rather than a calling. Ask whether the glass itself moves you."
+        },
+        "second": {
+          "en": "The team is there, but you hang back, used to working alone. Ask for help with one task and accept it."
+        },
+        "both": {
+          "en": "Stuck between missing your old freedom and doubting the studio, you let the months pass uneasily. Speak to the studio's founder about what role you could grow into."
+        }
+      },
+      "jungian": {
+        "en": "Leaving a solitary life for shared work is a move from introversion towards relationship. The studio offers a vessel, a group where individual skill becomes part of something larger. The search for meaning finds an answer not in a solitary vision but in work done together."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "cups08",
+      "title": {
+        "en": "Good teamwork, a quiet goodbye"
+      },
+      "keywords": {
+        "en": [
+          "A team at its best",
+          "Skill recognised",
+          "Restlessness without a grievance",
+          "Leaving a good thing well"
+        ]
+      },
+      "summary": {
+        "en": "Your team at a small architecture practice is the best you have known: skilled, generous, proud of each building. You helped make it that way. Yet after six years a pull grows to design something entirely your own, a single house from the ground up, and saying so aloud feels like ingratitude towards people who did nothing wrong."
+      },
+      "negative": {
+        "en": "With no grievance to point to, you may wait for one to appear and start finding fault with colleagues you love. That would spoil the very thing you are proud of."
+      },
+      "advice": {
+        "en": "Raise the pull honestly with your team leader, and ask to design one small house inside the practice before you decide anything."
+      },
+      "reversed": {
+        "first": {
+          "en": "The team is less solid than it looks from inside, and some of your restlessness is unease about its future. Name what worries you before you decide anything about yourself."
+        },
+        "second": {
+          "en": "The pull is real, but you cannot bear to disappoint such good people, and every year you promise yourself next year. Sketch the house you want on your own evenings and see whether the wish grows or fades."
+        },
+        "both": {
+          "en": "Guilt keeps you in place and the pull goes quiet, leaving a flatness in the work. An evening with a former colleague who left on good terms would show you how it can be done."
+        }
+      },
+      "jungian": {
+        "en": "Leaving something good is one of the hardest departures, because the ego has no grievance to lean on. Individuation, the lifelong work of becoming the whole of who you are, sometimes asks for growth beyond a happy situation. Seen this way, the restlessness is development rather than ingratitude, and going slowly and generously lets the team keep what you built together."
+      }
+    }
+  ]
+}

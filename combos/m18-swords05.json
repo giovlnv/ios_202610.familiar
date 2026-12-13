@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "swords05",
+      "title": {
+        "en": "Suspicion that costs you the round"
+      },
+      "keywords": {
+        "en": [
+          "Office rumours fed by fear",
+          "Acting on a hunch",
+          "A loss of standing",
+          "Promises with nothing behind them"
+        ]
+      },
+      "summary": {
+        "en": "For weeks you have lain awake convinced your manager plans to replace you, building a whole story from a closed door and a short email. Acting on that fear, you confront her in a meeting and lose face badly when the rumour turns out to be false. The lesson is bitter but useful: check what you know before you fight."
+      },
+      "negative": {
+        "en": "Shame after the scene can feed the same fear that caused it. When you start believing reassurance from a colleague who just wants you on their side, empty promises replace the facts again."
+      },
+      "advice": {
+        "en": "Apologise briefly to your manager, without a long explanation. Next time a worry grows, put one factual question to the person concerned before forming a view."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fear stays private and never reaches the meeting, so the loss happens inside: you quietly withdraw from projects you once wanted. Share one concern with a trusted colleague and test it against the facts."
+        },
+        "second": {
+          "en": "The suspicion is there, but the clash is avoided or only half lost. You come away embarrassed rather than beaten, which is a cheaper lesson; take it now instead of holding out for a bigger fall."
+        },
+        "both": {
+          "en": "Moods and old defeats keep you guarded and silent, and nothing moves at work. Request a short one-to-one about your role next week; a plain conversation dissolves more fear than another night of guessing."
+        }
+      },
+      "jungian": {
+        "en": "Projection means seeing your own unacknowledged material in someone else. Your fear of being replaced, an old doubt about your worth, is cast onto your manager until she looks like a plotter. The public defeat is painful, yet it returns the projection to its owner: the doubt was yours, and now you can work on it directly."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m18",
+      "title": {
+        "en": "Failed test, found rhythm"
+      },
+      "keywords": {
+        "en": [
+          "Learning from a failed test",
+          "Honest review of mistakes",
+          "Studying to your own rhythm",
+          "Instinct as a teacher"
+        ]
+      },
+      "summary": {
+        "en": "You failed your driving theory test last month and, instead of hiding it, you went through every wrong answer until you understood why. That clear look shows something unexpected: you learn best late in the evening, in short bursts, trusting your gut on the patterns. The next round of study follows your own rhythm rather than the timetable your brother swore by."
+      },
+      "negative": {
+        "en": "Analysing a defeat can slide into telling yourself half the story. If you blame only the questions and never your cramming, the instinct you follow next time will be the same old panic."
+      },
+      "advice": {
+        "en": "Plan this week's study around the hours when you feel most awake. Run one practice test at that time and note which answers came from instinct."
+      },
+      "reversed": {
+        "first": {
+          "en": "The failure has not been looked at yet; it stings, and you avoid the book. Before following any rhythm, sit down once with the results and read them through calmly."
+        },
+        "second": {
+          "en": "The review was honest, but the new rhythm turns into moodiness: you study only when you feel like it, which is rarely. Keep the evening slot for a fortnight, even when your mood is low."
+        },
+        "both": {
+          "en": "Old failure and restless moods feed each other, and the next attempt keeps sliding. Book the retake now for six weeks ahead; a fixed day gives both your head and your rhythm something to aim at."
+        }
+      },
+      "jungian": {
+        "en": "Compensation is the unconscious balancing a lopsided conscious attitude. Your clear-headed review of the failure was all thinking, and the pull towards rhythm and instinct is the balancing answer, asking you to trust what your body notices about when you learn. Using both, the analysis and the gut, turns a defeat into a method that is truly yours."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "pents12",
+      "title": {
+        "en": "The turn that brings routine"
+      },
+      "keywords": {
+        "en": [
+          "Change settles into habit",
+          "Luck made steady",
+          "After the shift, the work",
+          "Slow hands on a new path"
+        ]
+      },
+      "summary": {
+        "en": "Life moves you somewhere new: a promotion to a role with more admin, a move to a town where you know no one, a baby arriving earlier than planned. You respond by building a steady routine around it, week after week. The change becomes manageable because you keep showing up."
+      },
+      "negative": {
+        "en": "You settle so firmly into the new routine that you stop noticing whether it still suits you, and steadiness turns into autopilot."
+      },
+      "advice": {
+        "en": "Set three dependable habits that support the new situation. Review them in a month and keep only the ones that help."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change you needed is stuck, so you keep a routine that no longer has a purpose. Ask what the plodding is protecting you from."
+        },
+        "second": {
+          "en": "The opening comes but you cannot settle into it; the work feels slow and you resist the daily effort. Stamina, not talent, is what is missing."
+        },
+        "both": {
+          "en": "Nothing changes and nothing gets done. Begin with one boring task you have avoided; finishing it moves you more than waiting for a turn."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the side of the psyche that values order and duration, meets fortune's restless movement here. Answering change with patient routine is a mature move. The gift is staying power. The shadow is rigidity: using routine as a wall against the fact that life will turn again."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m10",
+      "title": {
+        "en": "The steady hand meets the turn"
+      },
+      "keywords": {
+        "en": [
+          "Slow work interrupted",
+          "Reliability under change",
+          "Persistence that must adapt",
+          "When the plan shifts"
+        ]
+      },
+      "summary": {
+        "en": "You are the dependable one, paying off the mortgage on schedule, doing the same solid job each day. Then something shifts outside you, a merger, a new manager, a health scare in the family. Your steadiness is useful, but now it has to adjust to a pace and direction you did not choose."
+      },
+      "negative": {
+        "en": "Refusing to change course because the old plan was sensible leaves you behind. Loyalty to the method blinds you to how much the situation has changed."
+      },
+      "advice": {
+        "en": "Keep your steady habits but revise the plan. Ask what the new situation needs and adjust one step of your routine to fit it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your caution has turned into inertia, so the change catches you unprepared. You stalled before the turn arrived."
+        },
+        "second": {
+          "en": "The shift is coming slowly or quietly. Use your patience to prepare, rather than to deny that anything is changing."
+        },
+        "both": {
+          "en": "Work and circumstances both stand still, and boredom sets in. Try one new approach to an old task; even small change in method lets life start turning again."
+        }
+      },
+      "jungian": {
+        "en": "In Jung's picture the ego needs a stable base, while the Self, the deeper centre, keeps moving it on. When reliable effort meets an outside turn, the ego is asked to stay steady while trusting a larger order. The gift is calm adaptability. Its failing is stubbornness dressed as virtue."
+      }
+    }
+  ]
+}

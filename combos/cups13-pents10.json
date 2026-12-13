@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups13",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups13",
+      "second": "pents10",
+      "title": {
+        "en": "Summers that pass love on"
+      },
+      "keywords": {
+        "en": [
+          "Emotional warmth",
+          "Family heritage",
+          "Belonging",
+          "Passing on love"
+        ]
+      },
+      "summary": {
+        "en": "Every summer you host your large extended family at the old farmhouse your grandparents left you, cooking for twenty and remembering every child's favourite pudding. This year your eldest granddaughter asks you to teach her the family recipes, writing them down in a notebook as you cook together. You realise the love you have poured into these summers is now being handed on."
+      },
+      "negative": {
+        "en": "Being the centre of the family can make you feel that everything depends on you. You might resist handing over any part of the hosting, afraid the gatherings will fade without you."
+      },
+      "advice": {
+        "en": "Teach your granddaughter properly, and let her host one meal next summer with your help."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your warmth has a controlling side, and you find it hard when others do things differently in the kitchen. Let the recipes change a little in new hands."
+        },
+        "second": {
+          "en": "The family legacy feels heavier than it used to, with old tensions about who will inherit the farmhouse. Talk openly about the future before it becomes a quarrel."
+        },
+        "both": {
+          "en": "The summers lose their warmth and the family drifts apart. One small gathering, just a few of you, could revive the tradition gently."
+        }
+      },
+      "jungian": {
+        "en": "A symbol, in the psychological sense, is an image or object that carries more meaning than words can hold. The granddaughter's notebook is such a symbol: recipes on the surface, and underneath, the whole web of summers, quarrels and puddings that made the family. Teaching her shifts your role from carrying the family to handing it on, and lets the love outlast the farmhouse."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "cups13",
+      "title": {
+        "en": "A legacy finds its feeling"
+      },
+      "keywords": {
+        "en": [
+          "Family wealth",
+          "Tradition",
+          "Emotional discovery",
+          "Personal meaning"
+        ]
+      },
+      "summary": {
+        "en": "You inherit your grandfather's antique clock business in Bath, a family firm with a century of history and a loyal clientele. For two years you run it dutifully, feeling like a caretaker of someone else's life. Then a customer brings in a clock her father made in a prisoner-of-war camp, and as you restore it, you understand for the first time why your grandfather loved this work."
+      },
+      "negative": {
+        "en": "Finding personal meaning in an inherited role can make you reluctant to change anything. You might cling to old ways out of loyalty."
+      },
+      "advice": {
+        "en": "Protect what makes the business special, and add something of your own, a new service or a new way of telling the clocks' stories."
+      },
+      "reversed": {
+        "first": {
+          "en": "The legacy weighs on you more than you admit, and the new tenderness is mixed with resentment at the life you did not choose. Say so to someone you trust before it sours the work."
+        },
+        "second": {
+          "en": "The emotion makes you sentimental about the business, and you ignore rising rent and a falling order book. Check the accounts as carefully as you check the clocks."
+        },
+        "both": {
+          "en": "The business runs on duty and the feeling fades again. One customer story a month, written down and shared, would keep it alive."
+        }
+      },
+      "jungian": {
+        "en": "Inheriting a family role can feel like wearing someone else's coat, correct but never quite yours. When feeling enters, through one customer and one clock, the role starts to fit. This is a step in individuation, the slow work of becoming wholly yourself, and here it happens by finding your own path inside the inheritance rather than by walking out of it."
+      }
+    }
+  ]
+}

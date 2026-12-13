@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents06"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents06",
+      "title": {
+        "en": "Asking your parents for a loan"
+      },
+      "keywords": {
+        "en": [
+          "Dread of their disappointment",
+          "A loan given without fuss",
+          "Paid back in loft clearing",
+          "An old fear updated"
+        ]
+      },
+      "summary": {
+        "en": "For weeks you have been anxious about a car repair you cannot afford, picturing your parents' disappointment if you ask. When you finally do, they lend the money without fuss and suggest you pay part of it back by helping clear their loft. The fear of being judged gives way to a fair exchange."
+      },
+      "negative": {
+        "en": "Fear can twist the exchange afterwards. If you feel you owe them more than money, you start avoiding visits, and a simple loan becomes a weight."
+      },
+      "advice": {
+        "en": "Agree a repayment plan in writing, however small. Then visit for an ordinary Sunday, not to talk about money."
+      },
+      "reversed": {
+        "first": {
+          "en": "Without facing the fear, you take the help with resentment or in secret. Tell your parents honestly how it felt to ask."
+        },
+        "second": {
+          "en": "Asking goes better than feared, but the exchange comes out uneven: they give with strings, or you refuse to take enough. Ask for the full amount you need."
+        },
+        "both": {
+          "en": "You keep the worry private and never ask for help, so the car sits in the drive. Ring the garage for a quote today, then decide who to ask."
+        }
+      },
+      "jungian": {
+        "en": "Asking for help confronts the persona, the self-sufficient adult we show the world. The fear of a parent's judgement often belongs to an earlier age, a child's sense of having to earn care. When the exchange actually happens, that old picture meets a more generous reality, and the ego can update it."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "m18",
+      "title": {
+        "en": "When helping a friend turns murky"
+      },
+      "keywords": {
+        "en": [
+          "Rent covered twice",
+          "Unclear where it goes",
+          "Keeping silent score",
+          "Terms said out loud"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have helped a friend through a hard patch, covering her rent twice and buying the shopping when she was short. Lately the help feels murky: she is vague about where the money goes, you feel used and then guilty for feeling it, and neither of you says anything. Generosity without clear terms has drifted into unease."
+      },
+      "negative": {
+        "en": "Silence lets resentment grow on your side and shame on hers. Giving while privately keeping score damages the friendship more than a kind refusal would."
+      },
+      "advice": {
+        "en": "Decide what you can give freely and say it out loud. Ask her, gently, how things are going now."
+      },
+      "reversed": {
+        "first": {
+          "en": "The giving was never quite free; it came with advice and a little superiority, and the unease reflects that. Notice what you wanted in return."
+        },
+        "second": {
+          "en": "The help stays generous and the doubts stay small. Mention them anyway, lightly, while there is goodwill."
+        },
+        "both": {
+          "en": "The help stops without explanation and the unease goes unspoken, so the friendship cools. Meet for a coffee and talk about anything but money first."
+        }
+      },
+      "jungian": {
+        "en": "Giving can carry an unconscious wish to be the strong one, and receiving can carry hidden shame. When neither is spoken, a shadow exchange grows beside the real one. The vague sense of being used is the psyche registering that imbalance. Naming terms is not mean; it returns the friendship to two equals."
+      }
+    }
+  ]
+}

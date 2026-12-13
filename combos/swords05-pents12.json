@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords05",
+    "pents12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords05",
+      "second": "pents12",
+      "title": {
+        "en": "Voted off, then the dull jobs"
+      },
+      "keywords": {
+        "en": [
+          "Voted off the board",
+          "A rowing club",
+          "Rebuilding trust",
+          "Steady work"
+        ]
+      },
+      "summary": {
+        "en": "You were voted off the rowing club's committee after a bitter row over the new boathouse, and it left you raw for weeks. Then you swallow your pride and sign up for the dull jobs: painting the fence, sorting the kit room, coaching the novices on Saturday mornings. Slowly, through steady work, you rebuild trust you lost in one evening."
+      },
+      "negative": {
+        "en": "Steady work can become martyrdom if you keep count. If you want everyone to notice how hard you are working, the resentment will show."
+      },
+      "advice": {
+        "en": "Keep doing the Saturday coaching, and let the rest of the work be quiet, without asking for thanks."
+      },
+      "reversed": {
+        "first": {
+          "en": "You pushed too hard at that committee meeting, and part of the vote was a reaction to your tone. Say so to one committee member over a coffee."
+        },
+        "second": {
+          "en": "You start the steady work but give up after a month, bored. Choose one job you enjoy and stick to it."
+        },
+        "both": {
+          "en": "Bitterness keeps you away from the club, and the novices miss you. Go down on Saturday morning just to watch."
+        }
+      },
+      "jungian": {
+        "en": "After a public defeat the psyche often looks for slow, solid work to rebuild trust, in others and in yourself. Sensation, the function that deals with what is real and in front of you, mends what the committee row broke: a fence painted, a kit room sorted, a novice finally rowing straight. Trust returns at the speed of the work."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "swords05",
+      "title": {
+        "en": "The steady one passed over"
+      },
+      "keywords": {
+        "en": [
+          "Years of reliability",
+          "A flashier colleague",
+          "A lost promotion",
+          "A lesson in visibility"
+        ]
+      },
+      "summary": {
+        "en": "For eight years you have handled claims at the insurance office without a missed deadline, the one colleagues ask when the system breaks. The team-leader post goes to someone who joined eighteen months ago and shines in meetings. You smile through the announcement, then sit in the car park for twenty minutes before driving home."
+      },
+      "negative": {
+        "en": "Bitterness can make you dig in and work even more quietly, waiting to be noticed. Then the same thing will happen again."
+      },
+      "advice": {
+        "en": "Ask your manager what the promotion needed, and present one piece of your own work at the next team meeting."
+      },
+      "reversed": {
+        "first": {
+          "en": "Steadiness was not what cost you: the interview was rushed and you undersold the work you do. Prepare properly next time, with three examples written down."
+        },
+        "second": {
+          "en": "You swallow the disappointment and work even harder, staying late to prove a point nobody sees. Go home on time for a month and notice who asks after you."
+        },
+        "both": {
+          "en": "The routine becomes a sulk: you do the work to the letter and nothing more, and the pride goes out of it. Book a meeting with your manager about where you want to be in two years."
+        }
+      },
+      "jungian": {
+        "en": "Years of quiet reliability can turn into identification with a role, the one who keeps things running and never asks to be seen, until you forget there is more of you than that. The lost promotion shakes the role and asks whether invisibility was ever a choice. Presenting your own work in a meeting is the first step out from behind it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords12",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords12",
+      "second": "pents03",
+      "title": {
+        "en": "A team that slows you down"
+      },
+      "keywords": {
+        "en": [
+          "Impatient brilliance",
+          "Group work",
+          "Clashing paces",
+          "Learning to build together"
+        ]
+      },
+      "summary": {
+        "en": "As the youngest engineer on a team designing a footbridge over the Tyne, you have the boldest ideas and the least patience. You push through a cable design over the objections of two senior colleagues, and the client loves it. Then the fabrication costs come back double, and you have to go back to the people you overruled and ask for help."
+      },
+      "negative": {
+        "en": "Going back can feel like humiliation, and you may fight to save your design rather than the project, dragging the team into a battle of pride."
+      },
+      "advice": {
+        "en": "Ask the two colleagues what they saw that you missed, and redesign with them in the room rather than presenting them with a finished fix."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your boldness was less sure than you showed; you had doubts about the cables and hid them. Say so in the meeting."
+        },
+        "second": {
+          "en": "You ask for help but take none of it, defending every line. Let one of their ideas change the design visibly."
+        },
+        "both": {
+          "en": "The design stalls and the team splits into camps, and nobody speaks in meetings. Book an hour with the two colleagues away from the office."
+        }
+      },
+      "jungian": {
+        "en": "The young warrior in the psyche cuts through obstacles, but a bridge is built by many hands and slow agreement. Learning to work with the team is the hero's harder test: to let others shape the vision without losing its edge. Collaboration here is not a defeat of your courage but its maturation into craft."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "swords12",
+      "title": {
+        "en": "Craft meets a deadline"
+      },
+      "keywords": {
+        "en": [
+          "Skilled collaboration",
+          "A sudden rush",
+          "Pace and quality",
+          "Holding standards under pressure"
+        ]
+      },
+      "summary": {
+        "en": "Your stone-carving workshop of three has spent two years restoring the façade of a Victorian library at a careful pace. Then the council brings the reopening forward by four months for a royal visit, and the deadline lands on the scaffolding overnight. You agree to work weekends, and the three of you start racing through the last carvings."
+      },
+      "negative": {
+        "en": "Speed imposed from outside can erode the care that made the work worth doing, and a rushed final carving can spoil two years of patience."
+      },
+      "advice": {
+        "en": "List the carvings that cannot be rushed and tell the council plainly which will be finished after the visit, then work hard on the rest."
+      },
+      "reversed": {
+        "first": {
+          "en": "The craft was less steady than it looked; the team had fallen behind without saying so. Admit the real schedule."
+        },
+        "second": {
+          "en": "The rush becomes panic and one of the three walks out. Slow down for a day and agree what matters most."
+        },
+        "both": {
+          "en": "Nobody pushes and nobody refuses, and the deadline slides past half-met. Decide together, today, what will be ready and what will not."
+        }
+      },
+      "jungian": {
+        "en": "Craft and haste pull in opposite directions, and the workshop feels the strain in every chisel stroke. The new deadline is an outside will breaking into a slow, patient world. Holding the tension, working faster where you can and refusing where you must, keeps the integrity of the stone while honouring the moment. Bending without breaking is a small step in individuation, for a team as much as for a person."
+      }
+    }
+  ]
+}

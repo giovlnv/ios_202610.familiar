@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands13",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands13",
+      "second": "pents11",
+      "title": {
+        "en": "Slow at the lathe"
+      },
+      "keywords": {
+        "en": [
+          "Confident at work, new at wood",
+          "Suki, the young instructor",
+          "Being bad at something again",
+          "Learning without an audience"
+        ]
+      },
+      "summary": {
+        "en": "At work you are the confident events manager everyone turns to, but in the evenings you have signed up for a woodturning course taught by Suki, who is half your age. You are slow, your bowls are lopsided, and you love it. The direction here is the pleasure of being a beginner again, studying something only for the joy of learning it."
+      },
+      "negative": {
+        "en": "Showing off your progress, or quietly envying the faster learners, turns the class into a competition. You can also lose patience and drop the course before you have learned anything real."
+      },
+      "advice": {
+        "en": "Keep your first lopsided bowl and put it where you see it. Ask Suki for one technique to practise each week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The confidence you bring from work is brittle; it relies on being good at things. Notice how you react when Suki corrects you, and what that says about the job."
+        },
+        "second": {
+          "en": "You start the course but treat it as a hobby you must be good at quickly. Let yourself make ten bad pieces before judging any of them."
+        },
+        "both": {
+          "en": "Both the work confidence and the wish to learn have dulled. Go to one class without any plan except to make something."
+        }
+      },
+      "jungian": {
+        "en": "The ego is the part of us that says I, organises daily life and likes to look capable. Your ego has had years of being good at things, and the lathe takes that away for two hours a week. Letting yourself be clumsy in front of Suki loosens the ego's need to look capable, and something more curious and playful has room to grow."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "wands13",
+      "title": {
+        "en": "Showing the game you made"
+      },
+      "keywords": {
+        "en": [
+          "Evenings spent coding a game",
+          "A small world built alone",
+          "The local meetup night",
+          "Speaking about your work warmly"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have been teaching yourself to code by making a small puzzle game in the evenings, fascinated by every bug you fix. When Thandiwe, who runs the local developers' meetup, asks if anyone wants to demo something, you put your hand up. You show the game on a borrowed screen and talk about it with an ease that surprises you."
+      },
+      "negative": {
+        "en": "Once you are noticed you can start polishing for praise rather than learning, and envy anyone whose project looks slicker. Shiny claims about the game would invite questions you cannot yet answer."
+      },
+      "advice": {
+        "en": "Collect the questions people ask at the demo and make them your next learning list. Offer to help Thandiwe with the next meetup."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your study was less steady than it looks; you skipped the hard parts and copied fixes. Go back to one thing you never understood before you show more."
+        },
+        "second": {
+          "en": "You have the game but hold back from showing it, afraid it is not finished enough. Book a slot at the next meetup and let the date decide for you."
+        },
+        "both": {
+          "en": "The game sits half-built and the wish to share it has faded. Open the project and fix one small bug, just to see if the curiosity is still there."
+        }
+      },
+      "jungian": {
+        "en": "The hero is the archetype of whoever leaves the familiar to bring something back to the group. Your hero's task was a quiet one: a year alone with code, then a step in front of strangers. Standing up at Thandiwe's meetup completes that small cycle. The hero's risk is wanting the applause more than the return."
+      }
+    }
+  ]
+}

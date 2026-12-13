@@ -29,7 +29,123 @@ Style guide rules (`style-guide.md`), plus what the qwen files got wrong most of
 | pass | files | who | notes |
 |---|---|---|---|
 | majors × majors | 231 (`m..-m..`) | claude, reviewed by claude | batches 1–9 + cross-batch pass (commits up to c5424e8) |
-| qwen pass 1 | see below | claude | first review of the qwen files present on 10/12/2026 |
+| qwen pass 1 | 908, see below | claude | first review of the qwen files present on 10/12/2026 |
+| qwen pass 2 | 162 + 1 sample, see below | claude | the rest of the qwen run up to 11/12 00:25: 107 old-prompt, 55 new-prompt files |
+| claude pass | 269 leftovers + 1429 new pairs, see below | claude, reviewed by a separate claude read | review batches 1–9, then claude batches 1–55 (wands03–wands14, cups01–cups14, swords01–swords14, pents01–pents13) on combos-claude, PR #30; every pair now has a file |
 
 ### qwen pass 1 (10/12/2026)
 
+Batches are runs of ~50 files in file-name order, one reviewer each, then checked and committed by the lead. Batches 00–11 are the 590 qwen files on combos-review at 91f2a61; 12–18 are qwen files copied in from combos-format later on 10/12 (only files already committed there; never a file still being written).
+
+| batch | files | pairs |
+|---|---|---|
+| 00 | 49 | m00-cups02 … m00-wands10 |
+| 01 | 50 | m00-wands11 … m01-wands06, + m02-swords03 (missed by 02) |
+| 02 | 50 | m01-wands07 … m02-wands02 |
+| 03 | 49 | m02-wands03 … m03-swords10 |
+| 04 | 48 | m03-swords11 … m04-swords03 |
+| 05 | 50 | m04-swords04 … m05-pents12 |
+| 06 | 49 | m05-pents13 … m06-pents07 |
+| 07 | 49 | m06-pents08 … m07-pents02 |
+| 08 | 49 | m07-pents03 … m08-cups12 |
+| 09 | 49 | m08-cups13 … m09-cups05 |
+| 10 | 49 | m09-cups06 … m09-wands14 |
+| 11 | 48 | m10-cups01 … m10-wands14 |
+| 12 | 44 | m10-pents09 … m11-wands01 |
+| 13 | 44 | m11-wands02 … m12-swords04 |
+| 14 | 43 | m12-swords05 … m13-pents06 |
+| 15 | 43 | m13-pents07 … m14-cups09 |
+| 16 | 43 | m14-cups10 … m14-wands12 |
+| 17 | 43 | m14-wands13 … m15-wands14 |
+| 18 | 20 | m15-pents03 … m16-wands12 (the qwen files committed on combos-format by 17:41) |
+| 19 | 20 | m16-cups01 … m16-wands14 (committed on combos-format at 18:00) |
+| 20 | 20 | m16-pents01 … m16-swords14 (committed on combos-format at 18:22) |
+| 21 | 28 | m16-pents12 … m17-pents14 (old prompt, combos-format eb56626–273a5f7) |
+| 22 | 28 | m17-swords01 … m17-wands14 (old prompt, combos-format ffe74d1–273a5f7) |
+| 23 | 26 | m18-cups01 … m18-pents12 (old prompt, combos-format 23ae475–73314dd) |
+| 24 | 25 | m18-swords01 … m18-wands14 (old prompt, combos-format 23ae475/09062d5) |
+| 25 | 16 | m19-cups02 … m19-pents04 (new prompt, combos-format d3a0b65/8d9cc3f) |
+| 26 | 24 | m19-swords01 … m19-wands14 (new prompt, combos-format d3a0b65/8d9cc3f) |
+| 27 | 15 | m18-pents13 … m20-wands05 (new prompt, combos-format 3a0457e/f9cc4ee, committed 00:17–00:25 on 11/12) |
+
+Batches 21–27 (10–11/12/2026) are qwen pass 2, below. Reference samples: `wands10-pents04` reviewed in pass 2 (concrete scenes in both summaries, two fragment negatives rewritten; combos-format's few-shot copy is the older text). `cups12-swords14` and `m00-cups01` were reviewed in the claude pass follow-up (13/12/2026).
+
+Since batch 12 the reviewer brief adds two rules, now also in `combos_review_lint.py`:
+
+- **`negative` is full sentences.** Qwen writes ~60% of cautions as verbless gerund fragments ("Turning closeness into a ledger."), and reviewers copied the shape; ~490 were rewritten across batches 07–19 plus a sweep.
+- **Reviewers make their own templates.** Rewriting a batch of one major against 44 minors, reviewers fell into "X and Y are both stalled" (62 of 88 `both` in one batch), "The ending…" opening 64 of 172 reversals, "Jung saw" opening ~20 jungian, "The gift is… The shadow is…" closing ~95% of jungian, "Write down" opening advice, "X comes first:" opening summaries. Cap: no first-two-word opener more than 4 times per layer per batch.
+
+### systematic qwen problems worth fixing in the prompt (`prompt.md`)
+
+Seen in every batch of pass 1, roughly in order of cost to fix:
+
+1. **One story per major.** Every pair with a given major gets the same frame: Emperor "structure meets X" (persona or senex gloss every time), Hierophant "a feeling seeks a container" (marriage, church, school), Justice "you weigh it and it hurts", Temperance "you find balance", Devil "a hidden habit plus the minor" or "you see the chain and keep it", Tower the same three disasters (redundancy, a partner leaving, a health scare), Death as a literal health event (~8 readings, close to a health verdict). Prompt fix: give the major's `challenge` plane explicitly and ask what this particular minor does to it; forbid illness as Death's example.
+2. **Mirrored orders.** In ~30–70% of pairs the second reading is the first turned round ("A feeling finds a form" / "Tradition meets the feeling"), so the swap test passes. Prompt fix: "card 1 first: start from its situation and show what it produces; card 2 first: start from the other card's situation and show how it turns."
+3. **Card art instead of a life.** Cliffs, chains, cellars, scales, spilled cups, ships, the rider at the gate, gardens and harvests stand in for the concrete example in ~1/3–1/2 of summaries. Prompt fix: ban each card's own symbols outside `jungian`; ask for one specific scene, not the "the job, the relationship, the old identity" triplet.
+4. **Card names and "energy" in the prose,** with a wrong possessive ("Page of Cups's", "Swords's"). Still ~40% of summaries.
+5. **Stock jungian:** "Here the…" openers, "X represents…", persona/senex/anima/transcendent function on any pair (Justice as "the transcendent function", a Five of Swords win as senex), alchemy stages as filler, both cards cast in a role each.
+6. **Fragment negatives** (above) and stacked hedges in `negative` ("You might… Or you may…").
+7. **Reversals that don't track the card:** `second` describing card 2 upright with a twist, `first`/`second` swapped (m00-pents06), `both` ending on "break the cycle" or a gnomic line with no concrete step.
+8. **Court cards flattened** to one trait ("the Knight's steady hands") instead of their study focus; minor meanings drift (Two of Wands as plain planning, Five of Pentacles as plain lack).
+9. **Slips the validator misses:** broken verb forms ("You are still replay the argument"), keyword typos ("Mean leading to mastery"), one reading telling the person to leave a relationship (m07-cups13), stock openers per major ("You have the tools and the will" on every Magician-first reading), repeated titles across files.
+
+
+### qwen pass 2 (10–11/12/2026): old prompt vs new prompt
+
+Batches 21–24 are the 107 qwen files committed on combos-format between 18:36 and 19:59 on 10/12, written with the old prompt. Batches 25–27 are the 55 files committed between 23:30 on 10/12 and 00:25 on 11/12 (Sun pairs, two Moon, four Judgement), written with the new prompt (8e9fc8d: challenge-plane framing, two scenes from two areas of life, no card pictures or names, combo_style.py checks with retries). Same reviewer brief for both (fix what fails, keep what works; batch 27 was reviewed by the lead directly); change measured word by word against the qwen originals.
+
+| | files | combo_style.py hits as generated | layers changed | word similarity to original | readings kept mostly as written |
+|---|---|---|---|---|---|
+| old prompt (21–24) | 107 | 107/107 files | 100% | 0.10 | 0 of 214 |
+| new prompt (25–27) | 55 | 0/55 files | 100% | 0.11 | 0 of 110 |
+
+**Did the prompt fix work?** For what a regex can see, yes: no card names, no "energy", no "Neither"/"You may" openers, no stock glosses or "Here the…" jungian. For what the review is about, no: the new-prompt files needed exactly as much rewriting as the old ones. The faults moved under the regexes instead of going away:
+
+- **One story per major, still** (~70 of 80 Sun readings): "the fog lifts, joy and clarity arrive" with the minor added on; almost none used the Sun's challenge plane (illusion, forced joy, ignoring the shadows), though the prompt asks for it. Old-prompt Star (~106/112) and Moon (~100/102) readings had the same fault.
+- **Card pictures as metaphor** (~68 of 80): the regex bans the words "cups/swords/towers", so qwen writes "the sun breaks through", "the dance", "the boat and far shore", "the blindfold and mud", "balls in the air" instead. Old prompt: ~175 of 214.
+- **Mirrored orders** (~30 of 40 pairs, vs ~72 of 107 old): the second order is still the first turned round; the 0.4 word-overlap check is too loose to catch it.
+- **Stock jungian under new names** (~65 of 80): puer/senex/trickster/divine child/transcendent function/nigredo on nearly every pair, "Jung saw", "the shadow of X with the gift of Y"; the gloss regexes only catch the exact phrases.
+- **Generic scene triplets** (~35 of 48 in batch 26): "the job, the relationship, the habit".
+- **New: copying the few-shot examples.** m19-pents03 (the reading that ends on the Sun) was lifted almost word for word from m19-m21; m19-pents01 reused its reversal lines.
+- **Health still leaks in** for majors other than Death/Tower ("medical results are clear", "a diagnosis improves"): the ILLNESS check only applies to m13/m16. Old prompt: ~10 illness examples across Star/Moon.
+- **Batch 27 (Judgement, Moon and Sun pairs, written after 00:00) showed the same faults**: Judgement as "the trumpet sounds" with "thank the universe", gardens, dancing and a cellar; the Moon as "the dark tide" and "the howling dog"; "Health as capital" and "the body that has finally healed" as Sun/Judgement examples; jungian still "the senex, the rigid ruler" and "the wealthy man in the card". The new checks did not catch any of it.
+- Typos survive the retries ("replayting", "Treaching", "analyscing"; old prompt: "surfACING", "Integrting").
+
+Suggestions for the next prompt/run: apply the illness check to every pair; ban each card's own symbols by list per card (sun, child, horse, sunflower, moon, dog, wolf, crayfish, pool, star, ship, blindfold…) outside jungian; tighten the mirror check (shared content words, or require a different life area named per order); add a check for long n-gram overlap with the few-shot files; give the major's challenge bullets explicitly in the user message. Realistically every qwen file still needs a full rewrite, so the review cost per file is the same either way.
+
+The four titles repeated across files from earlier passes were made unique in the claude pass follow-up (13/12/2026).
+
+### claude pass (11/12/2026, branch combos-claude, PR #30)
+
+Mars chose Claude, not qwen, to write the remaining pairs. Every file here is `"by": "claude"`, written from scratch (no qwen text), English only.
+
+- **Review batches 1–9:** the 269 Claude-written files an earlier run left uncommitted (245 unreviewed, 7 failing the validator), reviewed against "what the review checks" above and committed.
+- **Claude batches 1–28:** new pairs, about 25–30 per batch, grouped by first card (wands03 … wands14, cups01 … cups14, swords01 … swords14 and pents01 … pents13; 1429 new pairs, none missing after batch 55). Each batch is written (by the lead or a helper), then given a separate review read before `"reviewed": true`, then the validator and `combo_style.py` hints, then committed. Batches 1–23 were read by a different Claude instance; batches 24–28 were written and then re-read by the lead alone, because the run's helper budget was spent, so they are the ones most worth a spot check.
+
+- **Claude batches 29–34 (12/12/2026):** cups05 … cups10, 207 files. Each batch was written by one Claude and read by another: cups05, cups06 and cups09 were written by a helper and read by the lead; cups07, cups08 and cups10 were written by the lead and read by a helper. The reads of helper drafts mostly stripped name-drops ("Jung called…", "in Jung's sense", "Jungians call"), about 35 per batch, which are now banned in the writer brief. The reads of the lead's drafts mostly fixed opener templates (27 of 32 Ten of Cups `reversed.first` lines opened "The family…"; "You stay" opened 23 Eight of Cups `both` lines), thin second readings and repeated "leave the job to find meaning" stories (about 25 of 68 Eight of Cups readings, now given other things to leave: a chess circuit, a church, a forum, a degree).
+
+- **Claude batches 35–39 (12/12/2026):** cups11 … cups14 and swords01, 144 files. cups11 and cups14 were written by a helper (cups11 read by another helper, cups14 read by the lead); cups12, cups13 and swords01 were written by the lead and read by a helper. Faults the reads fixed: one card's theme taking over a whole batch (24 of 29 Knight of Cups readings were romances; 8 were turned into other quests); scene clusters across a batch (widowers and late romances, relatives moving in after a divorce, bereavements, rescues by a sister); the four functions and Eros named in a third of the jungian layers; and template openers ("A clear X can make you…" opening 17 Ace of Swords negatives). Settings that kept recurring across first cards (secret novels, beekeeping, narrowboats, residents' association votes) were swapped in review.
+
+- **Claude batches 40–45 (12/12/2026, later run):** swords02 … swords07, 141 files. swords02, swords03 and swords07 were written by helpers (swords02 and swords07 read by the lead, swords03 by another helper); swords04, swords05 and swords06 were written by the lead and read by a helper. Faults the reads fixed: one shape repeated in `reversed.both` across a whole batch ("[adj] and [adj], you neither X nor Y", "X and Y both stall": 33 rewritten in swords04 alone); the fixed card's theme flattening the batch (Five of Swords as "a cruel remark, then an apology" in about a third of readings; Six of Swords as a literal house or country move in 28 of 44 readings, cut to 18 by turning ten into other crossings: a role, a belief, a family); the lead's later files in each batch coming out thinner (short jungian, generic reversals); stock "the ego, the conscious self" glosses (17 in one batch); and scenes repeated across neighbouring batches (premium-bond wins, coding courses, translators, warehouses, bands), swapped in review.
+- **Claude batches 46–51 (12/12/2026, same run):** swords08 … swords14 and pents01, 117 files. swords09 and swords10 were written by helpers and read by the lead; swords08, swords11, swords14 and pents01 were written by the lead and read by a helper; swords12 was written and re-read by the lead alone (helper budget spent), so it is the batch most worth a spot check. Faults the reads fixed: the two orders of a pair swapped into each other's slots (pents01-pents05) or telling one story (pents01-pents04); scenes repeated across batches (a vanished builder, a funded nephew's holiday, parish councils, orchards, organs, floods), swapped; concepts over the cap (four functions in 9 of 34 swords11 layers, persona, transcendent function, introversion of libido); card names leaking into jungian ("knight", "king", "the Seven's pause"); the reader gendered by a psyche figure ("he", "the man who…"); and the lead's later files again thinning (short jungian with no named idea).
+- **Claude batches 52–55 (12/12/2026, last run):** swords13, pents02 … pents13, the final 93 pairs. Batch 52 (swords13, pents02, 27 files) and batch 54 (pents09 … pents13, 15 files) were written by the lead and read by a helper; batch 53 (pents03 … pents05, 30 files) and batch 55 (pents06 … pents08, 21 files) were written by helpers and read by the lead. Faults the reads fixed: in the lead's drafts, one reversal reading per card across the batch (Two of Pentacles reversed as "you pretend it is easy" in 11 of 12 `second` lines, Queen of Swords reversed as "it comes out sharp" in ~10 of 14, Ten reversed as "each in their own world", Queen of Pentacles reversed as "you doubt yourself" in 10 of 10, King of Pentacles reversed as "success at any cost" in 10 of 10, Knight reversed as inertia in 8 of 10: about 90 reversals rewritten using the other readings); "[adj] and [adj], you…" in ~45 of 54 `reversed.both` (44 rewritten); the later files again thinning (short jungian, stock fixes like "Turn it down."), and settings clustering (retirement, grandchildren, family firms, break-ups). In the helpers' drafts, mostly scenes clashing with the parallel writers (a cheese stall and a cheese shop, two sourdough starters, two people living alone for fifteen years, two "driving school chains", geology three times, a warehouse) and a few overused concepts (three night sea journeys, two wounded healers). Helpers also used ideas outside the style-guide list (temenos, metanoia, coniunctio, prima materia, opus, canalisation and regression of libido, participation mystique); they were kept where they fit. The two old samples are now reviewed too (see the follow-up below).
+
+- **Follow-up on Mars's PR #30 answers (13/12/2026, same branch).** Six Jungian ideas outside the style-guide list were checked layer by layer: kept where they fit the pair and could be glossed in a few plain words, otherwise replaced with a listed concept. All six are now in the style guide's list with their gloss, and every "Jung used/borrowed/saw…" name-drop in those layers was cut.
+  - temenos (25 layers), metanoia (6), prima materia (3) and opus (13): all kept; glosses were already there, name-drops removed (one metanoia layer also lost a card name).
+  - coniunctio: kept in 31 of 35; replaced in 4 loose fits (cups14-swords14 → the four functions, m21-wands01 → inflation, wands05-pents02 → compensation, wands07-cups02 → shadow).
+  - participation mystique: kept in 29 of 61 where merging with a group or a person is what the reading is about, with a plain gloss and at most a few layers opening on the term; replaced in 32 (persona, projection, Great Mother, inflation, four functions, the hero, enantiodromia, introversion of libido, Self, mandala, divine child, puer/senex, shadow, compensation, anima/animus, individuation). Rewritten by two helpers, read by the lead.
+  - `cups12-swords14` and `m00-cups01` (the old samples) rewritten to this pass's bar: concrete scenes instead of "a person, a place or a project", no card names or "the King's questions", no stacked stock Jungian (feeling/thinking + transcendent function + senex), then `"reviewed": true`. Every file is now reviewed.
+  - Titles made unique across all 6,006 readings: "Calm that sharpens the mind" stays on m14-swords01, "The verdict that keeps you awake" on m11-swords09, "The dream finds its home" on m03-cups12, "Nurturing the craft" on m03-pents08; the others became "Temper tamed into clarity" (m08-swords01), "A fair call clouded by doubt" (m11-m18), "A daydream given room" (m03-cups11) and "Care that becomes a living" (m03-pents03).
+  - `scripts/combo_angles.py` and `scripts/combo_style.py` committed; `scripts/__pycache__/` ignored.
+  - Not done: `combo_style.py` still flags "Jung saw/described" openers or card names in 21 jungian layers of these files that were outside this follow-up (the other reading of the pair); worth the same sweep as "this week".
+
+What the separate review read fixed most often in Claude's own drafts:
+
+- **Thin second readings.** The reading with card 2 first came out shorter and more generic than the first (short jungian, "the job, the family, the habit" scenes). Rewritten with their own scene.
+- **Reversal templates across a batch.** With one card fixed against 30 others, the same reversal shape repeats: "The load is heavy, but you deny it…" as the `second` reversal of ~20 Ten of Wands readings, "The X was partly…" opening `first`, "[adjective] and [adjective], you…" opening `both`. Varied using the four readings (blocked, inward, too much/too little, delayed).
+- **Third-person readings.** A few summaries told the story of a named person ("Ines works two jobs…") instead of "you". Rewritten in the second person.
+- **Concept repetition.** Shadow, projection, complex and inflation drift to 5–8 uses per batch; capped at about 3 and replaced with ideas that fit (compensation, the four functions, enantiodromia, introversion of libido, identification with a role…).
+- **Repeated settings and stock frames.** Across files the same scene came back (pottery classes in 40+ files, climbing gyms, hardware shops, swimming-pool campaigns, festivals) and a closing "X is the ground; Y is the direction" sentence spread through one writer's summaries. Settings were swapped and the sentence removed.
+- **Small slips:** "burn out" as health wording, gendering the reader, "energy", titles over six words, banned phrases ("remember that", "not just", "unlock").
+
+Left open: "this week" closes a large share of advice and reversal lines; worth a sweep when the pass is complete. First-two-word openers are capped per batch, so across neighbouring batches some (e.g. "You have" in summaries) still recur.

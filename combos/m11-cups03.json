@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "cups03",
+      "title": {
+        "en": "Fairness earns the celebration"
+      },
+      "keywords": {
+        "en": [
+          "A settled matter, a shared toast",
+          "Relief after the decision",
+          "Truth brings friends together",
+          "Joy that is earned"
+        ]
+      },
+      "summary": {
+        "en": "A matter gets settled fairly: the tribunal rules, the family agrees on the will, you and your ex sign the custody plan. With the weight off, you gather the people who stood by you and celebrate. The joy is warm because it rests on something resolved."
+      },
+      "negative": {
+        "en": "The outcome gets celebrated as a victory over someone. The party turns into side-taking, and the fairness starts to look like revenge."
+      },
+      "advice": {
+        "en": "Thank the people who helped you through it. Mark the ending with something simple and include those who stayed neutral."
+      },
+      "reversed": {
+        "first": {
+          "en": "The resolution is not quite fair, so the celebration feels forced. Admit what is still unsettled before raising a glass."
+        },
+        "second": {
+          "en": "The matter is settled, yet the gathering does not happen. You stay alone with the relief; call a friend and share it."
+        },
+        "both": {
+          "en": "Nobody settles anything and nobody gathers. Set a date to settle one practical issue with friends, and plan to meet afterwards whatever the result."
+        }
+      },
+      "jungian": {
+        "en": "Wholeness, in Jung's view, comes partly through community as well as through inner work. After an honest reckoning, the persona can relax among people who know the truth. The gift is belonging without pretending. The trap is needing the group to approve your version of events."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "m11",
+      "title": {
+        "en": "The reckoning after the feast"
+      },
+      "keywords": {
+        "en": [
+          "Good times meet the bill",
+          "Friendship weighed honestly",
+          "Sorting out who owes what",
+          "Clarity after celebration"
+        ]
+      },
+      "summary": {
+        "en": "It starts with fun: a flat shared with friends, a band, a holiday group chat full of plans. Then something calls for a fair accounting, the deposit, the unpaid share of the trip, who did the work. The friendship survives if everyone can look at the numbers honestly."
+      },
+      "negative": {
+        "en": "The fun covers an imbalance until one person quietly drops out. In the end the awkward talk you avoided costs more than the money."
+      },
+      "advice": {
+        "en": "Raise the practical question in the group while things are friendly. Propose a fair split and put it in writing."
+      },
+      "reversed": {
+        "first": {
+          "en": "The good times were already lopsided, and the reckoning reveals who carried more. Hear it without defending yourself."
+        },
+        "second": {
+          "en": "The group wants fairness, but nobody will lead the conversation. Be the one who brings it up gently."
+        },
+        "both": {
+          "en": "The friends drift, with no parties and no honest accounts. Organise one gathering with a clear, honest purpose; it can revive both."
+        }
+      },
+      "jungian": {
+        "en": "Groups create a collective persona, a shared mood everyone performs. Honest accounting pulls each person back into their own responsibility. The gift is friendship that survives the truth about money and effort. The shadow is herd loyalty: siding with the mood of the group rather than with what is fair."
+      }
+    }
+  ]
+}

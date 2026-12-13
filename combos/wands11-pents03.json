@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands11",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands11",
+      "second": "pents03",
+      "title": {
+        "en": "Keen hands at the bike co-op"
+      },
+      "keywords": {
+        "en": [
+          "A message to the co-op",
+          "A bench beside old hands",
+          "Learning by doing",
+          "Keenness given a place"
+        ]
+      },
+      "summary": {
+        "en": "You send an eager message to the bike co-op on your street, asking if they need a volunteer, and on Tuesday they give you a bench beside Pilar and Radek, who have fixed bikes there for fifteen years. Your excitement now has to fit into their way of working. In return you learn a real craft among people who know it."
+      },
+      "negative": {
+        "en": "Keenness can turn into rushing ahead to prove yourself. If you skip steps to look capable, Pilar and Radek will spend their evenings redoing your work."
+      },
+      "advice": {
+        "en": "Ask Pilar to show you one repair from start to finish, and do the next one while she watches. Note down what you got wrong."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hesitate to say you want in, so you hover at the edge of the workshop for weeks. Ask directly for a regular evening; the team cannot make room for someone who never claims it."
+        },
+        "second": {
+          "en": "Your enthusiasm is welcome, but the co-op itself is half-hearted, with tools missing and nobody planning. Bring your keenness to one practical fix, such as sorting the spares, and see who joins in."
+        },
+        "both": {
+          "en": "You stop going after two visits and the co-op stays short of hands. Choose one evening a month and turn up for it, even if you only sweep the floor."
+        }
+      },
+      "jungian": {
+        "en": "Projection is seeing in someone else a quality that is really yours but not yet owned. You watch Radek's hands and see a mastery you think you will never have. Part of that is admiration, and part is your own unclaimed skill, placed on him for safekeeping. As you learn, take it back a little at a time by trusting your own judgement on one repair."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "wands11",
+      "title": {
+        "en": "From the team to your pitch"
+      },
+      "keywords": {
+        "en": [
+          "Three people, one product",
+          "Credit shared, voice quiet",
+          "An idea of your own",
+          "Asking for the floor"
+        ]
+      },
+      "summary": {
+        "en": "For two years you have built a booking app at work with Tamsin and one other developer, and the team is good: careful, fair, proud of its craft. Out of that steady work an idea of your own keeps coming back, a feature nobody asked for. You decide to message your manager and ask for ten minutes to pitch it."
+      },
+      "negative": {
+        "en": "Inside a good team it is easy to keep every idea shared and never risk one alone. If you keep folding your idea into the group, you will never find out whether it was good."
+      },
+      "advice": {
+        "en": "Build a rough version on a Friday afternoon and show it to Tamsin first. Then book the ten minutes and present it under your own name."
+      },
+      "reversed": {
+        "first": {
+          "en": "The team has been coasting, and you are fed up with mediocre work. Your idea partly comes from frustration; check that it solves a real problem as well as your boredom."
+        },
+        "second": {
+          "en": "The idea is there, but the message to your manager stays in drafts. Each week you find a reason to wait; set a date and send it, even if the pitch is rough."
+        },
+        "both": {
+          "en": "The team drifts and your idea fades with it. Ask Tamsin to spend one lunch with you sketching what the app could do next year."
+        }
+      },
+      "jungian": {
+        "en": "Individuation is the slow work of becoming the particular person you are, distinct from the groups you belong to. A good team is a fine place to grow, and you have grown there. Now part of you wants to be heard on its own terms, without the safety of shared credit. Pitching your idea alone is a small step out of the group and towards your own voice."
+      }
+    }
+  ]
+}

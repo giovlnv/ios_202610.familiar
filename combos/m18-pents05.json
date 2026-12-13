@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents05",
+      "title": {
+        "en": "Calls left to ring out"
+      },
+      "keywords": {
+        "en": [
+          "Fear keeping you indoors",
+          "A bare fridge",
+          "Help down the road",
+          "One plain sentence"
+        ]
+      },
+      "summary": {
+        "en": "Fears you cannot quite name have kept you indoors for most of the autumn, cancelling plans and letting calls ring out. The isolation becomes its own hardship: the fridge is bare, the bills pile up, and you feel shut out of a world that has not actually shut you out. Your friend down the road still has no idea anything is wrong."
+      },
+      "negative": {
+        "en": "Fear tells you nobody would help, and believing it keeps the door closed. The longer you wait, the harder the first call becomes."
+      },
+      "advice": {
+        "en": "Answer the next call, or text the friend down the road one plain sentence about how things are."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fears are not admitted, so the hardship looks like bad luck or laziness. Name the fear to yourself first."
+        },
+        "second": {
+          "en": "The fear is real, but the hardship is lighter than you think: help is closer and the bills are smaller. Open them and see."
+        },
+        "both": {
+          "en": "The fears stay silent and the lack stays hidden, so autumn turns to winter unnoticed. Send the one text tonight."
+        }
+      },
+      "jungian": {
+        "en": "Fear pulls psychic interest back from the outer world, and the world seems to grow cold in return. The sense of being shut out is partly a projection of that inner withdrawal. Underneath sits a pride that would rather struggle than be seen needing. One honest message breaks the circle from the outside in."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m18",
+      "title": {
+        "en": "Waking at four about money"
+      },
+      "keywords": {
+        "en": [
+          "Short hours, long nights",
+          "Dreams of eviction",
+          "Shame that hides the way out",
+          "Every letter on the table"
+        ]
+      },
+      "summary": {
+        "en": "A winter of short hours at work has left you counting every pound and turning down every invitation. The worry has moved into your nights: you dream of eviction, wake at four, and spend the days in a dull haze, sure everyone can see how you are struggling. Hardship has become a mood you live inside."
+      },
+      "negative": {
+        "en": "The haze makes the problem look larger and the way out invisible. Out of shame you avoid the advice services and the people who could shorten the hard stretch."
+      },
+      "advice": {
+        "en": "Book an appointment with a free debt advice service this week. Bring every letter, the unopened ones included."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is hidden or denied, so the low mood seems to come from nowhere. Say the real numbers out loud to one person."
+        },
+        "second": {
+          "en": "Money is tight, but the nights stay calmer than expected and you manage the worry. Use the clearer days to plan."
+        },
+        "both": {
+          "en": "The hardship is kept quiet and the worry goes numb, so nothing changes. Make one call tomorrow morning, to the bank or the advice line."
+        }
+      },
+      "jungian": {
+        "en": "Material lack weighs on the psyche as much as on the purse. Dreams of eviction picture a deeper fear of having no place, which the unconscious can only show in images. Practical steps keep the ego standing; shame lets the small hours write the whole story."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "pents08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "pents08",
+      "title": {
+        "en": "A craft learnt for love"
+      },
+      "keywords": {
+        "en": [
+          "Love of the work",
+          "Diligence",
+          "Apprenticeship",
+          "Joy in practice"
+        ]
+      },
+      "summary": {
+        "en": "At thirty-eight, you sign up for a two-year course in violin making, simply because the sound of a cello at a friend's wedding moved you more than anything had in years. Most weekends you are in a cold workshop shaving spruce. You are slow, but each curl of wood feels like part of a promise."
+      },
+      "negative": {
+        "en": "Love of a craft can make you impatient with the drudgery of learning it. If you expect every session to feel as moving as that first sound, you may give up during the dull middle months."
+      },
+      "advice": {
+        "en": "Treat the repetitive exercises as part of the devotion, and keep a recording of that cello somewhere near your bench."
+      },
+      "reversed": {
+        "first": {
+          "en": "You fell for the idea of making instruments, not for the slow work itself. Ask honestly whether the love survives the sanding."
+        },
+        "second": {
+          "en": "Diligence has hardened into perfectionism, and you scrap every piece that is less than flawless. Keep one imperfect piece to remind you how far you have come."
+        },
+        "both": {
+          "en": "The course lapses after a hard winter and the tools sit in a drawer. Return for one weekend and see whether the feeling is still there."
+        }
+      },
+      "jungian": {
+        "en": "Some crafts begin in a moment of being moved. The psyche recognises something it longs for, and the long work of learning follows. Devotion to a task, in Jung's view, is one of the ways the Self makes itself felt. Holding on to that first feeling while doing the dull, repeated work is what turns longing into skill."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "cups01",
+      "title": {
+        "en": "Work that suddenly means something"
+      },
+      "keywords": {
+        "en": [
+          "Diligent routine",
+          "Renewed feeling",
+          "Purpose found",
+          "Emotional reward"
+        ]
+      },
+      "summary": {
+        "en": "For eleven years you have worked in a printing firm, running the same machines with steady care. One day a customer brings in her husband's poems, written over fifty years of marriage, to be printed as a surprise for their golden wedding. As you set the pages, you realise this is the most meaningful job you have done in a decade."
+      },
+      "negative": {
+        "en": "A meaningful job can make the routine feel worse afterwards. If you start comparing every leaflet with the poems, the daily work may sour."
+      },
+      "advice": {
+        "en": "Let this job remind you that ordinary skill can serve love, and look for small chances to bring care to the routine work."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have been so careful and steady that you forgot why you liked the craft. Notice what this job awakens in you."
+        },
+        "second": {
+          "en": "You throw yourself into the poems and fall behind on regular orders. Balance the special job with the routine."
+        },
+        "both": {
+          "en": "You treat the poems like any other job and miss the moment. Read one before setting it."
+        }
+      },
+      "jungian": {
+        "en": "Diligent work can become automatic, cut off from feeling. When a task suddenly carries emotional weight, it reconnects the worker to the meaning that drew them to the craft. Jung believed that the psyche longs for such connection between ordinary effort and something larger. A small book of poems can renew a whole career."
+      }
+    }
+  ]
+}

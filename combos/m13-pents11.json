@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "pents11",
+      "title": {
+        "en": "A student after the ending"
+      },
+      "keywords": {
+        "en": [
+          "Starting from the basics",
+          "Curiosity after loss",
+          "A new subject, a new self",
+          "First lessons in a new field"
+        ]
+      },
+      "summary": {
+        "en": "The firm you worked for closes, or a long relationship ends and the life you shared goes with it. Left with an empty diary, you start to learn something practical you never had time for: bookkeeping, carpentry, a language. The ending makes you a beginner again, and the small, curious steps give the next chapter its first shape."
+      },
+      "negative": {
+        "en": "The new study can become a quick fix. You collect courses and starter kits to avoid feeling the loss, then drop each one when the grief catches up."
+      },
+      "advice": {
+        "en": "Choose one subject and one modest goal for the next month. Show up for it even on the days you feel low."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old life is not yet released, so the new learning stays a hobby. Admit that part of you is still waiting before you commit."
+        },
+        "second": {
+          "en": "Letting go has happened, but the curiosity to start again is missing. You browse courses and enrol in none; pick the cheapest and begin."
+        },
+        "both": {
+          "en": "Nothing has ended and nothing has started, and the days feel aimless. Learn one small practical thing this week, a recipe or a repair, to remind yourself you can."
+        }
+      },
+      "jungian": {
+        "en": "The beginner's mind, the part of us that can still be surprised and taught, often wakes after a loss. That young, curious figure carries libido, the life force, into new ground and gives you a fresh relationship to your own talents. If it never grows up, you stay forever a student so that you never have to commit to a new life."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m13",
+      "title": {
+        "en": "The apprenticeship comes to an end"
+      },
+      "keywords": {
+        "en": [
+          "Leaving the learner's role",
+          "The last exam",
+          "From trainee to practitioner",
+          "Study that has to stop"
+        ]
+      },
+      "summary": {
+        "en": "For years you were the learner: the trainee post, the evening degree, the internship that kept being renewed. Now that role ends, the course is over, the training contract finishes, and you are no longer allowed to be new. The ending pushes you to stand up as someone who knows, with your own clients and your own name."
+      },
+      "negative": {
+        "en": "Clinging to the student role because it is safe. Signing up for one more qualification keeps you from facing the real work and its risks."
+      },
+      "advice": {
+        "en": "Name the thing you have learnt enough to do, and do it for pay or for someone who needs it. Stop waiting for one more certificate."
+      },
+      "reversed": {
+        "first": {
+          "en": "The study was scattered or never finished, so the ending comes before you feel ready. Fill the gaps in practice rather than starting another course."
+        },
+        "second": {
+          "en": "The training is done, but you will not step out of it. You stay in the junior post, putting off the jump that would make you a professional."
+        },
+        "both": {
+          "en": "The learning has stalled and the change is postponed. Talk to someone a few years ahead of you and ask how they made the leap."
+        }
+      },
+      "jungian": {
+        "en": "The puer, the eternal youth of Jungian psychology, lives in possibility and avoids the commitment that would fix his shape. A long apprenticeship has kept this person in that provisional state, and its end asks them to grow into a real role where their skill finally gets used. Fear of being judged as an adult is what keeps people forever in training."
+      }
+    }
+  ]
+}

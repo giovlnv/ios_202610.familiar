@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents11",
+    "pents13"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents11",
+      "second": "pents13",
+      "title": {
+        "en": "A student learns to nurture"
+      },
+      "keywords": {
+        "en": [
+          "Studying a craft",
+          "Growing confidence",
+          "Caring for what you make",
+          "Trust in your hands"
+        ]
+      },
+      "summary": {
+        "en": "You start a weekend course in natural dyeing, fascinated by what onion skins, nettles and rusty nails do to wool. Over months the fascination settles into confidence: you dye yarn for a friend's knitting group, teach your nephew to prepare a skein and keep a dye pot going all winter. Care for the process becomes care for the people who wear what you make."
+      },
+      "negative": {
+        "en": "Care turns into anxiety: you fuss over every skein, redye anything uneven and lose the pleasure that drew you in."
+      },
+      "advice": {
+        "en": "Dye one batch a week without measuring everything, and give it away."
+      },
+      "reversed": {
+        "first": {
+          "en": "Over-careful as a learner, you will not dye for anyone until the colours come out perfect, so the yarn piles up unused. Give the next uneven skein to the knitting group and see what they make of it."
+        },
+        "second": {
+          "en": "The care stays on the surface: you dye for photographs, chasing colours that look good online and fade in the first wash. Dye one plain skein for a friend who will actually wear it."
+        },
+        "both": {
+          "en": "Immature hopes and a lost rhythm: you buy kits for every technique and let the dye pot go cold for weeks. Pick one plant colour and one evening a week, and keep both until spring."
+        }
+      },
+      "jungian": {
+        "en": "Sensation, the function that takes in the world through the senses, wakes up when you watch onion skins turn wool to copper. A mind used to plans starts to trust colour, smell and the feel of wet fibre. Care grows from there, because what you notice closely you start to look after; the trap is perfectionism that cannot let a colour be uneven."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "pents11",
+      "title": {
+        "en": "Caring life, new lessons"
+      },
+      "keywords": {
+        "en": [
+          "Rooted in home",
+          "Curiosity stirs",
+          "A guidebook left behind",
+          "Fresh beginnings"
+        ]
+      },
+      "summary": {
+        "en": "Your days have long revolved around the bed-and-breakfast you run: breakfasts at seven, changeovers at eleven. When a guest leaves behind a guide to mosses, you start reading it between rooms and realise how much you want to learn. You enrol in an online botany course and study at the kitchen table, a hand lens beside the teapot."
+      },
+      "negative": {
+        "en": "Coming back to study after decades makes you nervous, and you quit after the first marked assignment instead of giving it a fair try."
+      },
+      "advice": {
+        "en": "Set a modest weekly study goal, and take one walk a week to find a moss you can name."
+      },
+      "reversed": {
+        "first": {
+          "en": "The guest house runs so tightly that study has no slot, and you lose your own rhythm trying to fit it in at midnight. Move one changeover later or hire help for one morning, and give that time to the course."
+        },
+        "second": {
+          "en": "You buy every guidebook and lens on the course list and read none of them properly. Put the books back on the shelf except one, and work through it chapter by chapter."
+        },
+        "both": {
+          "en": "Thrown off your rhythm and impatient with how little you know, you stop after a week and tell yourself it was a whim. Start again with a six-week course and a smaller goal."
+        }
+      },
+      "jungian": {
+        "en": "The numinous, the charge of awe that comes when something feels larger than you, can live in very small things: a moss under a hand lens, opening like a forest. A life of tending guests has kept your attention on what others need; this is attention that feeds you. The risk is mistaking slow learning for incompetence and stopping before the wonder can settle into knowledge."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents12",
+      "title": {
+        "en": "Up at five after the closure"
+      },
+      "keywords": {
+        "en": [
+          "Sudden closure, slow start",
+          "Early shifts as an anchor",
+          "Work before meaning",
+          "Steadiness after the shock"
+        ]
+      },
+      "summary": {
+        "en": "The restaurant you managed for nine years closes overnight when the owner sells the building. Within a fortnight you are taking shifts at a bakery, up at five, learning a new oven and saying little. The plain, repeated work steadies you, though you have not yet asked what you want it to build towards."
+      },
+      "negative": {
+        "en": "Steady work can become a place to hide from the shock. You keep your head down so firmly that the new job turns into the old identity under a different name, and nothing from the break gets learnt."
+      },
+      "advice": {
+        "en": "Work the early shifts, and once a week write one line on why you do them. Notice whether the answer is still only \"to get through\"."
+      },
+      "reversed": {
+        "first": {
+          "en": "The break never quite comes into the open: the restaurant limps on with cuts and rumours. You throw yourself into extra hours as if diligence could stop it, and steadiness turns into stubbornness."
+        },
+        "second": {
+          "en": "Losing the job is real, but the patience to start again is missing. You drift between offers, sleep late and wait to feel ready; one fixed daily task, kept for a fortnight, would give the days a spine."
+        },
+        "both": {
+          "en": "The loss is half-admitted and the rebuilding has not started, so the weeks blur into each other. Set an alarm for tomorrow and use the first hour to apply for one specific job."
+        }
+      },
+      "jungian": {
+        "en": "Jung called it compensation when the psyche answers a one-sided state with its opposite: after a sudden collapse, the mind reaches for slow, dull, dependable work. That is healthy, because it gives the shaken ego something solid to hold. It goes wrong when the work becomes a new wall, built quickly so that the grief over the old place never has to be felt."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m16",
+      "title": {
+        "en": "When the duty is taken away"
+      },
+      "keywords": {
+        "en": [
+          "Years of quiet duty",
+          "Identity built on a task",
+          "The phone call that ends it",
+          "Relief under the hurt"
+        ]
+      },
+      "summary": {
+        "en": "Eleven years of keeping the house running for your elderly father: the shopping on Tuesdays, the bills, the gutters every autumn. You never asked whether it suited you. Then your brother announces he is moving in with Dad and taking over, and the role that defined you is gone in one phone call; under the hurt sits something like relief."
+      },
+      "negative": {
+        "en": "The shock lands hardest on whoever had become the role. You end up defending the old routine out of habit, arguing over who does the shopping, when the real loss is not knowing what to do with a free Tuesday."
+      },
+      "advice": {
+        "en": "Hand over the keys and the bill folder properly, in one sitting. Then book something for the first free Tuesday that is only for you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine had already gone slack: bills paid late, the gutters left. The phone call then lands as a judgement on your care, and it stings more than it should; separate the criticism from the change itself."
+        },
+        "second": {
+          "en": "Your brother's move is felt but not spoken about. You keep doing the Tuesday shopping while he does it too, and resentment builds in silence; one direct conversation about who does what would let the change happen cleanly."
+        },
+        "both": {
+          "en": "Duty has gone stale and the change everyone can see coming is not being discussed. Put the question on the table at the next family meal: who wants to do what from now on."
+        }
+      },
+      "jungian": {
+        "en": "A person fused with a role lives inside what Jung called the persona, the mask that others count on. Years of dependable duty can glue that mask to the skin, so losing the task feels like losing the self. When an outside event pulls it off, what lies underneath is raw but more honest: wants and limits the dutiful son or daughter never had time to hear."
+      }
+    }
+  ]
+}

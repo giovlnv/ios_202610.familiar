@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups02",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups02",
+      "second": "swords12",
+      "title": {
+        "en": "Two people charging ahead"
+      },
+      "keywords": {
+        "en": [
+          "A partnership",
+          "Rushing forward",
+          "Shared ambition",
+          "Slowing down together"
+        ]
+      },
+      "summary": {
+        "en": "You and your oldest school friend have decided to open a bicycle repair workshop in an old warehouse, and you are both so excited that you sign the lease within a week. Now the paperwork for the business loan is arriving faster than either of you can read it, and you have barely talked about how you will divide the work."
+      },
+      "negative": {
+        "en": "Charging ahead together can trample the partnership itself. If you each rush in different directions, the business will split you."
+      },
+      "advice": {
+        "en": "Stop for one weekend and write down together who does what, and what you will do if the money runs short."
+      },
+      "reversed": {
+        "first": {
+          "en": "Underneath the excitement you and your friend want different things from the workshop. Talk about it now, before the lease is a year old."
+        },
+        "second": {
+          "en": "The rush turns reckless, and a big decision is made without checking. Slow down before the next one."
+        },
+        "both": {
+          "en": "The project stalls and you blame each other. Sit down with an adviser and make a plan together."
+        }
+      },
+      "jungian": {
+        "en": "Shared enthusiasm can carry two friends forward, but it can also sweep them past important questions. The urge to act fast often comes from an archetype of the hero, charging into battle. Slowing down lets the partnership, not the charge, decide the direction, and it keeps two people in the same story."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "cups02",
+      "title": {
+        "en": "A rush that finds a partner"
+      },
+      "keywords": {
+        "en": [
+          "Speed",
+          "Ambition",
+          "Meeting an equal",
+          "Partnership forms"
+        ]
+      },
+      "summary": {
+        "en": "You have always worked alone, fast and driven, launching three small businesses in five years. At a start-up weekend you meet someone just as quick but more careful, and you decide to build the next one together. For the first time, your speed has a partner."
+      },
+      "negative": {
+        "en": "Two fast people can rush each other into mistakes. If neither of you slows down, you may repeat old failures twice as fast."
+      },
+      "advice": {
+        "en": "Agree that one of you will always ask \"what could go wrong?\" before a big decision."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your speed has been a way of avoiding deeper reflection. Let your partner slow you down."
+        },
+        "second": {
+          "en": "The partnership is exciting but uneven, and you take the lead too often. Share it."
+        },
+        "both": {
+          "en": "The partnership collapses into rivalry over whose idea it was. Talk honestly about what each of you wants."
+        }
+      },
+      "jungian": {
+        "en": "Partnership can balance a one-sided drive. A fast, solitary worker meeting a careful equal gains a counterweight, and the psyche benefits from the balance. The partnership becomes a way of integrating what was missing. Over time, some of your partner's caution can become your own, so that you carry the balance even when you work alone again."
+      }
+    }
+  ]
+}

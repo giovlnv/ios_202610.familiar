@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "pents11",
+      "title": {
+        "en": "Calm makes room for learning"
+      },
+      "keywords": {
+        "en": [
+          "Steadiness invites study",
+          "Patient curiosity",
+          "A new skill, gently begun",
+          "Balance becomes apprenticeship"
+        ]
+      },
+      "summary": {
+        "en": "Things are calmer now: the crisis is over, the days are regular, your head has space. Into that space comes the urge to learn something practical, a course, a language, a trade, budgeting properly at last. You start slowly and enjoy it, because the learning is not driven by panic."
+      },
+      "negative": {
+        "en": "Treating the new interest as a pleasant hobby with no plan, so it never turns into a real skill or income."
+      },
+      "advice": {
+        "en": "Sign up for one class or set a weekly study slot and keep it for a month."
+      },
+      "reversed": {
+        "first": {
+          "en": "Worry has not fully settled, so study competes with it. Learning still helps, but keep it short and simple until things settle."
+        },
+        "second": {
+          "en": "Curiosity is the weak link here: it fades or scatters across too many subjects. Choose one and finish a small piece of it."
+        },
+        "both": {
+          "en": "Steadiness and study both stall, and you feel stuck. Pick a short, practical tutorial and complete it this week."
+        }
+      },
+      "jungian": {
+        "en": "The divine child, Jung's image for new life emerging in the psyche, often arrives when the ego is settled enough to notice it. Here it takes the form of fresh curiosity about practical skills. The gift is learning that grows from peace. The shadow is staying a perpetual beginner to avoid being tested."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m14",
+      "title": {
+        "en": "Study learns its pace"
+      },
+      "keywords": {
+        "en": [
+          "Eager learning, steadier rhythm",
+          "From curiosity to discipline",
+          "The apprentice finds balance",
+          "Learning without overload"
+        ]
+      },
+      "summary": {
+        "en": "You begin with enthusiasm: a new course, a first job, a project you are excited to learn. Then you learn to pace it, mixing study with rest, theory with practice, ambition with patience. The skill grows faster because you stop cramming."
+      },
+      "negative": {
+        "en": "Too much pacing lets the excitement fade. You plan the learning so carefully that you lose the joy that started it."
+      },
+      "advice": {
+        "en": "Set a realistic weekly study plan with one free evening built in."
+      },
+      "reversed": {
+        "first": {
+          "en": "The curiosity is blocked by doubt or poor teaching, so there is little to pace. Find a better teacher or source before trying to balance anything."
+        },
+        "second": {
+          "en": "Eagerness stays high while the rhythm fails: late nights, then nothing. Small, steady sessions will carry you further."
+        },
+        "both": {
+          "en": "Curiosity and pacing both stall, and learning feels like a chore. Go back to the first thing that fascinated you and spend one hour on it."
+        }
+      },
+      "jungian": {
+        "en": "The puer, the youthful part of the psyche, starts with excitement and often struggles with patience. Here the eager student learns to temper study with rest and practice. This yields skill that grows without burnout. The weak point comes when the first enthusiasm meets the long middle and loses heart."
+      }
+    }
+  ]
+}

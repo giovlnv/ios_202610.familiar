@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "swords09",
+      "title": {
+        "en": "Three in the morning, again"
+      },
+      "keywords": {
+        "en": [
+          "Public mistake, private torment",
+          "Replaying the moment",
+          "Sleepless after the shock",
+          "Facing the dark to end it"
+        ]
+      },
+      "summary": {
+        "en": "You present the wrong figures to the board, and the finance director corrects you in front of everyone. The meeting ends, but for weeks you wake at three and replay it word for word. The sudden public fall turns into a private night-time torment that is much larger than the mistake."
+      },
+      "negative": {
+        "en": "The replaying feels like taking responsibility, yet it only feeds the fear and keeps you from the one conversation that would settle it."
+      },
+      "advice": {
+        "en": "Ask the person involved how serious the mistake really was. Write the answer down and read it when you wake at night."
+      },
+      "reversed": {
+        "first": {
+          "en": "The mistake goes unnoticed by others, yet you know, and the anguish grows in secret. Telling someone what happened would take half its weight away."
+        },
+        "second": {
+          "en": "The night-time replaying is pushed down instead of felt, and it leaks out as irritability by day. Give the worry ten minutes on paper each evening so it stops ambushing you."
+        },
+        "both": {
+          "en": "The mistake is never named and the worry never quite stops, so it hums under everything. Say it to someone you trust, and it will shrink."
+        }
+      },
+      "jungian": {
+        "en": "Shame often sends the ego into a night of the mind, a private underworld where one mistake takes over everything. Jung saw these descents as painful but also as chances to meet what we fear in ourselves. The gift is a more honest relationship with failure. The shadow is a habit of self-punishment that keeps the night going long after the event."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m16",
+      "title": {
+        "en": "The letter finally opened"
+      },
+      "keywords": {
+        "en": [
+          "Months of hidden dread",
+          "A debt kept secret",
+          "The truth breaks open",
+          "Relief after the fall"
+        ]
+      },
+      "summary": {
+        "en": "For months you have lain awake over a debt you have told nobody about, rehearsing the worst. Then a final demand arrives, and you open it at the kitchen table in front of your partner. The thing you dreaded breaks into the open, and the relief is almost as strong as the shock."
+      },
+      "negative": {
+        "en": "The dread keeps you hiding instead of acting, so the break comes on someone else's terms, at the worst time, with less room to manage it."
+      },
+      "advice": {
+        "en": "Open the thing you have been avoiding this week: the letter, the account, the conversation. Do it with someone beside you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The dread has already eased, or you have started to face it, so the break that follows confirms what you know. It is easier to handle than you feared."
+        },
+        "second": {
+          "en": "The worry continues, but the break is put off. Bring it into the open yourself before it is forced out."
+        },
+        "both": {
+          "en": "The dread stays hidden and nothing breaks, so the nights continue as they are. Telling one person the truth would end the stalemate faster than waiting."
+        }
+      },
+      "jungian": {
+        "en": "Anguish at night is often the unconscious pressing a truth the ego will not face by day. When the truth breaks into the open, the person discovers that the monsters were bigger in the dark. Its gift is relief and a fresh start with the facts. Its risk is learning nothing and hiding the next debt the same way."
+      }
+    }
+  ]
+}

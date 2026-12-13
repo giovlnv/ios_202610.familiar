@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents02",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents02",
+      "second": "pents11",
+      "title": {
+        "en": "Juggling turns into study"
+      },
+      "keywords": {
+        "en": [
+          "Busy and curious",
+          "A new subject",
+          "Learning as play",
+          "Seriousness grows"
+        ]
+      },
+      "summary": {
+        "en": "Between your part-time job at the council and collecting your younger brother from school, you have no room for anything else, until you stumble on a free online course in sign language. You fit the lessons into lunch breaks and bus rides, half as a game. Within months you are practising with a Deaf colleague and thinking about the qualification."
+      },
+      "negative": {
+        "en": "Treating learning as one more plate to spin can keep it shallow, so that you collect certificates without ever really using the skill."
+      },
+      "advice": {
+        "en": "Choose one level to complete properly, and practise with a real person every week."
+      },
+      "reversed": {
+        "first": {
+          "en": "Under the busy schedule you were already too tired to take in anything new, and study becomes one more thing to keep up. Drop something before adding lessons."
+        },
+        "second": {
+          "en": "You start learning but hold back, afraid you are not serious enough. Book the first exam to give the study a shape."
+        },
+        "both": {
+          "en": "The course stays open in a browser tab you never click. Do ten minutes a day for one fortnight."
+        }
+      },
+      "jungian": {
+        "en": "The puer, the youthful part that loves play and new beginnings, slips into a crowded life through a small door, a free course on the bus. Its gift is curiosity without pressure. The risk is staying a beginner for ever, and growth comes when play is allowed to turn into commitment."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "pents02",
+      "title": {
+        "en": "New skills, shifting plans"
+      },
+      "keywords": {
+        "en": [
+          "A promising apprentice",
+          "An opportunity pulling",
+          "Two paths at once",
+          "Learning to switch modes"
+        ]
+      },
+      "summary": {
+        "en": "You are in the first year of a carpentry apprenticeship, absorbed and proud of every joint you cut. Then a friend invites you to help run a weekend stall selling small furniture, and suddenly you are balancing learning with selling. It is unsettling, but it teaches you to switch between careful work and quick decisions."
+      },
+      "negative": {
+        "en": "Spreading yourself between training and trading too early can leave both half-done and dull the very skills you are building."
+      },
+      "advice": {
+        "en": "Agree with your friend a fixed share of weekends, and keep weekdays strictly for the apprenticeship."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your enthusiasm for the training was shakier than it seemed, and the stall becomes an escape. Notice that before you let the apprenticeship slide."
+        },
+        "second": {
+          "en": "The stall starts winning every argument about time, and you skip college days for markets. Tell your tutor and your friend where the line is, and hold it."
+        },
+        "both": {
+          "en": "You arrive late at the workshop and leave the stall early, committed to neither. Choose one to give your full attention for a month."
+        }
+      },
+      "jungian": {
+        "en": "Sensation, patient attention to the grain of the wood, and intuition, the quick sense of what a buyer will want, are opposite functions, and here both are being trained at once. For a while that feels like being pulled in two. Kept in proportion, it makes you a craftsperson who can also sell, which is rarer than either."
+      }
+    }
+  ]
+}

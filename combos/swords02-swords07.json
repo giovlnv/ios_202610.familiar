@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords02",
+    "swords07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords02",
+      "second": "swords07",
+      "title": {
+        "en": "The prototype nobody approved"
+      },
+      "keywords": {
+        "en": [
+          "Two managers deadlocked",
+          "Evenings in secret",
+          "A solo gamble",
+          "Strategy without consent"
+        ]
+      },
+      "summary": {
+        "en": "Two managers at your logistics firm have argued for a year over which tracking software to buy, and you, caught in the middle, stopped offering opinions. Then, without telling anyone, you build a working prototype in the evenings using free tools. You plan to unveil it at the next meeting and end the deadlock in one move."
+      },
+      "negative": {
+        "en": "A solo move made in secret can be clever and still cost you trust. Both managers may feel outflanked, and good work can be rejected because of how it arrived."
+      },
+      "advice": {
+        "en": "Show the prototype privately to one of the managers first, ask what it lacks, and bring the other in before the full meeting."
+      },
+      "reversed": {
+        "first": {
+          "en": "You were less neutral than you seemed; you favoured one side, and the prototype quietly backs it. Be open about that, or the plan will look like a trick."
+        },
+        "second": {
+          "en": "The secret plan stays a plan: the files sit on your laptop and nobody sees them. Book ten minutes with your team lead and demonstrate it, unfinished as it is."
+        },
+        "both": {
+          "en": "The deadlock goes on and the prototype stays hidden, so you carry two frustrations at once. Ask a colleague you trust to look at it with you and decide together what happens next."
+        }
+      },
+      "jungian": {
+        "en": "The trickster is the figure in us who breaks a stuck order by cunning rather than force. In a deadlock where nobody will move, that sly inventiveness can be exactly what is needed. Its risk is that cleverness used alone becomes isolation, and the inventor ends up outside the group the invention was meant to help."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "swords02",
+      "title": {
+        "en": "The van you did not mention"
+      },
+      "keywords": {
+        "en": [
+          "A secret purchase",
+          "Savings spent alone",
+          "Confess or withdraw",
+          "Steering talk elsewhere"
+        ]
+      },
+      "summary": {
+        "en": "Without telling your partner, you put a deposit on a second-hand camper van from your own savings, picturing weekends in the hills. The seller has accepted, and the rest leaves your account on Monday. Now you cannot decide whether to confess or pull out, so you steer every conversation about money somewhere else."
+      },
+      "negative": {
+        "en": "Hiding the purchase turns a bold plan into a breach of trust. The longer you dodge money talk, the more the van will be remembered for the secrecy rather than the trips."
+      },
+      "advice": {
+        "en": "Tell your partner before Monday, show the listing and the figures, and say honestly why you did it alone."
+      },
+      "reversed": {
+        "first": {
+          "en": "The secret was smaller than it felt: the money was yours, and your partner had urged you to treat yourself. Say it plainly and the knot loosens quickly."
+        },
+        "second": {
+          "en": "You swing the other way and announce it defiantly, daring your partner to object. Tell it as a confession of what you were afraid of, not as a done deal."
+        },
+        "both": {
+          "en": "The deposit goes through and nothing is said, and the van sits unused on a friend's drive. Show it to your partner on Saturday and suggest a first trip together."
+        }
+      },
+      "jungian": {
+        "en": "The shadow holds what we keep even from ourselves, here a wish for freedom you never voiced at home. Acting on it in secret gave it a body, but also a hiding place. Bringing it to the table lets your partner meet the part of you that longs for the open road, not only the part that kept quiet."
+      }
+    }
+  ]
+}
