@@ -1,0 +1,504 @@
+{
+  "id": "l31",
+  "number": "31",
+  "name": {
+    "pt": "O Sol",
+    "en": "The Sun"
+  },
+  "subtitle": {
+    "pt": "Carta 31 · Ás de Ouros",
+    "en": "Card 31 · Ace of Diamonds"
+  },
+  "intro": {
+    "pt": "O Sol nasce atrás de uma montanha, com raios que tomam o céu todo e só algumas nuvens finas. É a carta do sucesso, da energia e da vitória, a mais clara do baralho. Ilumina as cartas ao redor e encerra o que veio de ruim antes dela; só perde força quando nuvens ou cartas pesadas aparecem depois.",
+    "en": "The Sun rises behind a mountain, its rays filling the whole sky with only a few thin clouds. It is the card of success, energy and victory, the brightest in the deck. It lights up the cards around it and closes the chapter on the bad ones before it; it only loses strength when clouds or heavy cards come after it."
+  },
+  "verse": {
+    "pt": "Sol que brilha perto: felicidade sem limite. Sol longe e frio: você envelhece entre lágrimas.",
+    "en": "A sun shining near: happiness without end. A sun far and cold: you grow old in tears."
+  },
+  "symbols": [
+    {
+      "key": "sun",
+      "crop": {
+        "x": 0.52,
+        "y": 0.78,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Disco do sol",
+        "en": "Sun disc"
+      },
+      "keywords": {
+        "pt": [
+          "Sucesso",
+          "Vitalidade",
+          "Sim"
+        ],
+        "en": [
+          "Success",
+          "Vitality",
+          "Yes"
+        ]
+      }
+    },
+    {
+      "key": "rays",
+      "crop": {
+        "x": 0.5,
+        "y": 0.64,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Raios de luz",
+        "en": "Rays of light"
+      },
+      "keywords": {
+        "pt": [
+          "Clareza",
+          "Energia que se espalha",
+          "Reconhecimento"
+        ],
+        "en": [
+          "Clarity",
+          "Energy that spreads",
+          "Recognition"
+        ]
+      }
+    },
+    {
+      "key": "clouds",
+      "crop": {
+        "x": 0.45,
+        "y": 0.57,
+        "r": 0.14
+      },
+      "title": {
+        "pt": "Nuvens finas",
+        "en": "Thin clouds"
+      },
+      "keywords": {
+        "pt": [
+          "Pequenos obstáculos",
+          "O brilho pode ser ofuscado",
+          "Ou: dúvida passageira"
+        ],
+        "en": [
+          "Small obstacles",
+          "The shine can be dimmed",
+          "Or: passing doubt"
+        ]
+      }
+    },
+    {
+      "key": "mountain",
+      "crop": {
+        "x": 0.7,
+        "y": 0.9,
+        "r": 0.13
+      },
+      "title": {
+        "pt": "Montanha escura",
+        "en": "Dark mountain"
+      },
+      "keywords": {
+        "pt": [
+          "O que foi superado",
+          "Desafio deixado para trás",
+          "Base firme"
+        ],
+        "en": [
+          "What has been overcome",
+          "A challenge left behind",
+          "Solid ground"
+        ]
+      }
+    },
+    {
+      "key": "sky",
+      "crop": {
+        "x": 0.2,
+        "y": 0.45,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Céu dourado",
+        "en": "Golden sky"
+      },
+      "keywords": {
+        "pt": [
+          "Calor",
+          "Verão",
+          "Alegria"
+        ],
+        "en": [
+          "Warmth",
+          "Summer",
+          "Joy"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Felicidade por perto",
+          "Sol distante, desânimo"
+        ],
+        "en": [
+          "Happiness close by",
+          "A distant sun, low spirits"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#F2C14A",
+      "name": {
+        "pt": "Amarelo dourado",
+        "en": "Golden yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Sucesso",
+          "Alegria",
+          "Energia"
+        ],
+        "en": [
+          "Success",
+          "Joy",
+          "Energy"
+        ]
+      }
+    },
+    {
+      "hex": "#EE9A4A",
+      "name": {
+        "pt": "Laranja",
+        "en": "Orange"
+      },
+      "keywords": {
+        "pt": [
+          "Calor",
+          "Entusiasmo",
+          "Coragem"
+        ],
+        "en": [
+          "Warmth",
+          "Enthusiasm",
+          "Courage"
+        ]
+      }
+    },
+    {
+      "hex": "#E9A8A0",
+      "name": {
+        "pt": "Rosa salmão",
+        "en": "Salmon pink"
+      },
+      "keywords": {
+        "pt": [
+          "Amanhecer",
+          "Recomeço"
+        ],
+        "en": [
+          "Dawn",
+          "A fresh start"
+        ]
+      }
+    },
+    {
+      "hex": "#A8A8B4",
+      "name": {
+        "pt": "Cinza azulado",
+        "en": "Bluish grey"
+      },
+      "keywords": {
+        "pt": [
+          "O que ofusca",
+          "Ou: dúvida"
+        ],
+        "en": [
+          "What dims the light",
+          "Or: doubt"
+        ]
+      }
+    },
+    {
+      "hex": "#3E3440",
+      "name": {
+        "pt": "Marrom escuro",
+        "en": "Dark brown"
+      },
+      "keywords": {
+        "pt": [
+          "Base",
+          "Obstáculo vencido"
+        ],
+        "en": [
+          "Foundation",
+          "An obstacle overcome"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Sol fala de sucesso, energia e vitória.",
+      "Ele representa a luz que chega depois do esforço.",
+      "O foco dele é: clareza, confiança e um grande sim."
+    ],
+    "en": [
+      "The Sun speaks of success, energy and victory.",
+      "It stands for the light that comes after the effort.",
+      "Its focus: clarity, confidence and a big yes."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Uma luz interior que guia",
+          "Autoaceitação e poder pessoal",
+          "O plexo solar"
+        ],
+        "en": [
+          "An inner light that guides",
+          "Self-acceptance and personal power",
+          "The solar plexus"
+        ]
+      },
+      "line": {
+        "pt": "“Eu posso brilhar sem pedir licença.”",
+        "en": "“I can shine without asking permission.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Sucesso e reconhecimento",
+          "Ganhos e bons resultados financeiros",
+          "Cargo de destaque, liderança"
+        ],
+        "en": [
+          "Success and recognition",
+          "Gains and good financial results",
+          "A visible role, leadership"
+        ]
+      },
+      "line": {
+        "pt": "“O esforço de ontem é o brilho de hoje.”",
+        "en": "“Yesterday's effort is today's shine.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Otimismo",
+          "Clareza: o que estava escondido aparece",
+          "Confiança em si"
+        ],
+        "en": [
+          "Optimism",
+          "Clarity: what was hidden comes to light",
+          "Self-confidence"
+        ]
+      },
+      "line": {
+        "pt": "“Com luz, tudo fica mais fácil de ver.”",
+        "en": "“With light, everything is easier to see.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Vitalidade e energia",
+          "Recuperação",
+          "Cuidado com calor, desidratação e pele"
+        ],
+        "en": [
+          "Vitality and energy",
+          "Recovery",
+          "Watch out for heat, dehydration and your skin"
+        ]
+      },
+      "line": {
+        "pt": "“Sol faz bem, na medida certa.”",
+        "en": "“Sun does you good, in the right measure.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Alegria",
+          "Autoestima",
+          "Entusiasmo"
+        ],
+        "en": [
+          "Joy",
+          "Self-esteem",
+          "Enthusiasm"
+        ]
+      },
+      "line": {
+        "pt": "“Hoje eu escolho o lado claro.”",
+        "en": "“Today I choose the bright side.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Verão",
+          "De manhã ou durante o dia",
+          "O dia 31 do mês"
+        ],
+        "en": [
+          "Summer",
+          "Morning or daytime",
+          "The 31st of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Depois da noite, o dia sempre vem.”",
+        "en": "“After the night, the day always comes.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação feliz e cheia de vida",
+          "Paixão e calor",
+          "Um encontro que dá certo"
+        ],
+        "en": [
+          "A happy, lively relationship",
+          "Passion and warmth",
+          "A date that goes well"
+        ]
+      },
+      "line": {
+        "pt": "“O amor cresce onde tem luz.”",
+        "en": "“Love grows where there's light.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Confie em si",
+          "Tome a frente, lidere",
+          "Faça escolhas corajosas"
+        ],
+        "en": [
+          "Trust yourself",
+          "Step up and lead",
+          "Make bold choices"
+        ]
+      },
+      "line": {
+        "pt": "“Ocupe a luz que é sua.”",
+        "en": "“Step into the light that is yours.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Ego e vaidade",
+          "Despertar inveja pelo brilho",
+          "Excesso: cansaço, se queimar"
+        ],
+        "en": [
+          "Ego and vanity",
+          "Drawing envy with your shine",
+          "Too much: exhaustion, burning out"
+        ]
+      },
+      "line": {
+        "pt": "“Quem brilha demais também se queima.”",
+        "en": "“Shine too hard and you burn yourself too.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva, a carta do sim",
+      "en": "Positive, the yes card"
+    },
+    "person": {
+      "pt": "Alguém alegre, confiante e carismático; uma liderança ou uma pessoa conhecida.",
+      "en": "A cheerful, confident, charismatic person; a leader or someone well known."
+    },
+    "pair": {
+      "pt": "A ordem importa: Nuvens + Sol, depois da dúvida vem a vitória; Sol + Nuvens, a alegria esfria.",
+      "en": "Order matters: Clouds + Sun, victory after doubt; Sun + Clouds, the joy cools off."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Oxalá (associado a Jesus)",
+        "en": "Oxalá (linked to Jesus)"
+      },
+      "herbs": {
+        "pt": "calêndula, rosa amarela, girassol (para o emocional); lavanda e camomila (lavar os olhos); aroeira, erva-de-bicho, melão-de-são-caetano (banho para a pele)",
+        "en": "calendula, yellow rose, sunflower (for the emotions); lavender and chamomile (eye wash); Brazilian peppertree, smartweed, bitter melon (skin bath)"
+      },
+      "florals": {
+        "pt": "Pine e Olive (restaurar a energia)",
+        "en": "Pine and Olive (restoring energy)"
+      }
+    }
+  }
+}

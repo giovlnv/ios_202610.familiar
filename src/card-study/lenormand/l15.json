@@ -1,0 +1,485 @@
+{
+  "id": "l15",
+  "number": "15",
+  "name": {
+    "pt": "O Urso",
+    "en": "The Bear"
+  },
+  "subtitle": {
+    "pt": "Carta 15 · Dez de Paus",
+    "en": "Card 15 · Ten of Clubs"
+  },
+  "intro": {
+    "pt": "O Urso aparece deitado sobre uma rocha, grande e pesado, com uma montanha nevada atrás. É a carta da força, do poder e dos recursos: o seu dinheiro, a sua comida, a sua capacidade de se proteger. Também pode ser uma figura forte e protetora, como uma mãe ou uma chefia; com cartas difíceis por perto, essa força vira peso, controle ou inveja.",
+    "en": "The Bear lies on a rock, big and heavy, with a snowy mountain behind it. It is the card of strength, power and resources: your money, your food, your ability to protect yourself. It can also be a strong, protective figure, like a mother or a boss; with difficult cards nearby, that strength turns into weight, control or envy."
+  },
+  "verse": {
+    "pt": "Com o Urso, cuidado: que a cabeça pense bem no que a língua vai dizer. Gente invejosa é o que não falta.",
+    "en": "With the Bear, take care that your head weighs what your tongue says. There's no shortage of envious people."
+  },
+  "symbols": [
+    {
+      "key": "bear",
+      "crop": {
+        "x": 0.48,
+        "y": 0.72,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Urso grande",
+        "en": "Big bear"
+      },
+      "keywords": {
+        "pt": [
+          "Força",
+          "Poder",
+          "Proteção"
+        ],
+        "en": [
+          "Strength",
+          "Power",
+          "Protection"
+        ]
+      }
+    },
+    {
+      "key": "head",
+      "crop": {
+        "x": 0.32,
+        "y": 0.73,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Cabeça apoiada nas patas",
+        "en": "Head resting on its paws"
+      },
+      "keywords": {
+        "pt": [
+          "Descanso",
+          "Hibernar",
+          "Guardar energia"
+        ],
+        "en": [
+          "Rest",
+          "Hibernation",
+          "Saving energy"
+        ]
+      }
+    },
+    {
+      "key": "fur",
+      "crop": {
+        "x": 0.6,
+        "y": 0.66,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Pelo marrom e grosso",
+        "en": "Thick brown fur"
+      },
+      "keywords": {
+        "pt": [
+          "Abundância",
+          "Calor",
+          "Ou: peso demais"
+        ],
+        "en": [
+          "Plenty",
+          "Warmth",
+          "Or: too much weight"
+        ]
+      }
+    },
+    {
+      "key": "rock",
+      "crop": {
+        "x": 0.5,
+        "y": 0.88,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Rocha",
+        "en": "Rock"
+      },
+      "keywords": {
+        "pt": [
+          "Base sólida",
+          "Estabilidade",
+          "Território próprio"
+        ],
+        "en": [
+          "Solid ground",
+          "Stability",
+          "Your own territory"
+        ]
+      }
+    },
+    {
+      "key": "mountain",
+      "crop": {
+        "x": 0.45,
+        "y": 0.5,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Montanha nevada",
+        "en": "Snowy mountain"
+      },
+      "keywords": {
+        "pt": [
+          "Desafios grandes",
+          "Inverno e recolhimento",
+          "Algo que leva tempo"
+        ],
+        "en": [
+          "Big challenges",
+          "Winter and withdrawal",
+          "Something that takes time"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Pensar antes de falar",
+          "Cuidado com a inveja"
+        ],
+        "en": [
+          "Think before you speak",
+          "Watch out for envy"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#5A3A24",
+      "name": {
+        "pt": "Marrom escuro",
+        "en": "Dark brown"
+      },
+      "keywords": {
+        "pt": [
+          "Força",
+          "Terra",
+          "Peso"
+        ],
+        "en": [
+          "Strength",
+          "Earth",
+          "Weight"
+        ]
+      }
+    },
+    {
+      "hex": "#D6A64E",
+      "name": {
+        "pt": "Ocre",
+        "en": "Ochre"
+      },
+      "keywords": {
+        "pt": [
+          "Riqueza",
+          "Recursos",
+          "Sustento"
+        ],
+        "en": [
+          "Wealth",
+          "Resources",
+          "Livelihood"
+        ]
+      }
+    },
+    {
+      "hex": "#BFD8D2",
+      "name": {
+        "pt": "Azul-esverdeado claro",
+        "en": "Pale blue-green"
+      },
+      "keywords": {
+        "pt": [
+          "Calma",
+          "Espaço para respirar"
+        ],
+        "en": [
+          "Calm",
+          "Room to breathe"
+        ]
+      }
+    },
+    {
+      "hex": "#E8D8DA",
+      "name": {
+        "pt": "Rosa pálido",
+        "en": "Pale pink"
+      },
+      "keywords": {
+        "pt": [
+          "Frio",
+          "Distância",
+          "Ou: ternura escondida"
+        ],
+        "en": [
+          "Cold",
+          "Distance",
+          "Or: hidden tenderness"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Urso fala de força, poder e dinheiro.",
+      "Ele representa os recursos que te sustentam e quem te protege.",
+      "O foco dele é: usar a força para proteger, não para dominar."
+    ],
+    "en": [
+      "The Bear speaks of strength, power and money.",
+      "It stands for the resources that sustain you and those who protect you.",
+      "Its focus: using strength to protect, not to dominate."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Instinto primitivo",
+          "Proteção e escudo energético",
+          "Equilibrar o material e o espiritual"
+        ],
+        "en": [
+          "Primal instinct",
+          "Protection and energetic shielding",
+          "Balancing the material and the spiritual"
+        ]
+      },
+      "line": {
+        "pt": "“A minha força também me protege por dentro.”",
+        "en": "“My strength protects me on the inside too.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Finanças pessoais, patrimônio, reservas",
+          "Cargo alto, chefia, gerência",
+          "Dinheiro grande: entrada ou mau uso"
+        ],
+        "en": [
+          "Personal finances, assets, savings",
+          "A senior role, management",
+          "Big money: coming in or misused"
+        ]
+      },
+      "line": {
+        "pt": "“Dinheiro é poder, e poder pede cuidado.”",
+        "en": "“Money is power, and power needs care.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Pensar antes de falar",
+          "Autoridade e decisão",
+          "Ou: teimosia"
+        ],
+        "en": [
+          "Thinking before you speak",
+          "Authority and decision-making",
+          "Or: stubbornness"
+        ]
+      },
+      "line": {
+        "pt": "“Quem tem força não precisa gritar.”",
+        "en": "“Whoever has strength doesn't need to shout.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Estômago, alimentação e peso",
+          "Fígado, vesícula e pâncreas",
+          "Cabelos e pelos"
+        ],
+        "en": [
+          "Stomach, eating and weight",
+          "Liver, gallbladder and pancreas",
+          "Hair"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu como também me sustenta.”",
+        "en": "“What I eat holds me up too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Segurança",
+          "Raiva guardada",
+          "Inveja e cobiça, minha ou dos outros"
+        ],
+        "en": [
+          "Feeling safe",
+          "Pent-up anger",
+          "Envy and greed, mine or other people's"
+        ]
+      },
+      "line": {
+        "pt": "“Raiva guardada pesa mais que o urso.”",
+        "en": "“Bottled-up anger weighs more than the bear.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Quinze dias",
+          "O dia 15 do mês",
+          "De seis a oito meses (o tempo da hibernação)"
+        ],
+        "en": [
+          "Fifteen days",
+          "The 15th of the month",
+          "Six to eight months (hibernation time)"
+        ]
+      },
+      "line": {
+        "pt": "“Algumas coisas grandes precisam de um inverno inteiro.”",
+        "en": "“Some big things need a whole winter.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação sólida e protetora",
+          "A mãe, a sogra ou uma figura materna",
+          "Com cartas ruins: possessividade, controle"
+        ],
+        "en": [
+          "A solid, protective relationship",
+          "Mother, mother-in-law or a mother figure",
+          "With hard cards: possessiveness, control"
+        ]
+      },
+      "line": {
+        "pt": "“Proteger não é sufocar.”",
+        "en": "“Protecting isn't smothering.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Assuma a sua autoridade",
+          "Cuide da alimentação",
+          "Não tenha medo; abrace quem você ama"
+        ],
+        "en": [
+          "Own your authority",
+          "Look after what you eat",
+          "Have no fear; hug the people you love"
+        ]
+      },
+      "line": {
+        "pt": "“Força e carinho cabem no mesmo abraço.”",
+        "en": "“Strength and tenderness fit in the same hug.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Inveja de gente próxima",
+          "Abuso de poder, autoritarismo",
+          "Exagero na comida ou mau uso do dinheiro"
+        ],
+        "en": [
+          "Envy from people close to you",
+          "Abuse of power, bossiness",
+          "Overindulging or misusing money"
+        ]
+      },
+      "line": {
+        "pt": "“Nem todo aliado torce pela minha sorte.”",
+        "en": "“Not every ally is cheering for my luck.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra, depende das vizinhas",
+      "en": "Neutral, depends on its neighbours"
+    },
+    "person": {
+      "pt": "Alguém forte e imponente, com poder ou autoridade: a mãe, a avó, a chefia, quem cuida do dinheiro.",
+      "en": "Someone strong and imposing, with power or authority: a mother or grandmother, a boss, whoever handles the money."
+    },
+    "pair": {
+      "pt": "Dá peso e valor à carta ao lado: Urso + Anel, um anel caro ou um acordo sobre bens.",
+      "en": "Adds weight and value to the next card: Bear + Ring, an expensive ring or an agreement about assets."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "chá de dente-de-leão, hortelã e bardana; inhame, água de coco",
+        "en": "dandelion, mint and burdock tea; yam, coconut water"
+      },
+      "florals": {
+        "pt": "Willow (raiva contida), Gentian (se expressar mais)",
+        "en": "Willow (bottled-up anger), Gentian (expressing yourself more)"
+      }
+    }
+  }
+}

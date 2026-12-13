@@ -1,0 +1,483 @@
+{
+  "id": "l33",
+  "number": "33",
+  "name": {
+    "pt": "A Chave",
+    "en": "The Key"
+  },
+  "subtitle": {
+    "pt": "Carta 33 · Oito de Ouros",
+    "en": "Card 33 · Eight of Diamonds"
+  },
+  "intro": {
+    "pt": "A Chave aparece sozinha sobre um fundo amarelo: uma chave antiga, de cabeça trabalhada, pronta para abrir uma porta. É a carta da solução, da resposta e da certeza. Ela diz sim ao que está perto dela e marca aquilo como importante. Na tradição brasileira, é a carta que abre caminhos e garante que haverá recursos para resolver.",
+    "en": "The Key stands alone on a yellow background: an old key with an ornate bow, ready to open a door. It is the card of solutions, answers and certainty. It says yes to what is near it and marks that as important. In the Brazilian tradition it is the card that opens paths and promises there will be what you need to solve things."
+  },
+  "verse": {
+    "pt": "Chaves ao alcance da mão te fazem saber que, no fim, dá certo aquilo a que você se propôs.",
+    "en": "Keys close at hand let you know that what you set out to do will succeed in the end."
+  },
+  "symbols": [
+    {
+      "key": "bow",
+      "crop": {
+        "x": 0.5,
+        "y": 0.52,
+        "r": 0.14
+      },
+      "title": {
+        "pt": "Cabeça trabalhada",
+        "en": "Ornate bow"
+      },
+      "keywords": {
+        "pt": [
+          "Algo valioso",
+          "A parte que se segura",
+          "O poder na sua mão"
+        ],
+        "en": [
+          "Something precious",
+          "The part you hold",
+          "Power in your hand"
+        ]
+      }
+    },
+    {
+      "key": "boss",
+      "crop": {
+        "x": 0.5,
+        "y": 0.53,
+        "r": 0.04
+      },
+      "title": {
+        "pt": "Botão central",
+        "en": "Central knob"
+      },
+      "keywords": {
+        "pt": [
+          "O essencial",
+          "O ponto principal",
+          "Foco"
+        ],
+        "en": [
+          "The essential",
+          "The main point",
+          "Focus"
+        ]
+      }
+    },
+    {
+      "key": "shaft",
+      "crop": {
+        "x": 0.5,
+        "y": 0.72,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Haste longa",
+        "en": "Long shaft"
+      },
+      "keywords": {
+        "pt": [
+          "Caminho direto",
+          "Firmeza",
+          "Ir até o fim"
+        ],
+        "en": [
+          "A direct path",
+          "Firmness",
+          "Seeing it through"
+        ]
+      }
+    },
+    {
+      "key": "bit",
+      "crop": {
+        "x": 0.57,
+        "y": 0.85,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Dentes da chave",
+        "en": "Key bit"
+      },
+      "keywords": {
+        "pt": [
+          "A solução certa",
+          "Encaixe perfeito",
+          "Abrir ou trancar"
+        ],
+        "en": [
+          "The right solution",
+          "A perfect fit",
+          "To open or to lock"
+        ]
+      }
+    },
+    {
+      "key": "background",
+      "crop": {
+        "x": 0.2,
+        "y": 0.68,
+        "r": 0.12
+      },
+      "title": {
+        "pt": "Fundo amarelo",
+        "en": "Yellow background"
+      },
+      "keywords": {
+        "pt": [
+          "Clareza",
+          "Momento de resposta",
+          "Sorte"
+        ],
+        "en": [
+          "Clarity",
+          "A moment of answers",
+          "Luck"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Sucesso no fim",
+          "O que você se propôs"
+        ],
+        "en": [
+          "Success in the end",
+          "What you set out to do"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#F2D97A",
+      "name": {
+        "pt": "Amarelo",
+        "en": "Yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Clareza",
+          "Otimismo",
+          "Revelação"
+        ],
+        "en": [
+          "Clarity",
+          "Optimism",
+          "Revelation"
+        ]
+      }
+    },
+    {
+      "hex": "#6E8E94",
+      "name": {
+        "pt": "Azul-acinzentado",
+        "en": "Steel blue"
+      },
+      "keywords": {
+        "pt": [
+          "Firmeza",
+          "Segurança",
+          "Ferramenta certa"
+        ],
+        "en": [
+          "Firmness",
+          "Security",
+          "The right tool"
+        ]
+      }
+    },
+    {
+      "hex": "#2E3A3C",
+      "name": {
+        "pt": "Ferro escuro",
+        "en": "Dark iron"
+      },
+      "keywords": {
+        "pt": [
+          "Seriedade",
+          "O que dura"
+        ],
+        "en": [
+          "Seriousness",
+          "What lasts"
+        ]
+      }
+    },
+    {
+      "hex": "#F6F0DC",
+      "name": {
+        "pt": "Creme",
+        "en": "Cream"
+      },
+      "keywords": {
+        "pt": [
+          "Abertura",
+          "Espaço livre"
+        ],
+        "en": [
+          "Openness",
+          "Free space"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Chave fala de soluções, respostas e certeza.",
+      "Ela representa a porta que se abre na hora certa.",
+      "O foco dela é: isto é importante, e vai dar certo."
+    ],
+    "en": [
+      "The Key speaks of solutions, answers and certainty.",
+      "It stands for the door that opens at the right moment.",
+      "Its focus: this matters, and it will work out."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Iniciação e abertura de portais",
+          "Sincronicidades",
+          "Ligação com o que é maior"
+        ],
+        "en": [
+          "Initiation and opening portals",
+          "Synchronicities",
+          "Connection to something greater"
+        ]
+      },
+      "line": {
+        "pt": "“Quando estou pronto, a porta se abre.”",
+        "en": "“When I'm ready, the door opens.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Uma posição-chave ou influente",
+          "Solução para um problema no trabalho",
+          "Entrada de ganhos, compra de bens"
+        ],
+        "en": [
+          "A key or influential position",
+          "A solution to a problem at work",
+          "Income coming in, buying something"
+        ]
+      },
+      "line": {
+        "pt": "“A solução já está na minha mão.”",
+        "en": "“The solution is already in my hand.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "O momento “ah, é isso!”",
+          "Descoberta, explicação",
+          "Decisão tomada"
+        ],
+        "en": [
+          "The “aha!” moment",
+          "Discovery, an explanation",
+          "A decision made"
+        ]
+      },
+      "line": {
+        "pt": "“Entender é a primeira porta.”",
+        "en": "“Understanding is the first door.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Resultado positivo",
+          "Exames e diagnósticos",
+          "Preste atenção ao ponto em questão"
+        ],
+        "en": [
+          "A positive result",
+          "Tests and diagnoses",
+          "Pay attention to the issue at hand"
+        ]
+      },
+      "line": {
+        "pt": "“Saber o que é já é parte da cura.”",
+        "en": "“Knowing what it is is part of healing.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Alívio",
+          "Confiança",
+          "Coração que se abre"
+        ],
+        "en": [
+          "Relief",
+          "Confidence",
+          "A heart opening up"
+        ]
+      },
+      "line": {
+        "pt": "“Eu também tenho a chave do que sinto.”",
+        "en": "“I hold the key to what I feel too.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Agora",
+          "Um momento decisivo",
+          "Raramente usada para marcar datas"
+        ],
+        "en": [
+          "Now",
+          "A decisive moment",
+          "Rarely used to set dates"
+        ]
+      },
+      "line": {
+        "pt": "“A hora certa é esta.”",
+        "en": "“The right time is this one.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Uma relação importante, de alma",
+          "Desfazer mal-entendidos",
+          "Alguém que libera o caminho para você"
+        ],
+        "en": [
+          "An important, soul-level bond",
+          "Clearing up misunderstandings",
+          "Someone who clears the way for you"
+        ]
+      },
+      "line": {
+        "pt": "“Uma conversa sincera abre qualquer porta.”",
+        "en": "“An honest talk opens any door.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Vá em frente",
+          "Use o que você já tem",
+          "Assuma o controle"
+        ],
+        "en": [
+          "Go for it",
+          "Use what you already have",
+          "Take charge"
+        ]
+      },
+      "line": {
+        "pt": "“A chave é minha; a escolha também.”",
+        "en": "“The key is mine, and so is the choice.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Confirma também o que é ruim",
+          "Uma porta que se fecha",
+          "Sucesso fora de alcance, se está longe"
+        ],
+        "en": [
+          "It confirms the bad too",
+          "A door that closes",
+          "Success out of reach, when it falls far"
+        ]
+      },
+      "line": {
+        "pt": "“A mesma chave que abre também tranca.”",
+        "en": "“The key that opens can also lock.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva; confirma a carta ao lado",
+      "en": "Positive; it confirms the card beside it"
+    },
+    "person": {
+      "pt": "Uma pessoa-chave: alguém influente e importante que libera o caminho para você.",
+      "en": "A key person: someone influential and important who clears the way for you."
+    },
+    "pair": {
+      "pt": "Marca a carta ao lado como essencial: Livro + Chave, um segredo que se revela.",
+      "en": "Marks the card beside it as essential: Book + Key, a secret revealed."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "ervas de elevação espiritual",
+        "en": "herbs for spiritual uplift"
+      },
+      "florals": {
+        "pt": "Heather (empatia)",
+        "en": "Heather (empathy)"
+      }
+    }
+  }
+}

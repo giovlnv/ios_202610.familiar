@@ -1,0 +1,492 @@
+{
+  "id": "l13",
+  "number": "13",
+  "name": {
+    "pt": "A Criança",
+    "en": "The Child"
+  },
+  "subtitle": {
+    "pt": "Carta 13 · Valete de Espadas",
+    "en": "Card 13 · Jack of Spades"
+  },
+  "intro": {
+    "pt": "A Criança mostra uma criança correndo ao ar livre, rolando um aro com uma varinha. É a carta dos começos, das coisas pequenas e novas, da inocência e da confiança. Pode ser uma criança de verdade, alguém mais jovem ou a criança que vive dentro de cada um.",
+    "en": "The Child shows a child running outdoors, rolling a hoop with a stick. It is the card of beginnings, of small and new things, of innocence and trust. It can be an actual child, someone younger, or the child that lives inside each of us."
+  },
+  "verse": {
+    "pt": "Esta imagem te diz que há bondade e doçura em você, que seus amigos te dão valor e que as pessoas te admiram.",
+    "en": "This picture tells you that you are good and gentle, dear to your friends, and held in high regard."
+  },
+  "symbols": [
+    {
+      "key": "child",
+      "crop": {
+        "x": 0.63,
+        "y": 0.71,
+        "r": 0.18
+      },
+      "title": {
+        "pt": "Criança correndo",
+        "en": "Running child"
+      },
+      "keywords": {
+        "pt": [
+          "Inocência",
+          "Espontaneidade",
+          "Alguém mais jovem"
+        ],
+        "en": [
+          "Innocence",
+          "Spontaneity",
+          "Someone younger"
+        ]
+      }
+    },
+    {
+      "key": "hoop",
+      "crop": {
+        "x": 0.27,
+        "y": 0.77,
+        "r": 0.12
+      },
+      "title": {
+        "pt": "Aro de brinquedo",
+        "en": "Toy hoop"
+      },
+      "keywords": {
+        "pt": [
+          "Brincadeira",
+          "Um ciclo que começa",
+          "Manter as coisas rodando"
+        ],
+        "en": [
+          "Play",
+          "A cycle beginning",
+          "Keeping things rolling"
+        ]
+      }
+    },
+    {
+      "key": "stick",
+      "crop": {
+        "x": 0.34,
+        "y": 0.7,
+        "r": 0.05
+      },
+      "title": {
+        "pt": "Varinha na mão",
+        "en": "Stick in hand"
+      },
+      "keywords": {
+        "pt": [
+          "Guiar com leveza",
+          "Pequenos ajustes",
+          "Atenção e coordenação"
+        ],
+        "en": [
+          "Guiding lightly",
+          "Small adjustments",
+          "Focus and coordination"
+        ]
+      }
+    },
+    {
+      "key": "cap",
+      "crop": {
+        "x": 0.59,
+        "y": 0.55,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Gorro com pena",
+        "en": "Cap with a feather"
+      },
+      "keywords": {
+        "pt": [
+          "Curiosidade",
+          "Imaginação",
+          "Um jeito próprio"
+        ],
+        "en": [
+          "Curiosity",
+          "Imagination",
+          "A style of one's own"
+        ]
+      }
+    },
+    {
+      "key": "bushes",
+      "crop": {
+        "x": 0.2,
+        "y": 0.6,
+        "r": 0.12
+      },
+      "title": {
+        "pt": "Arbustos ao fundo",
+        "en": "Bushes behind"
+      },
+      "keywords": {
+        "pt": [
+          "Crescimento saudável",
+          "Natureza",
+          "Espaço para crescer"
+        ],
+        "en": [
+          "Healthy growth",
+          "Nature",
+          "Room to grow"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Bondade e doçura",
+          "Ser querido pelos amigos"
+        ],
+        "en": [
+          "Goodness and gentleness",
+          "Being dear to your friends"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#D98C8A",
+      "name": {
+        "pt": "Rosa",
+        "en": "Pink"
+      },
+      "keywords": {
+        "pt": [
+          "Ternura",
+          "Inocência"
+        ],
+        "en": [
+          "Tenderness",
+          "Innocence"
+        ]
+      }
+    },
+    {
+      "hex": "#A9BEC6",
+      "name": {
+        "pt": "Azul-acinzentado",
+        "en": "Greyish blue"
+      },
+      "keywords": {
+        "pt": [
+          "Calma",
+          "Confiança"
+        ],
+        "en": [
+          "Calm",
+          "Trust"
+        ]
+      }
+    },
+    {
+      "hex": "#8DAA4C",
+      "name": {
+        "pt": "Verde",
+        "en": "Green"
+      },
+      "keywords": {
+        "pt": [
+          "Crescimento",
+          "Começo"
+        ],
+        "en": [
+          "Growth",
+          "Beginning"
+        ]
+      }
+    },
+    {
+      "hex": "#A8652F",
+      "name": {
+        "pt": "Marrom alaranjado",
+        "en": "Orange-brown"
+      },
+      "keywords": {
+        "pt": [
+          "Brincadeira",
+          "Movimento"
+        ],
+        "en": [
+          "Play",
+          "Movement"
+        ]
+      }
+    },
+    {
+      "hex": "#E9D9A2",
+      "name": {
+        "pt": "Amarelo-claro",
+        "en": "Pale yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Alegria",
+          "Leveza"
+        ],
+        "en": [
+          "Joy",
+          "Lightness"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Criança fala de começos, inocência e confiança.",
+      "Ela representa o que é novo, pequeno e ainda está crescendo.",
+      "O foco dela é: olhar o mundo com olhos novos."
+    ],
+    "en": [
+      "The Child speaks of beginnings, innocence and trust.",
+      "It stands for what is new, small and still growing.",
+      "Its focus: seeing the world with fresh eyes."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Começo de um caminho espiritual",
+          "Pureza e sinceridade",
+          "Acolher a criança interior"
+        ],
+        "en": [
+          "The start of a spiritual path",
+          "Purity and sincerity",
+          "Embracing your inner child"
+        ]
+      },
+      "line": {
+        "pt": "“Todo caminho começa com o primeiro passo.”",
+        "en": "“Every path starts with the first step.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Projeto novo ou negócio pequeno",
+          "Cargo júnior, trabalho de meio período",
+          "Pouco dinheiro ou investimento pequeno"
+        ],
+        "en": [
+          "A new project or a small business",
+          "A junior role, part-time work",
+          "A little money or a small investment"
+        ]
+      },
+      "line": {
+        "pt": "“Grandes coisas começam pequenas.”",
+        "en": "“Big things start small.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Curiosidade e vontade de aprender",
+          "Um olhar novo para o problema",
+          "Ingenuidade, pouca experiência"
+        ],
+        "en": [
+          "Curiosity and eagerness to learn",
+          "A fresh look at the problem",
+          "Naivety, little experience"
+        ]
+      },
+      "line": {
+        "pt": "“Perguntar não é fraqueza, é começo.”",
+        "en": "“Asking isn't weakness, it's a start.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Gravidez ou assuntos de criança",
+          "Problema pequeno ou ainda no começo",
+          "Doenças comuns da infância, resfriados"
+        ],
+        "en": [
+          "Pregnancy or matters about children",
+          "A problem that is small or just starting",
+          "Common childhood illnesses, colds"
+        ]
+      },
+      "line": {
+        "pt": "“O que é pequeno se cuida logo.”",
+        "en": "“Look after small things early.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Leveza e espontaneidade",
+          "Confiança nos outros",
+          "Insegurança, timidez"
+        ],
+        "en": [
+          "Lightness and spontaneity",
+          "Trust in others",
+          "Insecurity, shyness"
+        ]
+      },
+      "line": {
+        "pt": "“Ser leve não é ser bobo.”",
+        "en": "“Being light-hearted isn't being foolish.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Um começo, algo recente",
+          "Por pouco tempo",
+          "Treze dias ou semanas; o dia 13 do mês"
+        ],
+        "en": [
+          "A beginning, something recent",
+          "For a short while",
+          "Thirteen days or weeks; the 13th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Tudo que nasce precisa de tempo para crescer.”",
+        "en": "“Everything newborn needs time to grow.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação nova, que vai com calma",
+          "Filhos e crianças da família",
+          "Amizades sinceras"
+        ],
+        "en": [
+          "A new relationship taking it slow",
+          "Children and the kids in the family",
+          "Sincere friendships"
+        ]
+      },
+      "line": {
+        "pt": "“Confiança se constrói um passo de cada vez.”",
+        "en": "“Trust is built one step at a time.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Brinque e se divirta",
+          "Recomece sem medo",
+          "Diminua o peso do problema"
+        ],
+        "en": [
+          "Play and have fun",
+          "Start over without fear",
+          "Make the problem smaller"
+        ]
+      },
+      "line": {
+        "pt": "“Olhe de novo, como se fosse a primeira vez.”",
+        "en": "“Look again, as if for the first time.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Imaturidade e infantilidade",
+          "Confiar demais, sem cuidado",
+          "Ficar preso ao passado para não crescer"
+        ],
+        "en": [
+          "Immaturity and childishness",
+          "Trusting too much, without care",
+          "Clinging to the past to avoid growing up"
+        ]
+      },
+      "line": {
+        "pt": "“Crescer também é um jeito de cuidar de si.”",
+        "en": "“Growing up is a way of caring for yourself too.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra, depende das vizinhas",
+      "en": "Neutral, depends on its neighbours"
+    },
+    "person": {
+      "pt": "Uma criança ou alguém mais jovem; uma pessoa ingênua, gentil e de coração leve, em quem se pode confiar.",
+      "en": "A child or someone younger; a naive, kind, light-hearted person you can trust."
+    },
+    "pair": {
+      "pt": "Deixa a carta ao lado pequena ou nova: Criança + Casa, uma casa pequena ou nova.",
+      "en": "Makes the card beside it small or new: Child + House, a small or new home."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Erês, Exu Mirim e anjos; Nanã e Oxalá",
+        "en": "Erês, Exu Mirim and angels; Nanã and Oxalá"
+      }
+    }
+  }
+}

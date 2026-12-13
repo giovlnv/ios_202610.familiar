@@ -1,0 +1,502 @@
+{
+  "id": "l16",
+  "number": "16",
+  "name": {
+    "pt": "A Estrela",
+    "en": "The Stars"
+  },
+  "subtitle": {
+    "pt": "Carta 16 · Seis de Copas",
+    "en": "Card 16 · Six of Hearts"
+  },
+  "intro": {
+    "pt": "A Estrela mostra um céu de fim de tarde cheio de estrelas sobre o mar, com barcos navegando na linha do horizonte. As estrelas sempre guiaram quem viaja, e esta é a carta da orientação, da esperança e dos desejos que se realizam. Ela não é uma carta de ação, e sim de clima: ilumina as cartas ao redor e mostra que o caminho existe.",
+    "en": "The Stars show an evening sky full of stars over the sea, with ships sailing along the horizon. Stars have always guided travellers, and this is the card of direction, hope and wishes coming true. It is not an action card but a mood card: it lights up the cards around it and shows that the path is there."
+  },
+  "verse": {
+    "pt": "Se a Estrela vem sozinha, você pode se alegrar. Se ela rompe as nuvens, vem depois uma tristeza pesada.",
+    "en": "If the Stars come alone, you may rejoice. If they break through clouds, heavy sorrow follows."
+  },
+  "symbols": [
+    {
+      "key": "sky",
+      "crop": {
+        "x": 0.5,
+        "y": 0.56,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Céu estrelado",
+        "en": "Starry sky"
+      },
+      "keywords": {
+        "pt": [
+          "Esperança",
+          "Muitas possibilidades",
+          "Inspiração"
+        ],
+        "en": [
+          "Hope",
+          "Many possibilities",
+          "Inspiration"
+        ]
+      }
+    },
+    {
+      "key": "star",
+      "crop": {
+        "x": 0.42,
+        "y": 0.5,
+        "r": 0.05
+      },
+      "title": {
+        "pt": "Uma estrela brilhando",
+        "en": "One shining star"
+      },
+      "keywords": {
+        "pt": [
+          "Um desejo",
+          "Brilho pessoal",
+          "Reconhecimento"
+        ],
+        "en": [
+          "A wish",
+          "Your own shine",
+          "Recognition"
+        ]
+      }
+    },
+    {
+      "key": "ship",
+      "crop": {
+        "x": 0.75,
+        "y": 0.865,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Navio no horizonte",
+        "en": "Ship on the horizon"
+      },
+      "keywords": {
+        "pt": [
+          "Guiar-se pelas estrelas",
+          "O rumo certo",
+          "Viajar à noite"
+        ],
+        "en": [
+          "Steering by the stars",
+          "The right course",
+          "Travelling by night"
+        ]
+      }
+    },
+    {
+      "key": "light",
+      "crop": {
+        "x": 0.22,
+        "y": 0.87,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Barco com luz",
+        "en": "Boat with a light"
+      },
+      "keywords": {
+        "pt": [
+          "A luz no fim do túnel",
+          "Um pequeno começo",
+          "Ajuda que chega"
+        ],
+        "en": [
+          "The light at the end of the tunnel",
+          "A small beginning",
+          "Help arriving"
+        ]
+      }
+    },
+    {
+      "key": "sea",
+      "crop": {
+        "x": 0.5,
+        "y": 0.92,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Mar calmo",
+        "en": "Calm sea"
+      },
+      "keywords": {
+        "pt": [
+          "Serenidade",
+          "Paz",
+          "O inconsciente"
+        ],
+        "en": [
+          "Serenity",
+          "Peace",
+          "The unconscious"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Sozinha: alegria",
+          "Com nuvens: tristeza"
+        ],
+        "en": [
+          "Alone: joy",
+          "With clouds: sorrow"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#9FB59A",
+      "name": {
+        "pt": "Verde-acinzentado",
+        "en": "Sage green"
+      },
+      "keywords": {
+        "pt": [
+          "Calma",
+          "Cura",
+          "Serenidade"
+        ],
+        "en": [
+          "Calm",
+          "Healing",
+          "Serenity"
+        ]
+      }
+    },
+    {
+      "hex": "#E8C440",
+      "name": {
+        "pt": "Amarelo dourado",
+        "en": "Golden yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Brilho",
+          "Esperança",
+          "Sucesso"
+        ],
+        "en": [
+          "Shine",
+          "Hope",
+          "Success"
+        ]
+      }
+    },
+    {
+      "hex": "#2E3A48",
+      "name": {
+        "pt": "Azul-noite",
+        "en": "Night blue"
+      },
+      "keywords": {
+        "pt": [
+          "Noite",
+          "Mistério",
+          "Profundidade"
+        ],
+        "en": [
+          "Night",
+          "Mystery",
+          "Depth"
+        ]
+      }
+    },
+    {
+      "hex": "#D8A7A8",
+      "name": {
+        "pt": "Rosa",
+        "en": "Pink"
+      },
+      "keywords": {
+        "pt": [
+          "Amanhecer",
+          "Ternura"
+        ],
+        "en": [
+          "Dawn",
+          "Tenderness"
+        ]
+      }
+    },
+    {
+      "hex": "#6E5A6A",
+      "name": {
+        "pt": "Lilás escuro",
+        "en": "Dark mauve"
+      },
+      "keywords": {
+        "pt": [
+          "Intuição",
+          "Espiritualidade"
+        ],
+        "en": [
+          "Intuition",
+          "Spirituality"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Estrela fala de esperança, orientação e sucesso.",
+      "Ela representa o caminho que se ilumina.",
+      "O foco dela é: acredite no que você deseja e siga o rumo."
+    ],
+    "en": [
+      "The Stars speak of hope, direction and success.",
+      "They stand for the path lighting up.",
+      "Their focus: believe in what you wish for and keep your course."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Proteção espiritual forte",
+          "Conexão com o universo",
+          "A intuição como guia"
+        ],
+        "en": [
+          "Strong spiritual protection",
+          "Connection with the universe",
+          "Intuition as a guide"
+        ]
+      },
+      "line": {
+        "pt": "“Mesmo no escuro, eu sei para onde olhar.”",
+        "en": "“Even in the dark, I know where to look.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Progresso firme em metas já traçadas",
+          "Reconhecimento, ficar em evidência",
+          "Trabalho com tecnologia, astrologia ou terapias"
+        ],
+        "en": [
+          "Steady progress on goals already set",
+          "Recognition, being in the spotlight",
+          "Work in tech, astrology or healing"
+        ]
+      },
+      "line": {
+        "pt": "“Um plano bem feito também é um mapa.”",
+        "en": "“A good plan is a map too.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Clareza e lucidez",
+          "Sonhos e ambições",
+          "Planejar com calma"
+        ],
+        "en": [
+          "Clarity and clear sight",
+          "Dreams and ambitions",
+          "Planning calmly"
+        ]
+      },
+      "line": {
+        "pt": "“Sonhar também é traçar uma rota.”",
+        "en": "“Dreaming is also plotting a course.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "A pele",
+          "Sono e insônia",
+          "Cura; ou, se o tema é uma doença, que ela se espalha"
+        ],
+        "en": [
+          "The skin",
+          "Sleep and insomnia",
+          "Healing; or, if the topic is an illness, that it spreads"
+        ]
+      },
+      "line": {
+        "pt": "“Descansar também é deixar a luz entrar.”",
+        "en": "“Resting lets the light in too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Esperança",
+          "Paz interior",
+          "Alegria tranquila"
+        ],
+        "en": [
+          "Hope",
+          "Inner peace",
+          "Quiet joy"
+        ]
+      },
+      "line": {
+        "pt": "“A esperança é uma luz que eu posso acender.”",
+        "en": "“Hope is a light I can switch on.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "À noite",
+          "O dia 16 do mês",
+          "Cerca de duas semanas"
+        ],
+        "en": [
+          "At night",
+          "The 16th of the month",
+          "About two weeks"
+        ]
+      },
+      "line": {
+        "pt": "“Tem coisa que só aparece quando escurece.”",
+        "en": "“Some things only show up once it gets dark.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação sincera e tranquila",
+          "Apaixonar-se, um encontro romântico",
+          "Ou: idealizar demais"
+        ],
+        "en": [
+          "A sincere, peaceful relationship",
+          "Falling in love, a romantic date",
+          "Or: wishful thinking"
+        ]
+      },
+      "line": {
+        "pt": "“O amor também precisa de céu aberto.”",
+        "en": "“Love needs an open sky too.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Faça um pedido",
+          "Planeje",
+          "Acredite e confie na sua intuição"
+        ],
+        "en": [
+          "Make a wish",
+          "Make a plan",
+          "Believe and trust your intuition"
+        ]
+      },
+      "line": {
+        "pt": "“Quem sabe para onde vai encontra o caminho.”",
+        "en": "“If you know where you're going, you'll find the way.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Sonhar sem agir",
+          "Perfeccionismo",
+          "Com as Nuvens: azar e problemas inesperados"
+        ],
+        "en": [
+          "Dreaming without acting",
+          "Perfectionism",
+          "With the Clouds: bad luck and unexpected problems"
+        ]
+      },
+      "line": {
+        "pt": "“A estrela mostra o caminho, mas o passo é meu.”",
+        "en": "“The star shows the way, but the step is mine.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva",
+      "en": "Positive"
+    },
+    "person": {
+      "pt": "Alguém que inspira e orienta, como quem trabalha com terapia, astrologia ou cartas; uma pessoa admirada, ou que cuida de você como um anjo da guarda.",
+      "en": "Someone who inspires and guides, like a person who works in therapy, astrology or card reading; someone admired, or who looks after you like a guardian angel."
+    },
+    "pair": {
+      "pt": "Ilumina e espalha o tema da carta ao lado: Estrela + Caminhos, um caminho novo com várias opções.",
+      "en": "Lights up and spreads the next card's theme: Stars + Crossroads, a new path with many options."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "mulungu, camomila, erva-doce, erva-cidreira, passiflora (para insônia)",
+        "en": "mulungu, chamomile, fennel, lemon balm, passionflower (for insomnia)"
+      },
+      "florals": {
+        "pt": "Larch (autoestima)",
+        "en": "Larch (self-esteem)"
+      }
+    }
+  }
+}

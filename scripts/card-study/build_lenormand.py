@@ -25,6 +25,8 @@ EXTRA = '''
 .book h4{font-size:10pt}
 .book .by{font-family:Playfair;font-style:italic;color:#9a7420;font-size:8.6pt;margin-bottom:1mm}
 .book p{font-size:8.4pt}
+.trad{font-size:7pt;margin-top:2.2mm;color:#4a3560}
+.trad b{color:#9a7420}
 .credit{position:absolute;bottom:12mm;left:14mm;right:14mm;text-align:center;font-size:6.6pt;color:#7a6d8c}
 '''
 SHEET = '@page{size:296mm 210mm;margin:0}.sheet{display:flex;width:296mm;height:210mm;page-break-after:always}.sheet>.page,.sheet>.blank{page-break-after:auto;flex:none}.blank{width:148mm;height:210mm}'
@@ -61,15 +63,25 @@ def card_pages(d, lang, img, ratio, first):
     rd = (f'<div><h4>{L("Polaridade", "Polarity")}</h4><p>{e(t(r["polarity"]))}</p></div>'
           f'<div><h4>{L("Como pessoa", "As a person")}</h4><p>{e(t(r["person"]))}</p></div>'
           f'<div><h4>{L("Em par", "In a pair")}</h4><p>{e(t(r["pair"]))}</p></div>')
+    verse = f'<p class="verse"><b>{L("O verso:", "The verse:")}</b> {e(t(d["verse"]))}</p>' if d.get('verse') else ''
+    tr = r.get('tradition')
+    trad = ''
+    if tr:
+        bits = [e(t(tr['entity']))] if tr.get('entity') else []
+        if tr.get('herbs'):
+            bits.append(f'{L("ervas", "herbs")}: {e(t(tr["herbs"]))}')
+        if tr.get('florals'):
+            bits.append(f'{L("florais", "flower remedies")}: {e(t(tr["florals"]))}')
+        trad = f'<p class="trad"><b>{L("Na tradição brasileira:", "In the Brazilian tradition:")}</b> {" · ".join(bits)}</p>'
     return [f'''<section class="page">
   <span class="no">{first}</span>
   <header><img src="{img}"><div><h1>{e(t(d["name"]).upper())}</h1><p class="sub">{e(t(d["subtitle"]))}</p><p>{e(t(d["intro"]))}</p>
-  <p class="verse"><b>{L("O verso:", "The verse:")}</b> {e(t(d["verse"]))}</p></div></header>
+  {verse}</div></header>
   <div class="syms">{syms}</div>
   <h3>{L("Cores", "Colours")}</h3>
   <div class="cols">{cols}</div>
   <h3>{L("Na leitura", "In a reading")}</h3>
-  <div class="rd">{rd}</div>
+  <div class="rd">{rd}</div>{trad}
 </section>''', f'''<section class="page">
   <span class="no">{first + 1}</span>
   <h2>{e(t(d["name"]))}</h2>

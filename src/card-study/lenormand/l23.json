@@ -1,0 +1,483 @@
+{
+  "id": "l23",
+  "number": "23",
+  "name": {
+    "pt": "O Rato",
+    "en": "The Mice"
+  },
+  "subtitle": {
+    "pt": "Carta 23 · Sete de Paus",
+    "en": "Card 23 · Seven of Clubs"
+  },
+  "intro": {
+    "pt": "O Rato mostra um grupo de ratinhos roendo a comida até não sobrar nada. É a carta do desgaste: perdas, roubos, preocupações e tudo que vai sendo comido aos poucos, quase sem ninguém perceber. Pequenos problemas que, se ninguém cuidar logo, viram grandes. É uma carta negativa, mas também avisa a tempo de agir.",
+    "en": "The Mice shows a group of little mice gnawing at food until nothing is left. It is the card of wear and tear: losses, theft, worries and everything that gets eaten away bit by bit, almost unnoticed. Small problems that grow big if nobody deals with them early. It is a negative card, but it also warns you in time to act."
+  },
+  "verse": {
+    "pt": "Os ratinhos indicam que ladrões se aproximam. Eles levam tudo, e você não terá mais os seus bens.",
+    "en": "The little mice show that thieves are drawing near. They empty everything out, and you won't get your goods back."
+  },
+  "symbols": [
+    {
+      "key": "mice",
+      "crop": {
+        "x": 0.5,
+        "y": 0.76,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Ratos em grupo",
+        "en": "Mice in a group"
+      },
+      "keywords": {
+        "pt": [
+          "Muitos problemas pequenos",
+          "Trabalho repetitivo em equipe",
+          "O que se multiplica"
+        ],
+        "en": [
+          "Many small problems",
+          "Repetitive teamwork",
+          "What multiplies"
+        ]
+      }
+    },
+    {
+      "key": "nibbling",
+      "crop": {
+        "x": 0.57,
+        "y": 0.72,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Rato roendo",
+        "en": "Mouse nibbling"
+      },
+      "keywords": {
+        "pt": [
+          "Desgaste lento",
+          "Preocupação que corrói",
+          "Ansiedade"
+        ],
+        "en": [
+          "Slow wear",
+          "A worry that eats at you",
+          "Anxiety"
+        ]
+      }
+    },
+    {
+      "key": "food",
+      "crop": {
+        "x": 0.5,
+        "y": 0.84,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Comida roída",
+        "en": "Gnawed food"
+      },
+      "keywords": {
+        "pt": [
+          "Perda",
+          "Recurso que some",
+          "Algo estragando"
+        ],
+        "en": [
+          "Loss",
+          "Resources disappearing",
+          "Something going bad"
+        ]
+      }
+    },
+    {
+      "key": "crumbs",
+      "crop": {
+        "x": 0.55,
+        "y": 0.9,
+        "r": 0.05
+      },
+      "title": {
+        "pt": "Migalhas no chão",
+        "en": "Crumbs on the ground"
+      },
+      "keywords": {
+        "pt": [
+          "O que sobrou",
+          "Gastos pequenos que somam",
+          "Pistas do que se perdeu"
+        ],
+        "en": [
+          "What's left over",
+          "Small expenses that add up",
+          "Clues to what was lost"
+        ]
+      }
+    },
+    {
+      "key": "mountain",
+      "crop": {
+        "x": 0.78,
+        "y": 0.53,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Montanha ao fundo",
+        "en": "Mountain behind"
+      },
+      "keywords": {
+        "pt": [
+          "Problema que cresce",
+          "Distância do que se perdeu"
+        ],
+        "en": [
+          "A problem that grows",
+          "Distance from what was lost"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.21,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Ladrões por perto",
+          "Perda difícil de recuperar"
+        ],
+        "en": [
+          "Thieves nearby",
+          "A loss hard to recover"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#7C857A",
+      "name": {
+        "pt": "Cinza",
+        "en": "Grey"
+      },
+      "keywords": {
+        "pt": [
+          "Preocupação",
+          "Discrição",
+          "O que passa despercebido"
+        ],
+        "en": [
+          "Worry",
+          "Stealth",
+          "What goes unnoticed"
+        ]
+      }
+    },
+    {
+      "hex": "#D9B45A",
+      "name": {
+        "pt": "Ocre",
+        "en": "Ochre"
+      },
+      "keywords": {
+        "pt": [
+          "Colheita",
+          "Bens",
+          "O que está em jogo"
+        ],
+        "en": [
+          "Harvest",
+          "Possessions",
+          "What is at stake"
+        ]
+      }
+    },
+    {
+      "hex": "#6A2E22",
+      "name": {
+        "pt": "Marrom avermelhado",
+        "en": "Reddish brown"
+      },
+      "keywords": {
+        "pt": [
+          "Desgaste",
+          "Ferida",
+          "Algo apodrecendo"
+        ],
+        "en": [
+          "Wear",
+          "A wound",
+          "Something rotting"
+        ]
+      }
+    },
+    {
+      "hex": "#D4E3DC",
+      "name": {
+        "pt": "Verde-azulado pálido",
+        "en": "Pale blue-green"
+      },
+      "keywords": {
+        "pt": [
+          "Calma que falta",
+          "Respirar"
+        ],
+        "en": [
+          "Missing calm",
+          "Breathing"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Rato fala de perdas, desgaste e preocupação.",
+      "Ele representa o que vai sendo comido aos poucos.",
+      "O foco dele é: cuide dos pequenos problemas antes que cresçam."
+    ],
+    "en": [
+      "The Mice speaks of loss, wear and worry.",
+      "It stands for what gets eaten away little by little.",
+      "Its focus: deal with small problems before they grow."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Energia drenada, vampirismo espiritual",
+          "Ver o que está roubando a sua paz",
+          "Descansar e esvaziar a mente"
+        ],
+        "en": [
+          "Drained energy, spiritual vampirism",
+          "Seeing what is stealing your peace",
+          "Resting and emptying the mind"
+        ]
+      },
+      "line": {
+        "pt": "“Eu fecho as portas por onde a minha energia escapa.”",
+        "en": "“I close the doors my energy leaks through.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Dinheiro que escorre, gastos inesperados",
+          "Furto ou perda pequena e repetida",
+          "Trabalho estressante, repetitivo ou instável"
+        ],
+        "en": [
+          "Money slipping away, unexpected expenses",
+          "Small, repeated theft or loss",
+          "Stressful, repetitive or unstable work"
+        ]
+      },
+      "line": {
+        "pt": "“Conta pequena também é conta.”",
+        "en": "“A small bill is still a bill.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Ansiedade e nervosismo",
+          "Pensamentos que roem por dentro",
+          "Detalhe demais, ou perder o todo"
+        ],
+        "en": [
+          "Anxiety and nervousness",
+          "Thoughts that gnaw from within",
+          "Too much detail, or losing the big picture"
+        ]
+      },
+      "line": {
+        "pt": "“Nem toda preocupação merece morar em mim.”",
+        "en": "“Not every worry deserves to live in me.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Sistema nervoso, estresse, cansaço",
+          "Infecções, úlceras, plexo solar",
+          "Algo escondido: vale investigar cedo"
+        ],
+        "en": [
+          "The nervous system, stress, exhaustion",
+          "Infections, ulcers, the solar plexus",
+          "Something hidden: worth checking early"
+        ]
+      },
+      "line": {
+        "pt": "“O que é cuidado cedo dá menos trabalho depois.”",
+        "en": "“What you look after early is less work later.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Inquietação e agitação",
+          "Medo de perder",
+          "Humor instável"
+        ],
+        "en": [
+          "Restlessness and agitation",
+          "Fear of losing",
+          "Unstable moods"
+        ]
+      },
+      "line": {
+        "pt": "“Respirar fundo também é se proteger.”",
+        "en": "“Breathing deeply is a way of protecting myself.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Rápido: horas ou poucos dias",
+          "Sempre menos de um mês",
+          "O dia 23 do mês"
+        ],
+        "en": [
+          "Fast: hours or a few days",
+          "Always less than a month",
+          "The 23rd of the month"
+        ]
+      },
+      "line": {
+        "pt": "“O Rato não espera, por isso eu também não.”",
+        "en": "“The Mice don't wait, so neither do I.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação desgastada, carinho que se perde",
+          "Ciúme, obsessão, manipulação",
+          "Amizade ou sociedade oportunista"
+        ],
+        "en": [
+          "A worn-out relationship, affection fading",
+          "Jealousy, obsession, manipulation",
+          "An opportunistic friendship or partnership"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu não cuido, alguém leva.”",
+        "en": "“What I don't look after, someone takes.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Pare de se preocupar e aja",
+          "Confira cada entrada e saída",
+          "Proteja o que é seu"
+        ],
+        "en": [
+          "Stop worrying and act",
+          "Check every coming in and going out",
+          "Protect what is yours"
+        ]
+      },
+      "line": {
+        "pt": "“Um furo pequeno, tapado cedo, não afunda o barco.”",
+        "en": "“A small hole, plugged early, won't sink the boat.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Roubo, perda, traição",
+          "Estresse que vira doença",
+          "Pessoa oportunista ou avarenta"
+        ],
+        "en": [
+          "Theft, loss, betrayal",
+          "Stress that turns into illness",
+          "An opportunistic or stingy person"
+        ]
+      },
+      "line": {
+        "pt": "“O que rói devagar também derruba.”",
+        "en": "“What gnaws slowly can still bring things down.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Negativa",
+      "en": "Negative"
+    },
+    "person": {
+      "pt": "Alguém ansioso e sempre tenso; detalhista, viciado em trabalho ou mão de vaca. Às vezes, uma pessoa oportunista que suga a energia dos outros.",
+      "en": "Someone anxious and always on edge; a stickler for detail, a workaholic or a penny-pincher. Sometimes an opportunist who drains other people's energy."
+    },
+    "pair": {
+      "pt": "Desgasta a carta que vem antes: Anel + Rato, um anel perdido ou um acordo que se desfaz.",
+      "en": "Wears away the card before it: Ring + Mice, a lost ring or an agreement falling apart."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "arruda, jasmim, alecrim (para o desgaste físico)",
+        "en": "rue, jasmine, rosemary (for physical exhaustion)"
+      },
+      "florals": {
+        "pt": "Sonchus, Olive (repor a energia), Mustard (proteção)",
+        "en": "Sonchus, Olive (restoring energy), Mustard (protection)"
+      }
+    }
+  }
+}

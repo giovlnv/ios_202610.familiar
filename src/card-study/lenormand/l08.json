@@ -1,0 +1,478 @@
+{
+  "id": "l08",
+  "number": "8",
+  "name": {
+    "pt": "O Caixão",
+    "en": "The Coffin"
+  },
+  "subtitle": {
+    "pt": "Carta 8 · Nove de Ouros",
+    "en": "Card 8 · Nine of Diamonds"
+  },
+  "intro": {
+    "pt": "O Caixão mostra um caixão de madeira meio coberto por um pano escuro, parado no chão. É a carta dos fins: algo se fecha, adoece ou para. Na tradição brasileira ele também fala de transformação, mas o ponto de partida é sempre um encerramento; a carta que vem antes dele conta o que está acabando.",
+    "en": "The Coffin shows a wooden coffin half covered by a dark cloth, resting on the floor. It is the card of endings: something closes, falls ill or comes to a halt. In the Brazilian tradition it also speaks of transformation, but it always starts with something ending; the card before it tells you what that is."
+  },
+  "verse": {
+    "pt": "Com o Caixão, aqui ameaçam doença ou morte. Você perde a coragem, assim como o seu dinheiro e os seus bens.",
+    "en": "With the Coffin, illness or death threatens here. You lose heart, as you lose your money and goods."
+  },
+  "symbols": [
+    {
+      "key": "drape",
+      "crop": {
+        "x": 0.33,
+        "y": 0.78,
+        "r": 0.17
+      },
+      "title": {
+        "pt": "Pano escuro",
+        "en": "Dark cloth"
+      },
+      "keywords": {
+        "pt": [
+          "Luto",
+          "O que se cobre e se esconde",
+          "Emoções fechadas"
+        ],
+        "en": [
+          "Mourning",
+          "What gets covered and hidden",
+          "Closed-off feelings"
+        ]
+      }
+    },
+    {
+      "key": "coffin",
+      "crop": {
+        "x": 0.76,
+        "y": 0.76,
+        "r": 0.14
+      },
+      "title": {
+        "pt": "Caixão de madeira",
+        "en": "Wooden coffin"
+      },
+      "keywords": {
+        "pt": [
+          "Fim de um ciclo",
+          "Algo que se fecha",
+          "Caixas, gavetas, armários"
+        ],
+        "en": [
+          "End of a cycle",
+          "Something closing",
+          "Boxes, drawers, cupboards"
+        ]
+      }
+    },
+    {
+      "key": "studs",
+      "crop": {
+        "x": 0.68,
+        "y": 0.74,
+        "r": 0.05
+      },
+      "title": {
+        "pt": "Tachas de metal",
+        "en": "Metal studs"
+      },
+      "keywords": {
+        "pt": [
+          "O que fica lacrado",
+          "Segredos",
+          "Decisão sem volta"
+        ],
+        "en": [
+          "What stays sealed",
+          "Secrets",
+          "A decision with no way back"
+        ]
+      }
+    },
+    {
+      "key": "floor",
+      "crop": {
+        "x": 0.5,
+        "y": 0.9,
+        "r": 0.16
+      },
+      "title": {
+        "pt": "Chão de tábuas",
+        "en": "Floorboards"
+      },
+      "keywords": {
+        "pt": [
+          "Deitar, ficar parado",
+          "Descanso forçado",
+          "Porões e lugares baixos"
+        ],
+        "en": [
+          "Lying down, staying still",
+          "Forced rest",
+          "Basements and low places"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Perder a coragem",
+          "Doença ou perda de bens"
+        ],
+        "en": [
+          "Losing heart",
+          "Illness or loss of goods"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#2C5F62",
+      "name": {
+        "pt": "Verde-petróleo",
+        "en": "Teal"
+      },
+      "keywords": {
+        "pt": [
+          "Luto",
+          "Recolhimento",
+          "Profundidade"
+        ],
+        "en": [
+          "Mourning",
+          "Withdrawal",
+          "Depth"
+        ]
+      }
+    },
+    {
+      "hex": "#B77B3C",
+      "name": {
+        "pt": "Marrom alaranjado",
+        "en": "Orange-brown"
+      },
+      "keywords": {
+        "pt": [
+          "Matéria",
+          "O que é concreto e tem fim"
+        ],
+        "en": [
+          "Matter",
+          "What is solid and finite"
+        ]
+      }
+    },
+    {
+      "hex": "#C9A86C",
+      "name": {
+        "pt": "Bege",
+        "en": "Beige"
+      },
+      "keywords": {
+        "pt": [
+          "Chão",
+          "Pausa"
+        ],
+        "en": [
+          "Ground",
+          "Pause"
+        ]
+      }
+    },
+    {
+      "hex": "#D8E2DC",
+      "name": {
+        "pt": "Verde-acinzentado claro",
+        "en": "Pale grey-green"
+      },
+      "keywords": {
+        "pt": [
+          "Silêncio",
+          "Vazio que abre espaço"
+        ],
+        "en": [
+          "Silence",
+          "Emptiness that makes room"
+        ]
+      }
+    },
+    {
+      "hex": "#26282C",
+      "name": {
+        "pt": "Preto",
+        "en": "Black"
+      },
+      "keywords": {
+        "pt": [
+          "Fim",
+          "O desconhecido"
+        ],
+        "en": [
+          "Ending",
+          "The unknown"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Caixão fala de fins, perdas e pausas.",
+      "Ele representa o que se fecha para que algo novo possa vir.",
+      "O foco dele é: deixar ir o que já acabou."
+    ],
+    "en": [
+      "The Coffin speaks of endings, losses and pauses.",
+      "It stands for what closes so that something new can come.",
+      "Its focus: letting go of what is already over."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Fim de um ciclo, rito de passagem",
+          "Deixar morrer velhas crenças",
+          "Renascer depois da perda"
+        ],
+        "en": [
+          "A cycle ending, a rite of passage",
+          "Letting old beliefs die",
+          "Being reborn after loss"
+        ]
+      },
+      "line": {
+        "pt": "“Nada renasce sem antes terminar.”",
+        "en": "“Nothing is reborn without ending first.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Fim de um emprego ou de um negócio",
+          "Perda grande de dinheiro",
+          "Hora de recomeçar do zero"
+        ],
+        "en": [
+          "The end of a job or a business",
+          "A big loss of money",
+          "Time to start over from scratch"
+        ]
+      },
+      "line": {
+        "pt": "“Fechar a porta também é uma decisão.”",
+        "en": "“Closing a door is a decision too.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Desânimo e pensamentos pesados",
+          "Medo e ansiedade que paralisam",
+          "Ideias antigas dando lugar a novas"
+        ],
+        "en": [
+          "Low spirits and heavy thoughts",
+          "Fear and anxiety that freeze you",
+          "Old ideas making room for new ones"
+        ]
+      },
+      "line": {
+        "pt": "“Nem todo pensamento escuro é verdade.”",
+        "en": "“Not every dark thought is true.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Doença, cansaço e fraqueza",
+          "Ficar de cama; o corpo pede descanso",
+          "Também pode ser o fim de uma doença"
+        ],
+        "en": [
+          "Illness, tiredness and weakness",
+          "Staying in bed; the body asks for rest",
+          "It can also be the end of an illness"
+        ]
+      },
+      "line": {
+        "pt": "“Descansar é parte da cura.”",
+        "en": "“Rest is part of healing.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Tristeza e luto",
+          "Desânimo, autoestima baixa",
+          "Sentimentos guardados a sete chaves"
+        ],
+        "en": [
+          "Sadness and grief",
+          "Discouragement, low self-esteem",
+          "Feelings kept under lock and key"
+        ]
+      },
+      "line": {
+        "pt": "“Luto também é uma forma de amor.”",
+        "en": "“Grief is a form of love too.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Lento: um tempo de pausa",
+          "Oito dias, semanas ou meses",
+          "Agosto; o dia 8 do mês"
+        ],
+        "en": [
+          "Slow: a time of standstill",
+          "Eight days, weeks or months",
+          "August; the 8th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Às vezes o tempo para, e é para você parar também.”",
+        "en": "“Sometimes time stops so that you stop too.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Fim de uma relação, separação",
+          "Relação desgastada, sem vida",
+          "Alívio ao sair de algo ruim"
+        ],
+        "en": [
+          "The end of a relationship, a separation",
+          "A worn-out, lifeless relationship",
+          "Relief at leaving something bad"
+        ]
+      },
+      "line": {
+        "pt": "“O que acabou não precisa ser carregado.”",
+        "en": "“What has ended doesn't need carrying.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Descanse e recolha-se",
+          "Aceite o que terminou",
+          "Desapegue para abrir espaço"
+        ],
+        "en": [
+          "Rest and withdraw for a while",
+          "Accept what has ended",
+          "Let go to make room"
+        ]
+      },
+      "line": {
+        "pt": "“Soltar é o primeiro passo do recomeço.”",
+        "en": "“Letting go is the first step of starting over.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Doença séria ou perda grande",
+          "Depressão e falta de esperança",
+          "Ficar preso ao que já morreu"
+        ],
+        "en": [
+          "Serious illness or a big loss",
+          "Depression and hopelessness",
+          "Clinging to what has already died"
+        ]
+      },
+      "line": {
+        "pt": "“Fim não é o mesmo que fracasso.”",
+        "en": "“An ending is not the same as failure.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Negativa, mas pode encerrar um sofrimento",
+      "en": "Negative, but it can end a hardship"
+    },
+    "person": {
+      "pt": "Alguém abatido, doente ou muito reservado; às vezes, uma pessoa que provoca transformações.",
+      "en": "Someone low, unwell or very withdrawn; sometimes a person who sets change in motion."
+    },
+    "pair": {
+      "pt": "Encerra a carta que vem antes: Anel + Caixão, o fim de um contrato ou de um compromisso.",
+      "en": "Ends the card before it: Ring + Coffin, the end of a contract or a commitment."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Iansã",
+        "en": "Iansã"
+      },
+      "herbs": {
+        "pt": "mulungu, erva-cidreira, maracujá, passiflora (chá ou banho calmante, para medo e depressão)",
+        "en": "mulungu, lemon balm, passion fruit, passionflower (calming tea or bath, for fear and depression)"
+      },
+      "florals": {
+        "pt": "Impatiens, Rescue",
+        "en": "Impatiens, Rescue"
+      }
+    }
+  }
+}

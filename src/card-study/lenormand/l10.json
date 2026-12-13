@@ -1,0 +1,463 @@
+{
+  "id": "l10",
+  "number": "10",
+  "name": {
+    "pt": "A Foice",
+    "en": "The Scythe"
+  },
+  "subtitle": {
+    "pt": "Carta 10 · Valete de Ouros",
+    "en": "Card 10 · Jack of Diamonds"
+  },
+  "intro": {
+    "pt": "A Foice aparece encostada em dois feixes de trigo recém-colhido. É a carta dos cortes: decisões rápidas, separações, acidentes e cirurgias. Também é a carta da colheita, do que chega ao fim no tempo certo. Olhe a carta que vem depois dela: é ali que a lâmina cai.",
+    "en": "The Scythe leans against two sheaves of freshly cut wheat. It is the card of cuts: quick decisions, separations, accidents and surgery. It is also the card of the harvest, of things ending at their proper time. Look at the card that follows it: that is where the blade falls."
+  },
+  "verse": {
+    "pt": "A Foice te diz: veja, o perigo se aproxima. Você não pode escapar dele, por mais que se vire.",
+    "en": "The Scythe tells you: look, danger is drawing near. You cannot escape it, however you may turn."
+  },
+  "symbols": [
+    {
+      "key": "blade",
+      "crop": {
+        "x": 0.72,
+        "y": 0.68,
+        "r": 0.09
+      },
+      "title": {
+        "pt": "Lâmina afiada",
+        "en": "Sharp blade"
+      },
+      "keywords": {
+        "pt": [
+          "Corte",
+          "Decisão rápida",
+          "Cirurgia, agulhas, objetos cortantes"
+        ],
+        "en": [
+          "A cut",
+          "A quick decision",
+          "Surgery, needles, sharp objects"
+        ]
+      }
+    },
+    {
+      "key": "sheaves",
+      "crop": {
+        "x": 0.45,
+        "y": 0.77,
+        "r": 0.17
+      },
+      "title": {
+        "pt": "Feixes de trigo",
+        "en": "Sheaves of wheat"
+      },
+      "keywords": {
+        "pt": [
+          "Colheita",
+          "Resultado do esforço",
+          "O que foi ceifado"
+        ],
+        "en": [
+          "Harvest",
+          "The fruit of effort",
+          "What has been cut down"
+        ]
+      }
+    },
+    {
+      "key": "bands",
+      "crop": {
+        "x": 0.6,
+        "y": 0.78,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Amarras de palha",
+        "en": "Straw bands"
+      },
+      "keywords": {
+        "pt": [
+          "Amarrar e separar",
+          "Vínculos",
+          "O que já foi recolhido"
+        ],
+        "en": [
+          "Binding and separating",
+          "Ties",
+          "What has been gathered"
+        ]
+      }
+    },
+    {
+      "key": "handle",
+      "crop": {
+        "x": 0.26,
+        "y": 0.87,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Cabo de madeira",
+        "en": "Wooden handle"
+      },
+      "keywords": {
+        "pt": [
+          "Ferramenta de trabalho",
+          "Quem segura a decisão",
+          "Trabalho no campo"
+        ],
+        "en": [
+          "A working tool",
+          "Who holds the decision",
+          "Work in the fields"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Perigo que se aproxima",
+          "Algo inevitável"
+        ],
+        "en": [
+          "Danger drawing near",
+          "Something unavoidable"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#D8B04A",
+      "name": {
+        "pt": "Dourado de palha",
+        "en": "Straw gold"
+      },
+      "keywords": {
+        "pt": [
+          "Colheita",
+          "Maturidade",
+          "Fim de ciclo"
+        ],
+        "en": [
+          "Harvest",
+          "Ripeness",
+          "End of a cycle"
+        ]
+      }
+    },
+    {
+      "hex": "#8FB2C6",
+      "name": {
+        "pt": "Azul-aço",
+        "en": "Steel blue"
+      },
+      "keywords": {
+        "pt": [
+          "Frieza",
+          "Precisão",
+          "Corte"
+        ],
+        "en": [
+          "Coolness",
+          "Precision",
+          "The cut"
+        ]
+      }
+    },
+    {
+      "hex": "#8A5A2E",
+      "name": {
+        "pt": "Marrom",
+        "en": "Brown"
+      },
+      "keywords": {
+        "pt": [
+          "Trabalho",
+          "Terra"
+        ],
+        "en": [
+          "Work",
+          "Earth"
+        ]
+      }
+    },
+    {
+      "hex": "#EFE6C8",
+      "name": {
+        "pt": "Creme",
+        "en": "Cream"
+      },
+      "keywords": {
+        "pt": [
+          "Campo aberto",
+          "Recomeço"
+        ],
+        "en": [
+          "Open field",
+          "Starting again"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Foice fala de cortes, perigos e decisões rápidas.",
+      "Ela representa o que precisa ser separado ou colhido.",
+      "O foco dela é: agir com precisão e cuidado."
+    ],
+    "en": [
+      "The Scythe speaks of cuts, danger and quick decisions.",
+      "It stands for what needs to be separated or harvested.",
+      "Its focus: act with precision and care."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Cortar laços e apegos que pesam",
+          "Limpar a aura e a energia",
+          "Desapegar e seguir o fluxo da vida"
+        ],
+        "en": [
+          "Cutting ties and attachments that weigh you down",
+          "Cleansing your aura and energy",
+          "Letting go and following life's flow"
+        ]
+      },
+      "line": {
+        "pt": "“Cortar também é uma forma de cuidar.”",
+        "en": "“Cutting away is a form of care too.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Demissão, pedido de saída ou contrato rompido",
+          "Corte de gastos ou de salário",
+          "Virada brusca na sorte"
+        ],
+        "en": [
+          "Being let go, quitting, or a broken contract",
+          "Cuts in spending or pay",
+          "A sudden turn of fortune"
+        ]
+      },
+      "line": {
+        "pt": "“Uma decisão afiada evita um prejuízo maior.”",
+        "en": "“A sharp decision can stop a bigger loss.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Mente rápida e precisa",
+          "Decisões firmes, às vezes duras",
+          "Língua afiada"
+        ],
+        "en": [
+          "A quick, precise mind",
+          "Firm, sometimes harsh decisions",
+          "A sharp tongue"
+        ]
+      },
+      "line": {
+        "pt": "“Pensar rápido não dispensa pensar bem.”",
+        "en": "“Thinking fast still means thinking well.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Cirurgias, injeções e cortes",
+          "Fraturas e acidentes",
+          "Dentes e ossos; dores agudas"
+        ],
+        "en": [
+          "Surgery, injections and cuts",
+          "Fractures and accidents",
+          "Teeth and bones; sharp pains"
+        ]
+      },
+      "line": {
+        "pt": "“Atenção redobrada no caminho.”",
+        "en": "“Stay extra alert on the way.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Choque e susto",
+          "Rompimento doloroso",
+          "Alívio ao cortar o que machucava"
+        ],
+        "en": [
+          "Shock and fright",
+          "A painful break",
+          "Relief at cutting away what hurt"
+        ]
+      },
+      "line": {
+        "pt": "“Algumas feridas só fecham depois do corte.”",
+        "en": "“Some wounds only close after the cut.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "De repente, sem aviso",
+          "Dez dias ou meses; tempo de colheita",
+          "Outubro; o dia 10 do mês"
+        ],
+        "en": [
+          "Suddenly, without warning",
+          "Ten days or months; harvest time",
+          "October; the 10th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“A Foice não marca hora: ela chega.”",
+        "en": "“The Scythe keeps no appointments: it just arrives.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Término ou separação brusca",
+          "Rejeição",
+          "Sair de uma relação perigosa"
+        ],
+        "en": [
+          "A breakup or sudden separation",
+          "Rejection",
+          "Getting out of a dangerous relationship"
+        ]
+      },
+      "line": {
+        "pt": "“Às vezes, o fim é a proteção.”",
+        "en": "“Sometimes the ending is the protection.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Seja decisivo",
+          "Corte o que não serve mais",
+          "Cuidado com pressa e distração"
+        ],
+        "en": [
+          "Be decisive",
+          "Cut away what no longer serves you",
+          "Watch out for haste and distraction"
+        ]
+      },
+      "line": {
+        "pt": "“Corte com precisão, não com raiva.”",
+        "en": "“Cut with precision, not with anger.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Acidentes e perigo",
+          "Agressividade e palavras que ferem",
+          "Decisões impulsivas e sem volta"
+        ],
+        "en": [
+          "Accidents and danger",
+          "Aggression and hurtful words",
+          "Impulsive decisions you can't take back"
+        ]
+      },
+      "line": {
+        "pt": "“Nem tudo que se corta volta a crescer.”",
+        "en": "“Not everything you cut grows back.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Negativa; neutra quando pede uma decisão",
+      "en": "Negative; neutral when it calls for a decision"
+    },
+    "person": {
+      "pt": "Alguém direto, rápido e afiado, às vezes agressivo; profissionais da saúde, como médicos, cirurgiões e dentistas.",
+      "en": "Someone direct, quick and sharp, sometimes aggressive; health workers such as doctors, surgeons and dentists."
+    },
+    "pair": {
+      "pt": "Corta o tema da carta ao lado: Coração + Foice, um rompimento amoroso.",
+      "en": "Cuts through the theme of the card beside it: Heart + Scythe, a breakup."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Omulu",
+        "en": "Omulu"
+      },
+      "herbs": {
+        "pt": "dolomita (para ossos e dentes)",
+        "en": "dolomite (for bones and teeth)"
+      },
+      "florals": {
+        "pt": "Star of Bethlehem (mudanças, soltar o passado), Walnut (mudança), White Chestnut (digestão)",
+        "en": "Star of Bethlehem (change, releasing the past), Walnut (change), White Chestnut (digestion)"
+      }
+    }
+  }
+}

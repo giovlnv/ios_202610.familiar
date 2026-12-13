@@ -1,0 +1,500 @@
+{
+  "id": "l14",
+  "number": "14",
+  "name": {
+    "pt": "A Raposa",
+    "en": "The Fox"
+  },
+  "subtitle": {
+    "pt": "Carta 14 · Nove de Paus",
+    "en": "Card 14 · Nine of Clubs"
+  },
+  "intro": {
+    "pt": "A Raposa aparece deitada na entrada da toca, com um pássaro recém-caçado entre as patas e o olhar atento. É a carta da esperteza, de quem sabe sobreviver, e também do engano: alguma coisa não é o que parece. Nas leituras sobre emprego, ela vira a carta do trabalho do dia a dia e fica neutra; fora disso, é um aviso para abrir o olho.",
+    "en": "The Fox lies at the mouth of its den, a freshly caught bird between its paws and its eyes alert. It is the card of cleverness and survival, and also of deceit: something is not what it seems. In readings about jobs it becomes the card of everyday work and turns neutral; anywhere else, it's a warning to keep your eyes open."
+  },
+  "verse": {
+    "pt": "Aqui a Raposa fala com esperteza: cuidado com o engano. Não confie em todo mundo que fala com você com gentileza.",
+    "en": "Here the Fox speaks cleverly: beware of deceit. Don't trust everyone who speaks kindly to you."
+  },
+  "symbols": [
+    {
+      "key": "fox",
+      "crop": {
+        "x": 0.5,
+        "y": 0.74,
+        "r": 0.17
+      },
+      "title": {
+        "pt": "Raposa deitada",
+        "en": "Fox lying down"
+      },
+      "keywords": {
+        "pt": [
+          "Esperteza",
+          "Instinto de sobrevivência",
+          "Agir em silêncio"
+        ],
+        "en": [
+          "Cleverness",
+          "Survival instinct",
+          "Acting quietly"
+        ]
+      }
+    },
+    {
+      "key": "eyes",
+      "crop": {
+        "x": 0.67,
+        "y": 0.7,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Olhar atento",
+        "en": "Watchful eyes"
+      },
+      "keywords": {
+        "pt": [
+          "Observar antes de agir",
+          "Segundas intenções",
+          "Ou: desconfiança"
+        ],
+        "en": [
+          "Watching before acting",
+          "Hidden motives",
+          "Or: suspicion"
+        ]
+      }
+    },
+    {
+      "key": "prey",
+      "crop": {
+        "x": 0.75,
+        "y": 0.81,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Pássaro entre as patas",
+        "en": "Bird between the paws"
+      },
+      "keywords": {
+        "pt": [
+          "O que foi conquistado",
+          "Garantir o sustento",
+          "Ou: quem caiu na armadilha"
+        ],
+        "en": [
+          "What was won",
+          "Putting food on the table",
+          "Or: whoever fell into the trap"
+        ]
+      }
+    },
+    {
+      "key": "den",
+      "crop": {
+        "x": 0.57,
+        "y": 0.65,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Toca escura",
+        "en": "Dark den"
+      },
+      "keywords": {
+        "pt": [
+          "Esconderijo",
+          "O que acontece por trás dos panos",
+          "Recolher-se por um tempo"
+        ],
+        "en": [
+          "A hiding place",
+          "What goes on behind the scenes",
+          "Withdrawing for a while"
+        ]
+      }
+    },
+    {
+      "key": "bushes",
+      "crop": {
+        "x": 0.55,
+        "y": 0.49,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Mato fechado",
+        "en": "Thick bushes"
+      },
+      "keywords": {
+        "pt": [
+          "Disfarce",
+          "Caminhos escondidos",
+          "Ficar fora de vista"
+        ],
+        "en": [
+          "Camouflage",
+          "Hidden paths",
+          "Staying out of sight"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Cuidado com o engano",
+          "Nem toda gentileza é sincera"
+        ],
+        "en": [
+          "Beware of deceit",
+          "Not all kindness is sincere"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#B5532A",
+      "name": {
+        "pt": "Laranja avermelhado",
+        "en": "Reddish orange"
+      },
+      "keywords": {
+        "pt": [
+          "Astúcia",
+          "Instinto",
+          "Ou: perigo"
+        ],
+        "en": [
+          "Cunning",
+          "Instinct",
+          "Or: danger"
+        ]
+      }
+    },
+    {
+      "hex": "#8FA048",
+      "name": {
+        "pt": "Verde",
+        "en": "Green"
+      },
+      "keywords": {
+        "pt": [
+          "Disfarce",
+          "Vida que continua"
+        ],
+        "en": [
+          "Camouflage",
+          "Life going on"
+        ]
+      }
+    },
+    {
+      "hex": "#8E6E7E",
+      "name": {
+        "pt": "Lilás acinzentado",
+        "en": "Greyish mauve"
+      },
+      "keywords": {
+        "pt": [
+          "O que fica ao fundo",
+          "Ambiguidade"
+        ],
+        "en": [
+          "What stays in the background",
+          "Ambiguity"
+        ]
+      }
+    },
+    {
+      "hex": "#3A2E28",
+      "name": {
+        "pt": "Marrom escuro",
+        "en": "Dark brown"
+      },
+      "keywords": {
+        "pt": [
+          "Segredo",
+          "O que não se vê"
+        ],
+        "en": [
+          "Secrecy",
+          "What can't be seen"
+        ]
+      }
+    },
+    {
+      "hex": "#E8D48A",
+      "name": {
+        "pt": "Amarelo areia",
+        "en": "Sandy yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Chão firme",
+          "Sustento",
+          "Rotina"
+        ],
+        "en": [
+          "Firm ground",
+          "Livelihood",
+          "Routine"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Raposa fala de esperteza, engano e trabalho.",
+      "Ela representa o que precisa ser olhado duas vezes.",
+      "O foco dela é: use a astúcia, mas não caia em armadilhas."
+    ],
+    "en": [
+      "The Fox speaks of cleverness, deceit and work.",
+      "It stands for what needs a second look.",
+      "Its focus: use your wits, but don't walk into a trap."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Honestidade consigo",
+          "Cuidado com o autoengano",
+          "Recolher-se e passar despercebido por um tempo"
+        ],
+        "en": [
+          "Being honest with yourself",
+          "Watch out for self-deception",
+          "Withdrawing and going unseen for a while"
+        ]
+      },
+      "line": {
+        "pt": "“A primeira pessoa que eu não posso enganar sou eu.”",
+        "en": "“The first person I can't fool is me.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "O emprego do dia a dia, o salário",
+          "Rivalidade ou alguém puxando o seu tapete",
+          "Dinheiro: discrição e atenção a golpes"
+        ],
+        "en": [
+          "The everyday job, the salary",
+          "Rivalry or someone undermining you",
+          "Money: be discreet and watch for scams"
+        ]
+      },
+      "line": {
+        "pt": "“Proposta boa demais merece uma segunda leitura.”",
+        "en": "“An offer that's too good deserves a second read.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Raciocínio rápido e estratégico",
+          "Perceber segundas intenções",
+          "Ficar alerta e investigar mais"
+        ],
+        "en": [
+          "Quick, strategic thinking",
+          "Picking up on hidden motives",
+          "Staying alert and digging deeper"
+        ]
+      },
+      "line": {
+        "pt": "“Esperteza é ver o jogo antes de jogar.”",
+        "en": "“Being clever is seeing the game before you play it.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Nariz e olfato",
+          "Diagnóstico errado: vale uma segunda opinião",
+          "Questões ginecológicas"
+        ],
+        "en": [
+          "The nose and sense of smell",
+          "A wrong diagnosis: get a second opinion",
+          "Gynaecological issues"
+        ]
+      },
+      "line": {
+        "pt": "“O que não aparece no exame também conta.”",
+        "en": "“What doesn't show up in the test still counts.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Desconfiança",
+          "Guardar o que sente",
+          "Medo de cair em engano"
+        ],
+        "en": [
+          "Mistrust",
+          "Keeping your feelings to yourself",
+          "Fear of being fooled"
+        ]
+      },
+      "line": {
+        "pt": "“Desconfiar nem sempre é me proteger.”",
+        "en": "“Suspicion isn't always the same as protecting myself.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Catorze dias",
+          "O dia 14 do mês",
+          "Algo que acontece sem alarde"
+        ],
+        "en": [
+          "Fourteen days",
+          "The 14th of the month",
+          "Something happening quietly"
+        ]
+      },
+      "line": {
+        "pt": "“A Raposa não avisa quando chega.”",
+        "en": "“The Fox doesn't announce its arrival.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Sedução com segundas intenções",
+          "Alguém levando vantagem na relação",
+          "Gente falsa por perto"
+        ],
+        "en": [
+          "Seduction with an agenda",
+          "Someone taking advantage in the relationship",
+          "False people nearby"
+        ]
+      },
+      "line": {
+        "pt": "“Palavra bonita não é prova de amor.”",
+        "en": "“Sweet words aren't proof of love.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Use a cabeça",
+          "Guarde seus planos para si",
+          "Use a astúcia a seu favor, sem prejudicar ninguém"
+        ],
+        "en": [
+          "Use your head",
+          "Keep your plans to yourself",
+          "Use your cunning for good, without harming anyone"
+        ]
+      },
+      "line": {
+        "pt": "“Esperteza boa é a que não precisa enganar.”",
+        "en": "“Good cleverness doesn't need to fool anyone.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Golpe, fraude ou armadilha",
+          "Manipulação",
+          "Falsidade de quem está perto"
+        ],
+        "en": [
+          "A con, a fraud or a trap",
+          "Manipulation",
+          "Falseness from someone close"
+        ]
+      },
+      "line": {
+        "pt": "“Nem todo sorriso está do meu lado.”",
+        "en": "“Not every smile is on my side.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Negativa; neutra quando fala de trabalho",
+      "en": "Negative; neutral when it's about work"
+    },
+    "person": {
+      "pt": "Alguém esperto, charmoso e observador, que pode não ser de confiança; ou um funcionário, alguém que trabalha para outra pessoa.",
+      "en": "Someone clever, charming and watchful who may not be trustworthy; or an employee, someone who works for another."
+    },
+    "pair": {
+      "pt": "Mostra o que não deve ser levado ao pé da letra na carta ao lado: Raposa + Chave, um plano engenhoso ou a mentira descoberta.",
+      "en": "Shows what not to take at face value in the next card: Fox + Key, a clever plan or a lie uncovered."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "barbatimão, agoniada, algodão, unha-de-gato, uxi-amarelo, erva-de-são-joão; aroeira (banho de assento, cicatrizante e de descarrego)",
+        "en": "barbatimão, agoniada, cotton, cat's claw, yellow uxi, St John's wort; Brazilian peppertree (sitz bath, healing and cleansing)"
+      },
+      "florals": {
+        "pt": "Centaury (sair da submissão), Vine (sair do lugar de dominador), Rock Water (flexibilizar a rigidez)",
+        "en": "Centaury (leaving submission behind), Vine (letting go of dominating), Rock Water (softening rigidity)"
+      }
+    }
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "id": "l09",
+  "number": "9",
+  "name": {
+    "pt": "O Buquê",
+    "en": "The Bouquet"
+  },
+  "subtitle": {
+    "pt": "Carta 9 · Dama de Espadas",
+    "en": "Card 9 · Queen of Spades"
+  },
+  "intro": {
+    "pt": "O Buquê mostra um ramo de flores coloridas, amarrado com uma fita cor-de-rosa. É a carta da alegria, dos presentes e da gentileza: algo bonito chega até você, ou você oferece algo bonito a alguém. Quase sempre traz boas notícias e deixa as cartas vizinhas mais leves.",
+    "en": "The Bouquet shows a bunch of colourful flowers tied with a pink ribbon. It is the card of joy, gifts and kindness: something lovely comes your way, or you offer something lovely to someone else. It almost always brings good news and makes the cards beside it lighter."
+  },
+  "verse": {
+    "pt": "Do buquê de flores, a felicidade espia para fora: uma felicidade nada pequena, felicidade em todas as coisas.",
+    "en": "Out of the bouquet, happiness peeks out: no small happiness, happiness in everything."
+  },
+  "symbols": [
+    {
+      "key": "bouquet",
+      "crop": {
+        "x": 0.5,
+        "y": 0.64,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Ramo de flores",
+        "en": "Bunch of flowers"
+      },
+      "keywords": {
+        "pt": [
+          "Presente",
+          "Alegria",
+          "Gratidão"
+        ],
+        "en": [
+          "A gift",
+          "Joy",
+          "Gratitude"
+        ]
+      }
+    },
+    {
+      "key": "pink-rose",
+      "crop": {
+        "x": 0.47,
+        "y": 0.69,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Rosa cor-de-rosa",
+        "en": "Pink rose"
+      },
+      "keywords": {
+        "pt": [
+          "Carinho",
+          "Amor que floresce",
+          "Admiração"
+        ],
+        "en": [
+          "Affection",
+          "Love in bloom",
+          "Admiration"
+        ]
+      }
+    },
+    {
+      "key": "blue-rose",
+      "crop": {
+        "x": 0.63,
+        "y": 0.67,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Rosa azulada",
+        "en": "Bluish rose"
+      },
+      "keywords": {
+        "pt": [
+          "Calma",
+          "Cura",
+          "Algo raro e especial"
+        ],
+        "en": [
+          "Calm",
+          "Healing",
+          "Something rare and special"
+        ]
+      }
+    },
+    {
+      "key": "pansies",
+      "crop": {
+        "x": 0.5,
+        "y": 0.58,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Amores-perfeitos",
+        "en": "Pansies"
+      },
+      "keywords": {
+        "pt": [
+          "Lembrança carinhosa",
+          "Pensar em alguém",
+          "Delicadeza"
+        ],
+        "en": [
+          "Fond remembrance",
+          "Thinking of someone",
+          "Delicacy"
+        ]
+      }
+    },
+    {
+      "key": "ribbon",
+      "crop": {
+        "x": 0.5,
+        "y": 0.82,
+        "r": 0.16
+      },
+      "title": {
+        "pt": "Fita cor-de-rosa",
+        "en": "Pink ribbon"
+      },
+      "keywords": {
+        "pt": [
+          "Laço, união",
+          "Algo feito com cuidado",
+          "Boas maneiras"
+        ],
+        "en": [
+          "A bond, a union",
+          "Something made with care",
+          "Good manners"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Felicidade em tudo",
+          "Sorte nada pequena"
+        ],
+        "en": [
+          "Happiness in everything",
+          "No small luck"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#D97A8A",
+      "name": {
+        "pt": "Rosa",
+        "en": "Pink"
+      },
+      "keywords": {
+        "pt": [
+          "Afeto",
+          "Delicadeza",
+          "Romance"
+        ],
+        "en": [
+          "Affection",
+          "Delicacy",
+          "Romance"
+        ]
+      }
+    },
+    {
+      "hex": "#E2A63A",
+      "name": {
+        "pt": "Amarelo-dourado",
+        "en": "Golden yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Alegria",
+          "Celebração"
+        ],
+        "en": [
+          "Joy",
+          "Celebration"
+        ]
+      }
+    },
+    {
+      "hex": "#9EB04A",
+      "name": {
+        "pt": "Verde",
+        "en": "Green"
+      },
+      "keywords": {
+        "pt": [
+          "Cura",
+          "Crescimento"
+        ],
+        "en": [
+          "Healing",
+          "Growth"
+        ]
+      }
+    },
+    {
+      "hex": "#7A7494",
+      "name": {
+        "pt": "Lilás-acinzentado",
+        "en": "Greyish lilac"
+      },
+      "keywords": {
+        "pt": [
+          "Calma",
+          "Espiritualidade"
+        ],
+        "en": [
+          "Calm",
+          "Spirituality"
+        ]
+      }
+    },
+    {
+      "hex": "#DDE6E3",
+      "name": {
+        "pt": "Azul-esverdeado claro",
+        "en": "Pale blue-green"
+      },
+      "keywords": {
+        "pt": [
+          "Serenidade",
+          "Leveza"
+        ],
+        "en": [
+          "Serenity",
+          "Lightness"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Buquê fala de alegria, presentes e gentileza.",
+      "Ele representa as coisas boas que a vida oferece.",
+      "O foco dele é: receber e oferecer de coração aberto."
+    ],
+    "en": [
+      "The Bouquet speaks of joy, gifts and kindness.",
+      "It stands for the good things life offers.",
+      "Its focus: giving and receiving with an open heart."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Gratidão pelo que já existe",
+          "Cura espiritual e perdão",
+          "Contentamento interior"
+        ],
+        "en": [
+          "Gratitude for what is already here",
+          "Spiritual healing and forgiveness",
+          "Inner contentment"
+        ]
+      },
+      "line": {
+        "pt": "“Agradecer também faz florescer.”",
+        "en": "“Gratitude makes things bloom too.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Proposta atraente ou recomendação",
+          "Ambiente de trabalho agradável",
+          "Dinheiro equilibrado e protegido"
+        ],
+        "en": [
+          "An attractive offer or a recommendation",
+          "A pleasant place to work",
+          "Money balanced and protected"
+        ]
+      },
+      "line": {
+        "pt": "“Trabalho bem feito também é um presente.”",
+        "en": "“Good work is a gift too.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Pensamentos leves e otimistas",
+          "Criatividade e olhar para o belo",
+          "Ver beleza nas pequenas coisas"
+        ],
+        "en": [
+          "Light, hopeful thoughts",
+          "Creativity and an eye for beauty",
+          "Seeing beauty in small things"
+        ]
+      },
+      "line": {
+        "pt": "“Uma mente leve enxerga mais longe.”",
+        "en": "“A light mind sees further.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Recuperação e cura",
+          "Terapias naturais, homeopatia",
+          "Alergia a pólen (com cartas difíceis)"
+        ],
+        "en": [
+          "Recovery and healing",
+          "Natural therapies, homeopathy",
+          "Pollen allergies (with difficult cards)"
+        ]
+      },
+      "line": {
+        "pt": "“O corpo também floresce quando é cuidado.”",
+        "en": "“The body blooms too when it's cared for.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Alegria e contentamento",
+          "Sentir-se querido",
+          "Alívio depois de um período difícil"
+        ],
+        "en": [
+          "Joy and contentment",
+          "Feeling loved",
+          "Relief after a hard time"
+        ]
+      },
+      "line": {
+        "pt": "“Deixe a alegria entrar sem pedir licença.”",
+        "en": "“Let joy in without asking permission.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Uma espera que termina bem",
+          "Nove dias ou meses",
+          "Setembro; o dia 9 do mês"
+        ],
+        "en": [
+          "A wait that ends well",
+          "Nine days or months",
+          "September; the 9th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“O que é bom também tem a sua estação.”",
+        "en": "“Good things have their season too.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação que floresce",
+          "Presente, surpresa, convite",
+          "Sentimentos sinceros"
+        ],
+        "en": [
+          "A relationship in bloom",
+          "A gift, a surprise, an invitation",
+          "Sincere feelings"
+        ]
+      },
+      "line": {
+        "pt": "“Carinho se mostra nos detalhes.”",
+        "en": "“Affection shows in the details.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Seja gentil",
+          "Deixe o seu espaço mais bonito",
+          "Faça o bem sem esperar retorno"
+        ],
+        "en": [
+          "Be kind",
+          "Make your space more beautiful",
+          "Do good without expecting anything back"
+        ]
+      },
+      "line": {
+        "pt": "“A gentileza volta em forma de flor.”",
+        "en": "“Kindness comes back as flowers.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Vaidade e aparência acima de tudo",
+          "Sentimentos pouco sinceros, com cartas difíceis",
+          "Bom coração, mas rabugice"
+        ],
+        "en": [
+          "Vanity and looks above all",
+          "Insincere feelings, with difficult cards",
+          "A good heart, but grumpy"
+        ]
+      },
+      "line": {
+        "pt": "“Nem toda flor bonita tem perfume.”",
+        "en": "“Not every pretty flower has a scent.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva",
+      "en": "Positive"
+    },
+    "person": {
+      "pt": "Alguém charmoso, gentil e agradável; artistas e quem trabalha com beleza, flores ou terapias naturais.",
+      "en": "Someone charming, kind and pleasant; artists and people who work with beauty, flowers or natural therapies."
+    },
+    "pair": {
+      "pt": "Deixa a carta ao lado mais leve e bonita: Buquê + Anel, um convite ou um pedido.",
+      "en": "Makes the card beside it lighter and lovelier: Bouquet + Ring, an invitation or a proposal."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Nanã",
+        "en": "Nanã"
+      },
+      "herbs": {
+        "pt": "melissa, maracujá, hortelã (chás e banhos calmantes, para o sistema nervoso)",
+        "en": "lemon balm, passion fruit, mint (calming teas and baths, for the nervous system)"
+      },
+      "florals": {
+        "pt": "Mimulus (calma e coragem), Impatiens",
+        "en": "Mimulus (calm and courage), Impatiens"
+      }
+    }
+  }
+}
