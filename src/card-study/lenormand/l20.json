@@ -1,0 +1,510 @@
+{
+  "id": "l20",
+  "number": "20",
+  "name": {
+    "pt": "O Jardim",
+    "en": "The Garden"
+  },
+  "subtitle": {
+    "pt": "Carta 20 · Oito de Espadas",
+    "en": "Card 20 · Eight of Spades"
+  },
+  "intro": {
+    "pt": "O Jardim é a carta da vida em público: um parque com árvores, uma fonte e gente passeando. Fala de festas, encontros, grupos e de tudo que acontece à vista dos outros. É também o lugar onde a gente respira, descansa e volta a se conectar com a natureza.",
+    "en": "The Garden is the card of life in public: a park with trees, a fountain and people strolling about. It speaks of parties, gatherings, groups and everything that happens in front of others. It is also the place where you breathe, rest and reconnect with nature."
+  },
+  "verse": {
+    "pt": "Aqui está o plano do jardim, que mostra companhia. Você vai estar alegre, e isso vai acontecer com certeza.",
+    "en": "Here is the garden's plan, which shows company. You will be cheerful, and that will surely come true."
+  },
+  "symbols": [
+    {
+      "key": "fountain",
+      "crop": {
+        "x": 0.67,
+        "y": 0.8,
+        "r": 0.16
+      },
+      "title": {
+        "pt": "Fonte com estátua",
+        "en": "Fountain with a statue"
+      },
+      "keywords": {
+        "pt": [
+          "Ponto de encontro",
+          "Fonte de vida",
+          "Renovação"
+        ],
+        "en": [
+          "A meeting point",
+          "A source of life",
+          "Renewal"
+        ]
+      }
+    },
+    {
+      "key": "jet",
+      "crop": {
+        "x": 0.71,
+        "y": 0.49,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Jato d'água",
+        "en": "Jet of water"
+      },
+      "keywords": {
+        "pt": [
+          "Alegria que transborda",
+          "Celebração",
+          "Ou: exibição"
+        ],
+        "en": [
+          "Overflowing joy",
+          "Celebration",
+          "Or: showing off"
+        ]
+      }
+    },
+    {
+      "key": "trees",
+      "crop": {
+        "x": 0.33,
+        "y": 0.56,
+        "r": 0.17
+      },
+      "title": {
+        "pt": "Árvores frondosas",
+        "en": "Leafy trees"
+      },
+      "keywords": {
+        "pt": [
+          "Abundância",
+          "Sombra e descanso",
+          "Natureza cuidada"
+        ],
+        "en": [
+          "Abundance",
+          "Shade and rest",
+          "Tended nature"
+        ]
+      }
+    },
+    {
+      "key": "visitor",
+      "crop": {
+        "x": 0.37,
+        "y": 0.86,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Pessoa debruçada na fonte",
+        "en": "Person leaning over the fountain"
+      },
+      "keywords": {
+        "pt": [
+          "Pausa",
+          "Reflexão",
+          "O público que passeia"
+        ],
+        "en": [
+          "A pause",
+          "Reflection",
+          "The public strolling by"
+        ]
+      }
+    },
+    {
+      "key": "poplars",
+      "crop": {
+        "x": 0.17,
+        "y": 0.42,
+        "r": 0.09
+      },
+      "title": {
+        "pt": "Árvores altas ao fundo",
+        "en": "Tall trees behind"
+      },
+      "keywords": {
+        "pt": [
+          "Crescimento",
+          "Laços que duram",
+          "Gerações"
+        ],
+        "en": [
+          "Growth",
+          "Bonds that last",
+          "Generations"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Companhia à vista",
+          "Alegria garantida"
+        ],
+        "en": [
+          "Company ahead",
+          "Cheer guaranteed"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#B5BE4E",
+      "name": {
+        "pt": "Verde-amarelado",
+        "en": "Yellow-green"
+      },
+      "keywords": {
+        "pt": [
+          "Vida nova",
+          "Frescor",
+          "Florescer"
+        ],
+        "en": [
+          "New life",
+          "Freshness",
+          "Blooming"
+        ]
+      }
+    },
+    {
+      "hex": "#4F6B3C",
+      "name": {
+        "pt": "Verde escuro",
+        "en": "Dark green"
+      },
+      "keywords": {
+        "pt": [
+          "Abundância",
+          "Saúde",
+          "Raízes"
+        ],
+        "en": [
+          "Abundance",
+          "Health",
+          "Roots"
+        ]
+      }
+    },
+    {
+      "hex": "#CFE2DE",
+      "name": {
+        "pt": "Azul claro",
+        "en": "Light blue"
+      },
+      "keywords": {
+        "pt": [
+          "Ar livre",
+          "Leveza",
+          "Espaço aberto"
+        ],
+        "en": [
+          "Fresh air",
+          "Lightness",
+          "Open space"
+        ]
+      }
+    },
+    {
+      "hex": "#9A7434",
+      "name": {
+        "pt": "Bronze",
+        "en": "Bronze"
+      },
+      "keywords": {
+        "pt": [
+          "Algo feito para durar",
+          "Arte",
+          "Ou: aparência"
+        ],
+        "en": [
+          "Something made to last",
+          "Art",
+          "Or: appearances"
+        ]
+      }
+    },
+    {
+      "hex": "#7E4A5C",
+      "name": {
+        "pt": "Vinho",
+        "en": "Wine red"
+      },
+      "keywords": {
+        "pt": [
+          "Prazer",
+          "Encontro",
+          "Elegância"
+        ],
+        "en": [
+          "Pleasure",
+          "Meeting",
+          "Elegance"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Jardim fala de encontros, grupos e vida social.",
+      "Ele representa o espaço público, onde todos se veem.",
+      "O foco dele é: a vida cresce quando a gente se conecta."
+    ],
+    "en": [
+      "The Garden speaks of gatherings, groups and social life.",
+      "It stands for public space, where everyone is seen.",
+      "Its focus: life grows when we connect."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Conexão com a natureza",
+          "Encontrar quem pensa como você",
+          "Meditar ao ar livre"
+        ],
+        "en": [
+          "Connecting with nature",
+          "Finding like-minded people",
+          "Meditating outdoors"
+        ]
+      },
+      "line": {
+        "pt": "“Eu também floresço quando estou entre os meus.”",
+        "en": "“I bloom too when I'm among my own.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Networking e contatos",
+          "Eventos, relações públicas, publicidade",
+          "Prosperidade; investimentos coletivos"
+        ],
+        "en": [
+          "Networking and contacts",
+          "Events, public relations, advertising",
+          "Prosperity; pooled investments"
+        ]
+      },
+      "line": {
+        "pt": "“Quem planta contatos colhe oportunidades.”",
+        "en": "“Plant contacts and you harvest opportunities.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Mente aberta para o novo",
+          "Troca de ideias em grupo",
+          "Criatividade e senso artístico"
+        ],
+        "en": [
+          "A mind open to the new",
+          "Swapping ideas in a group",
+          "Creativity and an artistic eye"
+        ]
+      },
+      "line": {
+        "pt": "“Uma boa conversa rega as ideias.”",
+        "en": "“A good conversation waters your ideas.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Sistema imunológico",
+          "Ar puro, descanso, recuperação",
+          "Terapias naturais e medicina alternativa"
+        ],
+        "en": [
+          "The immune system",
+          "Fresh air, rest, recovery",
+          "Natural therapies and alternative medicine"
+        ]
+      },
+      "line": {
+        "pt": "“Um pouco de verde também é remédio.”",
+        "en": "“A little green is medicine too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Alegria e leveza",
+          "Sentir-se parte de um grupo",
+          "Vontade de estar com gente"
+        ],
+        "en": [
+          "Joy and lightness",
+          "Feeling part of a group",
+          "Wanting to be around people"
+        ]
+      },
+      "line": {
+        "pt": "“Rir junto é metade da festa.”",
+        "en": "“Laughing together is half the party.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Cerca de vinte dias",
+          "O dia 2 ou o dia 20 do mês",
+          "Na data de uma festa ou evento"
+        ],
+        "en": [
+          "About twenty days",
+          "The 2nd or the 20th of the month",
+          "On the date of a party or event"
+        ]
+      },
+      "line": {
+        "pt": "“O encontro já tem lugar no calendário.”",
+        "en": "“The gathering already has a place on the calendar.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Conhecer alguém num evento",
+          "Família reunida, amizades novas",
+          "Ainda sem vontade de se prender"
+        ],
+        "en": [
+          "Meeting someone at an event",
+          "Family gatherings, new friendships",
+          "Not ready to settle down yet"
+        ]
+      },
+      "line": {
+        "pt": "“Todo grupo tem lugar para mais um.”",
+        "en": "“Every group has room for one more.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Saia de casa e socialize",
+          "Use a sua rede de contatos",
+          "Plante hoje o que quer ver crescer"
+        ],
+        "en": [
+          "Get out and socialise",
+          "Use your network",
+          "Plant today what you want to see grow"
+        ]
+      },
+      "line": {
+        "pt": "“Quem se mostra é encontrado.”",
+        "en": "“Show up and you'll be found.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Falsos amigos",
+          "Superficialidade, só aparência",
+          "Exposição demais, ou solidão no meio de todos"
+        ],
+        "en": [
+          "False friends",
+          "Shallowness, mere appearances",
+          "Too much exposure, or loneliness in a crowd"
+        ]
+      },
+      "line": {
+        "pt": "“Nem toda multidão é companhia.”",
+        "en": "“Not every crowd is company.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra a positiva, depende das vizinhas",
+      "en": "Neutral to positive, depends on its neighbours"
+    },
+    "person": {
+      "pt": "Alguém sociável e popular, que conhece todo mundo; uma pessoa pública ou artística.",
+      "en": "Someone sociable and popular who knows everyone; a public or artistic person."
+    },
+    "pair": {
+      "pt": "Mostra onde ou com quem a carta ao lado acontece: Jardim + Livro, um grupo de estudos.",
+      "en": "Shows where or with whom the next card happens: Garden + Book, a study group."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Ossãe (Osanyin)",
+        "en": "Ossãe (Osanyin)"
+      },
+      "herbs": {
+        "pt": "para-raio (limpar forças contrárias), alecrim (sabedoria espiritual), melão-de-são-caetano (limpar pensamentos), camomila (amor ao próximo), brinco-de-princesa (alegria), mil-folhas",
+        "en": "chinaberry (clearing opposing forces), rosemary (spiritual wisdom), bitter melon (clearing thoughts), chamomile (love for others), fuchsia (joy), yarrow"
+      },
+      "florals": {
+        "pt": "Chicory (amor incondicional), Momordica",
+        "en": "Chicory (unconditional love), Momordica"
+      }
+    }
+  }
+}

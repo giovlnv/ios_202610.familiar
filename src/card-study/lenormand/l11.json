@@ -1,0 +1,487 @@
+{
+  "id": "l11",
+  "number": "11",
+  "name": {
+    "pt": "O Chicote",
+    "en": "The Whip"
+  },
+  "subtitle": {
+    "pt": "Carta 11 · Valete de Paus",
+    "en": "Card 11 · Jack of Clubs"
+  },
+  "intro": {
+    "pt": "O Chicote mostra um chicote de tiras e um feixe de varas cruzados, instrumentos antigos de castigo. É a carta das brigas, das discussões e da repetição: algo que volta, que se repete, que mexe com o corpo. Pode falar de conflito, mas também de exercício, ritmo e desejo, conforme as cartas em volta.",
+    "en": "The Whip shows a lashed whip and a bundle of birch rods crossed, old tools of punishment. It is the card of quarrels, arguments and repetition: something that comes back, repeats itself, stirs up the body. It can speak of conflict, but also of exercise, rhythm and desire, depending on the cards around it."
+  },
+  "verse": {
+    "pt": "A vara anuncia briga para quem é marido; para a esposa, anuncia preocupações de um cinza sombrio.",
+    "en": "The rod means strife for the one who is a husband; for the wife, it means worries of a gloomy grey."
+  },
+  "symbols": [
+    {
+      "key": "whip",
+      "crop": {
+        "x": 0.22,
+        "y": 0.66,
+        "r": 0.11
+      },
+      "title": {
+        "pt": "Chicote de tiras",
+        "en": "Lashed whip"
+      },
+      "keywords": {
+        "pt": [
+          "Brigas e discussões",
+          "Castigo",
+          "Força usada demais"
+        ],
+        "en": [
+          "Quarrels and arguments",
+          "Punishment",
+          "Too much force"
+        ]
+      }
+    },
+    {
+      "key": "birch",
+      "crop": {
+        "x": 0.62,
+        "y": 0.63,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Feixe de varas",
+        "en": "Bundle of birch rods"
+      },
+      "keywords": {
+        "pt": [
+          "Disciplina",
+          "Repetição",
+          "Muitas tensões juntas"
+        ],
+        "en": [
+          "Discipline",
+          "Repetition",
+          "Many tensions at once"
+        ]
+      }
+    },
+    {
+      "key": "crossing",
+      "crop": {
+        "x": 0.51,
+        "y": 0.68,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Duas peças cruzadas",
+        "en": "Two pieces crossed"
+      },
+      "keywords": {
+        "pt": [
+          "Duas forças em conflito",
+          "Debate cara a cara",
+          "Algo que acontece duas vezes"
+        ],
+        "en": [
+          "Two forces in conflict",
+          "A face-to-face debate",
+          "Something happening twice"
+        ]
+      }
+    },
+    {
+      "key": "red-cord",
+      "crop": {
+        "x": 0.28,
+        "y": 0.79,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Amarração vermelha",
+        "en": "Red binding"
+      },
+      "keywords": {
+        "pt": [
+          "Paixão",
+          "Raiva",
+          "Desejo e energia física"
+        ],
+        "en": [
+          "Passion",
+          "Anger",
+          "Desire and physical energy"
+        ]
+      }
+    },
+    {
+      "key": "handle",
+      "crop": {
+        "x": 0.75,
+        "y": 0.82,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Ponta do cabo",
+        "en": "End of the handle"
+      },
+      "keywords": {
+        "pt": [
+          "Manter a ordem",
+          "Justiça",
+          "Quem tem o controle"
+        ],
+        "en": [
+          "Keeping order",
+          "Justice",
+          "Who holds control"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Briga no casal",
+          "Preocupações sombrias"
+        ],
+        "en": [
+          "Strife between partners",
+          "Gloomy worries"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#C9A847",
+      "name": {
+        "pt": "Amarelo-ocre",
+        "en": "Ochre"
+      },
+      "keywords": {
+        "pt": [
+          "Energia",
+          "Ação",
+          "Movimento"
+        ],
+        "en": [
+          "Energy",
+          "Action",
+          "Movement"
+        ]
+      }
+    },
+    {
+      "hex": "#B5343B",
+      "name": {
+        "pt": "Vermelho",
+        "en": "Red"
+      },
+      "keywords": {
+        "pt": [
+          "Paixão",
+          "Raiva",
+          "Desejo"
+        ],
+        "en": [
+          "Passion",
+          "Anger",
+          "Desire"
+        ]
+      }
+    },
+    {
+      "hex": "#6E4E44",
+      "name": {
+        "pt": "Marrom-escuro",
+        "en": "Dark brown"
+      },
+      "keywords": {
+        "pt": [
+          "Rigidez",
+          "Disciplina"
+        ],
+        "en": [
+          "Rigidity",
+          "Discipline"
+        ]
+      }
+    },
+    {
+      "hex": "#D3E0DA",
+      "name": {
+        "pt": "Verde-acinzentado claro",
+        "en": "Pale grey-green"
+      },
+      "keywords": {
+        "pt": [
+          "Calma depois da briga",
+          "Espaço para respirar"
+        ],
+        "en": [
+          "Calm after the fight",
+          "Room to breathe"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Chicote fala de brigas, tensões e repetição.",
+      "Ele representa a energia que se descarrega, para o bem ou para o mal.",
+      "O foco dele é: usar a força sem ferir."
+    ],
+    "en": [
+      "The Whip speaks of quarrels, tension and repetition.",
+      "It stands for energy being released, for better or worse.",
+      "Its focus: using strength without hurting."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Descarrego e limpeza de energias",
+          "Magia e demanda espiritual",
+          "Resolver conflitos internos"
+        ],
+        "en": [
+          "Clearing and cleansing energy",
+          "Magic and spiritual battles",
+          "Settling inner conflicts"
+        ]
+      },
+      "line": {
+        "pt": "“Toda limpeza começa por dentro.”",
+        "en": "“All cleansing starts on the inside.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Ambiente de trabalho tenso",
+          "Disputas, debates, processos",
+          "Pagamentos ou problemas que se repetem"
+        ],
+        "en": [
+          "A tense workplace",
+          "Disputes, debates, lawsuits",
+          "Payments or problems that keep coming back"
+        ]
+      },
+      "line": {
+        "pt": "“Defenda sua posição sem perder a razão.”",
+        "en": "“Stand your ground without losing your head.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Mente competitiva, que gosta de ter razão",
+          "Pensamentos que se repetem",
+          "Culpa e autocobrança"
+        ],
+        "en": [
+          "A competitive mind that likes being right",
+          "Thoughts on repeat",
+          "Guilt and being hard on yourself"
+        ]
+      },
+      "line": {
+        "pt": "“Nem toda discussão precisa ser vencida.”",
+        "en": "“Not every argument needs winning.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Exercício, treino, movimento repetido",
+          "Dores crônicas e recaídas",
+          "Garganta e voz; tensão nervosa"
+        ],
+        "en": [
+          "Exercise, training, repeated movement",
+          "Chronic pain and relapses",
+          "Throat and voice; nervous tension"
+        ]
+      },
+      "line": {
+        "pt": "“O corpo também pede ritmo.”",
+        "en": "“The body needs a rhythm too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Raiva e irritação",
+          "Paixão intensa",
+          "Mágoas que voltam"
+        ],
+        "en": [
+          "Anger and irritation",
+          "Intense passion",
+          "Hurt that keeps coming back"
+        ]
+      },
+      "line": {
+        "pt": "“Raiva é sinal, não sentença.”",
+        "en": "“Anger is a signal, not a sentence.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Algo que se repete",
+          "Onze dias, semanas ou meses",
+          "Novembro; o dia 11 do mês"
+        ],
+        "en": [
+          "Something that happens again",
+          "Eleven days, weeks or months",
+          "November; the 11th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“O que volta, volta para ser resolvido.”",
+        "en": "“What comes back comes back to be resolved.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Brigas em casa, na família ou no casal",
+          "Relação intensa e cheia de desejo",
+          "Ciclo de briga e reconciliação"
+        ],
+        "en": [
+          "Fights at home, in the family or between partners",
+          "An intense, passionate relationship",
+          "A cycle of fighting and making up"
+        ]
+      },
+      "line": {
+        "pt": "“Paixão e briga não precisam andar juntas.”",
+        "en": "“Passion and fighting don't have to go together.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Pense antes de falar",
+          "Gaste a energia com exercício",
+          "Tome uma atitude"
+        ],
+        "en": [
+          "Think before you speak",
+          "Burn off energy with exercise",
+          "Take action"
+        ]
+      },
+      "line": {
+        "pt": "“Use a força a seu favor, não contra alguém.”",
+        "en": "“Use your strength for yourself, not against someone.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Agressão e abuso de força",
+          "Discussões que viram violência",
+          "Castigar a si mesmo por culpa"
+        ],
+        "en": [
+          "Aggression and abuse of power",
+          "Arguments that turn violent",
+          "Punishing yourself out of guilt"
+        ]
+      },
+      "line": {
+        "pt": "“Quem fere para ter razão já perdeu.”",
+        "en": "“Hurting someone to be right is already losing.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Negativa ou neutra, depende das vizinhas",
+      "en": "Negative or neutral, depending on its neighbours"
+    },
+    "person": {
+      "pt": "Alguém competitivo, de opinião forte e muita energia física; atletas e treinadores; ou alguém ligado à espiritualidade.",
+      "en": "Someone competitive, strong-minded and full of physical energy; athletes and trainers; or someone devoted to spiritual work."
+    },
+    "pair": {
+      "pt": "Leva tensão à carta ao lado: Chicote + Casa, discussões dentro de casa.",
+      "en": "Brings tension to the card beside it: Whip + House, arguments at home."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Caboclo Boiadeiro",
+        "en": "Caboclo Boiadeiro"
+      },
+      "herbs": {
+        "pt": "ervas de descarrego; chá de dente-de-leão, alcachofra e boldo (para o baço)",
+        "en": "clearing herbs; dandelion, artichoke and boldo tea (for the spleen)"
+      },
+      "florals": {
+        "pt": "Larch (determinação)",
+        "en": "Larch (determination)"
+      }
+    }
+  }
+}

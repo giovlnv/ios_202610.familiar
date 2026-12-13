@@ -1,0 +1,498 @@
+{
+  "id": "l19",
+  "number": "19",
+  "name": {
+    "pt": "A Torre",
+    "en": "The Tower"
+  },
+  "subtitle": {
+    "pt": "Carta 19 · Seis de Espadas",
+    "en": "Card 19 · Six of Spades"
+  },
+  "intro": {
+    "pt": "A Torre se ergue alta e sozinha no alto de um morro, com uma bandeira no topo, ao lado de ruínas antigas e de uma pedra caída. É a carta das instituições e da autoridade: governo, empresas grandes, justiça, escola, hospital. Também fala de ambição, de vida longa e de recolhimento, que pode ser uma escolha ou virar isolamento.",
+    "en": "The Tower rises tall and alone on a hilltop, a flag at its top, next to old ruins and a fallen stone. It is the card of institutions and authority: government, big companies, the law, school, hospital. It also speaks of ambition, of a long life and of withdrawal, which can be a choice or turn into isolation."
+  },
+  "verse": {
+    "pt": "Esta Torre te diz que você ainda vai viver muito. Mas, se nuvens pairam ao redor, você pode perecer com muita facilidade.",
+    "en": "This Tower tells you that you will live a long time yet. But if clouds hover around it, you may very easily perish."
+  },
+  "symbols": [
+    {
+      "key": "tower",
+      "crop": {
+        "x": 0.28,
+        "y": 0.6,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Torre alta",
+        "en": "Tall tower"
+      },
+      "keywords": {
+        "pt": [
+          "Instituição",
+          "Autoridade",
+          "Estrutura"
+        ],
+        "en": [
+          "An institution",
+          "Authority",
+          "Structure"
+        ]
+      }
+    },
+    {
+      "key": "flag",
+      "crop": {
+        "x": 0.21,
+        "y": 0.41,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Bandeira no topo",
+        "en": "Flag on top"
+      },
+      "keywords": {
+        "pt": [
+          "Status",
+          "Ambição",
+          "Algo oficial"
+        ],
+        "en": [
+          "Status",
+          "Ambition",
+          "Something official"
+        ]
+      }
+    },
+    {
+      "key": "ruins",
+      "crop": {
+        "x": 0.53,
+        "y": 0.7,
+        "r": 0.12
+      },
+      "title": {
+        "pt": "Ruínas no morro",
+        "en": "Ruins on the hill"
+      },
+      "keywords": {
+        "pt": [
+          "O passado",
+          "A passagem do tempo",
+          "Longevidade"
+        ],
+        "en": [
+          "The past",
+          "The passing of time",
+          "Longevity"
+        ]
+      }
+    },
+    {
+      "key": "stone",
+      "crop": {
+        "x": 0.6,
+        "y": 0.85,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Pedra entalhada caída",
+        "en": "Fallen carved stone"
+      },
+      "keywords": {
+        "pt": [
+          "O que já caiu",
+          "Tradição",
+          "Limites"
+        ],
+        "en": [
+          "What has already fallen",
+          "Tradition",
+          "Limits"
+        ]
+      }
+    },
+    {
+      "key": "view",
+      "crop": {
+        "x": 0.83,
+        "y": 0.72,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Paisagem ao longe",
+        "en": "Landscape in the distance"
+      },
+      "keywords": {
+        "pt": [
+          "Visão do alto",
+          "Vantagem",
+          "Ou: isolamento"
+        ],
+        "en": [
+          "A view from above",
+          "An advantage",
+          "Or: isolation"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Vida longa",
+          "Com nuvens: perigo"
+        ],
+        "en": [
+          "A long life",
+          "With clouds: danger"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#A8743A",
+      "name": {
+        "pt": "Ocre",
+        "en": "Ochre"
+      },
+      "keywords": {
+        "pt": [
+          "Solidez",
+          "Tradição",
+          "Pé no chão"
+        ],
+        "en": [
+          "Solidity",
+          "Tradition",
+          "Feet on the ground"
+        ]
+      }
+    },
+    {
+      "hex": "#C8404A",
+      "name": {
+        "pt": "Vermelho",
+        "en": "Red"
+      },
+      "keywords": {
+        "pt": [
+          "Poder",
+          "Status"
+        ],
+        "en": [
+          "Power",
+          "Status"
+        ]
+      }
+    },
+    {
+      "hex": "#C9DCDA",
+      "name": {
+        "pt": "Azul claro",
+        "en": "Light blue"
+      },
+      "keywords": {
+        "pt": [
+          "Elevação",
+          "Distância"
+        ],
+        "en": [
+          "Elevation",
+          "Distance"
+        ]
+      }
+    },
+    {
+      "hex": "#7E9A3C",
+      "name": {
+        "pt": "Verde",
+        "en": "Green"
+      },
+      "keywords": {
+        "pt": [
+          "Vida",
+          "Longevidade"
+        ],
+        "en": [
+          "Life",
+          "Longevity"
+        ]
+      }
+    },
+    {
+      "hex": "#D9C27A",
+      "name": {
+        "pt": "Areia",
+        "en": "Sand"
+      },
+      "keywords": {
+        "pt": [
+          "Antiguidade",
+          "Estrutura"
+        ],
+        "en": [
+          "Age",
+          "Structure"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Torre fala de instituições, autoridade e ambição.",
+      "Ela representa o que é oficial, alto e duradouro.",
+      "O foco dela é: estrutura e limites claros."
+    ],
+    "en": [
+      "The Tower speaks of institutions, authority and ambition.",
+      "It stands for what is official, high and lasting.",
+      "Its focus: structure and clear boundaries."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Introspecção, retiro espiritual",
+          "Autoconhecimento, o eu verdadeiro",
+          "Pés no chão e olhar para o alto"
+        ],
+        "en": [
+          "Introspection, a spiritual retreat",
+          "Self-knowledge, the true self",
+          "Feet on the ground, eyes on the sky"
+        ]
+      },
+      "line": {
+        "pt": "“Às vezes eu me recolho para me ouvir melhor.”",
+        "en": "“Sometimes I withdraw to hear myself better.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Empresa grande, governo, órgão público",
+          "Cargo alto, posição de destaque",
+          "Dinheiro guardado no banco, em segurança"
+        ],
+        "en": [
+          "A big company, government, a public body",
+          "A senior role, a prominent position",
+          "Money kept safe in the bank"
+        ]
+      },
+      "line": {
+        "pt": "“Ambição precisa de alicerce.”",
+        "en": "“Ambition needs a foundation.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Regras, burocracia e hierarquia",
+          "Organização",
+          "Autoestima; às vezes, ego"
+        ],
+        "en": [
+          "Rules, red tape and hierarchy",
+          "Organisation",
+          "Self-esteem; sometimes, ego"
+        ]
+      },
+      "line": {
+        "pt": "“Limite claro também é liberdade.”",
+        "en": "“A clear boundary is freedom too.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Costas e coluna",
+          "Hospital, clínica, exames",
+          "Longevidade; ou um problema de longa duração"
+        ],
+        "en": [
+          "Back and spine",
+          "Hospital, clinic, tests",
+          "Longevity; or a long-lasting problem"
+        ]
+      },
+      "line": {
+        "pt": "“Uma coluna firme sustenta a casa inteira.”",
+        "en": "“A firm spine holds up the whole house.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Solidão",
+          "Distância emocional",
+          "Aceitar os próprios limites"
+        ],
+        "en": [
+          "Loneliness",
+          "Emotional distance",
+          "Accepting your own limits"
+        ]
+      },
+      "line": {
+        "pt": "“Estar só não precisa virar isolamento.”",
+        "en": "“Being alone doesn't have to become isolation.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Dezenove dias ou semanas",
+          "O dia 19 do mês",
+          "Demora; algo que leva tempo"
+        ],
+        "en": [
+          "Nineteen days or weeks",
+          "The 19th of the month",
+          "Delays; something that takes time"
+        ]
+      },
+      "line": {
+        "pt": "“O que é feito para durar não tem pressa.”",
+        "en": "“What's built to last isn't in a hurry.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação séria e oficial",
+          "Casamento civil, assinar papéis",
+          "Com cartas ruins: frieza, separação"
+        ],
+        "en": [
+          "A serious, official relationship",
+          "Civil marriage, signing papers",
+          "With hard cards: coldness, separation"
+        ]
+      },
+      "line": {
+        "pt": "“Oficializar é dar estrutura ao que eu sinto.”",
+        "en": "“Making it official gives structure to what I feel.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Estabeleça limites",
+          "Organize e estruture",
+          "Eleve o espírito"
+        ],
+        "en": [
+          "Set boundaries",
+          "Organise and structure",
+          "Lift your spirits"
+        ]
+      },
+      "line": {
+        "pt": "“Eu me construo andar por andar.”",
+        "en": "“I build myself floor by floor.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Isolamento",
+          "Arrogância, colocar-se acima dos outros",
+          "Burocracia, a sensação de estar preso"
+        ],
+        "en": [
+          "Isolation",
+          "Arrogance, putting yourself above others",
+          "Red tape, feeling trapped"
+        ]
+      },
+      "line": {
+        "pt": "“No alto da torre, ninguém me alcança, e eu também não alcanço ninguém.”",
+        "en": "“At the top of the tower, no one can reach me, and I can't reach anyone.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra, depende das vizinhas",
+      "en": "Neutral, depends on its neighbours"
+    },
+    "person": {
+      "pt": "Alguém ambicioso, em posição oficial ou de autoridade, como quem trabalha com a lei; uma pessoa reservada ou solitária; uma figura mais velha da família, como o pai ou o avô; ou alguém do seu passado.",
+      "en": "Someone ambitious, in an official or authority role, like someone who works in law; a reserved or solitary person; an older family figure, like a father or grandfather; or someone from your past."
+    },
+    "pair": {
+      "pt": "Torna oficial o tema da carta ao lado: Anel + Torre, casamento civil ou um acordo registrado.",
+      "en": "Makes the next card's theme official: Ring + Tower, a civil marriage or a registered agreement."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "bardana, dente-de-leão, inhame, erva-doce (limpeza interna); manjericão, alecrim (banhos energéticos); óleo de tangerina e de pitanga (prosperidade)",
+        "en": "burdock, dandelion, yam, fennel (inner cleansing); basil, rosemary (energising baths); tangerine and pitanga oil (prosperity)"
+      },
+      "florals": {
+        "pt": "Fortificata, Taraxacum",
+        "en": "Fortificata, Taraxacum"
+      }
+    }
+  }
+}

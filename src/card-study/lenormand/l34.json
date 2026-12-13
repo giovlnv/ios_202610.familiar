@@ -1,0 +1,500 @@
+{
+  "id": "l34",
+  "number": "34",
+  "name": {
+    "pt": "Os Peixes",
+    "en": "The Fish"
+  },
+  "subtitle": {
+    "pt": "Carta 34 · Rei de Ouros",
+    "en": "Card 34 · King of Diamonds"
+  },
+  "intro": {
+    "pt": "Os Peixes saltam e nadam em mar aberto, enquanto um navio passa ao longe. É a carta do dinheiro, dos negócios e da fartura: o que entra, o que circula e o que se troca. Também fala de liberdade e de trabalhar por conta própria. Na tradição brasileira, é sinal de prosperidade e de lucro que se firma.",
+    "en": "The Fish leap and swim in the open sea while a ship sails in the distance. It is the card of money, business and plenty: what comes in, what flows and what is traded. It also speaks of freedom and working for yourself. In the Brazilian tradition it is a sign of prosperity and of profit that holds."
+  },
+  "verse": {
+    "pt": "Peixes ao longe, tudo tende a dar errado; peixes por perto, você tem sorte no mar.",
+    "en": "Fish far away, and everything tends to fail; fish close by, and you have luck at sea."
+  },
+  "symbols": [
+    {
+      "key": "leaping",
+      "crop": {
+        "x": 0.62,
+        "y": 0.58,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Peixe saltando",
+        "en": "Leaping fish"
+      },
+      "keywords": {
+        "pt": [
+          "Oportunidade",
+          "Ousadia",
+          "Sair da água para crescer"
+        ],
+        "en": [
+          "Opportunity",
+          "Daring",
+          "Leaping out to grow"
+        ]
+      }
+    },
+    {
+      "key": "shoal",
+      "crop": {
+        "x": 0.47,
+        "y": 0.79,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Cardume",
+        "en": "Shoal"
+      },
+      "keywords": {
+        "pt": [
+          "Fartura",
+          "Muitos de uma coisa",
+          "Dinheiro que circula"
+        ],
+        "en": [
+          "Plenty",
+          "A lot of something",
+          "Money in circulation"
+        ]
+      }
+    },
+    {
+      "key": "ship",
+      "crop": {
+        "x": 0.37,
+        "y": 0.56,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Navio ao longe",
+        "en": "Ship in the distance"
+      },
+      "keywords": {
+        "pt": [
+          "Comércio",
+          "Importação e exportação",
+          "Negócios de longe"
+        ],
+        "en": [
+          "Trade",
+          "Import and export",
+          "Business from afar"
+        ]
+      }
+    },
+    {
+      "key": "waves",
+      "crop": {
+        "x": 0.17,
+        "y": 0.67,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Ondas",
+        "en": "Waves"
+      },
+      "keywords": {
+        "pt": [
+          "Fluxo",
+          "Seguir a corrente",
+          "Ou: altos e baixos"
+        ],
+        "en": [
+          "Flow",
+          "Going with the current",
+          "Or: ups and downs"
+        ]
+      }
+    },
+    {
+      "key": "open-sea",
+      "crop": {
+        "x": 0.8,
+        "y": 0.86,
+        "r": 0.12
+      },
+      "title": {
+        "pt": "Mar aberto",
+        "en": "Open sea"
+      },
+      "keywords": {
+        "pt": [
+          "Liberdade",
+          "Profundidade",
+          "Emoções"
+        ],
+        "en": [
+          "Freedom",
+          "Depth",
+          "Emotions"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Perto, sorte",
+          "Longe, fracasso"
+        ],
+        "en": [
+          "Close, good luck",
+          "Far, failure"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#A8D3CF",
+      "name": {
+        "pt": "Verde-água",
+        "en": "Aqua"
+      },
+      "keywords": {
+        "pt": [
+          "Fluidez",
+          "Calma",
+          "Renovação"
+        ],
+        "en": [
+          "Fluidity",
+          "Calm",
+          "Renewal"
+        ]
+      }
+    },
+    {
+      "hex": "#4D8C9A",
+      "name": {
+        "pt": "Azul-mar",
+        "en": "Sea blue"
+      },
+      "keywords": {
+        "pt": [
+          "Profundidade",
+          "Emoção"
+        ],
+        "en": [
+          "Depth",
+          "Emotion"
+        ]
+      }
+    },
+    {
+      "hex": "#D9B964",
+      "name": {
+        "pt": "Ocre dourado",
+        "en": "Golden ochre"
+      },
+      "keywords": {
+        "pt": [
+          "Riqueza",
+          "Ganho",
+          "Valor"
+        ],
+        "en": [
+          "Wealth",
+          "Gain",
+          "Value"
+        ]
+      }
+    },
+    {
+      "hex": "#B5604E",
+      "name": {
+        "pt": "Vermelho-tijolo",
+        "en": "Brick red"
+      },
+      "keywords": {
+        "pt": [
+          "Energia",
+          "Iniciativa"
+        ],
+        "en": [
+          "Energy",
+          "Initiative"
+        ]
+      }
+    },
+    {
+      "hex": "#EBD9D6",
+      "name": {
+        "pt": "Rosa claro",
+        "en": "Pale pink"
+      },
+      "keywords": {
+        "pt": [
+          "Horizonte",
+          "Possibilidades"
+        ],
+        "en": [
+          "Horizon",
+          "Possibilities"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "Os Peixes falam de dinheiro, negócios e fartura.",
+      "Eles representam o que circula, entra e se multiplica.",
+      "O foco deles é: aproveitar as oportunidades e deixar fluir."
+    ],
+    "en": [
+      "The Fish speaks of money, business and plenty.",
+      "It stands for what flows, comes in and multiplies.",
+      "Its focus: seize the opportunities and let things flow."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Fé e renovação",
+          "Limpeza com água",
+          "Seguir a intuição"
+        ],
+        "en": [
+          "Faith and renewal",
+          "Cleansing with water",
+          "Following your intuition"
+        ]
+      },
+      "line": {
+        "pt": "“A água leva o que pesa e traz o que é novo.”",
+        "en": "“Water carries off what weighs and brings what's new.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Renda, aumento, lucro",
+          "Negócio próprio, autônomo, vendas",
+          "Compras e trocas"
+        ],
+        "en": [
+          "Income, a raise, profit",
+          "Your own business, freelance, sales",
+          "Buying and trading"
+        ]
+      },
+      "line": {
+        "pt": "“O dinheiro gosta de movimento.”",
+        "en": "“Money likes to move.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Cabeça aberta a ideias",
+          "Esperteza para negociar",
+          "Adaptar-se ao novo"
+        ],
+        "en": [
+          "A mind open to ideas",
+          "A knack for deals",
+          "Adapting to the new"
+        ]
+      },
+      "line": {
+        "pt": "“Quem se adapta, nada melhor.”",
+        "en": "“Whoever adapts swims better.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Rins, bexiga e sistema urinário",
+          "Hidratação; cuidado com o álcool",
+          "Fertilidade, potência"
+        ],
+        "en": [
+          "Kidneys, bladder and urinary system",
+          "Hydration; watch the alcohol",
+          "Fertility, potency"
+        ]
+      },
+      "line": {
+        "pt": "“Beber água também é se cuidar.”",
+        "en": "“Drinking water is self-care too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Calma e tranquilidade",
+          "Sentimentos profundos",
+          "Satisfação"
+        ],
+        "en": [
+          "Calm and ease",
+          "Deep feelings",
+          "Satisfaction"
+        ]
+      },
+      "line": {
+        "pt": "“Eu deixo o que sinto fluir.”",
+        "en": "“I let what I feel flow.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Ao nascer ou ao pôr do sol",
+          "Perto da lua cheia",
+          "Pouco usada para marcar datas"
+        ],
+        "en": [
+          "At sunrise or sunset",
+          "Around the full moon",
+          "Rarely used to set dates"
+        ]
+      },
+      "line": {
+        "pt": "“A maré certa sempre volta.”",
+        "en": "“The right tide always comes back.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação que flui bem",
+          "Liberdade dentro do vínculo",
+          "Uma pessoa de posses ou generosa"
+        ],
+        "en": [
+          "A relationship that flows well",
+          "Freedom within the bond",
+          "A wealthy or generous person"
+        ]
+      },
+      "line": {
+        "pt": "“Amar também é deixar nadar.”",
+        "en": "“Loving is also letting them swim.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Aproveite as oportunidades",
+          "Seja independente",
+          "Deixe fluir"
+        ],
+        "en": [
+          "Seize the opportunities",
+          "Be independent",
+          "Let it flow"
+        ]
+      },
+      "line": {
+        "pt": "“Peixe que fica parado não come.”",
+        "en": "“A fish that stays still doesn't eat.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Gastar demais, exagero",
+          "Mesquinhez com o que se tem",
+          "Fase magra, se cai longe"
+        ],
+        "en": [
+          "Overspending, excess",
+          "Stinginess with what you have",
+          "A lean spell, when it falls far"
+        ]
+      },
+      "line": {
+        "pt": "“Fartura não é desperdício.”",
+        "en": "“Plenty isn't the same as waste.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva",
+      "en": "Positive"
+    },
+    "person": {
+      "pt": "Alguém independente e bom de negócio: empreendedor, autônomo ou uma pessoa rica; generosa, às vezes gastadora.",
+      "en": "Someone independent with a head for business: an entrepreneur, a freelancer or a wealthy person; generous, sometimes a spender."
+    },
+    "pair": {
+      "pt": "Traz dinheiro para o tema da carta ao lado: Peixes + Estrela, um ganho inesperado.",
+      "en": "Brings money to the theme of the card beside it: Fish + Stars, a windfall."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "cidreira, colônia (elevação espiritual); chá de mulungu (calmante); alfazema, elevante, rosa branca (energia)",
+        "en": "lemon balm, shell ginger (spiritual uplift); mulungu tea (calming); lavender, elevante, white rose (energy)"
+      },
+      "florals": {
+        "pt": "Chicory (medo e tristeza), Girassol",
+        "en": "Chicory (fear and sadness), Sunflower"
+      }
+    }
+  }
+}

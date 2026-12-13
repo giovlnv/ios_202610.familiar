@@ -1,0 +1,500 @@
+{
+  "id": "l17",
+  "number": "17",
+  "name": {
+    "pt": "A Cegonha",
+    "en": "The Stork"
+  },
+  "subtitle": {
+    "pt": "Carta 17 · Dama de Copas",
+    "en": "Card 17 · Queen of Hearts"
+  },
+  "intro": {
+    "pt": "A Cegonha está de pé na água rasa, apoiada numa perna só, enquanto outras cegonhas voam ao fundo. Ave que parte e volta com as estações, ela é a carta da mudança e da melhora: mudar de casa, de emprego, de fase. Também é a cegonha que traz o bebê, por isso fala de gravidez, nascimentos e projetos novos.",
+    "en": "The Stork stands in shallow water on one leg, while other storks fly in the background. A bird that leaves and returns with the seasons, it is the card of change and improvement: a new home, a new job, a new phase. It is also the stork that brings the baby, so it speaks of pregnancy, births and new projects."
+  },
+  "verse": {
+    "pt": "Esta Cegonha te diz: você não fica aqui por muito tempo. Seja para o sul, seja para o norte, com certeza você vai se mudar.",
+    "en": "This Stork tells you: you won't stay here long. Whether south or north, you will surely move away."
+  },
+  "symbols": [
+    {
+      "key": "stork",
+      "crop": {
+        "x": 0.62,
+        "y": 0.68,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Cegonha de pé",
+        "en": "Standing stork"
+      },
+      "keywords": {
+        "pt": [
+          "Mudança",
+          "Elegância",
+          "Um novo ciclo"
+        ],
+        "en": [
+          "Change",
+          "Elegance",
+          "A new cycle"
+        ]
+      }
+    },
+    {
+      "key": "leg",
+      "crop": {
+        "x": 0.57,
+        "y": 0.77,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Uma perna erguida",
+        "en": "One leg raised"
+      },
+      "keywords": {
+        "pt": [
+          "Prestes a partir",
+          "Equilíbrio",
+          "A pausa antes do passo"
+        ],
+        "en": [
+          "About to leave",
+          "Balance",
+          "The pause before the step"
+        ]
+      }
+    },
+    {
+      "key": "flight",
+      "crop": {
+        "x": 0.42,
+        "y": 0.47,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Cegonhas voando",
+        "en": "Storks in flight"
+      },
+      "keywords": {
+        "pt": [
+          "Viagem",
+          "Migração",
+          "Novidade a caminho"
+        ],
+        "en": [
+          "Travel",
+          "Migration",
+          "Something new on its way"
+        ]
+      }
+    },
+    {
+      "key": "reeds",
+      "crop": {
+        "x": 0.2,
+        "y": 0.68,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Juncos altos",
+        "en": "Tall reeds"
+      },
+      "keywords": {
+        "pt": [
+          "Fertilidade",
+          "Crescimento",
+          "Lugar de ninho"
+        ],
+        "en": [
+          "Fertility",
+          "Growth",
+          "A place to nest"
+        ]
+      }
+    },
+    {
+      "key": "water",
+      "crop": {
+        "x": 0.72,
+        "y": 0.89,
+        "r": 0.12
+      },
+      "title": {
+        "pt": "Água rasa",
+        "en": "Shallow water"
+      },
+      "keywords": {
+        "pt": [
+          "Emoções",
+          "Transição",
+          "Deixar fluir"
+        ],
+        "en": [
+          "Emotions",
+          "Transition",
+          "Letting things flow"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Mudança à vista",
+          "Sair do lugar"
+        ],
+        "en": [
+          "A move ahead",
+          "Leaving where you are"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#F2F0EA",
+      "name": {
+        "pt": "Branco",
+        "en": "White"
+      },
+      "keywords": {
+        "pt": [
+          "Pureza",
+          "Novo começo"
+        ],
+        "en": [
+          "Purity",
+          "A fresh start"
+        ]
+      }
+    },
+    {
+      "hex": "#D23A2A",
+      "name": {
+        "pt": "Vermelho",
+        "en": "Red"
+      },
+      "keywords": {
+        "pt": [
+          "Vitalidade",
+          "Movimento",
+          "Decisão"
+        ],
+        "en": [
+          "Vitality",
+          "Movement",
+          "Decision"
+        ]
+      }
+    },
+    {
+      "hex": "#B89A3A",
+      "name": {
+        "pt": "Dourado",
+        "en": "Gold"
+      },
+      "keywords": {
+        "pt": [
+          "Fertilidade",
+          "Colheita"
+        ],
+        "en": [
+          "Fertility",
+          "Harvest"
+        ]
+      }
+    },
+    {
+      "hex": "#8FB8C0",
+      "name": {
+        "pt": "Azul água",
+        "en": "Water blue"
+      },
+      "keywords": {
+        "pt": [
+          "Emoção",
+          "Fluxo",
+          "Leveza"
+        ],
+        "en": [
+          "Emotion",
+          "Flow",
+          "Lightness"
+        ]
+      }
+    },
+    {
+      "hex": "#2A2626",
+      "name": {
+        "pt": "Preto",
+        "en": "Black"
+      },
+      "keywords": {
+        "pt": [
+          "O desconhecido",
+          "Firmeza"
+        ],
+        "en": [
+          "The unknown",
+          "Steadiness"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Cegonha fala de mudança, melhora e novos começos.",
+      "Ela representa o que sai do lugar e evolui.",
+      "O foco dela é: mudar para melhor."
+    ],
+    "en": [
+      "The Stork speaks of change, improvement and new beginnings.",
+      "It stands for what moves on and grows.",
+      "Its focus: change for the better."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Evoluir para um novo nível",
+          "Renovação",
+          "Despertar a criatividade"
+        ],
+        "en": [
+          "Evolving to a new level",
+          "Renewal",
+          "Awakening creativity"
+        ]
+      },
+      "line": {
+        "pt": "“Cada fase nova pede uma versão nova de mim.”",
+        "en": "“Each new phase asks for a new version of me.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Promoção ou transferência",
+          "Projeto novo, mais tarefas",
+          "Aumento de renda"
+        ],
+        "en": [
+          "A promotion or transfer",
+          "A new project, extra duties",
+          "An income increase"
+        ]
+      },
+      "line": {
+        "pt": "“Subir também é uma forma de mudar.”",
+        "en": "“Moving up is a way of moving too.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Vontade de mudar",
+          "Planos novos",
+          "Decisões rápidas"
+        ],
+        "en": [
+          "The urge for change",
+          "New plans",
+          "Quick decisions"
+        ]
+      },
+      "line": {
+        "pt": "“Quando a cabeça muda, o resto acompanha.”",
+        "en": "“When the mind changes, the rest follows.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Pernas e mobilidade",
+          "Varizes e circulação",
+          "Melhora e recuperação; gravidez"
+        ],
+        "en": [
+          "Legs and mobility",
+          "Varicose veins and circulation",
+          "Improvement and recovery; pregnancy"
+        ]
+      },
+      "line": {
+        "pt": "“O corpo também sabe recomeçar.”",
+        "en": "“The body knows how to start over too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Expectativa boa",
+          "Inquietação",
+          "Esperança de renovação"
+        ],
+        "en": [
+          "Hopeful anticipation",
+          "Restlessness",
+          "Hope for renewal"
+        ]
+      },
+      "line": {
+        "pt": "“Inquietação também pode ser sinal de crescimento.”",
+        "en": "“Restlessness can be a sign of growth too.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Dezessete dias",
+          "O dia 17 do mês",
+          "A primavera, a troca de estação"
+        ],
+        "en": [
+          "Seventeen days",
+          "The 17th of the month",
+          "Spring, the change of season"
+        ]
+      },
+      "line": {
+        "pt": "“Tudo que migra volta na estação certa.”",
+        "en": "“Everything that migrates comes back in the right season.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Dar o próximo passo na relação",
+          "Uma mudança que a relação pede",
+          "Um bebê ou alguém novo na família"
+        ],
+        "en": [
+          "Taking the next step in the relationship",
+          "A change the relationship needs",
+          "A baby or someone new in the family"
+        ]
+      },
+      "line": {
+        "pt": "“Crescer junto também é sair do lugar.”",
+        "en": "“Growing together means moving on too.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Mude",
+          "Melhore e renove",
+          "Olhe para cima e para a frente"
+        ],
+        "en": [
+          "Change",
+          "Improve and renew",
+          "Look up and ahead"
+        ]
+      },
+      "line": {
+        "pt": "“Ninguém voa parado no mesmo lugar.”",
+        "en": "“No one flies standing still.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Nunca se contentar com o que tem",
+          "Fugir em vez de resolver",
+          "Mudança travada por cartas negativas"
+        ],
+        "en": [
+          "Never being satisfied with what you have",
+          "Running away instead of sorting things out",
+          "A change blocked by negative cards"
+        ]
+      },
+      "line": {
+        "pt": "“Mudar de lugar não muda o que eu levo comigo.”",
+        "en": "“Changing places doesn't change what I carry.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva",
+      "en": "Positive"
+    },
+    "person": {
+      "pt": "Alguém alto, elegante e refinado, sempre em busca de algo novo; ou uma pessoa desconhecida que chega para renovar as coisas.",
+      "en": "Someone tall, elegant and refined, always after something new; or a stranger who arrives to shake things up."
+    },
+    "pair": {
+      "pt": "Muda ou melhora o tema da carta ao lado: Cegonha + Casa, mudança de casa ou reforma.",
+      "en": "Changes or improves the next card's theme: Stork + House, moving house or a renovation."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "castanha-da-índia, hamamélis, arruda (para varizes e pernas)",
+        "en": "horse chestnut, witch hazel, rue (for varicose veins and legs)"
+      },
+      "florals": {
+        "pt": "Impatiens (desacelerar), Gentian (se expressar mais)",
+        "en": "Impatiens (slowing down), Gentian (expressing yourself more)"
+      }
+    }
+  }
+}

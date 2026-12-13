@@ -1,0 +1,502 @@
+{
+  "id": "l04",
+  "number": "4",
+  "name": {
+    "pt": "A Casa",
+    "en": "The House"
+  },
+  "subtitle": {
+    "pt": "Carta 4 · Rei de Copas",
+    "en": "Card 4 · King of Hearts"
+  },
+  "intro": {
+    "pt": "A Casa mostra um sobrado cercado de jardim, firme e acolhedor. É a carta do lar, da família e da segurança: onde você mora, com quem vive e o chão que te sustenta. Ela fala também de imóveis, do negócio de família e de tudo que serve de base.",
+    "en": "The House shows a two-storey home with a garden around it, solid and welcoming. It is the card of home, family and safety: where you live, who you live with and the ground that holds you up. It also speaks of property, the family business and everything that serves as a base."
+  },
+  "verse": {
+    "pt": "O sentido desta carta é: você terá muito lucro nos negócios e sorte no amor e no jogo.",
+    "en": "This card means you will have great gain in trade, and luck in love and in play."
+  },
+  "symbols": [
+    {
+      "key": "house",
+      "crop": {
+        "x": 0.47,
+        "y": 0.72,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Sobrado",
+        "en": "Two-storey house"
+      },
+      "keywords": {
+        "pt": [
+          "Lar",
+          "Família",
+          "Estrutura firme"
+        ],
+        "en": [
+          "Home",
+          "Family",
+          "A solid structure"
+        ]
+      }
+    },
+    {
+      "key": "door",
+      "crop": {
+        "x": 0.32,
+        "y": 0.83,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Porta de entrada e degraus",
+        "en": "Front door and steps"
+      },
+      "keywords": {
+        "pt": [
+          "Quem entra e quem sai",
+          "Acolhimento",
+          "Voltar para casa"
+        ],
+        "en": [
+          "Who comes in and who goes out",
+          "Welcome",
+          "Coming home"
+        ]
+      }
+    },
+    {
+      "key": "tower",
+      "crop": {
+        "x": 0.62,
+        "y": 0.66,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Torre com varanda",
+        "en": "Tower with a balcony"
+      },
+      "keywords": {
+        "pt": [
+          "Proteção",
+          "Ver quem chega",
+          "Olhar sobre a vizinhança"
+        ],
+        "en": [
+          "Protection",
+          "Seeing who's coming",
+          "A view over the neighbourhood"
+        ]
+      }
+    },
+    {
+      "key": "garden",
+      "crop": {
+        "x": 0.13,
+        "y": 0.7,
+        "r": 0.11
+      },
+      "title": {
+        "pt": "Árvores e trepadeiras",
+        "en": "Trees and climbing vines"
+      },
+      "keywords": {
+        "pt": [
+          "Raízes",
+          "Vizinhança",
+          "O ambiente em volta do lar"
+        ],
+        "en": [
+          "Roots",
+          "Neighbours",
+          "The surroundings of home"
+        ]
+      }
+    },
+    {
+      "key": "path",
+      "crop": {
+        "x": 0.22,
+        "y": 0.92,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Caminho até a porta",
+        "en": "Path to the door"
+      },
+      "keywords": {
+        "pt": [
+          "Chegada",
+          "Mudança de endereço",
+          "Rotina"
+        ],
+        "en": [
+          "Arrival",
+          "A change of address",
+          "Routine"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Lucro nos negócios",
+          "Sorte no amor e no jogo"
+        ],
+        "en": [
+          "Gain in trade",
+          "Luck in love and play"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#D8988F",
+      "name": {
+        "pt": "Rosa antigo",
+        "en": "Dusty pink"
+      },
+      "keywords": {
+        "pt": [
+          "Afeto",
+          "Aconchego",
+          "Família"
+        ],
+        "en": [
+          "Affection",
+          "Cosiness",
+          "Family"
+        ]
+      }
+    },
+    {
+      "hex": "#F1E2B6",
+      "name": {
+        "pt": "Creme",
+        "en": "Cream"
+      },
+      "keywords": {
+        "pt": [
+          "Conforto",
+          "Segurança"
+        ],
+        "en": [
+          "Comfort",
+          "Safety"
+        ]
+      }
+    },
+    {
+      "hex": "#7C9A4A",
+      "name": {
+        "pt": "Verde",
+        "en": "Green"
+      },
+      "keywords": {
+        "pt": [
+          "Vida em volta",
+          "Crescimento",
+          "Raízes"
+        ],
+        "en": [
+          "Life all around",
+          "Growth",
+          "Roots"
+        ]
+      }
+    },
+    {
+      "hex": "#BFDCDF",
+      "name": {
+        "pt": "Azul claro",
+        "en": "Light blue"
+      },
+      "keywords": {
+        "pt": [
+          "Paz",
+          "Tranquilidade"
+        ],
+        "en": [
+          "Peace",
+          "Calm"
+        ]
+      }
+    },
+    {
+      "hex": "#8A3C38",
+      "name": {
+        "pt": "Vermelho escuro",
+        "en": "Dark red"
+      },
+      "keywords": {
+        "pt": [
+          "Proteção",
+          "Privacidade",
+          "Limites"
+        ],
+        "en": [
+          "Protection",
+          "Privacy",
+          "Boundaries"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Casa fala de lar, família e segurança.",
+      "Ela representa a base onde você se apoia.",
+      "O foco dela é: cuidar do que sustenta você."
+    ],
+    "en": [
+      "The House speaks of home, family and safety.",
+      "It stands for the base you lean on.",
+      "Its focus: looking after what holds you up."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Seu espaço sagrado",
+          "Aterramento, pés no chão",
+          "Cura interior e equilíbrio"
+        ],
+        "en": [
+          "Your sacred space",
+          "Grounding, feet on the earth",
+          "Inner healing and balance"
+        ]
+      },
+      "line": {
+        "pt": "“Meu lar também mora dentro de mim.”",
+        "en": "“My home lives inside me too.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Ambiente estável e seguro",
+          "Trabalho em casa ou negócio de família",
+          "Imóveis e investimento sem risco"
+        ],
+        "en": [
+          "A stable, secure setting",
+          "Working from home or a family business",
+          "Property and low-risk investment"
+        ]
+      },
+      "line": {
+        "pt": "“Quem constrói devagar constrói para durar.”",
+        "en": "“What you build slowly is built to last.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Pensamento prático e organizado",
+          "Rotina",
+          "Pode puxar para o conservador"
+        ],
+        "en": [
+          "Practical, orderly thinking",
+          "Routine",
+          "Can lean conservative"
+        ]
+      },
+      "line": {
+        "pt": "“Uma mente arrumada é uma casa em ordem.”",
+        "en": "“A tidy mind is a house in order.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "O corpo como um todo",
+          "Ossos e esqueleto",
+          "Descanso, ficar em casa"
+        ],
+        "en": [
+          "The body as a whole",
+          "Bones and skeleton",
+          "Rest, staying home"
+        ]
+      },
+      "line": {
+        "pt": "“O corpo é a primeira casa que eu habito.”",
+        "en": "“My body is the first house I live in.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Segurança",
+          "Pertencimento",
+          "Conforto e aconchego"
+        ],
+        "en": [
+          "Security",
+          "Belonging",
+          "Comfort and cosiness"
+        ]
+      },
+      "line": {
+        "pt": "“Estar em casa é poder baixar a guarda.”",
+        "en": "“Being home means I can let my guard down.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Um pouco lento",
+          "Quatro dias, semanas ou meses",
+          "Abril; o dia 4 do mês"
+        ],
+        "en": [
+          "A little slow",
+          "Four days, weeks or months",
+          "April; the 4th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“A Casa não tem pressa: ela se assenta.”",
+        "en": "“The House isn't in a hurry: it settles.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação estável e segura",
+          "Formar família, morar junto",
+          "Parentes e quem divide o teto com você"
+        ],
+        "en": [
+          "A steady, secure relationship",
+          "Starting a family, moving in together",
+          "Relatives and whoever shares your roof"
+        ]
+      },
+      "line": {
+        "pt": "“Família é quem cuida do lugar para onde a gente volta.”",
+        "en": "“Family is whoever looks after the place we come back to.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Firme os pés",
+          "Crie uma base",
+          "Fique com o que você conhece"
+        ],
+        "en": [
+          "Stand your ground",
+          "Build a foundation",
+          "Stick with what you know"
+        ]
+      },
+      "line": {
+        "pt": "“Casa firme começa pelo chão.”",
+        "en": "“A solid house starts at the ground.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Acomodação",
+          "Medo de sair da zona de conforto",
+          "Problemas escondidos em casa ou na vizinhança"
+        ],
+        "en": [
+          "Getting too comfortable",
+          "Fear of leaving your comfort zone",
+          "Hidden trouble at home or next door"
+        ]
+      },
+      "line": {
+        "pt": "“Casa segura não é casa trancada.”",
+        "en": "“A safe house isn't a locked one.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva, mas as vizinhas mostram o estado da casa",
+      "en": "Positive, but its neighbours show what state the house is in"
+    },
+    "person": {
+      "pt": "Alguém protetor, caseiro e confiável, muitas vezes mais velho, que cuida da família; um parente.",
+      "en": "Someone protective, home-loving and reliable, often older, who looks after the family; a relative."
+    },
+    "pair": {
+      "pt": "Mostra o que acontece em casa ou na família: Casa + Pássaros, morar junto ou dividir a casa.",
+      "en": "Shows what is going on at home or in the family: House + Birds, living together or sharing a home."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "melissa, maracujá, passiflora (calmantes)",
+        "en": "lemon balm, passion fruit, passionflower (calming)"
+      },
+      "florals": {
+        "pt": "Mimulus (medos)",
+        "en": "Mimulus (fears)"
+      }
+    }
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "id": "l30",
+  "number": "30",
+  "name": {
+    "pt": "Os Lírios",
+    "en": "The Lilies"
+  },
+  "subtitle": {
+    "pt": "Carta 30 · Rei de Espadas",
+    "en": "Card 30 · King of Spades"
+  },
+  "intro": {
+    "pt": "Os Lírios mostram um galho de lírios brancos em flor, com botões ainda fechados. É a carta da paz, da maturidade e da experiência: o que leva tempo para amadurecer e por isso dura. Também fala de família, intimidade e pessoas mais velhas; as cartas ao lado mostram se essa calma é serenidade ou uma espera longa.",
+    "en": "The Lilies show a branch of white lilies in bloom, with buds still closed. It is the card of peace, maturity and experience: what takes time to ripen and lasts because of it. It also speaks of family, intimacy and older people; the cards beside it show whether that calm is serenity or a long wait."
+  },
+  "verse": {
+    "pt": "Lírios acima de você: a virtude é o seu enfeite. Lírios a seus pés: um passo em falso acontece fácil.",
+    "en": "Lilies above you: virtue is your adornment. Lilies at your feet: a misstep comes easily."
+  },
+  "symbols": [
+    {
+      "key": "lilies",
+      "crop": {
+        "x": 0.56,
+        "y": 0.68,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Lírios abertos",
+        "en": "Open lilies"
+      },
+      "keywords": {
+        "pt": [
+          "Paz",
+          "Pureza",
+          "Maturidade"
+        ],
+        "en": [
+          "Peace",
+          "Purity",
+          "Maturity"
+        ]
+      }
+    },
+    {
+      "key": "buds",
+      "crop": {
+        "x": 0.72,
+        "y": 0.5,
+        "r": 0.09
+      },
+      "title": {
+        "pt": "Botões fechados",
+        "en": "Closed buds"
+      },
+      "keywords": {
+        "pt": [
+          "O que ainda vai amadurecer",
+          "Gestação",
+          "Paciência"
+        ],
+        "en": [
+          "What has yet to ripen",
+          "Gestation",
+          "Patience"
+        ]
+      }
+    },
+    {
+      "key": "heart",
+      "crop": {
+        "x": 0.68,
+        "y": 0.68,
+        "r": 0.04
+      },
+      "title": {
+        "pt": "Miolo vermelho",
+        "en": "Red flower centre"
+      },
+      "keywords": {
+        "pt": [
+          "Intimidade",
+          "Sensualidade",
+          "Vida por baixo da calma"
+        ],
+        "en": [
+          "Intimacy",
+          "Sensuality",
+          "Life beneath the calm"
+        ]
+      }
+    },
+    {
+      "key": "stem",
+      "crop": {
+        "x": 0.32,
+        "y": 0.85,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Haste longa",
+        "en": "Long stem"
+      },
+      "keywords": {
+        "pt": [
+          "Raízes, linhagem",
+          "Tradição",
+          "Algo que dura"
+        ],
+        "en": [
+          "Roots, lineage",
+          "Tradition",
+          "Something that lasts"
+        ]
+      }
+    },
+    {
+      "key": "sprigs",
+      "crop": {
+        "x": 0.27,
+        "y": 0.6,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Ramos finos",
+        "en": "Fine sprigs"
+      },
+      "keywords": {
+        "pt": [
+          "Família",
+          "Crescimento lento",
+          "Delicadeza"
+        ],
+        "en": [
+          "Family",
+          "Slow growth",
+          "Gentleness"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Virtude",
+          "Cuidado com o passo em falso"
+        ],
+        "en": [
+          "Virtue",
+          "Watch for a misstep"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#F4F0E8",
+      "name": {
+        "pt": "Branco",
+        "en": "White"
+      },
+      "keywords": {
+        "pt": [
+          "Pureza",
+          "Paz",
+          "Serenidade"
+        ],
+        "en": [
+          "Purity",
+          "Peace",
+          "Serenity"
+        ]
+      }
+    },
+    {
+      "hex": "#8C6A80",
+      "name": {
+        "pt": "Lilás acinzentado",
+        "en": "Greyish lilac"
+      },
+      "keywords": {
+        "pt": [
+          "Maturidade",
+          "Espiritualidade"
+        ],
+        "en": [
+          "Maturity",
+          "Spirituality"
+        ]
+      }
+    },
+    {
+      "hex": "#B5C46A",
+      "name": {
+        "pt": "Verde claro",
+        "en": "Light green"
+      },
+      "keywords": {
+        "pt": [
+          "Família",
+          "Crescimento lento"
+        ],
+        "en": [
+          "Family",
+          "Slow growth"
+        ]
+      }
+    },
+    {
+      "hex": "#E8D45A",
+      "name": {
+        "pt": "Amarelo",
+        "en": "Yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Alegria tranquila",
+          "Sabedoria"
+        ],
+        "en": [
+          "Quiet joy",
+          "Wisdom"
+        ]
+      }
+    },
+    {
+      "hex": "#7A3A2E",
+      "name": {
+        "pt": "Marrom avermelhado",
+        "en": "Reddish brown"
+      },
+      "keywords": {
+        "pt": [
+          "Raízes",
+          "Tradição"
+        ],
+        "en": [
+          "Roots",
+          "Tradition"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "Os Lírios falam de paz, maturidade e família.",
+      "Eles representam o que amadurece com o tempo.",
+      "O foco deles é: calma, experiência e paciência."
+    ],
+    "en": [
+      "The Lilies speak of peace, maturity and family.",
+      "They stand for what ripens with time.",
+      "Their focus: calm, experience and patience."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Paz interior",
+          "Meditação e retiro",
+          "Sabedoria que vem com o tempo"
+        ],
+        "en": [
+          "Inner peace",
+          "Meditation and retreat",
+          "Wisdom that comes with time"
+        ]
+      },
+      "line": {
+        "pt": "“A calma também é uma resposta.”",
+        "en": "“Calm is an answer too.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Estabilidade e tempo de casa",
+          "Aposentadoria e investimentos de longo prazo",
+          "Ambiente de trabalho sério e respeitado"
+        ],
+        "en": [
+          "Stability and seniority",
+          "Retirement and long-term investments",
+          "A serious, respected workplace"
+        ]
+      },
+      "line": {
+        "pt": "“O que cresce devagar cresce firme.”",
+        "en": "“What grows slowly grows strong.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Maturidade",
+          "Pensar antes de agir",
+          "Ouvir quem tem experiência"
+        ],
+        "en": [
+          "Maturity",
+          "Thinking before acting",
+          "Listening to experience"
+        ]
+      },
+      "line": {
+        "pt": "“Nem toda decisão precisa ser tomada hoje.”",
+        "en": "“Not every decision has to be made today.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Saúde sexual e reprodutiva",
+          "Tratamento ou recuperação longos",
+          "Visão, audição e o desgaste da idade"
+        ],
+        "en": [
+          "Sexual and reproductive health",
+          "A long treatment or recovery",
+          "Sight, hearing and the wear of age"
+        ]
+      },
+      "line": {
+        "pt": "“O corpo também pede tempo para se refazer.”",
+        "en": "“The body needs time to mend too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Serenidade",
+          "Satisfação com o que foi construído",
+          "Alívio depois da tensão"
+        ],
+        "en": [
+          "Serenity",
+          "Satisfaction with what you've built",
+          "Relief after tension"
+        ]
+      },
+      "line": {
+        "pt": "“Respirar fundo já é um começo.”",
+        "en": "“A deep breath is already a start.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Devagar, muito tempo",
+          "Inverno",
+          "O dia 30 do mês"
+        ],
+        "en": [
+          "Slowly, a long time",
+          "Winter",
+          "The 30th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Os Lírios não têm pressa.”",
+        "en": "“The Lilies are in no hurry.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação madura e sincera",
+          "Família, filhos e irmãos",
+          "Intimidade e vida sexual"
+        ],
+        "en": [
+          "A mature, sincere relationship",
+          "Family, children and siblings",
+          "Intimacy and sex life"
+        ]
+      },
+      "line": {
+        "pt": "“Amor maduro é o que fica.”",
+        "en": "“Mature love is the love that stays.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Tenha paciência",
+          "Respeite quem tem mais experiência",
+          "Pense no longo prazo"
+        ],
+        "en": [
+          "Be patient",
+          "Respect those with more experience",
+          "Think long term"
+        ]
+      },
+      "line": {
+        "pt": "“Deixe amadurecer.”",
+        "en": "“Let it ripen.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Demora e espera longa",
+          "Rigidez, apego ao jeito antigo",
+          "Reputação manchada (Lírios abaixo da carta da pessoa)"
+        ],
+        "en": [
+          "Delays and a long wait",
+          "Rigidity, clinging to old ways",
+          "A stained reputation (Lilies below the person card)"
+        ]
+      },
+      "line": {
+        "pt": "“Esperar não é o mesmo que parar.”",
+        "en": "“Waiting isn't the same as stopping.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra, puxa para o positivo",
+      "en": "Neutral, leaning positive"
+    },
+    "person": {
+      "pt": "Uma pessoa mais velha e experiente, que orienta ou protege; alguém de referência na família.",
+      "en": "An older, experienced person who guides or protects; a family elder."
+    },
+    "pair": {
+      "pt": "Acalma a carta ao lado: Lírios + Estrela, um descanso tranquilo e noites serenas.",
+      "en": "Calms the card beside it: Lilies + Stars, a restful break and peaceful nights."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Oxum",
+        "en": "Oxum"
+      },
+      "herbs": {
+        "pt": "melissa",
+        "en": "lemon balm"
+      },
+      "florals": {
+        "pt": "Water Violet (solidariedade)",
+        "en": "Water Violet (solidarity)"
+      }
+    }
+  }
+}

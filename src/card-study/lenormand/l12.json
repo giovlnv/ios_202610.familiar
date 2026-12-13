@@ -1,0 +1,485 @@
+{
+  "id": "l12",
+  "number": "12",
+  "name": {
+    "pt": "Os Pássaros",
+    "en": "The Birds"
+  },
+  "subtitle": {
+    "pt": "Carta 12 · Sete de Ouros",
+    "en": "Card 12 · Seven of Diamonds"
+  },
+  "intro": {
+    "pt": "Os Pássaros mostram duas aves junto a um ninho: uma pousada, outra chegando com um raminho no bico. É a carta da conversa, das mensagens e dos encontros rápidos: telefonemas, papos, namoro, fofoca. No baralho antigo também anunciava pequenas preocupações, que passam logo.",
+    "en": "The Birds show two birds by a nest: one perched, the other arriving with a twig in its beak. It is the card of talk, messages and brief meetings: phone calls, chats, dating, gossip. In the old deck it also foretold small worries that soon pass."
+  },
+  "verse": {
+    "pt": "Ah, os passarinhos anunciam preocupação e esforço; mas não tenha medo: isso não dura nada.",
+    "en": "Ah, the little birds mean worry and toil; but don't be afraid: it won't last long at all."
+  },
+  "symbols": [
+    {
+      "key": "flying-bird",
+      "crop": {
+        "x": 0.61,
+        "y": 0.52,
+        "r": 0.16
+      },
+      "title": {
+        "pt": "Pássaro em voo",
+        "en": "Bird in flight"
+      },
+      "keywords": {
+        "pt": [
+          "Notícia chegando",
+          "Telefonema, mensagem",
+          "Agitação"
+        ],
+        "en": [
+          "News arriving",
+          "A call, a message",
+          "Restlessness"
+        ]
+      }
+    },
+    {
+      "key": "perched-bird",
+      "crop": {
+        "x": 0.34,
+        "y": 0.66,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Pássaro pousado",
+        "en": "Perched bird"
+      },
+      "keywords": {
+        "pt": [
+          "Quem escuta",
+          "Espera",
+          "O casal"
+        ],
+        "en": [
+          "The one listening",
+          "Waiting",
+          "The couple"
+        ]
+      }
+    },
+    {
+      "key": "twig",
+      "crop": {
+        "x": 0.63,
+        "y": 0.64,
+        "r": 0.05
+      },
+      "title": {
+        "pt": "Raminho no bico",
+        "en": "Twig in the beak"
+      },
+      "keywords": {
+        "pt": [
+          "Construir aos poucos",
+          "Cuidar do ninho",
+          "Pequenas trocas do dia a dia"
+        ],
+        "en": [
+          "Building bit by bit",
+          "Tending the nest",
+          "Small everyday exchanges"
+        ]
+      }
+    },
+    {
+      "key": "nest",
+      "crop": {
+        "x": 0.55,
+        "y": 0.72,
+        "r": 0.13
+      },
+      "title": {
+        "pt": "Ninho",
+        "en": "Nest"
+      },
+      "keywords": {
+        "pt": [
+          "Casal, namoro",
+          "Lar em construção",
+          "Intimidade"
+        ],
+        "en": [
+          "A couple, dating",
+          "A home in the making",
+          "Intimacy"
+        ]
+      }
+    },
+    {
+      "key": "leaves",
+      "crop": {
+        "x": 0.2,
+        "y": 0.81,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Galho com folhas",
+        "en": "Leafy branch"
+      },
+      "keywords": {
+        "pt": [
+          "Encontros ao ar livre",
+          "Pequenos passeios",
+          "A vida seguindo"
+        ],
+        "en": [
+          "Meeting outdoors",
+          "Little outings",
+          "Life going on"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Preocupações passageiras",
+          "Não ter medo"
+        ],
+        "en": [
+          "Passing worries",
+          "No need to be afraid"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#D6D3CF",
+      "name": {
+        "pt": "Cinza-claro",
+        "en": "Light grey"
+      },
+      "keywords": {
+        "pt": [
+          "Leveza",
+          "Paz",
+          "Conversa tranquila"
+        ],
+        "en": [
+          "Lightness",
+          "Peace",
+          "A calm talk"
+        ]
+      }
+    },
+    {
+      "hex": "#7A4B30",
+      "name": {
+        "pt": "Marrom",
+        "en": "Brown"
+      },
+      "keywords": {
+        "pt": [
+          "Ninho",
+          "Lar",
+          "Segurança"
+        ],
+        "en": [
+          "Nest",
+          "Home",
+          "Safety"
+        ]
+      }
+    },
+    {
+      "hex": "#B4C24E",
+      "name": {
+        "pt": "Verde-amarelado",
+        "en": "Yellow-green"
+      },
+      "keywords": {
+        "pt": [
+          "Frescor",
+          "Novidade"
+        ],
+        "en": [
+          "Freshness",
+          "Something new"
+        ]
+      }
+    },
+    {
+      "hex": "#D7E4E7",
+      "name": {
+        "pt": "Azul-claro",
+        "en": "Light blue"
+      },
+      "keywords": {
+        "pt": [
+          "Ar",
+          "Comunicação",
+          "Céu aberto"
+        ],
+        "en": [
+          "Air",
+          "Communication",
+          "Open sky"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "Os Pássaros falam de conversas, mensagens e encontros.",
+      "Eles representam tudo que se diz e se escuta.",
+      "O foco deles é: falar com leveza e escutar com atenção."
+    ],
+    "en": [
+      "The Birds speak of conversations, messages and meetings.",
+      "They stand for everything said and heard.",
+      "Their focus: speak lightly and listen closely."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Contato com guias e com o eu superior",
+          "Respirar e se acalmar",
+          "Cantar, rezar, entoar"
+        ],
+        "en": [
+          "Contact with guides and your higher self",
+          "Breathing and calming down",
+          "Singing, praying, chanting"
+        ]
+      },
+      "line": {
+        "pt": "“O céu também responde quando a gente fala.”",
+        "en": "“The sky answers too when we speak.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Reunião, entrevista ou negociação",
+          "Vendas, contatos e parcerias",
+          "Dinheiro que vai e vem"
+        ],
+        "en": [
+          "A meeting, interview or negotiation",
+          "Sales, contacts and partnerships",
+          "Money that comes and goes"
+        ]
+      },
+      "line": {
+        "pt": "“Uma boa conversa abre portas.”",
+        "en": "“A good conversation opens doors.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Pensamentos agitados",
+          "Muita informação ao mesmo tempo",
+          "Instinto rápido"
+        ],
+        "en": [
+          "Restless thoughts",
+          "Too much information at once",
+          "Quick instincts"
+        ]
+      },
+      "line": {
+        "pt": "“Nem todo barulho na cabeça é aviso.”",
+        "en": "“Not every noise in your head is a warning.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Garganta, voz e cordas vocais",
+          "Olhos",
+          "Ansiedade e nervosismo"
+        ],
+        "en": [
+          "Throat, voice and vocal cords",
+          "Eyes",
+          "Anxiety and nerves"
+        ]
+      },
+      "line": {
+        "pt": "“Respire fundo antes de responder.”",
+        "en": "“Take a deep breath before you answer.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Nervosismo e pequenas preocupações",
+          "Frio na barriga",
+          "Alegria leve, romantismo"
+        ],
+        "en": [
+          "Nerves and small worries",
+          "Butterflies in the stomach",
+          "Light joy, romance"
+        ]
+      },
+      "line": {
+        "pt": "“A preocupação passa; o carinho fica.”",
+        "en": "“Worry passes; affection stays.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Logo, mas por pouco tempo",
+          "Doze dias, doze semanas ou um ano",
+          "Dezembro; o dia 12 do mês"
+        ],
+        "en": [
+          "Soon, but briefly",
+          "Twelve days, twelve weeks or a year",
+          "December; the 12th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Passarinho não pousa por muito tempo.”",
+        "en": "“A bird never perches for long.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Namoro, paquera, encontro",
+          "Conversa íntima, a ligação esperada",
+          "Fofoca, com cartas difíceis"
+        ],
+        "en": [
+          "Dating, flirting, a date",
+          "An intimate talk, the call you were waiting for",
+          "Gossip, with difficult cards"
+        ]
+      },
+      "line": {
+        "pt": "“Amor também se constrói conversando.”",
+        "en": "“Love is built through talking too.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Fale o que pensa",
+          "Faça aquela ligação",
+          "Confie na primeira impressão"
+        ],
+        "en": [
+          "Say what you think",
+          "Make that call",
+          "Trust your first impression"
+        ]
+      },
+      "line": {
+        "pt": "“Quem fala com leveza é ouvido.”",
+        "en": "“Speak lightly and you'll be heard.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Fofoca e falatório",
+          "Estresse e agitação",
+          "Ruído que distrai do essencial"
+        ],
+        "en": [
+          "Gossip and chatter",
+          "Stress and agitation",
+          "Noise that pulls you from what matters"
+        ]
+      },
+      "line": {
+        "pt": "“Antes de passar adiante, pergunte se é verdade.”",
+        "en": "“Before passing it on, ask if it's true.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra, depende das vizinhas",
+      "en": "Neutral, depends on its neighbours"
+    },
+    "person": {
+      "pt": "Alguém comunicativo e falante; vendedores, negociadores e quem trabalha com voz, mídia ou atendimento.",
+      "en": "Someone chatty and articulate; salespeople, negotiators and people who work with voice, media or customer contact."
+    },
+    "pair": {
+      "pt": "Traz conversa ou notícia sobre o tema vizinho: Criança + Pássaros, notícia de uma gravidez ou sobre uma criança.",
+      "en": "Brings talk or news about the neighbouring theme: Child + Birds, news of a pregnancy or about a child."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "alecrim, alevante e flor de girassol (ervas energéticas)",
+        "en": "rosemary, alevante and sunflower (energising herbs)"
+      },
+      "florals": {
+        "pt": "Pine (alegria de viver)",
+        "en": "Pine (joy in living)"
+      }
+    }
+  }
+}

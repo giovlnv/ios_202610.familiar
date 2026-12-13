@@ -1,0 +1,504 @@
+{
+  "id": "l24",
+  "number": "24",
+  "name": {
+    "pt": "O Coração",
+    "en": "The Heart"
+  },
+  "subtitle": {
+    "pt": "Carta 24 · Valete de Copas",
+    "en": "Card 24 · Jack of Hearts"
+  },
+  "intro": {
+    "pt": "O Coração é um grande coração vermelho cercado de rosas e folhas. É a carta do amor em todas as formas: paixão, amizade, carinho de família, compaixão e também o amor por aquilo que você faz. Traz alegria e calor para a leitura, mas fala de sentimento, não de compromisso; para saber se o amor fica, olhe as cartas ao lado.",
+    "en": "The Heart is a big red heart surrounded by roses and leaves. It is the card of love in all its forms: passion, friendship, family affection, compassion and also love for what you do. It brings joy and warmth to the reading, but it speaks of feeling, not commitment; to know whether the love will last, look at the cards beside it."
+  },
+  "verse": {
+    "pt": "O coração mostra, em todo tempo, só sorte e alegria, harmonia e felicidade para quem está apaixonado.",
+    "en": "The heart shows, at all times, only luck and joy, harmony and bliss for people in love."
+  },
+  "symbols": [
+    {
+      "key": "heart",
+      "crop": {
+        "x": 0.5,
+        "y": 0.64,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Coração vermelho",
+        "en": "Red heart"
+      },
+      "keywords": {
+        "pt": [
+          "Amor",
+          "Paixão",
+          "Sentimento verdadeiro"
+        ],
+        "en": [
+          "Love",
+          "Passion",
+          "True feeling"
+        ]
+      }
+    },
+    {
+      "key": "rose",
+      "crop": {
+        "x": 0.31,
+        "y": 0.56,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Rosa em botão",
+        "en": "Rose in bud"
+      },
+      "keywords": {
+        "pt": [
+          "Amor que começa",
+          "Romance",
+          "Delicadeza"
+        ],
+        "en": [
+          "Love beginning",
+          "Romance",
+          "Tenderness"
+        ]
+      }
+    },
+    {
+      "key": "bloom",
+      "crop": {
+        "x": 0.72,
+        "y": 0.76,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Rosa aberta",
+        "en": "Open rose"
+      },
+      "keywords": {
+        "pt": [
+          "Amor que floresce",
+          "Plenitude",
+          "Beleza"
+        ],
+        "en": [
+          "Love in bloom",
+          "Fulfilment",
+          "Beauty"
+        ]
+      }
+    },
+    {
+      "key": "thorns",
+      "crop": {
+        "x": 0.43,
+        "y": 0.84,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Caule com espinhos",
+        "en": "Thorny stem"
+      },
+      "keywords": {
+        "pt": [
+          "O amor também fere",
+          "Cuidado com o coração",
+          "Raízes do sentimento"
+        ],
+        "en": [
+          "Love can hurt too",
+          "Handle the heart with care",
+          "The roots of feeling"
+        ]
+      }
+    },
+    {
+      "key": "flowers",
+      "crop": {
+        "x": 0.75,
+        "y": 0.61,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Florzinhas brancas",
+        "en": "Little white flowers"
+      },
+      "keywords": {
+        "pt": [
+          "Ternura",
+          "Lembrança",
+          "Amizade"
+        ],
+        "en": [
+          "Tenderness",
+          "Remembrance",
+          "Friendship"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.21,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Sorte e alegria",
+          "Felicidade para quem ama"
+        ],
+        "en": [
+          "Luck and joy",
+          "Bliss for those in love"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#BF4658",
+      "name": {
+        "pt": "Vermelho rosado",
+        "en": "Rose red"
+      },
+      "keywords": {
+        "pt": [
+          "Paixão",
+          "Amor",
+          "Vida pulsando"
+        ],
+        "en": [
+          "Passion",
+          "Love",
+          "Life pulsing"
+        ]
+      }
+    },
+    {
+      "hex": "#E8935A",
+      "name": {
+        "pt": "Laranja",
+        "en": "Orange"
+      },
+      "keywords": {
+        "pt": [
+          "Calor",
+          "Alegria",
+          "Generosidade"
+        ],
+        "en": [
+          "Warmth",
+          "Joy",
+          "Generosity"
+        ]
+      }
+    },
+    {
+      "hex": "#D98C9C",
+      "name": {
+        "pt": "Rosa",
+        "en": "Pink"
+      },
+      "keywords": {
+        "pt": [
+          "Carinho",
+          "Ternura",
+          "Amor-próprio"
+        ],
+        "en": [
+          "Affection",
+          "Tenderness",
+          "Self-love"
+        ]
+      }
+    },
+    {
+      "hex": "#9DB65C",
+      "name": {
+        "pt": "Verde folha",
+        "en": "Leaf green"
+      },
+      "keywords": {
+        "pt": [
+          "Chakra do coração",
+          "Cura",
+          "Crescimento"
+        ],
+        "en": [
+          "The heart chakra",
+          "Healing",
+          "Growth"
+        ]
+      }
+    },
+    {
+      "hex": "#CFE5E2",
+      "name": {
+        "pt": "Azul-água",
+        "en": "Pale aqua"
+      },
+      "keywords": {
+        "pt": [
+          "Paz",
+          "Harmonia"
+        ],
+        "en": [
+          "Peace",
+          "Harmony"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Coração fala de amor, carinho e alegria.",
+      "Ele representa o que você sente e aquilo que você ama.",
+      "O foco dele é: deixe o coração guiar, mas olhe ao redor."
+    ],
+    "en": [
+      "The Heart speaks of love, affection and joy.",
+      "It stands for what you feel and what you love.",
+      "Its focus: let your heart lead, but look around you."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Amor incondicional",
+          "Chakra do coração",
+          "Perdoar, agradecer, compartilhar"
+        ],
+        "en": [
+          "Unconditional love",
+          "The heart chakra",
+          "Forgiving, thanking, sharing"
+        ]
+      },
+      "line": {
+        "pt": "“O amor começa em mim e transborda.”",
+        "en": "“Love starts in me and overflows.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Trabalhar com o que ama",
+          "Ambiente acolhedor, esforço reconhecido",
+          "Dinheiro equilibrado; generosidade e doações"
+        ],
+        "en": [
+          "Working at what you love",
+          "A warm workplace, effort recognised",
+          "Balanced finances; generosity and giving"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu faço com amor rende mais.”",
+        "en": "“What I do with love goes further.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Pensar com o coração",
+          "Discernir o que é importante para você",
+          "Empatia"
+        ],
+        "en": [
+          "Thinking with your heart",
+          "Sensing what really matters to you",
+          "Empathy"
+        ]
+      },
+      "line": {
+        "pt": "“A razão também precisa de coração.”",
+        "en": "“Reason needs a heart too.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "O coração e as artérias",
+          "Circulação e pressão",
+          "Cuidar do corpo com carinho"
+        ],
+        "en": [
+          "The heart and arteries",
+          "Circulation and blood pressure",
+          "Treating your body with kindness"
+        ]
+      },
+      "line": {
+        "pt": "“Meu coração bate por mim também.”",
+        "en": "“My heart beats for me too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Paixão, encantamento",
+          "Alegria e satisfação",
+          "Receber amor"
+        ],
+        "en": [
+          "Passion, enchantment",
+          "Joy and contentment",
+          "Receiving love"
+        ]
+      },
+      "line": {
+        "pt": "“Sentir é o meu jeito de estar no mundo.”",
+        "en": "“Feeling is my way of being in the world.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "O dia 24 do mês",
+          "Primavera e verão",
+          "Quando o coração estiver pronto"
+        ],
+        "en": [
+          "The 24th of the month",
+          "Spring and summer",
+          "When the heart is ready"
+        ]
+      },
+      "line": {
+        "pt": "“O amor chega na estação dele.”",
+        "en": "“Love arrives in its own season.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Romance novo ou paixão renovada",
+          "Amor de família e de amigos",
+          "Para firmar: veja o Anel e a Âncora"
+        ],
+        "en": [
+          "A new romance or rekindled passion",
+          "Love of family and friends",
+          "For commitment: look for the Ring and the Anchor"
+        ]
+      },
+      "line": {
+        "pt": "“Amar é escolher cuidar.”",
+        "en": "“To love is to choose to care.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Siga a sua paixão",
+          "Abra o coração",
+          "Espalhe alegria"
+        ],
+        "en": [
+          "Follow your passion",
+          "Open your heart",
+          "Spread joy"
+        ]
+      },
+      "line": {
+        "pt": "“Quando eu falo com o coração, eu chego mais longe.”",
+        "en": "“When I speak from the heart, I reach further.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Sentimento sem compromisso",
+          "Visão distorcida do amor",
+          "Decepção quando há cartas negativas por perto"
+        ],
+        "en": [
+          "Feeling without commitment",
+          "A distorted view of love",
+          "Disappointment when negative cards are near"
+        ]
+      },
+      "line": {
+        "pt": "“Nem todo coração aberto é um coração seguro.”",
+        "en": "“Not every open heart is a safe one.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva",
+      "en": "Positive"
+    },
+    "person": {
+      "pt": "Alguém generoso, caloroso e romântico; uma pessoa de coração grande, sensível e solidária.",
+      "en": "Someone generous, warm and romantic; a big-hearted, sensitive and caring person."
+    },
+    "pair": {
+      "pt": "Mostra o que você ama ou sente: Coração + Casa, amor pelo lar e pela família.",
+      "en": "Shows what you love or feel: Heart + House, love for home and family."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "ylang-ylang (essência, para o coração), rosa vermelha, lírio, artemísia, melissa, manjericão, açafrão, lavanda",
+        "en": "ylang-ylang (essence, for the heart), red rose, lily, mugwort, lemon balm, basil, saffron, lavender"
+      },
+      "florals": {
+        "pt": "Star of Bethlehem (liberar traumas antigos)",
+        "en": "Star of Bethlehem (releasing old traumas)"
+      }
+    }
+  }
+}

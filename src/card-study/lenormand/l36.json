@@ -1,0 +1,480 @@
+{
+  "id": "l36",
+  "number": "36",
+  "name": {
+    "pt": "A Cruz",
+    "en": "The Cross"
+  },
+  "subtitle": {
+    "pt": "Carta 36 · Seis de Paus",
+    "en": "Card 36 · Six of Clubs"
+  },
+  "intro": {
+    "pt": "A Cruz fecha o baralho: uma cruz dourada, enfeitada com pedras vermelhas, sozinha sobre um fundo claro. É a carta do peso, da prova e do sofrimento, a cruz que cada um carrega. Também fala de fé e religião. Na tradição brasileira, ligada aos Pretos Velhos, ela promete que o obstáculo será vencido, mas pede paciência, humildade e alguma renúncia pelo caminho.",
+    "en": "The Cross closes the deck: a golden cross set with red stones, alone on a pale background. It is the card of burdens, trials and suffering, the cross each of us carries. It also speaks of faith and religion. In the Brazilian tradition, linked to the Pretos Velhos, it promises the obstacle will be overcome, but asks for patience, humility and some sacrifice along the way."
+  },
+  "verse": {
+    "pt": "A Cruz sempre mostra que sofrimentos se aproximam; mas, se ela estiver perto de você, a dor será breve.",
+    "en": "The Cross always shows that suffering is drawing near; but if it lies close to you, the pain will be short."
+  },
+  "symbols": [
+    {
+      "key": "cross",
+      "crop": {
+        "x": 0.5,
+        "y": 0.68,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Cruz dourada",
+        "en": "Golden cross"
+      },
+      "keywords": {
+        "pt": [
+          "Fé",
+          "Prova",
+          "O peso que se carrega"
+        ],
+        "en": [
+          "Faith",
+          "A trial",
+          "The weight you carry"
+        ]
+      }
+    },
+    {
+      "key": "jewel",
+      "crop": {
+        "x": 0.5,
+        "y": 0.63,
+        "r": 0.05
+      },
+      "title": {
+        "pt": "Pedra vermelha no centro",
+        "en": "Red stone at the centre"
+      },
+      "keywords": {
+        "pt": [
+          "O coração da questão",
+          "Dor",
+          "Algo precioso em jogo"
+        ],
+        "en": [
+          "The heart of the matter",
+          "Pain",
+          "Something precious at stake"
+        ]
+      }
+    },
+    {
+      "key": "ends",
+      "crop": {
+        "x": 0.73,
+        "y": 0.63,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Pontas em trevo",
+        "en": "Trefoil ends"
+      },
+      "keywords": {
+        "pt": [
+          "Os quatro cantos da vida",
+          "Proteção",
+          "Tradição"
+        ],
+        "en": [
+          "The four corners of life",
+          "Protection",
+          "Tradition"
+        ]
+      }
+    },
+    {
+      "key": "upright",
+      "crop": {
+        "x": 0.5,
+        "y": 0.78,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Haste vertical",
+        "en": "Upright beam"
+      },
+      "keywords": {
+        "pt": [
+          "Céu e terra unidos",
+          "Firmeza",
+          "Aguentar firme"
+        ],
+        "en": [
+          "Heaven and earth joined",
+          "Steadiness",
+          "Holding on"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Sofrimento que se aproxima",
+          "Perto, a dor é breve"
+        ],
+        "en": [
+          "Suffering drawing near",
+          "Close by, the pain is short"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#E2A93B",
+      "name": {
+        "pt": "Dourado",
+        "en": "Gold"
+      },
+      "keywords": {
+        "pt": [
+          "Fé",
+          "Valor",
+          "O sagrado"
+        ],
+        "en": [
+          "Faith",
+          "Worth",
+          "The sacred"
+        ]
+      }
+    },
+    {
+      "hex": "#A8343A",
+      "name": {
+        "pt": "Vermelho",
+        "en": "Red"
+      },
+      "keywords": {
+        "pt": [
+          "Dor",
+          "Sacrifício",
+          "Ou: paixão"
+        ],
+        "en": [
+          "Pain",
+          "Sacrifice",
+          "Or: passion"
+        ]
+      }
+    },
+    {
+      "hex": "#C46A2E",
+      "name": {
+        "pt": "Laranja queimado",
+        "en": "Burnt orange"
+      },
+      "keywords": {
+        "pt": [
+          "Esforço",
+          "Resistência"
+        ],
+        "en": [
+          "Effort",
+          "Endurance"
+        ]
+      }
+    },
+    {
+      "hex": "#CFE0DA",
+      "name": {
+        "pt": "Verde-azulado claro",
+        "en": "Pale blue-green"
+      },
+      "keywords": {
+        "pt": [
+          "Calma depois da prova",
+          "Paciência"
+        ],
+        "en": [
+          "Calm after the trial",
+          "Patience"
+        ]
+      }
+    },
+    {
+      "hex": "#F1EBDC",
+      "name": {
+        "pt": "Creme",
+        "en": "Cream"
+      },
+      "keywords": {
+        "pt": [
+          "Pureza",
+          "Essência"
+        ],
+        "en": [
+          "Purity",
+          "Essence"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Cruz fala de provas, peso e fé.",
+      "Ela representa o fardo que precisa ser carregado.",
+      "O foco dela é: atravessar a dificuldade com paciência."
+    ],
+    "en": [
+      "The Cross speaks of trials, burdens and faith.",
+      "It stands for the load that has to be carried.",
+      "Its focus: getting through the hard part with patience."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Fé, religião, oração",
+          "Volta às origens espirituais",
+          "Sabedoria dos mais velhos"
+        ],
+        "en": [
+          "Faith, religion, prayer",
+          "Returning to your spiritual roots",
+          "The wisdom of the elders"
+        ]
+      },
+      "line": {
+        "pt": "“A fé não tira o peso, mas me dá força para carregar.”",
+        "en": "“Faith doesn't lift the weight, but it gives me strength to carry it.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Ambiente de trabalho pesado",
+          "Obstáculos e sobrecarga",
+          "Aperto financeiro, contas atrasadas"
+        ],
+        "en": [
+          "A heavy work environment",
+          "Obstacles and overload",
+          "Money troubles, late payments"
+        ]
+      },
+      "line": {
+        "pt": "“Nem todo peso é meu para carregar.”",
+        "en": "“Not every load is mine to carry.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Preocupação",
+          "Culpa e arrependimento",
+          "Pessimismo"
+        ],
+        "en": [
+          "Worry",
+          "Guilt and regret",
+          "Pessimism"
+        ]
+      },
+      "line": {
+        "pt": "“Pensar demais também pesa.”",
+        "en": "“Overthinking is a weight too.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Lombar e coluna",
+          "Dor e cansaço",
+          "Energia esgotada"
+        ],
+        "en": [
+          "Lower back and spine",
+          "Pain and fatigue",
+          "Drained energy"
+        ]
+      },
+      "line": {
+        "pt": "“O corpo avisa quando a carga está grande.”",
+        "en": "“The body tells you when the load is too much.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Tristeza, luto, choro",
+          "Decepção",
+          "Ansiedade"
+        ],
+        "en": [
+          "Sadness, grief, tears",
+          "Disappointment",
+          "Anxiety"
+        ]
+      },
+      "line": {
+        "pt": "“Chorar também é atravessar.”",
+        "en": "“Crying is also a way through.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Se é urgente, agora",
+          "Se é para suportar, pede paciência",
+          "Uma fase difícil, que passa"
+        ],
+        "en": [
+          "If it's urgent, now",
+          "If it must be endured, patience",
+          "A hard phase that passes"
+        ]
+      },
+      "line": {
+        "pt": "“Toda prova tem um fim.”",
+        "en": "“Every trial comes to an end.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação pesada ou infeliz",
+          "Separação dolorosa",
+          "Diferenças de crença na família"
+        ],
+        "en": [
+          "A heavy or unhappy relationship",
+          "A painful separation",
+          "Clashing beliefs in the family"
+        ]
+      },
+      "line": {
+        "pt": "“Amor não deveria ser só sacrifício.”",
+        "en": "“Love shouldn't be only sacrifice.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Tenha paciência e cuidado",
+          "Peça ajuda",
+          "Não se coloque como vítima"
+        ],
+        "en": [
+          "Be patient and careful",
+          "Ask for help",
+          "Don't play the victim"
+        ]
+      },
+      "line": {
+        "pt": "“Com dedicação, o obstáculo fica para trás.”",
+        "en": "“With dedication, the obstacle falls behind you.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Sofrimento e destino difícil",
+          "Dogma e rigidez religiosa",
+          "Mau uso do poder"
+        ],
+        "en": [
+          "Suffering and a hard fate",
+          "Dogma and religious rigidity",
+          "Misuse of power"
+        ]
+      },
+      "line": {
+        "pt": "“Carregar a cruz não é carregar a dos outros.”",
+        "en": "“Carrying your cross isn't carrying everyone else's.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Negativa (neutra quando fala de fé)",
+      "en": "Negative (neutral when it speaks of faith)"
+    },
+    "person": {
+      "pt": "Alguém religioso ou perseverante; ou uma pessoa cansada, carregando um peso e precisando de apoio.",
+      "en": "Someone religious or persevering; or a worn-out person carrying a burden and in need of support."
+    },
+    "pair": {
+      "pt": "Pesa sobre o tema da carta ao lado: Cruz + Peixes, dificuldades num negócio próprio.",
+      "en": "Weighs on the theme of the card beside it: Cross + Fish, setbacks in your own business."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Pretos Velhos",
+        "en": "Pretos Velhos"
+      },
+      "herbs": {
+        "pt": "elevante, girassol (elevação espiritual)",
+        "en": "elevante, sunflower (spiritual uplift)"
+      },
+      "florals": {
+        "pt": "Soncho, Millefolium, Impatiens (ansiedade)",
+        "en": "Soncho, Millefolium, Impatiens (anxiety)"
+      }
+    }
+  }
+}

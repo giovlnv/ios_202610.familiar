@@ -1,0 +1,500 @@
+{
+  "id": "l26",
+  "number": "26",
+  "name": {
+    "pt": "O Livro",
+    "en": "The Book"
+  },
+  "subtitle": {
+    "pt": "Carta 26 · Dez de Ouros",
+    "en": "Card 26 · Ten of Diamonds"
+  },
+  "intro": {
+    "pt": "O Livro aparece fechado, com fechos dourados e um selo, sobre uma mesa enfeitada. É a carta do que ainda não se sabe: segredos, estudos, conhecimento guardado. Pode falar de aprender e pesquisar, ou de algo escondido que ainda vai vir à tona; as cartas ao lado dizem se a descoberta é boa ou ruim.",
+    "en": "The Book lies closed, with gold clasps and a seal, on an ornate table. It is the card of what is not yet known: secrets, study, knowledge kept under cover. It can speak of learning and research, or of something hidden that has yet to come out; the cards beside it tell you whether the discovery is good or bad."
+  },
+  "verse": {
+    "pt": "O livro está fechado, mas um segredo vai se revelar em breve, e para o seu pesar.",
+    "en": "The book is closed, yet a secret will come clear before long, though to your sorrow."
+  },
+  "symbols": [
+    {
+      "key": "book",
+      "crop": {
+        "x": 0.52,
+        "y": 0.72,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Livro fechado",
+        "en": "Closed book"
+      },
+      "keywords": {
+        "pt": [
+          "Segredo",
+          "O que ainda não se sabe",
+          "Conhecimento guardado"
+        ],
+        "en": [
+          "Secrets",
+          "What is not yet known",
+          "Knowledge kept safe"
+        ]
+      }
+    },
+    {
+      "key": "medallion",
+      "crop": {
+        "x": 0.54,
+        "y": 0.68,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Medalhão com anjo",
+        "en": "Angel medallion"
+      },
+      "keywords": {
+        "pt": [
+          "Sabedoria espiritual",
+          "Estudo do oculto",
+          "Saber protegido"
+        ],
+        "en": [
+          "Spiritual wisdom",
+          "Study of the occult",
+          "Protected knowledge"
+        ]
+      }
+    },
+    {
+      "key": "clasp",
+      "crop": {
+        "x": 0.76,
+        "y": 0.81,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Fecho dourado",
+        "en": "Gold clasp"
+      },
+      "keywords": {
+        "pt": [
+          "Algo trancado",
+          "Discrição",
+          "Ou: informação negada"
+        ],
+        "en": [
+          "Something locked away",
+          "Discretion",
+          "Or: information withheld"
+        ]
+      }
+    },
+    {
+      "key": "seal",
+      "crop": {
+        "x": 0.33,
+        "y": 0.89,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Selo de cera vermelho",
+        "en": "Red wax seal"
+      },
+      "keywords": {
+        "pt": [
+          "Sigilo",
+          "Confidencial",
+          "Só abre quem tem permissão"
+        ],
+        "en": [
+          "Secrecy",
+          "Confidential",
+          "Only those allowed may open it"
+        ]
+      }
+    },
+    {
+      "key": "table",
+      "crop": {
+        "x": 0.13,
+        "y": 0.76,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Mesa ornamentada",
+        "en": "Ornate table"
+      },
+      "keywords": {
+        "pt": [
+          "Lugar de estudo",
+          "Escola, biblioteca",
+          "Trabalho intelectual"
+        ],
+        "en": [
+          "A place to study",
+          "School, library",
+          "Intellectual work"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Um segredo revelado",
+          "Uma verdade que pesa"
+        ],
+        "en": [
+          "A secret revealed",
+          "A truth that weighs"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#D0555E",
+      "name": {
+        "pt": "Rosa avermelhado",
+        "en": "Rosy red"
+      },
+      "keywords": {
+        "pt": [
+          "Curiosidade",
+          "Paixão por aprender",
+          "Ou: segredo que incomoda"
+        ],
+        "en": [
+          "Curiosity",
+          "A passion for learning",
+          "Or: a secret that nags"
+        ]
+      }
+    },
+    {
+      "hex": "#D8B44A",
+      "name": {
+        "pt": "Dourado",
+        "en": "Gold"
+      },
+      "keywords": {
+        "pt": [
+          "Sabedoria",
+          "O valor do conhecimento"
+        ],
+        "en": [
+          "Wisdom",
+          "The worth of knowledge"
+        ]
+      }
+    },
+    {
+      "hex": "#B0283A",
+      "name": {
+        "pt": "Vermelho",
+        "en": "Red"
+      },
+      "keywords": {
+        "pt": [
+          "Sigilo",
+          "Proteção"
+        ],
+        "en": [
+          "Secrecy",
+          "Protection"
+        ]
+      }
+    },
+    {
+      "hex": "#8C6B74",
+      "name": {
+        "pt": "Marrom arroxeado",
+        "en": "Mauve brown"
+      },
+      "keywords": {
+        "pt": [
+          "Base",
+          "Tradição",
+          "Pés no chão"
+        ],
+        "en": [
+          "Foundation",
+          "Tradition",
+          "Feet on the ground"
+        ]
+      }
+    },
+    {
+      "hex": "#DDE7E1",
+      "name": {
+        "pt": "Azul acinzentado claro",
+        "en": "Pale grey-blue"
+      },
+      "keywords": {
+        "pt": [
+          "Calma para estudar",
+          "Mente aberta"
+        ],
+        "en": [
+          "Calm to study",
+          "An open mind"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Livro fala de segredos, estudos e conhecimento.",
+      "Ele representa o que ainda está fechado para você.",
+      "O foco dele é: há algo a aprender ou a descobrir."
+    ],
+    "en": [
+      "The Book speaks of secrets, study and knowledge.",
+      "It stands for what is still closed to you.",
+      "Its focus: there is something to learn or uncover."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Conhecimento oculto e esotérico",
+          "O inconsciente e a sombra",
+          "Ouvir a sabedoria interior"
+        ],
+        "en": [
+          "Hidden, esoteric knowledge",
+          "The unconscious and the shadow self",
+          "Listening to inner wisdom"
+        ]
+      },
+      "line": {
+        "pt": "“Nem tudo que é sagrado precisa ser dito.”",
+        "en": "“Not everything sacred needs to be said.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Estudos, cursos e concursos",
+          "Projetos, pesquisas e relatórios",
+          "Revise as contas e as letras miúdas"
+        ],
+        "en": [
+          "Study, courses and exams",
+          "Projects, research and reports",
+          "Check the accounts and the small print"
+        ]
+      },
+      "line": {
+        "pt": "“Quem lê as letras miúdas não é pego de surpresa.”",
+        "en": "“Read the small print and nothing catches you off guard.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Curiosidade e vontade de saber",
+          "Memória",
+          "Pensamentos que você guarda para si"
+        ],
+        "en": [
+          "Curiosity and the urge to know",
+          "Memory",
+          "Thoughts you keep to yourself"
+        ]
+      },
+      "line": {
+        "pt": "“Toda pergunta vira uma página.”",
+        "en": "“Every question turns a page.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Cérebro e memória",
+          "Exames e testes",
+          "Sintomas ainda sem causa conhecida"
+        ],
+        "en": [
+          "Brain and memory",
+          "Exams and tests",
+          "Symptoms with no known cause yet"
+        ]
+      },
+      "line": {
+        "pt": "“Às vezes o corpo pede uma segunda leitura.”",
+        "en": "“Sometimes the body needs a second reading.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Sentimentos guardados",
+          "Timidez, reserva",
+          "Afeto que ainda não foi dito"
+        ],
+        "en": [
+          "Feelings kept inside",
+          "Shyness, reserve",
+          "Affection not yet spoken"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu não digo também fala.”",
+        "en": "“What I don't say speaks too.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Ainda desconhecido",
+          "Algo que pede estudo antes de acontecer",
+          "O dia 26 do mês"
+        ],
+        "en": [
+          "Still unknown",
+          "Something that needs study before it happens",
+          "The 26th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Certas respostas só chegam no capítulo seguinte.”",
+        "en": "“Some answers only come in the next chapter.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação discreta ou secreta",
+          "Alguém que admira em segredo",
+          "Alguém escondendo algo"
+        ],
+        "en": [
+          "A discreet or secret relationship",
+          "A secret admirer",
+          "Someone hiding something"
+        ]
+      },
+      "line": {
+        "pt": "“Todo mundo tem um capítulo que não mostra.”",
+        "en": "“Everyone has a chapter they don't show.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Estude, pesquise, leia",
+          "Guarde para si por enquanto",
+          "Olhe mais a fundo"
+        ],
+        "en": [
+          "Study, research, read",
+          "Keep it to yourself for now",
+          "Look deeper"
+        ]
+      },
+      "line": {
+        "pt": "“Antes de falar, aprenda.”",
+        "en": "“Learn before you speak.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Segredos que pesam",
+          "Informação escondida de você",
+          "Agir antes de saber o bastante"
+        ],
+        "en": [
+          "Secrets that weigh on you",
+          "Information kept from you",
+          "Acting before you know enough"
+        ]
+      },
+      "line": {
+        "pt": "“Livro fechado não é história acabada.”",
+        "en": "“A closed book isn't a finished story.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra, depende das vizinhas",
+      "en": "Neutral, depends on its neighbours"
+    },
+    "person": {
+      "pt": "Uma pessoa estudiosa, reservada ou misteriosa; quem ensina, pesquisa ou guarda segredos.",
+      "en": "A studious, reserved or mysterious person; someone who teaches, researches or keeps secrets."
+    },
+    "pair": {
+      "pt": "Mostra se o segredo sai ou fica: Livro + Sol, o segredo vem à luz ou sucesso numa prova.",
+      "en": "Shows whether the secret comes out: Book + Sun, a secret brought to light or success in an exam."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "alecrim, sálvia, alfazema, spray de guiné (para clarear a mente); rosa branca, camomila, arruda (banho nos olhos)",
+        "en": "rosemary, sage, lavender, guinea hen weed spray (to clear the mind); white rose, chamomile, rue (eye bath)"
+      },
+      "florals": {
+        "pt": "Mimulus (para se expressar mais)",
+        "en": "Mimulus (to express yourself more)"
+      }
+    }
+  }
+}

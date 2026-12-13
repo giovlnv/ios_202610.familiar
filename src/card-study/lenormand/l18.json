@@ -1,0 +1,498 @@
+{
+  "id": "l18",
+  "number": "18",
+  "name": {
+    "pt": "O Cachorro",
+    "en": "The Dog"
+  },
+  "subtitle": {
+    "pt": "Carta 18 · Dez de Copas",
+    "en": "Card 18 · Ten of Hearts"
+  },
+  "intro": {
+    "pt": "O Cachorro está deitado na frente da casinha, de coleira, olhando para cima como quem espera alguém querido. É a carta da amizade, da lealdade e da proteção: o amigo de verdade, a parceria, quem te ajuda quando você precisa. Perto de você, mostra gente leal; com cartas difíceis por perto, pede atenção a quem você chama de amigo.",
+    "en": "The Dog lies in front of its kennel, wearing a collar and looking up as if waiting for someone it loves. It is the card of friendship, loyalty and protection: the true friend, the partner, the one who helps when you need it. Close to you, it shows loyal people; with difficult cards nearby, it asks you to look carefully at who you call a friend."
+  },
+  "verse": {
+    "pt": "Com o cachorrinho perto, o amigo é fiel de verdade. Se o cachorrinho aparece longe, a intenção é falsa.",
+    "en": "With the little dog close by, the friend is truly loyal. If the little dog appears far away, it is falsely meant."
+  },
+  "symbols": [
+    {
+      "key": "dog",
+      "crop": {
+        "x": 0.43,
+        "y": 0.79,
+        "r": 0.18
+      },
+      "title": {
+        "pt": "Cachorro deitado",
+        "en": "Dog lying down"
+      },
+      "keywords": {
+        "pt": [
+          "Lealdade",
+          "Companhia",
+          "Amizade"
+        ],
+        "en": [
+          "Loyalty",
+          "Companionship",
+          "Friendship"
+        ]
+      }
+    },
+    {
+      "key": "gaze",
+      "crop": {
+        "x": 0.33,
+        "y": 0.68,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Olhar para cima",
+        "en": "Looking up"
+      },
+      "keywords": {
+        "pt": [
+          "Confiança",
+          "Devoção",
+          "Esperar por alguém"
+        ],
+        "en": [
+          "Trust",
+          "Devotion",
+          "Waiting for someone"
+        ]
+      }
+    },
+    {
+      "key": "kennel",
+      "crop": {
+        "x": 0.72,
+        "y": 0.66,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Casinha",
+        "en": "Kennel"
+      },
+      "keywords": {
+        "pt": [
+          "Lar seguro",
+          "Proteção",
+          "Pertencer"
+        ],
+        "en": [
+          "A safe home",
+          "Protection",
+          "Belonging"
+        ]
+      }
+    },
+    {
+      "key": "chain",
+      "crop": {
+        "x": 0.83,
+        "y": 0.77,
+        "r": 0.05
+      },
+      "title": {
+        "pt": "Corrente na casinha",
+        "en": "Chain on the kennel"
+      },
+      "keywords": {
+        "pt": [
+          "Compromisso",
+          "Vínculo",
+          "Ou: dependência"
+        ],
+        "en": [
+          "Commitment",
+          "A bond",
+          "Or: dependence"
+        ]
+      }
+    },
+    {
+      "key": "bowl",
+      "crop": {
+        "x": 0.47,
+        "y": 0.92,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Tigela",
+        "en": "Bowl"
+      },
+      "keywords": {
+        "pt": [
+          "Cuidado diário",
+          "Rotina",
+          "Ser bem tratado"
+        ],
+        "en": [
+          "Daily care",
+          "Routine",
+          "Being looked after"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Perto: amigo fiel",
+          "Longe: falsidade"
+        ],
+        "en": [
+          "Close: a loyal friend",
+          "Far: falseness"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#EEE8DE",
+      "name": {
+        "pt": "Branco",
+        "en": "White"
+      },
+      "keywords": {
+        "pt": [
+          "Sinceridade",
+          "Pureza"
+        ],
+        "en": [
+          "Sincerity",
+          "Purity"
+        ]
+      }
+    },
+    {
+      "hex": "#6B3A2A",
+      "name": {
+        "pt": "Castanho",
+        "en": "Chestnut brown"
+      },
+      "keywords": {
+        "pt": [
+          "Lealdade",
+          "Estabilidade",
+          "Pé no chão"
+        ],
+        "en": [
+          "Loyalty",
+          "Stability",
+          "Down to earth"
+        ]
+      }
+    },
+    {
+      "hex": "#8EA444",
+      "name": {
+        "pt": "Verde",
+        "en": "Green"
+      },
+      "keywords": {
+        "pt": [
+          "Crescimento",
+          "Harmonia"
+        ],
+        "en": [
+          "Growth",
+          "Harmony"
+        ]
+      }
+    },
+    {
+      "hex": "#D4A63A",
+      "name": {
+        "pt": "Amarelo",
+        "en": "Yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Afeto",
+          "Alegria"
+        ],
+        "en": [
+          "Affection",
+          "Joy"
+        ]
+      }
+    },
+    {
+      "hex": "#7A6F6A",
+      "name": {
+        "pt": "Cinza",
+        "en": "Grey"
+      },
+      "keywords": {
+        "pt": [
+          "Proteção",
+          "Limites"
+        ],
+        "en": [
+          "Protection",
+          "Boundaries"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Cachorro fala de amizade, lealdade e proteção.",
+      "Ele representa quem está do seu lado.",
+      "O foco dele é: confiar em quem merece."
+    ],
+    "en": [
+      "The Dog speaks of friendship, loyalty and protection.",
+      "It stands for whoever is on your side.",
+      "Its focus: trusting those who deserve it."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Guia espiritual ou animal de poder",
+          "Proteção",
+          "Gentileza com os outros"
+        ],
+        "en": [
+          "A spirit guide or power animal",
+          "Protection",
+          "Kindness to others"
+        ]
+      },
+      "line": {
+        "pt": "“Eu nunca ando sem companhia.”",
+        "en": "“I never walk without company.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Ambiente de trabalho amigável",
+          "Alguém que te ajuda: assistente, consultoria, mentoria",
+          "Ajuda financeira de quem é amigo"
+        ],
+        "en": [
+          "A friendly workplace",
+          "Someone who helps you: an assistant, an adviser, a mentor",
+          "Financial help from a friend"
+        ]
+      },
+      "line": {
+        "pt": "“Ajuda boa é a que chega sem cobrar.”",
+        "en": "“The best help comes without a bill.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Confiança",
+          "Honestidade",
+          "Estado de alerta"
+        ],
+        "en": [
+          "Trust",
+          "Honesty",
+          "Staying alert"
+        ]
+      },
+      "line": {
+        "pt": "“Ser fiel a mim também é lealdade.”",
+        "en": "“Being true to myself is loyalty too.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Boca, língua e dentes",
+          "Nariz e olfato",
+          "Procure um médico, uma terapia, alguém que cuide"
+        ],
+        "en": [
+          "Mouth, tongue and teeth",
+          "Nose and sense of smell",
+          "See a doctor, a therapist, someone who cares for you"
+        ]
+      },
+      "line": {
+        "pt": "“Pedir ajuda também é se cuidar.”",
+        "en": "“Asking for help is self-care too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Apoio",
+          "Pertencimento",
+          "Afeto sincero"
+        ],
+        "en": [
+          "Support",
+          "Belonging",
+          "Sincere affection"
+        ]
+      },
+      "line": {
+        "pt": "“Quem fica nos dias ruins é quem importa.”",
+        "en": "“The ones who stay on bad days are the ones who matter.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Dezoito dias",
+          "O dia 18 do mês",
+          "Ajuda que já está a caminho"
+        ],
+        "en": [
+          "Eighteen days",
+          "The 18th of the month",
+          "Help already on its way"
+        ]
+      },
+      "line": {
+        "pt": "“Amizade de verdade não tem pressa.”",
+        "en": "“True friendship is never in a hurry.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Amizade fiel",
+          "Parceria construída na confiança",
+          "Um amigo ou uma terceira pessoa na história"
+        ],
+        "en": [
+          "A loyal friendship",
+          "A partnership built on trust",
+          "A friend or a third person in the story"
+        ]
+      },
+      "line": {
+        "pt": "“Amor bom também é amizade.”",
+        "en": "“Good love is friendship too.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Ligue para alguém querido",
+          "Seja leal, consigo e com os outros",
+          "Ajude e proteja"
+        ],
+        "en": [
+          "Call someone you love",
+          "Be loyal, to yourself and others",
+          "Help and protect"
+        ]
+      },
+      "line": {
+        "pt": "“Eu cuido de quem cuida de mim.”",
+        "en": "“I look after those who look after me.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Amizade falsa (com as Nuvens ou a Raposa)",
+          "Favoritismo",
+          "Lealdade cega, dependência"
+        ],
+        "en": [
+          "A false friend (with the Clouds or the Fox)",
+          "Favouritism",
+          "Blind loyalty, dependence"
+        ]
+      },
+      "line": {
+        "pt": "“Nem todo mundo que abana o rabo é amigo.”",
+        "en": "“Not everyone who wags their tail is a friend.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva",
+      "en": "Positive"
+    },
+    "person": {
+      "pt": "Alguém que você já conhece e em quem pode confiar: uma amizade, a pessoa parceira, quem cuida da sua saúde; ou o seu bicho de estimação.",
+      "en": "Someone you already know and can trust: a friend, your partner, whoever looks after your health; or your pet."
+    },
+    "pair": {
+      "pt": "Traz lealdade ou amizade ao tema da carta ao lado: Cachorro + Coração, amizade que vira paixão.",
+      "en": "Brings loyalty or friendship into the next card's theme: Dog + Heart, a friendship turning into passion."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "aroeira, melão-de-são-caetano, desata-nó, vence-demanda (descarrego)",
+        "en": "Brazilian peppertree, bitter melon, desata-nó, vence-demanda (cleansing)"
+      },
+      "florals": {
+        "pt": "Cerato (confiar mais em si)",
+        "en": "Cerato (trusting yourself more)"
+      }
+    }
+  }
+}

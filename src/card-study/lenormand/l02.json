@@ -1,0 +1,478 @@
+{
+  "id": "l02",
+  "number": "2",
+  "name": {
+    "pt": "O Trevo",
+    "en": "The Clover"
+  },
+  "subtitle": {
+    "pt": "Carta 2 · Seis de Ouros",
+    "en": "Card 2 · Six of Diamonds"
+  },
+  "intro": {
+    "pt": "O Trevo é a carta da sorte pequena e rápida: um ramo de trevo em flor, simples e fácil de passar despercebido. Traz alegria, oportunidades e um alívio no meio das dificuldades. Na tradição brasileira, ele também lembra os pequenos tropeços do caminho, daqueles que passam logo.",
+    "en": "The Clover is the card of small, quick luck: a sprig of clover in bloom, simple and easy to overlook. It brings joy, openings and relief in the middle of trouble. In the Brazilian tradition it also points to the small stumbles on the road, the kind that pass quickly."
+  },
+  "verse": {
+    "pt": "Um trevo sozinho guarda a alegria. Se nuvens pairam em volta, ela se transforma em sofrimento.",
+    "en": "A clover on its own holds joy. If clouds hover around it, it turns to sorrow."
+  },
+  "symbols": [
+    {
+      "key": "blossoms",
+      "crop": {
+        "x": 0.54,
+        "y": 0.48,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Duas flores rosadas",
+        "en": "Two pink blossoms"
+      },
+      "keywords": {
+        "pt": [
+          "Alegria",
+          "Pequena sorte",
+          "Algo que floresce"
+        ],
+        "en": [
+          "Joy",
+          "A little luck",
+          "Something in bloom"
+        ]
+      }
+    },
+    {
+      "key": "leaves",
+      "crop": {
+        "x": 0.38,
+        "y": 0.64,
+        "r": 0.13
+      },
+      "title": {
+        "pt": "Folhas largas",
+        "en": "Broad leaves"
+      },
+      "keywords": {
+        "pt": [
+          "Esperança",
+          "Crescimento",
+          "Vida simples"
+        ],
+        "en": [
+          "Hope",
+          "Growth",
+          "A simple life"
+        ]
+      }
+    },
+    {
+      "key": "stem",
+      "crop": {
+        "x": 0.56,
+        "y": 0.76,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Um só caule",
+        "en": "A single stem"
+      },
+      "keywords": {
+        "pt": [
+          "Começo humilde",
+          "Uma chance",
+          "Ou: algo frágil e passageiro"
+        ],
+        "en": [
+          "A humble start",
+          "One chance",
+          "Or: something fragile and fleeting"
+        ]
+      }
+    },
+    {
+      "key": "young-leaves",
+      "crop": {
+        "x": 0.38,
+        "y": 0.83,
+        "r": 0.09
+      },
+      "title": {
+        "pt": "Folhinhas novas na base",
+        "en": "New leaves at the base"
+      },
+      "keywords": {
+        "pt": [
+          "Recomeço",
+          "Recuperação",
+          "Ervas e natureza"
+        ],
+        "en": [
+          "A fresh start",
+          "Recovery",
+          "Herbs and nature"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Alegria quando está sozinho",
+          "Perto das Nuvens, vira tristeza"
+        ],
+        "en": [
+          "Joy when it stands alone",
+          "Near the Clouds, it turns to sorrow"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#C9606F",
+      "name": {
+        "pt": "Rosa",
+        "en": "Pink"
+      },
+      "keywords": {
+        "pt": [
+          "Alegria",
+          "Leveza",
+          "Afeto"
+        ],
+        "en": [
+          "Joy",
+          "Lightness",
+          "Affection"
+        ]
+      }
+    },
+    {
+      "hex": "#D98250",
+      "name": {
+        "pt": "Laranja",
+        "en": "Orange"
+      },
+      "keywords": {
+        "pt": [
+          "Entusiasmo",
+          "Calor"
+        ],
+        "en": [
+          "Enthusiasm",
+          "Warmth"
+        ]
+      }
+    },
+    {
+      "hex": "#6F8B3B",
+      "name": {
+        "pt": "Verde",
+        "en": "Green"
+      },
+      "keywords": {
+        "pt": [
+          "Sorte",
+          "Esperança",
+          "Natureza"
+        ],
+        "en": [
+          "Luck",
+          "Hope",
+          "Nature"
+        ]
+      }
+    },
+    {
+      "hex": "#2F4A30",
+      "name": {
+        "pt": "Verde escuro",
+        "en": "Dark green"
+      },
+      "keywords": {
+        "pt": [
+          "Crescimento firme",
+          "O que ainda amadurece"
+        ],
+        "en": [
+          "Steady growth",
+          "What is still ripening"
+        ]
+      }
+    },
+    {
+      "hex": "#DDE7E1",
+      "name": {
+        "pt": "Verde-água claro",
+        "en": "Pale aqua"
+      },
+      "keywords": {
+        "pt": [
+          "Calma",
+          "Respiro",
+          "Alívio"
+        ],
+        "en": [
+          "Calm",
+          "Breathing room",
+          "Relief"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Trevo fala de sorte, alegria e pequenas oportunidades.",
+      "Ele representa o alívio que chega depois do aperto.",
+      "O foco dele é: aproveite a chance enquanto ela dura."
+    ],
+    "en": [
+      "The Clover speaks of luck, joy and small opportunities.",
+      "It stands for the relief that comes after a tight spot.",
+      "Its focus: take the chance while it lasts."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Fé de que as coisas melhoram",
+          "Encontrar bênçãos nas pequenas coisas",
+          "Amuletos e talismãs da sorte"
+        ],
+        "en": [
+          "Faith that things get better",
+          "Finding blessings in small things",
+          "Lucky charms and talismans"
+        ]
+      },
+      "line": {
+        "pt": "“A sorte também mora no pequeno.”",
+        "en": "“Luck lives in small things too.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Oportunidade inesperada",
+          "Bônus, gorjeta ou pagamento extra",
+          "Dinheiro miúdo: a carteira, o cofrinho"
+        ],
+        "en": [
+          "An unexpected opening",
+          "A bonus, a tip or an extra payment",
+          "Small change: the wallet, the piggy bank"
+        ]
+      },
+      "line": {
+        "pt": "“Toda chance pequena merece ser agarrada.”",
+        "en": "“Every small chance deserves to be grabbed.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Otimismo",
+          "Inspiração de repente",
+          "Disposição para arriscar"
+        ],
+        "en": [
+          "Optimism",
+          "Sudden inspiration",
+          "Willingness to take a risk"
+        ]
+      },
+      "line": {
+        "pt": "“Pensar leve abre espaço para a sorte.”",
+        "en": "“Thinking lightly makes room for luck.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Recuperação à vista",
+          "Ânimo e energia voltando",
+          "Verduras, ervas e ar livre"
+        ],
+        "en": [
+          "Recovery in sight",
+          "Mood and energy coming back",
+          "Greens, herbs and fresh air"
+        ]
+      },
+      "line": {
+        "pt": "“O corpo também sabe se recuperar.”",
+        "en": "“The body knows how to recover too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Alegria",
+          "Alívio depois de um aperto",
+          "Leveza e bom humor"
+        ],
+        "en": [
+          "Joy",
+          "Relief after a tight spot",
+          "Lightness and good humour"
+        ]
+      },
+      "line": {
+        "pt": "“A tristeza não fica para sempre.”",
+        "en": "“Sadness doesn't stay forever.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Pouco tempo: de dois dias a um mês",
+          "Algo curto, que passa rápido",
+          "Fevereiro; o dia 2 do mês"
+        ],
+        "en": [
+          "A short time: two days to a month",
+          "Something brief that passes quickly",
+          "February; the 2nd of the month"
+        ]
+      },
+      "line": {
+        "pt": "“A sorte do Trevo é rápida: aproveite já.”",
+        "en": "“The Clover's luck is quick: use it now.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Um encontro inesperado",
+          "Segunda chance ou reconciliação",
+          "Romance leve, sem compromisso"
+        ],
+        "en": [
+          "An unexpected encounter",
+          "A second chance or a reconciliation",
+          "A light romance, no strings attached"
+        ]
+      },
+      "line": {
+        "pt": "“Às vezes o amor chega por acaso.”",
+        "en": "“Sometimes love arrives by chance.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Seja otimista",
+          "Arrisque",
+          "Agarre a oportunidade"
+        ],
+        "en": [
+          "Stay optimistic",
+          "Take the risk",
+          "Grab the opportunity"
+        ]
+      },
+      "line": {
+        "pt": "“Quem não procura não acha trevo.”",
+        "en": "“If you never look, you'll never find a clover.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Sorte que dura pouco",
+          "Pequenos aborrecimentos do dia a dia",
+          "Perto das Nuvens, a alegria vira preocupação"
+        ],
+        "en": [
+          "Luck that doesn't last",
+          "Small everyday annoyances",
+          "Near the Clouds, joy turns to worry"
+        ]
+      },
+      "line": {
+        "pt": "“Sorte não é plano.”",
+        "en": "“Luck isn't a plan.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva, curta e passageira",
+      "en": "Positive, short and passing"
+    },
+    "person": {
+      "pt": "Alguém alegre e otimista, que gosta de arriscar e de achar uma pechincha; na tradição brasileira, também quem traz pequenos aborrecimentos.",
+      "en": "Someone cheerful and upbeat who likes to take risks and find a bargain; in the Brazilian tradition, also someone who brings small annoyances."
+    },
+    "pair": {
+      "pt": "Traz sorte para a carta ao lado: Trevo + Urso, um bônus ou dinheiro inesperado.",
+      "en": "Brings luck to the next card: Clover + Bear, a bonus or unexpected money."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "chás de dente-de-leão, hortelã, camomila e boldo (para a digestão difícil)",
+        "en": "dandelion, mint, chamomile and boldo teas (for hard digestion)"
+      },
+      "florals": {
+        "pt": "Lavandula (para despertar), Gerânio (dificuldades)",
+        "en": "Lavandula (to wake up), Gerânio (difficulties)"
+      }
+    }
+  }
+}

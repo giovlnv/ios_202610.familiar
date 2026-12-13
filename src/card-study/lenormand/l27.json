@@ -1,0 +1,500 @@
+{
+  "id": "l27",
+  "number": "27",
+  "name": {
+    "pt": "A Carta",
+    "en": "The Letter"
+  },
+  "subtitle": {
+    "pt": "Carta 27 · Sete de Espadas",
+    "en": "Card 27 · Seven of Spades"
+  },
+  "intro": {
+    "pt": "A Carta mostra um envelope lacrado com cera vermelha, deixado num pratinho sobre a mesa. É a carta das mensagens, dos documentos e de tudo que é escrito. Ela não conta o conteúdo: anuncia que algo chega por escrito, e as cartas ao lado dizem se a notícia é boa ou ruim.",
+    "en": "The Letter shows an envelope sealed with red wax, left on a small dish on the table. It is the card of messages, documents and everything written. It doesn't tell you what's inside: it announces that something arrives in writing, and the cards beside it tell you whether the news is good or bad."
+  },
+  "verse": {
+    "pt": "Esta imagem mostra uma cartinha que enche de alegria, desde que não haja nuvens bem ao lado.",
+    "en": "This picture shows a little letter that fills you with joy, as long as no clouds lie close beside it."
+  },
+  "symbols": [
+    {
+      "key": "envelope",
+      "crop": {
+        "x": 0.52,
+        "y": 0.74,
+        "r": 0.18
+      },
+      "title": {
+        "pt": "Envelope fechado",
+        "en": "Closed envelope"
+      },
+      "keywords": {
+        "pt": [
+          "Mensagem",
+          "Documento",
+          "Notícia por escrito"
+        ],
+        "en": [
+          "A message",
+          "A document",
+          "News in writing"
+        ]
+      }
+    },
+    {
+      "key": "seal",
+      "crop": {
+        "x": 0.51,
+        "y": 0.75,
+        "r": 0.05
+      },
+      "title": {
+        "pt": "Selo de cera",
+        "en": "Wax seal"
+      },
+      "keywords": {
+        "pt": [
+          "Sigilo",
+          "Algo oficial",
+          "Conteúdo ainda fechado"
+        ],
+        "en": [
+          "Secrecy",
+          "Something official",
+          "Contents still unopened"
+        ]
+      }
+    },
+    {
+      "key": "dish",
+      "crop": {
+        "x": 0.22,
+        "y": 0.79,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Prato de porcelana",
+        "en": "Porcelain dish"
+      },
+      "keywords": {
+        "pt": [
+          "A mensagem já foi entregue",
+          "Espera ser aberta",
+          "Formalidade"
+        ],
+        "en": [
+          "The message has been delivered",
+          "Waiting to be opened",
+          "Formality"
+        ]
+      }
+    },
+    {
+      "key": "table",
+      "crop": {
+        "x": 0.5,
+        "y": 0.9,
+        "r": 0.14
+      },
+      "title": {
+        "pt": "Mesa de madeira",
+        "en": "Wooden table"
+      },
+      "keywords": {
+        "pt": [
+          "Rotina",
+          "Papelada do dia a dia",
+          "Algo concreto"
+        ],
+        "en": [
+          "Routine",
+          "Everyday paperwork",
+          "Something concrete"
+        ]
+      }
+    },
+    {
+      "key": "sky",
+      "crop": {
+        "x": 0.5,
+        "y": 0.52,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Céu limpo",
+        "en": "Clear sky"
+      },
+      "keywords": {
+        "pt": [
+          "Sem nuvens: boa notícia",
+          "Clareza",
+          "Espaço aberto"
+        ],
+        "en": [
+          "No clouds: good news",
+          "Clarity",
+          "Open space"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Notícia que alegra",
+          "Atenção às Nuvens ao lado"
+        ],
+        "en": [
+          "News that brings joy",
+          "Watch for the Clouds nearby"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#F2EEE6",
+      "name": {
+        "pt": "Branco papel",
+        "en": "Paper white"
+      },
+      "keywords": {
+        "pt": [
+          "Papel",
+          "Clareza",
+          "Página nova"
+        ],
+        "en": [
+          "Paper",
+          "Clarity",
+          "A fresh page"
+        ]
+      }
+    },
+    {
+      "hex": "#C2404E",
+      "name": {
+        "pt": "Vermelho",
+        "en": "Red"
+      },
+      "keywords": {
+        "pt": [
+          "Importância",
+          "Sigilo"
+        ],
+        "en": [
+          "Importance",
+          "Secrecy"
+        ]
+      }
+    },
+    {
+      "hex": "#CFE0DC",
+      "name": {
+        "pt": "Azul esverdeado claro",
+        "en": "Pale blue-green"
+      },
+      "keywords": {
+        "pt": [
+          "Comunicação",
+          "Distância",
+          "Leveza"
+        ],
+        "en": [
+          "Communication",
+          "Distance",
+          "Lightness"
+        ]
+      }
+    },
+    {
+      "hex": "#D9A33A",
+      "name": {
+        "pt": "Ocre",
+        "en": "Ochre"
+      },
+      "keywords": {
+        "pt": [
+          "Atenção",
+          "Novidade"
+        ],
+        "en": [
+          "Attention",
+          "Something new"
+        ]
+      }
+    },
+    {
+      "hex": "#8A5A36",
+      "name": {
+        "pt": "Marrom",
+        "en": "Brown"
+      },
+      "keywords": {
+        "pt": [
+          "Rotina",
+          "Pés no chão"
+        ],
+        "en": [
+          "Routine",
+          "Feet on the ground"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Carta fala de mensagens, documentos e notícias escritas.",
+      "Ela representa o que chega por escrito.",
+      "O foco dela é: preste atenção ao que vai ser comunicado."
+    ],
+    "en": [
+      "The Letter speaks of messages, documents and written news.",
+      "It stands for what arrives in writing.",
+      "Its focus: pay attention to what is about to be said."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Mensagens e sinais espirituais",
+          "Escrever para liberar e afirmar",
+          "Uma revelação ligada à sua pergunta"
+        ],
+        "en": [
+          "Spiritual messages and signs",
+          "Writing to release and affirm",
+          "A revelation tied to your question"
+        ]
+      },
+      "line": {
+        "pt": "“Pôr no papel é dar forma ao que eu sinto.”",
+        "en": "“Putting it on paper gives shape to what I feel.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "E-mails, propostas e contratos",
+          "Boletos, notas e comprovantes",
+          "Currículo, papelada, aprovações"
+        ],
+        "en": [
+          "Emails, offers and contracts",
+          "Bills, invoices and receipts",
+          "CV, paperwork, approvals"
+        ]
+      },
+      "line": {
+        "pt": "“O que importa, guarde por escrito.”",
+        "en": "“Anything that matters, keep in writing.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Comunicação clara",
+          "Pôr as ideias em palavras",
+          "Ler com atenção"
+        ],
+        "en": [
+          "Clear communication",
+          "Putting ideas into words",
+          "Reading carefully"
+        ]
+      },
+      "line": {
+        "pt": "“O que está escrito precisa ser lido até o fim.”",
+        "en": "“What is written needs reading to the end.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Mãos e dedos",
+          "Garganta e cordas vocais",
+          "Receitas, laudos e resultados de exames"
+        ],
+        "en": [
+          "Hands and fingers",
+          "Throat and vocal cords",
+          "Prescriptions, reports and test results"
+        ]
+      },
+      "line": {
+        "pt": "“Resultado de exame também é carta: leia com calma.”",
+        "en": "“A test result is a letter too: read it calmly.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Expectativa por uma resposta",
+          "Carinho por escrito",
+          "Palavras que tocam"
+        ],
+        "en": [
+          "Waiting for a reply",
+          "Affection in writing",
+          "Words that move you"
+        ]
+      },
+      "line": {
+        "pt": "“Às vezes uma frase muda o dia inteiro.”",
+        "en": "“Sometimes one sentence changes the whole day.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Em breve, se estiver perto da carta de quem consulta",
+          "Mais tarde, se estiver longe",
+          "O dia 27 do mês"
+        ],
+        "en": [
+          "Soon, if it's near the querent's card",
+          "Later, if it's far away",
+          "The 27th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Toda resposta tem o seu tempo de entrega.”",
+        "en": "“Every reply has its own delivery time.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Mensagem de quem você ama",
+          "Bilhetes, cartões, declarações",
+          "Relação à distância ou pela internet"
+        ],
+        "en": [
+          "A message from someone you love",
+          "Notes, cards, declarations",
+          "A long-distance or online relationship"
+        ]
+      },
+      "line": {
+        "pt": "“Um recado carinhoso aproxima quem está longe.”",
+        "en": "“A kind note brings the faraway closer.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Escreva, mande a mensagem",
+          "Faça uma lista",
+          "Fale com diplomacia"
+        ],
+        "en": [
+          "Write, send the message",
+          "Make a list",
+          "Speak with tact"
+        ]
+      },
+      "line": {
+        "pt": "“Diga, mas escolha bem as palavras.”",
+        "en": "“Say it, but choose your words well.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Notícia rasa ou superficial",
+          "Mal-entendido por escrito",
+          "Contato só por mensagem, nunca ao vivo"
+        ],
+        "en": [
+          "Shallow or superficial news",
+          "A misunderstanding in writing",
+          "Contact only by message, never in person"
+        ]
+      },
+      "line": {
+        "pt": "“Uma mensagem não substitui uma conversa.”",
+        "en": "“A message doesn't replace a conversation.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra, depende das vizinhas",
+      "en": "Neutral, depends on its neighbours"
+    },
+    "person": {
+      "pt": "Alguém que se comunica bem: quem escreve, um mensageiro ou quem trabalha com comunicação.",
+      "en": "Someone who communicates well: a writer, a messenger or someone who works in communication."
+    },
+    "pair": {
+      "pt": "Diz que tipo de mensagem chega: Carta + Chave, uma autorização ou uma carta de aceite.",
+      "en": "Tells you what kind of message arrives: Letter + Key, an authorisation or a letter of acceptance."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "calêndula e outras flores amarelas (banhos); água energizada ao luar e ao sol da manhã",
+        "en": "calendula and other yellow flowers (baths); water charged under moonlight and early-morning sun"
+      },
+      "florals": {
+        "pt": "Gentian (para se expressar)",
+        "en": "Gentian (to express yourself)"
+      }
+    }
+  }
+}
