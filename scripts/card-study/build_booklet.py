@@ -7,7 +7,6 @@ Needs pypdf and google-chrome.
 """
 import argparse, base64, html, io, json, subprocess, tempfile, urllib.request
 from pathlib import Path
-from pypdf import PdfReader, PdfWriter, Transformation, PageObject
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent.parent / 'src' / 'card-study'
@@ -26,10 +25,9 @@ def card_image(cid, cache):
     return 'data:image/jpeg;base64,' + base64.b64encode(f.read_bytes()).decode()
 
 
-def crop(img, c, size):
+def crop(img, c, size, ratio=839 / 500):
     bg = f'{100 / (2 * c["r"]):.1f}%'
     pos_x = (c['x'] - c['r']) / (1 - 2 * c['r']) * 100 if c['r'] < .5 else 50
-    ratio = 839 / 500
     ry = c['r'] / ratio
     pos_y = (c['y'] - ry) / (1 - 2 * ry) * 100
     return (f'<div class="dot" style="width:{size}mm;height:{size}mm;background-image:url({img});'
@@ -151,6 +149,7 @@ STARS_SVG = f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 148 210'>{STA
 
 
 def impose(src, dst):
+    from pypdf import PdfReader, PdfWriter, Transformation, PageObject
     r = PdfReader(src)
     pg = list(r.pages)
     while len(pg) % 4:

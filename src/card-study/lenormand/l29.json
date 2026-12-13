@@ -1,0 +1,490 @@
+{
+  "id": "l29",
+  "number": "29",
+  "name": {
+    "pt": "A Cigana",
+    "en": "The Lady"
+  },
+  "subtitle": {
+    "pt": "Carta 29 · Ás de Espadas",
+    "en": "Card 29 · Ace of Spades"
+  },
+  "intro": {
+    "pt": "A Cigana é a carta da pessoa no centro da leitura. Ela costuma representar quem consulta, e todas as outras cartas giram em volta dela. Não traz um tema próprio: mostra onde você está, e as cartas ao redor contam o que está acontecendo com você.",
+    "en": "The Lady is the card of the person at the centre of the reading. She usually stands for the one asking, and every other card turns around her. She brings no theme of her own: she shows where you are, and the cards around her tell what is happening to you."
+  },
+  "verse": {
+    "pt": "Esta bela dama continua sendo a pessoa principal. Todas as cartas aqui contam somente com ela.",
+    "en": "This fair lady remains the main person. All the cards here count on her alone."
+  },
+  "symbols": [
+    {
+      "key": "lady",
+      "crop": {
+        "x": 0.5,
+        "y": 0.68,
+        "r": 0.18
+      },
+      "title": {
+        "pt": "Mulher de costas",
+        "en": "Woman seen from behind"
+      },
+      "keywords": {
+        "pt": [
+          "Quem consulta",
+          "O centro da leitura",
+          "Olhar para dentro"
+        ],
+        "en": [
+          "The one asking",
+          "The centre of the reading",
+          "Looking inwards"
+        ]
+      }
+    },
+    {
+      "key": "gaze",
+      "crop": {
+        "x": 0.48,
+        "y": 0.47,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Rosto virado para a direita",
+        "en": "Face turned to the right"
+      },
+      "keywords": {
+        "pt": [
+          "Para onde a pessoa olha",
+          "O que vem pela frente",
+          "Atrás dela: o passado"
+        ],
+        "en": [
+          "Where the person is looking",
+          "What lies ahead",
+          "Behind her: the past"
+        ]
+      }
+    },
+    {
+      "key": "glove",
+      "crop": {
+        "x": 0.64,
+        "y": 0.59,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Luva amarela na mão",
+        "en": "Yellow glove in hand"
+      },
+      "keywords": {
+        "pt": [
+          "Elegância",
+          "Algo guardado na mão",
+          "Escolha pessoal"
+        ],
+        "en": [
+          "Elegance",
+          "Something held in hand",
+          "Personal choice"
+        ]
+      }
+    },
+    {
+      "key": "balustrade",
+      "crop": {
+        "x": 0.2,
+        "y": 0.77,
+        "r": 0.13
+      },
+      "title": {
+        "pt": "Varanda de pedra",
+        "en": "Stone balcony"
+      },
+      "keywords": {
+        "pt": [
+          "Ponto de observação",
+          "Limite seguro",
+          "Entre a casa e o mundo"
+        ],
+        "en": [
+          "A place to look out from",
+          "A safe edge",
+          "Between home and the world"
+        ]
+      }
+    },
+    {
+      "key": "garden",
+      "crop": {
+        "x": 0.83,
+        "y": 0.6,
+        "r": 0.13
+      },
+      "title": {
+        "pt": "Jardim lá fora",
+        "en": "Garden beyond"
+      },
+      "keywords": {
+        "pt": [
+          "O mundo ao redor",
+          "Vida social",
+          "Possibilidades"
+        ],
+        "en": [
+          "The world around",
+          "Social life",
+          "Possibilities"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "A pessoa principal",
+          "Tudo gira em torno dela"
+        ],
+        "en": [
+          "The main person",
+          "Everything turns around her"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#E0912F",
+      "name": {
+        "pt": "Laranja",
+        "en": "Orange"
+      },
+      "keywords": {
+        "pt": [
+          "Calor",
+          "Presença",
+          "Confiança"
+        ],
+        "en": [
+          "Warmth",
+          "Presence",
+          "Confidence"
+        ]
+      }
+    },
+    {
+      "hex": "#B8323A",
+      "name": {
+        "pt": "Vermelho",
+        "en": "Red"
+      },
+      "keywords": {
+        "pt": [
+          "Vontade",
+          "Paixão",
+          "Ou: orgulho"
+        ],
+        "en": [
+          "Will",
+          "Passion",
+          "Or: pride"
+        ]
+      }
+    },
+    {
+      "hex": "#4A4A5A",
+      "name": {
+        "pt": "Cinza escuro",
+        "en": "Dark grey"
+      },
+      "keywords": {
+        "pt": [
+          "Discrição",
+          "O que fica por baixo"
+        ],
+        "en": [
+          "Discretion",
+          "What lies underneath"
+        ]
+      }
+    },
+    {
+      "hex": "#8AA84A",
+      "name": {
+        "pt": "Verde",
+        "en": "Green"
+      },
+      "keywords": {
+        "pt": [
+          "Crescimento",
+          "Vida lá fora"
+        ],
+        "en": [
+          "Growth",
+          "Life outside"
+        ]
+      }
+    },
+    {
+      "hex": "#E8C547",
+      "name": {
+        "pt": "Amarelo",
+        "en": "Yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Consciência",
+          "Clareza"
+        ],
+        "en": [
+          "Consciousness",
+          "Clarity"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Cigana fala de quem consulta e do lugar dessa pessoa na leitura.",
+      "Ela representa o ponto de onde tudo é visto.",
+      "O foco dela é: o que está perto de você, está acontecendo com você."
+    ],
+    "en": [
+      "The Lady speaks of the one asking and their place in the reading.",
+      "She stands for the point from which everything is seen.",
+      "Her focus: what is close to you is happening to you."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Autoconhecimento",
+          "A própria intuição",
+          "Estar presente em si"
+        ],
+        "en": [
+          "Self-knowledge",
+          "One's own intuition",
+          "Being present in oneself"
+        ]
+      },
+      "line": {
+        "pt": "“Antes de ler o mundo, eu me leio.”",
+        "en": "“Before I read the world, I read myself.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Sua posição no trabalho",
+          "Decisões que são suas",
+          "Uma colega ou chefe mulher"
+        ],
+        "en": [
+          "Your position at work",
+          "Decisions that are yours to make",
+          "A female colleague or boss"
+        ]
+      },
+      "line": {
+        "pt": "“O meu lugar também é uma escolha.”",
+        "en": "“My place is a choice too.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "O jeito como você vê a situação",
+          "Sensibilidade e percepção",
+          "Pensar a partir de si"
+        ],
+        "en": [
+          "How you see the situation",
+          "Sensitivity and perception",
+          "Thinking from your own point of view"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu enxergo depende de onde estou.”",
+        "en": "“What I see depends on where I stand.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "O corpo como um todo",
+          "Cuidar de si",
+          "Leia as cartas vizinhas para o tema"
+        ],
+        "en": [
+          "The body as a whole",
+          "Looking after yourself",
+          "Read the neighbouring cards for the theme"
+        ]
+      },
+      "line": {
+        "pt": "“Eu também faço parte da lista de cuidados.”",
+        "en": "“I'm on my own care list too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "O que você sente agora",
+          "Acolhimento",
+          "Emoções ligadas ao feminino"
+        ],
+        "en": [
+          "What you feel right now",
+          "Warmth and care",
+          "Feelings tied to the feminine"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu sinto é um dado da leitura.”",
+        "en": "“What I feel is part of the reading.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "O presente",
+          "Atrás dela, o passado; à frente, o futuro",
+          "O dia 29 do mês"
+        ],
+        "en": [
+          "The present",
+          "Behind her, the past; ahead of her, the future",
+          "The 29th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“O agora é onde eu estou de pé.”",
+        "en": "“Now is where I'm standing.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Você dentro da relação",
+          "A parceira ou uma mulher próxima",
+          "Com o Cigano: o casal"
+        ],
+        "en": [
+          "You within the relationship",
+          "A female partner or a woman close to you",
+          "With the Man: the couple"
+        ]
+      },
+      "line": {
+        "pt": "“Para estar com o outro, eu preciso estar comigo.”",
+        "en": "“To be with someone else, I need to be with myself.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Olhe para o seu papel na história",
+          "Confie na sua percepção",
+          "Ocupe o seu lugar"
+        ],
+        "en": [
+          "Look at your own part in the story",
+          "Trust what you perceive",
+          "Take up your own space"
+        ]
+      },
+      "line": {
+        "pt": "“Eu sou o centro da minha própria leitura.”",
+        "en": "“I'm the main character of my own reading.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Tudo girar em torno de si",
+          "Vaidade",
+          "Virar as costas para o que incomoda"
+        ],
+        "en": [
+          "Everything revolving around you",
+          "Vanity",
+          "Turning your back on what bothers you"
+        ]
+      },
+      "line": {
+        "pt": "“Ser o centro não é ser o mundo inteiro.”",
+        "en": "“Being the centre isn't being the whole world.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra",
+      "en": "Neutral"
+    },
+    "person": {
+      "pt": "Quem consulta, quando escolhe esta carta como significadora; ou uma mulher importante na leitura.",
+      "en": "The one asking, when they pick this card as significator; or an important woman in the reading."
+    },
+    "pair": {
+      "pt": "Mostra que o tema da carta ao lado é seu: Cigana + Casa, você em casa ou com a família.",
+      "en": "Shows that the next card's theme is yours: Lady + House, you at home or with family."
+    }
+  }
+}
