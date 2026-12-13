@@ -39,6 +39,7 @@ export default function TabStack({ segment }: { segment: string }) {
       <Stack.Screen name="settings/appearance" options={{ title: tr("App") }} />
       <Stack.Screen name="settings/account" options={{ title: tr("Keys") }} />
       <Stack.Screen name="settings/backups" options={{ title: tr("Backups") }} />
+      <Stack.Screen name="settings/calliope" options={{ title: tr("Books") }} />
       <Stack.Screen name="settings/configuration" options={{ title: tr("Tarot decks") }} />
       <Stack.Screen name="settings/decks/[path]" options={{ title: "" }} />
       <Stack.Screen name="settings/storage" options={{ title: tr("Storage") }} />

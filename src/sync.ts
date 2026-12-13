@@ -99,17 +99,18 @@ export async function restoreFromFile() {
   return apply(JSON.parse(await new File(res.assets[0].uri).text()));
 }
 
-export async function getAres(): Promise<{ url: string; token: string } | null> {
-  const [url, token] = await Promise.all([SecureStore.getItemAsync('ares-url'), SecureStore.getItemAsync('ares-token')]);
+/** `calliope` is the tester build's connection: books only, never backups */
+export async function getAres(key: 'ares' | 'calliope' = 'ares'): Promise<{ url: string; token: string } | null> {
+  const [url, token] = await Promise.all([SecureStore.getItemAsync(`${key}-url`), SecureStore.getItemAsync(`${key}-token`)]);
   return url && token ? { url, token } : null;
 }
 
-export async function setAres(url: string, token: string) {
+export async function setAres(url: string, token: string, key: 'ares' | 'calliope' = 'ares') {
   const u = url.trim().replace(/\/+$/, '');
-  if (u) await SecureStore.setItemAsync('ares-url', u);
-  else await SecureStore.deleteItemAsync('ares-url');
-  if (token.trim()) await SecureStore.setItemAsync('ares-token', token.trim());
-  else await SecureStore.deleteItemAsync('ares-token');
+  if (u) await SecureStore.setItemAsync(`${key}-url`, u);
+  else await SecureStore.deleteItemAsync(`${key}-url`);
+  if (token.trim()) await SecureStore.setItemAsync(`${key}-token`, token.trim());
+  else await SecureStore.deleteItemAsync(`${key}-token`);
 }
 
 const timed = (ms: number) => {
