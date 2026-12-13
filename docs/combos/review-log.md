@@ -137,7 +137,7 @@ Mars chose Claude, not qwen, to write the remaining pairs. Every file here is `"
   - `cups12-swords14` and `m00-cups01` (the old samples) rewritten to this pass's bar: concrete scenes instead of "a person, a place or a project", no card names or "the King's questions", no stacked stock Jungian (feeling/thinking + transcendent function + senex), then `"reviewed": true`. Every file is now reviewed.
   - Titles made unique across all 6,006 readings: "Calm that sharpens the mind" stays on m14-swords01, "The verdict that keeps you awake" on m11-swords09, "The dream finds its home" on m03-cups12, "Nurturing the craft" on m03-pents08; the others became "Temper tamed into clarity" (m08-swords01), "A fair call clouded by doubt" (m11-m18), "A daydream given room" (m03-cups11) and "Care that becomes a living" (m03-pents03).
   - `scripts/combo_angles.py` and `scripts/combo_style.py` committed; `scripts/__pycache__/` ignored.
-  - Not done: `combo_style.py` still flags "Jung saw/described" openers and card names in about 30 jungian layers of these files that were outside this follow-up (the other reading of the pair); worth the same sweep as "this week".
+  - Not done: `combo_style.py` still flags "Jung saw/described" openers or card names in 21 jungian layers of these files that were outside this follow-up (the other reading of the pair); worth the same sweep as "this week".
 
 What the separate review read fixed most often in Claude's own drafts:
 
