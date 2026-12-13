@@ -76,6 +76,7 @@ Rules:
 The study planes already carry a Jungian reading of each card. The combo layer applies it to the meeting of the two.
 
 - Name **one or two** concepts and use them: Self, ego, persona, shadow, anima/animus, puer/senex, divine child, trickster, Great Mother, the hero, individuation, inflation, enantiodromia, the transcendent function, the four functions (thinking, feeling, sensation, intuition), introversion of libido, nigredo/albedo/rubedo, the mandala.
+- Also allowed (added 13/12/2026), always with a short gloss at first use and only where the pair is about it: temenos (a protected space set apart, where inner change can happen), metanoia (a change of mind that turns a whole life round), coniunctio (the alchemists' union of opposites, which makes something neither side was alone), prima materia (the alchemists' raw starting stuff, dull and overlooked), opus (the alchemists' long work, which changes the worker as much as the material), participation mystique (an unconscious merging with a person or group, so that their feelings pass for your own; only where that merging is what the reading is about). No "Jung used/borrowed the word…": give the gloss in your own words.
 - Say **what it looks like here**: whose shadow, which content, what the person does. "The shadow is the fear that without the load you would not know who you are" is fine. "This invites shadow work" is not.
 - One sentence for the gift and one for the shadow side is a good default.
 - Explain any term the first time, in a few words ("the persona, the public face").
