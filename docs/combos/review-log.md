@@ -147,6 +147,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 |---|---|---|
 | 1 | 28 | m00 (Fool) with Cups and Pentacles; written by the lead, read by a helper |
 | 2 | 28 | m00 (Fool) with Swords and Wands; written by a helper, read by the lead |
+| 3 | 28 | m01 (Magician) with Cups and Pentacles; written by the lead, read by a helper |
 
 What the separate review read fixed most often in Claude's own drafts:
 
