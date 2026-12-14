@@ -139,6 +139,17 @@ Mars chose Claude, not qwen, to write the remaining pairs. Every file here is `"
   - `scripts/combo_angles.py` and `scripts/combo_style.py` committed; `scripts/__pycache__/` ignored.
   - Not done: `combo_style.py` still flags "Jung saw/described" openers or card names in 21 jungian layers of these files that were outside this follow-up (the other reading of the pair); worth the same sweep as "this week".
 
+What the separate review read fixed most often in Claude's own drafts:
+
+- **Thin second readings.** The reading with card 2 first came out shorter and more generic than the first (short jungian, "the job, the family, the habit" scenes). Rewritten with their own scene.
+- **Reversal templates across a batch.** With one card fixed against 30 others, the same reversal shape repeats: "The load is heavy, but you deny it…" as the `second` reversal of ~20 Ten of Wands readings, "The X was partly…" opening `first`, "[adjective] and [adjective], you…" opening `both`. Varied using the four readings (blocked, inward, too much/too little, delayed).
+- **Third-person readings.** A few summaries told the story of a named person ("Ines works two jobs…") instead of "you". Rewritten in the second person.
+- **Concept repetition.** Shadow, projection, complex and inflation drift to 5–8 uses per batch; capped at about 3 and replaced with ideas that fit (compensation, the four functions, enantiodromia, introversion of libido, identification with a role…).
+- **Repeated settings and stock frames.** Across files the same scene came back (pottery classes in 40+ files, climbing gyms, hardware shops, swimming-pool campaigns, festivals) and a closing "X is the ground; Y is the direction" sentence spread through one writer's summaries. Settings were swapped and the sentence removed.
+- **Small slips:** "burn out" as health wording, gendering the reader, "energy", titles over six words, banned phrases ("remember that", "not just", "unlock").
+
+Left open: "this week" closes a large share of advice and reversal lines; worth a sweep when the pass is complete. First-two-word openers are capped per batch, so across neighbouring batches some (e.g. "You have" in summaries) still recur.
+
 ### pt pass (14/12/2026, branch combos-pt-rest)
 
 Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claude translates them from the reviewed English, following `pt.md` (same guide as the 231 majors pairs), about 30 files per batch grouped by first card: major-minor pairs first (1,232), then minor-minor (1,540). Each batch is translated, given a separate review read against `pt.md`, then merged with `combos_pt_merge.py` (which writes only files that pass `validate_combos.py --require-pt`) and committed.
@@ -150,14 +161,12 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 3 | 28 | m01 (Magician) with Cups and Pentacles; written by the lead, read by a helper |
 | 4 | 28 | m01 (Magician) with Swords and Wands; written by a helper, read by the lead |
 | 5 | 28 | m02 (High Priestess) with Cups and Pentacles; written by the lead, read by a helper |
+| 6 | 28 | m02 (High Priestess) with Swords and Wands; written by the lead, read by a helper |
 
-What the separate review read fixed most often in Claude's own drafts:
+What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
-- **Thin second readings.** The reading with card 2 first came out shorter and more generic than the first (short jungian, "the job, the family, the habit" scenes). Rewritten with their own scene.
-- **Reversal templates across a batch.** With one card fixed against 30 others, the same reversal shape repeats: "The load is heavy, but you deny it…" as the `second` reversal of ~20 Ten of Wands readings, "The X was partly…" opening `first`, "[adjective] and [adjective], you…" opening `both`. Varied using the four readings (blocked, inward, too much/too little, delayed).
-- **Third-person readings.** A few summaries told the story of a named person ("Ines works two jobs…") instead of "you". Rewritten in the second person.
-- **Concept repetition.** Shadow, projection, complex and inflation drift to 5–8 uses per batch; capped at about 3 and replaced with ideas that fit (compensation, the four functions, enantiodromia, introversion of libido, identification with a role…).
-- **Repeated settings and stock frames.** Across files the same scene came back (pottery classes in 40+ files, climbing gyms, hardware shops, swimming-pool campaigns, festivals) and a closing "X is the ground; Y is the direction" sentence spread through one writer's summaries. Settings were swapped and the sentence removed.
-- **Small slips:** "burn out" as health wording, gendering the reader, "energy", titles over six words, banned phrases ("remember that", "not just", "unlock").
-
-Left open: "this week" closes a large share of advice and reversal lines; worth a sweep when the pass is complete. First-two-word openers are capped per batch, so across neighbouring batches some (e.g. "You have" in summaries) still recur.
+- **Stock openers.** "Existe o risco de" / "corre o risco de" opening nearly every negative (40+ per batch at first), and "O presente é … A sombra é …" closing most jungian layers. Varied by hand; later drafts avoid them up front.
+- **Gendered address.** Adjectives and participles agreeing with você slip in ("cansado", "sozinho", "pronto", "ser levado", "fica sentado") and, harder to spot, in keywords and titles ("o novato", "o vencedor"). The validator catches the common patterns; the read catches the rest.
+- **Repeated reversal wording.** "A voz interior está abafada", "emperrou", "bloqueado", "saber quieto" across a whole batch with one major fixed. Varied.
+- **Translationese and drift.** Calques ("ligação" for connection), garbled idioms, and a few meaning slips ("early train" read as "último ônibus"). Rewritten from the English meaning.
+- **Adapted places.** One helper swapped British places for Brazilian ones; reverted, since pt.md keeps concrete examples unless they make no sense in Brazil.
