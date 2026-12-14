@@ -10,7 +10,8 @@
       "first": "m04",
       "second": "swords12",
       "title": {
-        "en": "Orders carried out at a gallop"
+        "en": "Orders carried out at a gallop",
+        "pt": "Ordens cumpridas a galope"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Decisions without pause",
           "Enforcing at speed",
           "The campaign takes over"
+        ],
+        "pt": [
+          "A autoridade em plena investida",
+          "Decisões sem pausa",
+          "Fazer cumprir a toda velocidade",
+          "A campanha toma conta"
         ]
       },
       "summary": {
-        "en": "You have the position and the plan: a manager with a target, a parent with a new rule, a committee chair with a deadline. Then you push it through at full speed, cutting objections short and sending the emails before the meeting ends. Things move fast and something gets done, but people get trampled on the way."
+        "en": "You have the position and the plan: a manager with a target, a parent with a new rule, a committee chair with a deadline. Then you push it through at full speed, cutting objections short and sending the emails before the meeting ends. Things move fast and something gets done, but people get trampled on the way.",
+        "pt": "Você tem o cargo e o plano: à frente de uma equipe com uma meta, de uma casa com uma regra nova, de um comitê com um prazo. Então você empurra tudo a toda velocidade, cortando objeções e mandando os e-mails antes de a reunião terminar. As coisas andam rápido e algo é feito, mas há gente atropelada no caminho."
       },
       "negative": {
-        "en": "Certainty plus speed leaves no room for listening. You win through force, and only later find out what the people you overruled knew."
+        "en": "Certainty plus speed leaves no room for listening. You win through force, and only later find out what the people you overruled knew.",
+        "pt": "Certeza mais velocidade não deixa espaço para escutar. Você vence pela força, e só depois descobre o que sabiam as pessoas por cima de quem você passou."
       },
       "advice": {
-        "en": "Keep the goal and slow the method. Before the next decision, ask the one person most affected and wait for the answer."
+        "en": "Keep the goal and slow the method. Before the next decision, ask the one person most affected and wait for the answer.",
+        "pt": "Mantenha o objetivo e desacelere o método. Antes da próxima decisão, pergunte à pessoa mais afetada e espere a resposta."
       },
       "reversed": {
         "first": {
-          "en": "Your authority is shaky, so you charge to make up for it, firing off decisions to look in control. Steadier ground first; then the speed will carry weight."
+          "en": "Your authority is shaky, so you charge to make up for it, firing off decisions to look in control. Steadier ground first; then the speed will carry weight.",
+          "pt": "A sua autoridade vacila, e você investe para compensar, disparando decisões para parecer no controle. Primeiro um chão mais firme; aí a velocidade vai ter peso."
         },
         "second": {
-          "en": "The plan is sound, but the push stalls or turns into angry thinking instead of action. You rehearse arguments in your head; send one clear message and let it do the work."
+          "en": "The plan is sound, but the push stalls or turns into angry thinking instead of action. You rehearse arguments in your head; send one clear message and let it do the work.",
+          "pt": "O plano é bom, mas o empurrão empaca ou vira pensamento raivoso em vez de ação. Você ensaia argumentos na cabeça; mande uma mensagem clara e deixe que ela faça o trabalho."
         },
         "both": {
-          "en": "The lead is uncertain and the drive is scattered, so you swing between doing nothing and doing everything at once. Choose one goal for the month and move towards it at walking pace."
+          "en": "The lead is uncertain and the drive is scattered, so you swing between doing nothing and doing everything at once. Choose one goal for the month and move towards it at walking pace.",
+          "pt": "A liderança está incerta e o impulso, disperso, e você oscila entre não fazer nada e fazer tudo de uma vez. Escolha um objetivo para o mês e vá até ele em passo de caminhada."
         }
       },
       "jungian": {
-        "en": "Jung described the hero as the part of us that rides out to conquer, and warned against being possessed by it: when an archetype runs the ego, nuance disappears. Here an orderly will turns into a crusade. The gift is courage and decisiveness when they are needed. The shadow is fanaticism, where being in charge justifies running over anyone in the way."
+        "en": "Jung described the hero as the part of us that rides out to conquer, and warned against being possessed by it: when an archetype runs the ego, nuance disappears. Here an orderly will turns into a crusade. The gift is courage and decisiveness when they are needed. The shadow is fanaticism, where being in charge justifies running over anyone in the way.",
+        "pt": "Jung descrevia o herói como a parte de nós que sai cavalgando para conquistar, e alertava contra a possessão por ele: quando um arquétipo comanda o ego, as nuances somem. Aqui uma vontade ordeira vira cruzada. O dom é a coragem e a decisão quando são necessárias. A sombra é o fanatismo, em que mandar justifica passar por cima de quem estiver no caminho."
       }
     },
     {
       "first": "swords12",
       "second": "m04",
       "title": {
-        "en": "The charge becomes the rule"
+        "en": "The charge becomes the rule",
+        "pt": "A investida vira regra"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "The rebel takes office",
           "Momentum given a frame",
           "Speed settling into order"
+        ],
+        "pt": [
+          "A campanha vira política",
+          "A rebeldia toma posse",
+          "O embalo ganha moldura",
+          "A velocidade assenta em ordem"
         ]
       },
       "summary": {
-        "en": "It begins with a push: you rush to fix a problem at work, launch a campaign in your street, or quit and start a business in a fortnight. Once the dust settles, the cause needs running. You write the procedures, set the budget, and the person who charged in becomes the one who keeps the order."
+        "en": "It begins with a push: you rush to fix a problem at work, launch a campaign in your street, or quit and start a business in a fortnight. Once the dust settles, the cause needs running. You write the procedures, set the budget, and the person who charged in becomes the one who keeps the order.",
+        "pt": "Começa com um empurrão: você corre para resolver um problema no trabalho, lança uma campanha na sua rua, ou larga o emprego e abre um negócio em quinze dias. Quando a poeira baixa, a causa precisa de quem a conduza. Você escreve os procedimentos, define o orçamento, e quem entrou de sola vira quem mantém a ordem."
       },
       "negative": {
-        "en": "What was won in haste gets locked in without being tested. You defend rules written in the heat of the moment, and new critics meet the same force you once used."
+        "en": "What was won in haste gets locked in without being tested. You defend rules written in the heat of the moment, and new critics meet the same force you once used.",
+        "pt": "O que foi conquistado às pressas fica trancado sem ser testado. Você defende regras escritas no calor do momento, e os críticos novos encontram a mesma força que você usava."
       },
       "advice": {
-        "en": "Review the decisions you made during the rush. Keep the ones that still make sense and rewrite the rest calmly."
+        "en": "Review the decisions you made during the rush. Keep the ones that still make sense and rewrite the rest calmly.",
+        "pt": "Revise as decisões que tomou durante a correria. Fique com as que ainda fazem sentido e reescreva o resto com calma."
       },
       "reversed": {
         "first": {
-          "en": "The charge falters or misses its target, and you build order around a half-finished fight. Finish or drop the campaign before you make it permanent."
+          "en": "The charge falters or misses its target, and you build order around a half-finished fight. Finish or drop the campaign before you make it permanent.",
+          "pt": "A investida vacila ou erra o alvo, e você constrói ordem em volta de uma briga pela metade. Termine ou largue a campanha antes de torná-la permanente."
         },
         "second": {
-          "en": "You gained ground fast but avoid the dull work of running it, so the win slips away. Give the structure one afternoon a week."
+          "en": "You gained ground fast but avoid the dull work of running it, so the win slips away. Give the structure one afternoon a week.",
+          "pt": "Você ganhou terreno rápido, mas foge do trabalho chato de conduzi-lo, e a vitória escapa. Dê à estrutura uma tarde por semana."
         },
         "both": {
-          "en": "The drive has burned out and nobody is in charge of what remains. Rest first; then pick the one gain worth protecting and put a simple rule around it."
+          "en": "The drive has burned out and nobody is in charge of what remains. Rest first; then pick the one gain worth protecting and put a simple rule around it.",
+          "pt": "O impulso se queimou e ninguém cuida do que sobrou. Descanse primeiro; depois escolha a única conquista que vale proteger e ponha uma regra simples em volta dela."
         }
       },
       "jungian": {
-        "en": "Jung wrote of libido, our life force, being channelled from instinct into lasting forms, as a river is guided into a mill race. The headlong drive of the charge is caught and put to work in procedures and roles. At its best, the effort outlasts the excitement. The shadow is the old fighter now in charge, punishing the very impatience that got them there."
+        "en": "Jung wrote of libido, our life force, being channelled from instinct into lasting forms, as a river is guided into a mill race. The headlong drive of the charge is caught and put to work in procedures and roles. At its best, the effort outlasts the excitement. The shadow is the old fighter now in charge, punishing the very impatience that got them there.",
+        "pt": "Jung escreveu sobre a libido, a nossa força vital, sendo canalizada do instinto para formas duradouras, como um rio desviado para mover um moinho. O impulso desenfreado da investida é capturado e posto a trabalhar em procedimentos e papéis. No melhor, o esforço dura mais que a empolgação. A sombra é quem lutou e agora, no comando, pune justamente a impaciência que abriu esse caminho."
       }
     }
   ]

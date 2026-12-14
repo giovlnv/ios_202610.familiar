@@ -10,7 +10,8 @@
       "first": "m04",
       "second": "swords04",
       "title": {
-        "en": "The ruler takes leave"
+        "en": "The ruler takes leave",
+        "pt": "Quem governa tira licença"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Rules that protect a pause",
           "Stepping down to recover",
           "The boss off duty"
+        ],
+        "pt": [
+          "A autoridade que agenda o próprio descanso",
+          "Regras que protegem uma pausa",
+          "Afastar-se para se recuperar",
+          "A chefia de folga"
         ]
       },
       "summary": {
-        "en": "You have held things together for months: the team, the budget, the family timetable. Now the same sense of order has to be turned on yourself. You book the leave, hand over the keys for two weeks and make the rest as non-negotiable as any meeting you would chair."
+        "en": "You have held things together for months: the team, the budget, the family timetable. Now the same sense of order has to be turned on yourself. You book the leave, hand over the keys for two weeks and make the rest as non-negotiable as any meeting you would chair.",
+        "pt": "Há meses você segura as coisas: a equipe, o orçamento, a agenda da família. Agora o mesmo senso de ordem precisa se voltar para você. Você marca as férias, passa as chaves adiante por duas semanas e torna o descanso tão inegociável quanto qualquer reunião que presidiria."
       },
       "negative": {
-        "en": "Control does not switch off easily. You can end up running your rest like a project, checking messages from the sofa and calling it a break."
+        "en": "Control does not switch off easily. You can end up running your rest like a project, checking messages from the sofa and calling it a break.",
+        "pt": "O controle não desliga fácil. Você pode acabar administrando o descanso como um projeto, conferindo mensagens do sofá e chamando isso de pausa."
       },
       "advice": {
-        "en": "Put the pause in the calendar with a start and an end, name who covers for you, and keep your phone in another room for the first day."
+        "en": "Put the pause in the calendar with a start and an end, name who covers for you, and keep your phone in another room for the first day.",
+        "pt": "Ponha a pausa na agenda com começo e fim, diga quem cobre você, e deixe o celular em outro cômodo no primeiro dia."
       },
       "reversed": {
         "first": {
-          "en": "The order you kept was already brittle, and the retreat comes as a collapse more than a choice. Use it to rebuild the rules, not to defend the old ones."
+          "en": "The order you kept was already brittle, and the retreat comes as a collapse more than a choice. Use it to rebuild the rules, not to defend the old ones.",
+          "pt": "A ordem que você mantinha já estava quebradiça, e o recolhimento chega mais como desmoronamento do que como escolha. Use-o para refazer as regras, e não para defender as antigas."
         },
         "second": {
-          "en": "You plan the rest but never take it, or you take it and cannot let go. The structure you built leaves no room for you to be absent."
+          "en": "You plan the rest but never take it, or you take it and cannot let go. The structure you built leaves no room for you to be absent.",
+          "pt": "Você planeja o descanso e nunca o tira, ou tira e não consegue soltar. A estrutura que você construiu não deixa espaço para a sua ausência."
         },
         "both": {
-          "en": "The rules have lapsed and the rest never comes, so you drift through tired days without deciding anything. Decide one small thing about your hours and keep it for a week."
+          "en": "The rules have lapsed and the rest never comes, so you drift through tired days without deciding anything. Decide one small thing about your hours and keep it for a week.",
+          "pt": "As regras caducaram e o descanso nunca vem, e os dias cansados passam sem nenhuma decisão. Decida uma coisa pequena sobre o seu horário e mantenha por uma semana."
         }
       },
       "jungian": {
-        "en": "Jung described a one-sided attitude as one that pushes its opposite into the unconscious, where it returns as a symptom. Someone who identifies with being in charge pushes away their need to be looked after, and it comes back as exhaustion. The gift is a ruler who knows his limits. The shadow is treating rest as weakness and getting ill instead of stopping."
+        "en": "Jung described a one-sided attitude as one that pushes its opposite into the unconscious, where it returns as a symptom. Someone who identifies with being in charge pushes away their need to be looked after, and it comes back as exhaustion. The gift is a ruler who knows his limits. The shadow is treating rest as weakness and getting ill instead of stopping.",
+        "pt": "Jung descrevia uma atitude unilateral como aquela que empurra o seu oposto para o inconsciente, de onde ele volta como sintoma. Quem se identifica com estar no comando afasta a própria necessidade de cuidado, e ela volta como exaustão. O dom é uma liderança que conhece os próprios limites. A sombra é tratar o descanso como fraqueza e adoecer em vez de parar."
       }
     },
     {
       "first": "swords04",
       "second": "m04",
       "title": {
-        "en": "Rest that sets the terms"
+        "en": "Rest that sets the terms",
+        "pt": "Um descanso que dita os termos"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Quiet that clarifies the rules",
           "Coming back with conditions",
           "A clear head takes charge"
+        ],
+        "pt": [
+          "Recuperar-se antes de comandar",
+          "A quietude que esclarece as regras",
+          "Voltar com condições",
+          "Uma cabeça clara toma as rédeas"
         ]
       },
       "summary": {
-        "en": "After a stretch of burnout or a long illness, you withdraw and let your mind go quiet. In that stillness you work out what you will and will not accept. You return to work with fixed hours, say no to weekend emails and run your own diary instead of letting others fill it."
+        "en": "After a stretch of burnout or a long illness, you withdraw and let your mind go quiet. In that stillness you work out what you will and will not accept. You return to work with fixed hours, say no to weekend emails and run your own diary instead of letting others fill it.",
+        "pt": "Depois de uma fase de esgotamento ou de uma doença longa, você se recolhe e deixa a mente silenciar. Nessa calma, descobre o que vai e o que não vai aceitar. Volta ao trabalho com horário fixo, diz não aos e-mails de fim de semana e cuida da própria agenda em vez de deixar que os outros a encham."
       },
       "negative": {
-        "en": "Retreat can harden into rigid rules. Coming back with a list of demands and no warmth makes people obey you without trusting you."
+        "en": "Retreat can harden into rigid rules. Coming back with a list of demands and no warmth makes people obey you without trusting you.",
+        "pt": "O recolhimento pode endurecer em regras rígidas. Voltar com uma lista de exigências e nenhum calor faz as pessoas obedecerem sem confiar em você."
       },
       "advice": {
-        "en": "Write down the three conditions that would keep you well, then tell the people they affect in plain words before you go back."
+        "en": "Write down the three conditions that would keep you well, then tell the people they affect in plain words before you go back.",
+        "pt": "Anote as três condições que manteriam a sua saúde, e conte às pessoas afetadas, com palavras simples, antes de voltar."
       },
       "reversed": {
         "first": {
-          "en": "The rest does not happen: you skip the break and go straight to imposing order. Authority built on a tired mind turns harsh; give yourself the pause first."
+          "en": "The rest does not happen: you skip the break and go straight to imposing order. Authority built on a tired mind turns harsh; give yourself the pause first.",
+          "pt": "O descanso não acontece: você pula a pausa e vai direto impor ordem. Uma autoridade construída sobre uma mente cansada fica dura; tire a pausa primeiro."
         },
         "second": {
-          "en": "You recover well, but you hesitate to take charge afterwards. The clarity you found stays private while others keep deciding for you."
+          "en": "You recover well, but you hesitate to take charge afterwards. The clarity you found stays private while others keep deciding for you.",
+          "pt": "Você se recupera bem, mas hesita em voltar a liderar depois. A clareza que encontrou fica guardada enquanto os outros continuam decidindo por você."
         },
         "both": {
-          "en": "The retreat drags on and the return keeps being postponed. Pick a date to come back to one responsibility, a small one, and let the rest follow."
+          "en": "The retreat drags on and the return keeps being postponed. Pick a date to come back to one responsibility, a small one, and let the rest follow.",
+          "pt": "O recolhimento se arrasta e a volta vive sendo adiada. Escolha uma data para voltar a uma responsabilidade, uma pequena, e deixe o resto vir depois."
         }
       },
       "jungian": {
-        "en": "Jung saw introversion of libido, interest turning inward, as a necessary phase before a new attitude can form. Here a person withdraws and, in the quiet, the ego regains its footing and its sense of what it is responsible for. The gift is authority grounded in self-knowledge. The shadow is using the new firmness to keep everyone at a distance, so the wall built for rest becomes a wall against people."
+        "en": "Jung saw introversion of libido, interest turning inward, as a necessary phase before a new attitude can form. Here a person withdraws and, in the quiet, the ego regains its footing and its sense of what it is responsible for. The gift is authority grounded in self-knowledge. The shadow is using the new firmness to keep everyone at a distance, so the wall built for rest becomes a wall against people.",
+        "pt": "Para Jung, a introversão da libido, o interesse se voltando para dentro, é uma fase necessária antes que uma atitude nova se forme. Aqui uma pessoa se recolhe e, na quietude, o ego recupera o chão e a noção do que está sob a sua responsabilidade. O ganho é uma autoridade apoiada no autoconhecimento. A sombra é usar a firmeza nova para manter todo mundo à distância, e o muro erguido para o descanso vira um muro contra as pessoas."
       }
     }
   ]
