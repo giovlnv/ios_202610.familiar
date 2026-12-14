@@ -13,11 +13,11 @@ import { bookPaths, cardSections, pairsFor } from '../journal';
 import { allSources, loadSources, saveSources, Sources, usesBook } from '../sectionCards';
 import { getOnboarding, allPaths } from '../familiar';
 import { getBook } from '../storage';
-import { explanationsOn } from '../explanations';
 import { c, themed } from '../theme';
 import { cardNumber } from '../numerology';
 import { cardAstro } from '../astrology';
 import { hasStudy } from '../cardStudy';
+import { Marquee } from './Marquee';
 
 const excerpt = (paras: { kind: string; text: string }[], kind: string, max: number) =>
   paras.filter((p) => p.kind === kind).slice(0, max).map((p) => p.text);
@@ -176,17 +176,12 @@ export default function CardSheet({
               if (!sec) return null;
               const open = openBooks.includes(f.folder);
               const book = excerpt(sec.paras, 'book', 3);
-              const explain = explanationsOn(f.folder) ? (sec.explain?.slice(0, 2) ?? excerpt(sec.paras, 'explain', 2)) : [];
               return (
                 <View key={f.folder} style={s.card}>
                   <Pressable style={s.cardHead} onPress={() => setOpenBooks(flip(openBooks, f.folder))} accessibilityState={{ expanded: open }}>
                     <View style={{ flex: 1, gap: 2 }}>
-                      <Text style={s.book} numberOfLines={1}>
-                        {f.book}
-                      </Text>
-                      <Text style={s.section} numberOfLines={open ? undefined : 1}>
-                        {sec.title}
-                      </Text>
+                      <Marquee style={s.book}>{f.book}</Marquee>
+                      {open ? <Text style={s.section}>{sec.title}</Text> : <Marquee style={s.section}>{sec.title}</Marquee>}
                     </View>
                     <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={18} color={c.dim} />
                   </Pressable>
@@ -196,12 +191,6 @@ export default function CardSheet({
                       {!!book.length && <Text style={s.label}>{tr("From the book")}</Text>}
                       {book.map((t, i) => (
                         <Text key={i} style={s.text}>
-                          {t}
-                        </Text>
-                      ))}
-                      {!!explain.length && <Text style={s.label}>{tr("Interpretation")}</Text>}
-                      {explain.map((t, i) => (
-                        <Text key={i} style={[s.text, { color: c.explain }]}>
                           {t}
                         </Text>
                       ))}

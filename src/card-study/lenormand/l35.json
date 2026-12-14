@@ -1,0 +1,500 @@
+{
+  "id": "l35",
+  "number": "35",
+  "name": {
+    "pt": "A Âncora",
+    "en": "The Anchor"
+  },
+  "subtitle": {
+    "pt": "Carta 35 · Nove de Espadas",
+    "en": "Card 35 · Nine of Spades"
+  },
+  "intro": {
+    "pt": "A Âncora está deitada na areia, com a corrente solta e um barco encalhado ao fundo. É a carta da estabilidade, da segurança e do que veio para ficar: o porto seguro no meio da tempestade. Também fala de chegar ao destino e de persistir. O outro lado é a acomodação: o que prende demais deixa de proteger e passa a parar.",
+    "en": "The Anchor lies on the sand, its chain loose and a beached boat behind it. It is the card of stability, security and what is here to stay: the safe harbour in the middle of the storm. It also speaks of reaching your destination and of persistence. The other side is getting too comfortable: what holds too tight stops protecting you and starts holding you back."
+  },
+  "verse": {
+    "pt": "Esta carta traz consolo a quem está triste. E também te diz, com calma: tome muito cuidado.",
+    "en": "This card brings comfort to the one in sorrow. And it also tells you gently: be on your guard."
+  },
+  "symbols": [
+    {
+      "key": "anchor",
+      "crop": {
+        "x": 0.58,
+        "y": 0.79,
+        "r": 0.14
+      },
+      "title": {
+        "pt": "Âncora de ferro",
+        "en": "Iron anchor"
+      },
+      "keywords": {
+        "pt": [
+          "Estabilidade",
+          "Segurança",
+          "Algo que dura"
+        ],
+        "en": [
+          "Stability",
+          "Security",
+          "Something that lasts"
+        ]
+      }
+    },
+    {
+      "key": "stock",
+      "crop": {
+        "x": 0.78,
+        "y": 0.67,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Travessa de madeira",
+        "en": "Wooden stock"
+      },
+      "keywords": {
+        "pt": [
+          "Equilíbrio",
+          "O que firma no fundo",
+          "Apoio"
+        ],
+        "en": [
+          "Balance",
+          "What grips the seabed",
+          "Support"
+        ]
+      }
+    },
+    {
+      "key": "chain",
+      "crop": {
+        "x": 0.68,
+        "y": 0.88,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Corrente",
+        "en": "Chain"
+      },
+      "keywords": {
+        "pt": [
+          "Laços fortes",
+          "Compromisso",
+          "Ou: estar preso"
+        ],
+        "en": [
+          "Strong ties",
+          "Commitment",
+          "Or: being tied down"
+        ]
+      }
+    },
+    {
+      "key": "boat",
+      "crop": {
+        "x": 0.3,
+        "y": 0.66,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Barco encalhado",
+        "en": "Beached boat"
+      },
+      "keywords": {
+        "pt": [
+          "Chegada ao destino",
+          "Descanso",
+          "Ou: energia parada"
+        ],
+        "en": [
+          "Arrival",
+          "Rest",
+          "Or: stalled energy"
+        ]
+      }
+    },
+    {
+      "key": "sand",
+      "crop": {
+        "x": 0.22,
+        "y": 0.83,
+        "r": 0.12
+      },
+      "title": {
+        "pt": "Areia da praia",
+        "en": "Beach sand"
+      },
+      "keywords": {
+        "pt": [
+          "Chão firme",
+          "Litoral, porto",
+          "Pé no chão"
+        ],
+        "en": [
+          "Solid ground",
+          "Coast, harbour",
+          "Feet on the ground"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Consolo na tristeza",
+          "Atenção e cuidado"
+        ],
+        "en": [
+          "Comfort in sorrow",
+          "Care and caution"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#E3C063",
+      "name": {
+        "pt": "Amarelo-areia",
+        "en": "Sand yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Chão firme",
+          "Calor",
+          "Segurança"
+        ],
+        "en": [
+          "Solid ground",
+          "Warmth",
+          "Security"
+        ]
+      }
+    },
+    {
+      "hex": "#BFD9D4",
+      "name": {
+        "pt": "Azul claro",
+        "en": "Light blue"
+      },
+      "keywords": {
+        "pt": [
+          "Calma",
+          "Esperança"
+        ],
+        "en": [
+          "Calm",
+          "Hope"
+        ]
+      }
+    },
+    {
+      "hex": "#2F3F3A",
+      "name": {
+        "pt": "Verde-escuro quase preto",
+        "en": "Near-black green"
+      },
+      "keywords": {
+        "pt": [
+          "Peso",
+          "Seriedade",
+          "Firmeza"
+        ],
+        "en": [
+          "Weight",
+          "Seriousness",
+          "Firmness"
+        ]
+      }
+    },
+    {
+      "hex": "#8A4E3A",
+      "name": {
+        "pt": "Marrom",
+        "en": "Brown"
+      },
+      "keywords": {
+        "pt": [
+          "Terra",
+          "Tradição"
+        ],
+        "en": [
+          "Earth",
+          "Tradition"
+        ]
+      }
+    },
+    {
+      "hex": "#A8A8A0",
+      "name": {
+        "pt": "Cinza",
+        "en": "Grey"
+      },
+      "keywords": {
+        "pt": [
+          "Laços",
+          "Resistência"
+        ],
+        "en": [
+          "Ties",
+          "Endurance"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Âncora fala de estabilidade, segurança e permanência.",
+      "Ela representa o porto seguro e o que veio para ficar.",
+      "O foco dela é: firmar os pés e persistir."
+    ],
+    "en": [
+      "The Anchor speaks of stability, security and permanence.",
+      "It stands for the safe harbour and what is here to stay.",
+      "Its focus: plant your feet and keep going."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Aterramento",
+          "Proteção",
+          "Esperança que sustenta"
+        ],
+        "en": [
+          "Grounding",
+          "Protection",
+          "Hope that holds you up"
+        ]
+      },
+      "line": {
+        "pt": "“Na tempestade, é a âncora que segura o barco.”",
+        "en": "“In a storm, it's the anchor that holds the boat.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Emprego estável, cargo fixo",
+          "Carreira sólida, tempo de casa",
+          "Renda segura, investimento de longo prazo"
+        ],
+        "en": [
+          "A steady job, a permanent post",
+          "A solid career, seniority",
+          "Secure income, a long-term investment"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu construo com calma fica de pé.”",
+        "en": "“What I build patiently keeps standing.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Determinação e força de vontade",
+          "Constância",
+          "Ideias firmes, às vezes rígidas"
+        ],
+        "en": [
+          "Determination and willpower",
+          "Consistency",
+          "Firm ideas, sometimes rigid ones"
+        ]
+      },
+      "line": {
+        "pt": "“Persistência vence resistência.”",
+        "en": "“Persistence beats resistance.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Quadril e ossos da bacia",
+          "Quadro estável, recuperação firme",
+          "Gravidez que se confirma"
+        ],
+        "en": [
+          "Hips and pelvic bones",
+          "A stable condition, steady recovery",
+          "A pregnancy that holds"
+        ]
+      },
+      "line": {
+        "pt": "“Um passo firme de cada vez.”",
+        "en": "“One steady step at a time.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Segurança e confiança",
+          "Consolo",
+          "Apego"
+        ],
+        "en": [
+          "Security and trust",
+          "Comfort",
+          "Attachment"
+        ]
+      },
+      "line": {
+        "pt": "“Eu sou o meu próprio porto.”",
+        "en": "“I am my own harbour.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Tempo longo: um ano ou mais",
+          "Para a vida toda",
+          "Algo que veio para ficar"
+        ],
+        "en": [
+          "A long time: a year or more",
+          "Lifelong",
+          "Something here to stay"
+        ]
+      },
+      "line": {
+        "pt": "“O que é sólido não tem pressa.”",
+        "en": "“What is solid is in no hurry.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação estável e fiel",
+          "Alguém com quem dá para contar",
+          "Ou: relação acomodada"
+        ],
+        "en": [
+          "A steady, faithful relationship",
+          "Someone you can count on",
+          "Or: a relationship stuck in a rut"
+        ]
+      },
+      "line": {
+        "pt": "“Ficar é uma escolha que se renova.”",
+        "en": "“Staying is a choice you keep renewing.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Não desista",
+          "Firme os pés no chão",
+          "Mantenha o rumo"
+        ],
+        "en": [
+          "Don't give up",
+          "Keep your feet on the ground",
+          "Stay the course"
+        ]
+      },
+      "line": {
+        "pt": "“Você está quase lá.”",
+        "en": "“You're almost there.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Acomodação e energia parada",
+          "Teimosia",
+          "Sentir-se preso"
+        ],
+        "en": [
+          "Getting too comfortable, stalled energy",
+          "Stubbornness",
+          "Feeling trapped"
+        ]
+      },
+      "line": {
+        "pt": "“Âncora serve para o porto, não para a viagem inteira.”",
+        "en": "“An anchor is for the harbour, not the whole voyage.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva, mas vizinhas negativas a prendem",
+      "en": "Positive, but negative neighbours weigh it down"
+    },
+    "person": {
+      "pt": "Uma pessoa estável, leal e confiável; às vezes teimosa ou presa aos próprios hábitos.",
+      "en": "A steady, loyal, reliable person; sometimes stubborn or set in their ways."
+    },
+    "pair": {
+      "pt": "Firma e dá duração à carta ao lado: Navio + Âncora, chegar ao destino.",
+      "en": "Makes the card beside it steady and lasting: Ship + Anchor, reaching your destination."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "girassol, alecrim, rosa branca (para energia parada), trimeia (medo, apego e depressão), carqueja (para o fígado)",
+        "en": "sunflower, rosemary, white rose (for stalled energy), trimeia (fear, attachment and depression), carqueja (for the liver)"
+      },
+      "florals": {
+        "pt": "Mimosa, Sonchus (soltar a raiva e a estagnação)",
+        "en": "Mimosa, Sonchus (releasing anger and stagnation)"
+      }
+    }
+  }
+}

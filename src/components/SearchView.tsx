@@ -8,6 +8,7 @@ import { router } from 'expo-router';
 import { load, OLResult, searchOpenLibrary, STATUS_LABEL, TBook } from '../tracker';
 import { Cover } from './ui';
 import { c, themed } from '../theme';
+import { Marquee } from './Marquee';
 
 export default function SearchView({ onPick, header }: { onPick: (r: OLResult) => void; header?: React.ReactNode }) {
   const pad = usePad();
@@ -60,12 +61,10 @@ export default function SearchView({ onPick, header }: { onPick: (r: OLResult) =
                 <Pressable key={b.id} style={s.row} onPress={() => router.push({ pathname: '/title/[id]', params: { id: b.id } })}>
                   <Cover book={b} width={48} />
                   <View style={{ flex: 1 }}>
-                    <Text style={s.title} numberOfLines={2}>
-                      {b.title}
-                    </Text>
-                    <Text style={s.dim} numberOfLines={1}>
+                    <Marquee style={s.title}>{b.title}</Marquee>
+                    <Marquee style={s.dim}>
                       {[b.authors.join(', '), b.status !== 'none' ? STATUS_LABEL[b.status] : '', b.audio ? 'Audiobook' : ''].filter(Boolean).join(' · ')}
-                    </Text>
+                    </Marquee>
                   </View>
                 </Pressable>
               ))}
@@ -78,13 +77,11 @@ export default function SearchView({ onPick, header }: { onPick: (r: OLResult) =
           <Pressable style={s.row} onPress={() => onPick(r)}>
             <Cover book={{ coverId: r.coverId, title: r.title }} width={48} />
             <View style={{ flex: 1 }}>
-              <Text style={s.title} numberOfLines={2}>
-                {r.title}
-              </Text>
-              <Text style={s.dim} numberOfLines={1}>
+              <Marquee style={s.title}>{r.title}</Marquee>
+              <Marquee style={s.dim}>
                 {r.authors.join(', ') || tr("Unknown author")}
                 {r.year ? ` · ${r.year}` : ''}
-              </Text>
+              </Marquee>
             </View>
           </Pressable>
         )}

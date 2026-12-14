@@ -1,0 +1,37 @@
+{
+  "title": { "pt": "baralho cigano", "en": "baralho cigano" },
+  "tagline": { "pt": "guia de bolso para as 36 cartas", "en": "a pocket guide to the 36 cards" },
+  "pages": [
+    {
+      "title": { "pt": "como ler cada carta", "en": "how to read each card" },
+      "lead": {
+        "pt": "Cada carta ocupa duas páginas: a primeira mostra o que está na imagem, a segunda mostra o que ela diz numa leitura.",
+        "en": "Each card takes two pages: the first shows what is in the picture, the second shows what it says in a reading."
+      },
+      "parts": [
+        { "title": { "pt": "Carta e introdução", "en": "Card and introduction" }, "text": { "pt": "A carta no baralho Dondorf de 1910, a carta de jogar que ela traz no canto e a ideia central dela em poucas linhas.", "en": "The card in the 1910 Dondorf deck, the playing card in its corner and its core idea in a few lines." } },
+        { "title": { "pt": "O verso", "en": "The verse" }, "text": { "pt": "O quadro no alto da carta traz um verso em alemão. A tradução vem logo abaixo da introdução.", "en": "The box at the top of the card holds a German verse. Its translation follows the introduction." } },
+        { "title": { "pt": "Símbolos e cores", "en": "Symbols and colours" }, "text": { "pt": "Os detalhes da imagem, cada um num círculo recortado da carta, e as cores principais com o que sugerem.", "en": "The details of the picture, each in a circle cropped from the card, and the main colours with what they suggest." } },
+        { "title": { "pt": "Na leitura", "en": "In a reading" }, "text": { "pt": "Se a carta puxa para o bem ou para o mal, que pessoa ela pode ser e como ela se junta à carta ao lado.", "en": "Whether the card leans good or bad, who it can be as a person and how it combines with the card beside it." } },
+        { "title": { "pt": "Resumo e os nove planos", "en": "Summary and the nine planes" }, "text": { "pt": "Três linhas sobre a carta e o que ela diz em cada área da vida, com uma frase para lembrar.", "en": "Three lines on the card and what it says in each area of life, with a line to remember." } }
+      ]
+    },
+    {
+      "title": { "pt": "como o baralho cigano fala", "en": "how the baralho cigano speaks" },
+      "lead": {
+        "pt": "No tarô, uma carta sozinha já conta uma história. No baralho cigano, as cartas falam em frases: uma carta é o assunto, a do lado diz como ele é.",
+        "en": "In tarot, a single card already tells a story. In the baralho cigano, cards speak in sentences: one card is the subject, the next one says what it is like."
+      },
+      "parts": [
+        { "title": { "pt": "Pares", "en": "Pairs" }, "text": { "pt": "Leia duas cartas juntas: a primeira é o tema, a segunda descreve. Cavaleiro + Casa é notícia sobre a casa; Casa + Cavaleiro é uma casa nova ou uma visita.", "en": "Read two cards together: the first is the topic, the second describes it. Rider + House is news about the home; House + Rider is a new home or a visit." } },
+        { "title": { "pt": "Polaridade", "en": "Polarity" }, "text": { "pt": "Algumas cartas puxam para o bem, outras para o mal, e as neutras pegam a cor das vizinhas. Uma carta forte ao lado muda a frase toda.", "en": "Some cards lean good, some lean bad, and the neutral ones take the colour of their neighbours. A strong card next door changes the whole sentence." } },
+        { "title": { "pt": "As cartas de pessoa", "en": "The person cards" }, "text": { "pt": "O Cigano e a Cigana costumam representar quem consulta ou a pessoa mais importante da pergunta. Cada um escolhe a carta que o representa.", "en": "The Gentleman and the Lady usually stand for the one asking or the most important person in the question. Each reader chooses the card that stands for them." } },
+        { "title": { "pt": "Perto e longe", "en": "Near and far" }, "text": { "pt": "Na mesa grande, com as 36 cartas, o que fica perto da carta de quem consulta pesa mais e chega antes; o que fica longe pesa menos.", "en": "In the big spread with all 36 cards, what lies close to the querent's card weighs more and comes sooner; what lies far weighs less." } }
+      ],
+      "credit": {
+        "pt": "Imagens: baralho Dondorf (c. 1910), digitalização da Etteilla Foundation, CC BY-NC 4.0.",
+        "en": "Images: Dondorf deck (c. 1910), scanned by the Etteilla Foundation, CC BY-NC 4.0."
+      }
+    }
+  ]
+}

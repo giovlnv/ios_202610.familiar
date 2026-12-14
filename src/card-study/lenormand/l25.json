@@ -1,0 +1,461 @@
+{
+  "id": "l25",
+  "number": "25",
+  "name": {
+    "pt": "O Anel",
+    "en": "The Ring"
+  },
+  "subtitle": {
+    "pt": "Carta 25 · Ás de Paus",
+    "en": "Card 25 · Ace of Clubs"
+  },
+  "intro": {
+    "pt": "O Anel é uma aliança dourada enfeitada com rosas, sozinha no centro da carta. É a carta dos compromissos: casamento, parcerias, contratos, acordos e tudo que une duas partes. Também é o círculo que se fecha e o ciclo que se repete. Costuma ser positiva, mas as cartas ao lado mostram se o laço aperta ou se rompe.",
+    "en": "The Ring is a golden band decorated with roses, alone in the middle of the card. It is the card of commitment: marriage, partnerships, contracts, agreements and everything that binds two sides together. It is also the circle that closes and the cycle that repeats. It is usually positive, but the cards beside it show whether the bond tightens or breaks."
+  },
+  "verse": {
+    "pt": "Anel, se ele estiver à direita, o casamento acontece; mas, do lado esquerdo, o laço do amor se rompe.",
+    "en": "Ring, if it lies on the right, the marriage comes about; but on the left-hand side, the bond of love breaks."
+  },
+  "symbols": [
+    {
+      "key": "band",
+      "crop": {
+        "x": 0.5,
+        "y": 0.67,
+        "r": 0.16
+      },
+      "title": {
+        "pt": "Aliança dourada",
+        "en": "Golden band"
+      },
+      "keywords": {
+        "pt": [
+          "Compromisso",
+          "União",
+          "Contrato"
+        ],
+        "en": [
+          "Commitment",
+          "Union",
+          "A contract"
+        ]
+      }
+    },
+    {
+      "key": "roses",
+      "crop": {
+        "x": 0.5,
+        "y": 0.57,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Rosas no topo do anel",
+        "en": "Roses on top of the ring"
+      },
+      "keywords": {
+        "pt": [
+          "Amor que firma",
+          "Valor",
+          "Algo precioso"
+        ],
+        "en": [
+          "Love made official",
+          "Value",
+          "Something precious"
+        ]
+      }
+    },
+    {
+      "key": "circle",
+      "crop": {
+        "x": 0.48,
+        "y": 0.68,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "O círculo vazio",
+        "en": "The empty circle"
+      },
+      "keywords": {
+        "pt": [
+          "Ciclo",
+          "Repetição",
+          "O que volta"
+        ],
+        "en": [
+          "A cycle",
+          "Repetition",
+          "What comes back"
+        ]
+      }
+    },
+    {
+      "key": "flowers",
+      "crop": {
+        "x": 0.38,
+        "y": 0.59,
+        "r": 0.05
+      },
+      "title": {
+        "pt": "Florzinhas rosadas",
+        "en": "Little pink flowers"
+      },
+      "keywords": {
+        "pt": [
+          "Carinho",
+          "Celebração",
+          "Promessa"
+        ],
+        "en": [
+          "Affection",
+          "Celebration",
+          "A promise"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "À direita: casamento",
+          "À esquerda: separação"
+        ],
+        "en": [
+          "On the right: marriage",
+          "On the left: separation"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#C9A23A",
+      "name": {
+        "pt": "Dourado",
+        "en": "Gold"
+      },
+      "keywords": {
+        "pt": [
+          "Valor",
+          "Promessa",
+          "Algo que dura"
+        ],
+        "en": [
+          "Value",
+          "A promise",
+          "Something that lasts"
+        ]
+      }
+    },
+    {
+      "hex": "#8A3A28",
+      "name": {
+        "pt": "Marrom avermelhado",
+        "en": "Reddish brown"
+      },
+      "keywords": {
+        "pt": [
+          "Laço firme",
+          "Seriedade",
+          "Ou: aperto"
+        ],
+        "en": [
+          "A firm tie",
+          "Seriousness",
+          "Or: tightness"
+        ]
+      }
+    },
+    {
+      "hex": "#D99A8A",
+      "name": {
+        "pt": "Rosa",
+        "en": "Pink"
+      },
+      "keywords": {
+        "pt": [
+          "Afeto",
+          "Romance"
+        ],
+        "en": [
+          "Affection",
+          "Romance"
+        ]
+      }
+    },
+    {
+      "hex": "#D6E6E0",
+      "name": {
+        "pt": "Verde-água pálido",
+        "en": "Pale aqua"
+      },
+      "keywords": {
+        "pt": [
+          "Harmonia",
+          "Calma",
+          "Espaço para o outro"
+        ],
+        "en": [
+          "Harmony",
+          "Calm",
+          "Room for the other"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Anel fala de compromisso, parcerias e acordos.",
+      "Ele representa o laço que une duas partes.",
+      "O foco dele é: o que você firma, você cuida."
+    ],
+    "en": [
+      "The Ring speaks of commitment, partnerships and agreements.",
+      "It stands for the bond that joins two sides.",
+      "Its focus: what you commit to, you look after."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "A união dos opostos",
+          "Tudo o que se dá, volta",
+          "Constância e fidelidade a si"
+        ],
+        "en": [
+          "The union of opposites",
+          "Everything you give comes back",
+          "Consistency and being true to yourself"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu coloco no círculo volta para mim.”",
+        "en": "“What I put into the circle comes back to me.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Contrato, acordo, sociedade",
+          "Fusão, conta conjunta, bens em comum",
+          "Rotina estável ou trabalho repetitivo"
+        ],
+        "en": [
+          "A contract, an agreement, a partnership",
+          "A merger, a joint account, shared assets",
+          "A steady routine or repetitive work"
+        ]
+      },
+      "line": {
+        "pt": "“Um bom acordo é bom para os dois lados.”",
+        "en": "“A good deal is good for both sides.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Decisão tomada",
+          "Confirmação",
+          "Ou: pensar em círculos"
+        ],
+        "en": [
+          "A decision made",
+          "Confirmation",
+          "Or: going round in circles"
+        ]
+      },
+      "line": {
+        "pt": "“Fechar um ciclo também é uma resposta.”",
+        "en": "“Closing a circle is an answer too.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Exames de rotina, tratamento contínuo",
+          "Sistema linfático",
+          "Condições crônicas ou que andam juntas"
+        ],
+        "en": [
+          "Routine check-ups, ongoing treatment",
+          "The lymphatic system",
+          "Chronic conditions, or ones that come together"
+        ]
+      },
+      "line": {
+        "pt": "“Constância também é cuidado.”",
+        "en": "“Consistency is a form of care.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Lealdade",
+          "Segurança de estar junto",
+          "Apego"
+        ],
+        "en": [
+          "Loyalty",
+          "The security of being together",
+          "Attachment"
+        ]
+      },
+      "line": {
+        "pt": "“Eu escolho ficar, e isso me dá paz.”",
+        "en": "“I choose to stay, and that gives me peace.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "O dia 25 do mês",
+          "Algo cíclico ou contínuo",
+          "O que volta a acontecer"
+        ],
+        "en": [
+          "The 25th of the month",
+          "Something cyclical or ongoing",
+          "What happens again"
+        ]
+      },
+      "line": {
+        "pt": "“O que é círculo não tem pressa de acabar.”",
+        "en": "“A circle is in no hurry to end.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Noivado, casamento, união estável",
+          "Relação que se fortalece",
+          "Uma pessoa já comprometida"
+        ],
+        "en": [
+          "Engagement, marriage, a committed union",
+          "A relationship growing stronger",
+          "Someone already committed"
+        ]
+      },
+      "line": {
+        "pt": "“Compromisso é escolher de novo todo dia.”",
+        "en": "“Commitment is choosing again every day.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Comprometa-se",
+          "Feche o acordo",
+          "Reaproxime-se de quem importa"
+        ],
+        "en": [
+          "Commit",
+          "Close the deal",
+          "Reconnect with the people who matter"
+        ]
+      },
+      "line": {
+        "pt": "“Promessa feita é caminho traçado.”",
+        "en": "“A promise made is a path laid out.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Sentir-se preso ao compromisso",
+          "Ciclos que se repetem sem saída",
+          "Separação, quando vem do lado errado"
+        ],
+        "en": [
+          "Feeling trapped by a commitment",
+          "Cycles that repeat with no way out",
+          "Separation, when it falls on the wrong side"
+        ]
+      },
+      "line": {
+        "pt": "“Laço não pode virar nó.”",
+        "en": "“A bond shouldn't become a knot.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva, mas as vizinhas mandam",
+      "en": "Positive, but its neighbours decide"
+    },
+    "person": {
+      "pt": "Alguém leal, confiável e comprometido; quem divide a vida ou um negócio com você.",
+      "en": "Someone loyal, reliable and committed; the person who shares your life or a business with you."
+    },
+    "pair": {
+      "pt": "Firma um laço com a carta ao lado: Anel + Jardim, entrar num clube ou associação.",
+      "en": "Forms a bond with the card next to it: Ring + Garden, joining a club or association."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "calêndula, flor de arnica, girassol (para iluminar a pessoa)",
+        "en": "calendula, arnica flower, sunflower (to brighten the person)"
+      },
+      "florals": {
+        "pt": "Wild Oat (direção e orientação)",
+        "en": "Wild Oat (direction and guidance)"
+      }
+    }
+  }
+}

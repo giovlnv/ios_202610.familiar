@@ -169,7 +169,7 @@ export default function Onboarding() {
       case 'claude':
         return (
           <>
-            <Head title={tr("Your study helpers")} sub={tr("Claude writes the explanations; ares keeps your backups and brings your tarot books.")} />
+            <Head title={tr("Your study helpers")} sub={tr("Claude answers your questions; ares keeps your backups and brings your tarot books.")} />
             <Label>{tr("Claude chat for questions")}</Label>
             <TextInput
               style={fs.input}

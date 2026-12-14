@@ -1,7 +1,7 @@
 import { isPublic } from '../../../../variant';
-import { t as tr } from '../../../../i18n';
+import { t as tr, uiLang } from '../../../../i18n';
 import { useCallback, useState } from 'react';
-import { Text, View } from 'react-native';
+import { Linking, Text, View } from 'react-native';
 import { useFocusEffect } from 'expo-router';
 import { getProfile } from '../../../../tracker';
 import { getOnboarding } from '../../../../familiar';
@@ -11,6 +11,8 @@ import { PALETTES, paletteId } from '../../../../theme';
 import { getState } from '../../../../sync';
 import { listSubjects } from '../../../../study';
 import { MenuRow, Page, ss, when } from '../../../../components/settings-ui';
+
+const PRIVACY = 'https://giovlnv.github.io/ios_202610.familiar/privacy/';
 
 export default function Settings() {
   const [, tick] = useState(0);
@@ -48,6 +50,7 @@ export default function Settings() {
         <MenuRow icon="language-outline" title={tr("Languages")} sub={tr("App language, audiobook voices")} to="/settings/languages" />
         <MenuRow icon="apps-outline" title={tr("Widget")} sub={tr("Home-screen widget colours")} to="/settings/widget" />
         <MenuRow icon="server-outline" title={tr("Storage")} sub={tr("Audio on this iPhone, temporary files")} to="/settings/storage" />
+        <MenuRow icon="shield-checkmark-outline" title={tr("Privacy policy")} sub={tr("Opens the web page")} onPress={() => Linking.openURL(`${PRIVACY}${uiLang() === 'pt' ? 'pt-br/' : ''}`)} />
         <MenuRow icon="construct-outline" title={tr("Development")} sub={tr("Setup, version")} to="/settings/development" />
       </View>
     </Page>

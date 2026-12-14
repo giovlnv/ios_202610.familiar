@@ -17,6 +17,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { ShareFrame, useShareCard } from '../../../../components/ShareCard';
 import { streaks } from '../../../../streaks';
 import { loadJournal } from '../../../../journal';
+import { Marquee } from '../../../../components/Marquee';
 
 const MONTHS = [
   "January",
@@ -136,9 +137,7 @@ export default function Review() {
           {best.map((x) => (
             <Pressable key={x.l.id} style={s.row} onPress={() => open(x.b.id)}>
               <Cover book={x.b} width={44} />
-              <Text style={s.rowText} numberOfLines={2}>
-                {x.b.title}
-              </Text>
+              <Marquee style={s.rowText} containerStyle={{ flex: 1 }}>{x.b.title}</Marquee>
               <Stars value={x.l.rating} size={13} />
             </Pressable>
           ))}
@@ -234,7 +233,7 @@ const s = themed(() => ({
     gap: 12,
     paddingVertical: 6,
   },
-  rowText: { color: c.text, flex: 1, fontSize: 15 },
+  rowText: { color: c.text, fontSize: 15 },
   card: {
     backgroundColor: c.panel,
     borderRadius: 12,

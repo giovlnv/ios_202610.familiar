@@ -1,0 +1,508 @@
+{
+  "id": "l01",
+  "number": "1",
+  "name": {
+    "pt": "O Cavaleiro",
+    "en": "The Rider"
+  },
+  "subtitle": {
+    "pt": "Carta 1 · Nove de Copas",
+    "en": "Card 1 · Nine of Hearts"
+  },
+  "intro": {
+    "pt": "O Cavaleiro abre o baralho em movimento: um homem a galope, deixando a casa para trás e vindo na sua direção. É a carta das notícias, das chegadas e de tudo que acontece rápido. Ele não diz se a novidade é boa ou ruim; quem conta isso são as cartas ao lado dele.",
+    "en": "The Rider opens the deck in motion: a man at full gallop, leaving the house behind and coming towards you. It is the card of news, arrivals and everything that happens fast. It doesn't say whether the news is good or bad; the cards beside it tell you that."
+  },
+  "verse": {
+    "pt": "Aqui está o Cavaleiro, que te traz muitas novidades. Elas vêm de uma terra distante, que você já conhece bem.",
+    "en": "Here is the Rider, who brings you much that is new. It comes from a distant land you already know well."
+  },
+  "symbols": [
+    {
+      "key": "rider",
+      "crop": {
+        "x": 0.48,
+        "y": 0.58,
+        "r": 0.13
+      },
+      "title": {
+        "pt": "Homem a cavalo",
+        "en": "Man on horseback"
+      },
+      "keywords": {
+        "pt": [
+          "Mensageiro",
+          "Visita que chega",
+          "Alguém jovem e ativo"
+        ],
+        "en": [
+          "Messenger",
+          "A visitor arriving",
+          "Someone young and active"
+        ]
+      }
+    },
+    {
+      "key": "horse",
+      "crop": {
+        "x": 0.73,
+        "y": 0.6,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Cavalo a galope",
+        "en": "Galloping horse"
+      },
+      "keywords": {
+        "pt": [
+          "Velocidade",
+          "Energia",
+          "Instinto",
+          "Ou: pressa, impulso"
+        ],
+        "en": [
+          "Speed",
+          "Energy",
+          "Instinct",
+          "Or: haste, impulse"
+        ]
+      }
+    },
+    {
+      "key": "hat",
+      "crop": {
+        "x": 0.48,
+        "y": 0.48,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Cartola e casaco",
+        "en": "Top hat and coat"
+      },
+      "keywords": {
+        "pt": [
+          "Visita formal",
+          "Boa apresentação",
+          "Primeira impressão"
+        ],
+        "en": [
+          "A formal visit",
+          "Good presentation",
+          "First impressions"
+        ]
+      }
+    },
+    {
+      "key": "house",
+      "crop": {
+        "x": 0.15,
+        "y": 0.54,
+        "r": 0.09
+      },
+      "title": {
+        "pt": "Casa ao longe",
+        "en": "House in the distance"
+      },
+      "keywords": {
+        "pt": [
+          "De onde a notícia vem",
+          "Longe do consulente: notícia de fora",
+          "Perto: notícia de casa"
+        ],
+        "en": [
+          "Where the news comes from",
+          "Far from the querent: news from outside",
+          "Close by: news from home"
+        ]
+      }
+    },
+    {
+      "key": "road",
+      "crop": {
+        "x": 0.5,
+        "y": 0.88,
+        "r": 0.16
+      },
+      "title": {
+        "pt": "Estrada aberta",
+        "en": "Open road"
+      },
+      "keywords": {
+        "pt": [
+          "Caminho livre",
+          "Movimento",
+          "Ir e vir"
+        ],
+        "en": [
+          "A clear path",
+          "Movement",
+          "Coming and going"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Novidades de longe",
+          "Notícia de algo conhecido"
+        ],
+        "en": [
+          "News from afar",
+          "News of something familiar"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#2F5A4E",
+      "name": {
+        "pt": "Verde escuro",
+        "en": "Dark green"
+      },
+      "keywords": {
+        "pt": [
+          "Crescimento",
+          "Esperança",
+          "Vida em movimento"
+        ],
+        "en": [
+          "Growth",
+          "Hope",
+          "Life on the move"
+        ]
+      }
+    },
+    {
+      "hex": "#8A4B2A",
+      "name": {
+        "pt": "Marrom",
+        "en": "Brown"
+      },
+      "keywords": {
+        "pt": [
+          "Terra",
+          "Força física",
+          "Pés no chão"
+        ],
+        "en": [
+          "Earth",
+          "Physical strength",
+          "Feet on the ground"
+        ]
+      }
+    },
+    {
+      "hex": "#2A2228",
+      "name": {
+        "pt": "Preto",
+        "en": "Black"
+      },
+      "keywords": {
+        "pt": [
+          "Seriedade",
+          "O que ainda não se sabe"
+        ],
+        "en": [
+          "Seriousness",
+          "What is still unknown"
+        ]
+      }
+    },
+    {
+      "hex": "#F4F1EA",
+      "name": {
+        "pt": "Branco",
+        "en": "White"
+      },
+      "keywords": {
+        "pt": [
+          "Começo",
+          "Território novo"
+        ],
+        "en": [
+          "Beginning",
+          "New territory"
+        ]
+      }
+    },
+    {
+      "hex": "#CFE0E3",
+      "name": {
+        "pt": "Azul claro",
+        "en": "Light blue"
+      },
+      "keywords": {
+        "pt": [
+          "Horizonte",
+          "Distância",
+          "Comunicação"
+        ],
+        "en": [
+          "Horizon",
+          "Distance",
+          "Communication"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Cavaleiro fala de notícias, chegadas e movimento.",
+      "Ele representa o que está vindo na sua direção, e rápido.",
+      "O foco dele é: algo novo começa a se mexer."
+    ],
+    "en": [
+      "The Rider speaks of news, arrivals and movement.",
+      "It stands for what is heading your way, and fast.",
+      "Its focus: something new starts to move."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Um sinal ou mensagem que chega",
+          "Intuição que pede ação",
+          "Abrir-se para o novo"
+        ],
+        "en": [
+          "A sign or message arriving",
+          "Intuition that calls for action",
+          "Opening up to the new"
+        ]
+      },
+      "line": {
+        "pt": "“A resposta já está a caminho.”",
+        "en": "“The answer is already on its way.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Retorno de entrevista ou proposta",
+          "Mudança chegando no trabalho",
+          "Notícia sobre dinheiro: pode ser pagamento ou conta"
+        ],
+        "en": [
+          "A reply about an interview or offer",
+          "A change coming at work",
+          "Money news: a payment or a bill"
+        ]
+      },
+      "line": {
+        "pt": "“Quem espera a notícia, que esteja pronto para ela.”",
+        "en": "“If you're waiting for news, be ready for it.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Pensamento rápido",
+          "Ideias que chegam de repente",
+          "Mente inquieta, sempre adiante"
+        ],
+        "en": [
+          "Quick thinking",
+          "Ideas that arrive all at once",
+          "A restless mind, always ahead"
+        ]
+      },
+      "line": {
+        "pt": "“Nem toda ideia rápida é uma ideia pronta.”",
+        "en": "“Not every quick idea is a finished one.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Pernas, joelhos, tornozelos e articulações",
+          "Andar, correr, mexer o corpo",
+          "Melhora na saúde"
+        ],
+        "en": [
+          "Legs, knees, ankles and joints",
+          "Walking, running, moving the body",
+          "Health improving"
+        ]
+      },
+      "line": {
+        "pt": "“O corpo também precisa de estrada.”",
+        "en": "“The body needs a road too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Expectativa",
+          "Empolgação com o que vem",
+          "Ansiedade pela resposta"
+        ],
+        "en": [
+          "Anticipation",
+          "Excitement about what's coming",
+          "Anxiety waiting for a reply"
+        ]
+      },
+      "line": {
+        "pt": "“A espera também é parte da chegada.”",
+        "en": "“Waiting is part of arriving.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Rápido: um dia, poucos dias",
+          "Algo que já está a caminho",
+          "Janeiro; o dia 1º do mês"
+        ],
+        "en": [
+          "Fast: a day, a few days",
+          "Something already on its way",
+          "January; the 1st of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Quando o Cavaleiro aparece, o relógio acelera.”",
+        "en": "“When the Rider shows up, the clock speeds up.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Alguém novo se aproxima",
+          "Mensagem de quem você espera",
+          "Paquera, admirador"
+        ],
+        "en": [
+          "Someone new comes closer",
+          "A message from the person you're waiting on",
+          "A flirt, an admirer"
+        ]
+      },
+      "line": {
+        "pt": "“Todo encontro começa com uma chegada.”",
+        "en": "“Every meeting starts with an arrival.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Tome a iniciativa",
+          "Responda logo",
+          "Vá ao encontro do que quer"
+        ],
+        "en": [
+          "Take the first step",
+          "Reply soon",
+          "Go out to meet what you want"
+        ]
+      },
+      "line": {
+        "pt": "“Quem vai ao encontro chega antes.”",
+        "en": "“Go to meet it and you arrive sooner.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Pressa e decisões impulsivas",
+          "Notícia superficial ou fofoca",
+          "Algo que chega e vai embora rápido"
+        ],
+        "en": [
+          "Haste and impulsive decisions",
+          "Shallow news or gossip",
+          "Something that comes and goes quickly"
+        ]
+      },
+      "line": {
+        "pt": "“Correr não é o mesmo que chegar.”",
+        "en": "“Rushing isn't the same as arriving.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva, mas as vizinhas mandam",
+      "en": "Positive, but its neighbours decide"
+    },
+    "person": {
+      "pt": "Um homem jovem, em forma e bem vestido; um mensageiro ou visitante.",
+      "en": "A young, fit, well-dressed man; a messenger or visitor."
+    },
+    "pair": {
+      "pt": "Traz notícia sobre a carta ao lado: Cavaleiro + Anel, notícia de um contrato.",
+      "en": "Brings news about the card next to it: Rider + Ring, news about a contract."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Exu",
+        "en": "Exu"
+      },
+      "herbs": {
+        "pt": "manjericão (inadequação), banhos de levante, alecrim",
+        "en": "basil (inadequacy), levante baths, rosemary"
+      },
+      "florals": {
+        "pt": "Basilicum e Helianthus (motivação), Larch (determinação)",
+        "en": "Basilicum and Helianthus (motivation), Larch (determination)"
+      }
+    }
+  }
+}

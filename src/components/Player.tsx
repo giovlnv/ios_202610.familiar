@@ -40,20 +40,8 @@ import { CardImage, CardPicker } from "./Cards";
 import CardSheet from "./CardSheet";
 import { cardName, reversible } from "../decks";
 import TextStyleSheet from "./TextStyleSheet";
-import ExplainSheet, { ExplainTarget } from "./ExplainSheet";
-import { toast } from "./Toast";
-import { loadExplained, markExplainedNoted, saveExplained } from "../explain";
-import {
-  allExplanationsOn,
-  bookOverride,
-  explainStart,
-  explanationsOn,
-  isExplain,
-  setAllExplanations,
-  setBookExplanations,
-  useExplanations,
-} from "../explanations";
 import { bodyText, lineHeight, TextStyle, useTextStyle } from "../textStyle";
+import { cardLayout, parseCardSize } from "../cardSize";
 import { Link, loadLinks, sectionCard, setLink } from "../sectionCards";
 import { bookPaths, bookSystem } from "../journal";
 import { CardDraft, isSubject } from "../study";
@@ -63,6 +51,7 @@ import { FamiliarArt } from "./Familiar";
 import { familiarFor } from "../familiar";
 import { load as loadTracker } from "../tracker";
 import { isRtl } from "../languages";
+import { Marquee } from "./Marquee";
 
 const fmt = (t: number) => {
   const h = Math.floor(t / 3600);
@@ -115,18 +104,17 @@ export default function Player({
     setFollow(true);
   };
   const [links, setLinks] = useState(() => loadLinks(folder));
-  const [explained, setExplained] = useState(() => loadExplained(folder));
-  const [explain, setExplain] = useState<ExplainTarget | null>(null);
   const [picking, setPicking] = useState(false);
   const [cardInfo, setCardInfo] = useState<string | null>(null);
   const [stage, setStage] = useState({ w: 0, h: 0 });
   const ts = useTextStyle();
-  useExplanations();
-  const expOn = explanationsOn(folder);
   const [styling, setStyling] = useState(false);
-  const lineH = lineHeight(ts);
-  const lines = Math.max(2, Math.min(3, Math.floor((stage.h * 0.3 - 20) / lineH)));
-  const passageH = lineH * lines + 20;
+  const [cardSize, setCardSize] = useState(() => parseCardSize(read("player-card.txt")));
+  const pickCardSize = (stop: number) => {
+    write("player-card.txt", String(stop));
+    setCardSize(stop);
+  };
+  const { width: cardW, passageH } = cardLayout(stage.w, stage.h, lineHeight(ts), cardSize);
   const [panel, setPanel] = useState<
     "none" | "chapters" | "notes" | "consults"
   >("none");
@@ -139,25 +127,7 @@ export default function Player({
   const [flash, setFlash] = useState<CardDraft | null>(null);
   const list = useRef<FlatList<Para>>(null);
   const section = book.sections[sec];
-  const endT = (!expOn && explainStart(section)) || status.duration || 0;
-  const shownDuration = (x: typeof section) => (!expOn && explainStart(x)) || x.duration;
-  const explainMenu = () =>
-    fromMenu(() =>
-      Alert.alert(
-        tr("Explanations"),
-        bookOverride(folder) === undefined
-          ? tr("{0} for all books.", { 0: allExplanationsOn() ? "On" : "Off" })
-          : tr("{0} for this book (all books: {1}).", { 0: expOn ? "On" : "Off", 1: allExplanationsOn() ? "on" : "off" }),
-        [
-          { text: allExplanationsOn() ? tr("Turn off for all books") : tr("Turn on for all books"), onPress: () => setAllExplanations(!allExplanationsOn()) },
-          { text: expOn ? tr("Turn off for this book only") : tr("Turn on for this book only"), onPress: () => setBookExplanations(folder, !expOn) },
-          ...(bookOverride(folder) !== undefined
-            ? [{ text: tr("This book follows all books"), onPress: () => setBookExplanations(folder, undefined) }]
-            : []),
-          { text: tr("Cancel"), style: "cancel" as const },
-        ],
-      ),
-    );
+  const endT = status.duration || 0;
   const sys = useMemo(() => bookSystem(folder), [folder]);
   const card = sectionCard(links, section, sys);
   const link = (l: Link | undefined) => setLinks(setLink(folder, section.id, l));
@@ -286,17 +256,6 @@ export default function Player({
     if (await Sharing.isAvailableAsync())
       await Sharing.shareAsync(uri, { UTI: "public.plain-text" });
   };
-  const explainPassage = (index: number) =>
-    setExplain({
-      kind: "passage",
-      section,
-      para: index,
-      text: section.paras[index]?.text,
-      card: card?.card,
-      saved: explained[section.id]?.passages?.filter((x) => x.para === index).pop(),
-    });
-  const explainSection = () =>
-    setExplain({ kind: "section", section, card: card?.card, saved: explained[section.id]?.section, builtIn: section.explain });
   const highlight = (index: number) =>
     Alert.alert(tr("Highlight"), undefined, [
       ...HIGHLIGHTS.map((h) => ({ text: tr(h.name), onPress: () => setMarks(setHighlight(folder, { section: section.id, para: index, quote: quoteOf(index) }, h.id)) })),
@@ -307,7 +266,6 @@ export default function Player({
     Alert.alert(tr("This passage"), undefined, [
       { text: tr("Highlight…"), onPress: () => highlight(index) },
       { text: bm.has(index) ? tr("Remove bookmark") : tr("Bookmark here"), onPress: () => setMarks(toggleBookmark(folder, { section: section.id, para: index, quote: quoteOf(index) })) },
-      ...(isPublic ? [] : [{ text: tr("Explain this passage"), onPress: () => explainPassage(index) }]),
       { text: tr("Add note"), onPress: () => newNote(index, time) },
       { text: tr("Make a flashcard"), onPress: () => setFlash({ subject: bookPaths(folder).find(isSubject), back: section.paras[index]?.text ?? '', book: folder, section: section.id, para: index }) },
       ...(isPublic ? [] : [{ text: tr("Ask Claude"), onPress: () => startAsk(index, time) }]),
@@ -324,7 +282,6 @@ export default function Player({
 
   const hl = new Map(marks.filter((m) => m.kind === 'highlight' && m.section === section.id).map((m) => [m.para!, m.colour]));
   const bm = new Set(marks.filter((m) => m.kind === 'bookmark' && m.section === section.id).map((m) => m.para!));
-  const lit = useMemo(() => new Set((explained[section.id]?.passages ?? []).map((x) => x.para)), [explained, section]);
 
   const noted = useMemo(
     () =>
@@ -371,11 +328,11 @@ export default function Player({
       <Pressable onPress={() => setPanel("chapters")} style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
         <FamiliarArt familiar={familiar} pose={status.playing ? "reading" : "idle"} size={52} />
         <View style={{ flex: 1 }}>
-          <Text style={s.book}>{book.title}</Text>
-          <Text style={s.sec}>
-            {section.title}{" "}
+          <Marquee style={s.book} containerStyle={{ marginTop: 4 }}>{book.title}</Marquee>
+          <View style={{ flexDirection: "row", alignItems: "center", gap: 6, marginBottom: 10 }}>
+            <Marquee style={s.secLine} containerStyle={{ flexShrink: 1 }}>{section.title}</Marquee>
             <Ionicons name="chevron-down" size={16} color={c.dim} />
-          </Text>
+          </View>
         </View>
         {showText && card && (
           <Pressable onPress={toggleText} accessibilityLabel={tr("Show {0}", { 0: cardName(card.card) })}>
@@ -395,14 +352,14 @@ export default function Player({
                 <CardImage
                   id={card.card}
                   reversed={card.reversed}
-                  width={Math.max(70, Math.min(stage.w - 48, (stage.h - 50 - passageH - 10) / 1.72))}
+                  width={cardW}
                 />
                 <Text style={s.cardName}>
                   {cardName(card.card)}
                   {card.reversed ? tr(" · reversed") : ""}
                 </Text>
               </Pressable>
-              <Passage para={!expOn && isExplain(section.paras[current]?.kind ?? "") ? undefined : section.paras[current]} t={t} ts={ts} height={passageH} rtl={rtl} />
+              <Passage para={section.paras[current]} t={t} ts={ts} height={passageH} rtl={rtl} />
             </View>
           ) : (
             <View style={{ alignItems: "center", gap: 14 }}>
@@ -432,7 +389,7 @@ export default function Player({
             )
           }
           contentContainerStyle={{ paddingBottom: 200 }}
-          renderItem={({ item: p, index }) => !expOn && isExplain(p.kind) ? null : (
+          renderItem={({ item: p, index }) => (
             <Pressable
               onPress={() => goTo(sec, p.start + 0.01)}
               onLongPress={() => paraActions(index, p.start)}
@@ -451,9 +408,8 @@ export default function Player({
                 {noted.has(index) && (
                   <Ionicons name="create-outline" size={15} color={c.gold} />
                 )}
-                {lit.has(index) && <Ionicons name="bulb-outline" size={15} color={c.explain} />}
                 {bm.has(index) && <Ionicons name="bookmark" size={15} color={c.gold} />}
-                {(asked.has(index) || noted.has(index) || lit.has(index) || bm.has(index)) && " "}
+                {(asked.has(index) || noted.has(index) || bm.has(index)) && " "}
                 {p.text}
               </Text>
             </Pressable>
@@ -536,13 +492,9 @@ export default function Player({
               [45, "45 minutes"],
               [60, "1 hour"],
               ["section", "End of this section"],
-              ["explain", "End of the explanation"],
             ] as [SleepKind, string][]
-          ).filter(([k]) => expOn || k !== "explain").map(([k, label]) => {
-            const on =
-              (k === "off" && !sleep) ||
-              (k === "section" && sleep?.kind === "section") ||
-              (k === "explain" && sleep?.kind === "explain");
+          ).map(([k, label]) => {
+            const on = (k === "off" && !sleep) || (k === "section" && sleep?.kind === "section");
             return (
               <Pressable key={String(k)} style={s.sleepRow} onPress={() => (setSleep(k), setSleepOpen(false))}>
                 <Text style={[s.menuText, on && { color: c.gold, fontWeight: "700" }]}>{label}</Text>
@@ -575,21 +527,9 @@ export default function Player({
           <MenuRow
             icon={sleep ? "moon" : "moon-outline"}
             label={tr("Sleep timer")}
-            value={sleep ? (sleepLeft !== null ? fmtLeft(sleepLeft) : sleep.kind === "section" ? "End of section" : "End of explanation") : "Off"}
+            value={sleep ? (sleepLeft !== null ? fmtLeft(sleepLeft) : "End of section") : "Off"}
             onPress={() => fromMenu(() => setSleepOpen(true))}
           />
-          {!isPublic && <><MenuRow
-            icon="bulb-outline"
-            label={tr("Explanations")}
-            value={`${expOn ? "On" : "Off"}${bookOverride(folder) !== undefined ? " · this book" : ""}`}
-            onPress={explainMenu}
-          />
-          <MenuRow
-            icon="bulb-outline"
-            label={tr("Explain this section")}
-            value={explained[section.id]?.section || section.explain?.length ? "Saved" : undefined}
-            onPress={() => fromMenu(explainSection)}
-          /></>}
           <MenuRow icon="text-outline" label={tr("Text size and style")} onPress={() => fromMenu(() => setStyling(true))} />
           <MenuRow icon="create-outline" label={tr("Add a note here")} onPress={() => fromMenu(() => newNote(current, t))} />
           {!isPublic && <MenuRow icon="sparkles-outline" label={tr("Ask Claude about this")} color={c.claude} onPress={() => fromMenu(() => startAsk(current, t))} />}
@@ -621,7 +561,7 @@ export default function Player({
                   const k = sectionCard(links, x, sys);
                   return k ? <CardImage id={k.card} reversed={k.reversed} width={22} /> : null;
                 })()}
-                <Text style={s.time}>{fmt(shownDuration(x))}</Text>
+                <Text style={s.time}>{fmt(x.duration)}</Text>
               </Pressable>
             )}
           />
@@ -740,13 +680,12 @@ export default function Player({
         onClose={() => setPicking(false)}
         onPick={(id, reversed) => link({ card: id, reversed })}
       />
-      <ExplainSheet
-        target={explain}
-        book={book}
-        onClose={() => setExplain(null)}
-        onSave={(tg, text, quote) => setExplained(saveExplained(folder, tg.section.id, { para: tg.para, quote, text, at: Date.now() }, tg.kind))}
+      <TextStyleSheet
+        visible={styling}
+        sample={section.paras[current]?.text}
+        card={{ size: cardSize, onSize: pickCardSize }}
+        onClose={() => setStyling(false)}
       />
-      <TextStyleSheet visible={styling} sample={section.paras[current]?.text} onClose={() => setStyling(false)} />
       <CardSheet id={cardInfo} here={folder} onClose={() => setCardInfo(null)} />
       {flash && <CardEditor draft={flash} source={book.title} onClose={() => setFlash(null)} />}
       <AskSheet draft={ask} onCancel={() => setAsk(null)} onSend={sendAsk} />
@@ -810,31 +749,6 @@ export default function Player({
           );
         }}
         onExport={exportConsults}
-        explained={explained}
-        onJumpExplained={(id, x) => {
-          const i = book.sections.findIndex((y) => y.id === id);
-          goTo(i, x.para !== undefined ? (book.sections[i]?.paras[x.para]?.start ?? 0) : 0);
-          setPanel("none");
-        }}
-        onSaveExplainedNote={(id, x) => {
-          const sec = book.sections.find((y) => y.id === id);
-          const next = [
-            ...notes,
-            {
-              id: String(Date.now()),
-              section: id,
-              time: x.para !== undefined ? (sec?.paras[x.para]?.start ?? 0) : 0,
-              para: x.para ?? 0,
-              quote: x.quote ?? sec?.title ?? "",
-              text: tr("Explanation: {0}", { 0: x.text }),
-              created: Date.now(),
-            },
-          ];
-          setNotes(next);
-          saveNotes(folder, next);
-          setExplained(markExplainedNoted(folder, id, x.at));
-          toast("Saved as note");
-        }}
       />
     </SafeAreaView>
   );
@@ -846,11 +760,7 @@ const styleFor = (p: Para, t: TextStyle) => {
     ? [s.kTitle, at(t.size + 5)]
     : p.kind === "head"
       ? [s.kHead, at(t.size - 2)]
-      : p.kind === "explainhead"
-        ? [s.kExplainHead, at(t.size - 2)]
-        : p.kind === "explain"
-          ? s.kExplain
-          : null;
+      : null;
 };
 
 function Passage({ para, t, ts, height, rtl }: { para?: Para; t: number; ts: TextStyle; height: number; rtl: boolean }) {
@@ -969,8 +879,8 @@ const s = themed(() => ({
   topRight: { flexDirection: "row", gap: 18 },
   link: { color: c.gold, fontSize: 17 },
   h2: { color: c.text, fontSize: 22, fontFamily: F.heading },
-  book: { color: c.dim, fontSize: 13, marginTop: 4 },
-  sec: { color: c.text, fontSize: 22, fontWeight: "700", marginBottom: 10 },
+  book: { color: c.dim, fontSize: 13 },
+  secLine: { color: c.text, fontSize: 22, fontWeight: "700" },
   para: {
     paddingVertical: 8,
     paddingHorizontal: 10,
@@ -987,12 +897,6 @@ const s = themed(() => ({
     fontWeight: "700",
     color: c.gold,
   },
-  kExplainHead: {
-    fontSize: 15,
-    fontWeight: "700",
-    color: c.explain,
-  },
-  kExplain: { color: c.explain },
   follow: {
     position: "absolute",
     bottom: 12,

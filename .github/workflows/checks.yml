@@ -6,6 +6,7 @@ on:
     paths-ignore: ['**.md']
   pull_request:
   workflow_dispatch:
+  workflow_call:
 
 jobs:
   checks:
@@ -22,6 +23,6 @@ jobs:
       - name: Lint (no errors or warnings allowed)
         run: npx eslint src --max-warnings 0
       - name: Unit tests
-        run: node --test scripts/*.test.mjs
+        run: npm test
       - name: App bundle builds
         run: npx expo export --platform ios --output-dir /tmp/export

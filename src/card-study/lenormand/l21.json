@@ -1,0 +1,508 @@
+{
+  "id": "l21",
+  "number": "21",
+  "name": {
+    "pt": "A Montanha",
+    "en": "The Mountain"
+  },
+  "subtitle": {
+    "pt": "Carta 21 · Oito de Paus",
+    "en": "Card 21 · Eight of Clubs"
+  },
+  "intro": {
+    "pt": "A Montanha é um paredão de pedra no meio do caminho: grande, fria e parada. É a carta dos obstáculos, dos atrasos e das resistências, às vezes até de um adversário. Mas nenhuma montanha é o fim da estrada: dá para subir, contornar ou esperar a hora certa. Na tradição brasileira, é também a firmeza e a justiça de Xangô.",
+    "en": "The Mountain is a wall of rock in the middle of the road: big, cold and still. It is the card of obstacles, delays and resistance, sometimes even of an opponent. But no mountain is the end of the road: you can climb it, go around it or wait for the right moment. In the Brazilian tradition it is also the firmness and justice of Xangô."
+  },
+  "verse": {
+    "pt": "Se a montanha aparece perto, você tem um inimigo mau. Tome muito cuidado, ele tem grande poder.",
+    "en": "If the mountain appears close by, you have a wicked enemy. Be well on your guard, for it has great power."
+  },
+  "symbols": [
+    {
+      "key": "cliff",
+      "crop": {
+        "x": 0.8,
+        "y": 0.62,
+        "r": 0.13
+      },
+      "title": {
+        "pt": "Paredão de rocha",
+        "en": "Sheer rock face"
+      },
+      "keywords": {
+        "pt": [
+          "Bloqueio",
+          "Algo que não se move",
+          "Resistência"
+        ],
+        "en": [
+          "A blockage",
+          "Something that won't budge",
+          "Resistance"
+        ]
+      }
+    },
+    {
+      "key": "summit",
+      "crop": {
+        "x": 0.6,
+        "y": 0.53,
+        "r": 0.14
+      },
+      "title": {
+        "pt": "O cume",
+        "en": "The summit"
+      },
+      "keywords": {
+        "pt": [
+          "Meta difícil",
+          "Esforço longo",
+          "Vista lá de cima"
+        ],
+        "en": [
+          "A hard goal",
+          "A long effort",
+          "The view from the top"
+        ]
+      }
+    },
+    {
+      "key": "boulder",
+      "crop": {
+        "x": 0.2,
+        "y": 0.83,
+        "r": 0.14
+      },
+      "title": {
+        "pt": "Rochedo à frente",
+        "en": "Boulder in front"
+      },
+      "keywords": {
+        "pt": [
+          "Obstáculo imediato",
+          "Peso",
+          "Ou: base firme"
+        ],
+        "en": [
+          "An immediate obstacle",
+          "Weight",
+          "Or: firm footing"
+        ]
+      }
+    },
+    {
+      "key": "pines",
+      "crop": {
+        "x": 0.66,
+        "y": 0.85,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Pinheiros ao pé da montanha",
+        "en": "Pines at the foot"
+      },
+      "keywords": {
+        "pt": [
+          "Persistência",
+          "Vida que resiste ao frio",
+          "Pequenos passos"
+        ],
+        "en": [
+          "Persistence",
+          "Life that survives the cold",
+          "Small steps"
+        ]
+      }
+    },
+    {
+      "key": "sky",
+      "crop": {
+        "x": 0.17,
+        "y": 0.55,
+        "r": 0.09
+      },
+      "title": {
+        "pt": "Céu vazio",
+        "en": "Empty sky"
+      },
+      "keywords": {
+        "pt": [
+          "Isolamento",
+          "Distância",
+          "Silêncio"
+        ],
+        "en": [
+          "Isolation",
+          "Distance",
+          "Silence"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.21,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Um inimigo poderoso",
+          "Cuidado redobrado"
+        ],
+        "en": [
+          "A powerful enemy",
+          "Extra caution"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#D9A68E",
+      "name": {
+        "pt": "Rosa terroso",
+        "en": "Earthy pink"
+      },
+      "keywords": {
+        "pt": [
+          "Pedra exposta",
+          "Desgaste",
+          "Tempo"
+        ],
+        "en": [
+          "Bare rock",
+          "Wear",
+          "Time"
+        ]
+      }
+    },
+    {
+      "hex": "#7A4A2E",
+      "name": {
+        "pt": "Marrom",
+        "en": "Brown"
+      },
+      "keywords": {
+        "pt": [
+          "Peso",
+          "Solidez",
+          "Teimosia"
+        ],
+        "en": [
+          "Weight",
+          "Solidity",
+          "Stubbornness"
+        ]
+      }
+    },
+    {
+      "hex": "#7C6878",
+      "name": {
+        "pt": "Cinza arroxeado",
+        "en": "Purple-grey"
+      },
+      "keywords": {
+        "pt": [
+          "Frieza",
+          "Sombra",
+          "O que está distante"
+        ],
+        "en": [
+          "Coldness",
+          "Shadow",
+          "What is far away"
+        ]
+      }
+    },
+    {
+      "hex": "#2F5A3C",
+      "name": {
+        "pt": "Verde escuro",
+        "en": "Dark green"
+      },
+      "keywords": {
+        "pt": [
+          "Resistência",
+          "Esperança no caminho"
+        ],
+        "en": [
+          "Endurance",
+          "Hope along the way"
+        ]
+      }
+    },
+    {
+      "hex": "#D6E5DF",
+      "name": {
+        "pt": "Azul pálido",
+        "en": "Pale blue"
+      },
+      "keywords": {
+        "pt": [
+          "Ar rarefeito",
+          "Solidão",
+          "Calma"
+        ],
+        "en": [
+          "Thin air",
+          "Solitude",
+          "Calm"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Montanha fala de obstáculos, atrasos e resistência.",
+      "Ela representa o que bloqueia o caminho e pede tempo para ser vencido.",
+      "O foco dela é: persistência vence resistência."
+    ],
+    "en": [
+      "The Mountain speaks of obstacles, delays and resistance.",
+      "It stands for what blocks the road and takes time to overcome.",
+      "Its focus: persistence beats resistance."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Subir ao encontro do sagrado",
+          "Soltar mágoas e bloqueios antigos",
+          "Fé firme como pedra"
+        ],
+        "en": [
+          "Climbing to meet the sacred",
+          "Letting go of old grudges and blocks",
+          "Faith as firm as rock"
+        ]
+      },
+      "line": {
+        "pt": "“Cada pedra do caminho também é degrau.”",
+        "en": "“Every stone on the path is also a step.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Carreira parada, contratações congeladas",
+          "Dívidas pesadas, aperto financeiro",
+          "Papéis, contratos e questões de justiça"
+        ],
+        "en": [
+          "A stalled career, a hiring freeze",
+          "Heavy debts, money struggles",
+          "Papers, contracts and legal matters"
+        ]
+      },
+      "line": {
+        "pt": "“O que é sólido demora, mas fica.”",
+        "en": "“What is solid takes time, but it stays.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Teimosia, ideias fixas",
+          "Pensamentos que voltam e não saem",
+          "Determinação"
+        ],
+        "en": [
+          "Stubbornness, fixed ideas",
+          "Thoughts that keep coming back",
+          "Determination"
+        ]
+      },
+      "line": {
+        "pt": "“Nem toda posição firme é a posição certa.”",
+        "en": "“Not every firm stance is the right one.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "A cabeça e o crânio",
+          "Bloqueios, prisão de ventre, rigidez",
+          "Muito tempo de cama; vale fazer um check-up"
+        ],
+        "en": [
+          "The head and the skull",
+          "Blockages, constipation, stiffness",
+          "Long stretches in bed; worth a check-up"
+        ]
+      },
+      "line": {
+        "pt": "“O corpo também avisa quando algo travou.”",
+        "en": "“The body tells you when something is stuck.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Frieza e distância",
+          "Frustração, desânimo",
+          "Sentir-se só diante do problema"
+        ],
+        "en": [
+          "Coldness and distance",
+          "Frustration, discouragement",
+          "Feeling alone with the problem"
+        ]
+      },
+      "line": {
+        "pt": "“Até a pedra se aquece quando o sol insiste.”",
+        "en": "“Even stone warms up when the sun keeps at it.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Atrasos e adiamentos",
+          "Vinte e um dias ou três meses",
+          "O dia 3 ou 21 do mês; o inverno"
+        ],
+        "en": [
+          "Delays and postponements",
+          "Twenty-one days or three months",
+          "The 3rd or the 21st of the month; winter"
+        ]
+      },
+      "line": {
+        "pt": "“Montanha não se apressa.”",
+        "en": "“A mountain is never in a hurry.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação parada, sem calor",
+          "Impasse: ninguém cede",
+          "Um rival ou alguém que atrapalha"
+        ],
+        "en": [
+          "A relationship at a standstill, without warmth",
+          "A stalemate: nobody gives way",
+          "A rival or someone getting in the way"
+        ]
+      },
+      "line": {
+        "pt": "“Dois lados firmes não fazem uma ponte.”",
+        "en": "“Two firm sides don't make a bridge.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Pare e espere o momento",
+          "Mantenha a sua posição",
+          "Procure o caminho em volta"
+        ],
+        "en": [
+          "Stop and wait for the moment",
+          "Stand your ground",
+          "Look for the way around"
+        ]
+      },
+      "line": {
+        "pt": "“Persistência vence resistência.”",
+        "en": "“Persistence beats resistance.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Um inimigo ou adversário",
+          "Ficar travado e não sair do lugar",
+          "Rigidez e coração endurecido"
+        ],
+        "en": [
+          "An enemy or opponent",
+          "Getting stuck and going nowhere",
+          "Rigidity and a hardened heart"
+        ]
+      },
+      "line": {
+        "pt": "“O maior bloqueio às vezes sou eu.”",
+        "en": "“Sometimes the biggest block is me.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Negativa",
+      "en": "Negative"
+    },
+    "person": {
+      "pt": "Alguém grande, sério e reservado; teimoso, distante ou difícil de alcançar. Às vezes, um adversário.",
+      "en": "Someone big, serious and reserved; stubborn, distant or hard to reach. Sometimes an opponent."
+    },
+    "pair": {
+      "pt": "Trava ou atrasa a carta ao lado: Montanha + Navio, uma viagem atrasada.",
+      "en": "Blocks or delays the card next to it: Mountain + Ship, a delayed trip."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Xangô",
+        "en": "Xangô"
+      },
+      "herbs": {
+        "pt": "dente-de-leão (força de vontade), lavanda (autorrealização), sálvia (aprender as lições da vida)",
+        "en": "dandelion (willpower), lavender (self-fulfilment), sage (learning life's lessons)"
+      },
+      "florals": {
+        "pt": "White Chestnut (pensamentos repetitivos)",
+        "en": "White Chestnut (repetitive thoughts)"
+      }
+    }
+  }
+}

@@ -9,6 +9,7 @@ import { load, patchList, removeList, TBook, Tracker } from '../../../../tracker
 import { Button, Cover } from '../../../../components/ui';
 import { usePad } from '../../../../playback';
 import { c, F, themed } from '../../../../theme';
+import { Marquee } from '../../../../components/Marquee';
 
 export default function ListScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -104,10 +105,8 @@ export default function ListScreen() {
             <Text style={s.rank}>{index + 1}</Text>
             <Cover book={x.b} width={44} />
             <View style={{ flex: 1, gap: 2 }}>
-              <Text style={s.title} numberOfLines={2}>
-                {x.b.title}
-              </Text>
-              {!!x.b.authors[0] && <Text style={s.author}>{x.b.authors[0]}</Text>}
+              <Marquee style={s.title}>{x.b.title}</Marquee>
+              {!!x.b.authors[0] && <Marquee style={s.author}>{x.b.authors[0]}</Marquee>}
               {!!x.note && <Text style={s.note}>{x.note}</Text>}
             </View>
             <Pressable accessibilityRole="button" accessibilityLabel={tr("Move or remove")} hitSlop={8} onPress={() => menu(index)}>
@@ -154,10 +153,8 @@ export default function ListScreen() {
               <Pressable style={s.row} onPress={() => change((l) => l.items.push({ bookId: b.id }))}>
                 <Cover book={b} width={36} />
                 <View style={{ flex: 1 }}>
-                  <Text style={s.title} numberOfLines={1}>
-                    {b.title}
-                  </Text>
-                  {!!b.authors[0] && <Text style={s.author}>{b.authors[0]}</Text>}
+                  <Marquee style={s.title}>{b.title}</Marquee>
+                  {!!b.authors[0] && <Marquee style={s.author}>{b.authors[0]}</Marquee>}
                 </View>
                 <Ionicons name="add" size={22} color={c.gold} />
               </Pressable>

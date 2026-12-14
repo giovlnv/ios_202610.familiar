@@ -1,0 +1,498 @@
+{
+  "id": "l28",
+  "number": "28",
+  "name": {
+    "pt": "O Cigano",
+    "en": "The Gentleman"
+  },
+  "subtitle": {
+    "pt": "Carta 28 · Ás de Copas",
+    "en": "Card 28 · Ace of Hearts"
+  },
+  "intro": {
+    "pt": "O Cigano é a carta da pessoa no centro da leitura, ao lado da Cigana. Pode representar quem consulta, quando essa pessoa escolhe esta carta como sua, ou alguém importante na vida dela: parceria, família, amizade, chefia. Como a Cigana, não traz um tema próprio: mostra uma presença mais ativa e protetora, e as cartas ao redor contam como essa pessoa está.",
+    "en": "The Gentleman is the card of the person at the centre of the reading, alongside the Lady. He can stand for the one asking, when they choose this card as their own, or for someone important in their life: a partner, family, a friend, a boss. Like the Lady, he brings no theme of his own: he shows a more active, protective presence, and the cards around him tell how that person is doing."
+  },
+  "verse": {
+    "pt": "Esta figurinha indica o cônjuge ou um amigo, quando se pergunta às cartas o que dizem dele.",
+    "en": "This little picture means a spouse or a friend, when you ask the cards what they say of him."
+  },
+  "symbols": [
+    {
+      "key": "gentleman",
+      "crop": {
+        "x": 0.42,
+        "y": 0.66,
+        "r": 0.17
+      },
+      "title": {
+        "pt": "Homem de pé no terraço",
+        "en": "Man standing on the terrace"
+      },
+      "keywords": {
+        "pt": [
+          "Quem consulta",
+          "Alguém importante na leitura",
+          "Presença firme"
+        ],
+        "en": [
+          "The one asking",
+          "Someone important in the reading",
+          "A steady presence"
+        ]
+      }
+    },
+    {
+      "key": "face",
+      "crop": {
+        "x": 0.42,
+        "y": 0.48,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Rosto voltado para fora",
+        "en": "Face turned outwards"
+      },
+      "keywords": {
+        "pt": [
+          "Encarar de frente",
+          "Estar presente",
+          "Ser visto"
+        ],
+        "en": [
+          "Facing things head-on",
+          "Being present",
+          "Being seen"
+        ]
+      }
+    },
+    {
+      "key": "hat",
+      "crop": {
+        "x": 0.55,
+        "y": 0.62,
+        "r": 0.06
+      },
+      "title": {
+        "pt": "Cartola na mão",
+        "en": "Top hat in hand"
+      },
+      "keywords": {
+        "pt": [
+          "Respeito",
+          "Cortesia",
+          "Formalidade"
+        ],
+        "en": [
+          "Respect",
+          "Courtesy",
+          "Formality"
+        ]
+      }
+    },
+    {
+      "key": "cane",
+      "crop": {
+        "x": 0.24,
+        "y": 0.77,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Bengala fina",
+        "en": "Slim cane"
+      },
+      "keywords": {
+        "pt": [
+          "Ação",
+          "Proteção",
+          "Autoridade"
+        ],
+        "en": [
+          "Action",
+          "Protection",
+          "Authority"
+        ]
+      }
+    },
+    {
+      "key": "garden",
+      "crop": {
+        "x": 0.78,
+        "y": 0.63,
+        "r": 0.13
+      },
+      "title": {
+        "pt": "Árvores além do muro",
+        "en": "Trees beyond the wall"
+      },
+      "keywords": {
+        "pt": [
+          "O mundo ao redor",
+          "Vida social",
+          "Possibilidades"
+        ],
+        "en": [
+          "The world around",
+          "Social life",
+          "Possibilities"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Cônjuge ou amigo",
+          "Uma pessoa próxima"
+        ],
+        "en": [
+          "A spouse or a friend",
+          "Someone close"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#2E4D57",
+      "name": {
+        "pt": "Azul petróleo",
+        "en": "Petrol blue"
+      },
+      "keywords": {
+        "pt": [
+          "Firmeza",
+          "Confiança",
+          "Ou: rigidez"
+        ],
+        "en": [
+          "Steadiness",
+          "Trust",
+          "Or: rigidity"
+        ]
+      }
+    },
+    {
+      "hex": "#E3A193",
+      "name": {
+        "pt": "Rosa tijolo",
+        "en": "Brick pink"
+      },
+      "keywords": {
+        "pt": [
+          "Calor humano",
+          "Afeto"
+        ],
+        "en": [
+          "Human warmth",
+          "Affection"
+        ]
+      }
+    },
+    {
+      "hex": "#E2D7BF",
+      "name": {
+        "pt": "Bege",
+        "en": "Beige"
+      },
+      "keywords": {
+        "pt": [
+          "Simplicidade",
+          "Pés no chão"
+        ],
+        "en": [
+          "Simplicity",
+          "Feet on the ground"
+        ]
+      }
+    },
+    {
+      "hex": "#9AAE4A",
+      "name": {
+        "pt": "Verde",
+        "en": "Green"
+      },
+      "keywords": {
+        "pt": [
+          "Crescimento",
+          "Vida lá fora"
+        ],
+        "en": [
+          "Growth",
+          "Life outside"
+        ]
+      }
+    },
+    {
+      "hex": "#CFE2E6",
+      "name": {
+        "pt": "Azul claro",
+        "en": "Light blue"
+      },
+      "keywords": {
+        "pt": [
+          "Clareza",
+          "Horizonte"
+        ],
+        "en": [
+          "Clarity",
+          "Horizon"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Cigano fala de quem consulta ou de alguém importante na leitura.",
+      "Ele representa a energia de agir, proteger e tomar a frente.",
+      "O foco dele é: como essa pessoa age no que está acontecendo."
+    ],
+    "en": [
+      "The Gentleman speaks of the one asking or someone important in the reading.",
+      "He stands for the energy to act, protect and step forward.",
+      "His focus: how that person acts in what is happening."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "A energia que age e protege",
+          "Razão e análise",
+          "Coragem para seguir"
+        ],
+        "en": [
+          "The energy that acts and protects",
+          "Reason and analysis",
+          "Courage to keep going"
+        ]
+      },
+      "line": {
+        "pt": "“Eu também sei me proteger.”",
+        "en": "“I know how to protect myself too.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Sua iniciativa no trabalho",
+          "Liderança e autoridade",
+          "Um colega ou chefe homem"
+        ],
+        "en": [
+          "Your initiative at work",
+          "Leadership and authority",
+          "A male colleague or boss"
+        ]
+      },
+      "line": {
+        "pt": "“Tomar a frente também é trabalho.”",
+        "en": "“Stepping forward is work too.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Raciocínio lógico",
+          "Analisar antes de decidir",
+          "Objetividade"
+        ],
+        "en": [
+          "Logical thinking",
+          "Analysing before deciding",
+          "Objectivity"
+        ]
+      },
+      "line": {
+        "pt": "“Pensar com clareza é uma forma de cuidado.”",
+        "en": "“Thinking clearly is a form of care.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Coração e circulação",
+          "Força e disposição",
+          "Leia as cartas vizinhas para o tema"
+        ],
+        "en": [
+          "Heart and circulation",
+          "Strength and stamina",
+          "Read the neighbouring cards for the theme"
+        ]
+      },
+      "line": {
+        "pt": "“Força também é saber descansar.”",
+        "en": "“Strength is also knowing when to rest.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Sentimentos que viram ação",
+          "Proteção e segurança",
+          "Emoções ligadas ao masculino"
+        ],
+        "en": [
+          "Feelings that turn into action",
+          "Protection and safety",
+          "Feelings tied to the masculine"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu sinto também me move.”",
+        "en": "“What I feel moves me too.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "O presente",
+          "À frente dele, o futuro; atrás, o passado",
+          "O dia 28 do mês"
+        ],
+        "en": [
+          "The present",
+          "Ahead of him, the future; behind him, the past",
+          "The 28th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Daqui eu vejo o que vem.”",
+        "en": "“From here I can see what's coming.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Você dentro da relação",
+          "O parceiro ou um homem próximo",
+          "Com a Cigana: o casal"
+        ],
+        "en": [
+          "You within the relationship",
+          "A male partner or a man close to you",
+          "With the Lady: the couple"
+        ]
+      },
+      "line": {
+        "pt": "“Estar junto é escolher ficar ao lado.”",
+        "en": "“Being together is choosing to stand side by side.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Tome a iniciativa",
+          "Use a razão",
+          "Proteja o que é seu"
+        ],
+        "en": [
+          "Take the initiative",
+          "Use your reason",
+          "Protect what's yours"
+        ]
+      },
+      "line": {
+        "pt": "“Eu sei o que quero e vou atrás.”",
+        "en": "“I know what I want and I go after it.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Rigidez",
+          "Querer controlar tudo",
+          "Orgulho"
+        ],
+        "en": [
+          "Rigidity",
+          "Wanting to control everything",
+          "Pride"
+        ]
+      },
+      "line": {
+        "pt": "“Firmeza não é dureza.”",
+        "en": "“Being firm isn't being hard.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra",
+      "en": "Neutral"
+    },
+    "person": {
+      "pt": "Quem consulta, quando escolhe esta carta como significadora; ou um homem importante na leitura.",
+      "en": "The one asking, when they pick this card as significator; or an important man in the reading."
+    },
+    "pair": {
+      "pt": "Mostra que o tema da carta ao lado é seu ou dessa pessoa: Cigano + Coração, alguém apaixonado e generoso.",
+      "en": "Shows that the next card's theme belongs to you or that person: Gentleman + Heart, someone passionate and big-hearted."
+    },
+    "tradition": {
+      "herbs": {
+        "pt": "arruda, alecrim, camomila (equilíbrio e calma)",
+        "en": "rue, rosemary, chamomile (balance and calm)"
+      },
+      "florals": {
+        "pt": "Mimulus (medos), Scleranthus (equilíbrio)",
+        "en": "Mimulus (fears), Scleranthus (balance)"
+      }
+    }
+  }
+}

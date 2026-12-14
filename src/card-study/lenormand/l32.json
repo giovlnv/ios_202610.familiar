@@ -1,0 +1,504 @@
+{
+  "id": "l32",
+  "number": "32",
+  "name": {
+    "pt": "A Lua",
+    "en": "The Moon"
+  },
+  "subtitle": {
+    "pt": "Carta 32 · Oito de Copas",
+    "en": "Card 32 · Eight of Hearts"
+  },
+  "intro": {
+    "pt": "A Lua mostra uma noite calma: um crescente amarelo entre as nuvens, sobre um lago e um rochedo. É a carta do reconhecimento e da fama, mas também das emoções, dos sonhos e da intuição. Na tradição brasileira, ela guarda o lado oculto e emocional, e ilumina o que ainda está escondido.",
+    "en": "The Moon shows a calm night: a yellow crescent among the clouds, above a lake and a cliff. It is the card of recognition and fame, but also of emotions, dreams and intuition. In the Brazilian tradition it holds the hidden, emotional side, and lights up what is still in the dark."
+  },
+  "verse": {
+    "pt": "Esta lua mostra o que ainda pode vir a ser: em pouco tempo, você sobe a uma posição elevada.",
+    "en": "This moon shows what may yet come to be: before long, you rise to high rank."
+  },
+  "symbols": [
+    {
+      "key": "crescent",
+      "crop": {
+        "x": 0.4,
+        "y": 0.5,
+        "r": 0.09
+      },
+      "title": {
+        "pt": "Lua crescente",
+        "en": "Crescent moon"
+      },
+      "keywords": {
+        "pt": [
+          "Reconhecimento",
+          "Intuição",
+          "Algo que ainda cresce"
+        ],
+        "en": [
+          "Recognition",
+          "Intuition",
+          "Something still growing"
+        ]
+      }
+    },
+    {
+      "key": "clouds",
+      "crop": {
+        "x": 0.72,
+        "y": 0.47,
+        "r": 0.12
+      },
+      "title": {
+        "pt": "Nuvens ao luar",
+        "en": "Moonlit clouds"
+      },
+      "keywords": {
+        "pt": [
+          "Mistério",
+          "O que está velado",
+          "Ou: humor que muda"
+        ],
+        "en": [
+          "Mystery",
+          "What is veiled",
+          "Or: shifting moods"
+        ]
+      }
+    },
+    {
+      "key": "cliff",
+      "crop": {
+        "x": 0.84,
+        "y": 0.7,
+        "r": 0.13
+      },
+      "title": {
+        "pt": "Rochedo alto",
+        "en": "Tall cliff"
+      },
+      "keywords": {
+        "pt": [
+          "Subir de posição",
+          "Prestígio",
+          "Alcançar o topo"
+        ],
+        "en": [
+          "Rising in rank",
+          "Prestige",
+          "Reaching the top"
+        ]
+      }
+    },
+    {
+      "key": "lake",
+      "crop": {
+        "x": 0.42,
+        "y": 0.88,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Lago parado",
+        "en": "Still lake"
+      },
+      "keywords": {
+        "pt": [
+          "Emoções",
+          "O inconsciente",
+          "Reflexo"
+        ],
+        "en": [
+          "Emotions",
+          "The unconscious",
+          "Reflection"
+        ]
+      }
+    },
+    {
+      "key": "glow",
+      "crop": {
+        "x": 0.25,
+        "y": 0.83,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Brilho na água",
+        "en": "Light on the water"
+      },
+      "keywords": {
+        "pt": [
+          "Inspiração",
+          "Um sonho que aparece",
+          "Ser visto"
+        ],
+        "en": [
+          "Inspiration",
+          "A dream surfacing",
+          "Being seen"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Subir de posição",
+          "O que ainda pode vir"
+        ],
+        "en": [
+          "Rising in rank",
+          "What may yet come"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#A9C9BE",
+      "name": {
+        "pt": "Verde-água",
+        "en": "Sea green"
+      },
+      "keywords": {
+        "pt": [
+          "Calma",
+          "Sensibilidade",
+          "A noite tranquila"
+        ],
+        "en": [
+          "Calm",
+          "Sensitivity",
+          "A quiet night"
+        ]
+      }
+    },
+    {
+      "hex": "#F0D35A",
+      "name": {
+        "pt": "Amarelo",
+        "en": "Yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Brilho",
+          "Fama",
+          "Clareza no escuro"
+        ],
+        "en": [
+          "Shine",
+          "Fame",
+          "Clarity in the dark"
+        ]
+      }
+    },
+    {
+      "hex": "#8E6A72",
+      "name": {
+        "pt": "Malva",
+        "en": "Mauve"
+      },
+      "keywords": {
+        "pt": [
+          "Mistério",
+          "Espiritualidade"
+        ],
+        "en": [
+          "Mystery",
+          "Spirituality"
+        ]
+      }
+    },
+    {
+      "hex": "#4E7A78",
+      "name": {
+        "pt": "Azul-petróleo",
+        "en": "Teal"
+      },
+      "keywords": {
+        "pt": [
+          "Profundidade",
+          "Emoções guardadas"
+        ],
+        "en": [
+          "Depth",
+          "Feelings held inside"
+        ]
+      }
+    },
+    {
+      "hex": "#F2EDE0",
+      "name": {
+        "pt": "Branco",
+        "en": "White"
+      },
+      "keywords": {
+        "pt": [
+          "Sonho",
+          "Imaginação"
+        ],
+        "en": [
+          "Dreams",
+          "Imagination"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Lua fala de reconhecimento, emoções e intuição.",
+      "Ela representa o que brilha no escuro e o que sentimos por dentro.",
+      "O foco dela é: ser visto pelo que você faz e ouvir a própria voz interior."
+    ],
+    "en": [
+      "The Moon speaks of recognition, emotions and intuition.",
+      "It stands for what shines in the dark and what we feel inside.",
+      "Its focus: being seen for what you do, and listening to your inner voice."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Intuição e sensibilidade psíquica",
+          "Sonhos que trazem recados",
+          "Memórias e traumas que vêm à tona"
+        ],
+        "en": [
+          "Intuition and psychic sensitivity",
+          "Dreams that carry messages",
+          "Memories and old wounds surfacing"
+        ]
+      },
+      "line": {
+        "pt": "“Para chegar ao Sol, é preciso atravessar a Lua.”",
+        "en": "“To reach the Sun, you have to cross the Moon.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Reconhecimento, elogio, promoção",
+          "Trabalho criativo ou com o público",
+          "Dinheiro que sobe e desce"
+        ],
+        "en": [
+          "Recognition, praise, a promotion",
+          "Creative or public-facing work",
+          "Money that ebbs and flows"
+        ]
+      },
+      "line": {
+        "pt": "“O meu trabalho fala por mim.”",
+        "en": "“My work speaks for me.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Imaginação e criatividade",
+          "Ideias que nascem do sonho",
+          "Autoestima: como você se vê"
+        ],
+        "en": [
+          "Imagination and creativity",
+          "Ideas born from dreams",
+          "Self-esteem: how you see yourself"
+        ]
+      },
+      "line": {
+        "pt": "“Primeiro eu imagino, depois eu crio.”",
+        "en": "“First I imagine, then I create.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Útero e sistema reprodutor",
+          "Ciclo menstrual e hormônios",
+          "Oscilações de humor"
+        ],
+        "en": [
+          "Womb and reproductive system",
+          "Menstrual cycle and hormones",
+          "Mood swings"
+        ]
+      },
+      "line": {
+        "pt": "“O corpo também tem as suas fases.”",
+        "en": "“The body has its phases too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Emoções à flor da pele",
+          "Desejo de colo e acolhimento",
+          "Romantismo"
+        ],
+        "en": [
+          "Feelings close to the surface",
+          "Longing for comfort and care",
+          "Romance"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu sinto merece ser respeitado.”",
+        "en": "“What I feel deserves respect.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "À noite",
+          "Ao longo de um ciclo da lua",
+          "Algo que vai e volta, como a maré"
+        ],
+        "en": [
+          "In the evening",
+          "Over one moon cycle",
+          "Something that comes and goes, like the tide"
+        ]
+      },
+      "line": {
+        "pt": "“Cada coisa tem a sua fase.”",
+        "en": "“Everything has its phase.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Romance, encontro ao luar, sedução",
+          "Uma figura materna",
+          "Aceitação da família"
+        ],
+        "en": [
+          "Romance, a moonlit date, seduction",
+          "A mother figure",
+          "Being accepted by family"
+        ]
+      },
+      "line": {
+        "pt": "“O amor também precisa de encanto.”",
+        "en": "“Love needs a little magic too.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Confie na sua intuição",
+          "Use a imaginação",
+          "Mostre o seu talento"
+        ],
+        "en": [
+          "Trust your intuition",
+          "Use your imagination",
+          "Show your talent"
+        ]
+      },
+      "line": {
+        "pt": "“Conheça-se e respeite as suas vontades.”",
+        "en": "“Know yourself and honour what you want.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Instabilidade emocional",
+          "Ilusão e informações escondidas",
+          "Ser esquecido ou não ter o mérito reconhecido"
+        ],
+        "en": [
+          "Emotional instability",
+          "Illusion and hidden information",
+          "Being overlooked or going uncredited"
+        ]
+      },
+      "line": {
+        "pt": "“Nem tudo que brilha à noite é o que parece.”",
+        "en": "“Not everything that shines at night is what it seems.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Positiva, mas oscila com as vizinhas",
+      "en": "Positive, but sways with its neighbours"
+    },
+    "person": {
+      "pt": "Alguém sensível, intuitivo e criativo; uma pessoa admirada ou conhecida; ou uma figura materna.",
+      "en": "Someone sensitive, intuitive and creative; an admired or well-known person; or a mother figure."
+    },
+    "pair": {
+      "pt": "Dá brilho e reconhecimento à carta ao lado: Livro + Lua, um estudo ou livro que recebe elogios.",
+      "en": "Brings shine and recognition to the card beside it: Book + Moon, a study or book that gets praised."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Orixás femininos",
+        "en": "Female orixás"
+      },
+      "herbs": {
+        "pt": "camomila, alecrim (chás calmantes)",
+        "en": "chamomile, rosemary (calming teas)"
+      },
+      "florals": {
+        "pt": "Star of Bethlehem (soltar o passado), Mustard (tristeza profunda)",
+        "en": "Star of Bethlehem (letting go of the past), Mustard (deep sadness)"
+      }
+    }
+  }
+}

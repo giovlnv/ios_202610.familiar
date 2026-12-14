@@ -30,6 +30,7 @@ import { allPaths } from "../../../familiar";
 import { c, themed } from "../../../theme";
 import DiaryList from "../../../components/DiaryList";
 import EmptyState from '../../../components/EmptyState';
+import { Marquee } from '../../../components/Marquee';
 
 type Filter = "all" | Status | `shelf:${string}` | `path:${string}`;
 const FILTERS: Filter[] = ["all", "reading", "want", "read", "dnf"];
@@ -178,9 +179,7 @@ export default function Library() {
             }
           >
             <Cover book={b} width={w} />
-            <Text style={s.title} numberOfLines={2}>
-              {b.title}
-            </Text>
+            <Marquee style={s.title}>{b.title}</Marquee>
             <Stars value={latestRating(t, b.id)} size={11} />
           </Pressable>
         )}

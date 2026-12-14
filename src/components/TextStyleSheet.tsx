@@ -1,6 +1,7 @@
 import { t as tr } from '../i18n';
 import { Modal, ScrollView, Text, View } from 'react-native';
 import { Pressable } from './Pressable';
+import CardSizeSlider from './CardSizeSlider';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { c, F, themed } from '../theme';
 import {
@@ -18,7 +19,19 @@ import {
 
 type Num = 'size' | 'line' | 'gap';
 
-export default function TextStyleSheet({ visible, sample, reader, onClose }: { visible: boolean; sample?: string; reader?: boolean; onClose: () => void }) {
+export default function TextStyleSheet({
+  visible,
+  sample,
+  reader,
+  card,
+  onClose,
+}: {
+  visible: boolean;
+  sample?: string;
+  reader?: boolean;
+  card?: { size: number; onSize: (stop: number) => void };
+  onClose: () => void;
+}) {
   const t = useTextStyle();
   const step = (k: Num, dir: 1 | -1) => {
     const [min, max, by] = LIMITS[k];
@@ -48,6 +61,7 @@ export default function TextStyleSheet({ visible, sample, reader, onClose }: { v
           </Text>
         </View>
         <ScrollView contentContainerStyle={{ gap: 14, paddingBottom: 8 }}>
+          {card && <CardSizeSlider value={card.size} onChange={card.onSize} />}
           {(
             [
               ['size', 'Size', 'text-outline'],

@@ -1,0 +1,506 @@
+{
+  "id": "l22",
+  "number": "22",
+  "name": {
+    "pt": "Os Caminhos",
+    "en": "The Crossroads"
+  },
+  "subtitle": {
+    "pt": "Carta 22 · Dama de Ouros",
+    "en": "Card 22 · Queen of Diamonds"
+  },
+  "intro": {
+    "pt": "Os Caminhos mostram uma estrada que se divide no campo, com uma placa no meio. É a carta das escolhas e do livre-arbítrio: há mais de uma saída, e a decisão é sua. Pode trazer dúvida e hesitação, mas também opções novas e caminhos abertos. Na tradição brasileira, é a estrada guardada por Ogum.",
+    "en": "The Crossroads shows a country road splitting in two, with a signpost in the middle. It is the card of choices and free will: there is more than one way out, and the decision is yours. It can bring doubt and hesitation, but also new options and open roads. In the Brazilian tradition, it is the road guarded by Ogum."
+  },
+  "verse": {
+    "pt": "Um caminho livre de nuvens diz que ainda há uma saída do perigo, que de fato esteve perto de você.",
+    "en": "A path free of clouds says there is still a way out of the danger, which was indeed close to you."
+  },
+  "symbols": [
+    {
+      "key": "signpost",
+      "crop": {
+        "x": 0.8,
+        "y": 0.59,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Placa de direção",
+        "en": "Signpost"
+      },
+      "keywords": {
+        "pt": [
+          "Decisão",
+          "Orientação",
+          "Para onde ir"
+        ],
+        "en": [
+          "Decision",
+          "Guidance",
+          "Which way to go"
+        ]
+      }
+    },
+    {
+      "key": "fork",
+      "crop": {
+        "x": 0.62,
+        "y": 0.71,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Estrada que se divide",
+        "en": "Road that splits"
+      },
+      "keywords": {
+        "pt": [
+          "Opções",
+          "Alternativas",
+          "Ou: separação"
+        ],
+        "en": [
+          "Options",
+          "Alternatives",
+          "Or: parting ways"
+        ]
+      }
+    },
+    {
+      "key": "stone",
+      "crop": {
+        "x": 0.5,
+        "y": 0.82,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Pedra na estrada",
+        "en": "Stone on the road"
+      },
+      "keywords": {
+        "pt": [
+          "Pequeno obstáculo",
+          "Hesitação",
+          "O que dá para contornar"
+        ],
+        "en": [
+          "A small obstacle",
+          "Hesitation",
+          "What you can get around"
+        ]
+      }
+    },
+    {
+      "key": "birds",
+      "crop": {
+        "x": 0.17,
+        "y": 0.48,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Pássaros voando",
+        "en": "Birds in flight"
+      },
+      "keywords": {
+        "pt": [
+          "Liberdade",
+          "Partir",
+          "Seguir o próprio rumo"
+        ],
+        "en": [
+          "Freedom",
+          "Setting off",
+          "Following your own course"
+        ]
+      }
+    },
+    {
+      "key": "lake",
+      "crop": {
+        "x": 0.22,
+        "y": 0.65,
+        "r": 0.08
+      },
+      "title": {
+        "pt": "Água ao longe",
+        "en": "Water in the distance"
+      },
+      "keywords": {
+        "pt": [
+          "Horizonte",
+          "Viagem",
+          "O que fica mais à frente"
+        ],
+        "en": [
+          "Horizon",
+          "A journey",
+          "What lies further on"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.21,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Caminho sem nuvens",
+          "Uma saída do perigo"
+        ],
+        "en": [
+          "A cloudless path",
+          "A way out of danger"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#E4C77F",
+      "name": {
+        "pt": "Amarelo areia",
+        "en": "Sandy yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Estrada",
+          "Movimento",
+          "Caminho aberto"
+        ],
+        "en": [
+          "The road",
+          "Movement",
+          "An open way"
+        ]
+      }
+    },
+    {
+      "hex": "#8FAF5C",
+      "name": {
+        "pt": "Verde",
+        "en": "Green"
+      },
+      "keywords": {
+        "pt": [
+          "Possibilidades",
+          "Crescimento",
+          "Esperança"
+        ],
+        "en": [
+          "Possibilities",
+          "Growth",
+          "Hope"
+        ]
+      }
+    },
+    {
+      "hex": "#C9E0E0",
+      "name": {
+        "pt": "Azul claro",
+        "en": "Light blue"
+      },
+      "keywords": {
+        "pt": [
+          "Céu limpo",
+          "Clareza",
+          "Liberdade"
+        ],
+        "en": [
+          "A clear sky",
+          "Clarity",
+          "Freedom"
+        ]
+      }
+    },
+    {
+      "hex": "#B07468",
+      "name": {
+        "pt": "Rosa amarronzado",
+        "en": "Brownish pink"
+      },
+      "keywords": {
+        "pt": [
+          "Obstáculo pequeno",
+          "Pausa para pensar"
+        ],
+        "en": [
+          "A small obstacle",
+          "A pause to think"
+        ]
+      }
+    },
+    {
+      "hex": "#5B7A3A",
+      "name": {
+        "pt": "Verde musgo",
+        "en": "Moss green"
+      },
+      "keywords": {
+        "pt": [
+          "Firmeza",
+          "Escolha madura"
+        ],
+        "en": [
+          "Steadiness",
+          "A mature choice"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "Os Caminhos falam de escolhas, opções e direções.",
+      "Eles representam o ponto em que é preciso decidir para onde ir.",
+      "O foco deles é: a decisão está nas suas mãos."
+    ],
+    "en": [
+      "The Crossroads speaks of choices, options and directions.",
+      "It stands for the point where you have to decide which way to go.",
+      "Its focus: the decision is in your hands."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Livre-arbítrio",
+          "Rever o próprio caminho",
+          "Há aprendizado em mais de uma trilha"
+        ],
+        "en": [
+          "Free will",
+          "Reviewing your own path",
+          "There is learning on more than one path"
+        ]
+      },
+      "line": {
+        "pt": "“Cada escolha também me escolhe.”",
+        "en": "“Every choice chooses me back.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Mais de uma oportunidade ou emprego",
+          "Mais de uma fonte de renda",
+          "Trabalho na estrada ou como mediador"
+        ],
+        "en": [
+          "More than one opportunity or job",
+          "More than one source of income",
+          "Work on the road or as a go-between"
+        ]
+      },
+      "line": {
+        "pt": "“Ter opções também é uma forma de riqueza.”",
+        "en": "“Having options is a kind of wealth too.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Dúvida e indecisão",
+          "Pesar prós e contras",
+          "Buscar alternativas"
+        ],
+        "en": [
+          "Doubt and indecision",
+          "Weighing pros and cons",
+          "Looking for alternatives"
+        ]
+      },
+      "line": {
+        "pt": "“Pensar demais também é ficar parado.”",
+        "en": "“Overthinking is another way of standing still.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Veias, artérias e circulação",
+          "Pedir uma segunda opinião",
+          "Opções de tratamento"
+        ],
+        "en": [
+          "Veins, arteries and circulation",
+          "Getting a second opinion",
+          "Treatment options"
+        ]
+      },
+      "line": {
+        "pt": "“Sempre existe mais de um caminho para a cura.”",
+        "en": "“There is always more than one road to healing.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Coração dividido",
+          "Ansiedade antes de decidir",
+          "Alívio depois da escolha"
+        ],
+        "en": [
+          "A divided heart",
+          "Anxiety before deciding",
+          "Relief once the choice is made"
+        ]
+      },
+      "line": {
+        "pt": "“A angústia mora antes da decisão, não depois.”",
+        "en": "“The anguish lives before the decision, not after it.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "O número dois: duas semanas, dois meses",
+          "O dia 22 do mês",
+          "Algo temporário"
+        ],
+        "en": [
+          "The number two: two weeks, two months",
+          "The 22nd of the month",
+          "Something temporary"
+        ]
+      },
+      "line": {
+        "pt": "“O tempo anda conforme eu escolho a estrada.”",
+        "en": "“Time moves once I pick the road.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Mais de um interesse amoroso",
+          "Dúvida sobre a relação",
+          "Cada um seguir o seu caminho"
+        ],
+        "en": [
+          "More than one love interest",
+          "Doubts about the relationship",
+          "Each going their own way"
+        ]
+      },
+      "line": {
+        "pt": "“Quem está em dois caminhos não chega em nenhum.”",
+        "en": "“Walk two roads at once and you reach neither.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Decida e siga em frente",
+          "Considere outras opções",
+          "Experimente algo novo"
+        ],
+        "en": [
+          "Decide and move on",
+          "Consider other options",
+          "Try something new"
+        ]
+      },
+      "line": {
+        "pt": "“O caminho aparece para quem começa a andar.”",
+        "en": "“The path shows itself to those who start walking.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Hesitação sem fim",
+          "Vida dupla, infidelidade",
+          "Escolha difícil de desfazer"
+        ],
+        "en": [
+          "Endless hesitation",
+          "A double life, infidelity",
+          "A choice that is hard to undo"
+        ]
+      },
+      "line": {
+        "pt": "“Não escolher também é uma escolha.”",
+        "en": "“Not choosing is a choice too.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra, depende das vizinhas",
+      "en": "Neutral, depends on its neighbours"
+    },
+    "person": {
+      "pt": "Alguém independente e sempre em movimento; um bom mediador, ou alguém indeciso que vive entre dois lados.",
+      "en": "Someone independent and always on the move; a good mediator, or someone undecided who lives between two sides."
+    },
+    "pair": {
+      "pt": "Multiplica a carta que vem antes: Raposa + Caminhos, mais de um emprego.",
+      "en": "Multiplies the card before it: Fox + Crossroads, more than one job."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Ogum",
+        "en": "Ogum"
+      },
+      "herbs": {
+        "pt": "lavanda, folha de fumo e quebra-pedra (banhos de coragem); ferro (sangue e circulação)",
+        "en": "lavender, tobacco leaf and stonebreaker (baths for courage); iron (blood and circulation)"
+      },
+      "florals": {
+        "pt": "Nicociana (livre-arbítrio)",
+        "en": "Nicociana (free will)"
+      }
+    }
+  }
+}

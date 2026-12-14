@@ -1,11 +1,13 @@
 import { Directory, File, Paths } from 'expo-file-system';
 import * as DocumentPicker from 'expo-document-picker';
 import { Asset } from 'expo-asset';
+import { CLEANUP_FLAG, keepsAudio, staleAudio, staleCache, staleSettings } from './cleanup';
 import { audioUrl, bookJsonText, connected, folderFor, idOf, listCalliope, loadConnection } from './calliope';
 import { Mark } from './marks';
 import { remapAll } from './remap';
 import { loadStudy, updateStudy } from './study';
 import { Book, Consult, Note, Progress } from './types';
+import { isPublic } from './variant';
 
 const root = () => {
   const d = new Directory(Paths.document, 'books');
@@ -44,9 +46,13 @@ export function getBook(folder: string): LibraryItem | null {
 
 /** calliope's copy of a track, only once this book.json is calliope's (a GitHub-era split doesn't match its audio) */
 export const remoteAudio = (folder: string, name: string) => {
-  const id = readJson<Book | null>(new File(root(), folder, 'book.json'), null)?.calibre_id;
-  return id ? audioUrl(id, name) : null;
+  const b = readJson<Book | null>(new File(root(), folder, 'book.json'), null);
+  const n = b?.sections.findIndex((x) => x.audio === name) ?? -1;
+  return b?.calibre_id && n >= 0 ? audioUrl(b.calibre_id, n + 1) : null;
 };
+
+/** the personal build plays calliope's audio only (Mars 2026-11-30): GitHub-era books without it are text only */
+export const playable = (book: Book) => isPublic || keepsAudio(book);
 
 export function audioSource(folder: string, name: string) {
   const f = new File(root(), folder, name);
@@ -74,7 +80,7 @@ export async function canStream(folder: string, book: Book) {
   if (!first || !book.calibre_id) return false;
   const src = remoteAudio(folder, first.audio);
   if (!src) return false;
-  const r = await fetch(src.uri, { method: 'HEAD', headers: src.headers }).catch(() => null);
+  const r = await fetch(src.uri, { headers: { ...src.headers, Range: 'bytes=0-0' } }).catch(() => null);
   return !!r?.ok;
 }
 
@@ -193,16 +199,32 @@ export function dirSize(d: Directory): number {
 
 const voiceDir = () => new Directory(Paths.document, 'react-native-executorch');
 
-export function clearOldExplanationAudio(days = 7) {
-  const d = new Directory(Paths.cache);
-  if (!d.exists) return;
-  const cutoff = Date.now() - days * 86400000;
-  for (const x of d.list())
-    if (x instanceof File && x.name.startsWith('explain-') && (x.modificationTime ?? Date.now()) < cutoff) {
-      try {
-        x.delete();
-      } catch {}
-    }
+/** runs once (personal build): removes Familiar's old audio for books without calliope audio and explanation audio; books and their data stay */
+export function cleanupOnce() {
+  const flag = new File(Paths.document, CLEANUP_FLAG);
+  if (isPublic || flag.exists) return;
+  const gone = (x: File) => {
+    try {
+      x.delete();
+    } catch {}
+  };
+  for (const d of root().list()) {
+    if (!(d instanceof Directory)) continue;
+    const files = d.list().filter((x): x is File => x instanceof File);
+    const stale = staleAudio(readJson<Book | null>(new File(d, 'book.json'), null), files.map((x) => x.name));
+    files.filter((x) => stale.includes(x.name)).forEach(gone);
+  }
+  const cache = new Directory(Paths.cache);
+  if (cache.exists) {
+    const files = cache.list().filter((x): x is File => x instanceof File);
+    const stale = staleCache(files.map((x) => x.name));
+    files.filter((x) => stale.includes(x.name)).forEach(gone);
+  }
+  for (const name of staleSettings) {
+    const f = new File(Paths.document, name);
+    if (f.exists) gone(f);
+  }
+  writeJson(flag, { at: Date.now() });
 }
 
 export function storageBreakdown() {

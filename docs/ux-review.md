@@ -141,3 +141,7 @@ all of it is JS/TS: OTA-safe, no native change, no version bump.
 
 - these commits are local on `ux/sweep-2026-11-20` (14 on top of d31b709); push from the laptop and open the PR. Merging ships as an OTA update.
 - try it on the iPhone with VoiceOver for a minute: the rotor's Headings, a tab, a segmented control and an error alert.
+
+## motion
+
+- **marquee titles** (30/11, #11): `src/components/Marquee.tsx`. Book, chapter and author titles stay on one line; when one overflows it holds 2.5 s, scrolls at 40 px/s, holds 1.8 s, fades back and repeats. Text that fits doesn't move. Reduce Motion: no scroll, ellipsis. Used in the player (book and chapter title), mini player, home, library, book sections, lists, diary, search, review, shelves/genres, the reader's contents and the card sheet. Prose, card-name grids and the share card keep their wrapping.

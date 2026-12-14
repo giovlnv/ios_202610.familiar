@@ -1,7 +1,9 @@
 import { Directory, File, Paths } from 'expo-file-system';
 import { ImageManipulator, SaveFormat } from 'expo-image-manipulator';
 import { clean, join, openEpub } from './ownBooks';
-import { idOf, loadConnection, originalUrl } from './calliope';
+import { idOf, loadConnection, originalUrl, remoteRead } from './calliope';
+import { blockOf, newest, paraOf, stamp, xpointerOf } from './positions';
+import { share } from './shared';
 import { Book } from './types';
 
 export type Block = { t: 'h' | 'p' | 'img'; text?: string; src?: string; ratio?: number; at?: [number, number] };
@@ -143,18 +145,69 @@ export async function buildReader(folder: string, book: Book, onStep?: (msg: str
   return out;
 }
 
+/** where the reader stands; at: when (ms), for the most-recent-wins sync with Calliope and the Kindle */
+export type ReadPos = { chapter: number; block: number; at?: number };
 const posFile = (folder: string) => new File(dir(folder), 'reader-pos.json');
-export function getPos(folder: string): { chapter: number; block: number } {
+export function getPos(folder: string): ReadPos {
   try {
     return JSON.parse(posFile(folder).textSync());
   } catch {
     return { chapter: 0, block: 0 };
   }
 }
-export function setPos(folder: string, chapter: number, block: number) {
+const writePos = (folder: string, p: ReadPos) => {
   const f = posFile(folder);
   if (!f.exists) f.create();
-  f.write(JSON.stringify({ chapter, block }));
+  f.write(JSON.stringify(p));
+};
+export function setPos(folder: string, chapter: number, block: number) {
+  const old = getPos(folder);
+  if (old.chapter === chapter && old.block === block && old.at) return;
+  writePos(folder, { chapter, block, at: Date.now() });
+  due = folder;
+  clearTimeout(timer);
+  timer = setTimeout(sharePos, 5000);
+}
+
+let due: string | null = null;
+let timer: ReturnType<typeof setTimeout> | undefined;
+const bookOf = (folder: string) => {
+  try {
+    return JSON.parse(new File(dir(folder), 'book.json').textSync()) as Book;
+  } catch {
+    return null;
+  }
+};
+
+/** the reader's spot to ares as a KOReader xpointer (through the audio paras), now instead of after the pause */
+export function sharePos() {
+  clearTimeout(timer);
+  const folder = due;
+  due = null;
+  const book = folder ? bookOf(folder) : null;
+  const rb = folder ? loadReader(folder) : null;
+  if (!folder || !book?.calibre_id || !rb) return;
+  const p = getPos(folder);
+  const x = xpointerOf(book, rb.chapters, p.chapter, p.block);
+  if (x && p.at) share({ kind: 'read', id: book.calibre_id, xpointer: x, at: p.at });
+}
+
+/** a newer reading spot from Calliope, the Kindle or listening anywhere, as this reader's block; null when this phone's is newest */
+export async function remotePos(folder: string): Promise<ReadPos | null> {
+  const book = bookOf(folder);
+  const rb = loadReader(folder);
+  if (!book?.calibre_id || !rb) return null;
+  const r = await remoteRead(book.calibre_id).catch(() => null);
+  if (!r) return null;
+  const local = getPos(folder);
+  const remote = { xpointer: r.xpointer, at: stamp(r.updated) };
+  if (newest({ ...local, at: local.at ?? 0 }, remote) !== remote) return null;
+  const para = paraOf(book, r.xpointer);
+  const b = para && blockOf(rb.chapters, para);
+  if (!b) return null;
+  const p = { ...b, at: remote.at };
+  writePos(folder, p);
+  return p;
 }
 
 export type PdfLinks = { at: Record<string, number>; first: ([number, number] | undefined)[] };

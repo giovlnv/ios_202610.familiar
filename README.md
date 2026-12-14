@@ -24,7 +24,7 @@ A study companion on iPhone for tarot, Lenormand, astrology, numerology, systems
 Studying means reading dense books, connecting symbols and practising. Familiar puts that into one app:
 
 1. **Listen and read**: a book is read aloud with the text following along, or read on real pages with "Listen from here".
-2. **Think out loud**: notes tied to the exact passage, highlights and bookmarks, explanations on demand.
+2. **Think out loud**: notes tied to the exact passage, highlights and bookmarks, questions to Claude.
 3. **Practise**: log readings in the Journal (tarot, Lenormand, your own decks), or keep notes and flashcards for a study subject.
 4. **Keep track**: statuses, ratings, stats, streaks and a year in review.
 
@@ -34,12 +34,12 @@ The mascot is the point of view: *becoming familiar* is learning. Your familiar 
 
 | | |
 |---|---|
-| 🎧 **Audiobooks** | Voiced on the iPhone (Kokoro) while you listen, or on ares (calliope, personal build); follow-along text, card view, text style, speed, sleep timer, lock screen; own-key cloud voices (Gemini, ElevenLabs) |
+| 🎧 **Audiobooks** | Voiced on the iPhone (Kokoro) while you listen, or on ares (personal build: the same calliope audio as the Calliope app, with listening and reading progress shared with Calliope and the Kindle, most recent wins); follow-along text, card view, text style, speed, sleep timer, lock screen; own-key cloud voices (Gemini, ElevenLabs) |
 | 📖 **Your own books** | DRM-free EPUB, text or scanned PDF (text recognition on the phone), MP3/M4A/M4B audiobooks with chapters; "Open in Familiar" from other apps |
 | 📄 **Reader** | Real pages for EPUB (or scroll), PDF pages linked to the audio, Listen from here, follows the audio, search, bookmarks and highlights |
-| 🃏 **Paths** | Tarot, Lenormand (Grand Tableau, combinations), astrology (birth chart list, today's sky), numerology (Pythagorean, Chaldean, Cabalística), systems of your own |
+| 🃏 **Paths** | Tarot (card study and card combinations booklets), Lenormand (Grand Tableau, combinations), astrology (birth chart list, today's sky), numerology (Pythagorean, Chaldean, Cabalística), systems of your own |
 | 🗂️ **Study subjects** | Name any subject; notes and flashcards in the Journal; simple or spaced review; flashcards from passages, highlights and notes |
-| 📝 **Notes, consults, explanations** | Notes keep the time and the passage; Ask Claude consults and explanations on demand (personal build) |
+| 📝 **Notes and consults** | Notes keep the time and the passage; Ask Claude consults (personal build) |
 | 📚 **Tracker** | Statuses, half-star ratings, relistens, diary, shelves, Top 4, ranked lists, genres, stats, streaks, year in review, share images |
 | 🐈‍⬛ **Familiars** | Cat (6 coats, 2 builds, stripe and mark colours), bat, crow, spider; idle, reading, sleeping and walking poses; blinking, tail swish, petting with haptics; link a familiar to a path |
 | 🌗 **Look** | Plum and gold plus four element themes, dark and light; six app icons; home-screen widget; Siri shortcuts; English and Portuguese |
@@ -71,13 +71,17 @@ Two ways in:
 - **Design**: Figma (design system, screens, brand) and a Claude design canvas for the mascot drawings
 - **Data**: local files on the device · backups to ares (the calliope api, `PUT/GET /familiar/backup`, 30 daily copies) · calliope api for books and audio · Open Library · Open-Meteo geocoding
 
+## Privacy
+
+Privacy policy of the public (App Store) build: [English](https://giovlnv.github.io/ios_202610.familiar/privacy/) · [Português](https://giovlnv.github.io/ios_202610.familiar/privacy/pt-br/) ([notes](docs/privacy.md)).
+
 ## Installing (no App Store, no Mac)
 
 [`build-ios.yml`](.github/workflows/build-ios.yml) builds the app on GitHub's macOS runners when it is run by hand on `main` (or on a `v*` tag) and publishes `Familiar.ipa` under **Releases → latest**. Runs on other branches keep the `.ipa` as a workflow artifact. Input `variant`: `personal` (default) or `public`.
 
 Install with **marsign** on ares (`giovlnv/linux_202610.marsign`): it signs the `.ipa` with the free Apple ID, installs it over Wi-Fi and re-signs it every week (`marsign-refresh.timer`). AltStore is no longer used.
 
-Every push to `main` runs [`checks.yml`](.github/workflows/checks.yml) (typecheck, lint with 0 warnings, iOS bundle) and then publishes an over-the-air update ([`ota.yml`](.github/workflows/ota.yml), EAS Update, runtime = app version). Only native changes need a new `.ipa`; they wait on a `reinstall` branch and bump `version` in `app.json`.
+Every push to `main` runs [`checks.yml`](.github/workflows/checks.yml) (typecheck, lint with 0 warnings, tests, iOS bundle). A push that changes what goes into the bundle (`src`, `assets`, `modules`, app config, package files) also publishes an over-the-air update ([`ota.yml`](.github/workflows/ota.yml), EAS Update, runtime = app version) after its own run of the checks; pushes touching only `.github`, `.claude`, `claude/`, docs, scripts, combos or markdown publish nothing. Only native changes need a new `.ipa`; they wait on a `reinstall` branch and bump `version` in `app.json`.
 
 ## Development
 
@@ -86,11 +90,11 @@ npm install
 npx expo start      # dev server
 npx tsc --noEmit    # typecheck
 npx expo lint       # lint
-node --test scripts/   # unit tests (remap, combos validator)
+node --test scripts/   # unit tests (remap)
 ```
 
 - Card studies live in `src/card-study/` (one JSON per card); after adding or editing one run `python3 scripts/sync_card_study.py`. The printable booklet: `python3 scripts/card-study/build_booklet.py` (needs `pypdf` and `google-chrome`; art and fonts next to it).
-- Card combinations (draft, issue #9) live in `combos/` (one JSON per unordered pair); format, style guide and LLM prompt in `docs/combos/`. Check them with `python3 scripts/validate_combos.py`; `python3 scripts/combos_bench.py <url>` compares Qwen thinking on/off on the Kaggle server.
+- Card combinations (#9) are not in the bundle: `node scripts/pack_combos.mjs <combos-dir> --publish` zips the valid pair files (skipping any still being written) into `combos-<version>.zip`, uploads it and `manifest.json` to the `combos` release (next to `deck-rws`) and keeps the last two zips. The version is the UTC minute it was packed; phones read the manifest on launch and on coming back (at most hourly) and swap in the newer zip, no OTA needed. Run it again as more pairs land. Needs `gh` logged in with write access (as Mars: `GH_TOKEN=$(cat ~/.config/gh-giovlnv/token)`). Format, style guide, prompt and pt guide are in `docs/combos/`; check the pairs with `python3 scripts/validate_combos.py` (`--require-pt` for translated ones).
 
 - Add packages with `npx expo install`. `ios/` and `android/` are generated: configure native behaviour in `app.json` and config plugins.
 - Check the versioned Expo docs before touching Expo APIs (see [AGENTS.md](AGENTS.md)).

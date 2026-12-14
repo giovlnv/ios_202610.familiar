@@ -1,8 +1,5 @@
 import { File, Paths } from 'expo-file-system';
 import AudioEncoder from '../modules/audio-encoder';
-import { KokoroTtsModel, models } from 'react-native-executorch';
-
-export const englishVoice = models.textToSpeech.KOKORO.EN_US.COREML_FP32 as KokoroTtsModel<string>;
 
 export const BITRATE = 48000;
 

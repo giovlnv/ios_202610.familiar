@@ -1,0 +1,506 @@
+{
+  "id": "l07",
+  "number": "7",
+  "name": {
+    "pt": "A Cobra",
+    "en": "The Snake"
+  },
+  "subtitle": {
+    "pt": "Carta 7 · Dama de Paus",
+    "en": "Card 7 · Queen of Clubs"
+  },
+  "intro": {
+    "pt": "A Cobra aparece enrolada no chão, junto a uma árvore seca, com a língua para fora. É a carta das complicações, da traição e das voltas que o caminho dá. Mas ela também carrega sabedoria e transformação: a cobra troca de pele. Na tradição brasileira, muita gente não abre o jogo quando ela sai na frente.",
+    "en": "The Snake lies coiled on the ground by a dead tree, tongue out. It is the card of complications, betrayal and the twists the road takes. But it also carries wisdom and change: a snake sheds its skin. In the Brazilian tradition, many readers won't lay the cards when it comes up first."
+  },
+  "verse": {
+    "pt": "Cobra, perto ou longe, ninguém gosta de ver: cedo ou tarde, ela aponta para uma traição.",
+    "en": "Near or far, a snake is never a welcome sight: sooner or later, it points to betrayal."
+  },
+  "symbols": [
+    {
+      "key": "head",
+      "crop": {
+        "x": 0.28,
+        "y": 0.62,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Cabeça com a língua de fora",
+        "en": "Head with tongue out"
+      },
+      "keywords": {
+        "pt": [
+          "Palavras venenosas",
+          "Sedução",
+          "Alerta"
+        ],
+        "en": [
+          "Poisonous words",
+          "Seduction",
+          "A warning"
+        ]
+      }
+    },
+    {
+      "key": "coils",
+      "crop": {
+        "x": 0.55,
+        "y": 0.8,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Corpo enrolado",
+        "en": "Coiled body"
+      },
+      "keywords": {
+        "pt": [
+          "Complicação",
+          "Voltas e rodeios",
+          "Força escondida"
+        ],
+        "en": [
+          "Complication",
+          "Twists and turns",
+          "Hidden strength"
+        ]
+      }
+    },
+    {
+      "key": "dead-tree",
+      "crop": {
+        "x": 0.63,
+        "y": 0.56,
+        "r": 0.12
+      },
+      "title": {
+        "pt": "Árvore seca",
+        "en": "Dead tree"
+      },
+      "keywords": {
+        "pt": [
+          "Perda",
+          "O que perdeu a vida",
+          "Ou: fim de um ciclo"
+        ],
+        "en": [
+          "Loss",
+          "What has lost its life",
+          "Or: the end of a cycle"
+        ]
+      }
+    },
+    {
+      "key": "tail",
+      "crop": {
+        "x": 0.8,
+        "y": 0.66,
+        "r": 0.07
+      },
+      "title": {
+        "pt": "Cauda enrolada no galho",
+        "en": "Tail wrapped round a branch"
+      },
+      "keywords": {
+        "pt": [
+          "Apego",
+          "Controle",
+          "Quem se agarra"
+        ],
+        "en": [
+          "Clinging",
+          "Control",
+          "Someone who holds on tight"
+        ]
+      }
+    },
+    {
+      "key": "ground",
+      "crop": {
+        "x": 0.17,
+        "y": 0.76,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Chão árido",
+        "en": "Dry ground"
+      },
+      "keywords": {
+        "pt": [
+          "Terreno difícil",
+          "Desconfiança",
+          "Pouca proteção"
+        ],
+        "en": [
+          "Hard terrain",
+          "Mistrust",
+          "Little shelter"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Traição, cedo ou tarde",
+          "Um sinal que ninguém quer ver"
+        ],
+        "en": [
+          "Betrayal, sooner or later",
+          "A sign nobody wants to see"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#B8A03B",
+      "name": {
+        "pt": "Amarelo-oliva",
+        "en": "Olive yellow"
+      },
+      "keywords": {
+        "pt": [
+          "Astúcia",
+          "Inveja",
+          "Atenção"
+        ],
+        "en": [
+          "Cunning",
+          "Envy",
+          "Alertness"
+        ]
+      }
+    },
+    {
+      "hex": "#5B3A27",
+      "name": {
+        "pt": "Marrom escuro",
+        "en": "Dark brown"
+      },
+      "keywords": {
+        "pt": [
+          "Perda",
+          "Instinto",
+          "Terra"
+        ],
+        "en": [
+          "Loss",
+          "Instinct",
+          "Earth"
+        ]
+      }
+    },
+    {
+      "hex": "#C1452F",
+      "name": {
+        "pt": "Vermelho",
+        "en": "Red"
+      },
+      "keywords": {
+        "pt": [
+          "Perigo",
+          "Desejo",
+          "Energia vital"
+        ],
+        "en": [
+          "Danger",
+          "Desire",
+          "Life force"
+        ]
+      }
+    },
+    {
+      "hex": "#E5D3B6",
+      "name": {
+        "pt": "Areia",
+        "en": "Sand"
+      },
+      "keywords": {
+        "pt": [
+          "Terreno seco",
+          "Espera"
+        ],
+        "en": [
+          "Dry ground",
+          "Waiting"
+        ]
+      }
+    },
+    {
+      "hex": "#D4E1DE",
+      "name": {
+        "pt": "Azul acinzentado claro",
+        "en": "Pale blue-grey"
+      },
+      "keywords": {
+        "pt": [
+          "Frieza",
+          "Calma aparente"
+        ],
+        "en": [
+          "Coldness",
+          "Calm on the surface"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Cobra fala de complicações, traição e desvios.",
+      "Ela representa o perigo que se esconde e as voltas do caminho.",
+      "O foco dela é: olhe bem antes de confiar."
+    ],
+    "en": [
+      "The Snake speaks of complications, betrayal and detours.",
+      "It stands for hidden danger and the twists of the road.",
+      "Its focus: look closely before you trust."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Sabedoria e transformação",
+          "Trocar de pele, deixar o velho para trás",
+          "Luz e sombra"
+        ],
+        "en": [
+          "Wisdom and transformation",
+          "Shedding your skin, leaving the old behind",
+          "Light and shadow"
+        ]
+      },
+      "line": {
+        "pt": "“Eu também posso trocar de pele.”",
+        "en": "“I can shed my skin too.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Atrasos e problemas técnicos",
+          "Alguém agindo pelas costas",
+          "Pequena perda, dívida ou mau investimento"
+        ],
+        "en": [
+          "Setbacks and technical glitches",
+          "Someone acting behind your back",
+          "A small loss, a debt or a bad investment"
+        ]
+      },
+      "line": {
+        "pt": "“Confio, mas leio as letras miúdas.”",
+        "en": "“I trust, but I read the small print.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Inteligência e astúcia",
+          "Desconfiança",
+          "Pensamento que dá voltas"
+        ],
+        "en": [
+          "Intelligence and cunning",
+          "Suspicion",
+          "Thinking that goes in circles"
+        ]
+      },
+      "line": {
+        "pt": "“Ser esperto é diferente de ser desonesto.”",
+        "en": "“Being clever isn't the same as being dishonest.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Intestinos e digestão",
+          "Circulação e sangue",
+          "Mal-estar leve, se as vizinhas ajudarem"
+        ],
+        "en": [
+          "Bowels and digestion",
+          "Circulation and blood",
+          "A minor ailment, if its neighbours are kind"
+        ]
+      },
+      "line": {
+        "pt": "“O corpo avisa antes de cobrar.”",
+        "en": "“The body warns before it sends the bill.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Ciúme e inveja",
+          "Sedução",
+          "Desconfiança"
+        ],
+        "en": [
+          "Jealousy and envy",
+          "Seduction",
+          "Mistrust"
+        ]
+      },
+      "line": {
+        "pt": "“Nem todo encanto é carinho.”",
+        "en": "“Not all charm is affection.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Sete dias, semanas ou meses",
+          "Desvios e atrasos pelo caminho",
+          "Julho; o dia 7 do mês"
+        ],
+        "en": [
+          "Seven days, weeks or months",
+          "Detours and delays along the way",
+          "July; the 7th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Pelo caminho torto também se chega, só que demora.”",
+        "en": "“The winding road gets there too, just slower.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Ciúme e traição",
+          "Sedução seguida de abandono",
+          "Uma terceira pessoa"
+        ],
+        "en": [
+          "Jealousy and betrayal",
+          "Seduction followed by abandonment",
+          "A third person"
+        ]
+      },
+      "line": {
+        "pt": "“Quem me ama não precisa me enrolar.”",
+        "en": "“Someone who loves me doesn't need to string me along.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Cuidado em quem confia",
+          "Desconfie de elogio demais",
+          "Dê a volta no obstáculo"
+        ],
+        "en": [
+          "Be careful who you trust",
+          "Be wary of too much flattery",
+          "Go around the obstacle"
+        ]
+      },
+      "line": {
+        "pt": "“Cobra vista cedo não morde.”",
+        "en": "“A snake spotted early doesn't bite.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Traição e falsidade",
+          "Fofoca e inveja",
+          "Desconfiar de todo mundo"
+        ],
+        "en": [
+          "Betrayal and falseness",
+          "Gossip and envy",
+          "Distrusting everyone"
+        ]
+      },
+      "line": {
+        "pt": "“Na dose certa, o veneno também cura.”",
+        "en": "“In the right dose, venom also heals.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Negativa",
+      "en": "Negative"
+    },
+    "person": {
+      "pt": "Alguém sedutor e pouco confiável; ou uma pessoa inteligente, difícil de gostar, mas que pode ser leal.",
+      "en": "Someone seductive and hard to trust; or a clever person who is hard to like but may still be loyal."
+    },
+    "pair": {
+      "pt": "Mostra o problema e, com cartas boas, a saída: Cobra + Chave, você acha um jeito de escapar da armadilha.",
+      "en": "Shows the trouble and, with good cards, the way out: Snake + Key, you find a way out of the trap."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Oxumarê",
+        "en": "Oxumarê"
+      },
+      "herbs": {
+        "pt": "castanha-da-índia (circulação), catuaba, nó-de-cachorro e chá de bambu e trigo (impotência), erva-de-bicho (hemorroidas, larvas e miasmas), casca de ovo de quintal e dolomita (ossos e dentes)",
+        "en": "horse chestnut (circulation), catuaba, nó-de-cachorro and bamboo and wheat tea (impotence), erva-de-bicho (haemorrhoids, larvae and miasmas), backyard eggshell and dolomite (bones and teeth)"
+      },
+      "florals": {
+        "pt": "Hornbeam",
+        "en": "Hornbeam"
+      }
+    }
+  }
+}

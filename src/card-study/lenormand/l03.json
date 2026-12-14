@@ -1,0 +1,508 @@
+{
+  "id": "l03",
+  "number": "3",
+  "name": {
+    "pt": "O Navio",
+    "en": "The Ship"
+  },
+  "subtitle": {
+    "pt": "Carta 3 · Dez de Espadas",
+    "en": "Card 3 · Ten of Spades"
+  },
+  "intro": {
+    "pt": "O Navio é a carta das viagens e das mudanças: um veleiro de velas cheias, já em alto-mar. Fala de distância, de ir embora e de tudo que vem de longe, inclusive negócios e heranças. Na tradição brasileira, é a carta de Iemanjá, ligada às águas, às emoções e à saudade.",
+    "en": "The Ship is the card of journeys and change: a sailing ship with its sails full, already out at sea. It speaks of distance, of leaving, and of everything that comes from far away, trade and inheritance included. In the Brazilian tradition it is Iemanjá's card, tied to the waters, to feelings and to longing."
+  },
+  "verse": {
+    "pt": "Se você vê este navio partir, a riqueza vai florescer para você: você herda muito dinheiro e viaja pelo mundo.",
+    "en": "If you see this ship sail away, wealth will bloom for you: you inherit a great deal of money and travel the world."
+  },
+  "symbols": [
+    {
+      "key": "sails",
+      "crop": {
+        "x": 0.5,
+        "y": 0.66,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "Velas cheias",
+        "en": "Full sails"
+      },
+      "keywords": {
+        "pt": [
+          "Vento a favor",
+          "Movimento",
+          "Partida"
+        ],
+        "en": [
+          "A fair wind",
+          "Movement",
+          "Departure"
+        ]
+      }
+    },
+    {
+      "key": "flag",
+      "crop": {
+        "x": 0.38,
+        "y": 0.53,
+        "r": 0.05
+      },
+      "title": {
+        "pt": "Bandeira vermelha",
+        "en": "Red flag"
+      },
+      "keywords": {
+        "pt": [
+          "Outra terra",
+          "Origem estrangeira",
+          "Direção"
+        ],
+        "en": [
+          "Another land",
+          "Foreign origin",
+          "Direction"
+        ]
+      }
+    },
+    {
+      "key": "hull",
+      "crop": {
+        "x": 0.48,
+        "y": 0.8,
+        "r": 0.12
+      },
+      "title": {
+        "pt": "Casco carregado",
+        "en": "Laden hull"
+      },
+      "keywords": {
+        "pt": [
+          "Carga",
+          "Comércio",
+          "Bagagem emocional"
+        ],
+        "en": [
+          "Cargo",
+          "Trade",
+          "Emotional baggage"
+        ]
+      }
+    },
+    {
+      "key": "waves",
+      "crop": {
+        "x": 0.5,
+        "y": 0.9,
+        "r": 0.16
+      },
+      "title": {
+        "pt": "Mar agitado",
+        "en": "Choppy sea"
+      },
+      "keywords": {
+        "pt": [
+          "Emoções",
+          "Travessia",
+          "Ou: águas revoltas"
+        ],
+        "en": [
+          "Feelings",
+          "A crossing",
+          "Or: rough waters"
+        ]
+      }
+    },
+    {
+      "key": "bow",
+      "crop": {
+        "x": 0.83,
+        "y": 0.73,
+        "r": 0.09
+      },
+      "title": {
+        "pt": "Proa apontando adiante",
+        "en": "Bow pointing ahead"
+      },
+      "keywords": {
+        "pt": [
+          "Para onde se vai",
+          "O horizonte",
+          "Ir longe"
+        ],
+        "en": [
+          "Where you're heading",
+          "The horizon",
+          "Going far"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Riqueza e herança",
+          "Viagem pelo mundo"
+        ],
+        "en": [
+          "Wealth and inheritance",
+          "Travelling the world"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#8DB5A6",
+      "name": {
+        "pt": "Verde-mar",
+        "en": "Sea green"
+      },
+      "keywords": {
+        "pt": [
+          "Emoções",
+          "Profundidade",
+          "Travessia"
+        ],
+        "en": [
+          "Feelings",
+          "Depth",
+          "Crossing"
+        ]
+      }
+    },
+    {
+      "hex": "#EEE1BE",
+      "name": {
+        "pt": "Creme",
+        "en": "Cream"
+      },
+      "keywords": {
+        "pt": [
+          "Leveza",
+          "Abertura",
+          "Vento nas velas"
+        ],
+        "en": [
+          "Lightness",
+          "Openness",
+          "Wind in the sails"
+        ]
+      }
+    },
+    {
+      "hex": "#6A3925",
+      "name": {
+        "pt": "Marrom",
+        "en": "Brown"
+      },
+      "keywords": {
+        "pt": [
+          "Carga",
+          "Bens",
+          "Base firme"
+        ],
+        "en": [
+          "Cargo",
+          "Goods",
+          "A solid base"
+        ]
+      }
+    },
+    {
+      "hex": "#D9666C",
+      "name": {
+        "pt": "Vermelho",
+        "en": "Red"
+      },
+      "keywords": {
+        "pt": [
+          "Desejo",
+          "Coragem",
+          "Destino"
+        ],
+        "en": [
+          "Desire",
+          "Courage",
+          "Destination"
+        ]
+      }
+    },
+    {
+      "hex": "#CFE3E1",
+      "name": {
+        "pt": "Azul claro",
+        "en": "Light blue"
+      },
+      "keywords": {
+        "pt": [
+          "Horizonte",
+          "Distância"
+        ],
+        "en": [
+          "Horizon",
+          "Distance"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "O Navio fala de viagens, mudanças e distância.",
+      "Ele representa o que parte, o que chega de longe e o que está a caminho.",
+      "O foco dele é: sair do lugar para ir mais longe."
+    ],
+    "en": [
+      "The Ship speaks of journeys, change and distance.",
+      "It stands for what leaves, what arrives from afar and what is in transit.",
+      "Its focus: leaving where you are to go further."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Travessia entre mundos",
+          "Viagens interiores e meditação",
+          "Saudade de algo que ainda não se conhece"
+        ],
+        "en": [
+          "Crossing between worlds",
+          "Inner journeys and meditation",
+          "Longing for something not yet known"
+        ]
+      },
+      "line": {
+        "pt": "“Toda viagem também acontece por dentro.”",
+        "en": "“Every journey happens on the inside too.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Comércio, importação e negócios de fora",
+          "Viagem a trabalho ou transferência",
+          "Herança, presente ou dinheiro que vem de longe"
+        ],
+        "en": [
+          "Trade, imports and business abroad",
+          "A work trip or a transfer",
+          "An inheritance, a gift or money from afar"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu procuro pode estar do outro lado do mar.”",
+        "en": "“What I'm looking for may be across the sea.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Vontade de mudar",
+          "Sonhar longe, pensar no futuro",
+          "Mente inquieta, que não para"
+        ],
+        "en": [
+          "Wanting a change",
+          "Dreaming far, thinking ahead",
+          "A restless mind that won't settle"
+        ]
+      },
+      "line": {
+        "pt": "“Imaginar o caminho já é começar a viagem.”",
+        "en": "“Picturing the route is already the start of the trip.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Fígado, vesícula e pâncreas",
+          "Enjoo de viagem e tontura",
+          "Circulação"
+        ],
+        "en": [
+          "Liver, gallbladder and pancreas",
+          "Travel sickness and dizziness",
+          "Circulation"
+        ]
+      },
+      "line": {
+        "pt": "“Até o navio precisa de manutenção.”",
+        "en": "“Even a ship needs looking after.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Saudade",
+          "Nostalgia e bagagem emocional",
+          "Desejo de liberdade"
+        ],
+        "en": [
+          "Longing",
+          "Nostalgia and emotional baggage",
+          "A wish to be free"
+        ]
+      },
+      "line": {
+        "pt": "“Às vezes a saudade é o vento que me leva.”",
+        "en": "“Sometimes longing is the wind that carries me.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Três dias, semanas ou meses",
+          "Algo a caminho, em trânsito",
+          "Março; o dia 3 do mês"
+        ],
+        "en": [
+          "Three days, weeks or months",
+          "Something on its way, in transit",
+          "March; the 3rd of the month"
+        ]
+      },
+      "line": {
+        "pt": "“O Navio chega no tempo da maré.”",
+        "en": "“The Ship comes in on the tide's time.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação a distância",
+          "Viagem romântica",
+          "Com cartas difíceis: separação ou partida"
+        ],
+        "en": [
+          "A long-distance relationship",
+          "A romantic getaway",
+          "With hard cards: separation or leaving"
+        ]
+      },
+      "line": {
+        "pt": "“Distância não mede o tamanho do afeto.”",
+        "en": "“Distance doesn't measure how much you care.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Aventure-se",
+          "Mude de ares",
+          "Ouça o que você sente antes de partir"
+        ],
+        "en": [
+          "Venture out",
+          "Get a change of scene",
+          "Listen to your feelings before you leave"
+        ]
+      },
+      "line": {
+        "pt": "“O porto é seguro, mas o navio foi feito para o mar.”",
+        "en": "“A harbour is safe, but ships are built for the sea.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Achar que longe é sempre melhor",
+          "Fuga e medo de compromisso",
+          "Separação ou abandono"
+        ],
+        "en": [
+          "Thinking far away is always better",
+          "Escape and fear of commitment",
+          "Separation or abandonment"
+        ]
+      },
+      "line": {
+        "pt": "“Fugir não é o mesmo que viajar.”",
+        "en": "“Running away isn't the same as travelling.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra a positiva, depende das vizinhas",
+      "en": "Neutral to positive, its neighbours decide"
+    },
+    "person": {
+      "pt": "Alguém de fora, que viaja muito ou vem de outro país; uma pessoa emotiva e aventureira.",
+      "en": "Someone from elsewhere who travels a lot or comes from another country; an emotional, adventurous person."
+    },
+    "pair": {
+      "pt": "Leva a carta ao lado para longe ou para outro lugar: Navio + Casa, mudança de casa.",
+      "en": "Carries the next card far away or somewhere new: Ship + House, moving house."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Iemanjá",
+        "en": "Iemanjá"
+      },
+      "herbs": {
+        "pt": "alecrim, melissa, mulungu (calmantes)",
+        "en": "rosemary, lemon balm, mulungu (calming)"
+      },
+      "florals": {
+        "pt": "Gentian (para se expressar), Impatiens (ansiedade)",
+        "en": "Gentian (self-expression), Impatiens (anxiety)"
+      }
+    }
+  }
+}

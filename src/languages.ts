@@ -24,7 +24,6 @@ export const UI_LANGS = [
   { id: 'pt', name: 'Português (Brasil)', ready: true },
 ];
 
-export const langOf = (id: string) => AUDIO_LANGS.find((l) => l.id === id)!;
 
 export const voiceName = (v: string) => {
   const [pre, name] = v.split('_');

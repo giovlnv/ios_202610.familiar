@@ -1,0 +1,478 @@
+{
+  "id": "l06",
+  "number": "6",
+  "name": {
+    "pt": "As Nuvens",
+    "en": "The Clouds"
+  },
+  "subtitle": {
+    "pt": "Carta 6 · Rei de Paus",
+    "en": "Card 6 · King of Clubs"
+  },
+  "intro": {
+    "pt": "As Nuvens mostram um céu pesado sobre um morro: nuvens escuras e claras se misturando, com a chuva começando a cair. É a carta da confusão, da dúvida e dos problemas que tapam a vista. Mas, como toda nuvem, ela passa. Na tradição brasileira, se as Nuvens saem na frente do baralho, muita gente prefere nem abrir o jogo.",
+    "en": "The Clouds show a heavy sky over a hill: dark and pale clouds mixing as the rain begins to fall. It is the card of confusion, doubt and trouble that blocks the view. But like every cloud, it passes. In the Brazilian tradition, if the Clouds come up at the front of the deck, many readers prefer not to lay the cards at all."
+  },
+  "verse": {
+    "pt": "O brilho das nuvens claras te deixa plenamente feliz. Se elas parecem escuras, a aflição com certeza vem.",
+    "en": "The shine of bright clouds makes you wholly happy. If they look dark, hardship is sure to come."
+  },
+  "symbols": [
+    {
+      "key": "dark-cloud",
+      "crop": {
+        "x": 0.55,
+        "y": 0.64,
+        "r": 0.22
+      },
+      "title": {
+        "pt": "Nuvem escura e carregada",
+        "en": "Dark, heavy cloud"
+      },
+      "keywords": {
+        "pt": [
+          "Problema se formando",
+          "Dúvida",
+          "O que não se vê"
+        ],
+        "en": [
+          "Trouble brewing",
+          "Doubt",
+          "What can't be seen"
+        ]
+      }
+    },
+    {
+      "key": "pale-cloud",
+      "crop": {
+        "x": 0.2,
+        "y": 0.52,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Nuvens claras",
+        "en": "Pale clouds"
+      },
+      "keywords": {
+        "pt": [
+          "Alívio",
+          "O problema indo embora",
+          "A clareza voltando"
+        ],
+        "en": [
+          "Relief",
+          "Trouble on its way out",
+          "Clarity returning"
+        ]
+      }
+    },
+    {
+      "key": "rain",
+      "crop": {
+        "x": 0.25,
+        "y": 0.68,
+        "r": 0.09
+      },
+      "title": {
+        "pt": "Chuva caindo",
+        "en": "Falling rain"
+      },
+      "keywords": {
+        "pt": [
+          "Lágrimas",
+          "Desabafo",
+          "Limpeza"
+        ],
+        "en": [
+          "Tears",
+          "Letting it out",
+          "Cleansing"
+        ]
+      }
+    },
+    {
+      "key": "hill",
+      "crop": {
+        "x": 0.38,
+        "y": 0.85,
+        "r": 0.15
+      },
+      "title": {
+        "pt": "Morro sob a tempestade",
+        "en": "Hill under the storm"
+      },
+      "keywords": {
+        "pt": [
+          "Quem atravessa a tempestade",
+          "Obstáculo",
+          "Firmeza"
+        ],
+        "en": [
+          "Whoever weathers the storm",
+          "An obstacle",
+          "Steadiness"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Nuvens claras: alegria",
+          "Nuvens escuras: aflição"
+        ],
+        "en": [
+          "Bright clouds: happiness",
+          "Dark clouds: hardship"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#5D8C98",
+      "name": {
+        "pt": "Azul acinzentado",
+        "en": "Blue-grey"
+      },
+      "keywords": {
+        "pt": [
+          "Dúvida",
+          "Melancolia",
+          "Tempestade"
+        ],
+        "en": [
+          "Doubt",
+          "Melancholy",
+          "Storm"
+        ]
+      }
+    },
+    {
+      "hex": "#A8CCCF",
+      "name": {
+        "pt": "Verde-água",
+        "en": "Pale teal"
+      },
+      "keywords": {
+        "pt": [
+          "Alívio",
+          "Respiro"
+        ],
+        "en": [
+          "Relief",
+          "Breathing room"
+        ]
+      }
+    },
+    {
+      "hex": "#8A8A3C",
+      "name": {
+        "pt": "Verde-oliva",
+        "en": "Olive green"
+      },
+      "keywords": {
+        "pt": [
+          "Chão firme",
+          "Resistência"
+        ],
+        "en": [
+          "Firm ground",
+          "Endurance"
+        ]
+      }
+    },
+    {
+      "hex": "#6A4A2F",
+      "name": {
+        "pt": "Marrom",
+        "en": "Brown"
+      },
+      "keywords": {
+        "pt": [
+          "Peso",
+          "Cansaço"
+        ],
+        "en": [
+          "Heaviness",
+          "Weariness"
+        ]
+      }
+    },
+    {
+      "hex": "#F0ECDF",
+      "name": {
+        "pt": "Branco",
+        "en": "White"
+      },
+      "keywords": {
+        "pt": [
+          "Clareza que volta",
+          "Céu abrindo"
+        ],
+        "en": [
+          "Clarity coming back",
+          "The sky clearing"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "As Nuvens falam de confusão, dúvidas e problemas passageiros.",
+      "Elas representam o que ainda não dá para ver com clareza.",
+      "O foco delas é: espere o céu abrir antes de decidir."
+    ],
+    "en": [
+      "The Clouds speak of confusion, doubt and passing trouble.",
+      "They stand for what can't yet be seen clearly.",
+      "Their focus: wait for the sky to clear before you decide."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Sensação de desconexão",
+          "Um momento de sombra",
+          "Respirar e se realinhar"
+        ],
+        "en": [
+          "Feeling disconnected",
+          "A time in the shadows",
+          "Breathing and realigning"
+        ]
+      },
+      "line": {
+        "pt": "“Mesmo nublado, o sol continua lá.”",
+        "en": "“Even on a cloudy day, the sun is still there.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Ambiente instável ou pesado",
+          "Negócio pouco claro, sem garantia",
+          "Atrasos e apertos com dinheiro"
+        ],
+        "en": [
+          "An unsettled or heavy atmosphere",
+          "An unclear deal with no guarantee",
+          "Delays and money trouble"
+        ]
+      },
+      "line": {
+        "pt": "“Não assino nada com o céu fechado.”",
+        "en": "“I sign nothing under a dark sky.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Confusão mental",
+          "Indecisão",
+          "Pensamentos que giram sem parar"
+        ],
+        "en": [
+          "A muddled mind",
+          "Indecision",
+          "Thoughts going round and round"
+        ]
+      },
+      "line": {
+        "pt": "“Pensamento nublado pede pausa, não pressa.”",
+        "en": "“A cloudy mind needs a pause, not a rush.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "Pulmões e respiração",
+          "Gripes, alergias, mal-estar",
+          "Diagnóstico difícil de fechar"
+        ],
+        "en": [
+          "Lungs and breathing",
+          "Colds, allergies, feeling under the weather",
+          "A diagnosis that's hard to pin down"
+        ]
+      },
+      "line": {
+        "pt": "“Respirar fundo também é cuidado.”",
+        "en": "“Breathing deeply is a kind of care too.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Tristeza passageira",
+          "Instabilidade e mudanças de humor",
+          "Ciúme e insegurança"
+        ],
+        "en": [
+          "Passing sadness",
+          "Ups and downs, mood swings",
+          "Jealousy and insecurity"
+        ]
+      },
+      "line": {
+        "pt": "“Esse peso vai passar como passa a chuva.”",
+        "en": "“This weight will pass the way rain does.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Seis dias, semanas ou meses",
+          "Passa logo, se as vizinhas forem boas",
+          "Junho; o dia 6 do mês"
+        ],
+        "en": [
+          "Six days, weeks or months",
+          "Clears quickly if its neighbours are good",
+          "June; the 6th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Nenhuma tempestade dura para sempre.”",
+        "en": "“No storm lasts forever.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Relação confusa, sem clareza",
+          "Brigas e nervos à flor da pele",
+          "Hora de esperar a tempestade passar"
+        ],
+        "en": [
+          "A confused, unclear relationship",
+          "Arguments and frayed nerves",
+          "Time to wait for the storm to pass"
+        ]
+      },
+      "line": {
+        "pt": "“Na neblina, ninguém enxerga o outro direito.”",
+        "en": "“In the fog, nobody sees the other clearly.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Não decida agora",
+          "Clareie a mente",
+          "Encare as dúvidas com calma"
+        ],
+        "en": [
+          "Don't decide yet",
+          "Clear your mind",
+          "Face your doubts calmly"
+        ]
+      },
+      "line": {
+        "pt": "“Quando o céu abrir, a resposta aparece.”",
+        "en": "“When the sky clears, the answer shows.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Engano escondido na neblina",
+          "Agir no impulso",
+          "Deixar a dúvida virar medo"
+        ],
+        "en": [
+          "Deceit hiding in the fog",
+          "Acting on impulse",
+          "Letting doubt turn into fear"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu não vejo ainda pode me pegar.”",
+        "en": "“What I can't see can still catch me.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Negativa, mas passageira",
+      "en": "Negative, but passing"
+    },
+    "person": {
+      "pt": "Alguém confuso, indeciso ou de humor instável; uma pessoa briguenta, impulsiva ou ciumenta.",
+      "en": "Someone confused, indecisive or moody; a quarrelsome, impulsive or jealous person."
+    },
+    "pair": {
+      "pt": "Escurece a carta ao lado, mas cartas boas depois dela abrem o céu: Nuvens + Sol, a tempestade passa logo.",
+      "en": "Darkens the card beside it, but good cards after it clear the sky: Clouds + Sun, the storm passes quickly."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Iansã",
+        "en": "Iansã"
+      },
+      "herbs": {
+        "pt": "alho, camomila, colônia e erva-doce (pressão alta); poejo (respiração, pulmão, gripe)",
+        "en": "garlic, chamomile, shell ginger and fennel (high blood pressure); pennyroyal (breathing, lungs, flu)"
+      },
+      "florals": {
+        "pt": "Impatiens (ansiedade), Gentian (para se expressar mais)",
+        "en": "Impatiens (anxiety), Gentian (to express yourself more)"
+      }
+    }
+  }
+}

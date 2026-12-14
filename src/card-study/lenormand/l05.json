@@ -1,0 +1,504 @@
+{
+  "id": "l05",
+  "number": "5",
+  "name": {
+    "pt": "A Árvore",
+    "en": "The Tree"
+  },
+  "subtitle": {
+    "pt": "Carta 5 · Sete de Copas",
+    "en": "Card 5 · Seven of Hearts"
+  },
+  "intro": {
+    "pt": "A Árvore mostra uma árvore antiga, sozinha num campo aberto, com raízes fundas e copa larga. É a carta da saúde, do crescimento lento e das raízes: família, ancestrais e espiritualidade. Tudo nela leva tempo, mas o que cresce aqui dura.",
+    "en": "The Tree shows an old tree standing alone in an open field, with deep roots and a wide crown. It is the card of health, slow growth and roots: family, ancestors and spirituality. Everything in it takes time, but what grows here lasts."
+  },
+  "verse": {
+    "pt": "Uma árvore anuncia que você seguirá sempre com saúde. Se forem muitas árvores, logo você chega ao seu objetivo.",
+    "en": "A tree tells you that you will always stay healthy. If there are many trees, you will soon reach your goal."
+  },
+  "symbols": [
+    {
+      "key": "crown",
+      "crop": {
+        "x": 0.5,
+        "y": 0.55,
+        "r": 0.22
+      },
+      "title": {
+        "pt": "Copa larga e verde",
+        "en": "Wide green crown"
+      },
+      "keywords": {
+        "pt": [
+          "Vitalidade",
+          "Abundância",
+          "Proteção e sombra"
+        ],
+        "en": [
+          "Vitality",
+          "Abundance",
+          "Shelter and shade"
+        ]
+      }
+    },
+    {
+      "key": "trunk",
+      "crop": {
+        "x": 0.42,
+        "y": 0.79,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Tronco grosso e dividido",
+        "en": "Thick, forked trunk"
+      },
+      "keywords": {
+        "pt": [
+          "Força",
+          "Resistência",
+          "Maturidade"
+        ],
+        "en": [
+          "Strength",
+          "Endurance",
+          "Maturity"
+        ]
+      }
+    },
+    {
+      "key": "roots",
+      "crop": {
+        "x": 0.44,
+        "y": 0.9,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Raízes à mostra",
+        "en": "Exposed roots"
+      },
+      "keywords": {
+        "pt": [
+          "Ancestrais",
+          "Origem",
+          "Pés no chão"
+        ],
+        "en": [
+          "Ancestors",
+          "Origins",
+          "Feet on the ground"
+        ]
+      }
+    },
+    {
+      "key": "branch",
+      "crop": {
+        "x": 0.63,
+        "y": 0.72,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Galho torto",
+        "en": "Crooked branch"
+      },
+      "keywords": {
+        "pt": [
+          "O que cresceu sob pressão",
+          "Adaptação",
+          "Um ponto de atenção na saúde"
+        ],
+        "en": [
+          "What grew under pressure",
+          "Adaptation",
+          "A health matter to watch"
+        ]
+      }
+    },
+    {
+      "key": "field",
+      "crop": {
+        "x": 0.8,
+        "y": 0.87,
+        "r": 0.1
+      },
+      "title": {
+        "pt": "Campo aberto ao fundo",
+        "en": "Open field behind"
+      },
+      "keywords": {
+        "pt": [
+          "Espaço para crescer",
+          "Paciência",
+          "Horizonte longo"
+        ],
+        "en": [
+          "Room to grow",
+          "Patience",
+          "A long horizon"
+        ]
+      }
+    },
+    {
+      "key": "verse",
+      "crop": {
+        "x": 0.5,
+        "y": 0.22,
+        "r": 0.2
+      },
+      "title": {
+        "pt": "O verso",
+        "en": "The verse"
+      },
+      "keywords": {
+        "pt": [
+          "Saúde duradoura",
+          "Muitas árvores: objetivo perto"
+        ],
+        "en": [
+          "Lasting health",
+          "Many trees: the goal is near"
+        ]
+      }
+    }
+  ],
+  "colours": [
+    {
+      "hex": "#B9BD4C",
+      "name": {
+        "pt": "Verde-amarelado",
+        "en": "Yellow-green"
+      },
+      "keywords": {
+        "pt": [
+          "Vitalidade",
+          "Crescimento",
+          "Energia nova"
+        ],
+        "en": [
+          "Vitality",
+          "Growth",
+          "Fresh energy"
+        ]
+      }
+    },
+    {
+      "hex": "#4C6A2F",
+      "name": {
+        "pt": "Verde escuro",
+        "en": "Dark green"
+      },
+      "keywords": {
+        "pt": [
+          "Saúde",
+          "Constância"
+        ],
+        "en": [
+          "Health",
+          "Constancy"
+        ]
+      }
+    },
+    {
+      "hex": "#6A3E2B",
+      "name": {
+        "pt": "Marrom",
+        "en": "Brown"
+      },
+      "keywords": {
+        "pt": [
+          "Raízes",
+          "Terra",
+          "Ancestrais"
+        ],
+        "en": [
+          "Roots",
+          "Earth",
+          "Ancestors"
+        ]
+      }
+    },
+    {
+      "hex": "#CDE2E4",
+      "name": {
+        "pt": "Azul claro",
+        "en": "Light blue"
+      },
+      "keywords": {
+        "pt": [
+          "Respiração",
+          "Calma"
+        ],
+        "en": [
+          "Breath",
+          "Calm"
+        ]
+      }
+    },
+    {
+      "hex": "#E5C9A0",
+      "name": {
+        "pt": "Areia",
+        "en": "Sand"
+      },
+      "keywords": {
+        "pt": [
+          "Chão",
+          "Estabilidade"
+        ],
+        "en": [
+          "Ground",
+          "Stability"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "pt": [
+      "A Árvore fala de saúde, raízes e crescimento lento.",
+      "Ela representa a força vital que se constrói com o tempo.",
+      "O foco dela é: cuidar das raízes para o resto florescer."
+    ],
+    "en": [
+      "The Tree speaks of health, roots and slow growth.",
+      "It stands for the life force that builds up over time.",
+      "Its focus: tend the roots so the rest can flourish."
+    ]
+  },
+  "planes": [
+    {
+      "id": "spiritual",
+      "title": {
+        "pt": "Plano Espiritual",
+        "en": "Spiritual"
+      },
+      "bullets": {
+        "pt": [
+          "Ligação com os ancestrais",
+          "Meditação e práticas de cura",
+          "Fé que cresce com o tempo"
+        ],
+        "en": [
+          "A bond with your ancestors",
+          "Meditation and healing practices",
+          "Faith that grows over time"
+        ]
+      },
+      "line": {
+        "pt": "“Minhas raízes me ligam ao céu.”",
+        "en": "“My roots connect me to the sky.”"
+      }
+    },
+    {
+      "id": "material",
+      "title": {
+        "pt": "Plano Material (Trabalho & Dinheiro)",
+        "en": "Material (Work & Money)"
+      },
+      "bullets": {
+        "pt": [
+          "Crescimento lento e firme",
+          "Investimentos de longo prazo",
+          "Saúde, terapias e cuidado como profissão"
+        ],
+        "en": [
+          "Slow, steady growth",
+          "Long-term investments",
+          "Health, therapy and care as a profession"
+        ]
+      },
+      "line": {
+        "pt": "“O que eu planto hoje dá sombra amanhã.”",
+        "en": "“What I plant today gives shade tomorrow.”"
+      }
+    },
+    {
+      "id": "mental",
+      "title": {
+        "pt": "Plano Mental",
+        "en": "Mental"
+      },
+      "bullets": {
+        "pt": [
+          "Paciência",
+          "Maturidade",
+          "Saúde mental e equilíbrio"
+        ],
+        "en": [
+          "Patience",
+          "Maturity",
+          "Mental health and balance"
+        ]
+      },
+      "line": {
+        "pt": "“Pensamento bom também precisa de tempo para crescer.”",
+        "en": "“Good thoughts need time to grow too.”"
+      }
+    },
+    {
+      "id": "physical",
+      "title": {
+        "pt": "Plano Físico / Saúde",
+        "en": "Physical / Health"
+      },
+      "bullets": {
+        "pt": [
+          "A saúde geral e a constituição do corpo",
+          "Pulmões e respiração",
+          "Descanso e alimentação saudável"
+        ],
+        "en": [
+          "Overall health and constitution",
+          "Lungs and breathing",
+          "Rest and healthy eating"
+        ]
+      },
+      "line": {
+        "pt": "“Cuido do corpo como quem cuida de uma árvore.”",
+        "en": "“I care for my body the way I'd care for a tree.”"
+      }
+    },
+    {
+      "id": "emotional",
+      "title": {
+        "pt": "Plano Emocional",
+        "en": "Emotional"
+      },
+      "bullets": {
+        "pt": [
+          "Serenidade",
+          "Raízes afetivas",
+          "Às vezes, ficar só por costume"
+        ],
+        "en": [
+          "Serenity",
+          "Emotional roots",
+          "Sometimes, staying out of habit"
+        ]
+      },
+      "line": {
+        "pt": "“Ficar firme não é o mesmo que ficar parado.”",
+        "en": "“Standing firm isn't the same as standing still.”"
+      }
+    },
+    {
+      "id": "timing",
+      "title": {
+        "pt": "Plano do Tempo (Timing)",
+        "en": "Timing"
+      },
+      "bullets": {
+        "pt": [
+          "Lento: meses ou anos",
+          "Cinco semanas, cinco meses, até cinco anos",
+          "Maio; o dia 5 do mês"
+        ],
+        "en": [
+          "Slow: months or years",
+          "Five weeks, five months, up to five years",
+          "May; the 5th of the month"
+        ]
+      },
+      "line": {
+        "pt": "“Nenhuma árvore cresce da noite para o dia.”",
+        "en": "“No tree grows overnight.”"
+      }
+    },
+    {
+      "id": "relational",
+      "title": {
+        "pt": "Plano Relacional (Amor, Família, Parcerias)",
+        "en": "Relationships (Love, Family, Partners)"
+      },
+      "bullets": {
+        "pt": [
+          "Amor profundo e duradouro",
+          "Laços de família, almas antigas",
+          "Relação que se mantém por hábito"
+        ],
+        "en": [
+          "Deep, lasting love",
+          "Family ties, old souls",
+          "A relationship kept up out of habit"
+        ]
+      },
+      "line": {
+        "pt": "“Um amor com raiz aguenta o vento.”",
+        "en": "“A love with roots can weather the wind.”"
+      }
+    },
+    {
+      "id": "advice",
+      "title": {
+        "pt": "Plano do Conselho",
+        "en": "Advice"
+      },
+      "bullets": {
+        "pt": [
+          "Tenha paciência",
+          "Crie raízes",
+          "Cuide da saúde"
+        ],
+        "en": [
+          "Be patient",
+          "Put down roots",
+          "Look after your health"
+        ]
+      },
+      "line": {
+        "pt": "“Primeiro a raiz, depois a flor.”",
+        "en": "“First the root, then the bloom.”"
+      }
+    },
+    {
+      "id": "challenge",
+      "title": {
+        "pt": "Atenção (lado desafiador da carta)",
+        "en": "Watch out (the card's challenging side)"
+      },
+      "bullets": {
+        "pt": [
+          "Lentidão e inércia",
+          "Saúde pedindo atenção quando cai perto de você",
+          "Ficar onde já não faz sentido"
+        ],
+        "en": [
+          "Slowness and inertia",
+          "Health needing attention when it falls near you",
+          "Staying where it no longer makes sense"
+        ]
+      },
+      "line": {
+        "pt": "“Nem tudo que dura está vivo.”",
+        "en": "“Not everything that lasts is alive.”"
+      }
+    }
+  ],
+  "reading": {
+    "polarity": {
+      "pt": "Neutra, depende das vizinhas",
+      "en": "Neutral, depends on its neighbours"
+    },
+    "person": {
+      "pt": "Alguém centrado e espiritualizado; quem trabalha com saúde, cura ou ensino; alguém que estimula o seu crescimento.",
+      "en": "Someone grounded and spiritual; a person who works in health, healing or teaching; someone who helps you grow."
+    },
+    "pair": {
+      "pt": "Fala da saúde ligada à carta ao lado: Árvore + Livro, exames ou um check-up.",
+      "en": "Speaks of health linked to the next card: Tree + Book, tests or a check-up."
+    },
+    "tradition": {
+      "entity": {
+        "pt": "Oxóssi",
+        "en": "Oxóssi"
+      },
+      "herbs": {
+        "pt": "alfazema, manjericão, camomila e levante (chás ou banhos)",
+        "en": "lavender, basil, chamomile and levante (teas or baths)"
+      },
+      "florals": {
+        "pt": "Olive (levanta a energia), Pine (passividade)",
+        "en": "Olive (lifts energy), Pine (passivity)"
+      }
+    }
+  }
+}

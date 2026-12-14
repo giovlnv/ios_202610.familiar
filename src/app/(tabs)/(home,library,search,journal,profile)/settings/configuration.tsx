@@ -4,6 +4,7 @@ import { Alert, Text, View } from 'react-native';
 import { Pressable } from '../../../../components/Pressable';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { defaultDeck, deleteDeck, downloadRws, importDeckFromFiles, importDeckFromUrl, listDecks, setDefaultDeck } from '../../../../decks';
+import { photosSize } from '../../../../photoFiles';
 import { CardImage, CardPicker, useDecks } from '../../../../components/Cards';
 import { c } from '../../../../theme';
 import { Btn, Page, ss } from '../../../../components/settings-ui';
@@ -59,7 +60,7 @@ export default function Configuration() {
         {!!deckMsg && <Text style={ss.meta}>{deckMsg}</Text>}
         <View style={[ss.row, { marginTop: 8 }]}>
           {!decks.some((d) => d.id === 'rws' && d.cards.length === 78) && (
-            <Btn label={tr("Get Rider-Waite-Smith")} primary onPress={() => deckRun(() => downloadRws((n, t) => progress(tr('Downloading {0} of {1}…', { 0: n, 1: t }))))} />
+            <Btn label={`${tr("Get Rider-Waite-Smith")} (${photosSize()})`} primary onPress={() => deckRun(() => downloadRws((n, t) => progress(tr('Downloading {0} of {1}…', { 0: n, 1: t }))))} />
           )}
           <Btn label={tr("Import from Files")} onPress={() => askName((n) => deckRun(async () => report(await importDeckFromFiles(n))))} />
           <Btn
