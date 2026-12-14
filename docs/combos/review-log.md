@@ -139,6 +139,13 @@ Mars chose Claude, not qwen, to write the remaining pairs. Every file here is `"
   - `scripts/combo_angles.py` and `scripts/combo_style.py` committed; `scripts/__pycache__/` ignored.
   - Not done: `combo_style.py` still flags "Jung saw/described" openers or card names in 21 jungian layers of these files that were outside this follow-up (the other reading of the pair); worth the same sweep as "this week".
 
+### pt pass (14/12/2026, branch combos-pt-rest)
+
+Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claude translates them from the reviewed English, following `pt.md` (same guide as the 231 majors pairs), about 30 files per batch grouped by first card: major-minor pairs first (1,232), then minor-minor (1,540). Each batch is translated, given a separate review read against `pt.md`, then merged with `combos_pt_merge.py` (which writes only files that pass `validate_combos.py --require-pt`) and committed.
+
+| batches | files | first cards |
+|---|---|---|
+
 What the separate review read fixed most often in Claude's own drafts:
 
 - **Thin second readings.** The reading with card 2 first came out shorter and more generic than the first (short jungian, "the job, the family, the habit" scenes). Rewritten with their own scene.
