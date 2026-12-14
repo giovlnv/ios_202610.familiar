@@ -10,7 +10,8 @@
       "first": "m05",
       "second": "pents03",
       "title": {
-        "en": "Apprentice in the guild"
+        "en": "Apprentice in the guild",
+        "pt": "Aprendiz na corporação de ofício"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Rules of the craft",
           "Belonging through work",
           "Tradition taught by hand"
+        ],
+        "pt": [
+          "Aprender um ofício com mestres",
+          "As regras do ofício",
+          "Pertencer pelo trabalho",
+          "Uma tradição ensinada à mão"
         ]
       },
       "summary": {
-        "en": "You commit to a tradition with standards: a carpentry workshop, a hospital team, an orchestra with long habits. You learn from people who learnt from others, and slowly you are trusted to work alongside them. Your first joint project, a kitchen built with a master or a concert you play in, shows you have a place."
+        "en": "You commit to a tradition with standards: a carpentry workshop, a hospital team, an orchestra with long habits. You learn from people who learnt from others, and slowly you are trusted to work alongside them. Your first joint project, a kitchen built with a master or a concert you play in, shows you have a place.",
+        "pt": "Você se compromete com uma tradição que tem padrões: uma marcenaria, uma equipe de hospital, uma orquestra de hábitos antigos. Aprende com gente que aprendeu com outros, e aos poucos ganha confiança para trabalhar ao lado dessas pessoas. O primeiro projeto em conjunto, uma cozinha montada com um mestre ou um concerto em que você toca, mostra que você tem um lugar."
       },
       "negative": {
-        "en": "Respect for the masters can keep you small. You hold back ideas because you think it is not your turn to have them."
+        "en": "Respect for the masters can keep you small. You hold back ideas because you think it is not your turn to have them.",
+        "pt": "O respeito pelos mestres pode encolher você. Você segura as ideias porque acha que ainda não é a sua vez de tê-las."
       },
       "advice": {
-        "en": "Ask your teacher or senior colleague for one task slightly beyond your level, and do it carefully."
+        "en": "Ask your teacher or senior colleague for one task slightly beyond your level, and do it carefully.",
+        "pt": "Peça a quem ensina você, ou a um colega mais experiente, uma tarefa um pouco acima do seu nível, e faça com cuidado."
       },
       "reversed": {
         "first": {
-          "en": "The tradition is stiff or exclusive, yet good collaboration happens around its edges. Find the colleagues who teach freely and work with them."
+          "en": "The tradition is stiff or exclusive, yet good collaboration happens around its edges. Find the colleagues who teach freely and work with them.",
+          "pt": "A tradição é rígida ou fechada, mas uma boa colaboração acontece pelas beiradas. Encontre os colegas que ensinam de boa vontade e trabalhe com eles."
         },
         "second": {
-          "en": "You learn the rules, but the teamwork falls apart through laziness or rivalry. Do your part well and say clearly what you need from others."
+          "en": "You learn the rules, but the teamwork falls apart through laziness or rivalry. Do your part well and say clearly what you need from others.",
+          "pt": "Você aprende as regras, mas o trabalho em equipe se desfaz por preguiça ou rivalidade. Faça bem a sua parte e diga com clareza o que precisa dos outros."
         },
         "both": {
-          "en": "The craft feels dead and the team scattered. Make one small thing alone, well, and remind yourself why you chose this work."
+          "en": "The craft feels dead and the team scattered. Make one small thing alone, well, and remind yourself why you chose this work.",
+          "pt": "O ofício parece morto e a equipe se dispersou. Faça uma coisa pequena por conta própria, bem-feita, e lembre por que escolheu esse trabalho."
         }
       },
       "jungian": {
-        "en": "Jung saw the collective unconscious as the deep layer of the psyche that every person shares, carrying patterns older than any one life. A trade passed down by hand works like an outer version of that. The gift is skill that belongs to something larger than you. The shadow is hiding in the group's standards so you never find out what your own work looks like."
+        "en": "Jung saw the collective unconscious as the deep layer of the psyche that every person shares, carrying patterns older than any one life. A trade passed down by hand works like an outer version of that. The gift is skill that belongs to something larger than you. The shadow is hiding in the group's standards so you never find out what your own work looks like.",
+        "pt": "Jung via o inconsciente coletivo como a camada profunda da psique que todas as pessoas compartilham, com padrões mais antigos do que qualquer vida. Um ofício passado de mão em mão funciona como uma versão externa disso. O dom é uma habilidade que pertence a algo maior do que você. A sombra é se esconder nos padrões do grupo e nunca descobrir como é o seu próprio trabalho."
       }
     },
     {
       "first": "pents03",
       "second": "m05",
       "title": {
-        "en": "Teamwork that writes the manual"
+        "en": "Teamwork that writes the manual",
+        "pt": "O trabalho em equipe escreve o manual"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "From colleagues to teachers",
           "Setting the standard",
           "The craft passed on"
+        ],
+        "pt": [
+          "A boa prática vira regra",
+          "De colegas a professores",
+          "Definir o padrão",
+          "O ofício passado adiante"
         ]
       },
       "summary": {
-        "en": "You work well with others: the renovation crew, the research group, the café team that finally runs smoothly. What you discovered together starts to be taught. You write the training guide, take on an apprentice, or present your methods at a conference, so a way of working becomes something others follow."
+        "en": "You work well with others: the renovation crew, the research group, the café team that finally runs smoothly. What you discovered together starts to be taught. You write the training guide, take on an apprentice, or present your methods at a conference, so a way of working becomes something others follow.",
+        "pt": "Você trabalha bem com os outros: a equipe da reforma, o grupo de pesquisa, o pessoal do café que enfim funciona sem atrito. O que vocês descobriram juntos começa a ser ensinado. Você escreve o guia de treinamento, aceita um aprendiz, ou apresenta os métodos num congresso, e um jeito de trabalhar se torna algo que outros seguem."
       },
       "negative": {
-        "en": "Codifying what worked can freeze it. The guide written from one good project can become a rule that blocks the next team's better ideas."
+        "en": "Codifying what worked can freeze it. The guide written from one good project can become a rule that blocks the next team's better ideas.",
+        "pt": "Codificar o que deu certo pode congelá-lo. O guia escrito a partir de um bom projeto pode virar uma regra que barra as ideias melhores da próxima equipe."
       },
       "advice": {
-        "en": "When you write down your method, add a section on what you are still unsure about. Invite the next person to change it."
+        "en": "When you write down your method, add a section on what you are still unsure about. Invite the next person to change it.",
+        "pt": "Quando registrar o seu método, acrescente uma seção sobre o que ainda não sabe ao certo. Convide a próxima pessoa a mudá-lo."
       },
       "reversed": {
         "first": {
-          "en": "The collaboration was shakier than it looked, and turning it into a standard exposes the gaps. Fix the teamwork before you teach it."
+          "en": "The collaboration was shakier than it looked, and turning it into a standard exposes the gaps. Fix the teamwork before you teach it.",
+          "pt": "A colaboração era mais frágil do que parecia, e transformá-la em padrão expõe as falhas. Conserte o trabalho em equipe antes de ensiná-lo."
         },
         "second": {
-          "en": "Your team did good work, but the institution will not adopt it or takes credit for it. Share the method directly with people who will use it."
+          "en": "Your team did good work, but the institution will not adopt it or takes credit for it. Share the method directly with people who will use it.",
+          "pt": "A sua equipe fez um bom trabalho, mas a instituição não o adota ou fica com o crédito. Passe o método direto a quem vai usá-lo."
         },
         "both": {
-          "en": "The team has drifted and no one is writing anything down. Gather the people who did the work for one conversation about what you learnt."
+          "en": "The team has drifted and no one is writing anything down. Gather the people who did the work for one conversation about what you learnt.",
+          "pt": "A equipe se dispersou e ninguém registra nada. Reúna quem fez o trabalho para uma conversa sobre o que vocês aprenderam."
         }
       },
       "jungian": {
-        "en": "Jung described the senex as the archetype of order, structure and the elder who keeps what has been learnt. Here good collaboration matures into a body of knowledge. The gift is a lasting contribution others can stand on. The shadow is the senex turned controlling: insisting there is only one right way because it is the way you found."
+        "en": "Jung described the senex as the archetype of order, structure and the elder who keeps what has been learnt. Here good collaboration matures into a body of knowledge. The gift is a lasting contribution others can stand on. The shadow is the senex turned controlling: insisting there is only one right way because it is the way you found.",
+        "pt": "Jung descreveu o senex como o arquétipo da ordem, da estrutura e do ancião que guarda o que foi aprendido. Aqui uma boa colaboração amadurece num corpo de conhecimento. O dom é uma contribuição duradoura em que outros podem se apoiar. A sombra é o senex controlador: insistir que só existe um jeito certo porque foi o jeito que você encontrou."
       }
     }
   ]

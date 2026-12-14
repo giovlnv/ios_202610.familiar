@@ -10,7 +10,8 @@
       "first": "m05",
       "second": "pents09",
       "title": {
-        "en": "Discipline that buys a garden"
+        "en": "Discipline that buys a garden",
+        "pt": "Uma disciplina que compra um jardim"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Living by sound advice",
           "Self-sufficiency earned",
           "The rules that built independence"
+        ],
+        "pt": [
+          "A prudência paga em conforto",
+          "Viver de bons conselhos",
+          "Uma autossuficiência conquistada",
+          "As regras que construíram a independência"
         ]
       },
       "summary": {
-        "en": "You followed sound advice for years: save regularly, study, keep your word, do not chase easy money. Bit by bit it gives you a life of your own making. You buy the small flat with the balcony full of plants, work hours you choose and spend evenings on things you love, answerable to no one."
+        "en": "You followed sound advice for years: save regularly, study, keep your word, do not chase easy money. Bit by bit it gives you a life of your own making. You buy the small flat with the balcony full of plants, work hours you choose and spend evenings on things you love, answerable to no one.",
+        "pt": "Por anos você seguiu bons conselhos: poupar com regularidade, estudar, cumprir a palavra, não correr atrás de dinheiro fácil. Pouco a pouco isso dá uma vida feita por você. Você compra o apartamentinho com a varanda cheia de plantas, trabalha nos horários que escolhe e passa as noites com o que ama, sem dar satisfação a ninguém."
       },
       "negative": {
-        "en": "Comfort built on rules can turn smug. You might look down on people who took a different path, as if their struggle were proof they did not try."
+        "en": "Comfort built on rules can turn smug. You might look down on people who took a different path, as if their struggle were proof they did not try.",
+        "pt": "O conforto construído sobre regras pode ficar presunçoso. Você talvez olhe de cima quem pegou outro caminho, como se a luta dessas pessoas provasse que não se esforçaram."
       },
       "advice": {
-        "en": "Thank the people who taught you good habits, in person or in writing. Then use some of your freedom to help one person starting out."
+        "en": "Thank the people who taught you good habits, in person or in writing. Then use some of your freedom to help one person starting out.",
+        "pt": "Agradeça a quem ensinou bons hábitos a você, pessoalmente ou por escrito. Depois use parte da sua liberdade para ajudar uma pessoa que está começando."
       },
       "reversed": {
         "first": {
-          "en": "The guidance you followed was patchy, but you built your security anyway, partly by your own wits. Credit yourself for what you worked out alone."
+          "en": "The guidance you followed was patchy, but you built your security anyway, partly by your own wits. Credit yourself for what you worked out alone.",
+          "pt": "A orientação que você seguiu era falha, mas você construiu a sua segurança mesmo assim, em parte com o próprio engenho. Reconheça o mérito do que descobriu por conta própria."
         },
         "second": {
-          "en": "The rules were sound, but the reward slips through neglect or poor choices. Pick up the one project you abandoned and finish it."
+          "en": "The rules were sound, but the reward slips through neglect or poor choices. Pick up the one project you abandoned and finish it.",
+          "pt": "As regras eram boas, mas a recompensa escapa por descuido ou por escolhas ruins. Retome o projeto que abandonou e termine."
         },
         "both": {
-          "en": "The old advice no longer fits and your independence feels shaky. Look at one area, money or time, and set a new rule for it."
+          "en": "The old advice no longer fits and your independence feels shaky. Look at one area, money or time, and set a new rule for it.",
+          "pt": "Os conselhos antigos já não servem e a sua independência parece frágil. Olhe para uma área, dinheiro ou tempo, e crie uma regra nova para ela."
         }
       },
       "jungian": {
-        "en": "Jung thought of individuation as becoming a whole, separate person, and saw that tradition can either help or hinder it. Here structure and discipline are the soil in which independence grows. The gift is a self-made life with roots. The shadow is isolation: so self-sufficient you no longer belong to anything beyond your own garden."
+        "en": "Jung thought of individuation as becoming a whole, separate person, and saw that tradition can either help or hinder it. Here structure and discipline are the soil in which independence grows. The gift is a self-made life with roots. The shadow is isolation: so self-sufficient you no longer belong to anything beyond your own garden.",
+        "pt": "Jung pensava a individuação como tornar-se uma pessoa inteira e distinta, e via que a tradição pode ajudar ou atrapalhar isso. Aqui a estrutura e a disciplina são o solo em que a independência cresce. O dom é uma vida feita por você e com raízes. A sombra é o isolamento: tanta autossuficiência que você já não pertence a nada além do próprio jardim."
       }
     },
     {
       "first": "pents09",
       "second": "m05",
       "title": {
-        "en": "Comfort looks for meaning"
+        "en": "Comfort looks for meaning",
+        "pt": "O conforto procura sentido"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "The garden needs a temple",
           "Success asks why",
           "Sharing what you have built"
+        ],
+        "pt": [
+          "A independência busca pertencer",
+          "O jardim precisa de um templo",
+          "O sucesso pergunta por quê",
+          "Partilhar o que você construiu"
         ]
       },
       "summary": {
-        "en": "You have built a comfortable, independent life: your own home, steady income, time for pleasure. Yet something asks for more than comfort. You start going to a meditation group, join a society devoted to your craft, or become a patron of the village festival, looking for a shared meaning your good life does not supply alone."
+        "en": "You have built a comfortable, independent life: your own home, steady income, time for pleasure. Yet something asks for more than comfort. You start going to a meditation group, join a society devoted to your craft, or become a patron of the village festival, looking for a shared meaning your good life does not supply alone.",
+        "pt": "Você construiu uma vida confortável e independente: casa própria, renda estável, tempo para o prazer. Mesmo assim, algo pede mais do que conforto. Você começa a frequentar um grupo de meditação, entra numa associação dedicada ao seu ofício ou passa a patrocinar a festa da cidadezinha, em busca de um sentido compartilhado que a boa vida, por si, não dá."
       },
       "negative": {
-        "en": "You can try to buy belonging. Joining for status, or giving money instead of yourself, leaves you a guest at the edge of the circle."
+        "en": "You can try to buy belonging. Joining for status, or giving money instead of yourself, leaves you a guest at the edge of the circle.",
+        "pt": "Dá para tentar comprar o pertencimento. Entrar por status, ou dar dinheiro em vez de presença, deixa você na posição de visita, na beira do círculo."
       },
       "advice": {
-        "en": "Offer time, not only money, to one group you respect. Show up regularly for a month before deciding if it fits."
+        "en": "Offer time, not only money, to one group you respect. Show up regularly for a month before deciding if it fits.",
+        "pt": "Ofereça tempo, além de dinheiro, a um grupo que você respeita. Compareça com regularidade por um mês antes de decidir se combina com você."
       },
       "reversed": {
         "first": {
-          "en": "Your independence is less secure than it looks, and the search for meaning is partly a search for safety. Address the practical worry directly."
+          "en": "Your independence is less secure than it looks, and the search for meaning is partly a search for safety. Address the practical worry directly.",
+          "pt": "A sua independência é menos firme do que parece, e a busca de sentido é em parte uma busca de segurança. Trate a preocupação prática diretamente."
         },
         "second": {
-          "en": "You seek belonging, but the group is rigid or asks you to conform. Stay true to the life you built and look for a freer circle."
+          "en": "You seek belonging, but the group is rigid or asks you to conform. Stay true to the life you built and look for a freer circle.",
+          "pt": "Você busca pertencer, mas o grupo é rígido ou pede que você se enquadre. Seja fiel à vida que construiu e procure um círculo mais livre."
         },
         "both": {
-          "en": "Comfort has slipped and no community draws you. Go back to basics: tend your home, call an old friend, and wait for interest to return."
+          "en": "Comfort has slipped and no community draws you. Go back to basics: tend your home, call an old friend, and wait for interest to return.",
+          "pt": "O conforto escorregou e nenhuma comunidade atrai você. Volte ao básico: cuide da casa, ligue para uma velha amizade e espere o interesse voltar."
         }
       },
       "jungian": {
-        "en": "Jung noticed that outward success in the first half of life often leaves the soul asking for something else later. Here a person with comfort and freedom looks for the Self, the deeper centre, through a tradition. The gift is a prosperous life given meaning. The shadow is treating spiritual life as another possession to acquire and display."
+        "en": "Jung noticed that outward success in the first half of life often leaves the soul asking for something else later. Here a person with comfort and freedom looks for the Self, the deeper centre, through a tradition. The gift is a prosperous life given meaning. The shadow is treating spiritual life as another possession to acquire and display.",
+        "pt": "Jung notou que o sucesso exterior na primeira metade da vida muitas vezes deixa a alma pedindo outra coisa mais tarde. Aqui alguém com conforto e liberdade procura o Self, o centro mais profundo, por meio de uma tradição. O ganho é uma vida próspera que ganha sentido. A sombra é tratar a vida espiritual como mais um bem a adquirir e exibir."
       }
     }
   ]

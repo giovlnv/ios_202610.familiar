@@ -10,7 +10,8 @@
       "first": "m05",
       "second": "cups09",
       "title": {
-        "en": "Following the path pays off"
+        "en": "Following the path pays off",
+        "pt": "Seguir o caminho compensa"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Contentment by the book",
           "The expected life, enjoyed",
           "Satisfaction in belonging"
+        ],
+        "pt": [
+          "A convenção recompensada",
+          "O contentamento segundo as regras",
+          "A vida esperada, aproveitada",
+          "A satisfação de pertencer"
         ]
       },
       "summary": {
-        "en": "You followed the recognised path: the training, the steady job, the marriage your family approved, the community you stayed in. Years later it brings real contentment, a full table, a settled income, an evening with nothing to prove. You allow yourself to enjoy it, and to say so out loud."
+        "en": "You followed the recognised path: the training, the steady job, the marriage your family approved, the community you stayed in. Years later it brings real contentment, a full table, a settled income, an evening with nothing to prove. You allow yourself to enjoy it, and to say so out loud.",
+        "pt": "Você seguiu o caminho reconhecido: a formação, o emprego estável, o casamento que a família aprovou, a comunidade onde ficou. Anos depois, isso traz um contentamento real, uma mesa cheia, uma renda firme, uma noite sem nada a provar. Você se permite aproveitar, e dizer isso em voz alta."
       },
       "negative": {
-        "en": "Satisfaction can turn smug. You start believing your way is the only right one, and judge those who took riskier or stranger roads."
+        "en": "Satisfaction can turn smug. You start believing your way is the only right one, and judge those who took riskier or stranger roads.",
+        "pt": "A satisfação pode virar presunção. Você começa a acreditar que o seu jeito é o único certo, e julga quem pegou estradas mais arriscadas ou mais estranhas."
       },
       "advice": {
-        "en": "Take stock of what the path has given you and thank one person who helped. Ask one question about the life you did not choose, just to stay curious."
+        "en": "Take stock of what the path has given you and thank one person who helped. Ask one question about the life you did not choose, just to stay curious.",
+        "pt": "Faça um balanço do que o caminho deu a você e agradeça a uma pessoa que ajudou. Faça uma pergunta sobre a vida que você não escolheu, só para manter a curiosidade."
       },
       "reversed": {
         "first": {
-          "en": "You followed the rules half-heartedly, so the rewards feel slightly borrowed. Find the part of your life you actually chose, and enjoy that one fully."
+          "en": "You followed the rules half-heartedly, so the rewards feel slightly borrowed. Find the part of your life you actually chose, and enjoy that one fully.",
+          "pt": "Você seguiu as regras sem muita vontade, então as recompensas parecem um pouco emprestadas. Ache a parte da sua vida que você de fato escolheu e aproveite essa por inteiro."
         },
         "second": {
-          "en": "The path held, but the contentment will not come; you have everything you were told to want. Ask which wish was yours and which was handed to you."
+          "en": "The path held, but the contentment will not come; you have everything you were told to want. Ask which wish was yours and which was handed to you.",
+          "pt": "O caminho se manteve, mas o contentamento não vem; você tem tudo o que disseram para querer. Pergunte que desejo era seu e qual foi entregue a você."
         },
         "both": {
-          "en": "Convention has not delivered and personal wishes feel far off. Start small: one pleasure that is just for you, taken without guilt this week."
+          "en": "Convention has not delivered and personal wishes feel far off. Start small: one pleasure that is just for you, taken without guilt this week.",
+          "pt": "A convenção não cumpriu o prometido e os desejos pessoais parecem distantes. Comece pequeno: um prazer só seu, nesta semana, sem culpa."
         }
       },
       "jungian": {
-        "en": "Jung warned that the more respectable the life, the darker its shadow can be: the contempt or envy you do not admit. Contentment earned by following the rules is real and worth savouring. Its shadow is quiet judgement of everyone who did not follow them, which says more about your own unlived wishes than about them."
+        "en": "Jung warned that the more respectable the life, the darker its shadow can be: the contempt or envy you do not admit. Contentment earned by following the rules is real and worth savouring. Its shadow is quiet judgement of everyone who did not follow them, which says more about your own unlived wishes than about them.",
+        "pt": "Jung advertia que, quanto mais respeitável a vida, mais escura pode ser a sua sombra: o desprezo ou a inveja que você não admite. O contentamento conquistado seguindo as regras é real e merece ser saboreado. A sombra dele é o julgamento silencioso de todos que não as seguiram, e isso diz mais sobre os seus próprios desejos não vividos do que sobre essas pessoas."
       }
     },
     {
       "first": "cups09",
       "second": "m05",
       "title": {
-        "en": "Having enough, seeking meaning"
+        "en": "Having enough, seeking meaning",
+        "pt": "Ter o bastante, buscar sentido"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Gratitude becoming practice",
           "Giving back from plenty",
           "Pleasure finding a purpose"
+        ],
+        "pt": [
+          "O conforto que pergunta por quê",
+          "A gratidão se torna prática",
+          "Devolver a partir da abundância",
+          "O prazer encontra um propósito"
         ]
       },
       "summary": {
-        "en": "You have what you wished for: the house, the good job, a life most people would envy. After a while, comfort alone starts to feel thin. You look for something that gives it meaning: you mentor younger colleagues, join a faith community, start giving regularly to a cause, or simply begin a gratitude practice each morning."
+        "en": "You have what you wished for: the house, the good job, a life most people would envy. After a while, comfort alone starts to feel thin. You look for something that gives it meaning: you mentor younger colleagues, join a faith community, start giving regularly to a cause, or simply begin a gratitude practice each morning.",
+        "pt": "Você tem o que desejou: a casa, o bom emprego, uma vida que muita gente invejaria. Depois de um tempo, só o conforto começa a parecer ralo. Você procura algo que dê sentido a isso: orienta colegas mais jovens, entra numa comunidade de fé, começa a doar com regularidade para uma causa, ou simplesmente adota uma prática de gratidão todas as manhãs."
       },
       "negative": {
-        "en": "Wealth or ease can buy a spiritual life as a status item. You join the right groups and say the right words, and nothing in your daily choices changes."
+        "en": "Wealth or ease can buy a spiritual life as a status item. You join the right groups and say the right words, and nothing in your daily choices changes.",
+        "pt": "A riqueza ou o conforto podem comprar uma vida espiritual como item de status. Você entra nos grupos certos e diz as palavras certas, e nada muda nas suas escolhas do dia a dia."
       },
       "advice": {
-        "en": "Choose one way to share what you have that costs you time, not only money. Do it regularly for a month."
+        "en": "Choose one way to share what you have that costs you time, not only money. Do it regularly for a month.",
+        "pt": "Escolha um jeito de partilhar o que você tem que custe o seu tempo, além do dinheiro. Faça isso com regularidade por um mês."
       },
       "reversed": {
         "first": {
-          "en": "The satisfaction was thinner than it looked, and the search for meaning is partly a cover for disappointment. Name what is missing before you add a new commitment."
+          "en": "The satisfaction was thinner than it looked, and the search for meaning is partly a cover for disappointment. Name what is missing before you add a new commitment.",
+          "pt": "A satisfação era mais rala do que parecia, e a busca de sentido é em parte um disfarce para a decepção. Diga o que está faltando antes de assumir um compromisso novo."
         },
         "second": {
-          "en": "You feel the pull towards something deeper but the obvious institutions leave you cold. Make your own practice, a weekly walk or a regular volunteering slot."
+          "en": "You feel the pull towards something deeper but the obvious institutions leave you cold. Make your own practice, a weekly walk or a regular volunteering slot.",
+          "pt": "Você sente o chamado para algo mais fundo, mas as instituições óbvias deixam você indiferente. Crie a sua própria prática, uma caminhada semanal ou um horário fixo de voluntariado."
         },
         "both": {
-          "en": "Pleasure has dulled and nothing feels meaningful, a comfortable sort of emptiness. Do one generous thing for a stranger this week and notice how it feels."
+          "en": "Pleasure has dulled and nothing feels meaningful, a comfortable sort of emptiness. Do one generous thing for a stranger this week and notice how it feels.",
+          "pt": "O prazer perdeu o gosto e nada parece ter sentido, um vazio confortável. Faça uma gentileza para um desconhecido nesta semana e repare no que sente."
         }
       },
       "jungian": {
-        "en": "Jung wrote that the afternoon of life has its own purpose: having built a self that can get what it wants, you begin to ask what it is all for. Turning from personal pleasure to shared meaning is that question being lived. The gift is contentment with depth. The shadow is spiritual display, meaning worn like a new coat."
+        "en": "Jung wrote that the afternoon of life has its own purpose: having built a self that can get what it wants, you begin to ask what it is all for. Turning from personal pleasure to shared meaning is that question being lived. The gift is contentment with depth. The shadow is spiritual display, meaning worn like a new coat.",
+        "pt": "Jung escreveu que a tarde da vida tem um propósito próprio: depois de construir um eu capaz de conseguir o que quer, você começa a perguntar para que serve tudo isso. Passar do prazer pessoal para um sentido compartilhado é essa pergunta sendo vivida. O ganho é um contentamento com profundidade. A sombra é a exibição espiritual, o sentido vestido como um casaco novo."
       }
     }
   ]

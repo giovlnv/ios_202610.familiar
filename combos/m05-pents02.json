@@ -10,7 +10,8 @@
       "first": "m05",
       "second": "pents02",
       "title": {
-        "en": "Old rules, busy hands"
+        "en": "Old rules, busy hands",
+        "pt": "Regras antigas, mãos ocupadas"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Tradition under a full diary",
           "Values tested by logistics",
           "Flexible within the frame"
+        ],
+        "pt": [
+          "Manter a fé fazendo malabarismo",
+          "A tradição sob uma agenda cheia",
+          "Valores postos à prova pela logística",
+          "Flexível dentro da moldura"
         ]
       },
       "summary": {
-        "en": "You hold to a set of values or a role you respect: the family business done the old way, a weekly service you never miss, a profession's code. Then life gets busy and the rules have to bend to fit two jobs, a new baby or shifting rotas. You keep the heart of the custom and juggle its forms."
+        "en": "You hold to a set of values or a role you respect: the family business done the old way, a weekly service you never miss, a profession's code. Then life gets busy and the rules have to bend to fit two jobs, a new baby or shifting rotas. You keep the heart of the custom and juggle its forms.",
+        "pt": "Você se apega a um conjunto de valores ou a um papel que respeita: o negócio de família tocado do jeito antigo, o culto semanal que nunca perde, o código de uma profissão. Então a vida aperta e as regras precisam se dobrar para caber em dois empregos, um bebê novo ou escalas que mudam toda semana. Você guarda o coração do costume e faz malabarismo com as formas."
       },
       "negative": {
-        "en": "Trying to keep every rule while everything moves leaves you running on empty. Strict standards and a packed week will eventually drop something important."
+        "en": "Trying to keep every rule while everything moves leaves you running on empty. Strict standards and a packed week will eventually drop something important.",
+        "pt": "Tentar cumprir cada regra enquanto tudo se mexe deixa você sem combustível. Padrões rígidos e uma semana lotada uma hora deixam cair algo importante."
       },
       "advice": {
-        "en": "Decide which tradition is essential and which can be done more loosely for now. Tell the people who care about it."
+        "en": "Decide which tradition is essential and which can be done more loosely for now. Tell the people who care about it.",
+        "pt": "Decida que tradição é essencial e qual pode ser feita com mais folga por enquanto. Avise as pessoas que se importam com ela."
       },
       "reversed": {
         "first": {
-          "en": "The rules you were following no longer fit, and the juggling becomes a way of avoiding that. Admit which of them you have outgrown."
+          "en": "The rules you were following no longer fit, and the juggling becomes a way of avoiding that. Admit which of them you have outgrown.",
+          "pt": "As regras que você seguia já não servem, e o malabarismo vira um jeito de não encarar isso. Admita de quais delas você já se desfez por dentro."
         },
         "second": {
-          "en": "You keep the values, but the balancing act tips over and things get dropped. Ask for help with the practical load instead of doing everything perfectly."
+          "en": "You keep the values, but the balancing act tips over and things get dropped. Ask for help with the practical load instead of doing everything perfectly.",
+          "pt": "Você mantém os valores, mas o equilíbrio tomba e as coisas caem. Peça ajuda com a carga prática em vez de fazer tudo com perfeição."
         },
         "both": {
-          "en": "Old forms feel stale and the days feel like a treadmill. Pick one fixed point in the week, a meal or a walk, and guard it."
+          "en": "Old forms feel stale and the days feel like a treadmill. Pick one fixed point in the week, a meal or a walk, and guard it.",
+          "pt": "As formas antigas parecem gastas e os dias parecem uma esteira. Escolha um ponto fixo na semana, uma refeição ou uma caminhada, e proteja-o."
         }
       },
       "jungian": {
-        "en": "Jung saw the opposites in the psyche, order and change, as things to be held together rather than resolved by choosing one. Here a person carries a fixed tradition into a fluid life. The gift is faith with a light step. The shadow is rigidity pretending to be flexibility, keeping every rule while claiming you are just adapting."
+        "en": "Jung saw the opposites in the psyche, order and change, as things to be held together rather than resolved by choosing one. Here a person carries a fixed tradition into a fluid life. The gift is faith with a light step. The shadow is rigidity pretending to be flexibility, keeping every rule while claiming you are just adapting.",
+        "pt": "Jung via os opostos na psique, a ordem e a mudança, como coisas a sustentar juntas, e não a resolver escolhendo uma. Aqui uma tradição fixa é levada para dentro de uma vida fluida. O dom é uma fé de passo leve. A sombra é a rigidez fingindo flexibilidade: cumprir cada regra enquanto diz que só está se adaptando."
       }
     },
     {
       "first": "pents02",
       "second": "m05",
       "title": {
-        "en": "Juggling that wants a rule"
+        "en": "Juggling that wants a rule",
+        "pt": "Um malabarismo que pede regra"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A routine finally adopted",
           "Many tasks, one framework",
           "Turning to tradition for balance"
+        ],
+        "pt": [
+          "A correria procura uma âncora",
+          "Uma rotina enfim adotada",
+          "Muitas tarefas, uma estrutura",
+          "Buscar equilíbrio na tradição"
         ]
       },
       "summary": {
-        "en": "You have been juggling for a long time: freelance clients, shifting hours, two households. It works, mostly, but it never settles. Eventually you go looking for a firm frame: you join a professional body, adopt a fixed weekly routine, or ask an older colleague how they kept their life in order."
+        "en": "You have been juggling for a long time: freelance clients, shifting hours, two households. It works, mostly, but it never settles. Eventually you go looking for a firm frame: you join a professional body, adopt a fixed weekly routine, or ask an older colleague how they kept their life in order.",
+        "pt": "Faz tempo que você faz malabarismo: clientes como freelancer, horários que mudam, duas casas. Funciona, quase sempre, mas nunca se acomoda. Uma hora você sai em busca de uma moldura firme: entra num conselho profissional, adota uma rotina semanal fixa, ou pergunta a uma colega mais velha como mantinha a vida em ordem."
       },
       "negative": {
-        "en": "The search for structure can become a search for someone to obey. A rigid system adopted out of tiredness can fit you worse than the chaos did."
+        "en": "The search for structure can become a search for someone to obey. A rigid system adopted out of tiredness can fit you worse than the chaos did.",
+        "pt": "A busca de estrutura pode virar a busca de alguém a quem obedecer. Um sistema rígido adotado por cansaço pode servir a você pior do que o caos."
       },
       "advice": {
-        "en": "Try one rule for a fortnight, such as no work after seven, and keep it only if it truly helps."
+        "en": "Try one rule for a fortnight, such as no work after seven, and keep it only if it truly helps.",
+        "pt": "Teste uma regra por duas semanas, como não trabalhar depois das sete, e mantenha-a só se de fato ajudar."
       },
       "reversed": {
         "first": {
-          "en": "The juggling has already slipped and you grab at rules to make up for it. Sort out the most urgent practical mess first."
+          "en": "The juggling has already slipped and you grab at rules to make up for it. Sort out the most urgent practical mess first.",
+          "pt": "O malabarismo já desandou e você se agarra a regras para compensar. Resolva primeiro a bagunça prática mais urgente."
         },
         "second": {
-          "en": "You look for guidance, but the advice is out of date or too strict for your life. Take the principle and adapt the form."
+          "en": "You look for guidance, but the advice is out of date or too strict for your life. Take the principle and adapt the form.",
+          "pt": "Você procura orientação, mas os conselhos são ultrapassados ou rígidos demais para a sua vida. Fique com o princípio e adapte a forma."
         },
         "both": {
-          "en": "You keep juggling with no frame and no real rest. Ask one person you trust to help you plan the next week, nothing more."
+          "en": "You keep juggling with no frame and no real rest. Ask one person you trust to help you plan the next week, nothing more.",
+          "pt": "Você continua no malabarismo, sem moldura e sem descanso de verdade. Peça a uma pessoa de confiança que ajude a planejar a próxima semana, e só isso."
         }
       },
       "jungian": {
-        "en": "Jung noticed that the psyche moves towards balance, and that a life of constant adaptation calls up a need for meaning and order. Here the restless balancer starts looking for the steady centre, the Self, in a tradition. The gift is a life with a still point. The shadow is outsourcing that centre to a rulebook rather than finding it in yourself."
+        "en": "Jung noticed that the psyche moves towards balance, and that a life of constant adaptation calls up a need for meaning and order. Here the restless balancer starts looking for the steady centre, the Self, in a tradition. The gift is a life with a still point. The shadow is outsourcing that centre to a rulebook rather than finding it in yourself.",
+        "pt": "Jung notou que a psique tende ao equilíbrio, e que uma vida de adaptação constante desperta uma necessidade de sentido e ordem. Aqui quem vive se equilibrando começa a procurar o centro firme, o Self, numa tradição. O ganho é uma vida com um ponto de quietude. A sombra é terceirizar esse centro para um manual em vez de encontrá-lo em si."
       }
     }
   ]
