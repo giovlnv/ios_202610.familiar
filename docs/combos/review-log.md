@@ -145,6 +145,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 
 | batches | files | first cards |
 |---|---|---|
+| 1 | 28 | m00 (Fool) with Cups and Pentacles; written by the lead, read by a helper |
 
 What the separate review read fixed most often in Claude's own drafts:
 
