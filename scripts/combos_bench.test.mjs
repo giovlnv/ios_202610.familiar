@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 const KEY = 'sk-test-secret';
-const sample = readFileSync('combos/m19-m21.json', 'utf8');
+const sample = JSON.stringify(JSON.parse(readFileSync('combos/m19-m21.json', 'utf8'), (k, v) => (k === 'pt' ? undefined : v)));
 const fileFor = (a, b) => {
   const f = JSON.parse(sample.replace(/\b(Sun|World)\b/g, 'light'));
   f.pair = [a, b];

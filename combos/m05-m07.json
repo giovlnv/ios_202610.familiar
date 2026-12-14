@@ -10,7 +10,8 @@
       "first": "m05",
       "second": "m07",
       "title": {
-        "en": "The apprentice takes the reins"
+        "en": "The apprentice takes the reins",
+        "pt": "O aprendiz assume as rédeas"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Licence in hand",
           "Leaving the master's workshop",
           "Rules as a road map"
+        ],
+        "pt": [
+          "Formação que vira impulso",
+          "Licença na mão",
+          "Saindo da oficina do mestre",
+          "Regras como mapa da estrada"
         ]
       },
       "summary": {
-        "en": "A trade, a qualification, a coach's method: what others taught you over the years has given you solid footing. Now that grounding turns into drive: you are ready to use what you were taught under your own name. A newly qualified electrician sets up alone, or a junior solicitor takes her first case without a supervisor checking every line."
+        "en": "A trade, a qualification, a coach's method: what others taught you over the years has given you solid footing. Now that grounding turns into drive: you are ready to use what you were taught under your own name. A newly qualified electrician sets up alone, or a junior solicitor takes her first case without a supervisor checking every line.",
+        "pt": "Um ofício, uma formação, o método de um treinador: o que outras pessoas ensinaram a você ao longo dos anos deu um chão firme. Agora essa base vira impulso: chegou a hora de usar o que você aprendeu com o seu próprio nome. Um eletricista recém-formado abre o próprio negócio, ou uma advogada em início de carreira pega o primeiro caso sem um supervisor conferindo cada linha."
       },
       "negative": {
-        "en": "Taught confidence can harden into armour. You may push forward by the book, so sure of the method that you stop watching the road, or treat any doubt as disloyalty to your teachers."
+        "en": "Taught confidence can harden into armour. You may push forward by the book, so sure of the method that you stop watching the road, or treat any doubt as disloyalty to your teachers.",
+        "pt": "A confiança aprendida pode endurecer e virar armadura. Talvez você avance seguindo o manual, com tanta certeza do método que deixa de olhar a estrada, ou trate qualquer dúvida como deslealdade aos seus professores."
       },
       "advice": {
-        "en": "List three things your training gave you that you trust completely, and one you need to test for yourself. Then set off, and take the first decision without asking anyone."
+        "en": "List three things your training gave you that you trust completely, and one you need to test for yourself. Then set off, and take the first decision without asking anyone.",
+        "pt": "Liste três coisas que a sua formação deu e em que você confia por completo, e uma que você precisa testar por conta própria. Depois parta, e tome a primeira decisão sem perguntar a ninguém."
       },
       "reversed": {
         "first": {
-          "en": "Your schooling feels second-hand or outdated, so you set off with momentum but no map. The drive is real; keep the parts of the old method that still work instead of throwing all of it out."
+          "en": "Your schooling feels second-hand or outdated, so you set off with momentum but no map. The drive is real; keep the parts of the old method that still work instead of throwing all of it out.",
+          "pt": "O que você aprendeu parece de segunda mão ou ultrapassado, e você parte com embalo mas sem mapa. O impulso é real; guarde as partes do método antigo que ainda funcionam em vez de jogar tudo fora."
         },
         "second": {
-          "en": "The training is sound, but you hesitate to use it. You keep taking one more course, one more certificate, because moving under your own power feels like breaking ranks."
+          "en": "The training is sound, but you hesitate to use it. You keep taking one more course, one more certificate, because moving under your own power feels like breaking ranks.",
+          "pt": "A formação é sólida, mas você hesita em usá-la. Você faz mais um curso, mais um certificado, porque andar com as próprias pernas parece sair da fila."
         },
         "both": {
-          "en": "The method has gone stiff and the will to move is weak, so you mark time. One small independent task, done entirely your way, can show you that you already know enough to start."
+          "en": "The method has gone stiff and the will to move is weak, so you mark time. One small independent task, done entirely your way, can show you that you already know enough to start.",
+          "pt": "O método endureceu e a vontade de andar está fraca, e você marca passo. Uma pequena tarefa independente, feita inteiramente do seu jeito, pode mostrar que você já sabe o bastante para começar."
         }
       },
       "jungian": {
-        "en": "The hero archetype, the inner figure who leaves home to win a life of their own, rises out of what the collective has passed on. Here the ego carries tradition as equipment rather than as a cage. Its shadow is the persona fused with the uniform: the qualified professional who forgets there is a person under the armour and mistakes the title for who they are."
+        "en": "The hero archetype, the inner figure who leaves home to win a life of their own, rises out of what the collective has passed on. Here the ego carries tradition as equipment rather than as a cage. Its shadow is the persona fused with the uniform: the qualified professional who forgets there is a person under the armour and mistakes the title for who they are.",
+        "pt": "O arquétipo do herói, a figura interior que sai de casa para conquistar uma vida própria, nasce daquilo que o coletivo transmitiu. Aqui o ego carrega a tradição como equipamento, e não como gaiola. A sombra é a persona fundida com o uniforme: o profissional diplomado que esquece que há uma pessoa sob a armadura e confunde o título com quem é."
       }
     },
     {
       "first": "m07",
       "second": "m05",
       "title": {
-        "en": "Momentum looking for a code"
+        "en": "Momentum looking for a code",
+        "pt": "O embalo procura um código"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A mentor for the driven",
           "Speed brought under principle",
           "Joining the guild"
+        ],
+        "pt": [
+          "Vencer e depois perguntar por quê",
+          "Um mentor para quem acelera",
+          "Velocidade posta sob princípios",
+          "Entrar para a guilda"
         ]
       },
       "summary": {
-        "en": "Hard driving has been getting results: a business growing fast, a training plan that works, a campaign that won. Now the momentum asks for meaning and form. It might be finding a mentor who has been further down the road, joining a professional body, or writing down the principles that got you here before success outruns them."
+        "en": "Hard driving has been getting results: a business growing fast, a training plan that works, a campaign that won. Now the momentum asks for meaning and form. It might be finding a mentor who has been further down the road, joining a professional body, or writing down the principles that got you here before success outruns them.",
+        "pt": "Acelerar com força vem dando resultado: um negócio crescendo rápido, um plano de treino que funciona, uma campanha que venceu. Agora o embalo pede sentido e forma. Pode ser encontrar um mentor que já foi mais longe nessa estrada, entrar numa associação profissional ou escrever os princípios que trouxeram você até aqui antes que o sucesso passe na frente deles."
       },
       "negative": {
-        "en": "Success makes it tempting to buy authority instead of earning it. You may join the right club or hire a guru so the drive looks legitimate, while handing over judgement you were using well on your own."
+        "en": "Success makes it tempting to buy authority instead of earning it. You may join the right club or hire a guru so the drive looks legitimate, while handing over judgement you were using well on your own.",
+        "pt": "O sucesso torna tentador comprar autoridade em vez de conquistá-la. Talvez você entre no clube certo ou contrate um guru para que o impulso pareça legítimo, enquanto entrega um juízo que você vinha usando bem por conta própria."
       },
       "advice": {
-        "en": "Ask a real question of someone who has done what you do for twenty years. Then write down three rules you will keep even when breaking them would be faster."
+        "en": "Ask a real question of someone who has done what you do for twenty years. Then write down three rules you will keep even when breaking them would be faster.",
+        "pt": "Faça uma pergunta de verdade a alguém que faz o que você faz há vinte anos. Depois escreva três regras que você vai manter mesmo quando quebrá-las seria mais rápido."
       },
       "reversed": {
         "first": {
-          "en": "The drive has stalled or veered off course, and you turn to rules or a teacher to rescue it. Guidance helps, but only once you admit where you lost control rather than hoping a method will steer for you."
+          "en": "The drive has stalled or veered off course, and you turn to rules or a teacher to rescue it. Guidance helps, but only once you admit where you lost control rather than hoping a method will steer for you.",
+          "pt": "O impulso emperrou ou saiu do rumo, e você recorre a regras ou a um professor para salvá-lo. A orientação ajuda, mas só quando você admite onde perdeu o controle, em vez de esperar que um método dirija por você."
         },
         "second": {
-          "en": "You are moving fast and refuse every framework. Advice sounds like interference and institutions look slow; without some shared code, the win stays personal and hard to repeat."
+          "en": "You are moving fast and refuse every framework. Advice sounds like interference and institutions look slow; without some shared code, the win stays personal and hard to repeat.",
+          "pt": "Você vai a toda velocidade e recusa qualquer estrutura. Conselhos soam como interferência e instituições parecem lentas; sem algum código compartilhado, a vitória fica pessoal e difícil de repetir."
         },
         "both": {
-          "en": "Neither the will nor the willingness to learn is there yet. Rest the engine, then spend an afternoon watching someone skilled at work; admiration often restarts both."
+          "en": "Neither the will nor the willingness to learn is there yet. Rest the engine, then spend an afternoon watching someone skilled at work; admiration often restarts both.",
+          "pt": "Ainda não há vontade nem disposição para aprender. Descanse o motor e depois passe uma tarde vendo alguém habilidoso trabalhar; a admiração muitas vezes reacende as duas coisas."
         }
       },
       "jungian": {
-        "en": "The ego, the centre of conscious will, has proved it can steer. This order asks it to bow to something older: the wise old man, a figure of guidance that appears as a mentor, a teacher or an inner voice of conscience. The gift is maturity, power placed in service. The risk is inflation in a new form, where the driven person becomes the guru and expects others to kneel."
+        "en": "The ego, the centre of conscious will, has proved it can steer. This order asks it to bow to something older: the wise old man, a figure of guidance that appears as a mentor, a teacher or an inner voice of conscience. The gift is maturity, power placed in service. The risk is inflation in a new form, where the driven person becomes the guru and expects others to kneel.",
+        "pt": "O ego, o centro da vontade consciente, provou que sabe dirigir. Esta ordem pede que ele se curve a algo mais antigo: o velho sábio, uma figura de orientação que aparece como mentor, professor ou voz interior da consciência. O dom é a maturidade, o poder posto a serviço. O risco é a inflação em nova forma, quando quem vive acelerando vira o guru e espera que os outros se ajoelhem."
       }
     }
   ]
