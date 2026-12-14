@@ -168,6 +168,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 10 | 28 | m04 (Emperor) with Swords and Wands; written by the lead, read by a helper |
 | 11 | 28 | m05 (Hierophant) with Cups and Pentacles; written by the lead, read by a helper |
 | 12 | 28 | m05 (Hierophant) with Swords and Wands; written by a helper, read by the lead |
+| 13 | 28 | m06 (Lovers) with Cups and Pentacles; written by the lead, read by a helper |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
