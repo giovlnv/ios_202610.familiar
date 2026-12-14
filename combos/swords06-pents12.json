@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords06",
+    "pents12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords06",
+      "second": "pents12",
+      "title": {
+        "en": "A transfer to the rural route"
+      },
+      "keywords": {
+        "en": [
+          "Leaving the city depot",
+          "Country lanes",
+          "The same timetable daily",
+          "Steady work"
+        ]
+      },
+      "summary": {
+        "en": "After years driving buses through the city centre, you transfer calmly to a rural route: four villages, the same timetable every day, the same faces at the same stops. You know which pensioner needs help with her trolley and which schoolboy is always late. The steady rhythm suits you better than you expected."
+      },
+      "negative": {
+        "en": "A steady route can turn into a rut. If every day is identical, you may stop noticing the people and drive the lanes without seeing them."
+      },
+      "advice": {
+        "en": "Learn the name of one regular passenger each week, and keep a small notebook of the route's changes through the seasons."
+      },
+      "reversed": {
+        "first": {
+          "en": "The transfer was not the calm choice it looked: you left the city route after a passenger threatened you, and you never spoke about it. Tell your depot manager, or someone you trust, before it hardens."
+        },
+        "second": {
+          "en": "The routine settles into boredom and you start counting the hours. Ask to train new drivers on the route once a month."
+        },
+        "both": {
+          "en": "The villages blur into one long loop and you count the minutes to the end of each shift. Ask your manager whether you could swap routes for a month and see what you miss."
+        }
+      },
+      "jungian": {
+        "en": "A move from crowded streets to a slow, repeated route lets the psyche breathe. Introversion of libido, interest drawing inward from the outside rush, finds room on lanes you see every day: the frost at the Little Bampton stop in January, the hedges in May, the thoughts that come between villages. Kept alive, the steady work becomes a kind of attention; left alone, it hardens into a rut."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "swords06",
+      "title": {
+        "en": "When the branch closes"
+      },
+      "keywords": {
+        "en": [
+          "Twenty years at the building society",
+          "A branch closing",
+          "Moving online",
+          "Carrying on"
+        ]
+      },
+      "summary": {
+        "en": "For twenty years you worked steadily at the same building society branch, the face every customer knew. Now it is closing, and you transfer quietly to the online team in the regional office. You miss the counter and the conversations, but you carry the same patience into the phone calls."
+      },
+      "negative": {
+        "en": "Carrying on as if nothing changed can hide real grief. If you refuse to feel the loss, it may come out as bitterness towards the new team."
+      },
+      "advice": {
+        "en": "Visit the old branch on its last day, say goodbye to the customers you know, and then give the new team a fair chance."
+      },
+      "reversed": {
+        "first": {
+          "en": "The steady years were not as content as they looked; you were bored. Let the transfer be a chance to change more."
+        },
+        "second": {
+          "en": "The online team feels like a demotion and every call becomes a chore you resent. Offer to train new staff in how to talk to worried customers, using what the counter taught you."
+        },
+        "both": {
+          "en": "You go through the motions on the phone while still thinking of the counter, and your manager notices. Ask HR what other roles are open, so the next step is chosen rather than suffered."
+        }
+      },
+      "jungian": {
+        "en": "Twenty years at the same counter can tie the ego, your everyday sense of who you are, to a place: the window by the door, the customers who asked for you by name. The crossing to the regional office asks you to keep the role without the setting. Patience was always the essential thing, and it travels down a phone line as well as across a counter."
+      }
+    }
+  ]
+}

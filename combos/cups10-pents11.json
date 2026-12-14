@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups10",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups10",
+      "second": "pents11",
+      "title": {
+        "en": "A happy home grows a student"
+      },
+      "keywords": {
+        "en": [
+          "Family support",
+          "A new interest",
+          "Learning together",
+          "Talent nurtured"
+        ]
+      },
+      "summary": {
+        "en": "Your household is loving and easy, and your eleven-year-old has started spending every evening with a borrowed microscope, examining pond water and leaves. The whole family catches the bug: your partner buys an identification book, grandma knits a specimen bag, and weekends become expeditions to the nature reserve. A child's fascination has given everyone a new shared joy."
+      },
+      "negative": {
+        "en": "A family's enthusiasm can overwhelm a child's private interest. If the hobby becomes a family project, your child may lose the sense that it is theirs."
+      },
+      "advice": {
+        "en": "Let your child lead the expeditions and decide what to study; keep the family's role as support rather than direction."
+      },
+      "reversed": {
+        "first": {
+          "en": "You and your partner have barely talked alone in months, and the busy expeditions fill the gap. Notice what you say to each other when the child is out of earshot."
+        },
+        "second": {
+          "en": "Your child's interest turns into anxious perfectionism, every specimen labelled twice and tears over a smudged slide. Keep it light, and let the hobby change shape if it wants to."
+        },
+        "both": {
+          "en": "The microscope gathers dust, the identification book stays shut and the weekends grow dull. One trip together to a natural history museum, led by your child, could spark something new."
+        }
+      },
+      "jungian": {
+        "en": "A child's fascination can be the first voice of the Self, the whole personality, finding what it loves. A family that nurtures it without taking it over gives the child a precious gift: the sense that their curiosity is welcome and theirs. The adults' own excitement is a bonus, as long as it follows rather than leads."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "cups10",
+      "title": {
+        "en": "An apprentice welcomed home"
+      },
+      "keywords": {
+        "en": [
+          "Learning a craft",
+          "Young ambition",
+          "Family pride",
+          "Belonging and growth"
+        ]
+      },
+      "summary": {
+        "en": "You are eighteen and in the first year of an apprenticeship as a mechanic, coming home oily and tired. One Sunday, your grandfather, a retired engineer, takes you into his garage and shows you his old tools, and the whole family gathers to watch you fix the lawnmower. The pride in their faces makes the long weeks feel worth it."
+      },
+      "negative": {
+        "en": "Family pride can become pressure. You may feel you must succeed to keep their approval, and fear of failing may creep in."
+      },
+      "advice": {
+        "en": "Enjoy their support, and talk openly with your grandfather about the hard parts of the training as well as the wins."
+      },
+      "reversed": {
+        "first": {
+          "en": "The support is mixed, with one parent still disappointed you did not go to university and saying so in small ways. Talk about it directly, so the pride of the others is not spoiled by the silence."
+        },
+        "second": {
+          "en": "The family's pride is a little overdone, everyone praising every small repair, and you start to doubt any of it is true. Ask your grandfather for honest feedback on what you still need to learn."
+        },
+        "both": {
+          "en": "You lose heart in the training, the family stops asking, and Sundays go back to sleeping late. A visit to your grandfather's garage, with something broken to fix, could rekindle both."
+        }
+      },
+      "jungian": {
+        "en": "The young apprentice carries the potential of the whole personality, and a supportive family helps that potential take root. Your grandfather becomes the wise old man of the stories, the elder who passes on skill and blessing at once. Receiving both, and the honest criticism that comes with them, is how a talent turns into a trade you can stand on."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents09",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents09",
+      "second": "pents11",
+      "title": {
+        "en": "Comfort makes room for curiosity"
+      },
+      "keywords": {
+        "en": [
+          "Secure and settled",
+          "A first-year again",
+          "Learning for its own sake",
+          "Starting small again"
+        ]
+      },
+      "summary": {
+        "en": "The print-design studio you built runs itself now, with a manager you trust, and for the first time in decades you have free afternoons. You sign up for a part-time astronomy course at the university and find yourself as excited as a first-year student. You are slow with the maths and happy anyway, because learning for its own sake is a luxury you finally have."
+      },
+      "negative": {
+        "en": "Comfort can make you a dabbler, buying expensive telescopes and books and never doing the hard part of the course."
+      },
+      "advice": {
+        "en": "Commit to the full course, do the problem sets even when they are dull, and join the student society."
+      },
+      "reversed": {
+        "first": {
+          "en": "You tell everyone the studio runs itself, but you still answer the manager's calls at midnight and quietly redo her work. The course becomes a cover story; either hand over properly or admit you are not ready to step back."
+        },
+        "second": {
+          "en": "You are so careful to understand every chapter before you look up that a whole term passes without a night under the sky. Go out on the next clear evening with a cheap pair of binoculars and the star chart you already have."
+        },
+        "both": {
+          "en": "With discipline gone and curiosity scattered, you start three courses in a year, buy a telescope for each and finish none. Choose the one you still think about in the shower and stay with it until the exam."
+        }
+      },
+      "jungian": {
+        "en": "The puer, the eternal beginner in the psyche, comes back once the work of building a life is done. Its gift is wonder at a sky you had stopped looking at; its trap is the dilettante who wants the thrill of starting without the effort of mastering. What you do is let the beginner study seriously, with the discipline that built your studio, so the wonder lasts past the first term."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "pents09",
+      "title": {
+        "en": "The apprentice stands alone"
+      },
+      "keywords": {
+        "en": [
+          "Years of training",
+          "Skills that pay",
+          "Your own small shop",
+          "Independence earned"
+        ]
+      },
+      "summary": {
+        "en": "You spent your twenties training as a picture framer, learning every joint and mount from an old master who rarely praised you. Now you open your own framing shop on a side street, with your name above the door. It does well enough that you can choose which jobs to take, and you are proud of a life built on careful skill."
+      },
+      "negative": {
+        "en": "Independence can make you rigid or isolated, unwilling to keep learning now that you are your own boss."
+      },
+      "advice": {
+        "en": "Take one course each year, and keep a notebook of the techniques you still want to learn."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your training was less thorough than you think, and gaps show when customers bring in pastels or old canvases. Before you turn another job away, ring your old master and ask him to show you what he never taught."
+        },
+        "second": {
+          "en": "The shop runs, but the discipline that got you here slips: invoices go out late, half-finished frames lean against the wall and a promised job sits untouched for a month. Keep Monday mornings for admin and the oldest job."
+        },
+        "both": {
+          "en": "You opened on hopes rather than numbers, and now the hopes are fading and the shop drifts with them. Sit down with a year's takings, set a price you can live on, and tell your regulars about it."
+        }
+      },
+      "jungian": {
+        "en": "Identification with your teacher, measuring every mount against his silent approval, is what you have to outgrow now that your name is above the door. The step is measuring yourself by your own standard. Harden into your own strict master too early and you stop being curious just when you have the freedom to be."
+      }
+    }
+  ]
+}

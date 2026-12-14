@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents01",
+    "pents06"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents01",
+      "second": "pents06",
+      "title": {
+        "en": "A first salary, shared out"
+      },
+      "keywords": {
+        "en": [
+          "A first real wage",
+          "Giving back",
+          "Fair proportions",
+          "Generosity with limits"
+        ]
+      },
+      "summary": {
+        "en": "Your first full salary as a trainee railway signaller lands, two thousand three hundred pounds, and you feel rich. Your mother raised you alone on cleaning shifts, and you want to give her something. You set up a standing order for two hundred a month, and send fifty to the youth club where you learned to read maps."
+      },
+      "negative": {
+        "en": "New money can make you generous beyond your means, paying for every round and every relative until the rent is short. Giving that leaves you broke turns into resentment."
+      },
+      "advice": {
+        "en": "Write down your fixed costs first, then decide how much you give each month and keep to it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The money feels bigger than it is; tax and the student loan take more than you expected. Wait for your second payslip before committing to anything regular."
+        },
+        "second": {
+          "en": "Your mother refuses the money, proud and embarrassed. Ask her what would help instead of what you want to give."
+        },
+        "both": {
+          "en": "You keep everything and feel guilty about it, or give everything and feel cheated. Pick a fair sum with your mother, and stop arguing with yourself."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother has a giving side and a receiving side, and both belong to us. Your mother gave for years; now the flow turns, and you become the one who provides. Giving to her, and to the club that fed you, is a way of honouring what held you while you learned to hold yourself."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "pents01",
+      "title": {
+        "en": "Help received, a business born"
+      },
+      "keywords": {
+        "en": [
+          "A helping hand",
+          "Starting from a loan",
+          "Gratitude",
+          "Building on generosity"
+        ]
+      },
+      "summary": {
+        "en": "When your marriage ended, a friend lent you four thousand pounds without interest and without a date. You used it to buy a second-hand tile saw and a van, and now your tile-restoration business has six orders booked. This morning the first invoice was paid, and you want to repay the friend in full."
+      },
+      "negative": {
+        "en": "Gratitude can turn into debt that never ends, so that you feel beholden to the friend forever and cannot meet as equals again."
+      },
+      "advice": {
+        "en": "Repay the loan on a clear schedule, and tell your friend in words what the help made possible."
+      },
+      "reversed": {
+        "first": {
+          "en": "The loan was less freely given than you thought, and your friend has started dropping hints. Ask plainly what they expect."
+        },
+        "second": {
+          "en": "The business starts but you dare not spend on it, guarding the borrowed money as if it were glass. Use it for what it was lent for."
+        },
+        "both": {
+          "en": "The van sits idle and the debt sits unpaid, and the guilt grows quietly between you and your friend. Book one job and send the first small instalment, however small."
+        }
+      },
+      "jungian": {
+        "en": "Help received in a hard time can wake the Self, the larger centre in you that wants to grow, at the moment the ego has given up planning. Your friend's loan was belief as much as money, lent when you had little of your own. Turning it into six booked jobs is how that belief becomes yours, and repaying it on a schedule lets you meet your friend again as an equal."
+      }
+    }
+  ]
+}

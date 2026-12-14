@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords04",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords04",
+      "second": "swords11",
+      "title": {
+        "en": "Fresh eyes find the error"
+      },
+      "keywords": {
+        "en": [
+          "A week away",
+          "A rested mind",
+          "The double payment",
+          "Asking questions"
+        ]
+      },
+      "summary": {
+        "en": "A week's leave from the accounts team sends you back with a clear head, and you notice what nobody else saw: one supplier's invoice has been paid twice every month for a year. The rest made you curious again. Now you have a question to raise and a chance to show what careful attention can do."
+      },
+      "negative": {
+        "en": "A fresh find can turn into suspicion of everyone. If you start checking colleagues' work in secret, the team will trust you less, not more."
+      },
+      "advice": {
+        "en": "Write a short, factual note on the double payments and take it to your manager, without guessing aloud who is to blame."
+      },
+      "reversed": {
+        "first": {
+          "en": "The leave stretches to a month, then two, and you come back a stranger to the system, unsure what normal looks like. Ask a colleague for an hour's walk-through before you raise anything."
+        },
+        "second": {
+          "en": "You spot the problem but keep it to yourself, waiting to be sure, and it grows. Ask one direct question about the invoices today."
+        },
+        "both": {
+          "en": "You noticed the double payments before your leave and meant to ask, but the leave never happened and neither did the question. Raise it at Monday's team meeting, then book the days off."
+        }
+      },
+      "jungian": {
+        "en": "Rest often gives the mind back its freshness, and with it the curiosity of a beginner who still asks what is happening. That fresh eye is intuition and thinking working together, catching a pattern in a column of figures. Kept factual, the question helps everyone; turned into silent checking of colleagues, it would sour into suspicion."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "swords04",
+      "title": {
+        "en": "A month off the app"
+      },
+      "keywords": {
+        "en": [
+          "Endless checking",
+          "Alert to every sign",
+          "A month without the app",
+          "Peace of mind"
+        ]
+      },
+      "summary": {
+        "en": "Since joining a dating app, you have been checking every match obsessively: their old posts, their friends, the gaps in their stories. It has made you sharp and tired at once. So you pause the app for a month and let your mind go quiet, without researching anyone."
+      },
+      "negative": {
+        "en": "Switching off can also mean giving up on meeting someone at all. If the month becomes a year, the caution has simply found a new form."
+      },
+      "advice": {
+        "en": "Delete the bookmarks and screenshots you saved, and plan one evening a week this month doing something with friends instead of scrolling."
+      },
+      "reversed": {
+        "first": {
+          "en": "The vigilance was partly fair, since one match did lie, but now you distrust everyone. Let the pause soften that before you go back."
+        },
+        "second": {
+          "en": "You pause the app but keep checking profiles on other sites, so nothing really rests. Give your phone to a friend for one weekend."
+        },
+        "both": {
+          "en": "The app is deleted but you still look up the last match every night, so you are neither resting nor dating. Ask a friend to hold you to one quiet weekend, then decide calmly what a return would look like."
+        }
+      },
+      "jungian": {
+        "en": "Constant vigilance like this often signals projection, seeing in strangers a threat that belongs partly to your own past hurts. The checking felt like control, but it kept the old fear alive. Resting from it lets the ego, the conscious self, sort what is real danger from what is only memory."
+      }
+    }
+  ]
+}

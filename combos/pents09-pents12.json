@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents09",
+    "pents12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents09",
+      "second": "pents12",
+      "title": {
+        "en": "Comfort put back to work"
+      },
+      "keywords": {
+        "en": [
+          "A good life built",
+          "Restlessness returns",
+          "A patient new project",
+          "Routine with a purpose"
+        ]
+      },
+      "summary": {
+        "en": "Freelance subtitling pays for your flat in three days a week, and for a while the free days were pure pleasure. Then they began to blur, so you take on the slow job of restoring a 1960s motorbike in a rented lock-up, a few hours every morning. The progress is tiny, but the routine gives your comfortable life a backbone it was missing."
+      },
+      "negative": {
+        "en": "Steady work can turn into a rigid routine that you defend against everyone, including the people closest to you."
+      },
+      "advice": {
+        "en": "Keep the morning hours, and invite one friend to work on the bike with you once a week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The comfort was built partly on avoiding hard questions about what you want next, and the bike becomes one more place to avoid them. Spend one morning a week away from the lock-up, asking what the boredom was about."
+        },
+        "second": {
+          "en": "The bike turns into your whole identity: it is all you talk about, and you turn down a weekend away because it would break the schedule. Take the weekend, and let one morning's work wait."
+        },
+        "both": {
+          "en": "Free days without shape and a project without pace: you buy parts, stack them on the shelf and do nothing with either. Clear one shelf this weekend and fit one part, however small."
+        }
+      },
+      "jungian": {
+        "en": "Free time without a task leaves libido, the psyche's drive and interest, with nowhere to go, and it sours into boredom. Slow, physical restoration gives it a channel: a carburettor stripped and cleaned steadies the mind more than another empty afternoon. Pour all of it into the bike, though, and you stop seeing the people around you."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "pents09",
+      "title": {
+        "en": "Patience finally pays"
+      },
+      "keywords": {
+        "en": [
+          "Years of steady saving",
+          "Slow progress",
+          "Security reached",
+          "Enjoying what you earned"
+        ]
+      },
+      "summary": {
+        "en": "For ten years you fitted kitchens for a big contractor, saving a set amount each month and spending little. This spring you buy a small house outright and, for the first time, take a summer off. The comfort feels strange at first, breakfast at eleven with nothing to fit, and then deserved."
+      },
+      "negative": {
+        "en": "After years of discipline, enjoyment feels wrong, and you keep living like a saver, eating cheaply and fitting other people's cupboards for cash."
+      },
+      "advice": {
+        "en": "Spend one weekend doing something purely for pleasure, and tell yourself it is part of the plan."
+      },
+      "reversed": {
+        "first": {
+          "en": "Under the calm of the saving years sat wishes you never said aloud: a trip, a dog, a change of trade. The house meets the plan but not those. Name one of them and start on it this summer."
+        },
+        "second": {
+          "en": "The summer plans fall away one by one: the sailing course cancelled, the books unopened, the days lost to the sofa. Pick one plan, book it, and keep it the way you kept the savings."
+        },
+        "both": {
+          "en": "Rigid habits and no idea what freedom is for: after a week off you ring the contractor and go back to the old hours. Before you sign anything, try one new thing for a month and see what it tells you."
+        }
+      },
+      "jungian": {
+        "en": "The shadow of the disciplined saver is the part that wants pleasure without earning it, and years of restraint have kept it locked away. Letting it out a little, a long summer, a good chair, integrates it rather than letting it break out all at once. Enjoyment becomes part of the plan instead of its betrayal."
+      }
+    }
+  ]
+}

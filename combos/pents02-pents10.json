@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents02",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents02",
+      "second": "pents10",
+      "title": {
+        "en": "Two households, one table"
+      },
+      "keywords": {
+        "en": [
+          "Blending two families",
+          "Many schedules",
+          "Traditions merging",
+          "A family of your own"
+        ]
+      },
+      "summary": {
+        "en": "Since you moved in with your partner and their two children, life has been a juggle of school runs, two sets of grandparents and mismatched holiday customs. By the second winter something settles: the children argue less, both sets of grandparents come to one long lunch, and you start a new tradition of your own."
+      },
+      "negative": {
+        "en": "Trying to keep everyone happy can turn into a treadmill of events, and the family you are building never gets a quiet day together."
+      },
+      "advice": {
+        "en": "Choose one tradition from each side to keep, invent one new one, and let the rest go."
+      },
+      "reversed": {
+        "first": {
+          "en": "The first year was more strained than you admitted, and the settling is partly surface. Check how the children really feel, one at a time."
+        },
+        "second": {
+          "en": "The family settles, but each person drifts into their own corner. Plan one simple weekly meal that everyone attends."
+        },
+        "both": {
+          "en": "Two families share one address and nothing else: separate rooms, separate meals, separate calendars. Start with one shared walk on Sundays."
+        }
+      },
+      "jungian": {
+        "en": "A long table with everyone at it works like a mandala, an image of wholeness that holds different parts in one circle. The juggling was the work of drawing that circle out of two separate ones. The risk is the exhausted host who keeps everyone included and forgets to sit down."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "pents02",
+      "title": {
+        "en": "An inheritance shifts the balance"
+      },
+      "keywords": {
+        "en": [
+          "Family property",
+          "A sudden choice",
+          "Duty against desire",
+          "Change across generations"
+        ]
+      },
+      "summary": {
+        "en": "Your grandparents' seaside guesthouse passes to you and your brother, and with it a choice: keep it running or sell. You decide to try both at once, opening it in summer and leasing it in winter while you keep your city job. The arrangement is clumsy, but it keeps the family story alive without trapping you in it."
+      },
+      "negative": {
+        "en": "Balancing inheritance and your own life can tip into risk, borrowing against the property or gambling on its future to escape boredom."
+      },
+      "advice": {
+        "en": "Write a two-year plan with your brother, including the point at which you would sell, and stick to it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family legacy feels heavy, and you take it on out of guilt rather than love. Admit that, and the plan can become a real choice."
+        },
+        "second": {
+          "en": "To keep both halves going you borrow against the guesthouse for a renovation it does not need. Keep borrowing out of the plan until the first season has paid."
+        },
+        "both": {
+          "en": "The guesthouse sits empty for a season while you and your brother each wait for the other to decide. Meet there for a weekend and settle its next year."
+        }
+      },
+      "jungian": {
+        "en": "An inheritance carries the ancestors' patterns along with the property, and taking it on can feel like being drafted into someone else's story. Flexibility here is individuation at work: keeping what belongs to you and letting the rest change. The risk is a split life, half for the family and half for yourself, with neither fully lived."
+      }
+    }
+  ]
+}

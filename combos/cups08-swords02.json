@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups08",
+    "swords02"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups08",
+      "second": "swords02",
+      "title": {
+        "en": "Halfway gone, eyes shut"
+      },
+      "keywords": {
+        "en": [
+          "Leaving a circle",
+          "Avoidance",
+          "Inner deadlock",
+          "Choosing where you belong"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have skipped Friday drinks with your old university crowd, yet you still read every message in the group chat and like every photo, never saying whether you are in or out. New friends from your evening Italian class barely know you. You have left in body and stayed in mind, and the indecision is wearing you thin."
+      },
+      "negative": {
+        "en": "Refusing to choose can keep you suspended between two circles, belonging to neither. New friendships may never take root while you keep one eye on the old chat."
+      },
+      "advice": {
+        "en": "Mute the group chat for three weeks and say yes to every invitation from the Italian class, then see where you feel at home."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never chose to drift away; the crowd stopped inviting you and you called it your decision. Acknowledge that before you decide where you belong."
+        },
+        "second": {
+          "en": "The deadlock breaks too fast: one sharp message to the group and you leave in a temper you cannot take back. Choose, but choose calmly."
+        },
+        "both": {
+          "en": "Frozen between the old crowd and the new, you answer nobody and are slowly forgotten by both. Coffee with one old friend, just one, would show you what is still alive there."
+        }
+      },
+      "jungian": {
+        "en": "Holding two opposites without choosing can be fruitful: kept long enough, the tension of opposites often produces a third way that neither side offered. It turns into paralysis if you never look. Seeing both circles honestly is what lets the third way appear: a few old friends kept and the rest let go."
+      }
+    },
+    {
+      "first": "swords02",
+      "second": "cups08",
+      "title": {
+        "en": "A truce that ends in departure"
+      },
+      "keywords": {
+        "en": [
+          "Stalemate",
+          "Lowering defences",
+          "Seeing clearly",
+          "Walking on"
+        ]
+      },
+      "summary": {
+        "en": "For two years you and your sister have avoided the subject of your father's will, keeping a polite truce at family events. One evening you finally talk it through, and both of you see that the house is not worth the fight. You agree to sell, and you feel free to start looking for your own place far from the old town."
+      },
+      "negative": {
+        "en": "A truce that breaks suddenly can leave both sides raw. You may leave too quickly, without making sure the relationship with your sister survives."
+      },
+      "advice": {
+        "en": "Arrange to meet your sister for a meal after the sale, with no business to discuss, and keep the relationship alive."
+      },
+      "reversed": {
+        "first": {
+          "en": "The truce was never real; resentment simmered underneath. Expect some of it to surface during the sale."
+        },
+        "second": {
+          "en": "You talk it through but cannot bring yourself to leave, finding reasons to stay in the old town. Ask what keeps you there."
+        },
+        "both": {
+          "en": "The truce holds, nobody raises the will, and the house sits empty and costly. A neutral mediator could open the subject without either of you having to start the fight."
+        }
+      },
+      "jungian": {
+        "en": "Two years of polite silence were one-sided, and the psyche compensates: the talk that finally comes carries everything the truce held down. Once it is said, the departure that follows is a sign that something has been resolved rather than escaped. You can leave the old town without guilt following you."
+      }
+    }
+  ]
+}

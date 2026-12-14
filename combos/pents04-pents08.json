@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents04",
+    "pents08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents04",
+      "second": "pents08",
+      "title": {
+        "en": "Clocks on a Saturday morning"
+      },
+      "keywords": {
+        "en": [
+          "A safe job for life",
+          "Comfort that goes numb",
+          "A patient new skill",
+          "Security as a base to learn"
+        ]
+      },
+      "summary": {
+        "en": "Your job in the council's planning department is secure, pensionable and, after twelve years, completely predictable. Last spring you bought a broken mantel clock at a car boot sale and took it apart on the kitchen table. Now every Saturday morning goes to a clock restorer's class, cleaning one gear at a time, and you count the week by how far the movement has come."
+      },
+      "negative": {
+        "en": "Treating the new skill as one more thing to own, buying tools and clocks faster than you learn, turns it into a cabinet of unfinished pieces."
+      },
+      "advice": {
+        "en": "Finish the first clock before you buy a second, and keep a notebook of each step so the skill builds on itself."
+      },
+      "reversed": {
+        "first": {
+          "en": "The secure job feels less safe than it did, with restructuring talk in the office. Let the clocks be a pleasure, not an escape plan you rush."
+        },
+        "second": {
+          "en": "The Saturday class turns into a chore you do on autopilot, the same cleaning with no new challenge. Ask the restorer to give you a harder movement."
+        },
+        "both": {
+          "en": "The clock sits in pieces in a drawer and the weekdays feel greyer. Open the drawer this Saturday and clean one wheel, nothing more."
+        }
+      },
+      "jungian": {
+        "en": "Compensation is the way the psyche balances a one-sided life. A job built entirely on safety and rules calls up its counterweight: absorbed, patient handwork where you are a beginner again. Following that pull, rather than dismissing it as a hobby, keeps the secure part of you from hardening into someone who has stopped learning."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "pents04",
+      "title": {
+        "en": "A starter nobody else may feed"
+      },
+      "keywords": {
+        "en": [
+          "Years perfecting one loaf",
+          "Pride in a craft",
+          "An eager apprentice",
+          "Skill hoarded out of fear"
+        ]
+      },
+      "summary": {
+        "en": "Over six years at the bakery you have perfected its rye loaf, adjusting hydration and timing until regulars queue for it before opening. This year the owner hires an apprentice and asks you to teach her the loaf. Instead you take the starter home each night, do the shaping when she is on break, and tell the owner she is not ready."
+      },
+      "negative": {
+        "en": "Guarding the secret can make you petty and isolated, and the owner will eventually notice that the bakery's best loaf depends on one worried person."
+      },
+      "advice": {
+        "en": "Teach the apprentice one stage of the loaf each week, starting with feeding the starter, and let her mistakes happen while you watch."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your craft has gone stale; you have made the same loaf without curiosity for a year. Let the apprentice's questions freshen it up."
+        },
+        "second": {
+          "en": "The hoarding is less about control than fear of being replaceable. Ask the owner directly what your role will be once the apprentice is trained."
+        },
+        "both": {
+          "en": "You go through the motions and keep the starter to yourself, and the bread gets duller. One shared bake with the apprentice would remind you why you loved it."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of yourself you prefer not to see. Behind your pride in the loaf sits envy of a younger person who might do it better, and fear of being worth less once she can. Admitting that envy, privately, is enough to stop it running the bakery; then teaching becomes a way of passing on what you love."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups06",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups06",
+      "second": "swords05",
+      "title": {
+        "en": "Reunion, old rivalry reopened"
+      },
+      "keywords": {
+        "en": [
+          "Old rivalries revived",
+          "A petty win",
+          "Nostalgia turning sour",
+          "Learning from the past"
+        ]
+      },
+      "summary": {
+        "en": "You organise the twenty-year school reunion hoping to relive the good times. Within an hour you are arguing with your old rival about who really ran the school paper, and when you finally win the point, the people around you go quiet and drift towards the bar."
+      },
+      "negative": {
+        "en": "Fighting yesterday's battles can cost you today's friendships. A win over something that ended twenty years ago leaves you more alone than before."
+      },
+      "advice": {
+        "en": "Seek out the rival before the night ends, laugh at how little it matters now, and ask what they are doing these days."
+      },
+      "reversed": {
+        "first": {
+          "en": "Those school years were never golden, and you arrive braced for a fight. Notice that before the first drink."
+        },
+        "second": {
+          "en": "You lose the argument and replay it for days. Let the defeat stay small, and stop rehearsing comebacks in the shower."
+        },
+        "both": {
+          "en": "The reunion fizzles, and the old grudge stays in the background unspoken. A friendly message to the rival afterwards would close it more cleanly than silence."
+        }
+      },
+      "jungian": {
+        "en": "Old rivalries often carry a projection: the rival held qualities you could not stand in yourself, ambition perhaps, or showing off. Meeting again reactivates the old split. You win nothing by beating them; you gain something when you recognise the trait as partly yours and let them be ordinary."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "cups06",
+      "title": {
+        "en": "After the defeat, old toys"
+      },
+      "keywords": {
+        "en": [
+          "Defeat seeking comfort",
+          "Childhood hobby as refuge",
+          "Retreat from conflict",
+          "Regaining your footing"
+        ]
+      },
+      "summary": {
+        "en": "After a bruising year, you lose the vote at the residents' association you have chaired since it began, and a newcomer takes over. You box up the minutes and spend your weekends rebuilding your childhood model railway in the spare room, soldering tiny lamps while the arguments fade."
+      },
+      "negative": {
+        "en": "Comfort can become a hiding place from the lesson. If you never look at what went wrong in the meetings, you will repeat it in the next group you join."
+      },
+      "advice": {
+        "en": "Enjoy the railway, and once the sting has eased, write down honestly what you would do differently as chair."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have not accepted the defeat, and the hobby is where you plot a comeback. Let the anger cool before you decide anything."
+        },
+        "second": {
+          "en": "The hobby does not comfort you; it reminds you of a lonely childhood. Look for company, perhaps a local modelling club."
+        },
+        "both": {
+          "en": "You withdraw from the residents' group and from the spare room too, and the weekends go grey. Invite one neighbour round to see the layout."
+        }
+      },
+      "jungian": {
+        "en": "Defeat wounds the ego's picture of itself as competent and in charge. The psyche answers with a regression to a time when making things was enough. Used well, it restores you: the child's absorbed hands remind the adult that worth does not depend on winning votes."
+      }
+    }
+  ]
+}

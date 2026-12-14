@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "pents08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents08",
+      "title": {
+        "en": "Friends learning a craft together"
+      },
+      "keywords": {
+        "en": [
+          "Shared learning",
+          "Diligence",
+          "Group joy",
+          "Skill grows together"
+        ]
+      },
+      "summary": {
+        "en": "Five friends sign up together for a year-long course in upholstery, meeting every Thursday evening in a draughty room above a print shop. By summer each of you has re-covered three chairs, and you hold an exhibition in the café downstairs."
+      },
+      "negative": {
+        "en": "Learning together can turn competitive. If one of you is much more skilled, the others may feel discouraged."
+      },
+      "advice": {
+        "en": "Celebrate each person's progress at the exhibition, not only the most polished chair."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group's fun has sometimes replaced practice, and the work is uneven. Commit to one serious chair each."
+        },
+        "second": {
+          "en": "The routine becomes tedious and the joy fades. Take a break and come back to it."
+        },
+        "both": {
+          "en": "The course lapses and the group drifts. Meet once more to finish one chair together."
+        }
+      },
+      "jungian": {
+        "en": "Learning a craft together combines two goods: the satisfaction of skill and the pleasure of company. The psyche grows through steady effort, and sharing that effort makes it lighter. The exhibition marks a shared achievement, proof that five people kept turning up on cold Thursdays long after the novelty wore off."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "cups03",
+      "title": {
+        "en": "Diligent work finds a crowd"
+      },
+      "keywords": {
+        "en": [
+          "Dedication",
+          "Recognition",
+          "Community",
+          "Celebrating craft"
+        ]
+      },
+      "summary": {
+        "en": "You have been restoring old sewing machines alone in your spare room for years. This spring you join a community sewing workshop, and within months you are teaching teenagers how to thread a bobbin and fix a jammed foot. At the summer fair, the workshop's stall is the busiest on the green."
+      },
+      "negative": {
+        "en": "A skilled worker can take over a group. If you correct every repair, the teenagers may stop coming."
+      },
+      "advice": {
+        "en": "Let the teenagers learn from their mistakes, and praise what they get right."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your perfectionism has kept you working alone. Let the group's mess be part of the fun."
+        },
+        "second": {
+          "en": "The workshop is lively but chaotic, with tools vanishing every week. Suggest a simple system for putting them back."
+        },
+        "both": {
+          "en": "You stay in your spare room and the workshop never knows you exist. Go to one session this month."
+        }
+      },
+      "jungian": {
+        "en": "Skill developed alone can flourish when shared. The psyche finds new meaning in teaching, because explaining a craft shows you how much you know. A community workshop turns private craft into a shared gift, and the teenagers who learn from you carry it on in ways you will never see."
+      }
+    }
+  ]
+}

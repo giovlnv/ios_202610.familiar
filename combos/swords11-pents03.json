@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords11",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords11",
+      "second": "pents03",
+      "title": {
+        "en": "A sketch the team builds"
+      },
+      "keywords": {
+        "en": [
+          "A sharp new idea",
+          "Needing other skills",
+          "Building it together",
+          "Credit shared"
+        ]
+      },
+      "summary": {
+        "en": "Volunteering at the lifeboat station, you notice the crew lose minutes untangling lines before every launch, and you sketch a rack that would keep them sorted. On paper it fixes nothing. The station's retired welder and a sailmaker take it up, argue over your measurements, and by summer the rack is built, with your sketch pinned beside it."
+      },
+      "negative": {
+        "en": "Someone with the idea can stand outside the making, correcting the welder and waiting for credit, until the team builds round you instead of with you."
+      },
+      "advice": {
+        "en": "Hand your sketch over with the measurements marked as guesses, and turn up for the build with your own gloves."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your idea was less new than you thought; the crew rigged something similar years ago and it rusted. Ask what went wrong before you redraw it."
+        },
+        "second": {
+          "en": "The team takes the idea and leaves you out of the build, and you sulk on the slipway. Ask for a job, however small."
+        },
+        "both": {
+          "en": "The sketch stays in your coat pocket and nobody else hears of it. Show it to one crew member after the next training night."
+        }
+      },
+      "jungian": {
+        "en": "Individuation never happens in isolation; a person becomes themselves partly through a shared task. Your sketch is the alert mind offering what it sees, and the welder's arguments are the world answering back in steel. Letting others reshape your idea costs a little pride and gives it a body, and it finds you a place in the crew that watching from the shore never did."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "swords11",
+      "title": {
+        "en": "Fresh eyes on a shared budget"
+      },
+      "keywords": {
+        "en": [
+          "Shared craft",
+          "A project in trouble",
+          "Fresh eyes",
+          "An honest report"
+        ]
+      },
+      "summary": {
+        "en": "You and two partners run a small firm building television sets, and your set for a new quiz show is over budget by forty thousand pounds. Nobody can see where. You hire a sharp graduate for a month to go through every line, and she returns with a list of three costly details nobody questioned."
+      },
+      "negative": {
+        "en": "Fresh eyes can bring an uncomfortable truth, and a team that loves its design may resent the scout who brings it."
+      },
+      "advice": {
+        "en": "Share her report with both partners before anyone defends a detail, and decide together which of the three to change."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your teamwork was weaker than you thought; each partner owned a part and nobody looked at the whole. Meet weekly over the full drawings."
+        },
+        "second": {
+          "en": "The report arrives but you bury it, unwilling to tell the partners. Show it to them before the client finds it."
+        },
+        "both": {
+          "en": "The design stays over budget and the review never starts. Ask one outsider to look at the costs this month."
+        }
+      },
+      "jungian": {
+        "en": "A group develops a shadow just as a person does: shared blind spots that nobody inside can see. Three costly details survived every meeting because each partner assumed another had questioned them. The graduate's report is that collective shadow brought into daylight by an outsider. Welcoming her findings, rather than defending the drawings, lets the shared work become better than any one of you could make it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups14",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups14",
+      "second": "swords11",
+      "title": {
+        "en": "Calm host, sharp new eyes"
+      },
+      "keywords": {
+        "en": [
+          "Patient coordinator",
+          "A watchful newcomer",
+          "Questions welcomed",
+          "Fresh scrutiny"
+        ]
+      },
+      "summary": {
+        "en": "You coordinate volunteers at a food bank and pride yourself on a warm, unhurried welcome. A new volunteer fresh from university starts asking awkward questions: why do Saturday donations go unrecorded, and who checks the dates? Instead of bristling, you welcome the questions and ask the newcomer to redesign the stock sheet."
+      },
+      "negative": {
+        "en": "Your openness can turn into letting someone else's vigilance run the place. If every habit is questioned at once, older volunteers feel accused and start drifting away."
+      },
+      "advice": {
+        "en": "Agree with the newcomer on one change to test for a month, and introduce it at the next volunteers' meeting yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "The calm welcome hides a wish to avoid trouble, and the unrecorded donations were something you already suspected. Say so at the next meeting, and own your part in letting it slide."
+        },
+        "second": {
+          "en": "The newcomer's questions turn into suspicion of everyone, and the atmosphere sours. Ask them to bring concerns to you privately first, with the evidence, before raising them in front of others."
+        },
+        "both": {
+          "en": "The questions stop, the newcomer quietly drops out, and the stock sheet stays as it was. Inviting them back for a short chat about what they noticed would keep what was useful."
+        }
+      },
+      "jungian": {
+        "en": "A calm leader can grow so settled that nothing gets examined. The newcomer stands for an inquisitive part of you that has gone quiet, the attention that checks how things actually run. Integration, taking a neglected side back into the whole personality, means welcoming that attention without letting it rule, so it becomes a tool in the hands of someone who cares about the place."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "cups14",
+      "title": {
+        "en": "Wary newcomer finds ease"
+      },
+      "keywords": {
+        "en": [
+          "Watchful beginner",
+          "Suspicion at the club",
+          "Settling in",
+          "Trust earned"
+        ]
+      },
+      "summary": {
+        "en": "When you join a chess club in your new town, you study every member as if they were opponents, noticing who sits together and who ignores you. For weeks you say little and leave early. Then a veteran player asks you to help run the junior session, and you find yourself relaxing, teaching ten-year-olds openings and laughing at their blunders."
+      },
+      "negative": {
+        "en": "The watchfulness can return the moment anyone criticises you. If you take one sharp comment after a game as proof the club is against you, you will quit before you have properly arrived."
+      },
+      "advice": {
+        "en": "Commit to staying for the full evening for the next four club nights, and ask one member for a friendly game each time."
+      },
+      "reversed": {
+        "first": {
+          "en": "The suspicion was really fear of not being good enough, and you have avoided playing rated games. Enter one league match this month and accept whatever result comes."
+        },
+        "second": {
+          "en": "You relax, but too much, and start agreeing to every job the club needs doing. Pick the junior session as your one role and say no to the next request politely."
+        },
+        "both": {
+          "en": "You stop going after a month, unsure whether anyone noticed, and the club drifts out of your week. Emailing the secretary to ask about the junior session would give you a reason to go back."
+        }
+      },
+      "jungian": {
+        "en": "Arriving somewhere new wakes the watchful part of the mind, the one that reads faces for danger. Introversion, a turning of attention towards the inner world, can protect you but also isolate you if it never relaxes. Teaching children turns the attention outwards again, and in that shift the calm of belonging begins."
+      }
+    }
+  ]
+}

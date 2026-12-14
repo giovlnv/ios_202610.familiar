@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents04",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents04",
+      "second": "pents10",
+      "title": {
+        "en": "Pooling savings for three generations"
+      },
+      "keywords": {
+        "en": [
+          "Money saved alone",
+          "A sister's proposal",
+          "One roof for the family",
+          "Security that becomes shared"
+        ]
+      },
+      "summary": {
+        "en": "You have saved carefully for fifteen years, alone, for a home that would be yours and nobody else's. Then your sister suggests pooling both deposits to buy a large house where her children and your mother could also live. After weeks of doubt you agree, and by spring three generations share a kitchen table, with a written agreement about who owns which share."
+      },
+      "negative": {
+        "en": "Old habits of control can make you police every shared expense, so the family house becomes a place of quiet ledgers instead of company."
+      },
+      "advice": {
+        "en": "Get the ownership agreement done properly with a solicitor, then let go of the small sums and enjoy the shared meals."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your savings were less a plan than a wall, and you are not sure you know how to share. Say so to your sister before you sign."
+        },
+        "second": {
+          "en": "The house is bought, but everyone retreats to their own rooms and the family never quite gathers. Start one shared meal a week and keep it."
+        },
+        "both": {
+          "en": "You hesitate and the joint purchase drifts, while your own savings sit unused. Ask your sister for one more honest conversation about what each of you fears."
+        }
+      },
+      "jungian": {
+        "en": "Fifteen years of saving alone kept you sharply separate. The shared house pulls the other way, towards participation mystique, an unspoken merging with family in which your money, your mother's routines and the children's noise start to feel like one thing. The written agreement keeps your outline, and with it you can belong to the household without dissolving into it."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "pents04",
+      "title": {
+        "en": "Quarrels over the cottage calendar"
+      },
+      "keywords": {
+        "en": [
+          "A cottage left to cousins",
+          "Shared inheritance",
+          "Fights over August",
+          "Legacy turned into rivalry"
+        ]
+      },
+      "summary": {
+        "en": "Your grandparents left their Welsh holiday cottage to the six cousins jointly, with a note hoping the family would keep gathering there. Three years on, the group chat is mostly about the booking calendar. You have started reserving August a year ahead and checking who left the heating on, and two cousins have stopped going altogether."
+      },
+      "negative": {
+        "en": "An inheritance can turn into a contest of small rules, and while each cousin guards their weeks, the family the cottage was meant to gather drifts apart."
+      },
+      "advice": {
+        "en": "Propose one weekend a year when all the cousins go together, and hand the booking calendar to a rota rather than to yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "The cottage was never as unifying as the note hoped; the family was already split before the will. Accept that and aim for fairness, not closeness."
+        },
+        "second": {
+          "en": "You stop competing for August and go the other way, refusing to use the cottage at all. Book an ordinary week and simply enjoy it."
+        },
+        "both": {
+          "en": "The calendar fights die down only because nobody visits, and the cottage gets damp. Suggest selling, or a family meeting about keeping it; either would end the stalemate."
+        }
+      },
+      "jungian": {
+        "en": "A family complex is a cluster of old feeling about who was favoured and who was overlooked, and an inheritance stirs it up fast. The quarrels about August are rarely about August. Recognising which childhood hurt each booking touches in you lets you argue less about dates and more honestly about what you want from your cousins."
+      }
+    }
+  ]
+}

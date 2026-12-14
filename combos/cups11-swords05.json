@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups11",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups11",
+      "second": "swords05",
+      "title": {
+        "en": "A shy poem, a cruel reply"
+      },
+      "keywords": {
+        "en": [
+          "Sharing something tender",
+          "Mockery online",
+          "Striking back",
+          "A hollow win"
+        ]
+      },
+      "summary": {
+        "en": "You post a poem you have worked on for months to an online writing forum, the first thing you have ever shared. Two regulars pick it apart with smug jokes. Stung, you answer with a reply so cutting that it silences them both, and for an evening you feel triumphant, then queasy with the sense that you have become exactly what hurt you."
+      },
+      "negative": {
+        "en": "The win can teach you that sharing is dangerous and sharpness is safe, so you stop showing tender work and keep only the sarcastic voice."
+      },
+      "advice": {
+        "en": "Take the cruel reply down, say one calm line about how feedback could be kinder, and keep posting your own work."
+      },
+      "reversed": {
+        "first": {
+          "en": "You posted the poem on an impulse, half hoping to be rescued by praise, and the mockery hit an old sore spot. Share your next piece with one trusted reader before posting it to strangers."
+        },
+        "second": {
+          "en": "You hold back the retort, but you write it over and over in your head, rehearsing revenge for days. Write it out once on paper, read it, and throw it away; then go back to the poem."
+        },
+        "both": {
+          "en": "You delete the poem, say nothing and quietly stop writing. Find a smaller, kinder group, perhaps a local writers' evening, and read one short piece aloud there before deciding you are finished with poetry."
+        }
+      },
+      "jungian": {
+        "en": "The cutting reply comes from your shadow, the part of you that can be cruel and that you prefer not to know about. When it bursts out in self-defence, it feels like strength. Recognising it as yours, rather than as a justified response, lets you keep its sharpness for editing your poems while declining to use it on people."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "cups11",
+      "title": {
+        "en": "Winning stops feeling good"
+      },
+      "keywords": {
+        "en": [
+          "An argument won",
+          "A colleague humiliated",
+          "Regret surfacing",
+          "The urge to make amends"
+        ]
+      },
+      "summary": {
+        "en": "In Monday's project meeting you take apart a colleague's proposal point by point in front of the director, and you are right on every detail. Your plan wins. On the way home you keep seeing their face as they gathered their papers, and by evening you are drafting a message, unsure whether it is an apology or an explanation."
+      },
+      "negative": {
+        "en": "The impulse to make amends can come out as a muddled, over-emotional message that makes your colleague relive the meeting rather than helping them move past it."
+      },
+      "advice": {
+        "en": "Wait until morning, then speak to your colleague in person: acknowledge how the meeting went and ask for their help on one part of the plan."
+      },
+      "reversed": {
+        "first": {
+          "en": "You won the argument but you are not sure the plan was better; you were proving a point about who has authority in the team. Admit that to yourself before deciding what to say to your colleague."
+        },
+        "second": {
+          "en": "The tender impulse fades by Tuesday and you tell yourself the colleague will get over it. Notice how the team treats you over the next fortnight; the cost of that meeting will show up there."
+        },
+        "both": {
+          "en": "You stay proud and slightly ashamed, and the colleague stays quiet and slightly bitter. Invite them for a coffee with no agenda; small human contact often heals more than a formal apology."
+        }
+      },
+      "jungian": {
+        "en": "Someone whose strength is clear thinking usually has feeling as the inferior function, the slow and clumsy one that arrives late and unbidden. That is why the regret arrives on the way home and not in the meeting. Learn to listen to it before you act, not only afterwards, and your clarity will stop leaving people behind."
+      }
+    }
+  ]
+}

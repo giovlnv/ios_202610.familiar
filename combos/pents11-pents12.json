@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents11",
+    "pents12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents11",
+      "second": "pents12",
+      "title": {
+        "en": "Eager start, steady road"
+      },
+      "keywords": {
+        "en": [
+          "A new skill",
+          "Practice made routine",
+          "Patience over flash",
+          "Slowly getting good"
+        ]
+      },
+      "summary": {
+        "en": "You start learning bricklaying at night school, thrilled by every course you lay. Soon the thrill fades and the practice becomes routine: the same practice walls, the same exercises, week after week. You keep going, and by spring you are confident enough to build a low wall for your neighbour's front yard."
+      },
+      "negative": {
+        "en": "Routine can kill the joy that made you start, so that you finish the course and never lay another brick."
+      },
+      "advice": {
+        "en": "Set yourself one small project each month, and keep a photo record of every wall you build."
+      },
+      "reversed": {
+        "first": {
+          "en": "The enthusiasm was more fantasy than commitment, and the routine exposes that. Decide whether you want the skill or only the idea of it."
+        },
+        "second": {
+          "en": "Routine hardens into rigidity: you lay stretcher bond the way you were taught and refuse every pattern the tutor suggests. Ask to try the herringbone panel at the end of term, even if it comes out crooked."
+        },
+        "both": {
+          "en": "Careless at the start and heavy-footed now, you skip classes, the trowel rusts and the skill fades. Go back for one session, lay one course, and ask the tutor what to practise at home."
+        }
+      },
+      "jungian": {
+        "en": "Your beginner's delight is the puer, the part of the psyche that lives for first times and resents repetition. Week after week of practice walls is its test: it either learns to love a slow craft or goes looking for the next thrill. When it stays, enthusiasm turns into a discipline that keeps its spark, so notice at the next class whether you came for the wall or for the feeling of starting."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "pents11",
+      "title": {
+        "en": "Steady worker, new spark"
+      },
+      "keywords": {
+        "en": [
+          "Years of routine",
+          "A fresh interest",
+          "Learning again",
+          "Curiosity at your desk"
+        ]
+      },
+      "summary": {
+        "en": "Fifteen years in payroll have made you steady and reliable. When the company brings in new software, you volunteer to learn it first, and to your surprise you love the puzzle of it. You start reading manuals at lunch and teaching colleagues, rediscovering a curiosity you thought you had lost."
+      },
+      "negative": {
+        "en": "New interest can make you neglect your core duties, and colleagues may resent your sudden enthusiasm if it means extra work for them."
+      },
+      "advice": {
+        "en": "Keep your regular tasks on schedule, and set aside one hour a week for exploring the new system."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are known as the reliable one, and you are afraid of being seen not knowing something. Volunteer anyway, and let colleagues watch you make mistakes with the new system for a fortnight."
+        },
+        "second": {
+          "en": "The new interest stays immature: you spend more time playing with dashboards than solving the problems the software was bought for. Pick one real task, the month-end report, and make it work."
+        },
+        "both": {
+          "en": "Stuck in old habits and dismissive of anything new, you ignore the system and complain about it at lunch. Ask the colleague who likes it to show you one feature, and use it the next day."
+        }
+      },
+      "jungian": {
+        "en": "Intuition, the function that sees possibilities rather than facts, has been your inferior function, the side least used, through fifteen years of exact payroll figures. A new system lets it in through the side door: you start guessing what the software could do before the manual says so. It arrives clumsy and playful, which is why you love it, and it needs your old reliability beside it so other people's wages stay right."
+      }
+    }
+  ]
+}

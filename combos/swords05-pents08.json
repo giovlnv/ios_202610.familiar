@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords05",
+    "pents08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords05",
+      "second": "pents08",
+      "title": {
+        "en": "Beaten, then back to practice"
+      },
+      "keywords": {
+        "en": [
+          "A barista championship",
+          "A heavy defeat",
+          "Every shot dialled in",
+          "Patient craft"
+        ]
+      },
+      "summary": {
+        "en": "You were beaten badly at the regional barista championship, scoring last in the milk round. The next week you are back at your café, practising for an hour every morning before opening, shot by shot. By spring your latte art is the best you have made, and you are no longer doing it to win."
+      },
+      "negative": {
+        "en": "Practice after defeat can become a way to punish yourself. If every morning is a test you might fail, the joy of the craft will go."
+      },
+      "advice": {
+        "en": "Keep the morning practice, but make one drink a week purely for fun, with no judging."
+      },
+      "reversed": {
+        "first": {
+          "en": "One judge marked you harshly and the score was not entirely fair. Let that go, and practise for the coffee rather than the judges."
+        },
+        "second": {
+          "en": "You practise but slip into routine, making the same drink without improving. Change one variable each week."
+        },
+        "both": {
+          "en": "The loss still rankles, the routine bores you, and by summer the morning practice has quietly stopped. Enter a small local latte-art evening, purely for the fun of it."
+        }
+      },
+      "jungian": {
+        "en": "Defeat can turn a person back towards the craft itself. The early mornings are an introversion of libido, interest drawn back from the outside world into your own hands: the attention that went to judges and scores now goes to the milk and the cup. Practised for its own sake, the craft becomes yours again rather than the panel's."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "swords05",
+      "title": {
+        "en": "A perfectionist's sharp tongue"
+      },
+      "keywords": {
+        "en": [
+          "A careful print studio",
+          "An apprentice's mistakes",
+          "Cruel words",
+          "A lesson in teaching"
+        ]
+      },
+      "summary": {
+        "en": "You run a small letterpress print studio where every detail matters, and you are proud of the work. Your apprentice smudges a wedding order, and you tear into him in front of the client. You are right about the smudge, and wrong about everything else."
+      },
+      "negative": {
+        "en": "Perfectionism used as a weapon can drive away the people who could carry on your craft. If you keep correcting by humiliation, your apprentice will leave."
+      },
+      "advice": {
+        "en": "Apologise to your apprentice privately, then show him how you would fix the smudge, step by step."
+      },
+      "reversed": {
+        "first": {
+          "en": "The apprentice's mistake was partly your fault; you rushed him. Own that before you correct him."
+        },
+        "second": {
+          "en": "You hold back the anger but turn cold, and the apprentice feels it anyway. Talk to him warmly about the mistake."
+        },
+        "both": {
+          "en": "The studio grows tense and the work suffers. Take the apprentice out for lunch and talk about what you both love about printing."
+        }
+      },
+      "jungian": {
+        "en": "Careful craft can harden into perfectionism, and perfectionism can turn cruel when someone else makes the mistake. What is hidden here is the contempt for errors you would never forgive in yourself, aimed at a young man who is still learning. Showing him the fix step by step is how the craft gets passed on without the cruelty."
+      }
+    }
+  ]
+}

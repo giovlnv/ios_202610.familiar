@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups09",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups09",
+      "second": "pents11",
+      "title": {
+        "en": "Comfort that turns curious"
+      },
+      "keywords": {
+        "en": [
+          "A settled life",
+          "A new fascination",
+          "Learning for joy",
+          "Beginner's eyes"
+        ]
+      },
+      "summary": {
+        "en": "Your life is pleasantly settled, the mortgage nearly paid and the weekends your own. One clear night on holiday, a stranger lets you look at Saturn through a telescope, and something wakes up in you. Back home you join the local astronomy society, borrow a battered telescope and spend cold evenings behind the village hall, fascinated."
+      },
+      "negative": {
+        "en": "Easy money and new enthusiasm can lead to overspending. You buy a costly telescope before you know what you need, and it gathers dust in the hall cupboard."
+      },
+      "advice": {
+        "en": "Borrow equipment for the first six months and learn from the society's members before you buy anything."
+      },
+      "reversed": {
+        "first": {
+          "en": "The settled life had become dull, and the new interest carries the hope that it will rescue everything. Enjoy it for what it is."
+        },
+        "second": {
+          "en": "You are fascinated but hold back, telling yourself you are too old or not clever enough. Ask one simple question at the next meeting."
+        },
+        "both": {
+          "en": "The curiosity fades into comfortable evenings in front of the television. One night out under the sky with a friend would show you whether the spark is still there."
+        }
+      },
+      "jungian": {
+        "en": "A fulfilled life leaves the psyche free to wonder, and fascination is often how the unconscious points to new growth. Saturn through the lens has a numinous quality, a sense of awe that seems larger than its object. Taking it seriously, with patient study, lets the awe become knowledge without losing its wonder."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "cups09",
+      "title": {
+        "en": "Learning that turns sweet"
+      },
+      "keywords": {
+        "en": [
+          "A curious apprentice",
+          "Careful study",
+          "First success",
+          "Simple satisfaction"
+        ]
+      },
+      "summary": {
+        "en": "For two years you study beekeeping with the local association, reading every manual, asking endless questions and nervously inspecting a single hive in your back yard. In August you take off the first frames and spin out fourteen jars of honey. Handing them to friends with labels you designed, you feel a simple, solid satisfaction at what curiosity has made."
+      },
+      "negative": {
+        "en": "Early success can make the apprentice overconfident. You might add three more hives next spring before you know how to handle problems in one."
+      },
+      "advice": {
+        "en": "Keep to one hive for another year, write down what you learnt this season, and give a jar to the keeper who taught you."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your study was more anxious than curious, and you nearly gave up after the first sting. Let the success settle the nerves."
+        },
+        "second": {
+          "en": "You have honey but cannot enjoy it, worried it is not good enough to give away. Taste it with a friend and trust their face."
+        },
+        "both": {
+          "en": "The hive is neglected and the manuals unread, and the hobby stalls. Asking the association for one shared inspection would bring the interest back."
+        }
+      },
+      "jungian": {
+        "en": "The puer in you, the part that loves beginnings and hates being tied down, usually hops from one hobby to the next, but here it is at its best: eager, open and willing to learn slowly. When that patient curiosity produces something you can hold, a jar of your own honey, the young part of you discovers that commitment can be as rewarding as novelty."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands08",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands08",
+      "second": "swords05",
+      "title": {
+        "en": "A fast win, a cold office"
+      },
+      "keywords": {
+        "en": [
+          "Pitch rushed in four days",
+          "Credit taken in haste",
+          "A win that costs the team",
+          "Learning before the next bid"
+        ]
+      },
+      "summary": {
+        "en": "The practice has four days to pitch for a library extension, and you work at full tilt, pulling everything together by Thursday night. In the rush you present Hana's elevation drawings as your own, and the client says yes. The office goes quiet around you, and the win starts to feel like a loss."
+      },
+      "negative": {
+        "en": "Speed gives you an excuse for shortcuts you would never take on a slow week. If you defend the win instead of the people who made it, colleagues stop bringing you their best work."
+      },
+      "advice": {
+        "en": "Tell the client and the team, this week, whose drawings they were. Then go through the pitch with Hana and agree how credit is shared on the next one."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pitch drags instead of racing, and the defeat comes from slowness: the deadline passes with half the drawings unfinished. Look at what held the work up rather than at who to blame."
+        },
+        "second": {
+          "en": "The rushed win stings inside rather than in the office. Nobody says anything, but you keep replaying the meeting on the way home; that private discomfort is the lesson trying to land, so say it out loud."
+        },
+        "both": {
+          "en": "The bid stalls and the unease stays unspoken: no win, no loss, just a tense team waiting for the next deadline. Book an hour with Hana before the next brief and agree who leads which part."
+        }
+      },
+      "jungian": {
+        "en": "The shadow is the part of yourself you would rather not know, often the very thing you criticise in others. You have always disliked colleagues who grab credit, and under pressure you did it yourself. Owning that, out loud and without long self-punishment, turns an empty win into something you can learn from and keeps the shadow from running the next deadline."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "wands08",
+      "title": {
+        "en": "The flop that taught the set"
+      },
+      "keywords": {
+        "en": [
+          "A set that died in silence",
+          "Replaying the worst minute",
+          "Rewritten jokes, three bookings",
+          "Back on stage quickly"
+        ]
+      },
+      "summary": {
+        "en": "Your first stand-up set at the Crown died in silence, and for six weeks you have replayed the worst minute on every bus ride. Then you finally listen to the recording, hear that the jokes worked and the pacing did not, and rewrite. Callum, the compère, gives you a slot, then two more, and the new set lands."
+      },
+      "negative": {
+        "en": "The defeat can become a story you tell about yourself, and the rush back onto the stage can be a way to drown it out. If you go up again without having learnt why it failed, the second flop hurts twice."
+      },
+      "advice": {
+        "en": "Listen to the recording once with a notebook and list three concrete changes. Then ask Callum for one slot, not five, and test those changes there."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old flop is not quite digested, so you rush the comeback on bravado. You book three nights in a week to prove a point; slow down enough to fix the pacing first."
+        },
+        "second": {
+          "en": "You understand what went wrong, but the next step keeps not happening: no reply from the venue, a slot moved twice. The lesson is ready, so send the email again and ask other clubs too."
+        },
+        "both": {
+          "en": "The failure is filed away and the stage stays empty. You tell friends you are taking a break, when really you are avoiding the recording. Play the first two minutes of it this week, with a friend in the room."
+        }
+      },
+      "jungian": {
+        "en": "Negative inflation is the ego swelling with failure instead of success: you become, in your own eyes, the worst comic who ever lived. That grand misery is still all about you, and it keeps you off the stage. When you finally hear an ordinary beginner with good material and poor timing, you shrink back to size, and the bookings follow."
+      }
+    }
+  ]
+}

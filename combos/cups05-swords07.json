@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups05",
+    "swords07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups05",
+      "second": "swords07",
+      "title": {
+        "en": "A loss hidden and chased"
+      },
+      "keywords": {
+        "en": [
+          "Shame after a loss",
+          "Secret attempts to recover",
+          "Acting alone",
+          "A plan that isolates"
+        ]
+      },
+      "summary": {
+        "en": "You lose four thousand pounds of savings on an investment a colleague recommended. Ashamed, you say nothing to your partner and open a second account to win it back quietly with riskier trades. Each evening you check the figures alone, carrying both the loss and the secret."
+      },
+      "negative": {
+        "en": "Secrecy compounds the loss: every new trade raises the stakes, and the hiding damages trust more than the money ever could."
+      },
+      "advice": {
+        "en": "Tell your partner what happened, with the figures in front of you both. Then make one plan together for the savings, and close the second account."
+      },
+      "reversed": {
+        "first": {
+          "en": "Shame inflated a loss smaller than you think, until hiding felt necessary. Look at the actual figure in daylight; it is survivable."
+        },
+        "second": {
+          "en": "The secret plan falls apart and you are found out before you chose to tell. Use it as the moment for honesty rather than defence."
+        },
+        "both": {
+          "en": "You stop trading but keep the secret, and the matter festers. One honest conversation, even a clumsy one, would take its power away."
+        }
+      },
+      "jungian": {
+        "en": "After a loss, the wish to undo it in secret can become inflation, the ego swelling until it thinks it can outwit what has just beaten it. It feels like cleverness and is really pride in disguise. Bringing the matter to your partner returns you to human size, where mistakes can be shared and repaired."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "cups05",
+      "title": {
+        "en": "A clever move, a friend lost"
+      },
+      "keywords": {
+        "en": [
+          "Quiet scheming",
+          "Success with a cost",
+          "A broken friendship",
+          "Regret for the method"
+        ]
+      },
+      "summary": {
+        "en": "Setting up as a freelance designer, you quietly contact three clients from the studio you are leaving, before your notice period ends. The plan works and the clients follow you. Then your old boss, a friend for ten years, finds out from one of them, and the silence that follows feels like a far bigger loss than any contract."
+      },
+      "negative": {
+        "en": "You defend the move to yourself with business logic and never face the hurt you caused, so the regret sets into hardness."
+      },
+      "advice": {
+        "en": "Write to your old boss, admit plainly what you did, and say you are sorry without justifying it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The plan was half-hearted and clumsy, and people saw it early. Own it openly now rather than tidying the story."
+        },
+        "second": {
+          "en": "You feel little regret and tell yourself that this is how business works, yet you avoid any place your old boss might be. That avoidance is the regret."
+        },
+        "both": {
+          "en": "The whole episode is buried, and you never mention the studio again. A short, honest message would let you both stop pretending."
+        }
+      },
+      "jungian": {
+        "en": "There is a difference between moral rules learnt from outside and conscience as an inner voice that speaks even when the rules allow something. The plan was within the rules of business, yet the inner voice objected, and the grief you feel is that voice. Listening to it is how you build a working life you can respect."
+      }
+    }
+  ]
+}

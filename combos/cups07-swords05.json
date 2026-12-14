@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups07",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups07",
+      "second": "swords05",
+      "title": {
+        "en": "Fantasies that end in a squabble"
+      },
+      "keywords": {
+        "en": [
+          "Competing wishes",
+          "A win that costs",
+          "Lessons in choosing",
+          "Pride"
+        ]
+      },
+      "summary": {
+        "en": "Your housing co-op has money for one improvement, and everyone has fallen for a different idea: solar panels, a shared workshop, a rooftop terrace. You campaign hard for the terrace and win the vote by two. The terrace gets built, but three neighbours stop greeting you on the stairs."
+      },
+      "negative": {
+        "en": "Winning the argument for your dream can cost the goodwill that would have made it enjoyable. You may end up sitting on the terrace alone."
+      },
+      "advice": {
+        "en": "Invite the neighbours who lost the vote to help plan how the terrace is used, and ask what part of their idea could still happen."
+      },
+      "reversed": {
+        "first": {
+          "en": "The dream you fought for was never clear even to you; you mostly wanted to win. Look at what you actually wanted underneath."
+        },
+        "second": {
+          "en": "You lose the vote and cannot let it go, replaying the meeting for weeks. Ask what the loss can teach you about how you argue."
+        },
+        "both": {
+          "en": "The quarrel goes underground and no improvement is made at all. One honest meeting with a neutral chair would clear the air."
+        }
+      },
+      "jungian": {
+        "en": "When several people project their wishes onto one shared resource, the result is often a contest of egos rather than a choice. The shadow, the side of yourself you would rather not see, shows up in the pleasure of beating the neighbours. Admitting that pleasure, rather than denying it, is how you repair the relationships it damaged."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "cups07",
+      "title": {
+        "en": "After defeat, the daydreams"
+      },
+      "keywords": {
+        "en": [
+          "A bruising loss",
+          "Escape into fantasy",
+          "Wounded pride",
+          "Choosing again"
+        ]
+      },
+      "summary": {
+        "en": "You lose a bitter argument with your business partner and they buy you out on poor terms. Afterwards you spend evenings imagining revenge, success, a rival company that crushes theirs. The fantasies feel good for an hour and then leave you more tired than before."
+      },
+      "negative": {
+        "en": "Fantasies of revenge can eat months you need for rebuilding. If you shape your next plan to prove them wrong, it will not really be yours."
+      },
+      "advice": {
+        "en": "Write down what you learnt from the partnership, then choose your next project by what you enjoy, not by what would sting them most."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat is smaller than it feels, and you are dramatising it. Talk it over with someone who was not involved."
+        },
+        "second": {
+          "en": "Convinced you will lose again, you stop dreaming entirely. Let yourself picture one modest success, and tell someone about it."
+        },
+        "both": {
+          "en": "Hurt and fantasy both stay hidden, and you carry on as if nothing happened. A frank conversation with a friend about the loss would release it."
+        }
+      },
+      "jungian": {
+        "en": "Humiliation hands power to the complex, a charged cluster of hurt that pulls thoughts back to the same scene. Revenge fantasies are the complex talking. Nothing is gained by suppressing them; the work is to notice when they take over and slowly return attention to what you actually want to build."
+      }
+    }
+  ]
+}

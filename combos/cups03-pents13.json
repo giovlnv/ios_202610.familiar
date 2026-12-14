@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "pents13"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents13",
+      "title": {
+        "en": "The friend who brings soup"
+      },
+      "keywords": {
+        "en": [
+          "Practical care",
+          "Friendship",
+          "Nurturing",
+          "Community support"
+        ]
+      },
+      "summary": {
+        "en": "When your friend's landlord sells up and gives two weeks' notice, three of you turn up the next Saturday with boxes, tape and a flask of soup. One of you has a van, another knows which charity shop takes sofas, and by evening the new bedsit already feels lived in."
+      },
+      "negative": {
+        "en": "Care can become control. If you pack their kitchen without asking, your friend may feel helped and also slightly erased."
+      },
+      "advice": {
+        "en": "Ask your friend what they need most before you start, and let them stay in charge of their own home."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are always the carer in the group and no one cares for you. Let someone bring you soup."
+        },
+        "second": {
+          "en": "The practical help is good but your friend needs to talk more than to pack. Sit down and listen."
+        },
+        "both": {
+          "en": "Everyone is too busy to help and the friend copes alone. One phone call can still make a difference."
+        }
+      },
+      "jungian": {
+        "en": "Friendship shows itself in practical acts. The psyche is nourished by care that arrives in material form, a meal, a clean floor, a borrowed blanket. The mother archetype, as Jung framed it, is a source of nourishment, and it can appear in friendship as well as family. Its shadow is possessiveness, the helper who cannot stop helping."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "cups03",
+      "title": {
+        "en": "A home that fills up"
+      },
+      "keywords": {
+        "en": [
+          "Welcoming home",
+          "Open table",
+          "Making room",
+          "Celebration"
+        ]
+      },
+      "summary": {
+        "en": "Feeding people has always been your pleasure, and now that the children have left, the big kitchen feels too quiet. You start a monthly supper for neighbours who live alone, cooking a stew and baking bread. Within half a year the table seats twenty, and the conversations go on long after the plates are cleared."
+      },
+      "negative": {
+        "en": "Hosting can become a burden. If you never let guests bring a dish, you may exhaust yourself and resent the very people you invited."
+      },
+      "advice": {
+        "en": "Share the cooking among the regulars, and keep the supper simple enough to enjoy."
+      },
+      "reversed": {
+        "first": {
+          "en": "The suppers fill your evenings but not the space your children left. Call them too."
+        },
+        "second": {
+          "en": "The table is lively but a few guests take more than they give. Set gentle limits."
+        },
+        "both": {
+          "en": "The suppers stop after a falling-out and the house goes quiet again. Start smaller, with two or three you trust."
+        }
+      },
+      "jungian": {
+        "en": "Feeding guests is one of the oldest human rituals. The psyche finds meaning in feeding others, and in the circle that forms around food. Jung's mother archetype can turn outwards towards a community when one's own children no longer need daily care, becoming a generous holding of strangers."
+      }
+    }
+  ]
+}

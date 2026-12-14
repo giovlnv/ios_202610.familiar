@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents10",
+    "pents13"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents10",
+      "second": "pents13",
+      "title": {
+        "en": "A family house, warmly kept"
+      },
+      "keywords": {
+        "en": [
+          "An inherited home",
+          "Caring for many",
+          "Rooted daily life",
+          "Love in simple things"
+        ]
+      },
+      "summary": {
+        "en": "Your parents leave you the family house, full of furniture, photographs and the smell of old wood. You turn it into a warm home where cousins stay, children run up and down the stairs and Sunday lunch lasts all afternoon. Caring for the place and the people becomes your daily rhythm, and you find a confidence you never had at work."
+      },
+      "negative": {
+        "en": "Caring for everyone can swallow you, so that the house runs on your exhaustion and nobody notices."
+      },
+      "advice": {
+        "en": "Ask two relatives to take on one regular task each, and keep one evening a week for yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "The house is kept like a museum: nothing can be moved, every room still arranged the way your parents left it, and the cousins feel like visitors. Let each of them change one thing before the next gathering."
+        },
+        "second": {
+          "en": "You try to host like a hotel, with printed menus, matching linen and a rota, and the warmth goes stiff. Cook something simple, leave the table messy, and sit down with everyone."
+        },
+        "both": {
+          "en": "The gatherings stop and you stop pushing for them, and the house falls quiet room by room. Invite one cousin for one plain meal this month, and let the rest follow if it wants to."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother, the archetype of nourishing and holding, takes shape here as the keeper of a house that spans generations: the full fridge, the spare beds made, everyone's allergies remembered. Taking on that role gives your days weight and warmth, and it can also swallow the person who plays it. Keeping an evening and an interest outside the family's needs is what lets the care stay warm rather than dutiful."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "pents10",
+      "title": {
+        "en": "Small kindnesses, a family made"
+      },
+      "keywords": {
+        "en": [
+          "Everyday care",
+          "Neighbours who become kin",
+          "A tradition born",
+          "Bonds across years"
+        ]
+      },
+      "summary": {
+        "en": "For years you have fed neighbours, looked after friends' pets and remembered everyone's birthday. Slowly that care turns into something larger: an annual street lunch, a shared tool library, a group of households who now treat each other as kin. You did not plan it, but you have built a kind of family out of ordinary kindness."
+      },
+      "negative": {
+        "en": "When care becomes tradition it can become obligation, and the people who rely on you may stop noticing the work you do."
+      },
+      "advice": {
+        "en": "Hand the organising of the next street lunch to someone else, and enjoy it as a guest."
+      },
+      "reversed": {
+        "first": {
+          "en": "Underneath, you never trusted that you were liked for yourself, so you overdid the care, and the street leans on you too heavily. Let others step in."
+        },
+        "second": {
+          "en": "The kinship is slow to come: for a year the lunches are polite and nobody borrows from the tool library. Keep going through a second year, because trust between neighbours is built by turning up."
+        },
+        "both": {
+          "en": "You run out of steam, and the street, used to you doing everything, waits instead of stepping in. Say plainly that you are stepping back, and ask who will take the next lunch."
+        }
+      },
+      "jungian": {
+        "en": "Kinship libido, the human need to belong to a group the way one belongs to a family, finds an outlet here in a street full of neighbours. Your care was the thread that wove it, which is why it can feel as if you are holding everything. Letting others take a turn shows whether the kinship is real, and usually it is."
+      }
+    }
+  ]
+}

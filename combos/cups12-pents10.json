@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups12",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups12",
+      "second": "pents10",
+      "title": {
+        "en": "A proposal into an old family"
+      },
+      "keywords": {
+        "en": [
+          "Romance",
+          "Family tradition",
+          "Belonging",
+          "Making it your own"
+        ]
+      },
+      "summary": {
+        "en": "Your partner proposes on a summer evening, and a week later you are invited to their family's farm in Herefordshire, where four generations gather every August. You fall in love with the long tables, the stories and the sense of roots, and also feel the weight of expectations: the chapel wedding, the christening gown, the assumption that you will move nearby one day."
+      },
+      "negative": {
+        "en": "Romance with a family attached can sweep you into traditions that do not fit you. You might say yes to everything to belong and lose your own voice."
+      },
+      "advice": {
+        "en": "Tell your partner which traditions you love and which ones you need to shape differently, before the wedding plans take over."
+      },
+      "reversed": {
+        "first": {
+          "en": "Part of the pull is a wish to belong somewhere, and you may be marrying the August tables as much as the person. Spend a weekend alone with your partner, far from the farm, and notice how it feels."
+        },
+        "second": {
+          "en": "The family is warm on the surface but split by an old feud over who inherits the farm, and both sides court you. Listen to each without promising anything, and tell your partner what you hear."
+        },
+        "both": {
+          "en": "The wedding plans stall in family disagreements, and the romance gets lost in logistics. A weekend away just the two of you would remind you why you said yes."
+        }
+      },
+      "jungian": {
+        "en": "Marrying into a strong family means meeting a collective, a group with its own story and its own unwritten rules. The longing for roots is real and good. The task is to belong without dissolving, to bring your own self into the circle instead of becoming a role in someone else's story. Love for your partner is the bridge; it should not become the price."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "cups12",
+      "title": {
+        "en": "Inheritance meets a dream"
+      },
+      "keywords": {
+        "en": [
+          "Family wealth",
+          "Tradition",
+          "A personal calling",
+          "Choosing your path"
+        ]
+      },
+      "summary": {
+        "en": "You are the only child of a family that has run a successful hotel in Harrogate for three generations, and everyone assumes you will take over. Instead you find yourself drawn to marine biology, spending holidays volunteering at a seal sanctuary in Norfolk. This year you tell your parents you want to study it properly, and the silence at the dinner table is long."
+      },
+      "negative": {
+        "en": "Following your dream against family expectation can turn into rebellion for its own sake. You might reject the hotel entirely without seeing what it could still offer."
+      },
+      "advice": {
+        "en": "Explain your plan calmly to your parents, ask how the hotel could be run without you, and keep a door open to helping in holidays."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family legacy has its own claim on you, and you feel more guilt than you show. Talk with your parents about what they really need."
+        },
+        "second": {
+          "en": "The dream of marine biology is romantic, but you have not checked the entry requirements or what the jobs pay. Email two admissions offices and ask a working marine biologist for half an hour."
+        },
+        "both": {
+          "en": "You neither take over the hotel nor apply for the course, and the years pass in limbo. Booking an open day at a university would give the dream a first real step."
+        }
+      },
+      "jungian": {
+        "en": "Family wealth and tradition can carry the weight of the ancestors, a collective pattern that pulls each generation into the same shape. A personal calling is the Self pushing for its own path. Honouring the family while following your own way is a delicate task, and doing it well frees both you and them from a script nobody chose."
+      }
+    }
+  ]
+}

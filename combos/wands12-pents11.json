@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands12",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands12",
+      "second": "pents11",
+      "title": {
+        "en": "The adventurer becomes an apprentice"
+      },
+      "keywords": {
+        "en": [
+          "Years on the move",
+          "A new craft found",
+          "Starting at the bottom",
+          "Patience for the first time"
+        ]
+      },
+      "summary": {
+        "en": "You have worked a dozen jobs in a dozen places, always moving on when the novelty faded. Visiting a friend in Cumbria, you watch a dry-stone waller at work for an afternoon, and something in you goes still. You ask if he needs an apprentice, and by spring you are lifting stones in the rain at the minimum wage, oddly content."
+      },
+      "negative": {
+        "en": "The rush of a new passion can fade as fast as the others did. If you treat the apprenticeship as one more adventure, you may leave just as the skill begins to settle in your hands."
+      },
+      "advice": {
+        "en": "Commit to one full year before you judge it. Keep a notebook of every wall you help build, with a photo."
+      },
+      "reversed": {
+        "first": {
+          "en": "The craft appeals because it asks nothing of an ambition you have run out of. Notice whether the quiet is rest or hiding."
+        },
+        "second": {
+          "en": "The apprenticeship turns into drudgery, and you feel like a labourer rather than a learner. Ask the waller to teach you one new technique each month."
+        },
+        "both": {
+          "en": "You leave after a few wet weeks, as with every job before. Go back for one more season and ask for a clear plan of what you will learn."
+        }
+      },
+      "jungian": {
+        "en": "The Self, the centre of the whole psyche, is often felt first as a sudden stillness rather than a thought. Watching the waller for one afternoon, the part of you that always reaches for the next thing went quiet. A wall asks only for the right stone in the right place, again and again. Staying with it is how something lasting gets built, in the field and in you."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "wands12",
+      "title": {
+        "en": "A hammer on the glacier"
+      },
+      "keywords": {
+        "en": [
+          "Years of study",
+          "A first real chance",
+          "Learning turned into action",
+          "Confidence on the move"
+        ]
+      },
+      "summary": {
+        "en": "For four years you have studied geology, always the careful one in the lab, checking samples twice and saying little. This summer your professor asks you to join a field expedition to Iceland at the last minute, and you say yes before you can talk yourself out of it. On the glacier, with a hammer in your hand, you feel bolder than you have in years."
+      },
+      "negative": {
+        "en": "A sudden leap after years of caution can tip into recklessness. If you take risks on the ice to prove yourself, you could put yourself or others in danger."
+      },
+      "advice": {
+        "en": "Follow the expedition's safety rules to the letter, and ask the leader for one task you can own. Write down what you learn each evening."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your studies were careful but uninspired, and you were losing interest. Notice how the field work wakes you up."
+        },
+        "second": {
+          "en": "Your place is cut at the last minute for budget reasons, and you sulk in the lab all summer. Ask to analyse the samples when they come back."
+        },
+        "both": {
+          "en": "The summer slips by in the library, with study and field work both gone stale. Ask your professor about next year's trip before term ends."
+        }
+      },
+      "jungian": {
+        "en": "Introversion, attention turned inward to ideas and careful checking, served you well for four years in the lab. The glacier asks for extraversion, meeting the world directly with your body and your voice, and you discover you have more of it than you thought. Bringing both together, the patient checker and the bold one with the hammer, makes you a fuller scientist and a braver person."
+      }
+    }
+  ]
+}

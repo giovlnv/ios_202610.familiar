@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords09",
+    "pents04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords09",
+      "second": "pents04",
+      "title": {
+        "en": "After the break-in, every lock"
+      },
+      "keywords": {
+        "en": [
+          "Fear of intrusion",
+          "Listening in the dark",
+          "Holding tight",
+          "Shutting the door"
+        ]
+      },
+      "summary": {
+        "en": "Since your flat was burgled in March, you lie awake listening for the stairwell door. Bit by bit the fear becomes control: three new locks, a camera on the landing, the spare key taken back from your neighbour. Now friends no longer come round, and the safety you built feels like a cell."
+      },
+      "negative": {
+        "en": "Security bought with isolation leaves you safer from strangers and further from the people who would actually help. Fear that only adds locks never gets smaller."
+      },
+      "advice": {
+        "en": "Keep the good locks, give the spare key back to your neighbour, and invite one friend for supper."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fear is quieter than the locks suggest; most of the control is habit now. Remove one measure, the camera, and see how the nights go."
+        },
+        "second": {
+          "en": "You lie awake but refuse to secure anything, as if fixing the door would admit you were frightened. One proper lock is reasonable; fit it."
+        },
+        "both": {
+          "en": "The fear stays private and so does the flat, with every curtain drawn. Ask the housing officer about a security check; a plain assessment beats a dozen guesses."
+        }
+      },
+      "jungian": {
+        "en": "A complex is a cluster of feeling around one event that switches on by itself. The burglary has formed one, and each night it plays the stairwell door over and over. The locks and the camera feed it rather than calm it. Letting a friend back in tests the complex against reality and lets it shrink."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "swords09",
+      "title": {
+        "en": "Keeper of the keys, awake"
+      },
+      "keywords": {
+        "en": [
+          "Holding control",
+          "Fifteen years in charge",
+          "Fear of what is lost",
+          "Writing the handover"
+        ]
+      },
+      "summary": {
+        "en": "For fifteen years you have kept the cricket club's accounts, passwords and keys to yourself, and the club has run on your memory. Lately you wake at three asking what would happen if you were gone, and whether anyone trusts you or only needs you. At four you get up and start a handover document."
+      },
+      "negative": {
+        "en": "Control kept for years can turn suspicious at night: you begin to imagine others want to take over and push you out. Then the handover never happens."
+      },
+      "advice": {
+        "en": "Finish the document within a month and ask the committee to name a deputy who will learn alongside you."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your grip was never as tight as you thought, and the club already has a second person who knows half of it. Talk to them first."
+        },
+        "second": {
+          "en": "The handover stalls because the night fear is never spoken; you keep revising the document and never send it. Send the unfinished version."
+        },
+        "both": {
+          "en": "You admit the grip to nobody, and the committee assumes all is well. Raise the question of a deputy at the next meeting yourself."
+        }
+      },
+      "jungian": {
+        "en": "Identity can quietly settle into the things we hold. For fifteen years the keys and passwords have told you who you are at the club, and the night question about trust is the ego sensing how much it has staked on them. Writing the handover feels like losing a part of yourself. In fact it frees you to be valued for what you know, not for what you hold."
+      }
+    }
+  ]
+}

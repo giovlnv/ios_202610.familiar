@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups02",
+    "swords10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups02",
+      "second": "swords10",
+      "title": {
+        "en": "A bond that survives the worst"
+      },
+      "keywords": {
+        "en": [
+          "Partnership",
+          "A painful ending",
+          "Standing together",
+          "Love at the bottom"
+        ]
+      },
+      "summary": {
+        "en": "The bakery you and your brother ran for twelve years closes after the supermarket opens across the road, and in one month you lose the business and the flat above it that came with the lease. On the last day you stand together in the empty shop, too tired to speak, shoulder to shoulder. Everything has gone except each other."
+      },
+      "negative": {
+        "en": "Shared disaster can turn siblings against each other, each blaming the other for decisions that went wrong. If that starts, you lose the one thing the closure did not take."
+      },
+      "advice": {
+        "en": "Agree not to talk about blame for three months. Spend that time planning only the next small step together."
+      },
+      "reversed": {
+        "first": {
+          "en": "Things between you and your brother were strained long before the supermarket, and the closure exposes it. Talk about what you each need now."
+        },
+        "second": {
+          "en": "The ending is less final than it seems; a former customer offers a stall at the market. Consider it together."
+        },
+        "both": {
+          "en": "You stop speaking and the loss doubles. Go for a long walk together and say one kind thing each."
+        }
+      },
+      "jungian": {
+        "en": "Hitting bottom together can either break a bond or forge it. When everything external is gone, the relationship itself is what remains, and its quality becomes clear. People who survive such a time together often describe it as the moment they knew the bond was real."
+      }
+    },
+    {
+      "first": "swords10",
+      "second": "cups02",
+      "title": {
+        "en": "From the ruins, a new partner"
+      },
+      "keywords": {
+        "en": [
+          "A hard ending",
+          "Starting again",
+          "Meeting someone",
+          "Love after loss"
+        ]
+      },
+      "summary": {
+        "en": "After the business failed and you moved into a small rented room, you thought your life was over. At a job club in the library, you meet someone in the same position, and you start helping each other with applications and interviews. A friendship forms out of the ruins, and with it a sense that you can begin again."
+      },
+      "negative": {
+        "en": "A bond formed in crisis can lean too hard on shared misfortune. If the friendship is only about getting through, it may fade once things improve."
+      },
+      "advice": {
+        "en": "Celebrate small wins together, and talk about what you want beyond the next job."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ending still hurts more than you admit, and you push it away by focusing on your friend. Let yourself grieve."
+        },
+        "second": {
+          "en": "Some weeks your friend from the job club does not turn up, and you take it personally. Do not ask the friendship to carry everything."
+        },
+        "both": {
+          "en": "You withdraw and stop going to the job club. Go back next week, even just for coffee."
+        }
+      },
+      "jungian": {
+        "en": "The lowest point can strip away pride and open the psyche to new relationships. Meeting someone there, as an equal in difficulty, can be the first step of rebuilding. The friendship becomes part of the new life rather than a souvenir of the old one, and helping someone else through the same door often gives you the courage to walk through it yourself."
+      }
+    }
+  ]
+}

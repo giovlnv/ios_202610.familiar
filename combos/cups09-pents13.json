@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups09",
+    "pents13"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups09",
+      "second": "pents13",
+      "title": {
+        "en": "Delight grounded in daily care"
+      },
+      "keywords": {
+        "en": [
+          "A dream home",
+          "Pleasure",
+          "Everyday rhythm",
+          "Tending what you love"
+        ]
+      },
+      "summary": {
+        "en": "You finally move to the converted barn with hens that you dreamed of through years of city flats. The first month is all pleasure and photos. By the second, you are learning the rhythm of the place: letting the hens out at seven, baking on Saturdays, keeping the fire going, and finding a lasting pleasure in these plain, repeated tasks."
+      },
+      "negative": {
+        "en": "Daily care can turn into anxious perfectionism. You lose the rhythm by fretting over every egg and every chore, and the pleasure slips away."
+      },
+      "advice": {
+        "en": "Keep a simple weekly routine on the fridge, and leave one morning a week free of any task."
+      },
+      "reversed": {
+        "first": {
+          "en": "The dream was more image than wish, and the daily work exposes how little you knew about it. Learn from the people nearby instead of pretending."
+        },
+        "second": {
+          "en": "You enjoy the place but neglect the routine, and small jobs pile up into a mess. Pick the three tasks that matter most and do them daily."
+        },
+        "both": {
+          "en": "Stuck in a place you chose, you stop enjoying it and stop looking after it. One honest day of doing the basics with a friend would show you whether the dream is still yours."
+        }
+      },
+      "jungian": {
+        "en": "If you have lived mostly in ideas and plans, your inferior function, the least practised way of meeting the world, is likely to be sensation: hands, weather, timing. The daily round of hens and bread trains it slowly. That is why the plain tasks bring such pleasure: a neglected part of you is finally being used."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "cups09",
+      "title": {
+        "en": "Everyday care, then a treat"
+      },
+      "keywords": {
+        "en": [
+          "Practical care",
+          "Keeping things running",
+          "Self-trust",
+          "A pleasure of your own"
+        ]
+      },
+      "summary": {
+        "en": "At your housing co-op you are the one who keeps things running: the shared kitchen stocked, the rota fair, the boiler engineer booked. This spring the members vote to thank you with a weekend off every duty and a voucher for a cookery school in the city. You go, cook something extravagant for no one but yourself, and come back glowing."
+      },
+      "negative": {
+        "en": "Practical care can make pleasure feel frivolous. You might spend the voucher on something useful for the co-op instead, and quietly resent it."
+      },
+      "advice": {
+        "en": "Use the voucher on the most enjoyable course you can find, and ask someone else to cover the rota while you are away."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your care for the co-op has lost its rhythm, and you were running on nerves before the thank-you. Look at what you need to change when you return."
+        },
+        "second": {
+          "en": "You take the weekend but feel uneasy enjoying it, checking the group chat for problems. Let them manage without you for two days."
+        },
+        "both": {
+          "en": "The co-op routine wears thin and the thank-you goes unused. Asking the members to share one of your tasks would free time for the pleasure they offered."
+        }
+      },
+      "jungian": {
+        "en": "Caring for others can carry a projection: you look after the co-op the way you secretly wish someone would look after you. Projection means placing your own need or quality in someone else. When the members turn the care back towards you, the projection returns home, and the weekend teaches you to give yourself some of what you have been giving everyone else."
+      }
+    }
+  ]
+}

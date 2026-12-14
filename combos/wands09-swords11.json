@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands09",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands09",
+      "second": "swords11",
+      "title": {
+        "en": "From suspicion to a surveying course"
+      },
+      "keywords": {
+        "en": [
+          "Every builder's quote doubted",
+          "An evening class",
+          "Questions for Mr Nakamura",
+          "Wariness turned curious"
+        ]
+      },
+      "summary": {
+        "en": "After years of being let down by builders, you trust no quote for work on the house. This time, instead of fighting, you sign up for an evening course in basic building surveying and ask the tutor, Mr Nakamura, endless questions. Your wariness turns into curiosity, and you start to understand what you were defending against."
+      },
+      "negative": {
+        "en": "Knowledge can become a new weapon. If you use the course only to catch builders out, you stay in the same fight with better ammunition."
+      },
+      "advice": {
+        "en": "Use what you learn to ask better questions, not to win arguments. Get two quotes for the next job and compare them calmly at the kitchen table."
+      },
+      "reversed": {
+        "first": {
+          "en": "The suspicion was never as justified as it felt, and the course shows you that. Let it be a relief rather than an embarrassment."
+        },
+        "second": {
+          "en": "You sign up but skip the hard sessions, collecting only facts that confirm your fears. Go to the class on damp and listen to what you would rather not hear."
+        },
+        "both": {
+          "en": "The damp spreads while you trust neither the builders nor your own judgement. Ask a neighbour whose building work went well who did it, and call that firm."
+        }
+      },
+      "jungian": {
+        "en": "There are four ways of meeting the world in Jung's scheme: sensation, thinking, feeling and intuition. Years of guarding the house kept you in sensation, alert to every crack and every cost. The course calls up thinking, the function that orders and understands. With both at work, you can see a problem clearly instead of only feeling threatened by it."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "wands09",
+      "title": {
+        "en": "A story that needs stamina"
+      },
+      "keywords": {
+        "en": [
+          "The newest analyst",
+          "An error in the council budget",
+          "Proof upon proof",
+          "Standing by the figures"
+        ]
+      },
+      "summary": {
+        "en": "You are the newest analyst at a small local newspaper, full of questions, and you spot an error in the council budget that nobody else noticed. Publishing it brings pushback: angry emails and an editor, Wendell, who wants proof upon proof. You keep checking and keep standing by the figures, learning how much stamina a true story needs."
+      },
+      "negative": {
+        "en": "Being doubted can turn curiosity into suspicion of everyone. If you start seeing conspiracies behind every delay, the real error gets lost in the noise."
+      },
+      "advice": {
+        "en": "Keep a clear file of every source and every check. Ask Wendell which single piece of proof would settle it, and go and get that."
+      },
+      "reversed": {
+        "first": {
+          "en": "You spotted the error from a distance without really understanding how the budget works. Learn the structure before you defend your reading of it."
+        },
+        "second": {
+          "en": "The pushback comes and you let the story go, deciding it is not worth the trouble. Send Wendell the strongest evidence you have, today."
+        },
+        "both": {
+          "en": "The question stays unasked and the error stays in the budget. Write it up as a short note with the figures and hand it to someone more senior."
+        }
+      },
+      "jungian": {
+        "en": "Mass-mindedness was Jung's term for the pull to think what the group thinks because it is easier. Spotting what nobody else saw sets you against that pull, and the group pushes back. Holding your ground here is loyalty to what you actually found, not stubbornness, as long as you keep checking it."
+      }
+    }
+  ]
+}

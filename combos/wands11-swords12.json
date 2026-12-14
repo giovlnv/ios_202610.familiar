@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands11",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands11",
+      "second": "swords12",
+      "title": {
+        "en": "Petition turned crusade"
+      },
+      "keywords": {
+        "en": [
+          "Saving the local pool",
+          "Iolanthe on the council",
+          "Late-night emails",
+          "Allies lost"
+        ]
+      },
+      "summary": {
+        "en": "You start a petition to save the local swimming pool from closure, and the early enthusiasm is infectious, with two thousand signatures in a fortnight. Then you charge at the council, sending Iolanthe, the councillor, furious emails at midnight and calling her a liar at a public meeting. The cause is good, but the allies you need start to keep their distance."
+      },
+      "negative": {
+        "en": "The cause can turn into a war, so every setback becomes a betrayal and every councillor an enemy. People who agree with you will stop helping if you make it about winning."
+      },
+      "advice": {
+        "en": "Ask Iolanthe for a meeting and bring one practical proposal. Let someone calmer present the petition at the next council session."
+      },
+      "reversed": {
+        "first": {
+          "en": "The petition started late, after the closure date was already set, and the rush to catch up feeds the fury. Check the real timetable with the council before the next email."
+        },
+        "second": {
+          "en": "The crusade stalls: you lose heart after one bad meeting and the petition goes quiet. Hand it to someone with fresh drive and stay on as a helper."
+        },
+        "both": {
+          "en": "The petition is abandoned and the anger stays. Write a calm letter to the local paper about what the pool means to the town, and leave it there."
+        }
+      },
+      "jungian": {
+        "en": "Possession by an archetype happens when a pattern like the righteous warrior takes over and the ordinary person disappears behind it. At the start you were a resident who cared about a pool; by the public meeting, the warrior was speaking. Stepping back into your own voice, persistent but not furious, makes you far more effective."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "wands11",
+      "title": {
+        "en": "The charger becomes a student"
+      },
+      "keywords": {
+        "en": [
+          "Pushing hard for promotion",
+          "Clashing with colleagues",
+          "Joaquim asks for mentoring",
+          "Learning by teaching"
+        ]
+      },
+      "summary": {
+        "en": "You have spent a year pushing hard for promotion, challenging every decision in meetings and racing ahead of your team. Then Joaquim, a junior colleague, asks if you would mentor him. In your first session he asks why you argue with everyone, and for once you have no ready answer."
+      },
+      "negative": {
+        "en": "Mentoring can become another arena to prove yourself, telling Joaquim how to win rather than listening. You can also take his question as an attack."
+      },
+      "advice": {
+        "en": "In each session with Joaquim, ask more questions than you answer. Keep a note of what you learn from him as well as what you teach."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your drive was already flagging, and you agreed to mentor as a distraction from not getting the promotion. Be honest with yourself about that."
+        },
+        "second": {
+          "en": "The new beginning is delayed: you agree to mentor Joaquim but keep cancelling sessions. Put the next three dates in the diary and keep them."
+        },
+        "both": {
+          "en": "You stop pushing and stop learning, and the year ends flat. Meet Joaquim for one coffee and simply ask what he wants from work."
+        }
+      },
+      "jungian": {
+        "en": "The hero is the inner figure who sets out to conquer and achieve. Your year of pushing was the hero in full charge. Joaquim's question invites a different stage, where the hero lays down the fight and learns from someone younger, and you find that the next step in your career needs listening more than charging."
+      }
+    }
+  ]
+}

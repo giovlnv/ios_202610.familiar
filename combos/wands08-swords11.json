@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands08",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands08",
+      "second": "swords11",
+      "title": {
+        "en": "Forty returns, a detective's eye"
+      },
+      "keywords": {
+        "en": [
+          "Forty returns in a week",
+          "Patterns behind the complaints",
+          "Bettina's faulty batch",
+          "Curiosity instead of panic"
+        ]
+      },
+      "summary": {
+        "en": "Your small online wool shop gets forty returns in a single week, each email more annoyed than the last. Instead of refunding everything in a panic, you lay the parcels out on the floor and notice they all share one dye lot. A call to Bettina, the supplier, confirms a faulty batch, and you write to every customer with the real reason."
+      },
+      "negative": {
+        "en": "Once you start investigating, you can begin to see a plot in every complaint. Suspecting customers or the supplier of bad faith wastes the clarity you just found."
+      },
+      "advice": {
+        "en": "Keep a simple log of returns with dates and batch numbers from now on. Share it with Bettina and agree what happens next time a dye lot fails."
+      },
+      "reversed": {
+        "first": {
+          "en": "The returns trickle in slowly, so the pattern is hard to spot. Pull the last three months of complaints into one list and look at them side by side."
+        },
+        "second": {
+          "en": "The rush comes, but the curiosity turns to suspicion: you accuse a customer of fraud before checking the batch. Check the facts first, then decide who to answer."
+        },
+        "both": {
+          "en": "Returns pile up unopened in the hall and nobody looks into them. Open five parcels this afternoon and write down what they have in common."
+        }
+      },
+      "jungian": {
+        "en": "Thinking, one of Jung's four functions, is the mind's way of sorting by logic, cause and effect. A flood of angry emails pulls you towards feeling: guilt, panic, the urge to apologise. Laying the parcels on the floor and looking for the pattern is thinking at work. It does not make you cold to the customers; it gives them a true answer instead of a sorry one."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "wands08",
+      "title": {
+        "en": "From bee books to a hive"
+      },
+      "keywords": {
+        "en": [
+          "Two years of reading only",
+          "Watching from the sidelines",
+          "Arthur's offer of two hives",
+          "First inspection on Saturday"
+        ]
+      },
+      "summary": {
+        "en": "For two years you have read everything about beekeeping, followed forums and watched videos, without ever owning a hive. Then Arthur, the retired neighbour who keeps two at the end of his plot, moves in with his daughter and offers them to you. Within a fortnight you have a veil, a smoker and a first inspection booked for Saturday morning."
+      },
+      "negative": {
+        "en": "Watching from afar can make you an expert in theory and nervous in practice. Taking on live colonies at speed, before you have handled a frame, can end in a lost colony and lost confidence."
+      },
+      "advice": {
+        "en": "Ask Arthur to do the first two inspections with you before he leaves. Join the local beekeepers' association this week and get a mentor's number."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have read so much that you trust the books over what you see. When the bees do something unexpected, ask Arthur instead of a forum."
+        },
+        "second": {
+          "en": "You are ready, but the handover keeps slipping: Arthur's move is delayed, the weather turns. Use the wait to shadow an inspection at the association's apiary."
+        },
+        "both": {
+          "en": "The reading continues and the hives stay with Arthur, so nothing changes. Go round this week, stand next to him during an inspection and see how you feel."
+        }
+      },
+      "jungian": {
+        "en": "Marie-Louise von Franz, a close colleague of Jung's, described the provisional life: living as if real life will begin later, once you are ready. Two years of research was that kind of waiting, safe and well informed. Arthur's offer ends it by putting live bees in your hands. The nerves you feel at the hive entrance are the sign that life has stopped being provisional."
+      }
+    }
+  ]
+}

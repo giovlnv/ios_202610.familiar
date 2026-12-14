@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "cups08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "cups08",
+      "title": {
+        "en": "Walking past the offers"
+      },
+      "keywords": {
+        "en": [
+          "Restlessness",
+          "Moving on",
+          "Searching",
+          "Turning away"
+        ]
+      },
+      "summary": {
+        "en": "Your career in retail management has been steady, and your boss is offering a promotion to area manager. But the offer leaves you cold. You spend weekends hiking in the Dales, and the more you walk, the clearer it becomes that you want a different kind of life altogether."
+      },
+      "negative": {
+        "en": "Restlessness can make you refuse good things without a plan. If you walk away from the promotion with no direction, you may end up drifting rather than searching."
+      },
+      "advice": {
+        "en": "Before declining, spend time working out what you are looking for. A clear question will guide the next step."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your apathy may be exhaustion rather than true dissatisfaction. Take a long holiday before you decide anything."
+        },
+        "second": {
+          "en": "You are ready to go but fear disappointing people who backed you. Their approval cannot make the choice for you."
+        },
+        "both": {
+          "en": "You stay out of fear and the restlessness deepens. Name one thing you could change without leaving the job."
+        }
+      },
+      "jungian": {
+        "en": "The psyche sometimes turns away from what it has outgrown, even when that thing is objectively good. This restlessness is not always ingratitude; it can be the call of individuation, the inner pull towards a life that fits more truly. Jung trusted such moments, while warning that the search must be conscious, not a blind flight."
+      }
+    },
+    {
+      "first": "cups08",
+      "second": "cups04",
+      "title": {
+        "en": "The search that stalls"
+      },
+      "keywords": {
+        "en": [
+          "Seeking meaning",
+          "Weariness",
+          "Pause",
+          "Disappointment"
+        ]
+      },
+      "summary": {
+        "en": "You left a corporate law career three years ago to find something more meaningful, and tried teaching English in Japan, then charity work in Bristol. Now you are back in your parents' spare room, unsure what to try next. A friend suggests a role at a community legal centre, and you feel too tired to apply."
+      },
+      "negative": {
+        "en": "A long search can wear down hope until nothing seems worth pursuing. If you dismiss every option, the search becomes its own trap."
+      },
+      "advice": {
+        "en": "Apply for the legal centre role. Your old skills may be the bridge to the meaning you have been looking for."
+      },
+      "reversed": {
+        "first": {
+          "en": "The search has been more about running than finding. Ask what you were running from."
+        },
+        "second": {
+          "en": "You are tired but not finished. Rest for a while, then take the next small step."
+        },
+        "both": {
+          "en": "You give up searching and settle for anything. Keep one question alive, even if you take a stopgap job."
+        }
+      },
+      "jungian": {
+        "en": "The quest for meaning can exhaust the psyche, especially when each new attempt ends in disappointment. Old myths of descent, which fascinated Jung, place a dark passage before every renewal. Weariness may mean the outer search has run its course and the inner one must begin: looking at what you truly value rather than where you might go."
+      }
+    }
+  ]
+}

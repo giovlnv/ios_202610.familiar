@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups13",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups13",
+      "second": "swords11",
+      "title": {
+        "en": "Intuition watches over a friend"
+      },
+      "keywords": {
+        "en": [
+          "Emotional sensitivity",
+          "Vigilance",
+          "Noticing signs",
+          "Caring without spying"
+        ]
+      },
+      "summary": {
+        "en": "You notice small things about your closest friend that others miss: she cancels plans more often, her messages are shorter, and she laughs a fraction too late. You start paying closer attention, checking her online activity and asking mutual friends how she seems. One evening you realise you have been gathering evidence instead of simply asking her."
+      },
+      "negative": {
+        "en": "Caring vigilance can slide into surveillance. If your friend senses she is being watched, she may withdraw further and trust you less."
+      },
+      "advice": {
+        "en": "Ring her and say plainly that you have missed her and wondered how she is, and leave the evidence aside."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your sensitivity has turned anxious, and part of the watching is about your own fear of losing her. Notice that before you act."
+        },
+        "second": {
+          "en": "Your attention becomes suspicion, reading betrayal into every cancelled plan. Check the story you are telling yourself against what she actually says."
+        },
+        "both": {
+          "en": "You stop noticing and stop asking, and the friendship drifts without either of you deciding. A short message suggesting a walk would bring you back into contact."
+        }
+      },
+      "jungian": {
+        "en": "When fear for a friend mixes with your own fear of losing her, projection follows: you see in her silences what you dread, and fill the gaps with your own story. Gathering evidence keeps that story safe from correction. Ringing her takes the projection back, because only she can tell you what her shorter messages mean."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "cups13",
+      "title": {
+        "en": "Sharp eyes learn tenderness"
+      },
+      "keywords": {
+        "en": [
+          "Curiosity",
+          "Alertness",
+          "Emotional discovery",
+          "Learning to care"
+        ]
+      },
+      "summary": {
+        "en": "As a newly qualified social worker, you are known for spotting what others miss in a case file, such as dates that do not match. On a home visit, a young mother shows you the drawings her son has made, and you find yourself moved in a way the files never prepared you for. You go back to the office and rewrite your report with more care."
+      },
+      "negative": {
+        "en": "Growing fond of families can cloud your judgement. You might overlook warning signs because you have grown fond of the people."
+      },
+      "advice": {
+        "en": "Keep both your sharp eye and your new tenderness, and talk through difficult cases with your supervisor."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your alertness has a cold, suspicious edge, and families sense they are being judged. Soften your manner without lowering your standards."
+        },
+        "second": {
+          "en": "The feelings overwhelm you and you take every case home, rereading files on the sofa at midnight. Find a way to close the day, a walk or a call with a friend, before the next visit."
+        },
+        "both": {
+          "en": "Curiosity and care both wear thin under the caseload, and you go through the motions. A conversation with a mentor about why you chose this work would reconnect you."
+        }
+      },
+      "jungian": {
+        "en": "The wounded healer is the old image of the helper who can help because they know hurt from the inside. The child's drawings reach that place in you, which no case file had touched. Bringing it into your report, while keeping your sharp eye, is what makes a good professional and a whole person, and it is learnt on visits like this one rather than in any training."
+      }
+    }
+  ]
+}

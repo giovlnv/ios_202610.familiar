@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents03",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents03",
+      "second": "pents05",
+      "title": {
+        "en": "A skill without a contract"
+      },
+      "keywords": {
+        "en": [
+          "A trade you love",
+          "Work that dries up",
+          "Pride in the way",
+          "Freelancers pulling together"
+        ]
+      },
+      "summary": {
+        "en": "You are a map-maker, good at it and proud of the team you belong to at the county survey office. This spring the office loses its contract and your diary empties within weeks. The skill is intact but the income is gone, and you find yourself skipping meals rather than telling the others you are struggling."
+      },
+      "negative": {
+        "en": "Pride in your craft can stop you from admitting the money has run out, so you suffer alone while colleagues in the same position are organising together."
+      },
+      "advice": {
+        "en": "Message the other map-makers from the old team and suggest pooling freelance commissions through a shared calendar; ask for the help you would offer them."
+      },
+      "reversed": {
+        "first": {
+          "en": "You had already let your skills slide, taking the easy jobs and avoiding the hard ones. The lost contract shows you where to sharpen up first."
+        },
+        "second": {
+          "en": "The hardship is real but you are getting used to it, treating short weeks as normal. Count what you are actually missing before it becomes your new baseline."
+        },
+        "both": {
+          "en": "Months blur without practice or a single phone call to anyone. One refresher session with a former colleague would remind you of the trade and the people in it."
+        }
+      },
+      "jungian": {
+        "en": "When a calling is also your whole identity, losing the contract feels like losing yourself; this is identification with a role, where the job and the person have fused. The map-maker has gone quiet, so you think there is no one left. Separating the two lets you see that the skill and the person who carries it are still here, and both can ask for help."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "pents03",
+      "title": {
+        "en": "Fixing bikes after the eviction"
+      },
+      "keywords": {
+        "en": [
+          "Sleeping on a sofa",
+          "A repair café nearby",
+          "Hands that know something",
+          "Hardship that finds a team"
+        ]
+      },
+      "summary": {
+        "en": "Since the landlord sold up you have been sleeping on a friend's sofa, broke and embarrassed, avoiding everyone. A flyer for the Saturday repair café at the community centre catches your eye, and you go because it is warm and free. By the third week you are the one people queue for, because you can true a buckled bicycle wheel in ten minutes."
+      },
+      "negative": {
+        "en": "Hardship can make you believe you have nothing to offer, so you stay on the sofa and miss the place where your hands would have been welcome."
+      },
+      "advice": {
+        "en": "Go to one group where people make or mend things together, and offer the one skill you are sure of, even if it feels small."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is lighter than you thought, more embarrassment than real lack. Let the repair café be about the skill, not about rescue."
+        },
+        "second": {
+          "en": "You turn up, but you do the simplest jobs and hide what you can really do. Take the hardest wheel on the bench next Saturday."
+        },
+        "both": {
+          "en": "You stay away from people and from the tools that used to steady you. A friend walking with you to the first session would get you through the door."
+        }
+      },
+      "jungian": {
+        "en": "Shame tells you that you are only what you have lost: a flat, a wage, a plan. The Self, the wider centre of the psyche that knows more than the ego does, answers through the hands, which relax around a spoke key before you have decided anything. Following that small pull to a bench among strangers is how you start to rebuild from the inside out."
+      }
+    }
+  ]
+}

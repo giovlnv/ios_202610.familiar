@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "pents12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "pents12",
+      "title": {
+        "en": "Slow, steady love"
+      },
+      "keywords": {
+        "en": [
+          "Patient courtship",
+          "Reliability",
+          "Commitment",
+          "Trust"
+        ]
+      },
+      "summary": {
+        "en": "You meet someone at the canal restoration volunteers' Christmas lunch, and instead of rushing into romance you start meeting every Sunday morning for a walk and coffee. For months nothing dramatic happens, but each week you know them a little better, and one day you realise you trust them completely."
+      },
+      "negative": {
+        "en": "Steady love can feel dull to those used to drama. If you keep waiting for fireworks, you may miss what is quietly growing."
+      },
+      "advice": {
+        "en": "Value the reliability. Plan one small surprise to add a spark without changing the rhythm."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are drawn to someone steady but fear you are settling. Ask whether that fear is about them or about you."
+        },
+        "second": {
+          "en": "The routine has become rigid and neither of you suggests anything new. Change the walk route, or swap coffee for a bacon roll at the farmers' market."
+        },
+        "both": {
+          "en": "You both hold back, each waiting for the other to name it, and the courtship stalls. Say plainly how you feel on the next walk."
+        }
+      },
+      "jungian": {
+        "en": "Love can grow through patient attention as much as through passion. The psyche learns to trust through consistency, when what was promised keeps arriving week after week. Jung valued slow development over sudden conversion, and a relationship built walk by walk can run as true as one born in a flash."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "cups01",
+      "title": {
+        "en": "Duty discovers tenderness"
+      },
+      "keywords": {
+        "en": [
+          "Routine",
+          "Emotional opening",
+          "Care",
+          "Reliability"
+        ]
+      },
+      "summary": {
+        "en": "You visit your elderly neighbour every Thursday to put out her bins, a habit started out of duty after her husband died. One week she asks you to stay for tea and shows you photographs of her travels in India in the sixties. Over the following months, the visits become the highlight of your week."
+      },
+      "negative": {
+        "en": "Routine visits can become a burden if you never allow them to grow into friendship. If you keep them brisk and practical, you both miss something."
+      },
+      "advice": {
+        "en": "Stay for tea when she asks, and let the visits become friendships rather than chores."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel awkward with emotional closeness and keep every visit brisk and practical. Let the conversation wander, and ask about the photographs."
+        },
+        "second": {
+          "en": "The visits are lovely but take more time than you have. Find a balance that suits you both."
+        },
+        "both": {
+          "en": "You stop visiting when life gets busy, and both of you feel the loss. Make a short call instead."
+        }
+      },
+      "jungian": {
+        "en": "Steady care can open into tenderness. The psyche learns that duty and love are not opposites. The feeling function, in Jung's typology, is the part of us that weighs what something is worth, and repeated care slowly changes that weighing. What started as bins on a Thursday becomes a friendship you would miss."
+      }
+    }
+  ]
+}

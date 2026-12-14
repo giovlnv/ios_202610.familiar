@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups07",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups07",
+      "second": "pents11",
+      "title": {
+        "en": "Too many subjects to love"
+      },
+      "keywords": {
+        "en": [
+          "Fascination",
+          "Scattered study",
+          "Choosing a subject",
+          "Going further"
+        ]
+      },
+      "summary": {
+        "en": "In your first year at university you fall in love with every lecture: history, chemistry, film, philosophy. Each one comes with a fantasy career, and you sign up for four societies. At the end of term your tutor suggests you pick one subject to go further with, and you feel both relieved and bereaved."
+      },
+      "negative": {
+        "en": "Loving everything can keep you from mastering anything. Three years on, you might have a wide knowledge and no skill anyone can hire."
+      },
+      "advice": {
+        "en": "Choose one subject to study properly next term and keep one other as an evening pleasure."
+      },
+      "reversed": {
+        "first": {
+          "en": "The excitement about study is partly a way of escaping a tense home. Notice what you are running from before deciding what to run towards."
+        },
+        "second": {
+          "en": "You choose a subject but study it carelessly, distracted by the others. Give it one full term of real effort before judging."
+        },
+        "both": {
+          "en": "The lectures blur and the fascination dies down; you just get through the weeks. A frank conversation with your tutor about what once excited you could restart it."
+        }
+      },
+      "jungian": {
+        "en": "Libido, in the broad sense of life interest, is looking for a home, and the young mind offers it many. Enchantment with every subject is a healthy sign of that search. Choosing narrows it: you follow the subject that keeps pulling at you when no one is grading, and the others become pleasures rather than rivals."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "cups07",
+      "title": {
+        "en": "An apprentice dreaming ahead"
+      },
+      "keywords": {
+        "en": [
+          "Patient training",
+          "Growing skill",
+          "Visions of later",
+          "Skipped basics"
+        ]
+      },
+      "summary": {
+        "en": "In the second year of training as an electrician, you are becoming genuinely good at it. Lately you imagine running your own firm, teaching apprentices, designing smart homes for rich clients. The visions make the slow lessons feel tiny, and you start skipping the Thursday evening class."
+      },
+      "negative": {
+        "en": "Big visions can make the present lessons look beneath you. If you neglect the basics now, the firm you dream of will rest on weak skills."
+      },
+      "advice": {
+        "en": "Finish the qualification first. Keep a notebook for the business ideas and promise yourself to read it the week you qualify."
+      },
+      "reversed": {
+        "first": {
+          "en": "The training is harder than you admit, and the dreams are a way of avoiding it. Ask a tutor for help with the part you dread."
+        },
+        "second": {
+          "en": "You study well, but the visions harden into certainties, and you talk to friends about the firm as if it already existed. Keep the dream, and save the announcements for the week you qualify."
+        },
+        "both": {
+          "en": "Study and vision both stall, and the course drifts towards dropping out. A morning shadowing an electrician who runs their own business would rekindle both."
+        }
+      },
+      "jungian": {
+        "en": "Patient learning builds ego strength, the capacity to carry a task without losing heart, and the fantasies show what that strength could one day serve. Each needs the other. The hero of many stories first serves a long apprenticeship before the quest; the vision is kept alive, but the dull lessons are what make it possible."
+      }
+    }
+  ]
+}

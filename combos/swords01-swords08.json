@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords01",
+    "swords08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords01",
+      "second": "swords08",
+      "title": {
+        "en": "A clear mind, tied by doubt"
+      },
+      "keywords": {
+        "en": [
+          "Sharp insight",
+          "Self-doubt",
+          "Feeling trapped",
+          "Trusting what you know"
+        ]
+      },
+      "summary": {
+        "en": "You see clearly, after a week of research, that the IT system your company is about to buy will not work for your team. You have the evidence. Yet in every meeting you stay silent, telling yourself you are too junior to be heard, and the contract moves closer to being signed while your report sits on your desktop."
+      },
+      "negative": {
+        "en": "Silence with the evidence on your desktop can sour into bitterness. When the system fails, you could end up blaming everyone else for not seeing what you never said."
+      },
+      "advice": {
+        "en": "Send your report to your manager with a short summary at the top, ask for ten minutes, and present it standing, not hunched behind your laptop."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your clarity is less complete than you think, and parts of your report rest on guesswork. Tighten those parts before you send it."
+        },
+        "second": {
+          "en": "The trap is mostly in your head, and your manager has said twice that she wants to hear from the team. Take her at her word."
+        },
+        "both": {
+          "en": "The report stays unsent, the system is bought and you feel both wrong and ignored. Telling one colleague what you found would be a first step out of the silence."
+        }
+      },
+      "jungian": {
+        "en": "A belief that you will not be heard can bind a clear mind more tightly than any real obstacle. Such beliefs often form a complex, a knot of feeling from earlier experiences of being dismissed. Acting despite it, once, loosens the knot and shows the ego that the limits were looser than they felt, and that a junior voice with evidence is worth hearing."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "swords01",
+      "title": {
+        "en": "Free of the bind, thinking clearly"
+      },
+      "keywords": {
+        "en": [
+          "Self-imposed limits",
+          "Fear",
+          "Breakthrough",
+          "Clear decision"
+        ]
+      },
+      "summary": {
+        "en": "For years you have believed you are \"no good with numbers\", avoiding anything to do with money and letting your partner handle the bills. After the separation, you sit down at the kitchen table with a pile of statements and a calculator, and to your astonishment it all makes sense. By midnight you have a budget, and you feel lighter than you have in months."
+      },
+      "negative": {
+        "en": "The relief of breaking a long-held limit can make you overconfident. You might take on complicated financial decisions before you have the experience to make them well."
+      },
+      "advice": {
+        "en": "Run the budget simply for the first year, and book a session with a free money adviser for the bigger questions."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old belief has not fully gone, and on bad days it whispers that you got lucky. Keep doing the sums each month until it falls quiet."
+        },
+        "second": {
+          "en": "Confidence outruns the new skill, and you make a hasty investment on a tip from a colleague. Slow down and check before you commit money."
+        },
+        "both": {
+          "en": "The statements stay in a pile and the old belief wins again. Opening one envelope a day, and writing down what it says, would start to break the spell."
+        }
+      },
+      "jungian": {
+        "en": "Your partner carried a part of you for years, your own competence with money, much as a projection carries what we have not owned. With the separation that part comes home, and the evening at the kitchen table is you meeting it for the first time. Integrating it takes time, but the lightness shows how much of you was waiting there."
+      }
+    }
+  ]
+}

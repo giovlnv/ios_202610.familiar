@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "cups05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "cups05",
+      "title": {
+        "en": "A birth and a funeral"
+      },
+      "keywords": {
+        "en": [
+          "New life",
+          "Loss",
+          "Two feelings at once",
+          "Holding both"
+        ]
+      },
+      "summary": {
+        "en": "In the same week that your daughter is born, your father dies. You hold her in the morning and stand at his funeral in the afternoon, and the joy and the grief sit side by side, neither cancelling the other."
+      },
+      "negative": {
+        "en": "It is easy to feel guilty for being happy, or to put the grief aside because a baby needs you. Either way, one feeling is pushed out and waits for later."
+      },
+      "advice": {
+        "en": "Let yourself feel both. Tell your father's story to your daughter as she grows, so that he is part of her life."
+      },
+      "reversed": {
+        "first": {
+          "en": "The joy feels hollow for now, and you worry you are not bonding with her. Give it time; grief makes everything quieter."
+        },
+        "second": {
+          "en": "The grief is softer than you feared, and new life helps it move. Do not rush it, and do not feel guilty for being consoled."
+        },
+        "both": {
+          "en": "Both feelings stay frozen, and the weeks pass without your taking much in. Talk to someone outside the family about both of them."
+        }
+      },
+      "jungian": {
+        "en": "Holding the tension of opposites means carrying two contrary feelings without choosing one. Birth and death in the same week ask exactly that. When the ego can bear both, something larger than either feeling emerges: a sense of life as a whole, in which beginnings and endings belong together."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "cups01",
+      "title": {
+        "en": "After loss, an opening"
+      },
+      "keywords": {
+        "en": [
+          "Grief",
+          "A new feeling",
+          "Healing slowly",
+          "The heart reopens"
+        ]
+      },
+      "summary": {
+        "en": "You lost your job and your relationship within six months, and for a long time you could see only what was gone. Now, walking a friend's dog on Sunday mornings, you find yourself laughing at its daft habits, and a small gladness starts returning."
+      },
+      "negative": {
+        "en": "A new feeling after a long sadness can feel like betrayal of the grief. If you push the gladness away, you may stay in mourning longer than you need."
+      },
+      "advice": {
+        "en": "Let the Sunday walks become a habit, and notice each small pleasure without judging it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The grief is not finished, and you are rushing to feel better. Let yourself be sad on the days that ask for it."
+        },
+        "second": {
+          "en": "The gladness is shy and comes and goes. Do not chase it; keep doing the things that let it in."
+        },
+        "both": {
+          "en": "Grief and numbness hold together, and nothing seems to change. Say yes to one invitation this month."
+        }
+      },
+      "jungian": {
+        "en": "The psyche often heals through small, almost unnoticed openings rather than through big recoveries. A dog's daft habits can do what no advice could: let feeling flow again. This is compensation at work, the psyche restoring balance once the ego stops guarding the loss so tightly."
+      }
+    }
+  ]
+}

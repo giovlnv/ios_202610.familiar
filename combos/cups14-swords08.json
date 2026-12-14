@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups14",
+    "swords08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups14",
+      "second": "swords08",
+      "title": {
+        "en": "Good listener, boxed in"
+      },
+      "keywords": {
+        "en": [
+          "Everyone's confidant",
+          "Too many obligations",
+          "Feeling trapped",
+          "Learning to say no"
+        ]
+      },
+      "summary": {
+        "en": "In the HR team at a logistics firm, you are the adviser every manager rings when a staff dispute gets messy, because you never lose your temper. Over the year you agree to sit on four working groups and run the mentoring scheme too. By autumn your diary is full of other people's problems, and you feel there is no way out."
+      },
+      "negative": {
+        "en": "Calm people get loaded with more because they complain less. If you keep accepting every request, the patience everyone relies on will crack at the worst moment, probably in a hearing."
+      },
+      "advice": {
+        "en": "List every role you hold, mark the two that matter most, and tell your manager by the end of the month which ones you will hand on."
+      },
+      "reversed": {
+        "first": {
+          "en": "The calm was partly a need to be liked, and that is what keeps you saying yes. Notice the next time you agree to something you dread, and ask for a day to think before answering."
+        },
+        "second": {
+          "en": "The sense of being trapped is bigger than the facts, and two of the working groups end in spring anyway. Check the actual end dates and the terms of each role before you decide anything drastic."
+        },
+        "both": {
+          "en": "You feel stuck but say nothing, and colleagues keep adding meetings to your diary. Blocking two afternoons a month as unavailable and seeing who objects would show you how much room you have."
+        }
+      },
+      "jungian": {
+        "en": "Being the reliable one becomes a kind of identity, and giving it up feels like losing yourself. The complex at work here, a knot of feeling built around the wish to be needed, makes each new request feel impossible to refuse. Noticing the knot tighten when you are asked is the start of loosening it."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "cups14",
+      "title": {
+        "en": "Trapped lease, steady exit"
+      },
+      "keywords": {
+        "en": [
+          "Stuck in a flat-share",
+          "Unpaid bills",
+          "Reading the contract",
+          "Calm negotiation"
+        ]
+      },
+      "summary": {
+        "en": "Your two flatmates have stopped paying their share of the gas and electricity, and you feel trapped by a joint lease with eight months left. For weeks you lie awake running worst cases. Then one Saturday you read the tenancy agreement properly, find the break clause, and call a house meeting where you set out the numbers without raising your voice."
+      },
+      "negative": {
+        "en": "The relief of finding a way out can harden into coldness. If you treat the meeting as a trial of your flatmates, they will dig in and the bills will stay unpaid out of spite."
+      },
+      "advice": {
+        "en": "Bring a printed breakdown of what each person owes, propose a payment plan, and mention the break clause only as a fallback."
+      },
+      "reversed": {
+        "first": {
+          "en": "The trap was partly your own fear of conflict, and the bills had been piling up because you never raised them. Send the first reminder in writing now, with the sums attached."
+        },
+        "second": {
+          "en": "The meeting is calm, but you agree to cover the gap yourself again to keep the peace. Set a date by which the money must be paid, and tell your flatmates what you will do if it is not."
+        },
+        "both": {
+          "en": "The bills keep arriving, nobody talks, and the lease runs on. Ringing the letting agent to ask what the break clause actually requires would show you the options before the next bill comes."
+        }
+      },
+      "jungian": {
+        "en": "Feeling trapped often comes from an inner verdict rather than outer walls, a belief that you have no right to make demands. Logos, the principle of order, words and reason, gives you a way through: the contract, the clause, the sums. Once the facts are on the table, the calm follows, because you no longer have to argue with your own fear."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups09",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups09",
+      "second": "pents03",
+      "title": {
+        "en": "Private pleasure, shared craft"
+      },
+      "keywords": {
+        "en": [
+          "A hobby enjoyed",
+          "Invited in",
+          "Working with others",
+          "Skill recognised"
+        ]
+      },
+      "summary": {
+        "en": "For years you have brewed beer in your shed, mostly for yourself and a few friends, and you are happy with your best pale ale. A small local brewery tastes it at a friend's barbecue and invites you to develop a recipe with their team. Working alongside their head brewer, you learn more in three months than in five years alone."
+      },
+      "negative": {
+        "en": "Satisfaction with your own way of doing things can make you defensive in a team. You argue for your recipe when their brewer has good reasons to change it."
+      },
+      "advice": {
+        "en": "Go in with questions, not answers, and agree at the start how credit and any profit will be shared."
+      },
+      "reversed": {
+        "first": {
+          "en": "You were never quite sure of your own skill, and their invitation makes you anxious. Trust that they asked because the beer was good."
+        },
+        "second": {
+          "en": "You agree to collaborate but keep the key steps to yourself, and the project stalls. Share the method; that is what working together means."
+        },
+        "both": {
+          "en": "The hobby goes stale and the invitation goes unanswered. A reply to the brewery suggesting one trial brew day would restart both."
+        }
+      },
+      "jungian": {
+        "en": "A skill developed alone tends to grow round the ego's preferences. Working in a team asks the ego to place its pleasure inside something larger, which is part of individuation, becoming a whole person among others. The best result is a beer that neither you nor they could have made alone."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "cups09",
+      "title": {
+        "en": "Team work, personal pride"
+      },
+      "keywords": {
+        "en": [
+          "Shared craft",
+          "Patient skill",
+          "The first run",
+          "Pride that is yours"
+        ]
+      },
+      "summary": {
+        "en": "For four years you have spent Sundays with a team of volunteers restoring a steam locomotive at the heritage railway, learning to rivet, paint and fit brass. In May the engine pulls its first train, and the whole crew cheers. Later, alone by the shed, you look at the cab you rebuilt yourself and feel a quiet, private pride."
+      },
+      "negative": {
+        "en": "Personal pride in shared work can slide into claiming the credit. If you start telling the story as yours, the team that made it possible feels erased."
+      },
+      "advice": {
+        "en": "Write a thank-you to the team listing what each person did, and keep a photo of your cab for yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "The team never quite valued your skill, and the pride you feel now is partly a reply to that. Speak up about it plainly instead of holding it inside."
+        },
+        "second": {
+          "en": "The pleasure in your own work is muted because you think only the group counts. Let yourself say \"I did that\"."
+        },
+        "both": {
+          "en": "The restoration stalls and the Sundays lose their warmth. Choosing one small part to finish, and inviting a friend to see it, would bring back both pride and purpose."
+        }
+      },
+      "jungian": {
+        "en": "Long work in a team can make you merge so fully with the group that your own contribution disappears. Identification with a role, mistaking one function for your whole self, is the risk here. The private moment by the shed restores the balance: you are part of the crew and also a person who made something with your own hands."
+      }
+    }
+  ]
+}

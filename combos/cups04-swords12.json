@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "swords12",
+      "title": {
+        "en": "Shaken out of a slump"
+      },
+      "keywords": {
+        "en": [
+          "Apathy",
+          "Sudden push",
+          "Urgency",
+          "Being swept along"
+        ]
+      },
+      "summary": {
+        "en": "You have been drifting through your forties, comfortable and uninspired, when your old university friend phones with a plan: put money into a failing seaside cinema and reopen it by summer. Before you can think of a reason to say no, the friend has booked a train for you both to see it on Saturday."
+      },
+      "negative": {
+        "en": "A forceful friend can drag you into commitments you do not really want. If you go along only to escape the slump, you may end up resenting the scheme and the friend."
+      },
+      "advice": {
+        "en": "Go and see the cinema, but take a week afterwards to decide alone, away from the friend's enthusiasm."
+      },
+      "reversed": {
+        "first": {
+          "en": "Part of you is grateful to be pushed, because you could not get moving on your own. Notice that, and ask what you would choose if no one were pushing."
+        },
+        "second": {
+          "en": "The friend's urgency is reckless, and the figures are shaky. Ask for the accounts before you put in a penny."
+        },
+        "both": {
+          "en": "You refuse out of inertia, and the friend goes ahead with someone else. Ask yourself whether you are relieved or regretful."
+        }
+      },
+      "jungian": {
+        "en": "Apathy is sometimes broken from outside, by a forceful personality who sweeps us up. The psyche can borrow another person's momentum to get moving again. Jung warned, though, that what is borrowed must eventually become one's own; otherwise the slump returns once the other person moves on."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "cups04",
+      "title": {
+        "en": "Racing ahead, then losing heart"
+      },
+      "keywords": {
+        "en": [
+          "Rushing in",
+          "Spent enthusiasm",
+          "Disillusion",
+          "Slowing down"
+        ]
+      },
+      "summary": {
+        "en": "You launched a campaign to save the town's last bus route with great speed, standing outside the depot with a megaphone within a week of the announcement. Three months later, with the operator unmoved and the volunteers drifting away, you find you hardly care whether the route survives. You stop opening the campaign's emails."
+      },
+      "negative": {
+        "en": "Rushing in can spend your enthusiasm before the real work begins. If you abandon the campaign without a word, the people who joined because of you may feel badly let down."
+      },
+      "advice": {
+        "en": "Hand the campaign to a steadier volunteer, or agree a slower pace with the group that you can keep up through the winter."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your speed was partly a way of outrunning doubt about whether the campaign could win. Let the doubt be heard now, and plan with it."
+        },
+        "second": {
+          "en": "The flatness is fatigue, not indifference to the people who rely on that bus. Rest for a fortnight before deciding anything about your role."
+        },
+        "both": {
+          "en": "You quit suddenly and leave the campaign in disarray, with a meeting booked and no chair. Write a handover note before you step away."
+        }
+      },
+      "jungian": {
+        "en": "Haste often ends in collapse. A psyche driven by urgency spends its enthusiasm in a rush and is left with nothing for the long middle stretch. Jung valued the steady path over the dramatic charge, because only a pace that can be sustained carries a project through to its end, and the bus route needs a marathon, not a sprint."
+      }
+    }
+  ]
+}
