@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "wands02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "wands02",
+      "title": {
+        "en": "Fate hands you the map"
+      },
+      "keywords": {
+        "en": [
+          "Opportunity arriving",
+          "Luck meeting choice",
+          "A sudden opening",
+          "Steering the turning wheel"
+        ]
+      },
+      "summary": {
+        "en": "A shift in circumstances opens a wider view: a job offer you did not apply for, a market change that suddenly favours your skills, an invitation to run the new branch. You already have a secure base, and now a bigger world is on offer. The question is whether to stay safe where you are or set out."
+      },
+      "negative": {
+        "en": "Luck gets treated as a guarantee, so you act without thinking, or you wait for a perfect moment instead of shaping one. Either way the momentum passes you by."
+      },
+      "advice": {
+        "en": "Take the offer or the chance. Look at the horizon, pick a direction, and commit fully rather than holding back."
+      },
+      "reversed": {
+        "first": {
+          "en": "The opportunity arrives, but you keep it small. You are bored by the luck that comes easily, or you fear it will not last, so you hesitate while the moment cools."
+        },
+        "second": {
+          "en": "The shift happens, but you do not grasp it. You stay behind your own walls while life moves on, watching a change that could have been yours."
+        },
+        "both": {
+          "en": "Change stalls and the choice stays blocked; you look out at options without moving towards any. Do one small thing, a call or a visit, to test one direction."
+        }
+      },
+      "jungian": {
+        "en": "Standing at a crossroads with a secure base behind you, the ego feels the pull of the Self towards a larger life. Jung saw that growth often asks us to leave a success that has become a wall. The gift is choosing with your eyes open. The shadow is a comfortable fortress, watching the world through the window and calling it prudence."
+      }
+    },
+    {
+      "first": "wands02",
+      "second": "m10",
+      "title": {
+        "en": "The world turns on your choice"
+      },
+      "keywords": {
+        "en": [
+          "Planning meets chance",
+          "Ambition meeting the turn",
+          "The gamble taken",
+          "Destiny responding to will"
+        ]
+      },
+      "summary": {
+        "en": "You have planned a big move for months, mapping the route and saving for it. Then the outside world shifts to meet you: a visa rule changes, a job opens in the very city you were eyeing, a partner says they want to come too. Your decision meets a turn of luck, and your course changes for real."
+      },
+      "negative": {
+        "en": "Trying to make events follow your plan exactly. When the change is faster or larger than expected, you feel your careful plans slipping away."
+      },
+      "advice": {
+        "en": "Make your choice, then adapt. Trust that your plan is flexible enough to handle a twist of fate."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your plans feel stuck, and the world seems to ignore them. You are waiting for a shift that has not yet arrived, so you delay the decision you know is needed."
+        },
+        "second": {
+          "en": "You decide to move, but the timing is off. The world is not ready for your step, or the circumstances shift beneath your feet. Wait until the ground settles before you put everything in."
+        },
+        "both": {
+          "en": "Internal doubt and external chaos feed each other. You are not sure what you want, and the world is not giving you a clear sign. Stand still for a moment and breathe."
+        }
+      },
+      "jungian": {
+        "en": "A long-held plan meeting a lucky turn feels like synchronicity, an inner intention and an outer event lining up with meaning. Jung took such moments seriously but did not let the ego claim them. The gift is the confidence to commit. The shadow is believing that your plan summoned the luck, and that luck will keep obeying."
+      }
+    }
+  ]
+}

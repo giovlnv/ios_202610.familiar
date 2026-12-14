@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups13",
+    "swords01"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups13",
+      "second": "swords01",
+      "title": {
+        "en": "A gut feeling meets the facts"
+      },
+      "keywords": {
+        "en": [
+          "Intuition",
+          "Clear evidence",
+          "Seeing what is true",
+          "Acting on knowledge"
+        ]
+      },
+      "summary": {
+        "en": "For months you have sensed that your elderly father's new lodger is not what he seems: too charming, too interested in the house. One afternoon, sorting post for your father, you find a letter from a solicitor about changing his will. The intuition sharpens into plain fact, and you ring the solicitor that evening to ask what is going on."
+      },
+      "negative": {
+        "en": "A suspicion confirmed can turn into a crusade. You might accuse the lodger before you have the full picture, and push your father into defending him."
+      },
+      "advice": {
+        "en": "Gather the facts calmly, talk to your father alone first, and involve the solicitor before you confront anyone."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your intuition has been bent by jealousy, and part of you resented the lodger from the start because your father enjoys his company. Separate the feeling from the evidence before you act."
+        },
+        "second": {
+          "en": "You see the letter clearly but then doubt yourself, wondering whether you have misread it, and do nothing for weeks. Make the one phone call that would confirm it."
+        },
+        "both": {
+          "en": "The unease grows but you neither trust it nor check it, and the letter goes back in the pile unopened. Sitting down with your father over lunch and asking how he is managing would start to bring things into the open."
+        }
+      },
+      "jungian": {
+        "en": "Intuition and thinking are two of the four functions, the four ways the mind meets the world. Intuition sees what is not yet visible; thinking tests it against the facts. When they work together, as here, a vague sense becomes a clear decision. The danger is letting one rule alone, either feeling your way into an accusation or reasoning your way out of a truth."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "cups13",
+      "title": {
+        "en": "A clear mind softens into care"
+      },
+      "keywords": {
+        "en": [
+          "Clear thinking",
+          "A sharp argument",
+          "Emotional insight",
+          "Compassion"
+        ]
+      },
+      "summary": {
+        "en": "You are a junior barrister, sharp and proud of your logic. In your first family case, you prepare every argument, but in court the mother you are cross-examining breaks down, and something in you shifts. That evening you rewrite your approach for the next session, keeping your arguments but asking your questions with a gentleness you did not know you had."
+      },
+      "negative": {
+        "en": "Feeling compassion in an adversarial role can confuse you. You might soften so much that you fail to represent your own client properly."
+      },
+      "advice": {
+        "en": "Keep your arguments rigorous, and let compassion shape how you ask, not what you ask."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your sharp mind has been a shield, and the softness frightens you because it feels like weakness in a profession that rewards edge. Talk with a senior colleague you admire about how they hold both."
+        },
+        "second": {
+          "en": "The compassion overflows and you start carrying the case home, lying awake over the mother's tears. Find a way to leave the feelings at the courtroom door, perhaps with a walk before the train."
+        },
+        "both": {
+          "en": "The arguments go flat and the feelings shut down, and you go through the motions of the case feeling numb. A frank conversation with your pupil supervisor about what shook you would let you return clearer."
+        }
+      },
+      "jungian": {
+        "en": "Thinking that has served you well can turn chilly when it is the only voice allowed in court. The mother breaking down reaches the part of you the gown was hiding. Letting that part shape your questions gives your logic a heart, and it is how individuation, the slow work of becoming whole, often moves: through the place where your old strength suddenly falls short."
+      }
+    }
+  ]
+}

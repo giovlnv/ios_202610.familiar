@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "pents05",
+      "title": {
+        "en": "Starting out in the cold"
+      },
+      "keywords": {
+        "en": [
+          "Impulse meets hardship",
+          "Starting from zero",
+          "No safety net",
+          "Help is closer than it looks"
+        ]
+      },
+      "summary": {
+        "en": "You take a leap and land somewhere harsh. The move to a new city leaves you broke and friendless for a while, or the business you quit for has a terrible first winter. You are starting from scratch, and the scratch is cold."
+      },
+      "negative": {
+        "en": "Naivety can make the hardship last. You risk telling yourself it will all work out while ignoring the help that is right beside you."
+      },
+      "advice": {
+        "en": "Ask for help early: a friend's sofa, a local service, an advance on wages. Pride costs more than asking."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hesitate to leave, so the hardship sets in while you stand still. The cold is already here; moving costs less than you fear."
+        },
+        "second": {
+          "en": "You begin again, and the lack is less than you feared. The help is there and the hard spell is short; accept it without shame."
+        },
+        "both": {
+          "en": "You feel stuck between what you wanted and what you can afford. Name the concrete need first, money, a room, a doctor, then plan the next step around it."
+        }
+      },
+      "jungian": {
+        "en": "The hero of myth often begins with a fall into hardship; poverty and exile are part of the story, not its end. The gift is discovering what you are worth without status or savings. The shadow is a quiet shame that keeps you outside the door when help is offered."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m00",
+      "title": {
+        "en": "Stepping out of the winter"
+      },
+      "keywords": {
+        "en": [
+          "Recovery through a new start",
+          "Leaving hardship behind",
+          "Nothing left to lose",
+          "Lightness after the cold"
+        ]
+      },
+      "summary": {
+        "en": "A long hard spell, illness, debt, a lonely year, has stripped away the comfortable options. Because there is little left to protect, you take a step you would never have risked before. You move, retrain or start again, and the air feels fresher."
+      },
+      "negative": {
+        "en": "Exhaustion can make any change look good. You risk fleeing into something with the same flaws because you are too tired to look closely."
+      },
+      "advice": {
+        "en": "Take the step, and set one realistic hope for it. Let the new start give you room to heal rather than fix everything."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is kept private, so the new start looks sudden to others. Tell one person what you have been through; support makes the step steadier."
+        },
+        "second": {
+          "en": "You begin again, but with less spark than before. A smaller, cautious leap is enough for now; let the confidence return slowly."
+        },
+        "both": {
+          "en": "You wait for the cold to pass before moving. Sometimes moving is what lets the cold pass; take the smallest step available."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the divine child as an image of renewal that appears when things look most hopeless. After a long winter the psyche produces a new beginning almost out of nothing. The gift is resilience. The shadow is a fear that hardship is your real identity, so that any hope feels like a trick."
+      }
+    }
+  ]
+}

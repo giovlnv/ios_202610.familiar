@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "swords07",
+      "title": {
+        "en": "A dream kept to yourself"
+      },
+      "keywords": {
+        "en": [
+          "Hope pursued in private",
+          "Plans no one knows about",
+          "Acting alone out of pride",
+          "Secrecy around something good"
+        ]
+      },
+      "summary": {
+        "en": "A hope you had given up on has come back: selling your bread at the Saturday market. Instead of telling anyone, you test recipes at night and quietly price a stall, sure your family would laugh or worry. The plan grows, but so does the secret, and you notice you have started hiding receipts."
+      },
+      "negative": {
+        "en": "Secrecy around something good makes it feel guilty. By the time you reveal it, the people close to you feel shut out rather than pleased."
+      },
+      "advice": {
+        "en": "Tell one person the plan this week, plainly. Ask them one practical question you cannot answer alone."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hope is vague, more fantasy than plan, so the secrecy protects it from being tested. Write the costs down; a dream on paper is easier to share."
+        },
+        "second": {
+          "en": "The plan stops being hidden, sometimes because someone finds out first. The awkward conversation turns out to bring help you did not expect."
+        },
+        "both": {
+          "en": "The dream fades and the secret stays, and nothing changes but a faint guilt. Say the idea out loud to a friend, even as a joke."
+        }
+      },
+      "jungian": {
+        "en": "Keeping a hope secret can protect something young from mockery, the way one shields a small child. But the trickster, the sly side of the psyche that works by stealth, enjoys secrecy for its own sake. When the hiding becomes the thrill, the dream stops growing. Sharing it brings the plan back into the open world, where it can be tested."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m17",
+      "title": {
+        "en": "The secret you finally told"
+      },
+      "keywords": {
+        "en": [
+          "Months of careful cover",
+          "Coming clean at Sunday lunch",
+          "Relief after hiding",
+          "Honesty that lets you sleep"
+        ]
+      },
+      "summary": {
+        "en": "Since spring you have let your parents believe you were still on the law course, when in fact you left and work at a café while you decide what next. Keeping the story straight has worn you out. At Sunday lunch you tell them, their shock passes faster than you feared, and that night you sleep properly for the first time in weeks."
+      },
+      "negative": {
+        "en": "Confession can become a performance. If you tell it as a dramatic reveal, the conversation turns into your relief rather than their questions."
+      },
+      "advice": {
+        "en": "Tell the truth in plain words and then listen. Answer the practical questions about money and plans as honestly as you can."
+      },
+      "reversed": {
+        "first": {
+          "en": "Someone else lets the secret slip before you can tell it. Hope still comes, but you have to rebuild trust as well as explain yourself."
+        },
+        "second": {
+          "en": "You come clean, but the relief does not arrive. Fear of having disappointed them sits heavily; give it time and keep turning up at Sunday lunch."
+        },
+        "both": {
+          "en": "The secret stays kept and the strain stays hidden, so you grow quieter at every family meal. Tell one sibling or friend first, as a rehearsal."
+        }
+      },
+      "jungian": {
+        "en": "A secret held too long splits a person into the official story and the private fact, and keeping them apart drains life. Confession, among the oldest forms of healing, works by joining the two again. The relief is the ego no longer guarding a wall inside itself. What follows feels lighter because less of the self is in hiding."
+      }
+    }
+  ]
+}

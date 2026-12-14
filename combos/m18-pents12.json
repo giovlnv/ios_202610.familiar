@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents12",
+      "title": {
+        "en": "One room at a time"
+      },
+      "keywords": {
+        "en": [
+          "A house bigger than planned",
+          "Picturing damp and debts",
+          "Two evenings and a Saturday",
+          "Fear cut down to size"
+        ]
+      },
+      "summary": {
+        "en": "The house you bought needs more work than you thought, and for weeks the size of it has kept you awake, picturing damp and debts. You stop picturing and start a routine: one room at a time, two evenings and a Saturday each week, receipts in a folder. Slow, steady work brings the fear down to the size of the next job."
+      },
+      "negative": {
+        "en": "Steadiness can turn into grinding. If the routine becomes the only thing in your life, you stop noticing how tired you are and why you wanted the house at all."
+      },
+      "advice": {
+        "en": "Finish one room completely before starting the next. Then sit in it for a whole evening and enjoy it."
+      },
+      "reversed": {
+        "first": {
+          "en": "With the fear shoved aside, the steady work takes on a stubborn, joyless edge. Admit the worry to someone so the routine is not carrying it alone."
+        },
+        "second": {
+          "en": "You face the fear, but the plodding stalls: tools left out, weeks lost. Pick the smallest job and do it tonight."
+        },
+        "both": {
+          "en": "Vague worry and undone work keep the house waiting under dust sheets. Book a tradesperson for one quote this week."
+        }
+      },
+      "jungian": {
+        "en": "Anxiety thrives on the unknown and shrinks on contact with the concrete. Steady work brings the ego into sensation, the function that registers what is actually there: this wall, this receipt. That is how the fantasies of ruin lose their grip. The risk is identifying with the role of the one who never stops working."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m18",
+      "title": {
+        "en": "Fifteen years at the depot"
+      },
+      "keywords": {
+        "en": [
+          "First in, last out",
+          "Watching yourself work",
+          "Dreams of endless roads",
+          "Leave left untouched"
+        ]
+      },
+      "summary": {
+        "en": "For fifteen years you have been the reliable one at the depot: first in, last out, never a day off sick. This winter the routine has started to feel unreal, as if you are watching yourself load the van, and the nights bring dreams of roads that never end. Steady duty, never questioned, is giving way to a question about why you do it."
+      },
+      "negative": {
+        "en": "Your instinct is to work harder and push the strangeness down. That can leave you rigid and resentful, sure of your role and of very little else."
+      },
+      "advice": {
+        "en": "Take a week of the leave you have never used. Spend one day of it doing something with no purpose at all."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine had already slipped into inertia, and the unreal feeling grows out of that. Change one small thing in your day, the route or the break."
+        },
+        "second": {
+          "en": "You keep working steadily and the strangeness stays faint, a passing mood. Listen to it once before it goes."
+        },
+        "both": {
+          "en": "The routine grinds on and the unease stays unnamed. Book leave this week and tell your manager you need it."
+        }
+      },
+      "jungian": {
+        "en": "Identifying completely with a role, the reliable worker, starves the rest of the psyche. Around the middle of life the unconscious pushes back with a sense of unreality and dreams of endless roads, the soul asking for its share. Remembering why you work, and who you are beyond it, lets that question in without wrecking the life you built."
+      }
+    }
+  ]
+}

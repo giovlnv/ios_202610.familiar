@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "swords12",
+      "title": {
+        "en": "A heart that rushes in"
+      },
+      "keywords": {
+        "en": [
+          "Sudden feeling",
+          "Charging ahead",
+          "Passion and haste",
+          "Slowing down"
+        ]
+      },
+      "summary": {
+        "en": "You meet someone at a conference in Berlin, and by the second evening you are already planning to move there. Your feeling is so strong that thinking it through feels unnecessary. You book a flat viewing on your phone at the airport."
+      },
+      "negative": {
+        "en": "Charging ahead on a new feeling can lead you to make big decisions on very little information. If you move before you know each other, the relationship may not survive the reality."
+      },
+      "advice": {
+        "en": "Plan three visits over the next few months before you decide anything about moving or jobs."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling is more excitement at a new city than love for a person. Let it calm before deciding."
+        },
+        "second": {
+          "en": "You charge in, sign for the flat, and then panic and pull back hard. Find a middle path you can explain."
+        },
+        "both": {
+          "en": "The feeling and the haste both collapse into confusion. Give yourself a month without decisions."
+        }
+      },
+      "jungian": {
+        "en": "Strong feeling can carry the ego along like a current. The force that rushes in may come from an archetype rather than from the person in front of you. Slowing down lets you see which is which, and keeps you from building a life on a single wave."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "cups01",
+      "title": {
+        "en": "Charging into a gentler heart"
+      },
+      "keywords": {
+        "en": [
+          "Speed and drive",
+          "An unexpected feeling",
+          "Slowing down",
+          "Love interrupts"
+        ]
+      },
+      "summary": {
+        "en": "You are a sales director who runs everything at full speed, always on the move; on a work trip to Copenhagen you get stuck for two days by a rail strike and spend them wandering the city, eating pastries and watching boats. By the second evening you notice a gentleness in yourself you had forgotten was there."
+      },
+      "negative": {
+        "en": "The new feeling may make you want to escape your life entirely. If you treat a two-day pause as a revelation, you may make rash changes."
+      },
+      "advice": {
+        "en": "Take one day a month at the same gentle pace at home, and see whether the feeling stays."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your drive was partly a way of running from feeling. Notice what you have been avoiding by never stopping."
+        },
+        "second": {
+          "en": "The gentle feeling fades as soon as you are back at work. Protect a little of it."
+        },
+        "both": {
+          "en": "You rush back to the old pace and forget the pause. Write down what you felt in Copenhagen."
+        }
+      },
+      "jungian": {
+        "en": "The psyche sometimes needs an outside interruption to show what the ego has been neglecting. A sudden pause can open the feeling function in someone who has lived by speed. Keeping a little of that slower pace afterwards, on purpose, lets the change last beyond the strike."
+      }
+    }
+  ]
+}

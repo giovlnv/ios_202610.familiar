@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords05",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords05",
+      "second": "pents11",
+      "title": {
+        "en": "Failed the exam, curious again"
+      },
+      "keywords": {
+        "en": [
+          "A failed resit",
+          "Embarrassment",
+          "A new subject",
+          "Fresh curiosity"
+        ]
+      },
+      "summary": {
+        "en": "You failed the second-year accounting exam twice and had to leave the course, and the humiliation took months to fade. Then, idly, you pick up a library book on bird migration and find yourself fascinated. By spring you are volunteering at the wetland centre, counting waders and asking questions you never asked in accounting."
+      },
+      "negative": {
+        "en": "New curiosity can become a way of never facing the old failure. If you call the exam irrelevant, you may miss what it taught you about how you learn."
+      },
+      "advice": {
+        "en": "Write down what went wrong with the exam, honestly, and use what you learn to plan how you study the birds."
+      },
+      "reversed": {
+        "first": {
+          "en": "Half the year group failed that resit; the course was badly taught. Let that ease the shame without excusing everything."
+        },
+        "second": {
+          "en": "Fascinated at first, you drift away from the wetland centre after a few weeks. Commit to one survey day a month for a year."
+        },
+        "both": {
+          "en": "The shame wins twice: the course is gone and the birds never start either, and the evenings fill with television. Go to one free talk at the wetland centre and see if the interest returns."
+        }
+      },
+      "jungian": {
+        "en": "Failure in one field can free the puer, the young and curious part of the psyche, to wander into another. It brings wonder without the weight of the old marks. Its weakness is starting new things to avoid finishing old ones, so an honest look at why the exam went wrong is the anchor that keeps the birds from becoming an escape."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "swords05",
+      "title": {
+        "en": "A first pitch, crushed"
+      },
+      "keywords": {
+        "en": [
+          "A young writer",
+          "An eager pitch",
+          "A harsh editor",
+          "Learning to survive rejection"
+        ]
+      },
+      "summary": {
+        "en": "At twenty-two you send your first article pitch, on the history of your town's lido, to a magazine you have read since school. The editor's reply is three lines long and scathing. For three weeks you do not write a word, and you stop telling people you want to be a writer."
+      },
+      "negative": {
+        "en": "A first defeat can become a story about your talent. If you decide you are not a writer after one reply, the editor's harshness has won."
+      },
+      "advice": {
+        "en": "Rewrite the pitch, send it to a different magazine, and ask a writer you admire how they handled their first rejection."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pitch was weaker than you thought; the research was good but the idea vague. See that clearly and improve it."
+        },
+        "second": {
+          "en": "You fire off ten rushed pitches in a week to prove the editor wrong, and every one comes back. Slow down, polish one, and send it with care."
+        },
+        "both": {
+          "en": "The notebook goes in a drawer, and with it the questions that made you want to write. Write one paragraph a day for a fortnight, just for yourself."
+        }
+      },
+      "jungian": {
+        "en": "A first rejection is a small initiation, the threshold every apprentice meets when an outside judge says no. Taken as a verdict, it shuts the young writer back inside the notebook; taken as a test, it shows which parts of the pitch hold up. Sending it again elsewhere is how you pass through the threshold rather than turn back from it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m08",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m08",
+      "second": "pents08",
+      "title": {
+        "en": "Restlessness poured into practice"
+      },
+      "keywords": {
+        "en": [
+          "Drive given a groove",
+          "Daily scales and loaves",
+          "Passion inside repetition",
+          "Apprentice with a fire"
+        ]
+      },
+      "summary": {
+        "en": "A restless drive that once spilled everywhere has been gathered and steadied. It now goes into practice: scales on the piano every morning, a plumbing apprenticeship, the tenth attempt at the same loaf. The passion survives inside the repetition, so the work stays alive instead of turning into drudgery."
+      },
+      "negative": {
+        "en": "Discipline can swallow the joy it was meant to carry. You start judging yourself by output alone, and the practice turns into a grim test of willpower."
+      },
+      "advice": {
+        "en": "Practise one skill for twenty minutes a day this week, and end each session by noting one thing you enjoyed."
+      },
+      "reversed": {
+        "first": {
+          "en": "The underlying drive is restless or weak, so practice comes in bursts and then stops. Shorten the sessions rather than skipping them."
+        },
+        "second": {
+          "en": "You have the passion, but patience for the slow part runs short. You want mastery now; let a teacher set the pace for a while."
+        },
+        "both": {
+          "en": "Both drive and diligence have gone quiet, and the tools gather dust. Pick the easiest task in the craft and do it once; momentum returns faster than motivation."
+        }
+      },
+      "jungian": {
+        "en": "Jung wrote of the canalisation of libido: raw drive led into new channels such as work and ritual. Here appetite and restlessness are not cut off but given a groove to run in, one repeated task at a time. The shadow side is a channel so narrow that nothing new can flow, technique without any of the original heat."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m08",
+      "title": {
+        "en": "Practice that steadies the nerve"
+      },
+      "keywords": {
+        "en": [
+          "Skill becoming confidence",
+          "Ready to perform",
+          "Showing the work at last",
+          "Technique as a shield"
+        ]
+      },
+      "summary": {
+        "en": "Months of patient, careful work lie behind you: shifts at the garage, evening drawing classes, every recipe tested twice. That practice has built more than skill; it has given you a calm nerve. When the moment comes to perform, to quote for a big client or show your work in public, you do it without shaking."
+      },
+      "negative": {
+        "en": "Skill can become a shield against feeling. You trust your hands but not your heart, and you hide behind perfect technique when the moment calls for passion."
+      },
+      "advice": {
+        "en": "Take one piece of your work out into the open this week: enter it, sell it, show it. Let people see the person behind the craft."
+      },
+      "reversed": {
+        "first": {
+          "en": "The practice was rushed or half-hearted, so confidence rests on thin ground. Go back to basics for a month before you take on the big job."
+        },
+        "second": {
+          "en": "The skill is solid, but nerve fails at the threshold and you keep polishing instead of showing. Set a date and tell someone, so you cannot quietly let it slide."
+        },
+        "both": {
+          "en": "Work and courage have both dimmed, and you go through the motions. Recall why you started the craft; one hour spent on that first reason rekindles both."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the mandala, a circle drawn round a centre, as a picture of the psyche finding order. Repeated careful work can do the same job, gathering a scattered mind round a steady point until fear has less to grip. From that centre you can step out and be seen. The shadow is staying in the workshop forever, mistaking safety for completion."
+      }
+    }
+  ]
+}

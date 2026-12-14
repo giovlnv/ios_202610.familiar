@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "swords05",
+      "title": {
+        "en": "Seeing the fight from a distance"
+      },
+      "keywords": {
+        "en": [
+          "Reflection after a quarrel",
+          "Winning that cost too much",
+          "An honest look at your part",
+          "Distance revealing the pattern"
+        ]
+      },
+      "summary": {
+        "en": "Some time alone, after a holiday or a weekend away, lets you look back at a recent conflict: a row with your brother, a dispute at work you technically won. From a distance you see how much it cost, the cold silences and the damaged trust. You recognise your part and the pattern behind it."
+      },
+      "negative": {
+        "en": "Insight can become another weapon. You come back with a clever analysis of everyone's mistakes and use it to win the next round instead of mending things."
+      },
+      "advice": {
+        "en": "Choose one person from the conflict and make a small, sincere repair: an apology for your part, a message, a coffee."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never stepped back from the conflict, so you are still fighting it in your head. Take a full day away from the subject before you speak again."
+        },
+        "second": {
+          "en": "You see your part clearly, but the other side is not ready to make peace. Let it rest; you can change your behaviour even if they do not change theirs."
+        },
+        "both": {
+          "en": "You avoid thinking about the quarrel and avoid the people involved, and resentment simmers. Write down what you actually want from the relationship now."
+        }
+      },
+      "jungian": {
+        "en": "Conflicts often follow the shadow, the side of yourself you dislike and see more easily in others. Distance lets you notice where your own pride or fear joined the fight. Owning that part frees you from repeating it. Refusing to look turns every disagreement into the same battle with a new face."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m09",
+      "title": {
+        "en": "Defeat that sends you inward"
+      },
+      "keywords": {
+        "en": [
+          "A lost battle, a quiet retreat",
+          "Licking wounds alone",
+          "Learning after humiliation",
+          "Leaving the fight behind"
+        ]
+      },
+      "summary": {
+        "en": "You lose a fight that mattered: a promotion goes to a rival, a court case fails, a family argument ends with you shut out. The defeat stings and you withdraw, partly in shame. In the quiet months that follow you begin to understand what you were really fighting for and whether it was worth it."
+      },
+      "negative": {
+        "en": "Withdrawal after defeat can turn into sulking. You replay the unfairness, nurse a grudge and call it reflection, while the people involved move on."
+      },
+      "advice": {
+        "en": "Allow yourself to feel the loss, then write down one lesson you will carry into the next disagreement."
+      },
+      "reversed": {
+        "first": {
+          "en": "The conflict was smaller than it felt, or partly imagined, and you retreat over a slight. Check whether the hurt matches what actually happened."
+        },
+        "second": {
+          "en": "You lost, but you refuse to step back and keep fighting on another front. Stop and rest before you open a new battle."
+        },
+        "both": {
+          "en": "You avoid both the defeat and the reflection, pretending nothing happened. A frank talk with one neutral person would help you see the episode clearly."
+        }
+      },
+      "jungian": {
+        "en": "Losing can humble an inflated ego, the part that believed it must always win. Solitude after defeat lets the humility turn into wisdom rather than shame. What you gain is a calmer sense of what is worth fighting for. What you risk is a wounded pride that keeps the grudge alive in private."
+      }
+    }
+  ]
+}

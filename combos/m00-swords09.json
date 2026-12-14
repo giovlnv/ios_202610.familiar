@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "swords09",
+      "title": {
+        "en": "A bright start, a sleepless night"
+      },
+      "keywords": {
+        "en": [
+          "Faith meets fear",
+          "Panic after the leap",
+          "Doubts in the small hours",
+          "Courage tested at night"
+        ]
+      },
+      "summary": {
+        "en": "You start a new job or move to a new city with a light heart, and the first nights bring panic. You lie awake doing sums, imagining failure, wondering what possessed you. The daytime courage is real, and so is the night-time fear."
+      },
+      "negative": {
+        "en": "You risk treating anxiety as a verdict and going back too soon. The fear speaks loudest when it has the least information."
+      },
+      "advice": {
+        "en": "Write the worries down before bed. In the morning, sort them into facts and fears, and deal with one fact."
+      },
+      "reversed": {
+        "first": {
+          "en": "You let the worry stop the leap before it starts. Fear of regret is not the same as a reason to stay."
+        },
+        "second": {
+          "en": "You make the leap and the nights are calmer than you feared. Notice the doubts that come, and let them pass without acting on them."
+        },
+        "both": {
+          "en": "The new start is stalled and the worry goes unspoken. Tell someone what you are afraid of; said out loud, fears shrink."
+        }
+      },
+      "jungian": {
+        "en": "Anxiety, Jung noted, often marks the edge of the known self. The beginner meets the dark part of the mind that feeds on the unknown. The gift is learning that fear passes and can be lived with. The shadow is letting the nightly dread make every decision."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m00",
+      "title": {
+        "en": "Morning after the panic"
+      },
+      "keywords": {
+        "en": [
+          "Worry giving way to wonder",
+          "Waking from the nightmare",
+          "Relief turned to action",
+          "The fear named and faced"
+        ]
+      },
+      "summary": {
+        "en": "A long spell of worry ends: the test result is clear, the debt is sorted, the dreaded talk finally happens. With the weight gone, a strange lightness takes over. You want to get out and do something new, simply because you can."
+      },
+      "negative": {
+        "en": "Relief can make you careless. You risk rushing into the next thing to forget the fear, without learning what it was trying to tell you."
+      },
+      "advice": {
+        "en": "Thank the worry for its warning, then let it go. Take a small step into the day, a walk, a call, a plan, to live rather than escape."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry has quietened, but you carry its shape into the new start. Notice when old fears speak and do not take orders from them."
+        },
+        "second": {
+          "en": "You want to begin, but the fear is only held back, not gone. Be honest about what still hurts before you jump."
+        },
+        "both": {
+          "en": "The panic has faded and so has the appetite to move. Rest until curiosity returns on its own."
+        }
+      },
+      "jungian": {
+        "en": "The nigredo, the alchemists' dark night, ends in a lighter stage Jung compared to dawn. Here the anxious mind gives way to playful openness. The gift is relief turned into action. The shadow is using the new start to forget the night, so the same fears return unexamined."
+      }
+    }
+  ]
+}

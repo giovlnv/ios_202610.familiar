@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "wands03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "wands03",
+      "title": {
+        "en": "Craft that looks further out"
+      },
+      "keywords": {
+        "en": [
+          "Local skill, wider reach",
+          "The maker scans the horizon",
+          "Shipping beyond your town",
+          "Work that outgrows home"
+        ]
+      },
+      "summary": {
+        "en": "You have a craft that works where you are: candles sold at the local market, translations for a few neighbours, a repair service everyone in the street uses. With that ground under you, you start looking further. You open an online shop that ships abroad, or take your first client in another country, and the work begins to travel."
+      },
+      "negative": {
+        "en": "Looking outward can become fleeing forward. Chasing distant customers while the local ones you rely on are left waiting leaves the base weaker than the dream."
+      },
+      "advice": {
+        "en": "Keep serving the people who already trust you, and set aside two hours this week to test one step towards a wider market."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your focus is weak or your confidence low, so the wider plan rests on shaky skills. Practise the craft until it is solid before you send it far."
+        },
+        "second": {
+          "en": "You have the skill, but the wider vision is delayed or you are already running from what is behind you. Look at what you want to escape before you expand."
+        },
+        "both": {
+          "en": "The will and the vision are both shrunk, and you stay small out of habit rather than choice. Ask one person outside your circle what they would pay for what you make."
+        }
+      },
+      "jungian": {
+        "en": "Jung spoke of individuation as becoming more fully the person you are. A skilled person here lets their work grow beyond the familiar circle and, with it, their idea of themselves. The gift is confidence that can stand being seen by strangers. The shadow is restlessness, where each new horizon is a way not to look at home."
+      }
+    },
+    {
+      "first": "wands03",
+      "second": "m01",
+      "title": {
+        "en": "A wide view that gets built"
+      },
+      "keywords": {
+        "en": [
+          "Vision turned into steps",
+          "Firm ground, then making",
+          "The horizon gets a plan",
+          "From watching to acting"
+        ]
+      },
+      "summary": {
+        "en": "You stand on firm ground and see further than before: your band has a loyal local crowd, and you can tell there is a bigger audience out there. The view becomes a task. You stop daydreaming about tours and record the album properly, learn the mixing, book the studio, and make the thing that could carry you there."
+      },
+      "negative": {
+        "en": "A big view can turn the will into a trick. Overselling a project to backers or friends before the work exists builds a promise you then have to scramble to keep."
+      },
+      "advice": {
+        "en": "Break the vision into the first three concrete tasks and start the hardest one this week, with a date for finishing it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The vision has gone stormy or you are not looking at what is behind you, and the work has no steady base. Settle what is unfinished at home before you build."
+        },
+        "second": {
+          "en": "You see the horizon clearly, but the will to make it real is blocked or listless. Do one hour of the dullest practical task, and let it restart you."
+        },
+        "both": {
+          "en": "The view is foggy and the hands are idle, so the future feels like someone else's. Go back to what you did well a year ago and build one small thing on it."
+        }
+      },
+      "jungian": {
+        "en": "Jung named intuition as the function that sees possibilities, and sensation as the one that deals with what is in front of you. A person who has been looking far ahead here hands the vision to the practical will that builds. The gift is a dream with a workshop. The shadow is a vision that keeps growing so the work never has to start."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "wands10",
+      "title": {
+        "en": "The prize that weighs a ton"
+      },
+      "keywords": {
+        "en": [
+          "Winning means carrying",
+          "Success with a heavy load",
+          "Taking on too much",
+          "Will running into burden"
+        ]
+      },
+      "summary": {
+        "en": "You set your sights on a goal and won it: the big contract, the role of team lead, the house with land. Then you find out what it costs to keep. Every new responsibility lands on your shoulders, and soon you are working weekends and carrying tasks no one else seems able to take."
+      },
+      "negative": {
+        "en": "Determination can blind you to limits. You keep carrying because stopping would feel like losing, and the strain shows in your temper and your sleep."
+      },
+      "advice": {
+        "en": "Write down everything you carry and hand one item to someone else this week, even if they do it less well."
+      },
+      "reversed": {
+        "first": {
+          "en": "The win was half-hearted or forced, and now the burden feels like punishment. Ask whether you wanted this goal or only wanted to win."
+        },
+        "second": {
+          "en": "You won, but you refuse to see how heavy the load has become. Ask someone close what they notice; they often see the strain first."
+        },
+        "both": {
+          "en": "Both the drive and the strength to carry are gone. Put down the heaviest load for a day and notice what does not collapse without you."
+        }
+      },
+      "jungian": {
+        "en": "Jung described inflation as the ego swelling with a sense of power it cannot sustain. Here victory leads to taking on everything, as if one person could carry it all. The gift is great capacity. The shadow is pride in endurance, so the burden becomes proof of your worth rather than something to share."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "m07",
+      "title": {
+        "en": "Weighed down, then driving free"
+      },
+      "keywords": {
+        "en": [
+          "Choosing what to carry",
+          "Burden into direction",
+          "Taking control of the load",
+          "Overload turning into decision"
+        ]
+      },
+      "summary": {
+        "en": "You have been carrying too much for too long: caring for a parent, two jobs, a business that rests entirely on you. Eventually something in you sets a course. You decide what you will keep and what you will hand over, hire help, sell the side project and steer your time towards one clear goal."
+      },
+      "negative": {
+        "en": "Taking control can become another burden. You might drive yourself even harder, swapping one load for a new set of ambitious targets."
+      },
+      "advice": {
+        "en": "Pick one responsibility to drop or delegate before you set any new goal. Do that first, this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The burden you carry has broken down, and your new drive is partly flight. Make sure you are choosing a direction, not only escaping."
+        },
+        "second": {
+          "en": "You set down the load, but the will to move on is blocked. Give yourself time to rest before choosing the next goal."
+        },
+        "both": {
+          "en": "The load is still heavy and the will to change has stalled. Ask for help from one person; a shared load often gets the wheels turning."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the psyche's tendency to swing to the opposite extreme, which he called enantiodromia. Here endless carrying gives way to a fierce assertion of will. The gift is freedom regained by choice. The shadow is turning that freedom into a new tyranny of goals, so the burden simply changes shape."
+      }
+    }
+  ]
+}

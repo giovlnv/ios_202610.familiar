@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "pents10",
+      "title": {
+        "en": "An ending that founds a home"
+      },
+      "keywords": {
+        "en": [
+          "Loss that makes room for roots",
+          "Starting a family line",
+          "Letting go to settle",
+          "The end before the household"
+        ]
+      },
+      "summary": {
+        "en": "An old chapter closes: the long years of renting and moving, a relationship that never wanted a future, a career that kept you abroad. With that ended, something lasting can begin, a mortgage, a family, a return to the town your parents live in. The ending clears the ground for a home meant to hold several generations."
+      },
+      "negative": {
+        "en": "Buying the house or starting the family as a cure for grief builds the new home on an unsettled floor. The permanence you rush into ends up carrying the loss you skipped."
+      },
+      "advice": {
+        "en": "Grieve the old life properly before you sign anything long-term. Then ask your family what they hope this home will be."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old chapter refuses to close, and the new household starts with one foot out of the door. Finish the leaving before you invest in the staying."
+        },
+        "second": {
+          "en": "Leaving goes cleanly, but the home it should lead to is slow to come together. Family plans stall over money or disagreement; give them time and patience."
+        },
+        "both": {
+          "en": "Memories pull backwards and the household has not formed. Sit down with the people involved and agree on one shared step, a viewing or a visit."
+        }
+      },
+      "jungian": {
+        "en": "Every family carries a collective inheritance, something larger than any one member. A personal ending makes space for a person to take their place in that line, as parent, heir or keeper of the house, and to put down roots that hold more than one life. The risk comes later, once the house is built: disappearing inside the family role."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m13",
+      "title": {
+        "en": "When the family estate changes"
+      },
+      "keywords": {
+        "en": [
+          "The end of an old household",
+          "Inheritance and loss",
+          "A tradition laid down",
+          "Wealth that changes hands"
+        ]
+      },
+      "summary": {
+        "en": "The family home, the shared business or the yearly gathering has stood for decades and seemed permanent. Then it ends: a parent sells up, the estate is divided, the firm is wound down after the last uncle retires. What was inherited has to be let go or remade, and the family has to find out what connects it besides the house."
+      },
+      "negative": {
+        "en": "Grief over the old household can turn into quarrels about money and objects. Fight over the sideboard long enough and the bond the estate stood for is lost too."
+      },
+      "advice": {
+        "en": "Before anything is divided, ask each person what they value most and why. Keep the stories as carefully as the silver."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family wealth was already shaky, or the bonds were thin behind the gatherings. The ending only reveals this; be honest about it rather than blaming the change."
+        },
+        "second": {
+          "en": "The house is sold or the firm closed, but nobody will let it end inside. The family keeps meeting as if nothing changed and avoids the grief."
+        },
+        "both": {
+          "en": "Everyone can see the estate crumbling, and nobody acts. Call the meeting no one wants to call; a clear ending is kinder than slow decay."
+        }
+      },
+      "jungian": {
+        "en": "Families carry a shared unconscious, Jung thought: habits and expectations passed down without words. When the estate ends, that inheritance becomes visible and each person can choose what to keep. The gift is freedom from duties that were never yours. The shadow is losing all sense of belonging along with the property."
+      }
+    }
+  ]
+}

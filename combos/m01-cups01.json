@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "cups01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "cups01",
+      "title": {
+        "en": "Skill that opens the heart"
+      },
+      "keywords": {
+        "en": [
+          "Making something, then loving it",
+          "Competence turning tender",
+          "A feeling born from work",
+          "The maker moved"
+        ]
+      },
+      "summary": {
+        "en": "You are focused and capable, putting your skills to work with a clear aim. Somewhere in the doing, the heart opens. You build the website for a friend's animal shelter and find you love the dogs; you learn to cook for a new flatmate and a friendship begins that you never planned."
+      },
+      "negative": {
+        "en": "The habit of control can follow you into feeling. Trying to steer a new love or a fragile friendship like a project chills it before it has grown."
+      },
+      "advice": {
+        "en": "Let what you made carry its own message. Notice what moves you in the work this week and give it time without a goal attached."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your focus is scattered or your confidence low, yet a warm feeling arrives anyway, unearned. Accept it without trying to prove you deserve it."
+        },
+        "second": {
+          "en": "You do the work well, but the feeling it could bring is held back or comes out flat. Ask yourself what you are afraid would happen if you cared."
+        },
+        "both": {
+          "en": "The will to act and the open heart are both on hold, and days pass in a dull, efficient grey. One small act of making for someone you love, a card or a meal, can start both again."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the ego as a servant of the Self, the larger centre of the psyche, rather than its master. A capable person here discovers that the work was a doorway, and that something bigger wanted to come through it: affection, joy, a cause. The gift is a life with more heart in it. The shadow is the ego claiming the feeling as another achievement."
+      }
+    },
+    {
+      "first": "cups01",
+      "second": "m01",
+      "title": {
+        "en": "Love that hands you tools"
+      },
+      "keywords": {
+        "en": [
+          "A new feeling turned to action",
+          "Inspired to create",
+          "Joy finding a craft",
+          "The heart gives the plan"
+        ]
+      },
+      "summary": {
+        "en": "A new feeling arrives and fills you: falling in love, a newborn niece, a sudden gladness to be alive. The joy wants somewhere to go, and you find you have the will and the skills to give it a form. You start writing songs again, build the cot yourself, or finally launch the café you kept talking about."
+      },
+      "negative": {
+        "en": "Acting on a high can overreach. Big promises made in the first rush, to a partner or a new venture, are harder to keep once the feeling settles."
+      },
+      "advice": {
+        "en": "Pick one concrete thing to make from the feeling and finish it. Keep the bigger plans for a month from now."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling is muted or held back, and you work hard to make up for it. Busyness is standing in for joy; let yourself feel before you build."
+        },
+        "second": {
+          "en": "You are full of love or joy, but the will to act on it is blocked. The song stays in your head; record one rough version this week."
+        },
+        "both": {
+          "en": "Both the feeling and the drive to act sit quietly under the surface, and life feels muffled. Spend time with whatever made you glad as a child, and notice what you want to make afterwards."
+        }
+      },
+      "jungian": {
+        "en": "Jung used libido for life force in general, not only desire, and it flows where something matters to us. A new love or a birth sends a wave of it through the psyche, and the will catches it and gives it shape. The gift is creativity that comes from fullness rather than ambition. The shadow is chasing the high, starting things only while the feeling is new."
+      }
+    }
+  ]
+}

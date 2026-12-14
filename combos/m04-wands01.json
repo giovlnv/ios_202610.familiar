@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "wands01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "wands01",
+      "title": {
+        "en": "Solid ground, new fire"
+      },
+      "keywords": {
+        "en": [
+          "Stability that frees ambition",
+          "A venture backed by order",
+          "Discipline lighting the match",
+          "Security first, then the leap"
+        ]
+      },
+      "summary": {
+        "en": "Your footing is secure: savings in place, a steady job, the household running without daily crises. From that base a new urge arrives, to start the side business, take up the instrument, train for the race. Because the ground holds, you can act on it at once instead of just dreaming."
+      },
+      "negative": {
+        "en": "Order can smother a spark before it catches. If every new idea must first pass a budget review and a five-year plan, the urge dies in committee."
+      },
+      "advice": {
+        "en": "Give the new idea a small, fixed slot: two evenings a week or a modest sum. Start before the plan is perfect."
+      },
+      "reversed": {
+        "first": {
+          "en": "The base is unsteady, so the new impulse burns fast with nothing to feed it. Fix the money or the schedule first, then light the fire again."
+        },
+        "second": {
+          "en": "Everything is ready but the spark will not catch, or you stamp it out as impractical. Ask what excited you at twenty, and try one small version of it."
+        },
+        "both": {
+          "en": "Structure and drive are both low, and days pass on autopilot. Start with one tiny routine, such as a morning walk, and let the wish to do more return in its own time."
+        }
+      },
+      "jungian": {
+        "en": "Jung counted the creative urge among the basic instincts, as real as hunger. Here it finds a disciplined ego ready to give it hours and money, which is rare and lucky: a new beginning that can actually last. The shadow is the controlling part of you that approves the fire only if it promises results."
+      }
+    },
+    {
+      "first": "wands01",
+      "second": "m04",
+      "title": {
+        "en": "From spark to company"
+      },
+      "keywords": {
+        "en": [
+          "Passion given a structure",
+          "Enthusiasm becoming a business",
+          "The idea needs a boss",
+          "Turning a burst into a plan"
+        ]
+      },
+      "summary": {
+        "en": "It starts with a burst of drive: the idea in the shower, the sudden decision to move, the project you cannot stop thinking about. To survive past the first month, it needs order. You register the business, set working hours and decide who does what, and the impulse turns into something with a name and a bank account."
+      },
+      "negative": {
+        "en": "Once it is official, the fun can drain out of it. You end up managing your passion like a duty and wonder why it no longer feels like yours."
+      },
+      "advice": {
+        "en": "Write the rules for the new project on a single page. Keep one part of it purely for play."
+      },
+      "reversed": {
+        "first": {
+          "en": "The initial drive is weak or borrowed from someone else's excitement, so you build an organisation around a fire that never really caught. Check you still want this before you formalise it."
+        },
+        "second": {
+          "en": "The spark is real but you resist giving it any structure, and it keeps fizzling between bursts. Set one deadline and one weekly slot, and keep them."
+        },
+        "both": {
+          "en": "The idea flickers and the plan never comes, so the project lives as a note on your phone. Choose the smallest version you could finish this month and do it."
+        }
+      },
+      "jungian": {
+        "en": "The new beginning has the look of the divine child, Jung's image for a fresh possibility that is fragile and full of promise. Here it is handed straight to an inner father who knows how to protect and organise it. Done well, the possibility grows up. The shadow is a protector so strict that the child never gets to play."
+      }
+    }
+  ]
+}

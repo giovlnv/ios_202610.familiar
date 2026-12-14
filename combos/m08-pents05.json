@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m08",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m08",
+      "second": "pents05",
+      "title": {
+        "en": "The strong one asks for help"
+      },
+      "keywords": {
+        "en": [
+          "Pride meets hardship",
+          "Courage at the food bank",
+          "Coping alone stops working",
+          "Accepting a lift"
+        ]
+      },
+      "summary": {
+        "en": "You are used to being the strong one, the person who copes and does not complain. Then money runs short or a health scare keeps you off work, and coping alone stops working. Courage now looks different: walking into the food bank, phoning the council, letting a neighbour drive you to the clinic."
+      },
+      "negative": {
+        "en": "Pride dressed as strength keeps you out in the cold. You grit your teeth through the hardship and refuse every hand, then resent the people who did not notice."
+      },
+      "advice": {
+        "en": "Ask for one specific kind of help this week, a lift, a loan, an hour of advice, and accept it without apology."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your resilience is worn thin before the trouble even starts, so the hardship lands harder. Rest counts as courage now; let others carry part of it."
+        },
+        "second": {
+          "en": "You have the nerve, and the hard patch eases or turns out smaller than feared. Use the relief to set up the support you lacked, before the next winter."
+        },
+        "both": {
+          "en": "Both strength and need are hidden, and you struggle quietly while telling everyone you are fine. One honest sentence to the right person brings help nearer than you think."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother is Jung's name for the image of all that nourishes and shelters, and also of what withholds. Someone proud of their own strength often refuses to be mothered, as if needing care were a defeat. Hardship pushes you to receive it anyway: soup, a sofa, a payment plan. Accepting it is the gentler form of courage."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m08",
+      "title": {
+        "en": "Grit grown in the cold"
+      },
+      "keywords": {
+        "en": [
+          "Winter that builds resilience",
+          "Shame giving way",
+          "Payment plan and pride",
+          "Helping others in the cold"
+        ]
+      },
+      "summary": {
+        "en": "Months of hardship have worn you down: debt letters, a cold flat, the feeling of being outside every lit window. Somewhere in that winter a stubborn, gentle strength takes root. You stop feeling ashamed, set up a payment plan, and start sharing what you have learnt with others on the same street."
+      },
+      "negative": {
+        "en": "Hardship can harden into identity. The grit that got you through turns into bitterness, or a fierce pride that refuses comfort even once things improve."
+      },
+      "advice": {
+        "en": "Write down three things you survived this year. Then do one kind thing for someone still in the cold, and let it count as strength."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worst is passing, yet you still act as if the cold has not lifted. Let yourself notice the improvement; courage now means daring to hope."
+        },
+        "second": {
+          "en": "The hard time continues and the inner strength is slow to come, so despair creeps in. Find one person in the same situation; shared hardship weighs less."
+        },
+        "both": {
+          "en": "The struggle and the resilience are both hidden away, and you endure without anyone knowing. Breaking the silence is the first act of strength here."
+        }
+      },
+      "jungian": {
+        "en": "Nigredo, the blackening, is the alchemists' first stage, which Jung read as the dark phase where old certainties dissolve. Poverty or exclusion can be that phase, stripping away the image of a self that never needed anyone. What grows from it here is warmth: patience with your own weakness and with other people's. The shadow is staying in the dark because it has become familiar."
+      }
+    }
+  ]
+}

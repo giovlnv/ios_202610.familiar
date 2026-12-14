@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "wands10",
+      "title": {
+        "en": "Will that bends the back"
+      },
+      "keywords": {
+        "en": [
+          "Conscious overload",
+          "Willpower as weight",
+          "Carrying the project",
+          "Effort with direction"
+        ]
+      },
+      "summary": {
+        "en": "You see the work ahead and decide to shoulder all of it yourself. Launching a shop, renovating a house, organising a wedding: you take on every detail because you can see exactly how it should be. It is effort with a purpose, not blind suffering, but the weight is real and growing."
+      },
+      "negative": {
+        "en": "The load gets confused with the achievement. You refuse to delegate because only you hold the vision, and end up exhausted while the project stalls."
+      },
+      "advice": {
+        "en": "Use your skill to trim the load. Drop the tasks that do not serve the core goal, and keep only what you can carry with clear eyes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ability is there, but doubt or apathy has sunk in. You carry the weight without making progress, so every task feels heavier than it is."
+        },
+        "second": {
+          "en": "The work gets done, but the will behind it is scattered. You carry the burden without remembering why, so the project feels like a chore rather than something you made."
+        },
+        "both": {
+          "en": "The will and the effort are both stalled, and trying without a direction makes the load feel pointless. Take a day away from it, then write down the one goal that still matters."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the role we play for the world, can become a heavy coat, and here it is the role of the indispensable worker. The ego takes on every task to prove its worth. Its gift is real capacity and follow-through. Its shadow is the fear that without the weight you would have no shape, so you keep adding to it."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "m01",
+      "title": {
+        "en": "The load becomes the tool"
+      },
+      "keywords": {
+        "en": [
+          "Burden turned to craft",
+          "Finding the lever",
+          "Effort meets skill",
+          "The house comes into view"
+        ]
+      },
+      "summary": {
+        "en": "You have been carrying too much for too long: a full-time job, a sick relative, a house that needs repairs. Then something clicks and you see how to work the load instead of being crushed by it. A rota, a tool, a new method turns the burden into material you can shape."
+      },
+      "negative": {
+        "en": "The skill arrives late, or you use it only to fit in more work. The relief is brief, because the freed-up hours are filled with the next heavy thing."
+      },
+      "advice": {
+        "en": "Look at the load and find the handle. Use one clear action to change how the weight sits, and let that small success guide the rest."
+      },
+      "reversed": {
+        "first": {
+          "en": "The load is real, but the way out is hidden from you. You have the resources to change things and are too tired to see the solution."
+        },
+        "second": {
+          "en": "The burden eases, but the know-how has not caught up. You are ready to act, yet the tools are not in place, so you stay in the slump a little longer."
+        },
+        "both": {
+          "en": "The weight and the will have both turned inward, and you analyse the burden without lifting a finger. Step outside, ask one practical person how they would do it, and try that."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the trickster as the part of the psyche that breaks rules and finds the unexpected way out. After years of dutiful carrying, it shows up as a cheeky idea: what if you simply did this differently? The gift is relief through cleverness rather than more effort. The shadow is using the new trick only to cram in more duty, so the old role survives intact."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m15",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "pents03",
+      "title": {
+        "en": "Compulsion put to work"
+      },
+      "keywords": {
+        "en": [
+          "Obsession turned into craft",
+          "A drive given a bench",
+          "Shared work loosens the grip",
+          "Late nights with the team"
+        ]
+      },
+      "summary": {
+        "en": "A craving that usually runs you, for control, for approval, for the next late-night fix, finds its way into a shared task. You join a small team rebuilding a café or shipping an app, and the same hunger now has colleagues, a plan and a deadline. Others see the drive and give it a shape it never had alone."
+      },
+      "negative": {
+        "en": "The compulsion only changes costume. You start working through every evening, call it dedication, and the people beside you begin carrying the cost of your need to be needed."
+      },
+      "advice": {
+        "en": "Name the craving honestly to one colleague. Then agree clear hours and one piece of the work that is yours, so the drive serves the job instead of the other way round."
+      },
+      "reversed": {
+        "first": {
+          "en": "The craving stays hidden, so it leaks into the work sideways: snapping at the team, hoarding tasks, staying late for reasons you will not say. Admitting the pull is what frees the collaboration."
+        },
+        "second": {
+          "en": "The drive is honest, but the shared work does not hold it. The plans are vague, the team keeps changing, and the hunger has nowhere to go but back into the old habit."
+        },
+        "both": {
+          "en": "The old pull and the stalled project keep each other company. One small, finished piece of work done with someone else, a repaired shelf or a sent draft, starts both moving."
+        }
+      },
+      "jungian": {
+        "en": "What we refuse in ourselves does not vanish; it waits. Bringing a compulsion into a workshop with other people is a way of letting it be seen without letting it rule. The gift is raw drive finally put to use. The shadow is the workaholic who never noticed the chain simply moved to the desk."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m15",
+      "title": {
+        "en": "Good work, tight collar"
+      },
+      "keywords": {
+        "en": [
+          "Skill that becomes a leash",
+          "Indispensable and stuck",
+          "Praise as a hook",
+          "The team that cannot spare you"
+        ]
+      },
+      "summary": {
+        "en": "It starts well: you are good at your trade and people love working with you, whether on a renovation crew or a hospital ward. Bit by bit the praise turns into dependence, theirs on you and yours on being needed. The rota keeps your name on it, and saying no starts to feel like betrayal."
+      },
+      "negative": {
+        "en": "Being irreplaceable feels like security, so you guard it. The habit of always saying yes hardens until your whole worth rests on a job description someone else wrote."
+      },
+      "advice": {
+        "en": "Teach one task to a colleague this week. Notice how it feels to be less essential, and ask yourself what you would do with the hours that freed up."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collaboration is shaky from the start, so the hook is not praise but fear of being left out. You take on extra shifts to earn a place that was never quite offered."
+        },
+        "second": {
+          "en": "The craft is sound, and the pull to over-commit stays mostly inside. You feel the hook of being needed but notice it early, which gives you room to set terms before it tightens."
+        },
+        "both": {
+          "en": "The work is patchy and the dependence is quiet, so nothing seems wrong. Asking one honest question, about pay, credit or hours, brings both into the open and lets you choose."
+        }
+      },
+      "jungian": {
+        "en": "A role that fits too well can swallow the person playing it. Jung called the mask we show the world the persona; it turns dangerous when the skilled colleague can no longer take it off. The person here guards a reputation the way an addict guards a supply. Its gift is real competence, and its shadow is the self left at home."
+      }
+    }
+  ]
+}

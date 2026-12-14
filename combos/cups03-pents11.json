@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents11",
+      "title": {
+        "en": "Classmates who became friends"
+      },
+      "keywords": {
+        "en": [
+          "Study group",
+          "New learning",
+          "Shared encouragement",
+          "Fresh start"
+        ]
+      },
+      "summary": {
+        "en": "At forty-two you enrol in an evening course in accountancy, expecting to sit quietly at the back. Instead you fall in with three classmates who meet in the library café before every exam, quizzing each other over cheap coffee. When the results come out, all four of you pass and celebrate in the pub opposite."
+      },
+      "negative": {
+        "en": "A study group can become more social than studious. If the café chat stretches and the books stay closed, the friendship may cost you the qualification."
+      },
+      "advice": {
+        "en": "Keep the first hour for work and the second for talk. Encourage each other most when the material is dullest."
+      },
+      "reversed": {
+        "first": {
+          "en": "The friendships are new and fragile, and one classmate drops out. Stay in touch even when the course no longer binds you."
+        },
+        "second": {
+          "en": "The learning is exciting but you doubt you belong among younger students. Your life experience is an asset in the room."
+        },
+        "both": {
+          "en": "You skip the study sessions and struggle alone. Ask to join the group again; they will probably be glad."
+        }
+      },
+      "jungian": {
+        "en": "Learning in company revives something of childhood, when friendship and discovery went together. The psyche often finds new growth through others who share the same uncertainty. Jung valued the child archetype as the bearer of future possibilities; adults returning to study can meet it again, especially when they laugh at their own mistakes together."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "cups03",
+      "title": {
+        "en": "A small idea, cheered on"
+      },
+      "keywords": {
+        "en": [
+          "Encouragement",
+          "First steps",
+          "Support network",
+          "Testing an idea"
+        ]
+      },
+      "summary": {
+        "en": "Your friends throw you a farewell drink when you leave your office job, and someone jokes that you should finally sell the chutneys you bring to every party. The next month you take a stall at the Saturday market with twelve jars and a hand-lettered sign, and three of those friends turn up to buy the first ones."
+      },
+      "negative": {
+        "en": "Friendly encouragement can drown out honest feedback. If nobody tells you the labels are hard to read, sales will stall while everyone smiles."
+      },
+      "advice": {
+        "en": "Ask one friend to be blunt about price, labels and taste, and treat their notes as part of the start."
+      },
+      "reversed": {
+        "first": {
+          "en": "The idea was born in a mood of celebration and needs sober planning. Work out costs before buying more jars."
+        },
+        "second": {
+          "en": "Your friends are supportive but you are afraid to fail in front of them. Small, quiet trials ease that fear."
+        },
+        "both": {
+          "en": "The joke stays a joke and the chutney stays at parties. Try one market day before deciding it is not for you."
+        }
+      },
+      "jungian": {
+        "en": "Many new ventures begin as play among friends. The psyche's playful side, which Jung linked to the creative instinct, often finds ideas that serious planning would never reach. Encouragement from a circle gives courage. The next step is to let the idea meet the real world, where it can be tested, adjusted and made solid."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "wands14",
+    "swords07"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "wands14",
+      "second": "swords07",
+      "title": {
+        "en": "The leader who goes it alone"
+      },
+      "keywords": {
+        "en": [
+          "A firm hand at the top",
+          "A plan kept from the board",
+          "Acting in secret",
+          "Trust at stake"
+        ]
+      },
+      "summary": {
+        "en": "As chair of the housing co-op you are convinced the building needs new windows before winter, and the committee keeps postponing the vote. So you quietly get three quotes, choose a firm and sign a provisional contract yourself, planning to present it as a done deal. Late one night you realise you will have to explain why you went behind everyone's back."
+      },
+      "negative": {
+        "en": "Strong will that acts in secret turns leadership into manipulation. If the committee finds out from the contractor rather than from you, they will doubt every decision you have made."
+      },
+      "advice": {
+        "en": "Tell the committee everything at the next meeting before you mention the quotes. Offer to cancel the contract if they vote against it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your conviction was shakier than you admit, and the secrecy hides that you were not sure of the case. Test it openly before you defend it."
+        },
+        "second": {
+          "en": "The secret comes out before you speak, through a careless email from the window firm. Apologise first and explain second."
+        },
+        "both": {
+          "en": "You neither act openly nor drop the plan, and the windows stay rotten. Put the full proposal in writing and ask for a vote within the month."
+        }
+      },
+      "jungian": {
+        "en": "Cunning has its place in the psyche: it looks for side doors when the front door is slow. In a leader it can feel like decisiveness, but it erodes trust faster than any delay. Bringing the plan into the light turns that cunning back into honest will, which is the only kind a co-op can follow for long."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "wands14",
+      "title": {
+        "en": "A lone plan grows into leadership"
+      },
+      "keywords": {
+        "en": [
+          "Working quietly alone",
+          "An idea tested in secret",
+          "Stepping into the open",
+          "Taking charge"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have been quietly building a database of every empty shop on your high street, visiting landlords in your lunch breaks and telling no one. This spring you present it at the traders' meeting with a plan to fill the units with pop-ups. The room goes quiet, then the chair asks if you will lead the project."
+      },
+      "negative": {
+        "en": "Moving from working alone to leading others is a big step. If you keep doing everything yourself, the traders will treat it as your hobby rather than their project."
+      },
+      "advice": {
+        "en": "Share the database with the committee and give each member one landlord to contact. Meet weekly to check progress."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your secrecy was more fear than strategy; you were afraid the idea would be laughed at. Notice that fear before it makes you hold back again."
+        },
+        "second": {
+          "en": "You accept the role but lead impatiently, frustrated that others work more slowly than you did alone. Slow down to their pace for the first month."
+        },
+        "both": {
+          "en": "The plan stays in your laptop and the shops stay empty. Show the database to one trader you trust and ask what they think."
+        }
+      },
+      "jungian": {
+        "en": "Introversion served you well while you built the idea quietly. Leadership asks for extraversion, turning outward to people and persuasion. The move from one to the other is uncomfortable, and necessary if the idea is to belong to the street rather than only to you."
+      }
+    }
+  ]
+}

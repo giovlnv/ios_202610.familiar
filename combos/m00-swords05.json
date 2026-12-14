@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "swords05",
+      "title": {
+        "en": "Innocence walks into a fight"
+      },
+      "keywords": {
+        "en": [
+          "Naivety meeting conflict",
+          "Played by someone sharper",
+          "A bruising first lesson",
+          "Unprepared for the cost"
+        ]
+      },
+      "summary": {
+        "en": "You start something new expecting fair play, and walk into a contest. The new office has a colleague who takes credit for your ideas, or the online group turns on the newcomer. Your open trust meets someone who plays to win, and you come away bruised."
+      },
+      "negative": {
+        "en": "You risk deciding the whole world is like this and turning cynical. Or you fight back on their terms and become what hurt you."
+      },
+      "advice": {
+        "en": "Learn the rules of the place before you speak up. Keep a record of your work and share it with someone you trust."
+      },
+      "reversed": {
+        "first": {
+          "en": "Fear of looking foolish keeps you out of the arena, while others fight below. Watching first is wise; staying out forever is not."
+        },
+        "second": {
+          "en": "You start openly and the rivalry stays small and passing. Notice who plays dirty, and keep your distance without a war."
+        },
+        "both": {
+          "en": "Hesitation and old shame keep you from trying again. Take one small, concrete step in a place where nobody has a score to settle."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, everything we refuse to see in ourselves, often meets us first in other people. A naive newcomer collides with someone else's ruthlessness and also discovers their own hidden anger. The gift is a tougher, clearer mind. The shadow is letting the hurt turn you into the bully you met."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m00",
+      "title": {
+        "en": "Walking away from the fight"
+      },
+      "keywords": {
+        "en": [
+          "Defeat turning into freedom",
+          "Letting go of being right",
+          "The relief of losing",
+          "Empty hands, open road"
+        ]
+      },
+      "summary": {
+        "en": "A long conflict has drained you: the family feud over a will, the office battle, the endless online argument. You lose, or you win and feel nothing. Instead of fighting on, you turn your back and start something new, lighter for having given up the need to be right."
+      },
+      "negative": {
+        "en": "Walking away can skip the lesson. You risk carrying the same pattern into the next place and meeting the same fight again."
+      },
+      "advice": {
+        "en": "Accept the loss and leave without a parting shot. Spend the time and attention you get back on something that is yours."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat is kept private, a quiet humiliation you still chew on. Talk it through once with someone neutral, then let it rest."
+        },
+        "second": {
+          "en": "You leave the fight, but keep looking over your shoulder, and the new start feels guarded. Let the old rival fade from your thoughts."
+        },
+        "both": {
+          "en": "You are waiting for an apology that will not come. Let go of the need for closure, and take one step in a new direction anyway."
+        }
+      },
+      "jungian": {
+        "en": "The ego loves to be right, and a lost fight can feel like a threat to its very existence. Seeing that you survive losing loosens its grip. The gift is a freedom bigger than any victory. The shadow is resentment, which keeps you tied to the old battlefield long after you have left it."
+      }
+    }
+  ]
+}

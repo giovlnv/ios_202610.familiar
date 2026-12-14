@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "pents06"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "pents06",
+      "title": {
+        "en": "Skill that gives back"
+      },
+      "keywords": {
+        "en": [
+          "Talent shared freely",
+          "Success turning generous",
+          "Teaching what you know",
+          "Giving from strength"
+        ]
+      },
+      "summary": {
+        "en": "You have built something with your skills, and now you start to share it. The programmer runs free coding classes at the library; the successful baker gives day-old bread to a shelter; the consultant mentors two young people at no charge. What you can do becomes something others receive."
+      },
+      "negative": {
+        "en": "Generosity from strength can turn into control. If you decide what others need and expect gratitude, the gift becomes a quiet way of staying on top."
+      },
+      "advice": {
+        "en": "Ask the people you help what they actually need. Give that, and let them give something back in their own way."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your skill is shaky, and you give to feel competent or liked. Give within your means and look after your own work too."
+        },
+        "second": {
+          "en": "You have plenty to share, but the giving is uneven: too much to some, nothing to others, or strings attached. Look at who benefits."
+        },
+        "both": {
+          "en": "The will to act and the habit of sharing have both gone quiet, and you keep to yourself. Offer one hour of your skill to someone who asked."
+        }
+      },
+      "jungian": {
+        "en": "Jung noted that where love is missing, the will to power fills the gap. Helping others is fertile ground for it, because the giver holds the purse. Here a capable person shares their skill; the gift is real help that changes lives. The shadow is needing the people you help to stay a little smaller than you."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "m01",
+      "title": {
+        "en": "Help received, then put to work"
+      },
+      "keywords": {
+        "en": [
+          "Support becoming action",
+          "A mentor's push",
+          "Using a loan well",
+          "From receiving to building"
+        ]
+      },
+      "summary": {
+        "en": "Someone gives you what you need: a loan to start the shop, a mentor who opens doors, a friend who lends you their workshop for a summer. That support becomes the ground for your own will. You take what was given and make something with it, and the bakery opens, the portfolio is finished, the first contract signed."
+      },
+      "negative": {
+        "en": "Help can come with expectations you do not see at first. You risk building your plans around someone else's wishes, or feeling forever in debt."
+      },
+      "advice": {
+        "en": "Be clear about the terms of the help, in money and in feeling. Then use it fully and thank the giver with results."
+      },
+      "reversed": {
+        "first": {
+          "en": "The help is uneven or comes with strings, and you build on it anyway. Sort out the terms before you invest your time."
+        },
+        "second": {
+          "en": "You receive support but do not act on it, and the chance fades. Take one step this week that the help made possible."
+        },
+        "both": {
+          "en": "Help is neither offered nor taken, and your own drive is low, so things stall. Ask one person for one specific kind of support."
+        }
+      },
+      "jungian": {
+        "en": "The wise old man or woman is Jung's name for the inner or outer guide who arrives with the right help at the right moment. A mentor or a generous friend can carry that figure for you. The gift is confidence borrowed until it becomes your own. The shadow is waiting for the next guide instead of trusting what you learnt."
+      }
+    }
+  ]
+}

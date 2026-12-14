@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "wands06"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "wands06",
+      "title": {
+        "en": "A brave guess that wins"
+      },
+      "keywords": {
+        "en": [
+          "Risk turning to reward",
+          "Courage noticed by others",
+          "First public success",
+          "Bravery that pays"
+        ]
+      },
+      "summary": {
+        "en": "You take a chance on instinct, entering the competition, pitching the idea, putting your work online. It lands, and people notice. Within weeks you are being congratulated, shared, perhaps promoted, and the success proves that trusting yourself was right."
+      },
+      "negative": {
+        "en": "Applause can go to your head. You risk mistaking one success for a pattern and taking bigger risks with less thought."
+      },
+      "advice": {
+        "en": "Enjoy the recognition and thank the people who helped. Then quietly note what you did right, so you can do it again."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hesitate, but the reward is still within reach if you move. A smaller, braver step is enough."
+        },
+        "second": {
+          "en": "You take the risk and the result is good, but nobody much notices. Trust the private win over the public applause."
+        },
+        "both": {
+          "en": "You wait for permission or recognition before you start. Begin the small project today and let it speak for itself."
+        }
+      },
+      "jungian": {
+        "en": "Inflation is the ego's swelling when it identifies with a success that also came from luck and others. The beginner who wins fast is exposed to it. The gift is real confidence. The shadow is starting to perform for the crowd and forgetting the playful instinct that won in the first place."
+      }
+    },
+    {
+      "first": "wands06",
+      "second": "m00",
+      "title": {
+        "en": "The winner walks off the stage"
+      },
+      "keywords": {
+        "en": [
+          "Success as a springboard",
+          "Leaving the pedestal",
+          "Restless after applause",
+          "Dropping the laurels"
+        ]
+      },
+      "summary": {
+        "en": "The award, the promotion, the race: you have won. Instead of resting on it, you are already looking past the applause. You use the confidence to try something unknown, perhaps a field where nobody knows your name."
+      },
+      "negative": {
+        "en": "You risk getting bored the moment you reach the top, leaving a trail of half-enjoyed victories behind."
+      },
+      "advice": {
+        "en": "Enjoy the win for a week, then try something new where you can be a beginner again."
+      },
+      "reversed": {
+        "first": {
+          "en": "The success feels empty or comes late, and you want to quit before it is complete. Let yourself finish what you started."
+        },
+        "second": {
+          "en": "You have the success but fear losing it, so you stay on the safe path of the winner. Let the laurels go and try something small."
+        },
+        "both": {
+          "en": "You want the glory and want to run, so you do neither. Pick one direction, even if it is imperfect."
+        }
+      },
+      "jungian": {
+        "en": "Recognition feeds the persona, the face we show the world, and the Self can feel cramped inside it. Leaving the podium lets something fresher grow. The gift is humility after success. The shadow is a fear of being defined by one achievement, which can keep you running from every success."
+      }
+    }
+  ]
+}

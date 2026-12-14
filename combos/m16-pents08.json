@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "pents08",
+      "title": {
+        "en": "Learning the trade properly"
+      },
+      "keywords": {
+        "en": [
+          "Online shop wiped out",
+          "Skill rebuilt piece by piece",
+          "Careful work after shock",
+          "Mastery from a loss"
+        ]
+      },
+      "summary": {
+        "en": "Your online shop is hacked and three years of listings vanish in an afternoon. Instead of hiring someone to put it back, you sign up for an evening course and learn to build and secure the site yourself, one module a week. The loss turns into a craft you never meant to learn."
+      },
+      "negative": {
+        "en": "Grief turns into perfectionism, and you rebuild so carefully that the shop never reopens. The learning becomes a place to hide from the loss."
+      },
+      "advice": {
+        "en": "Choose one skill the loss exposed and set aside two regular hours a week to practise it. Launch something small before it is perfect."
+      },
+      "reversed": {
+        "first": {
+          "en": "The disaster stays mostly internal, a near miss or a scare, and the urge to learn is weaker. Use the fright as the reason to start the course anyway."
+        },
+        "second": {
+          "en": "Careful learning turns into empty ambition, and you want to be an expert by Friday. Slow down and let the skill grow at its own pace."
+        },
+        "both": {
+          "en": "The upset is ignored and the learning never begins, so you stay exposed in exactly the same way. Book the first lesson; the rest will follow."
+        }
+      },
+      "jungian": {
+        "en": "Jung linked the work of the hands to the sensation function, attention to what is in front of you now. After a shock, patient craft brings scattered attention back into the body. The gift here is a slow confidence earned one task at a time. The shadow is busyness, where the learning becomes a way of never facing what was lost."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m16",
+      "title": {
+        "en": "Twenty years of perfect sentences"
+      },
+      "keywords": {
+        "en": [
+          "Mastery that stopped moving",
+          "Craft as identity",
+          "The market shifts overnight",
+          "Skill without imagination"
+        ]
+      },
+      "summary": {
+        "en": "As a translator you spent twenty years perfecting your craft, and clients trusted your eye for detail. Then software takes half your work within a single season. The careful, piece-by-piece mastery you built your identity on is shaken, and you have to ask what part of it was ever just the routine."
+      },
+      "negative": {
+        "en": "You cling to the craft as it was and take the change as an insult. Your pride in the work turns into bitterness about a world that stopped valuing it."
+      },
+      "advice": {
+        "en": "Find the part of your skill that no machine or newcomer can copy. Offer that, by name, to one client this month."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine has already gone stale and your heart is not in the work. When the shift comes, it ends something you had quietly stopped loving."
+        },
+        "second": {
+          "en": "The change is slow instead of sudden, and you can ignore it for a while. Use the grace period to adapt rather than to deny."
+        },
+        "both": {
+          "en": "The craft runs on autopilot and the shake-up keeps hovering, so you work on without direction. Learn one new tool this month and see how it changes your view."
+        }
+      },
+      "jungian": {
+        "en": "When identity rests on a single skill, the persona, the role we show the world, is welded to the work. A sudden shift in the market pulls the two apart. It hurts like a personal attack. It also frees the craftsman to find what in the craft was really theirs and what was only habit."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents10",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents10",
+      "second": "pents11",
+      "title": {
+        "en": "An old shop, a young apprentice"
+      },
+      "keywords": {
+        "en": [
+          "Three generations on the high street",
+          "A teenager's new passion",
+          "Paying for the course",
+          "Tradition in new hands"
+        ]
+      },
+      "summary": {
+        "en": "Your family has run the same fish-and-chip shop on the high street for three generations. When your teenage daughter starts asking about frying temperatures and spends Saturdays testing batters in the back kitchen, you realise the tradition might carry on in a new form. You pay for a short food-science course and let her try recipes the family never dared."
+      },
+      "negative": {
+        "en": "Family pride can crush a young learner, so that every experiment is compared with how her grandfather did it."
+      },
+      "advice": {
+        "en": "Give your daughter one item on the menu to run her own way, and resist correcting her for a whole season."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have stopped seeing the shop as anything but a chore, and you nearly miss what she sees in it. Stand at the fryer beside her for a Saturday and let her show you what interests her."
+        },
+        "second": {
+          "en": "Her enthusiasm runs ahead of her: by summer she wants a food van, a website and a vegan menu, and none of it is costed. Help her pick one idea and test it on a single Friday."
+        },
+        "both": {
+          "en": "You are tired of the shop and she is impatient with it, so the talk of a future stays talk. Agree on one change you will both try this month, and leave the bigger decisions until it has run."
+        }
+      },
+      "jungian": {
+        "en": "Projection, seeing your own unlived wishes in someone else, is the risk when a teenager takes up the family trade: in her you may see the experimenter you never let yourself be. Her fascination gives the shop a future and gives her roots. What you do is step back far enough that her way has room, so she is not carrying your old dream as well as the fryer."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "pents10",
+      "title": {
+        "en": "A learner finds a people"
+      },
+      "keywords": {
+        "en": [
+          "Evening classes for fun",
+          "Welcomed into a community",
+          "Skills that connect",
+          "Belonging through study"
+        ]
+      },
+      "summary": {
+        "en": "You begin learning Welsh at evening classes, at first purely for fun. Within a year you are helping at the local eisteddfod, invited to classmates' family meals and chatting with your grandmother's old neighbours in their own language. What started as a private hobby has given you a place in a wider family."
+      },
+      "negative": {
+        "en": "Belonging can blur your own direction, so that you take on duties for the community and stop learning for yourself."
+      },
+      "advice": {
+        "en": "Protect one class a week purely for your own progress, separate from all the community events."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your study was patchy and you joined in before your Welsh was ready, so you nod through conversations you only half follow. Say when you are lost; people slow down, and you learn faster."
+        },
+        "second": {
+          "en": "The welcome is real but you keep it to yourself: you feel at home at the meals and still leave first, never offering to host. Invite your classmates round once this term, in whatever Welsh you have."
+        },
+        "both": {
+          "en": "The lessons slip and the gatherings start to feel like duty, and you drift from both without anyone quite noticing. Go back to one class and one gathering this month, and see who is pleased to see you."
+        }
+      },
+      "jungian": {
+        "en": "A language carries a people's memory, and learning one can connect you with the collective unconscious, the shared layer of images, songs and ways of seeing that no single person owns. The beginner becomes part of a lineage without being born into it. Keep your own voice in the chorus, or the belonging you found will slowly replace the curiosity that found it."
+      }
+    }
+  ]
+}

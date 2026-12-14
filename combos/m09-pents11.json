@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "pents11",
+      "title": {
+        "en": "Reflection that starts an apprenticeship"
+      },
+      "keywords": {
+        "en": [
+          "Quiet clarity, a new study",
+          "Choosing what to learn",
+          "A beginner after reflection",
+          "Curiosity with direction"
+        ]
+      },
+      "summary": {
+        "en": "A quiet period, a slow summer or months between jobs, shows you what you really want to learn. The answer is practical: a pottery course, an accountancy exam, an apprenticeship with a carpenter. You start as a beginner again, fascinated by the materials, and the solitude you came from keeps you focused."
+      },
+      "negative": {
+        "en": "Reflection can make you too serious about a beginning. You expect yourself to be good at once, and the curiosity that should carry you is crushed by impatience."
+      },
+      "advice": {
+        "en": "Sign up for the first lesson or buy the first tools this week, and give yourself permission to be clumsy for a while."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never found the quiet to decide, so you sign up for several things at once. Drop all but one and give it a proper chance."
+        },
+        "second": {
+          "en": "You know what you want to learn, but the start is delayed by money, time or nerves. Begin with a free book or a short video and keep the wish alive."
+        },
+        "both": {
+          "en": "You neither reflect nor try anything new, and life feels like repetition. Visit a workshop, a library or an evening class just to look around."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw curiosity as a sign of the psyche reaching towards what it has not yet lived. After solitude, the reach takes the shape of a practical apprenticeship, and the beginner's eye becomes a gift. The shadow is the inner critic, the voice that judges you as an expert before you have learnt anything."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m09",
+      "title": {
+        "en": "An eager start, then deeper study"
+      },
+      "keywords": {
+        "en": [
+          "Enthusiasm needing patience",
+          "A hobby becoming a calling",
+          "Learning alone at night",
+          "From novelty to depth"
+        ]
+      },
+      "summary": {
+        "en": "You begin with excitement: a new garden plot, a coding course, a book on bread baking that you cannot put down. The first rush passes and the real work turns out to be slow and private. You start spending evenings alone with the material, and the hobby slowly becomes something closer to a calling."
+      },
+      "negative": {
+        "en": "The turn inward can drain the joy. You become so serious about studying properly that the playful curiosity that got you started disappears."
+      },
+      "advice": {
+        "en": "Keep a regular quiet time for study, and once a week do something with your new skill purely for fun."
+      },
+      "reversed": {
+        "first": {
+          "en": "The first enthusiasm was thin or borrowed from someone else, and you withdraw when it fades. Ask whether the subject is truly yours before you invest more time."
+        },
+        "second": {
+          "en": "You are curious, but you will not give the subject the quiet attention it needs, and you skim from book to book. Choose one and finish it."
+        },
+        "both": {
+          "en": "Interest fades and you avoid any time alone to rekindle it. Go back to the very first thing that caught your eye and try it again, slowly."
+        }
+      },
+      "jungian": {
+        "en": "A new interest often comes with the freshness Jung connected with the divine child: something young and full of promise. Study in solitude helps that promise grow into skill. The gift is a lasting love of learning. The shadow is a dry seriousness that buries the child under homework."
+      }
+    }
+  ]
+}

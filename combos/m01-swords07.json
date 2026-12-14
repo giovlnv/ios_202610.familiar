@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "swords07",
+      "title": {
+        "en": "Talent working in the shadows"
+      },
+      "keywords": {
+        "en": [
+          "Skill used quietly",
+          "The secret plan",
+          "Slipping out with the prize",
+          "Cleverness without witnesses"
+        ]
+      },
+      "summary": {
+        "en": "You have the skill to make things happen, and you choose to use it alone and out of sight. You build the side business on company time, plan your resignation without telling anyone, or take the client list with you when you go. It works, for now, and nobody knows how."
+      },
+      "negative": {
+        "en": "Acting in secret leaves you without allies when something goes wrong. What you take quietly can come back as a reputation you did not want."
+      },
+      "advice": {
+        "en": "Check which parts of your plan you would be willing to explain openly. Change the ones you would not."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is low, and the secret plan is a way to avoid an honest conversation. Have the conversation instead."
+        },
+        "second": {
+          "en": "You use your skill well, but the hidden move is clumsy or gets found out. Own it before someone else tells the story."
+        },
+        "both": {
+          "en": "The cleverness has gone quiet and the secrets weigh on you. Tell one trusted person what you have been hiding, and decide together what to do."
+        }
+      },
+      "jungian": {
+        "en": "The trickster, Jung's figure of the clever rule-breaker, lives in every capable person. Here it plans its own escape: quick, resourceful and secret. The gift is the ability to slip through a system that would hold you back. The shadow is a cleverness that starts to deceive even you about why you are doing it."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m01",
+      "title": {
+        "en": "The hidden plan comes out"
+      },
+      "keywords": {
+        "en": [
+          "Secret strategy going public",
+          "Claiming what you built",
+          "From cunning to craft",
+          "Stepping out of hiding"
+        ]
+      },
+      "summary": {
+        "en": "You have been working alone and quietly, maybe for good reasons: a project nobody believed in, a plan to leave, a talent you kept to yourself. Now you bring it into the open. You show the prototype to your boss, publish under your own name, or tell your family what you have been building."
+      },
+      "negative": {
+        "en": "Going public after secrecy can feel exposed, and others may feel deceived. You risk defending yourself instead of explaining."
+      },
+      "advice": {
+        "en": "Explain why you kept it quiet, briefly and honestly. Then show what you made and let it speak."
+      },
+      "reversed": {
+        "first": {
+          "en": "The secret plan was not as clean as you think, and bringing it out reveals gaps. Fix them before you push ahead."
+        },
+        "second": {
+          "en": "The plan is ready, but you hold back from showing it. Choose a date and a person, and reveal it."
+        },
+        "both": {
+          "en": "The secrets stay hidden and the drive to act is low, so you live a double life. Decide which secret you want to keep and which one is costing you too much."
+        }
+      },
+      "jungian": {
+        "en": "For Jung, integrating the shadow means owning what you did in the dark and bringing it into the light. Here a quiet strategy becomes a public act. The gift is a talent that no longer has to hide. The shadow is the fear that people will see only the sneaking and not the skill."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "pents12",
+      "title": {
+        "en": "A long plan, walked slowly"
+      },
+      "keywords": {
+        "en": [
+          "Command carried out patiently",
+          "The plan meets the plod",
+          "Steady steps to a set goal",
+          "Rules kept week by week"
+        ]
+      },
+      "summary": {
+        "en": "You set a firm goal with clear rules: pay off the student loan in five years, renovate the cottage room by room, train for a long race on a fixed schedule. Now the plan turns into slow, steady work. Every month you make the payment, sand another door, run the miles, with little to show for weeks at a time."
+      },
+      "negative": {
+        "en": "Two stubborn tendencies together can stop you from adjusting. You keep following the plan long after it stopped making sense, because changing it feels like weakness."
+      },
+      "advice": {
+        "en": "Keep the routine, and schedule one honest review every three months. Change the plan when the facts change, not when you are bored."
+      },
+      "reversed": {
+        "first": {
+          "en": "The goal was set by pride or by someone else's expectations, and the plodding feels pointless. Ask whether the plan is truly yours before the next step."
+        },
+        "second": {
+          "en": "The plan is good, but the daily work slips into inertia or resentment. Shrink the next step until it is easy to do today, and do it."
+        },
+        "both": {
+          "en": "The goal is fuzzy and the effort stalled, and you feel heavy. Set one small target for this week and finish it; momentum returns step by step."
+        }
+      },
+      "jungian": {
+        "en": "The alchemists linked lead with Saturn, the slow and heavy planet, and Jung read lead as the weight of duty that has to be worked through rather than escaped. A firm plan carried out patiently is that kind of work. The gift is real strength built by persistence. The shadow is becoming the role, the dutiful plodder who no longer remembers why he started."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m04",
+      "title": {
+        "en": "Patience that earns a say"
+      },
+      "keywords": {
+        "en": [
+          "Reliability turned into leverage",
+          "The steady one sets terms",
+          "Slow work, firm stand",
+          "From plod to authority"
+        ]
+      },
+      "summary": {
+        "en": "You have worked steadily and without fuss for a long time: extra shifts, years of the same reliable service, savings built a little each month. That patience has quietly earned you power. You negotiate a better contract, tell your manager which hours you will work, or buy the flat and set your own rules for living there."
+      },
+      "negative": {
+        "en": "A patient person who finally takes charge can hold on to grievances. You turn every past sacrifice into a rule others must now honour, and become harder to work with."
+      },
+      "advice": {
+        "en": "List what your reliability has earned you and ask for one thing clearly this week. Keep the request specific and backed by facts."
+      },
+      "reversed": {
+        "first": {
+          "en": "The steady work was partly inertia, a way of avoiding risk, and authority will feel uncomfortable. Make sure you want the role before claiming it."
+        },
+        "second": {
+          "en": "You have earned the right to set terms, but you keep deferring to others. Stop waiting to be noticed; book the meeting and say what you want."
+        },
+        "both": {
+          "en": "Work has become a rut and your voice is quiet, and the years pass unrecognised. Talk to one ally about your next step; being seen by someone helps you see yourself."
+        }
+      },
+      "jungian": {
+        "en": "Jung spoke of the inertia of libido, the psyche's tendency to keep doing what it has always done. Patient, steady effort uses that inertia well, as reliability. When it turns into authority, the gift is a leader people trust because he has shown up for years. The shadow is a new ruler who refuses all change, because steadiness has become the only virtue he knows."
+      }
+    }
+  ]
+}

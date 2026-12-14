@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups06",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups06",
+      "second": "pents05",
+      "title": {
+        "en": "Better days, harder now"
+      },
+      "keywords": {
+        "en": [
+          "Remembering better times",
+          "Pride refusing help",
+          "Present hardship",
+          "Solidarity within reach"
+        ]
+      },
+      "summary": {
+        "en": "You grew up in a house where money was never discussed because it was never short. Now, with your hours cut and the rent rising, you keep picturing those easy Christmases and feel too ashamed to tell anyone how tight things have become."
+      },
+      "negative": {
+        "en": "Comparing now with a comfortable past makes the hardship feel like failure. Pride keeps you from help that is close by."
+      },
+      "advice": {
+        "en": "Tell one friend plainly what is going on, and book an appointment with a free debt advice service."
+      },
+      "reversed": {
+        "first": {
+          "en": "The past was less comfortable than you remember, and nostalgia hides lessons from leaner times. Ask an older relative how they managed."
+        },
+        "second": {
+          "en": "A neighbour or friend holds out help, but you refuse it out of habit. Accept one small thing and notice that it does not diminish you."
+        },
+        "both": {
+          "en": "Silence and cutting back alone become the plan, and no one notices. A single honest phone call would break the isolation."
+        }
+      },
+      "jungian": {
+        "en": "Identification with a role, mistaking yourself for a part you play, here means being the one from the comfortable family. Hardship strips that role away. You find that you are still you without it, and that asking for help is a human act rather than a fall."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "cups06",
+      "title": {
+        "en": "Hard times, a familiar face"
+      },
+      "keywords": {
+        "en": [
+          "Hardship shared",
+          "Kindness from your past",
+          "Accepting help",
+          "Warmth in a lean winter"
+        ]
+      },
+      "summary": {
+        "en": "Money is tight this winter and you finally walk into the community pantry at the church hall, cheeks burning. The volunteer behind the table turns out to be your old childminder, who greets you by your childhood nickname and sends you home with a bag of food and an invitation to tea."
+      },
+      "negative": {
+        "en": "Old comfort can make you feel small again, a child being fed rather than an adult in a hard patch. Shame can keep you from going back."
+      },
+      "advice": {
+        "en": "Accept the tea, and when things ease, offer an afternoon of your own time at the pantry."
+      },
+      "reversed": {
+        "first": {
+          "en": "You will not admit the hardship, and the friendly face makes it harder to hide. Let her see the truth, since she has seen worse."
+        },
+        "second": {
+          "en": "The kindness reopens painful memories of a childhood that was also lean. Notice the old fear, then remind yourself what has changed."
+        },
+        "both": {
+          "en": "You walk past the hall twice and go home empty-handed. Going in with a friend next time would make it easier."
+        }
+      },
+      "jungian": {
+        "en": "Kinship libido, the instinct that binds people into families and tribes, is what pulls you towards that familiar face. In hardship it reminds you that you belong somewhere. You let yourself be recognised and fed, and the belonging becomes something you can later give back."
+      }
+    }
+  ]
+}

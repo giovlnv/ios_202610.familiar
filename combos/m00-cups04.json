@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "cups04",
+      "title": {
+        "en": "A leap into quiet discontent"
+      },
+      "keywords": {
+        "en": [
+          "New start, inner pause",
+          "Faith met with apathy",
+          "Open door, closed heart",
+          "Beginning without desire"
+        ]
+      },
+      "summary": {
+        "en": "You start something new on impulse and the shine wears off fast. The new job, the flat in another town, the course you signed up for at midnight all arrive, and you sit with arms folded, unmoved. The leap was real, but the heart has not caught up."
+      },
+      "negative": {
+        "en": "The danger is deciding too quickly that the new thing is not for you. You miss the good offers that come after the first dull week."
+      },
+      "advice": {
+        "en": "Put down the bag and look up. Accept the small offer in front of you, even if it feels ordinary, to break the cycle of apathy."
+      },
+      "reversed": {
+        "first": {
+          "en": "You stand at the edge but do not step, and blame boredom for it. The apathy is cover for fear of trying and being bad at something."
+        },
+        "second": {
+          "en": "You begin with open eyes and stay curious. The offer you nearly ignored gets a second look, and the first quiet stretch is just a pause, not a verdict."
+        },
+        "both": {
+          "en": "Nothing moves: no new start, no real rest. Pick one tiny commitment, a class or a walk with a friend, and keep it for a week regardless of mood."
+        }
+      },
+      "jungian": {
+        "en": "Libido, in Jung's wide sense of psychic interest, sometimes drains inward after a leap, as if the psyche needs to digest the change. The withdrawal is a gift when it lets you feel what you really want from the new life. It turns sour when sulking becomes a stance and every offer is judged before it is tasted."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "m00",
+      "title": {
+        "en": "Waking up to a new chance"
+      },
+      "keywords": {
+        "en": [
+          "Break from the routine",
+          "Apathy turning to risk",
+          "Boredom as a starting gun",
+          "Dropping the known"
+        ]
+      },
+      "summary": {
+        "en": "You have been sitting with what you have, bored and slightly resentful: the same job, the same Friday nights. Then something small catches your eye, an advert or a friend's idea, and you look up. Restlessness turns into a decision, and you drop the routine for something untried."
+      },
+      "negative": {
+        "en": "You risk leaping just to feel something. If the boredom came from inside, it packs itself and follows you to the new place."
+      },
+      "advice": {
+        "en": "Write down what bored you before you leave it. Then take the offer, and check that it answers at least one item on that list."
+      },
+      "reversed": {
+        "first": {
+          "en": "The boredom is already over, or you never admitted to it, and the new start comes almost by accident. Go with it, but say honestly what you were tired of."
+        },
+        "second": {
+          "en": "You finally look up, but the leap stays in your head. Daydreams of a different life replace the routine without changing it; give one of them a date."
+        },
+        "both": {
+          "en": "You are too tired to want the old life or the new one. Rest properly first; the wish to try something returns once you are no longer running on empty."
+        }
+      },
+      "jungian": {
+        "en": "Enantiodromia is Jung's word for a state that, pushed far enough, turns into its opposite. Long apathy becomes a sudden appetite for risk. Its gift: the stuck part finally moves. The shadow is swinging so hard that you mistake flight for freedom and repeat the same boredom elsewhere."
+      }
+    }
+  ]
+}

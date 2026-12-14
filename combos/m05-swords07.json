@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "swords07",
+      "title": {
+        "en": "Tradition with a secret agenda"
+      },
+      "keywords": {
+        "en": [
+          "Polite deception",
+          "Using the system",
+          "Smart conformity",
+          "Learning the rules to break them"
+        ]
+      },
+      "summary": {
+        "en": "You know the rules of the game: the workplace hierarchy, the family expectations, the way your friends do things. Instead of speaking your mind or rebelling openly, you learn to play along while quietly securing your own advantage. You smile, you nod, and you keep your real intentions to yourself."
+      },
+      "negative": {
+        "en": "The risk is becoming a people-pleaser who never gets what they actually want. You may stay in a job or a relationship out of convenience, hiding your dissatisfaction until it boils over."
+      },
+      "advice": {
+        "en": "Use the structure to your benefit, but do not let it swallow you. Decide what you truly want and move towards it while you keep your head down."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rules are slipping, and your private plan is showing. You are being caught bending the rules, or your quiet strategy is failing because you trusted the wrong mentor."
+        },
+        "second": {
+          "en": "You follow the tradition, but the advantage you sought is elusive. You play the game and still feel left out of the loop; check who is really sharing the secrets."
+        },
+        "both": {
+          "en": "The system is closed and your strategy is stuck in your head. You need to talk to someone you trust to see if your secret plan is actually workable."
+        }
+      },
+      "jungian": {
+        "en": "The trickster, the sly figure who slips through rules rather than breaking them openly, lives inside a very proper life here. You are the dutiful employee in the meeting and the one quietly sending out your CV at night. The gift is social cleverness: you know how a system works and can use it. The shadow is a double life that becomes a habit, until nobody, sometimes not even you, knows what you really want."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m05",
+      "title": {
+        "en": "The outsider asks to enter"
+      },
+      "keywords": {
+        "en": [
+          "Self-taught seeking a stamp",
+          "Secrets brought to authority",
+          "From side door to front door",
+          "Earning the formal title"
+        ]
+      },
+      "summary": {
+        "en": "You have been working things out alone, often on the quiet: teaching yourself the trade from videos, taking the side door into a career, keeping a plan from your family. Now that private path needs a stamp. You sit the exam, ask for the formal title or bring the secret to someone with authority, and the outsider asks to be let in."
+      },
+      "negative": {
+        "en": "The habit of working round rules follows you inside. You may bend the exam rules or hide gaps in your record, and a title gained by cunning never quite feels earned."
+      },
+      "advice": {
+        "en": "Be honest about how you learnt what you know. Ask the institution what it needs from you, and give it openly rather than through the back door."
+      },
+      "reversed": {
+        "first": {
+          "en": "The secret plan is half abandoned, and you approach the authority unsure what to admit. Settle your own story first; a partial confession is harder to carry than a full one."
+        },
+        "second": {
+          "en": "You bring your skills to the institution, but it is slow, closed or rigid. Use its guidance where it helps without giving up the independence that taught you so much."
+        },
+        "both": {
+          "en": "Both the private plan and the formal route are on hold. You hover at the edge of the group, neither in nor out; choose one honest step, an application or a conversation, and take it."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the outsider's path as part of individuation, but an ego that learns alone eventually needs to be witnessed by others. Here the trickster, the clever part of you that gets round rules, asks the elders to recognise it. The gift is skill that becomes legitimate and can be passed on. The shadow is keeping one foot outside, so even the earned title feels like something you smuggled in."
+      }
+    }
+  ]
+}

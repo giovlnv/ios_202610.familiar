@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "wands12",
+      "title": {
+        "en": "Restless nights, a sudden road trip"
+      },
+      "keywords": {
+        "en": [
+          "Restlessness looking for a door",
+          "Booking on impulse",
+          "Flight dressed as adventure",
+          "Knowing how far to go"
+        ]
+      },
+      "summary": {
+        "en": "Weeks of restless nights and a mood you cannot shake end one Thursday when you book a ferry and a week of hostels, leaving on Saturday. The rush of packing feels wonderful. Somewhere on the motorway it occurs to you that you have not sorted things with work properly, and that you are not sure what you are driving away from."
+      },
+      "negative": {
+        "en": "Acting on a mood without knowing what it is turns adventure into flight. Plans made in a rush tend to collapse halfway, and the restlessness comes back with you."
+      },
+      "advice": {
+        "en": "Go, but call work today and sort the time off properly. On the trip, keep a notebook of what you notice yourself feeling."
+      },
+      "reversed": {
+        "first": {
+          "en": "The restlessness was never felt, only acted out, so even you are surprised by the trip. Ask yourself on the first evening what you needed."
+        },
+        "second": {
+          "en": "The mood is strong but the urge to act stalls; you browse ferries every night and book nothing. Take a single day trip this weekend."
+        },
+        "both": {
+          "en": "The restlessness sinks into lethargy and the urge to move disappears. Walk a route you have never taken, starting from your front door."
+        }
+      },
+      "jungian": {
+        "en": "Restlessness is often the unconscious calling for change, and action is the ego's quickest answer. The question is whether the movement is outer only. A trip helps when it carries a question; without one it repeats the mood in a new place. The hot impulse needs some intuition, Jung's function of sensing where things lead, about where and why."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m18",
+      "title": {
+        "en": "Half-finished and second-guessing"
+      },
+      "keywords": {
+        "en": [
+          "A burst of enthusiasm",
+          "Walls knocked down too soon",
+          "Doubts in the dust",
+          "Joining drive and purpose"
+        ]
+      },
+      "summary": {
+        "en": "You bought the old flat and started knocking walls down the first weekend, full of plans and certain of the vision. Three months in, the money is thinner, the builder is unreliable, and you stand in the dust at night unsure what you were thinking. The bold charge has run into a long, confusing middle."
+      },
+      "negative": {
+        "en": "Doubt after a rushed start makes you swing between abandoning the project and charging at it again. Either way, decisions get made on mood rather than on the plans."
+      },
+      "advice": {
+        "en": "Write down what has to be finished for the flat to be liveable, and do only that. Get one second opinion on the budget."
+      },
+      "reversed": {
+        "first": {
+          "en": "The start was hesitant rather than rushed, and the confusion now comes from never having a clear plan. Draw one up before you buy anything else."
+        },
+        "second": {
+          "en": "The charge goes on and you refuse to feel any doubt, adding new jobs to the list. Stop for a week and look at what you have."
+        },
+        "both": {
+          "en": "The drive is gone and the doubts are buried; you have simply stopped going round to the flat. Visit it this weekend and finish one small job."
+        }
+      },
+      "jungian": {
+        "en": "The fire of a bold start is close to what Jung called inflation, a sense of being bigger and surer than you are. The long middle brings the deflation: money worries, doubts, a wish to be rescued. That drop is painful but useful, because the plan that comes out of it fits the actual person and budget."
+      }
+    }
+  ]
+}

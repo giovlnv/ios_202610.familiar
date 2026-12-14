@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords09",
+    "pents08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords09",
+      "second": "pents08",
+      "title": {
+        "en": "A mistake caught, a habit made"
+      },
+      "keywords": {
+        "en": [
+          "An error at work",
+          "Replaying it at night",
+          "Checking everything twice",
+          "Learning the craft"
+        ]
+      },
+      "summary": {
+        "en": "As a junior structural engineer, you put a wrong load figure in a drawing for a school extension, and a senior colleague caught it before it went out. You lie awake for a week replaying the moment. Then you start checking every calculation twice and ask her to teach you how she spots errors so fast."
+      },
+      "negative": {
+        "en": "Fear of another mistake can harden into perfectionism, checking so much that you slow the whole team and never trust your own work."
+      },
+      "advice": {
+        "en": "Ask your colleague for an hour each month to review your work together, and keep a list of what she teaches you."
+      },
+      "reversed": {
+        "first": {
+          "en": "You barely let the mistake register, and it shows as nerves at every review. Talk it through with her, and the lesson can land."
+        },
+        "second": {
+          "en": "The checking becomes routine without thought: you tick boxes but stop thinking about loads. Ask why each check matters, not only whether it is done."
+        },
+        "both": {
+          "en": "The error stays unspoken and you keep your head down, avoiding the colleague who caught it. Thank her for the catch; it opens the door to learning from her."
+        }
+      },
+      "jungian": {
+        "en": "A young professional's ego likes to stake its worth on being right first time. The caught mistake shakes that belief, and at night it either defends itself or collapses into shame. Asking your colleague to teach you is the ego growing up: it accepts that skill comes from practice and correction, not from never being wrong, and lets a senior's eye become part of your own judgement."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "swords09",
+      "title": {
+        "en": "Before the recital, at night"
+      },
+      "keywords": {
+        "en": [
+          "Months of practice",
+          "Routine without joy",
+          "Fear on the eve",
+          "Remembering why"
+        ]
+      },
+      "summary": {
+        "en": "For eight months you have practised two hours a day for your piano diploma recital, scales first, every evening the same. Three nights before the exam you lie awake sure you will freeze in the first bar. At two you realise you cannot remember the last time you played something just because you loved it."
+      },
+      "negative": {
+        "en": "Night fear can make you cram more practice into the last days, drilling the pieces until they lose whatever life they had."
+      },
+      "advice": {
+        "en": "Play one piece you love just for yourself each evening before the recital, and practise the programme only once a day."
+      },
+      "reversed": {
+        "first": {
+          "en": "The routine was emptier than you admitted, discipline without pleasure for months. Bring one joyful piece back into it now."
+        },
+        "second": {
+          "en": "The fear goes underground and you sleep, but play stiffly in rehearsals. Say aloud to your teacher that you are frightened; naming it loosens the hands."
+        },
+        "both": {
+          "en": "Practice and worry both go flat, and you play mechanically and lie awake mechanically. Take a day off the piano altogether and listen to a recording you love."
+        }
+      },
+      "jungian": {
+        "en": "Compensation is the unconscious balancing what the conscious attitude leaves out. Eight months of disciplined routine have left out joy, and the night fear before the recital arrives to say so. It is less a warning of failure than a correction from inside. Letting pleasure back into the practice, even one piece played for its own sake, answers it better than another hour of drilling."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "pents11",
+      "title": {
+        "en": "Falling for a subject"
+      },
+      "keywords": {
+        "en": [
+          "New passion",
+          "Study",
+          "Curiosity",
+          "Joyful learning"
+        ]
+      },
+      "summary": {
+        "en": "A free lecture on Roman coins at your local museum lights something you have not felt since childhood. Within a month you have enrolled in an evening certificate in archaeology, and you spend Saturday mornings washing animal bones in a dig hut, absorbed and happy."
+      },
+      "negative": {
+        "en": "A new passion can make you neglect practical needs. If you spend all your spare money on courses and books, the bills may pile up."
+      },
+      "advice": {
+        "en": "Set a budget for your new interest, and keep track of your notes so that your learning builds steadily."
+      },
+      "reversed": {
+        "first": {
+          "en": "The excitement is real but you doubt you are clever enough. Ask the tutor about your progress."
+        },
+        "second": {
+          "en": "The course is slower and more technical than you hoped. Stay with it through the dull parts."
+        },
+        "both": {
+          "en": "The spark fades and you stop going to lectures. Visit the museum again and see whether it rekindles."
+        }
+      },
+      "jungian": {
+        "en": "A new passion can feel like falling in love. The psyche awakens to a subject that seems to promise meaning. Jung recognised that such enthusiasm often points towards a part of the self that has been waiting to grow. Feeding it with steady study, week after week, lets the passion become knowledge that stays with you after the first glow has faded."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "cups01",
+      "title": {
+        "en": "An apprentice finds their heart"
+      },
+      "keywords": {
+        "en": [
+          "Practical learning",
+          "Emotional discovery",
+          "Vocation",
+          "Joy"
+        ]
+      },
+      "summary": {
+        "en": "You started an apprenticeship as a plumber because the money was good and your uncle had a firm. Two years in, you are sent to fix the heating at a day centre for older people, and the residents' delight when the radiators come back on makes you grin all the way home."
+      },
+      "negative": {
+        "en": "Discovering joy in your work can make you idealistic. If you expect every job to feel that good, the routine ones may disappoint."
+      },
+      "advice": {
+        "en": "Notice the kind of work that moves you, and talk to your uncle about doing more of it."
+      },
+      "reversed": {
+        "first": {
+          "en": "You started for practical reasons and feel guilty for not being more passionate. Let the feeling grow naturally."
+        },
+        "second": {
+          "en": "The joy is real but the job still has hard, dirty days. Keep the good moments in mind on those days."
+        },
+        "both": {
+          "en": "You brush off the feeling and treat it as just a job. Ask yourself what made you grin."
+        }
+      },
+      "jungian": {
+        "en": "Practical learning can lead to emotional discovery. The psyche sometimes finds its vocation through the back door, through a job taken for money that turns out to serve others. Jung believed that meaning often appears unexpectedly in ordinary tasks, and a warm radiator in a cold room is not a small thing to the people sitting beside it."
+      }
+    }
+  ]
+}

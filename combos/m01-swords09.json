@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "swords09",
+      "title": {
+        "en": "The planner who cannot sleep"
+      },
+      "keywords": {
+        "en": [
+          "Control turning into worry",
+          "Sleepless planning",
+          "Skill feeding anxiety",
+          "The mind that will not stop"
+        ]
+      },
+      "summary": {
+        "en": "You are capable and you like to be in charge. Lately the mind will not stop: you lie awake running the numbers, rehearsing the difficult conversation, checking for every way the plan could go wrong. The skill that helps you by day keeps you up at night."
+      },
+      "negative": {
+        "en": "Too much control turns planning into fear. You risk exhausting yourself over disasters that never come."
+      },
+      "advice": {
+        "en": "Write the worries on paper before bed and close the notebook. Talk to someone about the fear that keeps coming back."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is low, and the anxiety fills the space where action should be. Take one small step on the problem tomorrow morning."
+        },
+        "second": {
+          "en": "You keep busy and in control, but the worry is pushed away rather than faced. Let one fear be spoken out loud."
+        },
+        "both": {
+          "en": "You neither act nor face the fear, and sleep suffers. Get help with the practical side first, then the worry."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw anxiety as the unconscious knocking on the door when the ego will not listen. For someone who likes to be in control, the nights are when that knocking gets loud. The gift is a warning about what you have been ignoring. The shadow is answering every knock with more control instead of opening the door."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m01",
+      "title": {
+        "en": "After the sleepless night, action"
+      },
+      "keywords": {
+        "en": [
+          "Fear turning into a plan",
+          "Facing the dark",
+          "Using the worry",
+          "Waking with a task"
+        ]
+      },
+      "summary": {
+        "en": "You have had nights of fear: lying awake over money, a relationship in trouble, a family member's health. Then morning comes and you act: you call the bank, book the doctor's appointment, or sit down with your partner. The fear becomes a list of things you can do."
+      },
+      "negative": {
+        "en": "Acting out of fear can make you rush or overcorrect. You risk solving the wrong problem because the anxiety was loudest."
+      },
+      "advice": {
+        "en": "Write down the worry and the first practical step. Do that step today, and let the rest wait."
+      },
+      "reversed": {
+        "first": {
+          "en": "The anxiety is still raw, and your action is frantic. Slow down and ask for help with the next step."
+        },
+        "second": {
+          "en": "You face the fear, but the will to act is weak. Choose one small task and do it now."
+        },
+        "both": {
+          "en": "The worry lingers in the dark and nothing gets done. Share it with someone, then take one step together."
+        }
+      },
+      "jungian": {
+        "en": "Jung called the inner work of facing what frightens us a confrontation with the unconscious, a dialogue rather than a battle. Here the fear of the night turns into a plan in the morning. The gift is courage grounded in practical action. The shadow is never asking what the fear was trying to tell you."
+      }
+    }
+  ]
+}

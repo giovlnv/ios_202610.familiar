@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "pents01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "pents01",
+      "title": {
+        "en": "The leap lands on solid ground"
+      },
+      "keywords": {
+        "en": [
+          "Faith meeting form",
+          "A first real opportunity",
+          "Seed money after a risk",
+          "Luck that needs tending"
+        ]
+      },
+      "summary": {
+        "en": "You take a chance with little security, and something solid appears. A job offer after you moved without one, a first paying client for a side project, a small grant for an idea you pitched on a whim. The open-ended start now has a foothold in the material world."
+      },
+      "negative": {
+        "en": "The first coin can feel like a fortune. You risk spending the opportunity before it has grown, or treating one lucky break as a business plan."
+      },
+      "advice": {
+        "en": "Take the offer, then give it structure: a budget, a weekly hour, a bank account for it alone."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hesitate to take the step, so the practical opportunity passes or comes late. Act on the offer that is on the table, imperfect as it is."
+        },
+        "second": {
+          "en": "You make the leap, but the material side is slow: the money is small or the contract keeps slipping. Keep a second income while it settles."
+        },
+        "both": {
+          "en": "The nerve and the means are both lacking for now. Start small and concrete, one sale or one class, and let the next step show itself."
+        }
+      },
+      "jungian": {
+        "en": "The new start needs a body, and the psyche gives it one: an offer, a sum, a place to begin. Jung called sensation the function that grasps what is real and present. Here it catches the dream and anchors it. The shadow is grabbing the anchor so tightly that the curiosity which found it is forgotten."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "m00",
+      "title": {
+        "en": "Security that buys freedom"
+      },
+      "keywords": {
+        "en": [
+          "Savings as a ticket",
+          "A stable base for risk",
+          "Investing in the unknown",
+          "Money that frees"
+        ]
+      },
+      "summary": {
+        "en": "Savings, a trade, a steady job that taught you a skill: the base is already solid. Instead of guarding it, you use it to fund a leap, six months travelling or a course in something unrelated. Having a base makes the unknown less frightening."
+      },
+      "negative": {
+        "en": "The resource can become a reason not to move. Or you spend the whole cushion on a whim and land with nothing to fall back on."
+      },
+      "advice": {
+        "en": "Decide how much of your security you can afford to risk, set it apart, and use it. Keep the rest untouched."
+      },
+      "reversed": {
+        "first": {
+          "en": "The opportunity is there, but you do not see it as yours to use. Count what you have; it is more than you assume."
+        },
+        "second": {
+          "en": "You start the adventure, but the money drains faster than expected. Check the budget every week and adjust the plan rather than the dream."
+        },
+        "both": {
+          "en": "You keep what you have and do not dare spend any of it on yourself. Book one small thing with a fixed price, and notice that the ground holds."
+        }
+      },
+      "jungian": {
+        "en": "Security gives the ego a place to stand, and from there the Self can call it outward. The gift is a risk taken with eyes open, funded rather than reckless. The shadow is a belief that you must earn freedom completely before you can have any of it, which keeps the leap forever next year."
+      }
+    }
+  ]
+}

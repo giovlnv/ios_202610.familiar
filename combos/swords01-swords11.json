@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords01",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords01",
+      "second": "swords11",
+      "title": {
+        "en": "A clear idea, sharp eyes"
+      },
+      "keywords": {
+        "en": [
+          "New insight",
+          "Vigilance",
+          "Testing the idea",
+          "Watching carefully"
+        ]
+      },
+      "summary": {
+        "en": "An idea for an app that matches people who want to swap skills arrives so clearly that you sketch the whole thing on a napkin. Instead of building it at once, you spend three months watching how people already swap skills in local groups, reading forums and asking sharp questions. Every observation refines the idea further."
+      },
+      "negative": {
+        "en": "Vigilance can turn into endless research that never becomes action. You might keep refining until someone else builds the app first."
+      },
+      "advice": {
+        "en": "Set a deadline for the research, then build the simplest version and test it with ten real users."
+      },
+      "reversed": {
+        "first": {
+          "en": "The first clarity was less solid than it felt, and the research keeps showing flaws you do not want to see. Let them change the idea."
+        },
+        "second": {
+          "en": "The watching tips into suspicion, and you start believing every competitor is stealing your idea. Share it with a few trusted people."
+        },
+        "both": {
+          "en": "The idea and the research both stall, and the napkin sits in a drawer under takeaway menus. Showing the sketch to one friend who uses skill-swap groups would bring it back to life."
+        }
+      },
+      "jungian": {
+        "en": "Intuition, the function that sees possibilities whole, hands you the napkin; careful observation is its testing ground. A mind that only watches from a distance can sharpen the idea or paralyse it, depending on whether it ever comes down to act. Letting real users answer your questions is how ideas become real rather than perfect napkins."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "swords01",
+      "title": {
+        "en": "Curiosity sharpens into clarity"
+      },
+      "keywords": {
+        "en": [
+          "Curiosity",
+          "Patient questions",
+          "Sudden understanding",
+          "A clear fix"
+        ]
+      },
+      "summary": {
+        "en": "For months you have puzzled over why sales at your small online tea shop dip every third week. You track orders in a notebook and ask regulars sharp questions; then one evening, comparing dates, everything falls into place: the courier changes its collection day every third week, and orders arrive late just when people reorder. You ring a new courier the next morning."
+      },
+      "negative": {
+        "en": "Acting on a sudden understanding can make you treat it as the whole story. You might fix the courier and stop asking the questions that found it."
+      },
+      "advice": {
+        "en": "Switch couriers on a trial basis, and keep the notebook going for another three months to see what else it shows."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your watching has been more anxious than curious, every dip read as the start of the end. Notice how much of the worry the notebook was holding for you, and whether it still needs to."
+        },
+        "second": {
+          "en": "The clear answer makes you hasty, and you sign a year's contract with the new courier before comparing prices. Get two more quotes and sign for three months instead."
+        },
+        "both": {
+          "en": "The questions stop, the dips continue and you put them down to bad luck. One evening with the order data and a pot of tea, searching for patterns, would bring the curiosity and the clarity back."
+        }
+      },
+      "jungian": {
+        "en": "Curiosity is the mind's way of hunting, patient and alert, and its prize is the moment when scattered facts suddenly form a pattern. That moment has a quality of revelation, as if the answer arrived from outside. It came from the slow work of attention, and keeping that attention alive is what turns one insight into a habit of seeing clearly."
+      }
+    }
+  ]
+}

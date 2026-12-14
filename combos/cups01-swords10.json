@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "swords10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "swords10",
+      "title": {
+        "en": "Love at the lowest point"
+      },
+      "keywords": {
+        "en": [
+          "An open heart",
+          "A hard ending",
+          "Feeling in the ruins",
+          "Kindness that holds"
+        ]
+      },
+      "summary": {
+        "en": "Your shop has gone into administration, and on the day the shutters come down for the last time, an old customer brings you a card signed by forty regulars. You stand on the pavement with tears running down your face, stunned that you meant so much to so many. The loss is total, and so is the love."
+      },
+      "negative": {
+        "en": "Kindness at the worst moment can feel unbearable, and you may push it away to stay in control. If you refuse it, you face the ending alone when you did not have to."
+      },
+      "advice": {
+        "en": "Keep the card somewhere you will see it. Write back to the customer who organised it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The love is warm but you cannot take it in, too ashamed of the failure. Read the messages again in a month."
+        },
+        "second": {
+          "en": "The ending is less final than it looks; some customers want to know where you will go next. Leave a note in the window."
+        },
+        "both": {
+          "en": "Grief and shame shut out the kindness, and you hide from everyone. Go back to the street in a week and say goodbye properly."
+        }
+      },
+      "jungian": {
+        "en": "At the bottom of a loss, the psyche can be most open to feeling, because the ego's defences are down. A gift of love arriving at that moment can reach places that years of success never touched. Letting it in does not undo the loss, but it changes how you carry it."
+      }
+    },
+    {
+      "first": "swords10",
+      "second": "cups01",
+      "title": {
+        "en": "From the floor, a new feeling"
+      },
+      "keywords": {
+        "en": [
+          "Rock bottom",
+          "Turning point",
+          "Love returns",
+          "Starting again"
+        ]
+      },
+      "summary": {
+        "en": "After redundancy and a landlord's sale cost you your job and your home in the same year, you moved into a small rented flat and stopped seeing friends. One Sunday your teenage daughter turns up with a cake she has baked, and you sit at the tiny table laughing at its lopsided icing."
+      },
+      "negative": {
+        "en": "A moment of warmth can make you think the worst is over. If you expect every day to feel like Sunday, the hard days will hit harder."
+      },
+      "advice": {
+        "en": "Ask your daughter to come every Sunday, and let it become a small ritual."
+      },
+      "reversed": {
+        "first": {
+          "en": "The lowest point is not quite behind you, and you are still raw. Let the warmth help without expecting it to heal everything."
+        },
+        "second": {
+          "en": "The feeling is fragile and the next visit is awkward. Keep the door open anyway."
+        },
+        "both": {
+          "en": "You stay withdrawn and the visits stop. Ring her and ask her to come again."
+        }
+      },
+      "jungian": {
+        "en": "In the old images of rebirth, the lowest point is where the new life starts. A small gesture of love can be the first sign. Noticing it, and making room for more, is how the psyche begins to rebuild after a collapse, one small, lopsided, ordinary Sunday at a time."
+      }
+    }
+  ]
+}

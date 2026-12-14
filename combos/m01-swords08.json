@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "swords08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "swords08",
+      "title": {
+        "en": "Every tool, and a locked mind"
+      },
+      "keywords": {
+        "en": [
+          "Ability held back by belief",
+          "The cage made of thoughts",
+          "Talent frozen by fear",
+          "Can, but will not"
+        ]
+      },
+      "summary": {
+        "en": "You have the skill and the resources, but your mind tells you that you cannot use them. The talented painter believes she has no right to sell her work; the capable manager is convinced he will fail if he applies for the top job. Everything you need is there, and you stand still."
+      },
+      "negative": {
+        "en": "Overthinking can make the trap feel real. You risk spending years convinced you are stuck while the door is open."
+      },
+      "advice": {
+        "en": "Write down the rule that holds you back, then test it once this week. Ask someone who has done what you want how they started."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your skills feel rusty and the fear seems justified. Start with a small practice to rebuild confidence."
+        },
+        "second": {
+          "en": "You have the ability, but the trap is extra tight, full of anxious what-ifs. Talk to someone who sees you clearly."
+        },
+        "both": {
+          "en": "You feel neither capable nor trapped, just numb. Begin with a small action that has nothing to do with the big fear."
+        }
+      },
+      "jungian": {
+        "en": "A parental complex, in Jung's sense, is a set of old rules absorbed in childhood that keeps speaking with authority. It can tell a capable adult they are not allowed to shine. The gift of noticing it is freedom: the voice is old, not true. The shadow is believing it so fully that you call your fear common sense."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "m01",
+      "title": {
+        "en": "Free of the cage, at work"
+      },
+      "keywords": {
+        "en": [
+          "Breaking free and acting",
+          "The blindfold removed",
+          "Seeing your own power",
+          "From trapped to capable"
+        ]
+      },
+      "summary": {
+        "en": "For a long time you felt trapped: by a job you hated, a relationship that limited you, a belief that you were not good enough. Then the confusion lifts and you see that the bonds were looser than you thought. You use your skills at once: you apply for the course, start the business, speak up in the meeting."
+      },
+      "negative": {
+        "en": "The rush of freedom can make you overreach. You risk jumping into the first big move just to prove you are no longer stuck."
+      },
+      "advice": {
+        "en": "Take one clear step that proves to you that you are free. Then plan the next one calmly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The trap was real and still has a hold on you, and acting feels forced. Keep going slowly; freedom is a habit."
+        },
+        "second": {
+          "en": "You see the way out, but the will to act is weak or scattered. Choose one thing to do this week."
+        },
+        "both": {
+          "en": "You stay half in the cage, and the drive to act is low. Ask someone you trust to help you take the first step."
+        }
+      },
+      "jungian": {
+        "en": "For Jung, becoming conscious of what binds you is half the work of being free. Here the cage of fearful thoughts is seen for what it is, and the will is released. The gift is action grounded in a new view of yourself. The shadow is a freedom that has to keep proving itself in bigger and bigger moves."
+      }
+    }
+  ]
+}

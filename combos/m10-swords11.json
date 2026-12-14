@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "swords11",
+      "title": {
+        "en": "Fate puts a question to you"
+      },
+      "keywords": {
+        "en": [
+          "Chance meeting that sparks insight",
+          "Sudden change demands clarity",
+          "Luck tested by scrutiny",
+          "The unexpected inquiry"
+        ]
+      },
+      "summary": {
+        "en": "A turn of events arrives that you did not plan: a job offer from a stranger, an email that changes your weekend, a rumour at work about a restructuring. Your mind goes on alert, asking questions and gathering facts. You look closely at the new direction and test whether it fits before you say yes."
+      },
+      "negative": {
+        "en": "You spend the opportunity analysing it to death instead of acting. Busy watching from a distance, you miss the ground changing beneath your feet."
+      },
+      "advice": {
+        "en": "Stay awake to the signs. Ask questions, check the details, and use the sudden shift as a chance to see the bigger picture."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change is slow or goes the wrong way, and your attention scatters. You read the signs wrongly or look in the wrong direction; check your facts before you react."
+        },
+        "second": {
+          "en": "Luck turns, but your watchfulness tips into suspicion: you look for the catch in every offer and trust nobody. Ask one direct question instead of spying from afar."
+        },
+        "both": {
+          "en": "The timing is off and your mind is scattered; you hunt for patterns in the noise. Step back from news and gossip for a few days and let things settle."
+        }
+      },
+      "jungian": {
+        "en": "A sudden change wakes the thinking function, Jung's term for making sense of the world through logic and questions. You become the alert observer, watching the rumour turn into fact. The gift is clear sight in an unsettled time. The risk is detachment, watching your own life like a spectacle from a hilltop instead of living it."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m10",
+      "title": {
+        "en": "Mind sets the wheel in motion"
+      },
+      "keywords": {
+        "en": [
+          "Curiosity as a catalyst",
+          "A question that changes fate",
+          "Looking up to see the turn",
+          "Agency in the cycle"
+        ]
+      },
+      "summary": {
+        "en": "A question comes first: a bold query at a meeting, an idea posted online, a curious email to someone you admire. You ask it, and life answers by moving: an invitation follows, a new role opens, a conversation sends you somewhere new. A simple thought, voiced at the right moment, becomes a change of direction."
+      },
+      "negative": {
+        "en": "A passing thought can look like destiny. Chasing every new idea without grounding it leaves you spinning in circles."
+      },
+      "advice": {
+        "en": "Ask the question that has been on your tongue, at the next meeting or by email this week. Then watch what comes back."
+      },
+      "reversed": {
+        "first": {
+          "en": "Overthinking keeps you from asking, and things move without your input, leaving you wondering what you missed."
+        },
+        "second": {
+          "en": "You ask the question, but the answer is slow or unclear. Things are shifting, but you are too focused on the details to see the wider pattern."
+        },
+        "both": {
+          "en": "Thoughts tangle and the timing is wrong, so nothing you ask gets a clear answer. Put the questions on paper and wait a week before sending any of them."
+        }
+      },
+      "jungian": {
+        "en": "Curiosity is the mind reaching towards what it does not yet know, and Jung noticed that such reaching often constellates, or calls up, an answer from outside. The email to a stranger becomes the thread that pulls a new chapter towards you. The gift is agency through questions. The shadow is the trickster in the mind, stirring up problems for the thrill of seeing what happens."
+      }
+    }
+  ]
+}

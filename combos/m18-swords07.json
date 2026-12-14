@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "swords07",
+      "title": {
+        "en": "The secret file on next door"
+      },
+      "keywords": {
+        "en": [
+          "Suspicion without proof",
+          "Quiet evidence gathering",
+          "Acting alone, telling no one",
+          "Fear turned into strategy"
+        ]
+      },
+      "summary": {
+        "en": "You have a feeling the neighbour downstairs is complaining about you to the landlord, though nobody has said so. Instead of asking, you start a secret file: timed notes of their noise, photos of the bins. The fear has become a private strategy, and every evening you spend on it takes you further from simply knocking on their door."
+      },
+      "negative": {
+        "en": "A plan built on a hunch can create the conflict it expects. If the neighbour finds out about the file before you ever speak, you become the problem you feared they saw in you."
+      },
+      "advice": {
+        "en": "Knock and ask one friendly, direct question about the noise or the bins. Keep the notes, but let the conversation come first."
+      },
+      "reversed": {
+        "first": {
+          "en": "The suspicion is fading, but the habit of secrecy stays. You keep gathering evidence for a quarrel that is no longer happening."
+        },
+        "second": {
+          "en": "The fear is strong, but you do not act on it, so it turns inward into replaying imagined conversations. Ask one person outside the building for a reality check."
+        },
+        "both": {
+          "en": "You neither trust nor act, and the house feels tense for no reason anyone could name. Leave a short, friendly note and see what comes back."
+        }
+      },
+      "jungian": {
+        "en": "Projection is how the unconscious shows us our own contents in other people. Expecting the neighbour to scheme behind your back, you start scheming yourself, and the secret file is your own hidden hostility finding a respectable form. Owning a little of that irritation makes it easier to talk to the actual person."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m18",
+      "title": {
+        "en": "What you hid keeps you awake"
+      },
+      "keywords": {
+        "en": [
+          "A quiet deception",
+          "Small lie, large worry",
+          "Guilt dressed as suspicion",
+          "Fear of being found out"
+        ]
+      },
+      "summary": {
+        "en": "You put a new bike on the credit card and told your partner it was a gift from your brother. It seemed a small, clever fix. Now every time the post comes you feel a jolt, you dream of the statement arriving, and you catch yourself suspecting your partner of hiding things too."
+      },
+      "negative": {
+        "en": "The secret makes you read your own guilt into everyone else. You grow watchful and short-tempered at home, and the cover story costs more than the truth ever would have."
+      },
+      "advice": {
+        "en": "Tell your partner the real story before the statement does, in plain words and without a long excuse. Then decide together how to pay it off."
+      },
+      "reversed": {
+        "first": {
+          "en": "The deception was half-hearted and you nearly told the truth at the time. The worry is milder, and so is the conversation it needs; have it soon."
+        },
+        "second": {
+          "en": "You keep the secret and feel very little about it on the surface, but you sleep badly and avoid the post. The guilt is there under the calm; say it before it hardens."
+        },
+        "both": {
+          "en": "The cover story is wearing thin and you are too tired to worry about it, so it drifts. Pick a quiet evening this week and tell the truth."
+        }
+      },
+      "jungian": {
+        "en": "The trickster is the part of the psyche that cheats, slips round rules and laughs at them. When it acts without the ego owning it, the unconscious answers with dread and suspicion, as if someone else were the cheat. Admitting the trick puts it back in its place: a clever, small streak in you, not a secret life."
+      }
+    }
+  ]
+}

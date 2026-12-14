@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "pents12",
+      "title": {
+        "en": "Insight carried out step by step"
+      },
+      "keywords": {
+        "en": [
+          "Clarity turned into routine",
+          "Slow work with a clear purpose",
+          "Patience after reflection",
+          "Daily effort, chosen aim"
+        ]
+      },
+      "summary": {
+        "en": "Some quiet time, a retreat or a few weeks of early nights, makes clear what needs doing: paying off a debt, getting fit, finishing a long qualification. You turn that clarity into a steady routine, the same hour each morning, the same transfer each month. Progress is slow, but it is reliable because you know why you are doing it."
+      },
+      "negative": {
+        "en": "The routine can become rigid. You follow the plan so faithfully that you ignore new information, and the steady pace turns into stubbornness."
+      },
+      "advice": {
+        "en": "Fix a simple weekly routine for your goal, and review it once a month to check it still makes sense."
+      },
+      "reversed": {
+        "first": {
+          "en": "You skipped the reflection and threw yourself into hard work anyway, and the effort feels aimless. Pause long enough to name what the work is for."
+        },
+        "second": {
+          "en": "You know what to do, but progress is too slow or keeps being interrupted, and you lose heart. Measure over months, not days."
+        },
+        "both": {
+          "en": "You avoid thinking about the goal and avoid working on it too, and the weeks slip by. Choose the smallest regular task, ten minutes a day, and do it without fail."
+        }
+      },
+      "jungian": {
+        "en": "The hero, for Jung, is the part of the psyche that takes on a task and keeps going, and here it is quiet rather than dramatic. The clarity found alone becomes a daily labour, the same small effort repeated for months. The gift is a goal actually reached. The shadow is a dutiful plodding that forgets the insight that started it."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m09",
+      "title": {
+        "en": "Hard work pausing to ask why"
+      },
+      "keywords": {
+        "en": [
+          "Diligence needing reflection",
+          "Routine that asks questions",
+          "A steady worker stopping",
+          "Checking the direction"
+        ]
+      },
+      "summary": {
+        "en": "You have been the reliable one for years, never missing a shift, paying every bill on time, keeping the household running. The routine works, yet one day you realise you cannot remember choosing it. You begin to set aside quiet time to ask whether the steady path still leads where you want."
+      },
+      "negative": {
+        "en": "Stopping can feel like failure to someone used to plodding on. You push the question away and keep working, or you stop so abruptly that the responsibilities you carried fall to others."
+      },
+      "advice": {
+        "en": "Keep your commitments for now, and book one regular hour alone each week to look at the direction of your life."
+      },
+      "reversed": {
+        "first": {
+          "en": "The steady work has slipped, through tiredness or boredom, and you withdraw without a plan. Rest first, then think about what kind of work you want to return to."
+        },
+        "second": {
+          "en": "You feel the need to reflect, but duty keeps you at the grindstone. Ask someone to cover a day so you can think without interruption."
+        },
+        "both": {
+          "en": "You are tired of the routine and avoid thinking about it, so you drift on by habit. Take a single day off with no tasks and notice what you miss and what you do not."
+        }
+      },
+      "jungian": {
+        "en": "A life of steady duty can push the ego into a narrow track where the larger Self has little room. Stepping back lets the Self, Jung's name for the whole personality, ask its own questions. The gift is a renewed sense of purpose in ordinary work. The shadow is guilt that turns every pause into laziness."
+      }
+    }
+  ]
+}

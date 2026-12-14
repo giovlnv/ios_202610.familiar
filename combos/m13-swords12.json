@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "swords12",
+      "title": {
+        "en": "Charging out of the ending"
+      },
+      "keywords": {
+        "en": [
+          "Rushing from the loss",
+          "A fast new start",
+          "Fighting the grief with action",
+          "Speed after the end"
+        ]
+      },
+      "summary": {
+        "en": "Within days of the break-up you are off: a new job by the end of the month, a new partner, a move to another city. Action is your answer to loss, and the speed feels like strength. The ending sets you charging forward, but the grief rides along and catches up later."
+      },
+      "negative": {
+        "en": "Charging when calm was needed. Rushing into the next fight or love leaves the old wound open and repeats the mistakes."
+      },
+      "advice": {
+        "en": "Slow down for one week before committing to anything new. Ask what you are running from as well as towards."
+      },
+      "reversed": {
+        "first": {
+          "en": "Refusing the loss, you charge as a way to fight it. Make sure you are not trying to win the old thing back."
+        },
+        "second": {
+          "en": "You have accepted the change, but the drive to move on stalls or turns into anger. Channel it into one clear task rather than a fight."
+        },
+        "both": {
+          "en": "Neither grief nor action happens and the frustration builds. Take one deliberate step, not a leap, and see what it shows you."
+        }
+      },
+      "jungian": {
+        "en": "Jung warned of inflation, when the ego swells with a sense of power it has not earned. After an ending, a rush of action can feel like freedom but often hides grief. The gift is courage and momentum. The shadow is fanaticism, throwing yourself at the next cause so you never have to feel what was lost."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m13",
+      "title": {
+        "en": "A charge that ends the fight"
+      },
+      "keywords": {
+        "en": [
+          "Pushing until it breaks",
+          "Speed that forces closure",
+          "The last confrontation",
+          "Ending by force"
+        ]
+      },
+      "summary": {
+        "en": "For a year you have pushed hard: arguing every point at work, chasing a goal at full speed, confronting the neighbour again and again. Eventually the charge reaches its end, the battle is won or lost, the project crashes, or you simply run out of fight. The force that drove you brings an ending you did not plan."
+      },
+      "negative": {
+        "en": "Radical action can end a situation that only needed a calmer approach. Pushed too far, something breaks that did not need to."
+      },
+      "advice": {
+        "en": "Before the next confrontation, ask what you want the result to be. Choose the calmest action that gets you there."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive was already scattered or reckless, and the ending comes as a crash. Learn from it rather than charging again."
+        },
+        "second": {
+          "en": "You pushed hard, but the ending will not come. The fight goes on with no resolution; step back and let it rest."
+        },
+        "both": {
+          "en": "The anger and the change are both stuck. Put the argument down for a week, and see what is left when the heat has gone."
+        }
+      },
+      "jungian": {
+        "en": "One-sidedness, living through one drive for too long, provokes a reaction from the unconscious. Here months of constant attack at work or at home end in collapse or plain exhaustion, and the fight is over whether you chose it or not. The gift is learning that force has limits. The shadow is a hot head that confuses winning with being right."
+      }
+    }
+  ]
+}

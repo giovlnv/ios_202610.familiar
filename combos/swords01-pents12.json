@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords01",
+    "pents12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords01",
+      "second": "pents12",
+      "title": {
+        "en": "A clear aim, steady steps"
+      },
+      "keywords": {
+        "en": [
+          "Clear goal",
+          "Persistence",
+          "Slow progress",
+          "Reaching it"
+        ]
+      },
+      "summary": {
+        "en": "On New Year's Day you see clearly what you want: to clear your twelve thousand pounds of credit card debt within three years. You set up a plan, cut subscriptions, cook at home and pay the same amount every month without fail. Thirty-four months later you make the final payment and cut up the card on the kitchen table."
+      },
+      "negative": {
+        "en": "Three years of grim saving can turn into self-punishment. Denying yourself every small pleasure is how people come to resent a plan halfway through and quit it."
+      },
+      "advice": {
+        "en": "Build one modest treat into each month's budget, so the plan stays bearable for the whole three years."
+      },
+      "reversed": {
+        "first": {
+          "en": "New Year resolve fades by February, and the plan starts slipping. Renew it on the first of each month with a quick check of the balance."
+        },
+        "second": {
+          "en": "The steady effort turns rigid, and you refuse every invitation that costs money, even a friend's birthday meal. Allow a little flexibility so you keep your friends."
+        },
+        "both": {
+          "en": "The plan stalls in the second spring, and the balance creeps back up with every forgotten subscription. A free session with a debt charity, statements in hand, would help you restart."
+        }
+      },
+      "jungian": {
+        "en": "The New Year decision gives the will a direction; steady payments give it ground. Together they build what could be called a container, a stable structure inside which change can happen slowly and safely. The final payment is less a victory than a quiet proof of what consistency can do, and cutting up the card is a small ritual that marks the end of one chapter."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "swords01",
+      "title": {
+        "en": "Slow, steady work, then a breakthrough"
+      },
+      "keywords": {
+        "en": [
+          "Patience",
+          "Routine",
+          "Sudden insight",
+          "A new direction"
+        ]
+      },
+      "summary": {
+        "en": "Eight years in a university admissions office have taught you to process applications with care but little excitement. One afternoon, handling a mature student's file for the third time, you suddenly see the flaw in the system that keeps people like her waiting. You write a clear proposal to fix it, and your manager forwards it to the director."
+      },
+      "negative": {
+        "en": "Years of slow procedure can make one good idea feel urgent. Pushing too hard could alienate the colleagues who will have to run the new process."
+      },
+      "advice": {
+        "en": "Present the proposal patiently, and offer to help test it on a small scale."
+      },
+      "reversed": {
+        "first": {
+          "en": "Eight years of routine have taught you to keep ideas to yourself, and you nearly delete the proposal before sending it. Send it, and let your manager judge its worth."
+        },
+        "second": {
+          "en": "The proposal is clear, but months pass with no reply from the director and you lose heart. Ask your manager for a date when it will be discussed, and offer to present it yourself."
+        },
+        "both": {
+          "en": "The routine continues, the same student's file comes back a fourth time and no insight emerges. Asking three colleagues what frustrates them most about the system would bring fresh eyes to the problem."
+        }
+      },
+      "jungian": {
+        "en": "Steady work builds knowledge that the ego may not notice, file by file, until a single case brings it into focus. The insight feels sudden, but it is the slow attention of eight years becoming conscious all at once. Acting on it turns a clerk's patience into a contribution, and shows that routine and imagination were never as separate as they seemed."
+      }
+    }
+  ]
+}

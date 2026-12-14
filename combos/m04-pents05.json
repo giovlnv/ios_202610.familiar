@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "pents05",
+      "title": {
+        "en": "When the system lets you down"
+      },
+      "keywords": {
+        "en": [
+          "Self-reliance meeting hardship",
+          "The structure that failed",
+          "Too proud to ask",
+          "Order out in the cold"
+        ]
+      },
+      "summary": {
+        "en": "You trusted order and your own command of things: a secure post, a pension plan, a household that ran on your rules. Then a hard season arrives that the system did not cover. Redundancy, a failed business or an unexpected bill leaves you short, and pride makes it hard to admit you need help."
+      },
+      "negative": {
+        "en": "A person used to being in charge can hide hardship until it is serious. You keep up appearances, refuse offers of support, and leave the people closest to you out in the cold with you."
+      },
+      "advice": {
+        "en": "Tell one person exactly what is wrong, with numbers. Look up the advice or support you are entitled to and apply this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your structure was weaker than you admitted, and the hardship exposes it. This is not a verdict on you; rebuild with less pride and more help."
+        },
+        "second": {
+          "en": "You are in command, but you refuse to see the lack that others feel, a partner or an employee who is struggling under your rules. Ask how they are really managing."
+        },
+        "both": {
+          "en": "Order and hope are both thin, and hardship starts to feel normal. Accept one offer of help you have been refusing; letting someone in is the first step back."
+        }
+      },
+      "jungian": {
+        "en": "The alchemists called the first stage nigredo, the blackening, when the old form breaks down; Jung saw it as a necessary darkness in any real change. For a person built on control, losing security is that stage. The gift is a humbler, sturdier self that knows it needs others. The shadow is pride that would rather freeze alone than ask."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m04",
+      "title": {
+        "en": "Building a roof after the cold"
+      },
+      "keywords": {
+        "en": [
+          "Hardship turned into a plan",
+          "Rules born from want",
+          "Taking charge after loss",
+          "Structure as shelter"
+        ]
+      },
+      "summary": {
+        "en": "You have been through a lean time: debts, a lost job, months of making do. The way out comes through structure. You draw up a strict budget, phone the creditors to agree payments, and set a daily routine of applications and work, so the next months have walls around them."
+      },
+      "negative": {
+        "en": "Strict rules made in fear can outlast the crisis. Years later you still count every penny and refuse every treat, as if the hardship never ended."
+      },
+      "advice": {
+        "en": "Write a plan for the next three months with real numbers, and ask someone for help with the part you understand least. Include one small kindness to yourself."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship has become a habit or an identity, and you resist the plan because it feels like betraying the struggle. Let yourself stop suffering on purpose."
+        },
+        "second": {
+          "en": "You know you need order, but taking charge feels beyond you. Borrow structure from someone else for now: a debt adviser, a friend's routine, a set list."
+        },
+        "both": {
+          "en": "Want and drift reinforce each other, and nothing changes. Choose one bill or one habit and get it under control; a single kept rule rebuilds the nerve to make more."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the Self, the deeper centre of the person, as something that often shows itself in a crisis, as an urge to restore order. After a loss, the wish to build a firm structure is that urge at work. The gift is learning that you can be your own protector. The shadow is a fear of want so strong that you rule your life as a siege."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "swords10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "swords10",
+      "title": {
+        "en": "A reckless leap, a hard landing"
+      },
+      "keywords": {
+        "en": [
+          "Trust without a net",
+          "Leap into a crash",
+          "Consequences of haste",
+          "An abrupt end"
+        ]
+      },
+      "summary": {
+        "en": "You throw yourself into something with total trust, and it ends badly and fast. The business fails in its first season, the move leaves you stranded, the whirlwind romance collapses. The lightness of the beginning turns into a painful, final ending."
+      },
+      "negative": {
+        "en": "You risk confusing courage with carelessness, and the next time either leaping just as blindly or never leaping again."
+      },
+      "advice": {
+        "en": "Let the ending be an ending. Rest, get support, and write down what you would check before the next jump."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hesitate, but the ending comes anyway. The delay only made the fall heavier; accept it and look after yourself."
+        },
+        "second": {
+          "en": "You leap, and the crash is softened or put off. Use the reprieve to fix what is shaky before it falls apart."
+        },
+        "both": {
+          "en": "The start is blocked and the end is stalled, leaving you in limbo. Admit what is already over; it frees you to begin again."
+        }
+      },
+      "jungian": {
+        "en": "The hero of myth often meets defeat early, and the defeat is part of the making. Jung saw collapse as the ego's chance to discover that it is not the whole personality. The gift is learning from a fall. The shadow is concluding that hope itself was the mistake."
+      }
+    },
+    {
+      "first": "swords10",
+      "second": "m00",
+      "title": {
+        "en": "Nothing left to lose"
+      },
+      "keywords": {
+        "en": [
+          "Rock bottom becoming freedom",
+          "Relief after the crash",
+          "Starting from zero",
+          "A strange new lightness"
+        ]
+      },
+      "summary": {
+        "en": "The worst has happened: the job is gone, the relationship is over, the plan has failed. With nothing left to protect, the fear goes, and a strange lightness returns. You get up off the floor and try something new on instinct."
+      },
+      "negative": {
+        "en": "Exhaustion can masquerade as enlightenment. You risk rebounding into the next thing before healing and repeating the pattern."
+      },
+      "advice": {
+        "en": "Rest until the hurt is bearable, then take one small step towards something that feels alive."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ending is less final than it looks, so the freedom is delayed. Let go of the last thread and see what is left."
+        },
+        "second": {
+          "en": "The crash is over, but you start again timidly, carrying the fear of the fall. Let the new start be small and kind."
+        },
+        "both": {
+          "en": "You are not grieving the loss and not ready to begin. One honest look at what broke is what lets the light back in."
+        }
+      },
+      "jungian": {
+        "en": "When the persona, the role that kept us safe, collapses, Jung saw a chance for the Self to appear. The beginner rises from the wreckage without the old baggage. The gift is a return to simple curiosity. The shadow is a manic cheerfulness that skips the grief."
+      }
+    }
+  ]
+}

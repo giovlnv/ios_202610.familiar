@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m20",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m20",
+      "second": "pents10",
+      "title": {
+        "en": "Twenty years on Ashdown Road"
+      },
+      "keywords": {
+        "en": [
+          "The old story about better days",
+          "Boredom passing for wisdom",
+          "Neighbours you stopped seeing",
+          "Showing up at the street party"
+        ]
+      },
+      "summary": {
+        "en": "Every June you skip the street party on Ashdown Road, repeating the line that it was better when the Pattersons ran it. The comfort of twenty years in one place has turned into boredom, and the boredom into an excuse. Meanwhile the neighbours who watched your children grow up are still there setting out tables, and accepting them as they are is the change waiting to happen."
+      },
+      "negative": {
+        "en": "Nostalgia keeps you at a comfortable distance from people who have been loyal for years. The more you repeat how things used to be, the less you notice the street as it is now."
+      },
+      "advice": {
+        "en": "Go to this year's street party and bring something to share. Spend ten minutes with the neighbour you know least, and ask about their family."
+      },
+      "reversed": {
+        "first": {
+          "en": "The urge to reconnect is there, but it stays a thought you have each June and then dismiss. Knock on one door the week before and offer to help carry tables."
+        },
+        "second": {
+          "en": "You answer the call, but the restlessness looks for a thrill instead of a bond: a feud over parking, a bet at the quiz night. Put the same drive into organising something with your neighbours rather than against them."
+        },
+        "both": {
+          "en": "Everyone keeps to their own house and the street becomes a row of separate worlds. Start a simple group chat for the road and use it first to offer something, a ladder or a lift."
+        }
+      },
+      "jungian": {
+        "en": "Boredom with a familiar place is often a projection: the dullness you see in the neighbours belongs to your own unused curiosity. As long as it sits out there in the street, you can complain about it. Taking it back means asking what you have stopped bringing, and then bringing it to the next gathering."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m20",
+      "title": {
+        "en": "The panto becomes a new play"
+      },
+      "keywords": {
+        "en": [
+          "Three generations backstage",
+          "A bridge between neighbours",
+          "Breaking the Christmas routine",
+          "Writing your own play"
+        ]
+      },
+      "summary": {
+        "en": "For years the amateur theatre in the town hall has run on the same Christmas panto, with grandparents sewing costumes and teenagers on lights. That web of people is your real base, and it gives you the nerve for a change. This winter you propose a new play built from the town's own stories, and the group decides together what kind of theatre it wants to be."
+      },
+      "negative": {
+        "en": "A change pushed through too fast can split the very community that makes it possible. If the older members feel their tradition is being judged, the new play opens with half the cast missing."
+      },
+      "advice": {
+        "en": "Invite the longest-serving members to a reading of the first scene before anyone votes. Use their memories of the town as material, and credit them by name."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group is less united than it looks, with each family in its own corner of the hall. Mend that first: a shared work day repainting the old sets will do more than any proposal."
+        },
+        "second": {
+          "en": "Everyone agrees the panto is tired, and then the same script goes into rehearsal again. Set a deadline for a draft of the new play and ask two people to read it with you."
+        },
+        "both": {
+          "en": "The group drifts and the routine continues by default, with nobody wanting to be the one who changes it. Host a soup evening after rehearsal and ask each person what they would love to stage."
+        }
+      },
+      "jungian": {
+        "en": "Individuation, becoming more fully yourself, does not happen alone, and this play shows why. Your idea grows out of the people and stories that formed you, and only then turns into something of your own. The task is to stay in the group while standing apart in one respect, giving the town back its stories in a new shape."
+      }
+    }
+  ]
+}

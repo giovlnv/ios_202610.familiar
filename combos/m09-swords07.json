@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "swords07",
+      "title": {
+        "en": "Keeping your own counsel too well"
+      },
+      "keywords": {
+        "en": [
+          "Solitude turning secretive",
+          "A private plan",
+          "Acting alone on insight",
+          "Wisdom kept to yourself"
+        ]
+      },
+      "summary": {
+        "en": "Time spent alone has given you a clear view of a situation, perhaps a restructuring at work or a family quarrel over money. Instead of sharing what you see, you start acting on it quietly: moving savings, applying elsewhere, preparing an exit nobody knows about. The plan is clever, and it is lonely."
+      },
+      "negative": {
+        "en": "Discretion can slide into deception. You tell yourself you are only being careful, but the people around you would feel betrayed if they knew how much you had arranged behind their backs."
+      },
+      "advice": {
+        "en": "Keep the plan if it is sound, and share at least part of it with one person who has a right to know."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have not really reflected, so your secret moves are driven by fear rather than insight. Stop and think before you take another step alone."
+        },
+        "second": {
+          "en": "You see clearly, but your quiet strategy is exposed or falls flat. Be honest about what you were doing; it costs less now than later."
+        },
+        "both": {
+          "en": "You neither think it through nor act, but you keep things hidden out of habit. Ask whether the secrecy still protects anything."
+        }
+      },
+      "jungian": {
+        "en": "The trickster in Jung is the sly, inventive figure who breaks rules to get things moving. Here it joins with solitude, and you become self-reliant and cunning. The gift is resourcefulness when others are slow. The shadow is a life of private manoeuvres in which you trust no one and no one fully knows you."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m09",
+      "title": {
+        "en": "A secret move, then isolation"
+      },
+      "keywords": {
+        "en": [
+          "Getting away with it alone",
+          "Strategy that cuts you off",
+          "Hiding after a gamble",
+          "Conscience in the quiet"
+        ]
+      },
+      "summary": {
+        "en": "You have done something on your own and in secret: taken credit for a shared idea, slipped out of a commitment, started a side business your partner does not know about. It worked, more or less. But now you keep apart from people, and in the quiet your conscience starts to ask what the cleverness has cost."
+      },
+      "negative": {
+        "en": "Isolation can protect the secret and deepen the guilt. You avoid the people involved, and every week of silence makes the eventual conversation harder."
+      },
+      "advice": {
+        "en": "Admit to yourself what you did and why, then decide whether there is anyone you owe an explanation or a repair."
+      },
+      "reversed": {
+        "first": {
+          "en": "The scheme failed or was found out, and you withdraw in embarrassment. Use the quiet to understand why you felt you had to act alone."
+        },
+        "second": {
+          "en": "You got away with it and refuse to look back, keeping busy to avoid the question. The quiet will come eventually; better to choose it now."
+        },
+        "both": {
+          "en": "The secret stays hidden and so do you, half in and half out of your own life. Telling one trusted person the truth would lift much of the weight."
+        }
+      },
+      "jungian": {
+        "en": "Acting in secret often starts from the shadow, the part of you that feels it cannot get what it needs openly. In the quiet afterwards, you meet that part face to face. Recognising it lets you meet those needs honestly next time. Ignoring it keeps you in a pattern of clever escapes that leave you alone."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "swords12",
+      "title": {
+        "en": "Careful thought, then a bold move"
+      },
+      "keywords": {
+        "en": [
+          "Patience loads the spring",
+          "Measured courage",
+          "Quick action, prepared ground",
+          "The pause before the charge"
+        ]
+      },
+      "summary": {
+        "en": "For a long while you weigh things: you have talked to friends, done the sums, slept on it. Then you act fast, handing in your notice, confronting the landlord, launching the website in a week. The speed works because the thinking was done beforehand."
+      },
+      "negative": {
+        "en": "Charging ahead on an old decision without noticing that the situation has changed since you weighed it up."
+      },
+      "advice": {
+        "en": "Make your move, then stop after the first step to check that the direction still holds."
+      },
+      "reversed": {
+        "first": {
+          "en": "The weighing was rushed or skipped, so the charge is reckless. Go back to the facts before you push any further."
+        },
+        "second": {
+          "en": "The preparation is sound, but the action comes out harsh, a blunt email or a row in public. Keep the decision and soften the delivery."
+        },
+        "both": {
+          "en": "Preparation and courage both stall, and you hesitate for weeks. Set a firm date to act and tell someone who will hold you to it."
+        }
+      },
+      "jungian": {
+        "en": "The hero in the psyche is the drive to act and overcome obstacles. Here that hero is given a calm base, so the charge comes from judgement rather than panic. The gift is courage that knows where it is going. The shadow is riding so fast once you start that you stop listening to anyone else."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m14",
+      "title": {
+        "en": "A headlong rush learns pacing"
+      },
+      "keywords": {
+        "en": [
+          "Speed meets measure",
+          "Courage with brakes",
+          "Driving forward, then pausing",
+          "The fight slows down"
+        ]
+      },
+      "summary": {
+        "en": "First comes a headlong rush: a quick decision, a heated argument, a project pushed to launch before it was ready. Life then asks you to blend that drive with patience, checking facts, listening to colleagues, letting plans settle. The courage stays, but it stops trampling people on the way."
+      },
+      "negative": {
+        "en": "Slowing down so much that you lose your nerve and drop the plan that was worth fighting for."
+      },
+      "advice": {
+        "en": "Before your next fast decision, wait one full day and talk it over with someone calmer than you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rush has already caused damage, so slowing down feels like a crash. Take stock of what broke and repair the most important piece first."
+        },
+        "second": {
+          "en": "The drive is real, but the pacing fails: bursts of action, then nothing. Set a steady weekly target and stick to it."
+        },
+        "both": {
+          "en": "Speed and patience both stall, and you feel stuck and irritable. Choose one small action and finish it today."
+        }
+      },
+      "jungian": {
+        "en": "The hero archetype tends to rush in before thinking, sword first. Here that impulse meets a slower, mixing intelligence that asks the hero to wait for the right moment. Courage that lasts beyond the first battle is what this builds. Believing that speed is strength, and that pausing is defeat, is what tears it down."
+      }
+    }
+  ]
+}

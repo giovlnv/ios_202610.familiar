@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "pents03",
+      "title": {
+        "en": "The soloist joins a team"
+      },
+      "keywords": {
+        "en": [
+          "Talent seeking collaborators",
+          "Idea meeting craft",
+          "Working with others",
+          "Skill shared to grow"
+        ]
+      },
+      "summary": {
+        "en": "You have an idea and the skill to start it alone, but it needs more than one pair of hands. You find the right people: the inventor hires a machinist, the songwriter joins a band, the architect works side by side with the builders. Your talent becomes part of something larger and better made."
+      },
+      "negative": {
+        "en": "Used to being in charge, you can treat collaborators as tools. When others feel unheard, the work suffers and the team breaks up."
+      },
+      "advice": {
+        "en": "Ask your collaborators what they see that you do not. Give credit where it is due, out loud."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is low, and you join a team to hide. Bring your skill fully; the group needs it."
+        },
+        "second": {
+          "en": "You bring your talent, but the team does not work: roles are unclear, or the craft is careless. Agree on standards and roles early."
+        },
+        "both": {
+          "en": "The will and the cooperation have both faded, and the project stalls between people. Hold one meeting to agree who does what by when."
+        }
+      },
+      "jungian": {
+        "en": "Jung said that individuation does not cut you off from others; it brings you closer to them. Here a gifted person finds their own talent grows when it meets the skill of others. The gift is shared craft that outlasts any one person. The shadow is wanting the credit and quietly resenting the team for being needed."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m01",
+      "title": {
+        "en": "From workshop to your own name"
+      },
+      "keywords": {
+        "en": [
+          "Collaboration becoming mastery",
+          "Stepping out of the team",
+          "Craft turned personal",
+          "Learning becoming leading"
+        ]
+      },
+      "summary": {
+        "en": "For years you have worked with others: in someone's studio, a hospital team, a busy kitchen. You learnt the craft by doing it alongside people better than you. Now you feel the urge and the skill to do it your own way, and you start your own practice, sign your own work, or pitch your own idea."
+      },
+      "negative": {
+        "en": "Leaving a team can feel like betrayal, to them and to you. You risk burning bridges you will later need."
+      },
+      "advice": {
+        "en": "Tell your colleagues about your plans early and leave well. Keep in touch with the ones who taught you most."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collaboration was difficult, and you leave out of frustration rather than readiness. Make sure readiness, and not anger, is what moves you."
+        },
+        "second": {
+          "en": "You have the craft, but the will to step out on your own is weak. Take one small independent project alongside your job."
+        },
+        "both": {
+          "en": "The teamwork has gone stale and your own drive is quiet, so you stay put. Ask a mentor where they see you in two years."
+        }
+      },
+      "jungian": {
+        "en": "Differentiation, in Jung's use, is the process by which a person separates out from the group they grew in. Here a skilled worker steps out of the shared workshop to find their own voice. The gift is a craft that bears your name. The shadow is believing you did it all alone."
+      }
+    }
+  ]
+}

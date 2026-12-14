@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents06",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents06",
+      "second": "pents11",
+      "title": {
+        "en": "A bursary opens the shoreline"
+      },
+      "keywords": {
+        "en": [
+          "A local bursary",
+          "Help accepted despite pride",
+          "Fieldwork at weekends",
+          "A talent found late"
+        ]
+      },
+      "summary": {
+        "en": "A small trust in your town pays the fees for a part-time marine biology certificate you could never have afforded. You nearly tore up the application out of pride. Six months in, you spend weekends on the coast with a rock-pool guide and a notebook, and the tutor asks whether you have thought about doing the degree."
+      },
+      "negative": {
+        "en": "Help received can make you over-careful, studying to justify the money rather than following what fascinates you. The course then becomes a debt you are repaying instead of a door you walked through."
+      },
+      "advice": {
+        "en": "Write a short note to the trust about what the course has given you, then spend one weekend on the coast purely for your own curiosity."
+      },
+      "reversed": {
+        "first": {
+          "en": "The bursary comes with conditions you resent, reports and attendance forms, and you feel watched. Read the terms once, meet them simply, and stop letting them colour the rock pools."
+        },
+        "second": {
+          "en": "The fees are paid but your attention scatters: three side interests, coast trips skipped, books bought and left unopened. Pick the one module that excites you most and give it your evenings."
+        },
+        "both": {
+          "en": "You never send the application and the curiosity stays a hobby you mention at parties. Download the form tonight and fill in the first section; the rest can wait until the weekend."
+        }
+      },
+      "jungian": {
+        "en": "A complex is a knot of feeling around an old wound that reacts before you can think. Yours is about money and being seen to need it, which is why you nearly tore up the form. Accepting the bursary works the knot loose a little, and the fascination with the shore grows in the space it leaves. Notice the old flush of shame when the trust writes, and let it pass."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "pents06",
+      "title": {
+        "en": "Old radios in the library basement"
+      },
+      "keywords": {
+        "en": [
+          "A new knack for electronics",
+          "Repairs for neighbours",
+          "Pay what you can",
+          "Learning while you give"
+        ]
+      },
+      "summary": {
+        "en": "Last year you found you could bring dead valve radios back to life, and you have been fascinated ever since. Word got round, and now neighbours bring their broken things to a monthly table you run in the library basement. People pay what they can, some in cash and some in cake, and a retired engineer has started coming to teach you."
+      },
+      "negative": {
+        "en": "Early talent spread too thin leads to promises you cannot keep: a backlog of neighbours' radios on your floor and a reputation that outruns your skill. Then the generosity starts to look like carelessness."
+      },
+      "advice": {
+        "en": "Limit the table to what you can fix in one evening, and say honestly when something is beyond you."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your fascination wanes, and you keep running the table out of duty while learning nothing new. Ask the retired engineer to show you one technique at each session, and the interest will follow."
+        },
+        "second": {
+          "en": "The skill grows, but the giving tilts: you fix for free, refuse every offer and quietly feel used. Put a jar on the table, because letting people pay is part of the exchange."
+        },
+        "both": {
+          "en": "The soldering iron stays cold and the monthly table lapses without notice. Fix one radio for yourself this month, then put up a sign for a single session before deciding whether to restart."
+        }
+      },
+      "jungian": {
+        "en": "The puer in you is the part that loves beginnings and grows restless in the long middle. It drew you to the soldering iron and keeps the table lively, and it is also what takes on ten radios and finishes three. Your growth here is to keep the enchantment while promising less, so the people who trust you with their things get them back."
+      }
+    }
+  ]
+}

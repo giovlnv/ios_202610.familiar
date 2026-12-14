@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "cups08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "cups08",
+      "title": {
+        "en": "Mastery that walks away"
+      },
+      "keywords": {
+        "en": [
+          "Skill no longer enough",
+          "Leaving success behind",
+          "The capable one departs",
+          "Seeking what the work lacked"
+        ]
+      },
+      "summary": {
+        "en": "You are good at what you do and others can see it. Yet the success no longer feeds you, and you quietly decide to leave. The respected lawyer trains as a carpenter; the agency director hands in notice to work with refugees; the skilled cook gives up the restaurant to look for something truer."
+      },
+      "negative": {
+        "en": "Leaving because you are bored of being good at something can carry you towards a new field where the same boredom waits. Know what you are looking for, not only what you are leaving."
+      },
+      "advice": {
+        "en": "Before you go, write down what the old work gave you and what it never could. Take the first part with you."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your skill was already slipping or used for show, and leaving is a way to escape that. Face what went wrong before you walk."
+        },
+        "second": {
+          "en": "You are ready to go, but you stay, telling yourself the success is enough. Notice what you feel on Sunday evenings."
+        },
+        "both": {
+          "en": "The competence feels empty and the courage to leave has not come, so you stay and drift. Take one step towards what calls you, an evening class or a conversation, without quitting anything yet."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the second half of life as a turn from building an outer life to looking for meaning. Here a capable person reaches that turn in the middle of success. The gift is the courage to leave a good thing for a truer one. The shadow is believing meaning lies only elsewhere, and leaving again whenever a new place becomes ordinary."
+      }
+    },
+    {
+      "first": "cups08",
+      "second": "m01",
+      "title": {
+        "en": "The search finds its tools"
+      },
+      "keywords": {
+        "en": [
+          "Leaving, then building",
+          "Purpose finding means",
+          "A new path made real",
+          "After walking, making"
+        ]
+      },
+      "summary": {
+        "en": "You left something behind: a city, a career, a relationship that no longer meant enough. For a time you walked without knowing what for. Now the search gives you a clear aim and the skills to pursue it, and you set up a small studio in the village or start the charity you kept imagining."
+      },
+      "negative": {
+        "en": "The relief of finally having a direction can make you grip it too hard. You risk rebuilding the same trap you left, just in a new place."
+      },
+      "advice": {
+        "en": "Build slowly and keep checking whether the new thing still feels true. Leave space for the search to go on."
+      },
+      "reversed": {
+        "first": {
+          "en": "The leaving was unfinished, and part of you is still looking back while you build. Close the old chapter properly before you invest more."
+        },
+        "second": {
+          "en": "You found your direction, but you lack the will to make it real and keep searching. The search can become a habit; start the work."
+        },
+        "both": {
+          "en": "You neither go nor build, and the restlessness stays inside. Choose one small thing that feels true and do it every week for a month."
+        }
+      },
+      "jungian": {
+        "en": "The Self, in Jung's sense, is the inner centre that guides the psyche towards wholeness. It pulled you away from what was empty, and now it gives you a task. The gift is work that feels like yours. The shadow is mistaking the ego's plans for the Self's call, and building a new life to please a new audience."
+      }
+    }
+  ]
+}

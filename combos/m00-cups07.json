@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "cups07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "cups07",
+      "title": {
+        "en": "Leap into the fog of choice"
+      },
+      "keywords": {
+        "en": [
+          "Impulse meets illusion",
+          "Faith in the face of options",
+          "Wonder without a map",
+          "Trust before clarity"
+        ]
+      },
+      "summary": {
+        "en": "You jump into something new and land in front of a dozen possibilities. Freelance work, a move, three different courses, a fresh romance: everything looks possible and nothing is chosen. The openness that got you started now blurs into daydreaming."
+      },
+      "negative": {
+        "en": "Naivety makes every option look golden. You risk chasing each new idea for a week and ending the year with many beginnings and nothing finished."
+      },
+      "advice": {
+        "en": "Write the options down, cross out the ones that rely on luck, and test the first remaining one for a month."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hold back from starting because you cannot decide which dream to follow. Choosing nothing feels safe, but it keeps every option imaginary."
+        },
+        "second": {
+          "en": "You start, and the choices in front of you are fewer and plainer than you hoped. The fantasy clears; what is left is smaller and real."
+        },
+        "both": {
+          "en": "The urge to begin and the ability to choose are both muddled. Take a small, grounded step today, such as one phone call, rather than mapping every possible future."
+        }
+      },
+      "jungian": {
+        "en": "Inflation, in Jung's sense, is the ego swelling with possibilities that belong to the unconscious, as if it could live every life at once. After a leap it feels like freedom. The gift is imagination. The shadow is never committing, because any single choice feels like a loss of the infinite."
+      }
+    },
+    {
+      "first": "cups07",
+      "second": "m00",
+      "title": {
+        "en": "Choosing by jumping"
+      },
+      "keywords": {
+        "en": [
+          "Action cuts the fog",
+          "Done weighing options",
+          "Picking by doing",
+          "From fantasy to ground"
+        ]
+      },
+      "summary": {
+        "en": "You have spent months weighing dream jobs, flats and plans until they all blur. Then, tired of thinking, you simply pick one and go. Once your feet are moving, the fog lifts, and you learn more in a week of doing than in a season of wondering."
+      },
+      "negative": {
+        "en": "The jump can be a way of escaping the discomfort of choosing. You risk landing in something you never wanted, just to end the tension."
+      },
+      "advice": {
+        "en": "Give yourself a deadline to decide, then act on the best option you have on that day. Review after a month, not before."
+      },
+      "reversed": {
+        "first": {
+          "en": "The confusion was never voiced, so the leap seems to come from nowhere. Tell someone what you were torn between; it helps you see why you chose."
+        },
+        "second": {
+          "en": "You stop dreaming, but you do not quite take the step. Fear of the unknown replaces the fog of options; trust the choice you already made."
+        },
+        "both": {
+          "en": "You keep circling the same wishes and do not move. Let your body lead: sign up, book, or turn up somewhere, and let your mind catch up later."
+        }
+      },
+      "jungian": {
+        "en": "Fantasy, Jung thought, can be the psyche's raw material or a place to hide. Moving from it into action is the ego finally taking sides. The gift is a life that starts to look like your own. The shadow is a tendency to swap one fantasy for another, calling impulse a decision."
+      }
+    }
+  ]
+}

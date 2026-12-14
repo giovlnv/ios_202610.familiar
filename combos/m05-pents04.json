@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents04",
+      "title": {
+        "en": "Thrift learnt as a creed"
+      },
+      "keywords": {
+        "en": [
+          "Family rules about money",
+          "Saving as a moral duty",
+          "Inherited fear of spending",
+          "Security by the book"
+        ]
+      },
+      "summary": {
+        "en": "You were brought up with firm rules: never borrow, always keep something back, a good person does not waste. Those lessons turn into a tight grip on what you have. You keep a large cushion in savings, refuse the loan that would let you start the business, and feel guilty buying anything new."
+      },
+      "negative": {
+        "en": "A rule taken as gospel can choke your life. Holding on because your parents said so, you stop asking whether the saving still serves you."
+      },
+      "advice": {
+        "en": "Look at one money rule you inherited and write down where it came from. Spend a small amount this month on something that helps you grow."
+      },
+      "reversed": {
+        "first": {
+          "en": "The teaching itself was distorted, mean rather than wise, and you hold tight out of fear. Separate prudence from the anxiety you were handed."
+        },
+        "second": {
+          "en": "You keep the values, but the grip loosens: money slips away or you give too freely. Make a simple budget that respects both sides."
+        },
+        "both": {
+          "en": "The old rules have lost force and your finances drift. Sit down with your accounts once, calmly, and choose one rule you actually believe in."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw complexes as clusters of feeling around a theme, often inherited from family, that act as if they had a will of their own. Here a money complex has been dressed up as morality. The gift is real stability and care with resources. The shadow is miserliness that calls itself virtue, keeping people and chances at arm's length."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "m05",
+      "title": {
+        "en": "Holding on becomes doctrine"
+      },
+      "keywords": {
+        "en": [
+          "Fear turned into principle",
+          "Possessions defended by rules",
+          "Lecturing others on thrift",
+          "Control seeking approval"
+        ]
+      },
+      "summary": {
+        "en": "You hold tightly to what you have: the house, the savings, the job you will not risk. Over time the grip needs a justification, so it becomes a philosophy. You start telling your children how to save, lecturing friends on debt, or joining a group that praises caution, and a private fear turns into public rules."
+      },
+      "negative": {
+        "en": "Your caution can harden into judgement of others. When security becomes a moral code, people who live differently start to look like sinners to you."
+      },
+      "advice": {
+        "en": "Notice the next time you give money advice nobody asked for. Ask a question about their choices instead."
+      },
+      "reversed": {
+        "first": {
+          "en": "The grip slips, and you look for strict rules to make up for losing control. Face the practical loss first; principles can come later."
+        },
+        "second": {
+          "en": "You still hold on, but the doctrine you lean on turns out shaky. Let yourself question it, even if that loosens your hold."
+        },
+        "both": {
+          "en": "Both the grip and the rules have weakened, and you feel unprotected. Ask someone you trust to look at your situation with you; one honest conversation helps."
+        }
+      },
+      "jungian": {
+        "en": "Jung described rationalisation as the ego building respectable reasons for what a complex already decided. Here fear of loss becomes a belief system, and the belief protects the fear from being looked at. The gift is a clear sense of what you value. The shadow is dogma used as a fortress, so you never have to feel the insecurity behind it."
+      }
+    }
+  ]
+}

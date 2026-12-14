@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "wands14"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "wands14",
+      "title": {
+        "en": "Taking charge of the ruins"
+      },
+      "keywords": {
+        "en": [
+          "Leadership born in crisis",
+          "Vision after collapse",
+          "A plan from the wreck",
+          "Will that rebuilds"
+        ]
+      },
+      "summary": {
+        "en": "The festival you volunteer for is cancelled days before opening when the main sponsor pulls out. While others argue, you take charge, call the local businesses, cut the programme to what is possible and set a new date. The collapse brings out a leader who acts on what matters to you rather than on someone else's plan."
+      },
+      "negative": {
+        "en": "Stepping up fast can tip into steamrolling, with your vision replacing everyone else's. People follow you in the crisis and resent you after it."
+      },
+      "advice": {
+        "en": "Lead clearly, and ask the others what they want to rebuild before you decide for them."
+      },
+      "reversed": {
+        "first": {
+          "en": "Those in charge play the collapse down, so you lead from the side, quietly organising while the official story says all is well."
+        },
+        "second": {
+          "en": "The structure falls and the leader who emerges is harsh and impatient. Orders replace conversations, and the rebuild happens at the cost of goodwill."
+        },
+        "both": {
+          "en": "The crisis is denied and the leadership never arrives. Gather two or three people who care, agree on one achievable step and take it together."
+        }
+      },
+      "jungian": {
+        "en": "The hero archetype appears when the ego takes up a task larger than itself. After a collapse, that pull towards leadership can be a call to live by your own aims. What it gives is decisive action rooted in real values. The shadow is the tyrant, the hero who forgets that others also have a stake."
+      }
+    },
+    {
+      "first": "wands14",
+      "second": "m16",
+      "title": {
+        "en": "The ruler's plan collapses"
+      },
+      "keywords": {
+        "en": [
+          "Authority shaken",
+          "A vision overreached",
+          "Leadership under fire",
+          "Control that cracks"
+        ]
+      },
+      "summary": {
+        "en": "You run your own building firm on vision and force of will, and the team follows because you are usually right. Then a big project fails an inspection, a key employee quits in protest, and the reputation you built over fifteen years is questioned in a week. The strength that built everything is also what blinded you to the warning signs."
+      },
+      "negative": {
+        "en": "Wounded authority can turn rigid, punishing those who spoke up rather than listening to them. That repeats the mistake on a smaller scale."
+      },
+      "advice": {
+        "en": "Hear the criticism from the people closest to the work, and change one way you make decisions."
+      },
+      "reversed": {
+        "first": {
+          "en": "The leadership had already turned overbearing, and people were afraid to warn you. The collapse is the result of that silence more than of any single error."
+        },
+        "second": {
+          "en": "Your authority is questioned but not overturned, with grumbling in the team and a slow loss of trust. Acting on it now can spare you the larger fall."
+        },
+        "both": {
+          "en": "Your drive is faltering and the pressure stays hidden. Ask your team for anonymous feedback and act on the most common point, even if it stings."
+        }
+      },
+      "jungian": {
+        "en": "The senex, an image of authority that has stopped learning, can grow inside any strong leader. A sudden fall breaks its hold. The gain is a chance to lead with more humility and less control. The shadow is the bitter old king, who decides the world is ungrateful and stops listening for good."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents05",
+    "pents08"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents05",
+      "second": "pents08",
+      "title": {
+        "en": "Learning circuits after redundancy"
+      },
+      "keywords": {
+        "en": [
+          "The print plant closes",
+          "A lean winter",
+          "An evening apprenticeship",
+          "Skill built circuit by circuit"
+        ]
+      },
+      "summary": {
+        "en": "When the print plant closed, you lost the job you had done for nineteen years and spent a frightening winter on universal credit. A friend from the union pointed you to an adult electrical apprenticeship with evening classes. Now, twice a week, you wire practice boards under a tutor's eye, slow and careful, and for the first time in months you go home tired in a good way."
+      },
+      "negative": {
+        "en": "Fear of money can make you rush the training, chasing the qualification so fast that you skip the patient practice that would make you good at it."
+      },
+      "advice": {
+        "en": "Treat each practice board as the real thing, ask the tutor for feedback every session, and keep in touch with the union friend who pointed the way."
+      },
+      "reversed": {
+        "first": {
+          "en": "The winter was hard, but you have grown used to the hardship and half expect the course to fail. Let one good session at a time change that expectation."
+        },
+        "second": {
+          "en": "You turn up to the classes but learn by rote, copying diagrams without understanding them. Ask why each wire goes where it does."
+        },
+        "both": {
+          "en": "You drop out of the course and sink into the old routine of worry. Ring the tutor; most courses have a way back in for people who stumbled."
+        }
+      },
+      "jungian": {
+        "en": "Libido, the psyche's interest and drive, went underground with the closure and the frightening winter; it was withdrawn, not gone. The practice boards give it somewhere new to flow, small and concrete enough to trust. Each finished circuit is evidence, to the part of you that stopped believing, that a second trade can still be learnt."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "pents05",
+      "title": {
+        "en": "Handmade shoes in a cheap market"
+      },
+      "keywords": {
+        "en": [
+          "Years of patient craft",
+          "A cheaper rival opens",
+          "Orders fall away",
+          "Asking other makers for help"
+        ]
+      },
+      "summary": {
+        "en": "Over twelve years you have learnt to make shoes by hand, every pair stitched in your small rented unit and sold to a loyal list of customers. Then a factory brand opens a shop on the high street selling look-alikes at a third of your price. By winter the orders have dropped by half, and you are lying awake rather than asking anyone for advice."
+      },
+      "negative": {
+        "en": "Pride in your craft can keep you toiling harder in silence, perfecting each pair while the business sinks and the other makers you know never hear about it."
+      },
+      "advice": {
+        "en": "Call the makers' guild or two local craftspeople this month, compare notes on prices and outlets, and ask what has helped them."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your craft has gone routine, the same three styles for years. The drop in orders is also a call to make something new."
+        },
+        "second": {
+          "en": "Orders have dipped, not vanished, and your best customers are still loyal. Talk to them about what they value and build from that."
+        },
+        "both": {
+          "en": "The unit goes quiet: no new pairs, no calls to other makers. Make one pair for a customer who has always loved your shoes, and ask them to spread the word."
+        }
+      },
+      "jungian": {
+        "en": "Identification with a role means the person and the job have fused, so a threat to one feels like a threat to the other. When orders drop, you feel you are failing as a person, not as a business. Seeing that the maker and the market are separate gives you the room to ask for help without feeling you have lost yourself."
+      }
+    }
+  ]
+}

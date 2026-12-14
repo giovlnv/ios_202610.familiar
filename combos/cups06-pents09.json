@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups06",
+    "pents09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups06",
+      "second": "pents09",
+      "title": {
+        "en": "A home built from fond memories"
+      },
+      "keywords": {
+        "en": [
+          "Childhood comforts recreated",
+          "Self-made contentment",
+          "Chosen solitude",
+          "Keeping only what matters"
+        ]
+      },
+      "summary": {
+        "en": "You spent childhood holidays in your aunt's tiny cottage with its blue door and shelves of books, and for years you saved towards something like it. Now you live alone in a terraced house you renovated yourself, with a blue door of your own, and on quiet Sunday mornings you feel entirely at home."
+      },
+      "negative": {
+        "en": "A life modelled on a cherished memory can grow too closed. If the house becomes a sealed world, chosen solitude slowly turns into isolation."
+      },
+      "advice": {
+        "en": "Enjoy what you have made, and invite one person a month to share a Sunday breakfast in it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The cottage hides a lonelier truth about those holidays, and the house repeats it. Ask whether you are copying the comfort or the distance."
+        },
+        "second": {
+          "en": "Discipline slips once the renovation ends, and projects stall half done. Choose one unfinished room and give it a deadline."
+        },
+        "both": {
+          "en": "The saving goes on but the house never feels finished or yours. Paint one wall the colour you want and let that be the start."
+        }
+      },
+      "jungian": {
+        "en": "A home arranged with care can work like a mandala, a circle ordered around a centre, which the psyche makes when it seeks wholeness. You build yours from a childhood memory of being safe. The task is to keep its door open so the centre does not become a wall."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "cups06",
+      "title": {
+        "en": "Self-made calm, then the drums"
+      },
+      "keywords": {
+        "en": [
+          "Contented independence",
+          "An invitation to play",
+          "Letting your polish slip",
+          "Old friends, old songs"
+        ]
+      },
+      "summary": {
+        "en": "Your freelance translation business gives you a calm, orderly life: a tidy flat, good wine, evenings on your own terms. When your school bandmates ask you to play drums at a reunion gig, you say yes on a whim, and three rehearsals in you are sweaty, off the beat and laughing harder than you have in years."
+      },
+      "negative": {
+        "en": "Your polish can make you self-conscious about being messy in public. If you only play when you are perfect, the fun stays in the rehearsal room."
+      },
+      "advice": {
+        "en": "Play the gig, mistakes and all, and keep one evening a month for something you are not good at."
+      },
+      "reversed": {
+        "first": {
+          "en": "The independence is more lonely than content, and the band fills a gap you have not named. Notice how much you look forward to it."
+        },
+        "second": {
+          "en": "Nostalgia turns sentimental, and you push for every old song when the others want new ones. Let the set list belong to all of you."
+        },
+        "both": {
+          "en": "You decline the gig politely and the drumsticks stay in the loft. Going to one rehearsal just to listen would ease you back in."
+        }
+      },
+      "jungian": {
+        "en": "For someone who leads with order and the senses, spontaneity can belong to the inferior function, the clumsy, lively side of the personality that gets least practice. Drumming lets it out in a safe place. You let yourself be bad at something and find that the calm life grows richer, not threatened."
+      }
+    }
+  ]
+}

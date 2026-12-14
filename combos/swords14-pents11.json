@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords14",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords14",
+      "second": "pents11",
+      "title": {
+        "en": "A mentor for a curious student"
+      },
+      "keywords": {
+        "en": [
+          "A professor's sharp mind",
+          "A first-year's question",
+          "Taking her seriously",
+          "Judgement that teaches"
+        ]
+      },
+      "summary": {
+        "en": "You are a professor of economics known for your sharp seminars and few compliments. A first-year student stays behind with a question about local housing data that you cannot answer. Instead of brushing her off, you give her access to your datasets and an hour a fortnight, and by spring she is presenting her own findings to the department."
+      },
+      "negative": {
+        "en": "A mentor's exacting standards can crush a young mind if every draft returns covered in red. She may stop bringing ideas if criticism is all she gets."
+      },
+      "advice": {
+        "en": "Start each meeting with one thing she has done well, and let her lead the next presentation without rehearsing it with you."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your authority makes you impatient with her slow pace. Remember how you learned, and give her time."
+        },
+        "second": {
+          "en": "Her curiosity runs ahead of her method, and she announces conclusions the data cannot carry. Teach her to check before she claims, without dimming the questions."
+        },
+        "both": {
+          "en": "The fortnightly meetings lapse during marking season and her emails go unanswered for a month. Send her one message inviting her back, with a date."
+        }
+      },
+      "jungian": {
+        "en": "Her question surprises an ego that has settled into always knowing the answer, and that surprise is the opening. Your exacting care and her quick curiosity are two halves of learning, and each limps without the other. Giving her your datasets is trust; giving her honest criticism with it is respect, and it reminds you why you chose the subject."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "swords14",
+      "title": {
+        "en": "Fast reports, a precise judge"
+      },
+      "keywords": {
+        "en": [
+          "A trainee surveyor",
+          "Enthusiasm and errors",
+          "A senior partner's review",
+          "Learning precision"
+        ]
+      },
+      "summary": {
+        "en": "Six months into your training as a building surveyor, you love the work and race through every report. Then the senior partner, known for her sharp judgement, reviews your last three and finds the same mistake in each. She is not unkind, but she is clear: speed is worthless without precision."
+      },
+      "negative": {
+        "en": "A hard review can dampen your enthusiasm. If you take it as proof you are not cut out for the job, you may give up too soon."
+      },
+      "advice": {
+        "en": "Ask the partner to walk you through one report line by line, and make a checklist for your next ten."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your speed was partly showing off; you wanted to be the trainee who finished first. Let accuracy matter more than the clock."
+        },
+        "second": {
+          "en": "Her review is harsh and she mentions nothing you did well, and you walk out deflated. Ask her for that too; good judges can give both."
+        },
+        "both": {
+          "en": "Defensive after the review, you stop asking questions and hand in reports late. Go to her office tomorrow with one specific question about the next survey."
+        }
+      },
+      "jungian": {
+        "en": "An eager mind meets the authority of experience, and both have something to give. The puer, the young and quick part of the psyche, brings appetite; the senex, the old and exact one, brings standards. Welcoming her correction is how talent becomes skill, and the checklist is where the two of them meet on paper."
+      }
+    }
+  ]
+}

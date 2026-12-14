@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "pents08",
+      "title": {
+        "en": "Learning a trade after the end"
+      },
+      "keywords": {
+        "en": [
+          "Starting again at the bench",
+          "Skill as recovery",
+          "A new craft after loss",
+          "Small daily progress"
+        ]
+      },
+      "summary": {
+        "en": "A role has ended: the redundancy came through, or a long career in one firm is over. Instead of waiting for the old life to return, you sign up for the course, take the junior post, practise the new trade every evening. The loss becomes the start of a slow apprenticeship, and the steady work quietly rebuilds who you are."
+      },
+      "negative": {
+        "en": "Busyness can bury the grief. Filling every hour with practice and certificates keeps you from feeling what the ending cost, and the sadness surfaces later."
+      },
+      "advice": {
+        "en": "Choose one skill for the next stage and practise it daily, even for twenty minutes. Leave one evening free to feel the loss without fixing it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The old role has not been let go, so you learn the new trade half-heartedly. Part of you is still waiting to be called back."
+        },
+        "second": {
+          "en": "You have made peace with the loss, but the work that should follow is stalled. You know which skill you need and keep putting off the first lesson."
+        },
+        "both": {
+          "en": "Old habits hold on and the new craft has not begun. Clear one object from the old job out of the house, then book one class; each step frees the other."
+        }
+      },
+      "jungian": {
+        "en": "When the old persona, the social role, is gone, the ego needs a new form to live in. Here that form is built through the hands, doing ordinary work well until confidence returns, and a self grows from practice rather than title. Watch for endless work used to avoid ever standing empty for a while."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m13",
+      "title": {
+        "en": "Mastery that outgrows its form"
+      },
+      "keywords": {
+        "en": [
+          "The expert's comfort zone",
+          "Skill that has gone stale",
+          "Ending a long trade",
+          "Leaving the bench on purpose"
+        ]
+      },
+      "summary": {
+        "en": "For years you have done careful work and been good at it: the accounts, the wiring, the same course taught every autumn. Lately the craft has turned to routine and the pride has gone flat. An ending is due, and it means putting down the familiar tools, leaving the post or the method, so something can grow in their place."
+      },
+      "negative": {
+        "en": "Hanging on because you are good at it. Skill alone is a poor reason to stay, and the work slowly loses its care."
+      },
+      "advice": {
+        "en": "Name what you would miss and what you would not if this work ended. Then talk to one person who has already made a similar change."
+      },
+      "reversed": {
+        "first": {
+          "en": "The craft is shaky or poorly paid, and that hurries an ending you are not ready for. Decide what you want before the change decides for you."
+        },
+        "second": {
+          "en": "You know the old trade is finished, but you will not close it. You keep taking the same commissions and resenting each one."
+        },
+        "both": {
+          "en": "The work has lost its joy and the change keeps being postponed. Ask what you would do with your hands if nobody paid you, and try that once."
+        }
+      },
+      "jungian": {
+        "en": "The senex, Jung's figure of order and long experience, can harden into the master who can no longer learn. Here the expert's identity has fixed around one skill, and the ending forces a return to not knowing. The gift is a mind that becomes a student again. The shadow is fear of being a beginner, which keeps a person polishing work that has already died."
+      }
+    }
+  ]
+}

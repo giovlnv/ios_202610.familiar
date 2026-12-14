@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "cups13"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "cups13",
+      "title": {
+        "en": "Competence learning to care"
+      },
+      "keywords": {
+        "en": [
+          "Skill turning into care",
+          "The fixer becomes the listener",
+          "Craft in service of others",
+          "Slowing down to feel"
+        ]
+      },
+      "summary": {
+        "en": "You have the skills and the drive to get things done. Now they turn towards care: the engineer trains as a counsellor, the project manager slows down to sit with a grieving colleague, the chef starts cooking for a hospice once a week. Your competence becomes a way of holding other people."
+      },
+      "negative": {
+        "en": "Caring with the habits of a doer can turn into managing. You fix other people's feelings before they have had them, and they feel handled rather than heard."
+      },
+      "advice": {
+        "en": "Next time someone tells you something painful, do not solve it. Listen to the end and ask what they need."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your drive is low or misused, and caring for others becomes a way to feel useful. Check whether you give from fullness or from a need to be needed."
+        },
+        "second": {
+          "en": "You bring skill and effort, but the warmth is held back or tipped into smothering. Leave people room to look after themselves."
+        },
+        "both": {
+          "en": "Both the will and the care have gone quiet, and you feel unable to help anyone, yourself included. Start by looking after your own body for a week: sleep, food, a walk."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother is Jung's name for the archetype of holding and nourishing, the part of the psyche that feeds and shelters. A capable person moves into that role and finds a new kind of strength. The gift is care that is also skilled. The shadow is the mother who cannot let go, keeping others dependent so that her care is still wanted."
+      }
+    },
+    {
+      "first": "cups13",
+      "second": "m01",
+      "title": {
+        "en": "Intuition given hands"
+      },
+      "keywords": {
+        "en": [
+          "Feeling becoming action",
+          "Trusting the inner voice",
+          "Care turned into a project",
+          "Quiet knowing, clear doing"
+        ]
+      },
+      "summary": {
+        "en": "You sense things others miss: a friend's sadness behind a joke, a need in your street, a story that wants to be written. That quiet knowing becomes action. You call the friend that evening, start a support group for carers, or finally sit down and write, giving form to what you felt."
+      },
+      "negative": {
+        "en": "Acting on intuition without checking it can lead you astray. You risk imposing your feeling on others and calling it insight."
+      },
+      "advice": {
+        "en": "Trust the feeling and act on it, but ask before you assume. One clear question can confirm what you sensed."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your intuition is clouded by your own moods, and what you build reflects them. Take time to separate your feelings from what others need."
+        },
+        "second": {
+          "en": "You sense clearly what is needed, but you hold back from acting. Make the call or write the first page today."
+        },
+        "both": {
+          "en": "Both the inner voice and the will to act are muted, and you feel cut off from yourself. Spend time near water or in silence and see what comes back."
+        }
+      },
+      "jungian": {
+        "en": "The feeling function, in Jung's model, judges by value: what matters, what is right, what is kind. It is not mood but a kind of knowing. Here it becomes the source of action, and a person acts on what they value rather than on rules, and the gift is work with soul. The shadow is acting on feeling so fast that you never ask what others actually want."
+      }
+    }
+  ]
+}

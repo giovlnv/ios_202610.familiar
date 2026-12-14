@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "pents11",
+      "title": {
+        "en": "Big aim, first lesson"
+      },
+      "keywords": {
+        "en": [
+          "Ambition meeting the beginner",
+          "Going back to school",
+          "A plan that starts small",
+          "Studying the road ahead"
+        ]
+      },
+      "summary": {
+        "en": "You have decided where you want to go, and you mean it: a new career, a smallholding, a business of your own. The first step turns out to be modest and practical. You enrol on an evening course, read the manuals, shadow someone who already does the job, and learn the ground before you drive over it."
+      },
+      "negative": {
+        "en": "Being a beginner makes you impatient. You want the result now and skip the basics, and the plan stalls on things you never learnt."
+      },
+      "advice": {
+        "en": "Find the one course, book or person who can teach you the basics, and spend this week as a willing student."
+      },
+      "reversed": {
+        "first": {
+          "en": "The big aim is unclear or borrowed, so study becomes a way to postpone choosing. Decide what the learning is for before you sign up for another class."
+        },
+        "second": {
+          "en": "The drive is strong, but the learning is wasteful or careless: money spent on courses never finished, false hopes about how fast it will go. Pick one and complete it."
+        },
+        "both": {
+          "en": "The goal fades and the curiosity with it. Spend an afternoon somewhere new that relates to your old wish; a small discovery is often all it takes."
+        }
+      },
+      "jungian": {
+        "en": "Each of us has an inferior function, the way of meeting life we use least and handle most clumsily. For a strong will it is often sensation, patient attention to plain facts. Here you are sent back to school in it: manuals, soil, numbers. Its gift is a clumsy side that becomes a door to growth; its shadow is pride that hates being a beginner."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m07",
+      "title": {
+        "en": "The student takes the wheel"
+      },
+      "keywords": {
+        "en": [
+          "From study to action",
+          "A talent ready to move",
+          "Curiosity turned ambition",
+          "First real assignment"
+        ]
+      },
+      "summary": {
+        "en": "For a while you have been learning quietly: coding in the evenings, an apprenticeship, a hobby that kept growing. The interest becomes an ambition. You apply for the job, take the first paid client, or enter the competition, and the young talent becomes something you drive forward on purpose."
+      },
+      "negative": {
+        "en": "Charging ahead on enthusiasm before the skill is solid, or promising more than an apprentice can deliver."
+      },
+      "advice": {
+        "en": "Pick one concrete goal your new skill can reach in a month, and steer everything towards it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The learning was scattered or half-finished, so the push forward wobbles. Close the gaps that matter most before you aim higher."
+        },
+        "second": {
+          "en": "You have learnt enough, but the will to use it stalls, and the talent stays a hobby. Ask yourself what you fear about being taken seriously."
+        },
+        "both": {
+          "en": "Study drifts and ambition sleeps. Show your work to one person who can judge it; their reaction gives both a push."
+        }
+      },
+      "jungian": {
+        "en": "Jung's puer aeternus is the eternal youth who loves possibilities and avoids commitment. The curious learner carries that charm, and the decision to drive it forward is the puer growing up. The gift is a talent that finally gets a direction. The shadow is the youth who keeps everything as potential, safe from the test of reality."
+      }
+    }
+  ]
+}

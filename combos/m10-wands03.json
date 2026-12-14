@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "wands03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "wands03",
+      "title": {
+        "en": "Luck meets the open horizon"
+      },
+      "keywords": {
+        "en": [
+          "Turning point that opens up",
+          "Fate offering a wider path",
+          "Opportunity from the spin",
+          "Expanding on a lucky break"
+        ]
+      },
+      "summary": {
+        "en": "A turn of events widens your view. An unexpected contact overseas, a meeting that goes better than hoped, or a small win that gets noticed opens new territory. You stand on firmer ground than before, looking further out and planning where to expand."
+      },
+      "negative": {
+        "en": "You may chase the high of the change without a plan. The luck feels like a ticket, but you do not know where the train is going; excitement blinds you to the details."
+      },
+      "advice": {
+        "en": "Use the fresh start to plan. Look at the horizon and decide what you actually want to build, rather than drifting with the current."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change is blocked or delayed, and your vision drifts back to what used to work. The door stays closed for now; wait for things to move before you invest more time or money."
+        },
+        "second": {
+          "en": "The change arrives, but it does not lead where you hoped. A project or opportunity opens up, yet the return is smaller than expected; adjust your expectations and keep your feet on the rock."
+        },
+        "both": {
+          "en": "The cycle stalls and the view narrows, like a sea gone flat. Rest, tend to what is close to home, and look outward again when the wind returns."
+        }
+      },
+      "jungian": {
+        "en": "Widening your reach after a lucky break is the ego answering an invitation from the Self, the larger shape your life is growing into. Every widening also asks you to stay connected to where you stand. The gift is growth with roots. The shadow is fleeing forward, chasing the next horizon so that you never have to look at what you left behind."
+      }
+    },
+    {
+      "first": "wands03",
+      "second": "m10",
+      "title": {
+        "en": "Planning the way for fate"
+      },
+      "keywords": {
+        "en": [
+          "Enterprise catching the wave",
+          "Vision becoming reality",
+          "Preparation meeting chance",
+          "Setting sail into the unknown"
+        ]
+      },
+      "summary": {
+        "en": "You have done the preparation and sent your ships out: the business launched, the applications posted, the long-distance relationship agreed. Now the outcome is out of your hands, and fortune decides when and how things come back. The waiting tests whether you can plan well and still let go."
+      },
+      "negative": {
+        "en": "You cling to your exact outcome when the world has other plans. When luck turns against you, you take it personally instead of seeing it as part of a larger cycle."
+      },
+      "advice": {
+        "en": "Trust the process and let go of the exact result. Be ready to adapt when the wind changes direction, and do not blame yourself for the weather."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your vision is too narrow or your plans are incomplete. You are waiting for ships that are stuck in the harbour; check your preparations before you blame the timing."
+        },
+        "second": {
+          "en": "The ships are out, but fortune brings a delay or a setback. The outcome is not yet decided; stay patient and keep your eye on the horizon."
+        },
+        "both": {
+          "en": "Plans stall and luck runs against you, so you feel caught between intention and outcome. Take stock of what you can control, and let the rest wait."
+        }
+      },
+      "jungian": {
+        "en": "Planning is the ego's work, and the ego does it well. Fortune reminds it that the Self, and the world, keep their own timing. Sending the ships out and then waiting teaches a trust that does not depend on control. The shadow is taking every delay as a personal failure and blaming yourself for the weather."
+      }
+    }
+  ]
+}

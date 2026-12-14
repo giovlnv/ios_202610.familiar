@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "swords12",
+      "title": {
+        "en": "Fear charges in first"
+      },
+      "keywords": {
+        "en": [
+          "Anxiety looking for a target",
+          "The furious email",
+          "Charging before checking",
+          "Courage that needs calm"
+        ]
+      },
+      "summary": {
+        "en": "A rumour in the building that the landlord wants to sell keeps you uneasy for a fortnight. One evening the unease snaps into action: you write a long, furious email accusing him of planning to evict everyone and send it before midnight. The fear has found a target, and the charge feels much better than the waiting did."
+      },
+      "negative": {
+        "en": "Charging at a rumour can turn a possible problem into a real one. The landlord now sees you as hostile, and you have used your strongest argument before you know the facts."
+      },
+      "advice": {
+        "en": "Before you send anything, ask the landlord or agent one factual question in writing. Save the fight for when you know what you are fighting."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry was acted on, never felt, so the charge seems to come from nowhere, even to you. Ask yourself what you were afraid of before you hit send."
+        },
+        "second": {
+          "en": "The anxiety is strong but the courage to act is blocked, so you rehearse furious speeches you never deliver. Write one calm, firm sentence and send that."
+        },
+        "both": {
+          "en": "The fear goes quiet and the fight goes out of you, but the rumour still keeps you awake. Find out the facts from one neighbour who has spoken to the agent."
+        }
+      },
+      "jungian": {
+        "en": "When fear has no outlet, the psyche often converts it into aggression, which feels more bearable than helplessness. Jung called the takeover of the ego by an unconscious content possession: for one evening, the frightened part of you held the keyboard. The courage is real, but it needs the ego back in charge to aim it."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m18",
+      "title": {
+        "en": "After the charge, the doubts"
+      },
+      "keywords": {
+        "en": [
+          "Winning the argument",
+          "Colleagues gone quiet",
+          "Second thoughts afterwards",
+          "Listening after the push"
+        ]
+      },
+      "summary": {
+        "en": "You push your team hard to switch to a new booking system, arguing down every objection in three meetings. It goes through. Then the colleagues who lost go quiet, the first week is messy, and you start waking with a sinking feeling, unsure whether you were brave or just loud."
+      },
+      "negative": {
+        "en": "Doubt after a hard push can tip into self-punishment, or into charging again to prove you were right. Both skip the useful step of hearing what the others were worried about."
+      },
+      "advice": {
+        "en": "Ask the two loudest objectors what they see going wrong in practice. Fix one thing they name, and tell them you did."
+      },
+      "reversed": {
+        "first": {
+          "en": "The push was half-hearted, so the outcome is muddled and the unease is about not having committed. Decide whether you still believe in the change."
+        },
+        "second": {
+          "en": "You won and refuse to entertain any doubt, steering round the quiet colleagues. The unease shows up as irritability; listen to it."
+        },
+        "both": {
+          "en": "The drive is gone and the doubts are buried, and the new system limps along with nobody owning it. Book one short meeting to review the first month."
+        }
+      },
+      "jungian": {
+        "en": "The hero, in Jung's reading, is the part of the ego that charges out to win. After every victory the unconscious hands back what the charge ignored: other people's feelings, your own doubts, the cost. That is not defeat. Whoever sits through those doubts becomes a better colleague than the one who charges again."
+      }
+    }
+  ]
+}

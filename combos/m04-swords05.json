@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "swords05",
+      "title": {
+        "en": "Rules enforced until nobody stays"
+      },
+      "keywords": {
+        "en": [
+          "Control that wins the argument",
+          "Authority that leaves enemies",
+          "Right, and alone at the table",
+          "Order turned into point-scoring"
+        ]
+      },
+      "summary": {
+        "en": "You hold the rules in a team, a family or a shared flat, and you hold them well. When someone pushes back, defending the order turns into needing to win. You get the rota followed and the decision through, and then notice that the others have stopped talking to you."
+      },
+      "negative": {
+        "en": "Every disagreement becomes a challenge to your authority, so you fight it to the end. People comply, then quietly leave or stop telling you the truth."
+      },
+      "advice": {
+        "en": "Before the next argument, ask what the rule is for. Give up one point you could win, and see who starts talking again."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your authority is already weak or doubted, so you grab at small wins to prove it: the last word, the correction in front of others. Each victory makes your position look shakier."
+        },
+        "second": {
+          "en": "The structure holds, but the conflict stays under the surface. Nobody challenges you openly; resentment shows up as late replies, missed deadlines and polite silence. Ask for the objection out loud."
+        },
+        "both": {
+          "en": "No one is really in charge and nobody wants the fight, so problems sit unresolved for weeks. Agree on one small rule together; shared ownership ends the cold war faster than a ruling."
+        }
+      },
+      "jungian": {
+        "en": "When the ego identifies with its role as keeper of order, Jung spoke of inflation: the person grows to the size of the office. Every objection then feels like an attack on the self rather than on a plan, so it has to be defeated. The gift is a real capacity to hold a line under pressure. The shadow is a loneliness you made by winning."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m04",
+      "title": {
+        "en": "Rules written after a defeat"
+      },
+      "keywords": {
+        "en": [
+          "Lessons turned into policy",
+          "Rebuilding after the lost fight",
+          "Never again as a rule",
+          "Structure born from a bruise"
+        ]
+      },
+      "summary": {
+        "en": "A fight goes badly first: a dispute at work you lose, a landlord who wins, a friendship that ends in a sour argument. Afterwards you stop replaying it and start organising. You write the contract properly, set the boundary in advance, and build a routine that makes the same loss unlikely."
+      },
+      "negative": {
+        "en": "The rules can be written by the bruise rather than by sense. You build a defence against the last fight and treat everyone new as the old opponent."
+      },
+      "advice": {
+        "en": "Write down what the defeat actually taught you in one sentence. Turn only that into a rule, and leave the grudge out of it."
+      },
+      "reversed": {
+        "first": {
+          "en": "You have not admitted the loss yet, so the new order rests on a story where you were simply wronged. Name your part in it, and the structure you build will stand straighter."
+        },
+        "second": {
+          "en": "You learn from the defeat but hesitate to act on it: the contract stays unsigned, the boundary unspoken. Knowing is not enough; put one rule in writing this week."
+        },
+        "both": {
+          "en": "The old quarrel is unfinished and nothing new has been built, so you keep circling the same sore point. Close the matter with one call or one apology, then start organising."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the psyche as self-regulating: after a one-sided swing, the unconscious pushes the other way, which he called compensation. The humiliation of the lost fight is answered by a strong need for order and control. Used well, that pull gives you firmer boundaries and clearer agreements. Used badly, it builds a fortress against a battle that is already over."
+      }
+    }
+  ]
+}

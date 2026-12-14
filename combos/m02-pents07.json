@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m02",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m02",
+      "second": "pents07",
+      "title": {
+        "en": "Intuition guiding the harvest"
+      },
+      "keywords": {
+        "en": [
+          "Quiet appraisal",
+          "Trust the inner sense",
+          "Waiting for the signs",
+          "Patience as practice"
+        ]
+      },
+      "summary": {
+        "en": "Your inner voice has been quiet, and now it asks for a pause. You stop to look at the work already done: the project in its second year, the garden that finally bears fruit. Stillness becomes a tool for taking stock, letting you see which path to follow next."
+      },
+      "negative": {
+        "en": "The pause becomes a hiding place. You wait for a vision that never comes, or trust a vague feeling over the facts in front of you."
+      },
+      "advice": {
+        "en": "Sit with the work and let your intuition sort the details. Decide what to prune based on what feels true, not on what everyone else expects."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inner voice is blocked, so the pause turns into confusion. You look at the results but cannot see the way forward; wait for the fog to lift before you decide."
+        },
+        "second": {
+          "en": "You take stock, but the intuition is delayed or missed. The harvest is there, but you lack the feeling for what to do with it; the work continues without direction."
+        },
+        "both": {
+          "en": "The waiting is long and the feeling absent, so you look at the work without seeing it. Go back to the facts: list what has grown and what has not, then let your gut respond to the list."
+        }
+      },
+      "jungian": {
+        "en": "The alchemists knew that some substances must stay in the sealed vessel and slowly cook before they change, and Jung read this as an image of inner growth. Patient appraisal is that cooking: you let a project or a feeling mature without forcing it. The gift is knowing when to wait. The shadow is endless incubation, never opening the vessel to see what has formed."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "m02",
+      "title": {
+        "en": "After the harvest, reflection"
+      },
+      "keywords": {
+        "en": [
+          "Stillness after the work",
+          "Results asking for meaning",
+          "Looking inward to move on",
+          "The quiet behind the harvest"
+        ]
+      },
+      "summary": {
+        "en": "The results are in: the first year of the business is done, the exams are over, the extension is built. The noise of effort settles into a deep quiet. Looking at what you made, you realise the real answer is less in the numbers than in what the work has shown you about yourself."
+      },
+      "negative": {
+        "en": "The quiet turns into withdrawal. You retreat into your head and miss the practical steps needed to take the fruit to market."
+      },
+      "advice": {
+        "en": "Let the dust settle before you speak or spend. Use this quiet time to listen to what the work has actually taught you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pause is rushed or restless. You want the deep answer now, but the soil is still shaking; let the work finish before you look inside."
+        },
+        "second": {
+          "en": "The work is done, but the inner knowing is delayed. You stand in the quiet but hear nothing; the intuition is there but not yet ready to speak."
+        },
+        "both": {
+          "en": "The work is stalled and the inner voice silent, and nothing moves forward. Check whether you are staying in the quiet to avoid the next step, and name that step."
+        }
+      },
+      "jungian": {
+        "en": "Jung counted reflection among the basic human instincts, as natural as hunger: a turning back to digest what has been lived. After a long stretch of effort, that instinct asks for its turn, and the work becomes understanding, not only income. The risk is staying in contemplation so long that the fruit is left on the branch."
+      }
+    }
+  ]
+}

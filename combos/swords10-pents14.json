@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords10",
+    "pents14"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords10",
+      "second": "pents14",
+      "title": {
+        "en": "The sports car sold unfinished"
+      },
+      "keywords": {
+        "en": [
+          "A dream car gone",
+          "Eleven years of weekends",
+          "A shared workshop",
+          "Worth beyond owning"
+        ]
+      },
+      "summary": {
+        "en": "You spent eleven years and twenty thousand pounds restoring a 1960s sports car, and when your hours are cut you have to sell it unfinished for a fraction of the cost. The garage is empty and so are you. A year later you put the money into renting a small workshop that you share with three other restorers, and it pays its way and keeps your hands busy."
+      },
+      "negative": {
+        "en": "Building something solid after a loss can become a race to prove the loss did not matter. Measuring the workshop only by its income repeats the old mistake of measuring yourself by the car."
+      },
+      "advice": {
+        "en": "Keep the accounts simple and clear, and give one Saturday a month to helping someone else finish their car, unpaid."
+      },
+      "reversed": {
+        "first": {
+          "en": "You keep the car on a rented driveway rather than sell, paying for a project you cannot afford to finish. Let it go to someone who can; the workshop can start with the money."
+        },
+        "second": {
+          "en": "The workshop thrives, and you fill every hour with it, pricing everything and enjoying none of it. Book a weekend with no work, and see who you are when nothing is being restored."
+        },
+        "both": {
+          "en": "The car is half-sold, the workshop idea sits in a notebook and money keeps leaking. Ring one restorer you know and ask whether they would share a space."
+        }
+      },
+      "jungian": {
+        "en": "A cherished object can hold a complex, a knot of feeling around one theme, here proving your worth through the thing you own. Losing the car loosens the knot. The workshop gives the same skill a wider home: worth shows in what you share and build with others, and the pleasure of the work no longer depends on a trophy in the garage."
+      }
+    },
+    {
+      "first": "pents14",
+      "second": "swords10",
+      "title": {
+        "en": "Your name comes off the stand"
+      },
+      "keywords": {
+        "en": [
+          "The town's benefactor",
+          "Control through money",
+          "A public falling-out",
+          "Watching from the terrace"
+        ]
+      },
+      "summary": {
+        "en": "Your firm has sponsored the town's youth rugby club for a decade, and the new stand carries your name. When the committee refuses to let you choose the next coach, you threaten to withdraw the money, they call your bluff, and the sponsorship ends in a public row. Your name is painted over, and the next season you stand on the terrace as an ordinary supporter."
+      },
+      "negative": {
+        "en": "Pride can tempt you to fund a rival club out of spite. That would turn a lost argument into a lasting feud in a small town."
+      },
+      "advice": {
+        "en": "Write to the committee wishing the club well, and buy a season ticket like everyone else."
+      },
+      "reversed": {
+        "first": {
+          "en": "The generosity was never quite free; you had been steering the club through the money for years. The row only makes visible what was already happening; admit it, at least to yourself."
+        },
+        "second": {
+          "en": "The committee backs down this time, and you keep your name and your control. The real ending is only postponed; give up your say over coaches before it comes to another row."
+        },
+        "both": {
+          "en": "The money keeps flowing, resentment builds on both sides and no one speaks plainly. Ask the chair for a meeting about separating your sponsorship from any role in decisions."
+        }
+      },
+      "jungian": {
+        "en": "Success can make power and generosity hard to tell apart. The fall from benefactor to supporter punctures an inflation, a self-image swollen by money and gratitude until giving and owning felt like the same thing. Standing on the terrace among other parents shrinks it to its proper size, and that is where you can enjoy the club again, for the matches rather than the name on the stand."
+      }
+    }
+  ]
+}

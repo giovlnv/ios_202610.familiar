@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "swords04",
+      "title": {
+        "en": "Searching too long, needing rest"
+      },
+      "keywords": {
+        "en": [
+          "Reflection that exhausts",
+          "Time to stop thinking",
+          "Rest after soul-searching",
+          "A mind that needs a pause"
+        ]
+      },
+      "summary": {
+        "en": "You have spent months searching for answers on your own, through books, therapy, long nights of thinking about your life. The search has been useful, but your mind is now worn out. What you need is no longer more insight but plain rest: early nights, a quiet week off, a break from questions."
+      },
+      "negative": {
+        "en": "You can turn rest into another project of self-improvement. You keep analysing your tiredness and never actually switch off."
+      },
+      "advice": {
+        "en": "Book a few days of real rest with no reading, no journals and no big questions, only sleep, walks and simple meals."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your searching was half-hearted or kept being interrupted, and now you rest without having found much. That is fine; recovery comes first and the answers can wait."
+        },
+        "second": {
+          "en": "You need rest, but you cannot stop thinking, and sleep is light and broken. Try physical tiredness, a long walk or a swim, to quieten the mind."
+        },
+        "both": {
+          "en": "You neither reflect nor rest and run on nerves and coffee. Choose one: either an afternoon of thinking on paper or an afternoon of sleep, and protect it."
+        }
+      },
+      "jungian": {
+        "en": "Introversion, the inward turn of attention, has a rhythm, and even reflection needs to rest. After a long search the ego needs a fallow time, when nothing is asked of it. That stillness lets new understanding settle unseen. Its shadow is anxious vigilance, a mind that fears it will lose everything if it stops thinking."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "m09",
+      "title": {
+        "en": "Rest that leads to reflection"
+      },
+      "keywords": {
+        "en": [
+          "Recovery opening new questions",
+          "After the sick bed, clarity",
+          "Stillness becoming meaning",
+          "Healing that turns inward"
+        ]
+      },
+      "summary": {
+        "en": "You have been forced to stop: an operation, burnout, a long convalescence after a hard year. At first it is pure recovery, sleep and quiet days. As your strength returns, the stillness starts to ask questions about how you were living before, and rest turns into a slow, honest review of your life."
+      },
+      "negative": {
+        "en": "The review can make it hard to go back. You see so clearly what was wrong that you return to work or family bitter, or not at all."
+      },
+      "advice": {
+        "en": "Let your body recover first, then keep a small notebook for the thoughts that come, and choose one change to make when you return."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rest was cut short or never really happened, and you are trying to reflect while still exhausted. Go back to resting; the insights will keep."
+        },
+        "second": {
+          "en": "You have rested, but you go straight back to the old routine without thinking. Take one more quiet week before you say yes to everything again."
+        },
+        "both": {
+          "en": "You neither rest properly nor think about what wore you out, and the same strain builds again. Talk to your doctor or a trusted friend about pacing."
+        }
+      },
+      "jungian": {
+        "en": "A forced pause can serve the Self, the deeper centre of the psyche, by stopping an ego that would not stop on its own. Recovery becomes a door into reflection. At best you return with your life rearranged around what matters. At worst you resent the pause so much that you miss what it showed you."
+      }
+    }
+  ]
+}

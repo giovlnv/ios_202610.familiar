@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords04",
+    "pents12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords04",
+      "second": "pents12",
+      "title": {
+        "en": "After the crash, a steady job"
+      },
+      "keywords": {
+        "en": [
+          "A failed start-up",
+          "Quiet months",
+          "Stockroom rhythm",
+          "Steady comfort"
+        ]
+      },
+      "summary": {
+        "en": "Your start-up folded last spring, and after three quiet months recovering your nerve you take a steady job in the stockroom of a department store. The rhythm surprises you: same shift, same tasks, no investors to please. For now the steadiness is exactly what you need."
+      },
+      "negative": {
+        "en": "A steady job after a crash can become a place to hide for years. If you stop asking what you want next, the rhythm turns into inertia."
+      },
+      "advice": {
+        "en": "Enjoy the steady months, and set one quiet evening a month to think about what you might build next."
+      },
+      "reversed": {
+        "first": {
+          "en": "The quiet months were spent replaying the failure, and you come to the stockroom still bruised. Talk it through with someone before it settles in."
+        },
+        "second": {
+          "en": "Steadiness tips into stagnation: you take every extra shift and forget why you came. Keep to your hours and protect the evenings for thinking."
+        },
+        "both": {
+          "en": "You drift between stockroom shifts and late-night pitch decks, doing neither well. Do one month on the shifts without planning anything, then decide."
+        }
+      },
+      "jungian": {
+        "en": "A drive pushed as hard as a start-up pushes it often swings into its opposite, which is enantiodromia: from investors and all-nighters to a shift that is the same every day. The swing is mending you, and the stockroom rhythm does the work. The risk is staying at the far end of it and forgetting the founder who is still in there."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "swords04",
+      "title": {
+        "en": "Twelve years of early rounds"
+      },
+      "keywords": {
+        "en": [
+          "The same route",
+          "Steady work",
+          "A month's leave",
+          "Not knowing how to stop"
+        ]
+      },
+      "summary": {
+        "en": "For twelve years you have driven the same milk round from four in the morning, six days a week, never late. The dairy offers you a month's paid leave, and you do not know what to do with yourself. The first week you wake at four out of habit; by the third, you are sleeping in and walking the dog by the river."
+      },
+      "negative": {
+        "en": "Steady work can make rest feel like idleness. If you spend the month on chores and odd jobs, you go back to the round with nothing changed."
+      },
+      "advice": {
+        "en": "Plan one thing for each week of the leave that you have always wanted to do, and do nothing else."
+      },
+      "reversed": {
+        "first": {
+          "en": "The steady years were less content than they looked; you were bored. Let the leave show what you might want instead."
+        },
+        "second": {
+          "en": "The leave starts, but you check on the round every morning and phone the depot twice a week. Ask a colleague not to call you unless something is truly wrong."
+        },
+        "both": {
+          "en": "The leave is postponed twice because nobody else knows the round, and habit wins again. Ride along with a relief driver for a week to teach the route, then take the month."
+        }
+      },
+      "jungian": {
+        "en": "Long, steady work can make the ego, the conscious self, identify with the role, so that a pause feels like losing yourself. The month off loosens that grip. Waking later and walking by the river is the rest of the personality coming back to life."
+      }
+    }
+  ]
+}

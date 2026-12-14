@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m21",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m21",
+      "second": "swords09",
+      "title": {
+        "en": "Shame over a stalled chapter"
+      },
+      "keywords": {
+        "en": [
+          "Two years on one chapter",
+          "Data that will not fit",
+          "Waking at four",
+          "Dreading the supervisor"
+        ]
+      },
+      "summary": {
+        "en": "Your thesis has been stuck on the same chapter for two years: you reread the same papers every morning and the data still contradicts your argument. The standstill now turns into real distress. You wake at four rehearsing what you will tell your supervisor, ashamed of the delay and of what it means to your parents, who paid the fees."
+      },
+      "negative": {
+        "en": "Fear makes the stall worse. The more you dread the meeting, the less you open the file, and the shame grows in the gap between what you have done and what you think you owe."
+      },
+      "advice": {
+        "en": "Email your supervisor today with the true state of the chapter and one question about the data, and book the meeting before you feel ready."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your stall is shorter than it feels: a few weeks of drift, not years. The panic is out of proportion, so put the actual dates of your last real progress on paper."
+        },
+        "second": {
+          "en": "Worry turns into hiding. You stop answering messages from the department and tell your parents everything is fine, when one honest call home would take half the weight off."
+        },
+        "both": {
+          "en": "The thesis drifts and the fear stays unspoken, so nothing moves and nobody knows. Put the single contradiction in the data into two sentences and send them to one person in your lab."
+        }
+      },
+      "jungian": {
+        "en": "The hero, in Jung's reading of myth, is the part of us that must go down into the dark to fetch something back. Your four o'clock waking is that descent, not a failure of character. What waits there is the contradiction in your data, which is often where a real argument begins. The hero does not avoid the night; they come back from it carrying what was missing and show it to someone."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m21",
+      "title": {
+        "en": "Off the spreadsheet, onto the floor"
+      },
+      "keywords": {
+        "en": [
+          "A shelved launch",
+          "Putting two and two together",
+          "Checking parts in person",
+          "Calm through being present"
+        ]
+      },
+      "summary": {
+        "en": "The launch you led was shelved after two delays, and for weeks you replayed every meeting in your head. Slowly you put two and two together: the problem was always the supplier, not your team. That insight takes you out of the office and onto the factory floor, where you now spend your mornings checking parts in person instead of on spreadsheets."
+      },
+      "negative": {
+        "en": "The insight can turn into blame. If the supplier becomes the only villain, you stop looking at what your team could have caught, and the next project repeats the pattern."
+      },
+      "advice": {
+        "en": "Walk the production line with the supplier's representative this week and note three things you can only see in person."
+      },
+      "reversed": {
+        "first": {
+          "en": "Disappointment goes inward and you avoid the subject at work altogether. Until someone asks what happened, the useful lesson stays in your head; offer your manager a short review."
+        },
+        "second": {
+          "en": "You understand the problem, but your role stays stuck behind a screen, and the insight never reaches the place where things are made. Ask to spend one day a week on site."
+        },
+        "both": {
+          "en": "That failure still stings and the job has settled into the same desk routine. Visit the factory once, curious rather than defensive, and come back with one concrete fix."
+        }
+      },
+      "jungian": {
+        "en": "Sensation is the function that trusts what can be seen, weighed and touched. After weeks of thinking in circles about the shelved launch, you find relief by going where the parts are: holding a component, watching the line run. Thinking had turned on itself at night; sensation brings it back to the ground, and with it a steadier sense that problems are made of things you can fix."
+      }
+    }
+  ]
+}

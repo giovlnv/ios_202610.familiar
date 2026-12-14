@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m02",
+    "cups06"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m02",
+      "second": "cups06",
+      "title": {
+        "en": "The answer in an old memory"
+      },
+      "keywords": {
+        "en": [
+          "Intuition pointing backwards",
+          "Childhood as a clue",
+          "Memory as guide",
+          "A place that remembers"
+        ]
+      },
+      "summary": {
+        "en": "Your intuition has been quiet, waiting for you to listen. Now it pulls you towards a memory: the grandmother's kitchen, a school friend you lost touch with, a hobby you loved at ten. That old scene holds the answer you need, and the past becomes a clear signal instead of a distraction."
+      },
+      "negative": {
+        "en": "The past is a safe harbour that can turn into a hiding place. Stay too long in the memory and you miss the life happening right now."
+      },
+      "advice": {
+        "en": "Ask yourself what that childhood memory is trying to tell you. Write it down, or visit the place, then use what you feel to make a choice today."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your inner voice is muffled, and the memory feels heavy rather than helpful. Nostalgia becomes a way to avoid a decision instead of a guide to one."
+        },
+        "second": {
+          "en": "Your intuition is clear, but it leads to a memory you are not ready to face. You feel the pull towards the past and resist it, so its wisdom stays unused."
+        },
+        "both": {
+          "en": "The inner voice and the memory both stay murky, and looking back shows you nothing new. Put the photo albums away for a while and pay attention to what your body wants today."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the child archetype as the part of the psyche that carries futurity: what was alive in you early is often what wants to grow next. Intuition here leads you back to that child, not for comfort but for direction. The gift is recovering a talent or a love you had set aside. The shadow is fearing that child's openness, because it threatens the adult composure you worked for."
+      }
+    },
+    {
+      "first": "cups06",
+      "second": "m02",
+      "title": {
+        "en": "A memory that leads inward"
+      },
+      "keywords": {
+        "en": [
+          "Looking back to look deep",
+          "Childhood as mystery",
+          "Silence after the past",
+          "Unspoken bonds"
+        ]
+      },
+      "summary": {
+        "en": "A memory surfaces: an old friend's letter turns up in a drawer, or a smell takes you back to a summer by the sea. Instead of staying in the story, you let it pull you into a deeper silence. The warmth of the past gives you the courage to sit still and listen to something you have been ignoring."
+      },
+      "negative": {
+        "en": "You retreat into the past to avoid the uncertainty of the present. The comfort of the old feeling makes the unknown seem too large or too cold."
+      },
+      "advice": {
+        "en": "Use the warmth of the memory as a bridge, not a destination. Sit with the feeling for a few minutes, then ask what it is pointing towards now."
+      },
+      "reversed": {
+        "first": {
+          "en": "The memory is there, but it feels disconnected or dull. You reach for the past for comfort, but it does not bring the peace you expect, leaving you feeling unsure."
+        },
+        "second": {
+          "en": "The past is clear, but your intuition is blocked or turned inward. You know what happened, but you cannot hear what it means for your future."
+        },
+        "both": {
+          "en": "The past feels distant and your inner voice is quiet. You are looking for answers in old stories but not hearing the new one. Try to ground yourself in the present body."
+        }
+      },
+      "jungian": {
+        "en": "Jung distinguished the personal unconscious, your own forgotten memories, from the collective unconscious, the deeper patterns every human shares. A private memory can open onto that deeper layer, so a summer with your father becomes a story about fathers and children in general. The gift is meaning larger than nostalgia. The shadow is treating the past as closed, as if it had nothing more to teach."
+      }
+    }
+  ]
+}

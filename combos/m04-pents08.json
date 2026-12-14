@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "pents08",
+      "title": {
+        "en": "Rules that become daily practice"
+      },
+      "keywords": {
+        "en": [
+          "Self-command at the workbench",
+          "A timetable for learning",
+          "Discipline turned into skill",
+          "Order, piece by piece"
+        ]
+      },
+      "summary": {
+        "en": "You decide to take yourself in hand and set firm terms: three evenings of study a week, no excuses, a clear goal. The rule now turns into patient practice. You work through the accountancy modules one by one, wire practice boards in the garage, or rewrite the same chapter until it is right."
+      },
+      "negative": {
+        "en": "Self-command can make the work joyless. When every hour is measured against a target, you stop learning from curiosity and start grinding to prove a point."
+      },
+      "advice": {
+        "en": "Keep the schedule, but end each session by noting one thing you enjoyed or understood better. Let that, not only the target, keep you going."
+      },
+      "reversed": {
+        "first": {
+          "en": "The discipline you set was too harsh or borrowed from someone else's expectations, so practice feels like punishment. Rewrite the rules so they fit your life."
+        },
+        "second": {
+          "en": "The structure is there, but the practice stalls into routine without care or imagination. Change one thing about how you work, the place, the tools or the order."
+        },
+        "both": {
+          "en": "The plan is loose and the work half-hearted, and progress has stopped. Commit to fifteen focused minutes a day for a week; a small kept promise restores both."
+        }
+      },
+      "jungian": {
+        "en": "Jung thought the drive in us can be channelled, through ritual and repeated work, away from raw impulse and into culture and skill. Firm self-rule is the channel here, and daily practice is the water running through it. The gift is mastery built slowly and owned fully. The shadow is ambition that has forgotten the love of the work and only counts results."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m04",
+      "title": {
+        "en": "Craft that earns authority"
+      },
+      "keywords": {
+        "en": [
+          "Mastery becoming authority",
+          "Setting your own standards",
+          "The expert takes the chair",
+          "From practice to precedent"
+        ]
+      },
+      "summary": {
+        "en": "You have put in years of careful, repetitive work: the bookkeeping, the joinery, the lab protocols nobody else had patience for. That craft now gives you standing. You are asked to write the department's procedures, sit on the exam board, or set the prices and standards for your own workshop."
+      },
+      "negative": {
+        "en": "Expertise can harden into rigid rules. You insist things are done exactly your way and dismiss newer methods because they were not the ones you mastered."
+      },
+      "advice": {
+        "en": "Write down the standards that really matter in your work and explain the reasons behind each. Leave room for others to find their own way to them."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your craft has become routine without heart, and authority built on it feels empty. Rediscover what you loved about the work before you take on the title."
+        },
+        "second": {
+          "en": "Your work is excellent, but you shy away from the authority it has earned. Others make the rules badly while you keep quiet; speak up at the next meeting."
+        },
+        "both": {
+          "en": "The skills have gone rusty and nobody listens, so you doubt both your craft and your voice. Do one piece of work to your best standard; quality speaks before titles do."
+        }
+      },
+      "jungian": {
+        "en": "Jung's persona is the face we show in a role, and at best it fits the person underneath. A professional standing earned through years of craft is a persona that has grown honestly from the inside. The gift is authority that others trust because it rests on real skill. The shadow is identifying so fully with the expert role that you cannot be a beginner again."
+      }
+    }
+  ]
+}

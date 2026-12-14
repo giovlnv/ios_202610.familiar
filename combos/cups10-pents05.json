@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups10",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups10",
+      "second": "pents05",
+      "title": {
+        "en": "A lean winter, a warm house"
+      },
+      "keywords": {
+        "en": [
+          "Family love",
+          "Money troubles",
+          "Pulling together",
+          "Help within reach"
+        ]
+      },
+      "summary": {
+        "en": "The winter your partner's hours are cut, money becomes painfully tight: the heating rationed, the car sold, Christmas presents homemade. Yet the house is warmer than ever in the ways that count. Your teenagers take on paper rounds without being asked, your parents bring Sunday dinner round, and the family discovers how much it can carry together."
+      },
+      "negative": {
+        "en": "Pride in pulling through can stop you asking for outside help you are entitled to. The family may struggle longer than it needs to."
+      },
+      "advice": {
+        "en": "Check what support you can claim, and let one friend outside the family know how things really are."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your cheerfulness at home is partly a brave face, with real strain underneath it. Let the children see, gently, that you are worried too."
+        },
+        "second": {
+          "en": "The hardship deepens and you keep it from the children, carrying it alone. Share the facts at a level they can handle."
+        },
+        "both": {
+          "en": "Love and money both run thin, and the house grows quiet and tense. A conversation with a debt adviser could ease the pressure."
+        }
+      },
+      "jungian": {
+        "en": "Hardship can draw a family into a shared fate that deepens its bonds, and kinship libido, the instinct that binds people into a clan, comes alive in lean times. Its shadow is pride, the belief that a good family manages alone and never asks outsiders for anything. Letting help in from beyond the circle does not weaken the family; it shows the children that needing others is ordinary."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "cups10",
+      "title": {
+        "en": "After the lean years, a feast"
+      },
+      "keywords": {
+        "en": [
+          "Hardship",
+          "Endurance",
+          "Help accepted",
+          "Family happiness regained"
+        ]
+      },
+      "summary": {
+        "en": "For three years after a business failure, you and your children lived in a cramped flat on a tight budget, relying on food banks and a friend's generosity. This spring you finally move into a proper house, and the first meal on the new patio, with the friend who helped you through it at the head of the table, feels like a feast."
+      },
+      "negative": {
+        "en": "Relief after hardship can bring fear that it will all be lost again. You may hold on too tightly to money, or overspend in celebration."
+      },
+      "advice": {
+        "en": "Keep a small emergency fund, and invite the friend who helped you to every important family occasion."
+      },
+      "reversed": {
+        "first": {
+          "en": "The lean years left marks you have not looked at, and the new happiness has a nervous edge, every bill opened with dread. Talk about the hard years with the children, so the fear is shared rather than hidden."
+        },
+        "second": {
+          "en": "The new family life is a little forced, everyone trying hard to forget the flat and the food bank. Allow the memories in too; they are part of what you came through together."
+        },
+        "both": {
+          "en": "Pride keeps you in the cramped flat, refusing the help your friend keeps offering. Saying yes to one offer, perhaps a lift to a viewing, would be a start."
+        }
+      },
+      "jungian": {
+        "en": "Coming through hardship together can forge a family identity of resilience, a story the children will tell long after. The memory of help received becomes part of that story, and gratitude keeps the new happiness grounded rather than anxious. Inviting the friend to your table makes the circle of family wider than blood, which is a kind of wealth no bank records."
+      }
+    }
+  ]
+}

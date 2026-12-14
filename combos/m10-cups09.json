@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "cups09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "cups09",
+      "title": {
+        "en": "Luck that turns into pleasure"
+      },
+      "keywords": {
+        "en": [
+          "Chance meeting with joy",
+          "Fate bringing the wish",
+          "Good fortune recognised",
+          "Turning with the wheel"
+        ]
+      },
+      "summary": {
+        "en": "A turn of fortune lands you somewhere good. The contract comes through, the flat you wanted becomes free, a small windfall clears a debt. Instead of bracing for the next change, you stop and notice how well things are going, and let yourself enjoy it."
+      },
+      "negative": {
+        "en": "When good times arrive without effort, you take luck for skill. You stop tending what keeps them going and treat pleasure as something that simply happens to you."
+      },
+      "advice": {
+        "en": "Accept the turn without fighting it. Count what you have, and give yourself permission to enjoy the good fortune while it is here."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change happens, but the satisfaction lags behind. The new job pays more, yet you have not let yourself enjoy it; notice what you already have before chasing the next thing."
+        },
+        "second": {
+          "en": "Fortune turns your way, but the pleasure stays shallow: you spend the bonus on things that do not touch you, or coast on the luck. Ask what would actually satisfy you."
+        },
+        "both": {
+          "en": "Luck and pleasure both run thin, and the days feel flat. A small deliberate step towards something you want, a class or a visit, starts things moving again."
+        }
+      },
+      "jungian": {
+        "en": "Fortune can feed the ego's contentment, and a contented ego is no bad thing: it can rest and say yes to itself. Jung would set that ego inside the Self, the larger pattern that also includes loss. The gift is gratitude that does not need to earn its luck. The shadow is complacency, believing the good spell is permanent and resenting life when it turns."
+      }
+    },
+    {
+      "first": "cups09",
+      "second": "m10",
+      "title": {
+        "en": "Contentment setting the wheel in motion"
+      },
+      "keywords": {
+        "en": [
+          "Satisfaction sparking change",
+          "Joy as a catalyst",
+          "Confidence meeting fate",
+          "Gratitude opening doors"
+        ]
+      },
+      "summary": {
+        "en": "You start from a place of feeling full: a secure job, a loving home, or a quiet confidence in your own worth. From that solid ground, you are ready for a change. The satisfaction gives you the courage to take the risk, so when the opportunity comes, you step towards it with open hands."
+      },
+      "negative": {
+        "en": "Comfort becomes a cage. You resist change because the present is so pleasant, staying in a good job or a quiet life long after it has stopped growing."
+      },
+      "advice": {
+        "en": "Use your contentment as fuel, not as a reason to stay still. Take the confidence you feel and apply it to the next change, rather than letting it make you passive."
+      },
+      "reversed": {
+        "first": {
+          "en": "The satisfaction is there, but it feels forced or incomplete. You are holding onto a surface-level pleasure while the real change you need is waiting; look deeper to find what is missing."
+        },
+        "second": {
+          "en": "The change comes, but it feels like a loss of what you had. The new direction threatens your comfort zone; allow yourself to grieve the old security while you build the new one."
+        },
+        "both": {
+          "en": "Contentment and change both stall: you want more, do nothing different, and get less. One honest act of care for yourself, an evening off or a hard conversation, breaks the pattern."
+        }
+      },
+      "jungian": {
+        "en": "A satisfied ego often stops growing, and Jung saw that any state lived too long turns into its opposite, which he called enantiodromia. Contentment held too tightly becomes boredom, and boredom invites the change. On the bright side, a full cup gives you the confidence to risk the next phase. The shadow is clinging, and waiting until life forces the turn instead of choosing it."
+      }
+    }
+  ]
+}

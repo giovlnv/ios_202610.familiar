@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "pents10",
+      "title": {
+        "en": "The elder who steadies the family"
+      },
+      "keywords": {
+        "en": [
+          "Wisdom passed down",
+          "Reflection shaping a legacy",
+          "Quiet authority at home",
+          "Values for the next generation"
+        ]
+      },
+      "summary": {
+        "en": "A long spell of reflection, after retirement or a health scare, clarifies what you want to leave behind. It is less about money than about values: how to treat people, how to handle a crisis, what a home is for. You become the calm grandparent or the aunt everyone phones, and the family quietly organises itself around that steadiness."
+      },
+      "negative": {
+        "en": "Wisdom can harden into rules. You start to judge younger relatives by how closely they follow your way, and the legacy turns into control."
+      },
+      "advice": {
+        "en": "Share one story from your life with a younger relative this month, and let them draw their own lesson from it."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never quite made peace with your own past, so the family role feels heavy or forced. Spend some time alone with old regrets before you pass on advice."
+        },
+        "second": {
+          "en": "You have something to give, but the family is scattered or busy and does not ask. Write it down: a letter, a recipe book, a short account of where you come from."
+        },
+        "both": {
+          "en": "You avoid both reflection and family, and old patterns repeat without anyone naming them. A single gathering, even a small one, would give the history a chance to be spoken."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the old and orderly side of the psyche, shows its good face after this long reflection: the elder who holds order and memory for the household, rather than the stiff old man of habit. You carry a line of experience that others can lean on. The gift is continuity and calm. The shadow is the elder who cannot let the young change the house."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m09",
+      "title": {
+        "en": "Family security, then a solitary turn"
+      },
+      "keywords": {
+        "en": [
+          "Inheritance prompting reflection",
+          "Stepping away from the clan",
+          "Comfort that frees you to think",
+          "Old roots, new questions"
+        ]
+      },
+      "summary": {
+        "en": "You come from, or have built, a solid family base: the inherited house, the family firm, long Sunday lunches with three generations. It holds you, yet at some point you need to step away from it to know who you are outside the family name. You take a room of your own, a solo trip or a quiet year to think."
+      },
+      "negative": {
+        "en": "Stepping back can be read as rejection. Relatives feel judged, and you feel guilty, and the distance hardens into a rift no one meant to create."
+      },
+      "advice": {
+        "en": "Tell your family you are taking some time for yourself and why, and keep in touch on a simple schedule while you are away."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family security is cracked by a will dispute or a business loss, and you withdraw to protect yourself. Keep the door open for repair even while you rest."
+        },
+        "second": {
+          "en": "You want to step back and think, but family duties keep pulling you in. Claim one regular day that is yours alone, even if it starts small."
+        },
+        "both": {
+          "en": "You feel tied to the family yet distant from it, and you avoid thinking about either. A single honest conversation with one relative would show you what is still alive there."
+        }
+      },
+      "jungian": {
+        "en": "Growing up inside a strong family means living, at first, by its collective values. Individuation asks you to separate enough to find your own, and then return by choice. Solitude here is that separation, and it brings a freer love for your roots. The risk is an exile that becomes a family story in itself."
+      }
+    }
+  ]
+}

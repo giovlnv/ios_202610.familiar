@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "cups03",
+      "title": {
+        "en": "The rite becomes a party"
+      },
+      "keywords": {
+        "en": [
+          "Ceremony turning into joy",
+          "Custom shared with friends",
+          "The formal part, then dancing",
+          "Belonging you can feel"
+        ]
+      },
+      "summary": {
+        "en": "There is a formal occasion first: a graduation, a christening, a religious festival, the ceremony after years of training. When the official part ends, friends and family spill into the hall or the garden and the real celebration begins. The custom gives everyone a reason to gather, and the gathering gives the custom its warmth."
+      },
+      "negative": {
+        "en": "Following the group's script can leave your own joy out. You toast because everyone toasts, and walk home unsure what any of it meant to you."
+      },
+      "advice": {
+        "en": "At the next gathering, find one person and tell them what this moment means to you. Leave the speeches to others."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ceremony feels stiff or imposed, so people only relax once it is over. Notice what part of the tradition you would keep if it were up to you."
+        },
+        "second": {
+          "en": "The rite is done properly, but the celebration afterwards is muted, with everyone tired or distant. Make the effort to linger, call the friend, stay for one more round."
+        },
+        "both": {
+          "en": "Ceremony and celebration both feel flat this season. Create a small gathering of your own, with no script, and invite the people you actually miss."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw shared rites as the way a community lives out its archetypes together: birth, coming of age, harvest. When the ceremony turns into a party, the archetype is not only performed but felt among friends. The gift is joy that connects you to something older. The shadow is dissolving into the crowd and losing your own voice in the chorus."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "m05",
+      "title": {
+        "en": "Friends who start a tradition"
+      },
+      "keywords": {
+        "en": [
+          "A circle becoming an institution",
+          "The yearly ritual begins",
+          "Joy given a calendar",
+          "From party to society"
+        ]
+      },
+      "summary": {
+        "en": "It starts with a good time among friends: a supper club, Friday football, a book group that laughs more than it reads. Because it matters, you give it form. A regular date is set, roles appear, someone keeps the money, and what was spontaneous becomes a small tradition others are invited to join."
+      },
+      "negative": {
+        "en": "Rules can creep in and push the fun out. Newcomers feel judged by in-jokes, and the founders start policing how things are done."
+      },
+      "advice": {
+        "en": "Write down the few customs that make the group what it is and drop the rest. Bring in one new person each season."
+      },
+      "reversed": {
+        "first": {
+          "en": "The friendships are strained, and formalising the group is a way of not facing that. Talk to the friend you have drifted from before you plan the next event."
+        },
+        "second": {
+          "en": "The fun is real, but nobody wants to organise it, and it fades after a few meetings. Offer to keep the calendar for three months."
+        },
+        "both": {
+          "en": "The circle has gone quiet and no one has the heart to restart it. Send one message suggesting a date, and see who answers."
+        }
+      },
+      "jungian": {
+        "en": "Jung warned that groups tend to lower individual awareness: people think and feel as the group does. A circle of friends that becomes a tradition gains continuity and a warm sense of home. The shadow is the moment the group starts deciding who you are allowed to be, and you go along to keep your place."
+      }
+    }
+  ]
+}

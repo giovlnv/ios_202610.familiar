@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "pents06"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "pents06",
+      "title": {
+        "en": "Hard-won wisdom freely shared"
+      },
+      "keywords": {
+        "en": [
+          "Mentoring after solitude",
+          "Giving what you learnt alone",
+          "Advice offered with care",
+          "Help that fits the need"
+        ]
+      },
+      "summary": {
+        "en": "You spent a long time working something out on your own, getting sober, rebuilding your finances, recovering from burnout. Now others come to you for help with the same problem. You give your time, a lift to a meeting, a spreadsheet that worked for you, in amounts they can actually use."
+      },
+      "negative": {
+        "en": "Giving can become a way to stay above others. You enjoy being the wise one and find it hard to receive anything back, so the exchange stays one-sided."
+      },
+      "advice": {
+        "en": "Offer help to one person who asks, and accept something from them in return, even if it is only a meal or a thank you."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never quite finished your own reflection, so your help is uneven, generous one day and absent the next. Get clear on your limits before promising support."
+        },
+        "second": {
+          "en": "You have plenty to give, but the giving goes wrong: you over-help, or the help comes with strings. Ask what the other person actually needs before you offer."
+        },
+        "both": {
+          "en": "You keep to yourself and keep your resources too, and both you and others miss out. One small act of exchange, swapping skills with a neighbour, would start the flow."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the wise old man as a figure in dreams and stories who appears with the advice the hero needs. Having learnt alone, you now play that part for others. The gift is real guidance at the right moment. The shadow is inflation, where being needed makes you feel larger than you are and you stop listening."
+      }
+    },
+    {
+      "first": "pents06",
+      "second": "m09",
+      "title": {
+        "en": "Helped, and then finding your feet"
+      },
+      "keywords": {
+        "en": [
+          "Support received, then reflection",
+          "Gratitude turning into independence",
+          "A loan that buys thinking time",
+          "Standing alone after help"
+        ]
+      },
+      "summary": {
+        "en": "Someone helps you at the right moment: a family loan, a grant, a colleague who covers your shifts while you recover. That support gives you breathing room. You use it to step back and think seriously about how to stand on your own, so you do not need rescuing again."
+      },
+      "negative": {
+        "en": "Withdrawing after help can look like ingratitude. If you vanish to think things over, the person who helped may feel used and the relationship cools."
+      },
+      "advice": {
+        "en": "Thank your helper in person, tell them what you plan to do with the breathing space, and keep them posted."
+      },
+      "reversed": {
+        "first": {
+          "en": "The help came with strings or felt humiliating, and you withdraw to recover your pride. Separate the gift from the giver's manner, and use what you received."
+        },
+        "second": {
+          "en": "You were helped, yet you will not take the time to plan, and the support runs out before you change anything. Set aside one evening to decide your next practical step."
+        },
+        "both": {
+          "en": "The help dries up and you avoid looking at your situation. Write down plainly what you owe, what you have, and the one person you can still ask for advice."
+        }
+      },
+      "jungian": {
+        "en": "Accepting help can wake an old pattern of dependence, the wish to be looked after that Jung saw in the eternal child, the puer who postpones growing up. Withdrawal here is the adult part reclaiming its responsibility. Used well, the support becomes the base of real independence. Used badly, you swing to the opposite and refuse all help from then on."
+      }
+    }
+  ]
+}

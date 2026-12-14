@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "cups05",
+      "title": {
+        "en": "Doing it right, losing anyway"
+      },
+      "keywords": {
+        "en": [
+          "Effort meeting disappointment",
+          "The plan that fails",
+          "Control giving way to grief",
+          "Mourning what you built"
+        ]
+      },
+      "summary": {
+        "en": "You put your skill and will into something and did everything you could. It still does not work out. The shop you set up closes after a year, the pitch you polished for weeks is turned down, the relationship you worked so hard on ends, and the grief catches you off guard because you were so sure of your part."
+      },
+      "negative": {
+        "en": "Believing that enough effort guarantees the outcome makes the loss feel like personal failure. You can spend months replaying what you should have done."
+      },
+      "advice": {
+        "en": "Grieve the loss as a loss, not a mistake. Then list what the work taught you and what is still standing."
+      },
+      "reversed": {
+        "first": {
+          "en": "The effort was half-hearted or scattered, and the loss that follows carries guilt. Separate what was in your hands from what was not before you judge yourself."
+        },
+        "second": {
+          "en": "Things did not go as planned, but you refuse to feel it and rush into the next project. Give yourself one quiet day to be sad before you begin again."
+        },
+        "both": {
+          "en": "The drive is gone and the grief is kept out of sight, so you seem fine and feel empty. Tell one person exactly what you lost; saying it aloud is the first step out."
+        }
+      },
+      "jungian": {
+        "en": "Inflation is Jung's word for the ego swelling until it believes it controls more than it does. A capable person gets used to things working, and a loss punctures that belief. The gift is humility, a truer sense of what will can and cannot do. The shadow is turning the puncture into self-blame and deciding never to try so hard again."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "m01",
+      "title": {
+        "en": "Making something from what remains"
+      },
+      "keywords": {
+        "en": [
+          "Grief turning into craft",
+          "The two cups still standing",
+          "Loss as raw material",
+          "Rebuilding with your own hands"
+        ]
+      },
+      "summary": {
+        "en": "You have lost something that mattered: a marriage, a parent, a job you loved. For a while all you can see is what spilled. Then you turn round, find what is still there and start to make something of it: the pottery class after the divorce, a book of your mother's recipes, a small business built from the skills your old job gave you."
+      },
+      "negative": {
+        "en": "Throwing yourself into a project can become a way to skip the grief. If the making starts too early, the sadness waits and comes back later."
+      },
+      "advice": {
+        "en": "Give the loss its time, then choose one thing to make from it. Start small and let it be connected to what you lost."
+      },
+      "reversed": {
+        "first": {
+          "en": "The grief is still stuck, and the new project feels forced or empty. Do not push; let the sadness move first, with a friend or a counsellor."
+        },
+        "second": {
+          "en": "You have mourned and you see what remains, but the will to build again is slow to return. Do one practical thing a day; confidence follows effort here."
+        },
+        "both": {
+          "en": "The grief has gone underground and the drive to rebuild has not come back, so you drift. Revisit the place or the person connected to the loss, and see what moves."
+        }
+      },
+      "jungian": {
+        "en": "The alchemists called the first stage of their work the nigredo, the blackening, when the old matter breaks down into darkness. Jung saw it as the phase of grief and despair that comes before any real change. The gift here is that the dark becomes raw material, and a new form is made from what fell apart. The shadow is rushing out of the darkness before it has done its work."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "pents13"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "pents13",
+      "title": {
+        "en": "Fairness that feeds the household"
+      },
+      "keywords": {
+        "en": [
+          "Honest budget, generous table",
+          "Care on clear terms",
+          "A practical, fair home",
+          "Nurture after the decision"
+        ]
+      },
+      "summary": {
+        "en": "Honest terms come first: you sort out who pays what with your partner, or agree a fair rota with your adult children. From that clarity, practical care flourishes, home-cooked meals, a tidy budget, a garden that feeds the family. The warmth of the house rests on everyone knowing they are treated fairly."
+      },
+      "negative": {
+        "en": "Care slides into control. You manage the household so fairly and so tightly that others feel watched rather than looked after."
+      },
+      "advice": {
+        "en": "Set the budget or rota together, then step back. Let others care for the home in their own way."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fairness at home is missing, so the nurturing is resentful. Clear up the imbalance before cooking another meal for everyone."
+        },
+        "second": {
+          "en": "Everyone agrees the arrangement is fair, but the practical care is lacking. Nobody waters the plants; pick one shared task."
+        },
+        "both": {
+          "en": "With fairness and care both thin, the house feels cold. Cook one simple meal and invite the household to talk honestly while you eat."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother, Jung's archetype of nourishing care, works best when grounded in fairness. Here an honest agreement keeps care from tipping into either martyrdom or control. You feed people without keeping secret accounts. Its darker turn is mothering everyone so efficiently that nobody else gets to contribute or grow."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "m11",
+      "title": {
+        "en": "Practical care meets the verdict"
+      },
+      "keywords": {
+        "en": [
+          "Abundance under review",
+          "Generous, and fair",
+          "Homemaking meets accounts",
+          "Nurture with limits"
+        ]
+      },
+      "summary": {
+        "en": "It starts with abundant care: you run a welcoming home, look after the finances, feed whoever turns up. Then something calls for a fair look, a partner who contributes less, a grown child still living rent-free, a budget stretched thin. Your care continues, now on terms that are honest for you too."
+      },
+      "negative": {
+        "en": "You stay silent because you want to be seen as generous, and your own needs slip off the budget entirely."
+      },
+      "advice": {
+        "en": "Write down what the household costs you in money and hours. Share the list and ask for a fair split."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your care was already stretched thin, so the reckoning feels like rejection. Rest for a few days before negotiating."
+        },
+        "second": {
+          "en": "You care well, but the fair decision keeps getting postponed. Each month the imbalance grows; name a date."
+        },
+        "both": {
+          "en": "Care and fairness both wear thin. Ask for one specific contribution from someone at home this week; small changes restore balance."
+        }
+      },
+      "jungian": {
+        "en": "Self-sacrifice can be part of the mother archetype's shadow, the side of care that hides its own needs. A fair reckoning brings those needs into the light. What you gain is care that renews itself. What you risk is guilt, feeling selfish for asking anything back."
+      }
+    }
+  ]
+}

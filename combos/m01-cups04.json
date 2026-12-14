@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "cups04",
+      "title": {
+        "en": "Every tool, no appetite"
+      },
+      "keywords": {
+        "en": [
+          "Ready but unwilling",
+          "Capability without desire",
+          "The flat after the push",
+          "Staring at the toolbox"
+        ]
+      },
+      "summary": {
+        "en": "You have the skills, the time and everything you need to begin. Then the appetite drains away. The new laptop sits closed while you scroll, the paid course waits unopened, and the project you fought for feels like someone else's idea."
+      },
+      "negative": {
+        "en": "Apathy can look like rest while it hides a loss of meaning. Push through it blindly and you burn out; ignore it and the offer in front of you slips past."
+      },
+      "advice": {
+        "en": "Stop forcing yourself for a few days. Ask what you would do if no one were watching, and notice which small thing still sparks interest."
+      },
+      "reversed": {
+        "first": {
+          "en": "The will to act was already weak, and boredom settles in on top of it. Look at your sleep and your body first; tiredness is often what looks like indifference."
+        },
+        "second": {
+          "en": "You are capable and focused, but you refuse to be bored and fill every gap with tasks. The pause you avoid is where the next idea would come from."
+        },
+        "both": {
+          "en": "Both the drive and the discontent are held in, and you go through the motions without noticing. One honest afternoon alone, without a phone, shows you what has gone stale."
+        }
+      },
+      "jungian": {
+        "en": "Introversion of libido, as Jung put it, is the moment when interest pulls back from the world into the inner life. It feels like laziness, but it is often the psyche refusing a task that has lost its meaning. The gift is time to find out what you really want. The shadow is staying withdrawn so long that the offer on the table is gone when you look up."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "m01",
+      "title": {
+        "en": "Boredom that wakes up"
+      },
+      "keywords": {
+        "en": [
+          "Apathy giving way to action",
+          "A passing offer taken up",
+          "Getting up from the tree",
+          "Interest returning"
+        ]
+      },
+      "summary": {
+        "en": "For months you have been unmoved: the job is fine, the evenings are the same, nothing seems worth the effort. Then something small is offered and, for once, you take it. A colleague's offhand suggestion becomes a side business; a friend's spare ticket becomes a new hobby, and the old skills wake up."
+      },
+      "negative": {
+        "en": "Coming out of a slump, you can grab the first thing that moves you and pour everything into it. A new start bought with boredom is not always the right one."
+      },
+      "advice": {
+        "en": "Say yes to the offer, but try it for a set time first. Give it a month, then decide whether it is yours."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are still sulking, and the chance to act comes before you feel ready. Take a small step anyway; interest often follows action."
+        },
+        "second": {
+          "en": "The apathy lifts, but the will to act is weak or turns into scheming. Make sure what wakes you up is something you want, not a way to prove a point."
+        },
+        "both": {
+          "en": "The boredom and the stalled will feed each other, and you do nothing while complaining that nothing happens. Change one habit this week, your route or your morning, and see what comes into view."
+        }
+      },
+      "jungian": {
+        "en": "Compensation, in Jung's sense, is the unconscious offering what the conscious attitude lacks. After a long stretch of indifference, an offer appears that speaks to a neglected part of you. The gift is a sudden sense of purpose. The shadow is treating the new thing as rescue, then sinking back into apathy as soon as it demands discipline."
+      }
+    }
+  ]
+}

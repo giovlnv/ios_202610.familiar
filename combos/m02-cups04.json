@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m02",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m02",
+      "second": "cups04",
+      "title": {
+        "en": "Knowing it, and not moving"
+      },
+      "keywords": {
+        "en": [
+          "Insight that stays seated",
+          "The answer kept to yourself",
+          "Wisdom as an excuse",
+          "The offer left on the table"
+        ]
+      },
+      "summary": {
+        "en": "You feel the answer clearly in your gut, and still you stay seated with your arms folded. You know the job is wrong for you, or that the friend is waiting for a call, yet the knowledge sits in you like a stone instead of guiding you. Understanding turns into a reason not to reach for anything."
+      },
+      "negative": {
+        "en": "Insight without movement. Your intuition becomes the excuse for staying put, as if waiting were always wiser than risking a wrong step."
+      },
+      "advice": {
+        "en": "Name what you already know, out loud or on paper. Then take one small action this week that follows from it, even if it feels unnecessary."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inner voice is muffled, so the apathy feels like a fog rather than a pause. You sense something is wrong but cannot name it; write down the vague feelings to give them a shape."
+        },
+        "second": {
+          "en": "The knowing is clear, but the withdrawal goes too far. You wait so long for the right moment that the offer is withdrawn; trust the first nudge of your gut."
+        },
+        "both": {
+          "en": "Insight and willingness to move are both missing, and days blur into each other. Pick one concrete thing in your daily life, a walk at the same hour or a meal you cook properly, and let it start to anchor you."
+        }
+      },
+      "jungian": {
+        "en": "Jung named four ways of meeting life: thinking, feeling, sensation and intuition. Introverted intuition sees inner patterns clearly but tends to neglect sensation, the plain facts of the body and the day. The gift is real foresight about where things are going. The shadow is a life lived entirely in the head, where seeing the way counts as walking it."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "m02",
+      "title": {
+        "en": "Boredom that opens a door"
+      },
+      "keywords": {
+        "en": [
+          "Apathy turning to insight",
+          "Refusal becoming listening",
+          "Seeing through the routine",
+          "Quiet after saying no"
+        ]
+      },
+      "summary": {
+        "en": "You turn away from what the world keeps offering, tired of the same routine, the same invitations, the same scrolling. That refusal clears the noise. What started as a sulky pause becomes careful listening, and you finally hear the truth you were ignoring, perhaps that you want to study again or live somewhere quieter."
+      },
+      "negative": {
+        "en": "The insight arrives too late, after the chance has gone. Or you retreat inward to avoid work you should be doing and call the isolation wisdom."
+      },
+      "advice": {
+        "en": "Let the boredom do its work. Sit with the feeling of \"not enough\" until it stops being a complaint and becomes a clue."
+      },
+      "reversed": {
+        "first": {
+          "en": "The apathy is internal and hard to shake. You feel the pull towards depth but are too exhausted to go there; give yourself permission to rest without judging it as failure."
+        },
+        "second": {
+          "en": "The withdrawal happens, but the insight is hidden or half-formed. You retreat into yourself but cannot quite find the words for what you feel; keep a journal to catch the fleeting thoughts."
+        },
+        "both": {
+          "en": "The refusal and the insight are both stalled, and you drift in a grey zone without action or understanding. Do one small thing to break the stagnation, such as a long walk without your phone."
+        }
+      },
+      "jungian": {
+        "en": "Jung held that the unconscious compensates: when conscious life grows one-sided, it pushes up what is missing. Boredom with everything on offer is often that push, a sign that the outer menu no longer feeds you. The gift is a quiet message about what you really want. The shadow is staying in the sulk and never reading the message."
+      }
+    }
+  ]
+}

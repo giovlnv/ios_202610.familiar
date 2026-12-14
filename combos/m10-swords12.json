@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "swords12",
+      "title": {
+        "en": "Chance meeting a bold mind"
+      },
+      "keywords": {
+        "en": [
+          "Luck caught in the act",
+          "A sudden idea takes flight",
+          "Fate demands a sprint",
+          "Turning the wheel with speed"
+        ]
+      },
+      "summary": {
+        "en": "Fortune opens a door you did not expect, and you go through it at full speed. A sudden job offer gets an answer the same day, a cheap ticket is booked before you can doubt it, a project launches because the timing is right now. Luck turns into action almost before you have thought it through."
+      },
+      "negative": {
+        "en": "Impulse can masquerade as insight. You may sprint towards an opportunity without checking the ground, leaving a trail of burnt bridges or exhausted colleagues behind you."
+      },
+      "advice": {
+        "en": "Move fast but keep your eyes open. Trust the timing, but verify the details before you commit to the full sprint."
+      },
+      "reversed": {
+        "first": {
+          "en": "Luck is slow or turns against you, and the urge to charge has nowhere to go. You pace and argue, and the waiting makes you sharp with people."
+        },
+        "second": {
+          "en": "The chance is there, but your drive tips into recklessness or runs out halfway. You make the move, yet the results scatter; pace yourself for the whole distance."
+        },
+        "both": {
+          "en": "Both the cycle and the drive are held back. You feel the pull of change and the urge to act, but something keeps you in place. Do one small thing today to break the static."
+        }
+      },
+      "jungian": {
+        "en": "When fortune opens a door, the animus, here the inner voice of drive and argument, takes the lead and wants to act now. Its gift is courage at exactly the right moment. Its shadow is fanaticism: steering with sheer mental force, overriding everyone who asks you to slow down, and missing the slower rhythm that would have carried you further."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m10",
+      "title": {
+        "en": "The charge turns the wheel"
+      },
+      "keywords": {
+        "en": [
+          "Willpower shifting the tide",
+          "Action creating the turn",
+          "Breaking the cycle",
+          "Force meeting fate"
+        ]
+      },
+      "summary": {
+        "en": "You decide enough is enough and charge. A sharp conversation with the landlord, a resignation letter sent at midnight, a demand for the pay you are owed changes the course of events. You push the turn yourself, and a new phase begins through sheer momentum."
+      },
+      "negative": {
+        "en": "Forcing a change that was not ready to happen. Things can swing back against you, and the struggle leaves you exhausted."
+      },
+      "advice": {
+        "en": "Make your move, but accept the consequences. If things turn against you, do not fight the current; let the change happen."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive is blocked or turned inward. You want to change things, but your mind is tangled in argument with itself, and nothing moves while you debate."
+        },
+        "second": {
+          "en": "The change happens, but you resist it. You feel things turn and try to hold the ground you charged to win; your will and the situation pull against each other."
+        },
+        "both": {
+          "en": "Action and change both stall, and you can neither act nor accept. Break the stalemate by changing one small detail, a routine or a route."
+        }
+      },
+      "jungian": {
+        "en": "The hero archetype, the ego charging at whatever stands in its way, wants to force a new beginning. Sending the midnight letter is that charge. The gift is the nerve to break a deadlock nobody else would touch. The shadow is believing that will alone moves events, and fighting the outcome when life answers in its own way."
+      }
+    }
+  ]
+}

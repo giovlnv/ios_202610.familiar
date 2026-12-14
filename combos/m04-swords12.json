@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "swords12",
+      "title": {
+        "en": "Orders carried out at a gallop"
+      },
+      "keywords": {
+        "en": [
+          "Authority on the charge",
+          "Decisions without pause",
+          "Enforcing at speed",
+          "The campaign takes over"
+        ]
+      },
+      "summary": {
+        "en": "You have the position and the plan: a manager with a target, a parent with a new rule, a committee chair with a deadline. Then you push it through at full speed, cutting objections short and sending the emails before the meeting ends. Things move fast and something gets done, but people get trampled on the way."
+      },
+      "negative": {
+        "en": "Certainty plus speed leaves no room for listening. You win through force, and only later find out what the people you overruled knew."
+      },
+      "advice": {
+        "en": "Keep the goal and slow the method. Before the next decision, ask the one person most affected and wait for the answer."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your authority is shaky, so you charge to make up for it, firing off decisions to look in control. Steadier ground first; then the speed will carry weight."
+        },
+        "second": {
+          "en": "The plan is sound, but the push stalls or turns into angry thinking instead of action. You rehearse arguments in your head; send one clear message and let it do the work."
+        },
+        "both": {
+          "en": "The lead is uncertain and the drive is scattered, so you swing between doing nothing and doing everything at once. Choose one goal for the month and move towards it at walking pace."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the hero as the part of us that rides out to conquer, and warned against being possessed by it: when an archetype runs the ego, nuance disappears. Here an orderly will turns into a crusade. The gift is courage and decisiveness when they are needed. The shadow is fanaticism, where being in charge justifies running over anyone in the way."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m04",
+      "title": {
+        "en": "The charge becomes the rule"
+      },
+      "keywords": {
+        "en": [
+          "Campaign turned into policy",
+          "The rebel takes office",
+          "Momentum given a frame",
+          "Speed settling into order"
+        ]
+      },
+      "summary": {
+        "en": "It begins with a push: you rush to fix a problem at work, launch a campaign in your street, or quit and start a business in a fortnight. Once the dust settles, the cause needs running. You write the procedures, set the budget, and the person who charged in becomes the one who keeps the order."
+      },
+      "negative": {
+        "en": "What was won in haste gets locked in without being tested. You defend rules written in the heat of the moment, and new critics meet the same force you once used."
+      },
+      "advice": {
+        "en": "Review the decisions you made during the rush. Keep the ones that still make sense and rewrite the rest calmly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The charge falters or misses its target, and you build order around a half-finished fight. Finish or drop the campaign before you make it permanent."
+        },
+        "second": {
+          "en": "You gained ground fast but avoid the dull work of running it, so the win slips away. Give the structure one afternoon a week."
+        },
+        "both": {
+          "en": "The drive has burned out and nobody is in charge of what remains. Rest first; then pick the one gain worth protecting and put a simple rule around it."
+        }
+      },
+      "jungian": {
+        "en": "Jung wrote of libido, our life force, being channelled from instinct into lasting forms, as a river is guided into a mill race. The headlong drive of the charge is caught and put to work in procedures and roles. At its best, the effort outlasts the excitement. The shadow is the old fighter now in charge, punishing the very impatience that got them there."
+      }
+    }
+  ]
+}

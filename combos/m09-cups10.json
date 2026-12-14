@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "cups10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "cups10",
+      "title": {
+        "en": "Coming home from the quiet"
+      },
+      "keywords": {
+        "en": [
+          "Solitude that steadies a family",
+          "Bringing calm back home",
+          "Peace learnt alone, shared",
+          "A quieter way of belonging"
+        ]
+      },
+      "summary": {
+        "en": "A period apart, a retreat, a long night shift or a few weeks working away, teaches you to be easy in your own company. You come back to your partner and children calmer and less needy of their approval. The house feels warmer because you no longer ask it to fill every empty space in you."
+      },
+      "negative": {
+        "en": "The calm can look like distance at home. Your family feels you have moved a step away, and if you do not say what changed, they read your quiet as coldness."
+      },
+      "advice": {
+        "en": "Tell the people you live with what the time alone gave you, and plan one simple shared evening, a walk or a meal, where you are fully present."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never get real time to yourself, so family life feels crowded and you resent the noise. Ask for one regular hour alone; it will make you kinder at home."
+        },
+        "second": {
+          "en": "You come back steadier, but home is tense or scattered, and your calm does not land. Do not take on the job of fixing everyone; keep your quiet and let it spread slowly."
+        },
+        "both": {
+          "en": "You avoid solitude and the family avoids closeness, so everyone lives side by side on screens. Start with a single tradition, Sunday breakfast or a board game, and keep it going."
+        }
+      },
+      "jungian": {
+        "en": "Time alone puts you in touch with the Self, the inner centre that holds the whole personality and needs no applause. You come home steadier because you no longer ask your partner and children to supply what only that centre can. The gift is warmth without dependence. The shadow is a quiet superiority, as if your solitude made you the only grown-up in the house."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "m09",
+      "title": {
+        "en": "A full house needing space"
+      },
+      "keywords": {
+        "en": [
+          "Family joy asking for rest",
+          "Stepping back after a celebration",
+          "Quiet inside a busy household",
+          "Fullness that needs digesting"
+        ]
+      },
+      "summary": {
+        "en": "Your home is full: a wedding just past, a new baby, relatives staying for the holidays. The happiness is real, and so is the tiredness after weeks of giving and hosting. You start to need early mornings or long walks alone to digest it all and remember who you are apart from the family."
+      },
+      "negative": {
+        "en": "You can disappear into that solitude and leave others to carry the household. What starts as a needed rest becomes a habit of slipping away when you are needed."
+      },
+      "advice": {
+        "en": "Agree with your partner or family on a regular time that is yours alone, so you can step back without guilt and return when you say you will."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family picture is less happy than it looks, and you withdraw to escape the strain rather than to rest. Name the tension to one person you trust before it hardens."
+        },
+        "second": {
+          "en": "You need space but will not take it, worried it would hurt the people you love. Without a pause, the joy turns to fatigue; even twenty minutes a day will help."
+        },
+        "both": {
+          "en": "The home is quiet and so are you, but nobody is really resting or really together. Ask what each person in the house needs, and start with the smallest request."
+        }
+      },
+      "jungian": {
+        "en": "A happy family can carry a strong collective role, the good mother or the reliable father, and the ego slowly disappears into it. Solitude is the ego coming back to its own centre. At its best you return to the family as yourself and not only as the role. The shadow is guilt that turns every hour alone into a small betrayal."
+      }
+    }
+  ]
+}

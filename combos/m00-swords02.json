@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "swords02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "swords02",
+      "title": {
+        "en": "Walking into a standoff"
+      },
+      "keywords": {
+        "en": [
+          "Impulse meets a wall",
+          "Naivety in the stalemate",
+          "Someone refusing to choose",
+          "Starting while blocked"
+        ]
+      },
+      "summary": {
+        "en": "You arrive full of trust and walk straight into someone else's deadlock. The new team has two managers who will not decide, or the person you fall for is stuck between you and an ex. Your light step meets a closed, careful silence, and everything stalls."
+      },
+      "negative": {
+        "en": "Optimism can read a wall as a small hurdle. You risk waiting months for a decision that the other person has no intention of making."
+      },
+      "advice": {
+        "en": "Ask directly what has to be decided and by whom. If no one will say, set your own deadline."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hesitate to start because you sense the deadlock ahead. Check whether it is really there or just your own doubt dressed as caution."
+        },
+        "second": {
+          "en": "You arrive and the stalemate breaks quickly; the other side was waiting for a push. Make sure the decision they make is theirs, not one you pressured."
+        },
+        "both": {
+          "en": "Everyone is waiting and no one says so. Name the stalemate out loud in a calm way; often that alone gets things moving."
+        }
+      },
+      "jungian": {
+        "en": "Avoidance is the ego's way of holding two conflicting truths apart so neither has to be felt. A naive newcomer makes that avoidance visible. The gift is fresh eyes that see what insiders cannot. The shadow is being drawn into someone else's indecision and mistaking their paralysis for your own lack of courage."
+      }
+    },
+    {
+      "first": "swords02",
+      "second": "m00",
+      "title": {
+        "en": "Removing the blindfold"
+      },
+      "keywords": {
+        "en": [
+          "Decision brings freedom",
+          "Breaking the stalemate",
+          "A choice finally made",
+          "Courage after doubt"
+        ]
+      },
+      "summary": {
+        "en": "You have been stuck for months between two options, staying or leaving, this offer or that one, refusing to look at how you feel. One day you stop weighing and simply choose. The tension breaks and you step into the unknown, surprised at how light it feels."
+      },
+      "negative": {
+        "en": "A choice made to end discomfort is not always the right one. You risk leaping to escape the tension and landing in the same pattern."
+      },
+      "advice": {
+        "en": "Write down what you have been avoiding feeling about each option. Then choose, and tell someone what you chose."
+      },
+      "reversed": {
+        "first": {
+          "en": "The deadlock is inside you and you cannot quite name it, so the leap seems to come from nowhere. Take a moment to understand what you decided."
+        },
+        "second": {
+          "en": "The stalemate breaks, but the leap is careless, with no lessons learnt from the long wait. Keep the clarity the stillness gave you."
+        },
+        "both": {
+          "en": "You fear choosing and you fear moving. Make the smallest possible decision today; courage tends to come after action, not before."
+        }
+      },
+      "jungian": {
+        "en": "The transcendent function is Jung's name for the third way that appears when two opposites are held long enough. After the long standoff, a simple impulse to begin resolves what thinking could not. The gift is a real choice. The shadow is a habit of letting tension build until only a jump will release it."
+      }
+    }
+  ]
+}

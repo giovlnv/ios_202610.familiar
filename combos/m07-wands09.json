@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "wands09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "wands09",
+      "title": {
+        "en": "Victory that leaves you guarded"
+      },
+      "keywords": {
+        "en": [
+          "After the win, the watch",
+          "Holding hard-won ground",
+          "Tired but not giving up",
+          "Defending what you achieved"
+        ]
+      },
+      "summary": {
+        "en": "You pushed hard and got what you wanted: the promotion, the house, the place on the team. But the effort has left you tired and wary. You find yourself guarding the new position, checking for rivals and staying late to prove you deserve it, even though no one is actually attacking."
+      },
+      "negative": {
+        "en": "Winning can turn you defensive. Living as if every colleague were a rival, you treat the success as a fortress instead of a home."
+      },
+      "advice": {
+        "en": "Name one threat you fear and check whether it is real. If it is not, let your guard down for one evening."
+      },
+      "reversed": {
+        "first": {
+          "en": "The victory was uncertain or borrowed, and your defensiveness is covering doubt. Admit what still feels shaky and ask for help with it."
+        },
+        "second": {
+          "en": "You won, but instead of guarding it you let it slip through tiredness or lack of attention. Rest, then pick up the essentials again."
+        },
+        "both": {
+          "en": "Both the drive and the guard have worn thin. Take a real rest; strength comes back, and with it a better sense of what is worth defending."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the hero as the ego's push towards a goal, and he noticed that after the battle, heroes often cannot stop fighting. Here a person wins and stays braced. The gift is resilience. The shadow is a fighting habit that keeps you on alert, so you never enjoy what you achieved."
+      }
+    },
+    {
+      "first": "wands09",
+      "second": "m07",
+      "title": {
+        "en": "Battle-scarred, one last push"
+      },
+      "keywords": {
+        "en": [
+          "Wariness turned into resolve",
+          "The final stretch",
+          "Gathering strength to finish",
+          "Battered, then decisive"
+        ]
+      },
+      "summary": {
+        "en": "You have been through a long fight: a difficult renovation, a contested divorce, a thesis that dragged for years. You are bruised and suspicious, but not beaten. Now you gather yourself, decide on a clear goal and make one determined push to get across the line and finish."
+      },
+      "negative": {
+        "en": "Fighting from exhaustion can make you reckless. Pushing past every warning, you can win the last round and lose your health or relationships."
+      },
+      "advice": {
+        "en": "Set a firm finish date and arrange support for the last stretch. Plan a rest for the day after."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your defences have collapsed and the push comes from desperation. Get support before you charge ahead; you do not have to do it alone."
+        },
+        "second": {
+          "en": "You have the resilience, but the will to finish is blocked or scattered. Break the final task into small steps and do the first."
+        },
+        "both": {
+          "en": "You are tired, wary and stuck. A short rest, then a plain list of what remains, can make the next move clearer."
+        }
+      },
+      "jungian": {
+        "en": "Jung noticed that libido gathered in a hard struggle can be turned towards a new goal if the ego chooses it. Here a weary defender recovers the will to advance. The gift is resolve forged by difficulty. The shadow is treating every challenge as a war, so even finishing feels like defeating an enemy."
+      }
+    }
+  ]
+}

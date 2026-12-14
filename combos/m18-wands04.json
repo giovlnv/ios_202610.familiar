@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "wands04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "wands04",
+      "title": {
+        "en": "Dreaded party, real welcome"
+      },
+      "keywords": {
+        "en": [
+          "Dread before the gathering",
+          "A warmer welcome than feared",
+          "Joy that steps outside",
+          "Letting the evening work"
+        ]
+      },
+      "summary": {
+        "en": "For weeks you dreaded your cousin's wedding: the relatives who ask awkward questions, the ex who would be there, your own mood that has been low all year. On the day, someone pulls you onto the dance floor, an aunt tells a story about your mother, and the dread gives way to a long, warm evening you did not expect."
+      },
+      "negative": {
+        "en": "One good evening can raise expectations too high. You leave sure everything is fixed, then feel twice as low when the ordinary week returns."
+      },
+      "advice": {
+        "en": "Write down who made you feel welcome and send each of them a short message this week. Keep the contact going in small ways."
+      },
+      "reversed": {
+        "first": {
+          "en": "You pushed the dread down instead of feeling it, so you arrive tense and leave early, before the warmth has a chance. Stay one hour longer next time."
+        },
+        "second": {
+          "en": "The fear lifts but the celebration falls flat for you: you feel small in the crowd and watch from the edge. Talk to one person you came for."
+        },
+        "both": {
+          "en": "You skip the gathering and feel little about it, until the photos arrive. Ring the cousin and ask about the day."
+        }
+      },
+      "jungian": {
+        "en": "Fear before a gathering is often the unconscious replaying old scenes of being left out. When the actual evening turns warm, the psyche gets new evidence, and the old complex loosens a little. The wedding is more than a party. It is a corrective experience, and remembering it later helps more than the next round of dread."
+      }
+    },
+    {
+      "first": "wands04",
+      "second": "m18",
+      "title": {
+        "en": "Unease after the housewarming"
+      },
+      "keywords": {
+        "en": [
+          "A happy new home",
+          "The party ends",
+          "Doubts in the quiet rooms",
+          "Feelings the party hid"
+        ]
+      },
+      "summary": {
+        "en": "You and your partner throw a housewarming in the new place, and it is a lovely day: friends on the stairs, music in the kitchen. When everyone leaves, the house goes very quiet. Over the next weeks you notice an unease you cannot place, and dreams of being lost in rooms you do not recognise."
+      },
+      "negative": {
+        "en": "You expect a happy home to keep you happy all the time, so the unease feels like a betrayal. If you hide it to protect the picture, it grows into distance between you and your partner."
+      },
+      "advice": {
+        "en": "Tell your partner about the unease without asking them to fix it. Spend one evening in each room doing something ordinary, until the house feels lived in."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration was forced, a happy face over doubts, and the unease is those doubts coming back. Say which part of the move you were unsure about."
+        },
+        "second": {
+          "en": "The home is happy and you refuse to admit any strange feelings, staying busy with paint charts and shelves. Let yourself sit still in the evenings."
+        },
+        "both": {
+          "en": "The joy has faded and the unease is muffled; the house feels like a place you only sleep in. Invite one friend round for a simple meal."
+        }
+      },
+      "jungian": {
+        "en": "Jung often read a house in a dream as an image of the psyche itself, with unknown rooms for parts of the self not yet lived in. A new home can stir exactly this: the life you have chosen raises questions about who you will become there. The unease is less about the house than about growing into it."
+      }
+    }
+  ]
+}

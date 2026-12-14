@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "wands06"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "wands06",
+      "title": {
+        "en": "Victory after the ending"
+      },
+      "keywords": {
+        "en": [
+          "Success out of a loss",
+          "Winning the next round",
+          "Recognition after the change",
+          "Confidence restored"
+        ]
+      },
+      "summary": {
+        "en": "Losing the job or the business shook your confidence badly. Then the next venture goes well: the new role is a success, the fresh project wins praise, the team you lead does well. The ending gave you space, and the win restores your belief in yourself."
+      },
+      "negative": {
+        "en": "Using success to prove the ending was right. Victories won to show someone else what they lost can feel empty."
+      },
+      "advice": {
+        "en": "Celebrate the win with the people who helped you. Notice whose approval you still want and ask if you need it."
+      },
+      "reversed": {
+        "first": {
+          "en": "While you still refuse the loss, the victory feels unreal. Let the old chapter go and the success will feel like yours."
+        },
+        "second": {
+          "en": "You have moved on, but the success is slow or uncertain. Keep going steadily; confidence grows from small wins."
+        },
+        "both": {
+          "en": "Loss lingers and the win does not come. Choose one task you can do well this week and finish it."
+        }
+      },
+      "jungian": {
+        "en": "The hero, in Jung's sense, is the part of the ego that rises after a defeat and tries again. After an ending, the hero returns and wins. The gift is real confidence earned through loss. The shadow is inflation, a swelling of the ego that takes the victory as proof of being above others."
+      }
+    },
+    {
+      "first": "wands06",
+      "second": "m13",
+      "title": {
+        "en": "Success that ends a chapter"
+      },
+      "keywords": {
+        "en": [
+          "Winning brings a change",
+          "Recognition changes everything",
+          "The prize that closes a door",
+          "Leaving on a high"
+        ]
+      },
+      "summary": {
+        "en": "The promotion, the award, the deal, the race you trained for: you won. The success is real and public, but it also ends something, the old team you outgrew, the friendship that cannot bear the change, the role you used to play. The win comes first, and the ending follows."
+      },
+      "negative": {
+        "en": "Pretending nothing has changed after the success can make others feel left behind or resentful. The old team notices before you do."
+      },
+      "advice": {
+        "en": "Talk honestly with those affected by your success. Let go of the old role with grace."
+      },
+      "reversed": {
+        "first": {
+          "en": "The victory is shaky or overstated, and the ending comes before you are ready. Check how solid the win really is."
+        },
+        "second": {
+          "en": "The success is clear, but the change it brings is held back. You stay in the old team out of loyalty or fear."
+        },
+        "both": {
+          "en": "The win feels flat and the change does not come. Ask what you really want from your success, then act on it."
+        }
+      },
+      "jungian": {
+        "en": "Success can trap the ego in the persona, the role it shows to the world. A victory here ends an earlier version of you, the colleague among equals or the friend who never stood out, and invites growth into a bigger role. The danger is pretension, believing the public image is the whole self."
+      }
+    }
+  ]
+}

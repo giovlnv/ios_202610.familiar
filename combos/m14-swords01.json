@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "swords01",
+      "title": {
+        "en": "Calm that sharpens the mind"
+      },
+      "keywords": {
+        "en": [
+          "Clarity from a settled life",
+          "Measure before the decision",
+          "A clear idea after patience",
+          "Balance cuts through fog"
+        ]
+      },
+      "summary": {
+        "en": "Lately you have found some steadiness: you have been sleeping properly, drinking less, giving yourself time to think. Out of that calm comes a sudden clear idea, the right answer to a work problem, the decision to change course, the words for a conversation you had been avoiding. The clarity is sharp because the ground is still."
+      },
+      "negative": {
+        "en": "The new clarity can become a weapon. Once you see things plainly, it is tempting to cut through other people's feelings as well as the confusion."
+      },
+      "advice": {
+        "en": "Write the clear idea down this week and choose one honest, kind way to act on it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your calm was only on the surface, so the sudden insight comes with agitation. Check the idea again after a good night's sleep before acting on it."
+        },
+        "second": {
+          "en": "You have rested, yet the clarity does not arrive: thoughts stay foggy or too harsh. Talk it through with someone who thinks differently from you."
+        },
+        "both": {
+          "en": "With no steadiness and no clear thinking, choices keep getting postponed. Reduce the noise first, less news, less scrolling, then look at the problem again."
+        }
+      },
+      "jungian": {
+        "en": "Thinking, one of Jung's four functions, works best when it is not flooded by emotion. Here a period of inner balance lets the thinking function cut cleanly, like a well-honed blade. The gift is a decision you can trust. The shadow is falling in love with your own sharpness and forgetting the people on the other end of it."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "m14",
+      "title": {
+        "en": "A sharp truth learns gentleness"
+      },
+      "keywords": {
+        "en": [
+          "Clarity meets patience",
+          "Truth told with measure",
+          "A decisive idea, softened",
+          "Insight, then integration"
+        ]
+      },
+      "summary": {
+        "en": "It begins with a sudden clear truth: you realise the job is wrong, the plan will not work, or what you need to say to a friend. The next step is to temper it, choosing the timing, the words and the pace, so the truth can be heard and used. The insight turns into change that people can live with."
+      },
+      "negative": {
+        "en": "Diluted too far, the truth loses its point. You end up saying something vague to avoid discomfort, and nothing changes."
+      },
+      "advice": {
+        "en": "Plan when and how to share one difficult truth, and keep the core of it intact."
+      },
+      "reversed": {
+        "first": {
+          "en": "The insight is blurred or harsh, so tempering it is hard. Wait until the thought is clearer before trying to share it."
+        },
+        "second": {
+          "en": "The truth is clear, but the mixing goes wrong: you either blurt it out or sit on it too long. Pick a time this week and speak."
+        },
+        "both": {
+          "en": "Clarity and patience both stall, and you avoid hard conversations. Write what you would say if you were braver, then decide what to keep."
+        }
+      },
+      "jungian": {
+        "en": "A sudden insight is a gift from the unconscious, but the ego still has to digest it. Here the sharp truth is slowly blended into daily life and relationships. Truth delivered this way can heal. Truth avoided this way becomes kindness used as an excuse never to say anything real."
+      }
+    }
+  ]
+}

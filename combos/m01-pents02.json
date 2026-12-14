@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "pents02",
+      "title": {
+        "en": "One plan, many plates"
+      },
+      "keywords": {
+        "en": [
+          "Starting, then juggling",
+          "Skill stretched across tasks",
+          "Managing ups and downs",
+          "Day job plus dream"
+        ]
+      },
+      "summary": {
+        "en": "You start something with confidence and skill: a side business, a new course, a band on top of your day job. Soon you are juggling. You keep the online shop going between shifts, rearrange childcare around rehearsals, move money between accounts each month, and the plan works as long as you keep moving."
+      },
+      "negative": {
+        "en": "Juggling well can hide that it is not sustainable. A single dropped plate, an illness or a late payment, can bring everything down at once."
+      },
+      "advice": {
+        "en": "List what you are keeping in the air and drop or delegate one thing. Build a small buffer of time and money."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your will is weak or split, and the juggling turns frantic. Choose which ball matters most and let the others wait."
+        },
+        "second": {
+          "en": "You start well, but the balancing act tips over and one area suffers. Look at which plate you keep dropping and why."
+        },
+        "both": {
+          "en": "The drive and the flexibility are both low, and you feel tired from managing too much with nothing moving forward. Simplify your week to its essentials for one month."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw psychic life as moved by opposites: work and rest, duty and pleasure, held in tension. Here a person keeps two lives going at once, and the tension keeps them lively and alert. The gift is skill in handling change. The shadow is refusing to choose, and calling the constant movement freedom."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "m01",
+      "title": {
+        "en": "From balancing to deciding"
+      },
+      "keywords": {
+        "en": [
+          "Juggling turned into focus",
+          "Choosing after the dance",
+          "Flexibility becoming will",
+          "Ending the back and forth"
+        ]
+      },
+      "summary": {
+        "en": "For a long time you have balanced two options: two jobs, two cities, two ways of living. Out of the back and forth comes a clear decision, and you put your whole skill behind it. You give notice at one job to build the other properly; you choose the city and sign the lease."
+      },
+      "negative": {
+        "en": "Choosing after so long can make you rigid. You risk throwing out everything the juggling taught you just to feel decisive."
+      },
+      "advice": {
+        "en": "Keep one habit from the balancing years, the flexibility or the humour, and bring it into the focused work."
+      },
+      "reversed": {
+        "first": {
+          "en": "The balancing act has already gone wrong, and the decision is forced by a crisis. Use it to choose well rather than in panic."
+        },
+        "second": {
+          "en": "You come to a decision, but the will to follow it through is weak. Set a date for the first step and tell someone."
+        },
+        "both": {
+          "en": "The juggling has tired you and no choice is being made, so you keep both options alive at half strength. Write down what each costs you this month."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the transcendent function as the third way that appears when you hold two opposites long enough without forcing either. Years of balancing two lives can end that way, with a clear option nobody planned. The gift is a decision that includes what both sides taught. The shadow is mistaking exhaustion for clarity and choosing just to stop the strain."
+      }
+    }
+  ]
+}

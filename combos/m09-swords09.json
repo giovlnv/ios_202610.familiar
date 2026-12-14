@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "swords09",
+      "title": {
+        "en": "Solitude that wakes the worries"
+      },
+      "keywords": {
+        "en": [
+          "Too much time alone with fears",
+          "Night thoughts in a quiet life",
+          "Reflection turning to anxiety",
+          "Worry without a witness"
+        ]
+      },
+      "summary": {
+        "en": "You have been living quietly, working from home or keeping to yourself after a move. With few people around, your worries grow louder at night: about money, about your health, about something you said years ago. You lie awake running through the same fears, and the quiet that once felt peaceful starts to feel heavy."
+      },
+      "negative": {
+        "en": "Isolation lets anxiety grow unchecked. With nobody to say it is not as bad as you think, the worst-case version becomes the only one you hear."
+      },
+      "advice": {
+        "en": "Tell someone what keeps you awake, and set a short daily time for worry earlier in the day so the nights are freer."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are not alone enough to think, and the worries come from a crowded, rushed life. Give them a proper hour of attention in daylight instead of at three in the morning."
+        },
+        "second": {
+          "en": "The solitude is good, and the fears are starting to lose their grip as you look at them calmly. Keep noting them down; written fears are smaller."
+        },
+        "both": {
+          "en": "You avoid being alone and avoid your fears, staying busy until you drop. A talk with a doctor or a counsellor about sleep and worry would help."
+        }
+      },
+      "jungian": {
+        "en": "When attention turns inward without enough light, what surfaces first is often fear, the shadow side of the psyche that daytime busyness keeps quiet. Facing it in solitude can lead to real calm. Feeding it in solitude leads to sleepless nights and a world that shrinks to the size of your worries."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m09",
+      "title": {
+        "en": "Sleepless nights, then hard-won insight"
+      },
+      "keywords": {
+        "en": [
+          "Anguish leading to reflection",
+          "Facing the fear head on",
+          "Lessons from a dark season",
+          "Turning worry into understanding"
+        ]
+      },
+      "summary": {
+        "en": "A crisis leaves you awake at night: a child in trouble, a debt you cannot pay, a mistake at work that could cost your job. The worry is relentless for weeks. Slowly you stop fighting it and start looking at it calmly in quiet moments, and the fear turns into an understanding of what really matters to you."
+      },
+      "negative": {
+        "en": "The reflection can stay stuck in the dark. You turn every worry over so many times that thinking becomes another form of anxiety."
+      },
+      "advice": {
+        "en": "Write the worst fear down plainly, then write the first small step you can take about it, and take that step tomorrow."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry is fading on its own, and you can now step back and think. Use this calmer time to plan, so the next crisis finds you better prepared."
+        },
+        "second": {
+          "en": "You are anxious and cannot find any calm, and solitude only makes it worse. Seek company and support first; the quiet reflection can come later."
+        },
+        "both": {
+          "en": "You neither face the fear nor look inward, and it leaks into your days as irritability and tiredness. One honest conversation with a professional would ease it."
+        }
+      },
+      "jungian": {
+        "en": "Nights of anguish can be the psyche forcing the ego to look at what it has avoided. Jung saw such crises as an opening for consciousness when they are met rather than fled. Here the reflection after the fear is the meeting. The risk is getting so used to dread that peace feels suspicious."
+      }
+    }
+  ]
+}

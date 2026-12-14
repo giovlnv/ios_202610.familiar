@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "pents02",
+      "title": {
+        "en": "A rigid plan learns to juggle"
+      },
+      "keywords": {
+        "en": [
+          "Order meeting change",
+          "Structure that has to bend",
+          "Holding two things at once",
+          "The planner adjusts"
+        ]
+      },
+      "summary": {
+        "en": "You have a system and it works: set hours, a fixed budget, a clear chain of command. Life now asks for flexibility. A second job, a new baby or a parent who needs help means two things compete for the same hours, and you learn to shift priorities by the day instead of by the rulebook."
+      },
+      "negative": {
+        "en": "Control can fight change instead of riding it. Insisting the old timetable must hold while everything around you moves leads to burnout and short tempers at home."
+      },
+      "advice": {
+        "en": "Keep two or three fixed points in your week and let everything else move. Review the balance each Sunday instead of trying to plan it all in advance."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your structure was already too stiff or starting to crack, and now the juggling exposes it. Let go of one rule that no longer protects anything."
+        },
+        "second": {
+          "en": "You have order, but you refuse to adapt, or you juggle so fast you pretend everything is fine. Admit which ball is about to drop and ask for help with it."
+        },
+        "both": {
+          "en": "The system is shaky and the balancing act clumsy, so every week feels like catching up. Drop one commitment for a month; the space will steady both your routine and your nerves."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the trickster as the figure who mocks fixed order and keeps life moving. In a person who rules by plan, it arrives as circumstances that refuse to stay in their boxes. The gift is a lighter authority that can bend without breaking. The shadow is a controller who treats every change as an insult and stiffens until something snaps."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "m04",
+      "title": {
+        "en": "Order brought to the juggling"
+      },
+      "keywords": {
+        "en": [
+          "From scramble to system",
+          "Too many balls, one plan",
+          "Taking charge of the chaos",
+          "Rhythm turned into routine"
+        ]
+      },
+      "summary": {
+        "en": "You have been keeping several things in the air: freelance clients, shifts, a side business, family needs. The scramble has gone on long enough, and you decide to run it properly. You set office hours, send invoices on a fixed day, and tell people clearly when you are and are not available."
+      },
+      "negative": {
+        "en": "Structure brought in to tame the chaos can squeeze out the lightness that made it work. Your quick, adaptable side gets buried under rules and you lose your knack for spotting chances."
+      },
+      "advice": {
+        "en": "Write down every commitment you are juggling and give each a fixed slot or a firm no. Keep one free afternoon a week for whatever comes up."
+      },
+      "reversed": {
+        "first": {
+          "en": "The juggling was hiding a deeper overload or money worry. Setting rules will not be enough; look honestly at what you can afford to drop."
+        },
+        "second": {
+          "en": "You see the need for order but you avoid taking charge, hoping things will settle by themselves. Make one firm decision this week, about your hours or your prices."
+        },
+        "both": {
+          "en": "Everything is moving and nobody is steering, and you feel tired and scattered. Start with a single fixed habit, the same start time each day, and build from there."
+        }
+      },
+      "jungian": {
+        "en": "Jung found the mandala, a circle around a centre, appearing in people's dreams when their lives were in turmoil. It is the psyche drawing a boundary and a centre to hold the movement. Here the busy, adaptable person finds that centre in a few clear rules, and the gift is stability that still breathes. The shadow is fear of disorder turning into rigid control."
+      }
+    }
+  ]
+}

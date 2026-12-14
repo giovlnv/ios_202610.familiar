@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m14",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m14",
+      "second": "swords09",
+      "title": {
+        "en": "Calm unsettled by night fears"
+      },
+      "keywords": {
+        "en": [
+          "Balanced days, anxious nights",
+          "Worry breaks the peace",
+          "Measure meets rumination",
+          "Calm on the surface"
+        ]
+      },
+      "summary": {
+        "en": "By day, life is in order: you look after yourself, keep a routine, appear calm. But at night the worries return, about money, health, a mistake at work, a child. The calm of the day does not reach the fears that come in the dark."
+      },
+      "negative": {
+        "en": "Pretending the calm is complete while you lie awake. The anxiety grows because it is never spoken."
+      },
+      "advice": {
+        "en": "Write down your night worries before bed and talk about one of them with someone this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The daily balance is thin, so the night fears feel overwhelming. Seek support rather than coping alone."
+        },
+        "second": {
+          "en": "Your days are calm, but the anxiety stays inside. Make one small change to your evenings to soften it."
+        },
+        "both": {
+          "en": "Days go flat and the worry goes underground, leaving you numb. Speak to a doctor or counsellor if sleep has been bad for weeks."
+        }
+      },
+      "jungian": {
+        "en": "The unconscious often speaks most loudly at night, when the ego's defences are low. Here a balanced daily life coexists with fears that still need attention. The gift is a steady base to face them. The shadow is keeping the fears secret to maintain the image of calm."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m14",
+      "title": {
+        "en": "Night fears find a measure"
+      },
+      "keywords": {
+        "en": [
+          "Anxiety meets patience",
+          "Worry slowly eased",
+          "Calm learnt after sleepless nights",
+          "From fear to balance"
+        ]
+      },
+      "summary": {
+        "en": "Anxiety is the starting point: sleepless nights, racing thoughts about what could go wrong. Slowly you find ways to temper it, a bedtime routine, talking to someone, small steps to fix what you can. The fears shrink to a size you can live with."
+      },
+      "negative": {
+        "en": "You expect the worry to vanish in a week, and when it comes back you give up on the new habits."
+      },
+      "advice": {
+        "en": "Settle on one practice to calm your evenings and keep it for two weeks."
+      },
+      "reversed": {
+        "first": {
+          "en": "The anxiety runs deep and old, so routines alone will not settle it. Seek professional help and let the routines support that work."
+        },
+        "second": {
+          "en": "Calmer evenings arrive, but the worry keeps slipping back in. Accept that progress is uneven."
+        },
+        "both": {
+          "en": "Fear and calm both stall, and you feel trapped. Tell someone how bad the nights have been."
+        }
+      },
+      "jungian": {
+        "en": "Anxiety can be the voice of the shadow, carrying fears the ego has pushed out of sight during the day. Here patience lets those fears be heard and sized up instead of fought at three in the morning. Peace earned by listening is sturdier than peace by force. Trying to silence the fear without ever asking what it is about only feeds it."
+      }
+    }
+  ]
+}

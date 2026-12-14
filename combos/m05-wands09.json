@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "wands09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "wands09",
+      "title": {
+        "en": "Tradition as a shield"
+      },
+      "keywords": {
+        "en": [
+          "Faith that defends",
+          "Rules for protection",
+          "Guarded by custom",
+          "Belonging as armour"
+        ]
+      },
+      "summary": {
+        "en": "You hold to the familiar as a way to stay safe. The rituals of your job, the habits of your home, or the dogmas of your community become the wall that keeps the unknown out. It feels like stability, but you are standing behind the fence, waiting for the next challenge to arrive."
+      },
+      "negative": {
+        "en": "Conformity becomes a defensive posture. You obey the rules not because you believe in them, but because they keep you from having to face anything new or risky."
+      },
+      "advice": {
+        "en": "Ask if the structure supports you or shelters you. Lower the wand once, and see if the ground still holds without the ritual."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition is there, but it is slipping, and you feel exposed. You cling to the habit out of fear rather than faith, waiting for the roof to leak."
+        },
+        "second": {
+          "en": "The structure holds, but your guard is turned inward. You follow the rule privately, using it to keep your own doubts at bay rather than to connect with others."
+        },
+        "both": {
+          "en": "The old ways feel empty, and you are too tired to fight for a new meaning. Rest is needed before you can decide whether to stay inside the fence or walk away."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw how the ego, after repeated blows, builds defences out of whatever the culture provides: a creed, a routine, a strict code at work. The ritual becomes armour, and every new idea looks like the next attack. The gift is resilience and a place to stand when life has been hard. The shadow is a fortress mentality, where custom is kept less for its meaning than to avoid ever being caught unprepared."
+      }
+    },
+    {
+      "first": "wands09",
+      "second": "m05",
+      "title": {
+        "en": "Finding the gate after the fight"
+      },
+      "keywords": {
+        "en": [
+          "Exhaustion seeking a home",
+          "Guarded heart opens up",
+          "Learning to belong",
+          "Rest behind the pillars"
+        ]
+      },
+      "summary": {
+        "en": "After the long battle, the tension finally breaks and you look for a place to rest. The weary fighter steps through the gate, seeking the counsel of a teacher or the comfort of a shared meal. You lay down the wand and let someone else hold the key for a while."
+      },
+      "negative": {
+        "en": "You may surrender too quickly, handing over your hard-won strength to the first authority that offers a warm chair. The risk is trading one fight for a quiet dependence."
+      },
+      "advice": {
+        "en": "Take the break, but keep your eyes open. Choose the guide or the group that honours your scars rather than trying to hide them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fight was private, but you seek a public teacher to make sense of it. The guidance comes, but you must decide if you are listening to learn or simply to be told what to do."
+        },
+        "second": {
+          "en": "You seek the gate, but the door is closed or the guide is distant. The structure is there, but it does not yet feel like a home; keep your guard up while you wait."
+        },
+        "both": {
+          "en": "The exhaustion and the search for meaning are both internal. You are tired of fighting alone but not yet ready to trust the community. Sit with the uncertainty until the path becomes clear."
+        }
+      },
+      "jungian": {
+        "en": "Regression, in Jung's sense, is the psyche stepping back to an earlier way of coping when it is worn out. After the long guard duty you want to be looked after: a counsellor, a shared table, a teacher who tells you what to do for a while. The gift is real rest and a renewed sense of belonging. The shadow is staying a pupil for good, so the gate you walked through becomes one you never walk back out of."
+      }
+    }
+  ]
+}

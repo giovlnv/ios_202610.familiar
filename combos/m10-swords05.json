@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "swords05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "swords05",
+      "title": {
+        "en": "A win that costs the team"
+      },
+      "keywords": {
+        "en": [
+          "Fate's sharp edge",
+          "Cycles that leave a scar",
+          "Victory with a price",
+          "Roll of the dice"
+        ]
+      },
+      "summary": {
+        "en": "Change comes from outside, and the result is a win that feels like a loss. The company restructures and you keep your job, but colleagues you liked are gone and the one who played politics best now runs the team. Fortune spared you, yet the victory leaves a sour taste and a quieter office."
+      },
+      "negative": {
+        "en": "Fate gets the blame for the damage while part of you quietly enjoys having survived. Resentment builds when you cannot admit that the game was unfair or that the price was too high."
+      },
+      "advice": {
+        "en": "Accept the turn without demanding it be fair. Count what you actually kept, and leave the pride at the door where it belongs."
+      },
+      "reversed": {
+        "first": {
+          "en": "The cycle drags, and the sting of defeat is held back. You feel the unfairness but refuse to play the victim, keeping your head down until things move on."
+        },
+        "second": {
+          "en": "Things turn, but the old fight keeps playing in your head: who said what, who sided with whom. Reliving the battle keeps you in it; let the score go."
+        },
+        "both": {
+          "en": "The change stalls and the conflict stays unresolved, so everyone watches everyone else. Clear the air with one person you have been avoiding; that alone loosens the knot."
+        }
+      },
+      "jungian": {
+        "en": "When fortune hands the ego a narrow victory, the shadow comes out to enjoy it: the small satisfaction that someone else was cut and you were not. Jung would ask you to own that satisfaction instead of denying it. Owning it brings compassion for those who lost. Left unseen, it turns into a lonely triumph in an office full of people who no longer trust you."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "m10",
+      "title": {
+        "en": "The defeat that opens the way"
+      },
+      "keywords": {
+        "en": [
+          "Loss that clears the path",
+          "Defeat as a turning point",
+          "Letting go to turn",
+          "Humility before the cycle"
+        ]
+      },
+      "summary": {
+        "en": "You lose the argument, the client or the status, and the humiliation forces you to look at what was broken. The empty promise you held on to falls away, and something new starts to move: a different team asks for you, an old idea finds funding. What felt like final defeat becomes the shift that brings you to a better table."
+      },
+      "negative": {
+        "en": "The defeat hardens into an identity, and you wait for luck to lift you instead of building something new. The loss becomes the reason you never try again."
+      },
+      "advice": {
+        "en": "Stop going over who won. Walk away from the fight and watch for the next opening; it comes sooner once you let go."
+      },
+      "reversed": {
+        "first": {
+          "en": "The defeat is internalised rather than displayed. You feel the humiliation but do not show it, and the change comes slowly from within rather than from the outside world."
+        },
+        "second": {
+          "en": "You walk away from the conflict, but the new cycle is delayed or unclear. The turn is coming, but the path is still foggy; trust the movement even if the destination is not yet visible."
+        },
+        "both": {
+          "en": "The loss is ignored and the turn is resisted, so you repeat the same old pattern. Admit the defeat out loud, to yourself or a friend, and the next phase can start."
+        }
+      },
+      "jungian": {
+        "en": "Defeat humbles the ego, and a humbled ego makes room for the Self, the larger part of the psyche that knows a direction the ego cannot see. Losing the client or the title strips away a role you were defending. The gift is lighter footing for the next chapter. The shadow is refusing to let the old fight die and replaying it for years."
+      }
+    }
+  ]
+}

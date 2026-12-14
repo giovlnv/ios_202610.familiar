@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "wands09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "wands09",
+      "title": {
+        "en": "Bracing for the next blow"
+      },
+      "keywords": {
+        "en": [
+          "Wary after the shock",
+          "Guard up for too long",
+          "Resilience born of loss",
+          "Expecting the worst"
+        ]
+      },
+      "summary": {
+        "en": "Something broke without warning: the redundancy, the friend's betrayal, the burglary. Afterwards you stay on guard, checking the locks twice, rereading every email for threats, keeping new people at a distance. The wariness kept you standing through the worst of it, but now it has become the way you live."
+      },
+      "negative": {
+        "en": "Vigilance outlasts the danger. You keep your guard up years after the threat has passed, and the people who want to help find no way in."
+      },
+      "advice": {
+        "en": "Notice one place where you are bracing for a blow that is not coming. Relax that guard deliberately, even for an hour, and see what happens."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shock is internal, a shaken belief, so the wariness looks unexplained to others. Telling someone what changed inside helps them understand your distance."
+        },
+        "second": {
+          "en": "The collapse is real, but you cannot muster the resilience to keep going. You feel worn through. Let others take a watch while you rest."
+        },
+        "both": {
+          "en": "The shock is fading and your guard is dropping. Let it drop; the real recovery starts when you no longer need to stand watch."
+        }
+      },
+      "jungian": {
+        "en": "After trauma the ego often sets up a sentry, an alert defensive part that never sleeps. This is resilience, and it is also a shadow: the self that cannot rest. The person here needs to thank the guard and then, slowly, send it home. Only then can a fuller life return."
+      }
+    },
+    {
+      "first": "wands09",
+      "second": "m16",
+      "title": {
+        "en": "The guard that breaks"
+      },
+      "keywords": {
+        "en": [
+          "Vigilance reaches its limit",
+          "Exhaustion topples the wall",
+          "Releasing the old defence",
+          "Collapse brings rest"
+        ]
+      },
+      "summary": {
+        "en": "You have held your ground for a long time, caring for a sick parent alone, keeping a business afloat through bad years, fighting a long dispute over a will. You trust no one to take over. Eventually the strain becomes too much and the defences crack: you fall ill, snap at someone, or simply cannot go on."
+      },
+      "negative": {
+        "en": "Refusing help makes the collapse worse. You prided yourself on endurance and now feel ashamed of needing anyone, which keeps you from recovering."
+      },
+      "advice": {
+        "en": "Ask for one specific form of help before you reach the limit. Accept it, even if it is imperfect."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your resilience has been running low for a while, and the collapse comes early but softer. It is a warning, not a ruin."
+        },
+        "second": {
+          "en": "The guard holds, and the break is delayed. You can feel the strain but are still standing. Use the time to arrange support."
+        },
+        "both": {
+          "en": "You are tired and the crisis is muffled. Rest before anything forces you to; the wall does not need you every minute."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw that what we over-defend eventually defends against us. A person who spends years on guard builds a wall that becomes the next prison. When it falls, there is grief, and there is also the freedom to be helped. The hero's endurance is a gift; refusing rest is its shadow."
+      }
+    }
+  ]
+}

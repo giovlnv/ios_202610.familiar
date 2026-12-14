@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents03",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents03",
+      "second": "pents11",
+      "title": {
+        "en": "The senior who enrols again"
+      },
+      "keywords": {
+        "en": [
+          "Respected in the team",
+          "A junior's awkward question",
+          "Back to the textbooks",
+          "Expertise becomes curiosity"
+        ]
+      },
+      "summary": {
+        "en": "You are the structural engineer everyone on the team asks, the one whose calculations nobody double-checks. Then a graduate asks why the firm never uses cross-laminated timber, and you realise you do not know enough to answer. You sign up for an evening module at the university and find yourself, at fifty, excited by a textbook."
+      },
+      "negative": {
+        "en": "Seniority can make you defensive, so you dismiss the graduate's question rather than admit a gap and miss the material your profession is moving towards."
+      },
+      "advice": {
+        "en": "Thank the graduate for the question, enrol in the module, and offer to share what you learn with the team at a lunchtime session."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your standing on the team rests more on habit than on current skill, and part of you knows it. Let the course be an honest update, not a performance."
+        },
+        "second": {
+          "en": "You enrol, then get so absorbed that you buy every book and attend every talk while your day job slides. Keep the study to two evenings a week."
+        },
+        "both": {
+          "en": "You let the question go and the brochure goes in the recycling. Ask the graduate to explain what they know over coffee; it costs nothing to start there."
+        }
+      },
+      "jungian": {
+        "en": "The puer is the eternally young figure in the psyche, curious and unfinished, and in a senior professional it often goes quiet for years. The graduate's question wakes it. Letting that young learner back in, without letting it make you careless with real buildings, gives your expertise a second wind instead of a slow hardening."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "pents03",
+      "title": {
+        "en": "Brewing for someone else's café"
+      },
+      "keywords": {
+        "en": [
+          "Jars on the kitchen counter",
+          "Fascination with a process",
+          "A café owner tastes it",
+          "From hobby to shared trade"
+        ]
+      },
+      "summary": {
+        "en": "It started with one jar of kombucha on your kitchen counter, and within a year you had fourteen, each labelled with its tea, its days and its taste. You took a bottle to the café on your street, half as a joke. The owner liked it enough to propose a partnership: your brewing, her customers, and a joint menu of seasonal flavours."
+      },
+      "negative": {
+        "en": "Beginner's excitement can overreach, so you promise the café weekly batches you cannot yet brew reliably and lose their trust in the first month."
+      },
+      "advice": {
+        "en": "Agree a small trial with the café, two flavours for six weeks, and keep a brewing log so you can repeat what works."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your enthusiasm was more about the idea of a business than the brewing itself. Check you still enjoy the jars before you commit to a partner."
+        },
+        "second": {
+          "en": "The partnership starts, but you leave all the decisions to the owner because she seems the real professional. Bring your own ideas to the table."
+        },
+        "both": {
+          "en": "The jars go mouldy and the café conversation fades. Brew one batch for friends this month and see whether the old fascination returns."
+        }
+      },
+      "jungian": {
+        "en": "In the café owner you see a confidence you do not feel; this is projection, placing your own unlived quality on someone else. She seems like a real professional and you feel like a hobbyist. When you notice that her trust in your brewing came first, you can start taking back the competence you handed her and act as an equal partner."
+      }
+    }
+  ]
+}

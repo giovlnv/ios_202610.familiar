@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "cups10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "cups10",
+      "title": {
+        "en": "Driving hard, arriving home"
+      },
+      "keywords": {
+        "en": [
+          "Effort that ends in belonging",
+          "The long push pays off",
+          "Steering towards family",
+          "Winning a home, not a prize"
+        ]
+      },
+      "summary": {
+        "en": "You have been driving hard for a long time: two jobs, a move across the country, a visa process that tested every nerve. You held it together by sheer will. Now the effort lands somewhere warm, the family settled in the new flat, Sunday lunch with everyone at the table, and you can finally stop steering and look around."
+      },
+      "negative": {
+        "en": "The driver's grip can stay on after arrival. If you keep managing home like a campaign, schedules and targets crowd out the ease you fought for."
+      },
+      "advice": {
+        "en": "Take one full day this week with no plan, at home with the people you worked for, and notice what is already good."
+      },
+      "reversed": {
+        "first": {
+          "en": "The will that got you here was rigid or half-hearted, so the arrival feels shaky. Thank yourself for what did work, and let others carry some of the load now."
+        },
+        "second": {
+          "en": "You arrived, but the happiness at home is forced, everyone pretending to be fine. Ask one person at the table how they really are."
+        },
+        "both": {
+          "en": "You are too tired to steer and the home feels far from what you hoped. Start with one shared meal a week, without phones, and build from there."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the ego at its best as the part that holds opposites together long enough to get somewhere. A person who has done that here reaches a picture of wholeness, the family, the home, the shared table. The gift is letting the struggle turn into belonging. The shadow is a mask of victory, staying the hero when your family needs a person."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "m07",
+      "title": {
+        "en": "A happy home gives you wheels"
+      },
+      "keywords": {
+        "en": [
+          "Security that lets you go",
+          "Love as a launch pad",
+          "Setting out from fullness",
+          "Family behind your push"
+        ]
+      },
+      "summary": {
+        "en": "Home is good: a partner who backs you, children who are thriving, a house full of noise and food. From that fullness you find the nerve to aim at something of your own. You go for the promotion, run for the school board or train for the marathon, knowing the people you love are behind you."
+      },
+      "negative": {
+        "en": "A good home can be traded for a cause. If the new goal takes every evening, the family that gave you the strength starts to feel left in the dust."
+      },
+      "advice": {
+        "en": "Talk your new goal through with the people at home this week, and agree together what it can and cannot take from family time."
+      },
+      "reversed": {
+        "first": {
+          "en": "The harmony at home is more pretend than real, and you drive outward to escape it. Look at what is not being said before you set off."
+        },
+        "second": {
+          "en": "You feel loved and ready, but the will to act stalls or turns rigid. Pick one clear target and one first step; momentum comes from moving."
+        },
+        "both": {
+          "en": "The joy at home and the drive to go are both muted, and days blur together. Plan one small shared adventure, a trip or a project, to start both again."
+        }
+      },
+      "jungian": {
+        "en": "Jung spoke of the Great Mother as the image of nourishing, containing love, and of the hero who must leave her to act. A person held in a happy home here finds the courage to set out from it. The gift is ambition rooted in love. The shadow is a hero who forgets the way back."
+      }
+    }
+  ]
+}

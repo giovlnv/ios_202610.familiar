@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "wands10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "wands10",
+      "title": {
+        "en": "The turn adds weight"
+      },
+      "keywords": {
+        "en": [
+          "Fate demanding effort",
+          "Change that requires carrying",
+          "Luck with a price",
+          "Responsibility forced upon you"
+        ]
+      },
+      "summary": {
+        "en": "Life throws a curveball you cannot dodge, and the response is to take on the load. A sudden shift at work means you are now the only one who knows the system, or a partner leaves and you hold the family together alone. The change lands the burden on your shoulders, and you keep going because there seems to be no other way."
+      },
+      "negative": {
+        "en": "You may mistake fate for a personal test of endurance, carrying what the change actually made unnecessary. The risk is exhaustion born of pride, believing you must bear the whole weight alone."
+      },
+      "advice": {
+        "en": "Accept the change, but do not hoard the work. Identify one task you can pass on this week, and rest when things go quiet."
+      },
+      "reversed": {
+        "first": {
+          "en": "The shift is already happening, but you drag your feet and resist the new direction. The load feels heavier because you are fighting the current; loosen your grip and let the change carry you."
+        },
+        "second": {
+          "en": "The responsibility is there, but you drop it or refuse it. You may be avoiding the load the new situation requires; the change goes ahead regardless of your refusal."
+        },
+        "both": {
+          "en": "The change stalls and the burden goes unnamed, so you make small adjustments that go nowhere. Step back, list what you are carrying, and ask which load the new situation really needs."
+        }
+      },
+      "jungian": {
+        "en": "A load that arrives by chance tests the ego's pride, and Jung saw how readily the ego turns a burden into an identity. Being the only one who knows the system becomes who you are. The gift is real strength in an emergency. The shadow is refusing help, because without the weight you would have to find out who you are when nobody needs you."
+      }
+    },
+    {
+      "first": "wands10",
+      "second": "m10",
+      "title": {
+        "en": "Carrying the load into the cycle"
+      },
+      "keywords": {
+        "en": [
+          "Endurance meeting fate",
+          "Old habits in new times",
+          "Effort that turns the wheel",
+          "Burden becoming destiny"
+        ]
+      },
+      "summary": {
+        "en": "The weight you have carried for years meets a turn of fortune. The business you have run single-handed finally gets the clients it needs, or the family debt you have been paying off is suddenly settled by a sale. The load does not vanish at once, but it starts to move with the change instead of against it."
+      },
+      "negative": {
+        "en": "Carrying the same load after things have moved on, mistaking stubbornness for strength. You stay fixed and heavy, unable to adapt when circumstances finally shift."
+      },
+      "advice": {
+        "en": "Look at what you are carrying and ask whether the new situation still needs it. Drop what was useful yesterday but is dead weight today."
+      },
+      "reversed": {
+        "first": {
+          "en": "The load is slipping or you are refusing to carry it, so the cycle turns without you. You may be avoiding the responsibility that was your own; the change will happen anyway, leaving you behind."
+        },
+        "second": {
+          "en": "The burden is dropped, but the new cycle is slow or unclear. You feel light but do not know which way to face; give it a few weeks before you take on anything new."
+        },
+        "both": {
+          "en": "The load is heavy and luck runs backwards. You are carrying old expectations into a time that needs something else; put the bundle down and look at the horizon."
+        }
+      },
+      "jungian": {
+        "en": "An identity built on carrying everything is a heavy persona: the reliable one, the one who never drops a thing. When fortune finally lightens the load, that persona loses its job. The shadow is the fear of being light, the belief that your worth is measured by how much you can hold. Letting the business grow beyond you is the way through."
+      }
+    }
+  ]
+}

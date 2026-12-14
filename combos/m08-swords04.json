@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m08",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m08",
+      "second": "swords04",
+      "title": {
+        "en": "Brave enough to rest"
+      },
+      "keywords": {
+        "en": [
+          "Courage that knows when to stop",
+          "Recovery after self-mastery",
+          "Quiet as a strength",
+          "Resting the lion"
+        ]
+      },
+      "summary": {
+        "en": "You have held yourself together through something demanding: months of caring for a sick partner, a hard sober year, a project you would not drop. Now the courage that kept you going asks for a pause. Taking a week off, cancelling plans and sleeping properly is not weakness here; it is the same strength turned towards recovery."
+      },
+      "negative": {
+        "en": "Guilt can spoil the rest, so every quiet day feels like failure. Or the pause stretches on, and the strength that earned it goes slack."
+      },
+      "advice": {
+        "en": "Book the rest the way you would book anything important. Choose one restful thing, such as a nap, a slow walk or a silent morning, and protect it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Inner strength runs out before you stop, so the rest is forced on you by exhaustion. Accept it now; pushing on would cost more."
+        },
+        "second": {
+          "en": "You know you need a break but cannot switch off, and the mind keeps running at night. Sleeplessness of this kind eases with routine, not willpower."
+        },
+        "both": {
+          "en": "Drive and rest are both off, and you drift between dull tiredness and restless scrolling. Pick a fixed bedtime and one daily walk; recovery needs a shape."
+        }
+      },
+      "jungian": {
+        "en": "Jung called it introversion of libido when the psyche's drive turns away from the world and back towards the inner life. After a long effort of self-mastery this turning inward is natural and healing. It offers a quiet in which new strength gathers. The shadow is withdrawing so long that the world stops expecting you back."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "m08",
+      "title": {
+        "en": "Coming back stronger"
+      },
+      "keywords": {
+        "en": [
+          "Rest that restores nerve",
+          "Return from retreat",
+          "Quiet giving way to vigour",
+          "Ready for the world again"
+        ]
+      },
+      "summary": {
+        "en": "A time of withdrawal comes first: sick leave, a sabbatical, a winter spent mostly indoors after a loss. The quiet does its work, and one morning you notice the appetite for life is back. You return to the gym, ring the friend you avoided, apply for the job, and you do it calmly rather than in a rush to catch up."
+      },
+      "negative": {
+        "en": "The return can be rushed. Fresh vigour tempts you to take on everything at once, and within weeks you are as worn out as before the rest."
+      },
+      "advice": {
+        "en": "Come back at half pace for the first fortnight. Choose one challenge to meet bravely and let the rest wait."
+      },
+      "reversed": {
+        "first": {
+          "en": "The retreat was not really restful, spent in worry or in hiding, so the courage you need has little to draw on. Take a proper pause first, even a short one."
+        },
+        "second": {
+          "en": "You have rested, but the nerve to re-enter the world will not come. Isolation has become comfortable; make one small appointment with the outside world each day."
+        },
+        "both": {
+          "en": "Rest has slid into paralysis and courage into fatalism, and the days blur together. A friend who comes round, a short daily errand, anything with other people in it, starts the slow return."
+        }
+      },
+      "jungian": {
+        "en": "The Self, in Jung's sense, is the whole person, of which the everyday ego is only a part. Retreat lets the ego go quiet so the wider Self can rearrange things below the surface. The strength that follows is not the ego's grit but something steadier from that deeper centre. The shadow is mistaking hiding for this kind of retreat, and calling it healing."
+      }
+    }
+  ]
+}

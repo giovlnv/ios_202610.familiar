@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents03",
+      "title": {
+        "en": "Apprentice in the guild"
+      },
+      "keywords": {
+        "en": [
+          "Learning a trade from masters",
+          "Rules of the craft",
+          "Belonging through work",
+          "Tradition taught by hand"
+        ]
+      },
+      "summary": {
+        "en": "You commit to a tradition with standards: a carpentry workshop, a hospital team, an orchestra with long habits. You learn from people who learnt from others, and slowly you are trusted to work alongside them. Your first joint project, a kitchen built with a master or a concert you play in, shows you have a place."
+      },
+      "negative": {
+        "en": "Respect for the masters can keep you small. You hold back ideas because you think it is not your turn to have them."
+      },
+      "advice": {
+        "en": "Ask your teacher or senior colleague for one task slightly beyond your level, and do it carefully."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition is stiff or exclusive, yet good collaboration happens around its edges. Find the colleagues who teach freely and work with them."
+        },
+        "second": {
+          "en": "You learn the rules, but the teamwork falls apart through laziness or rivalry. Do your part well and say clearly what you need from others."
+        },
+        "both": {
+          "en": "The craft feels dead and the team scattered. Make one small thing alone, well, and remind yourself why you chose this work."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the collective unconscious as the deep layer of the psyche that every person shares, carrying patterns older than any one life. A trade passed down by hand works like an outer version of that. The gift is skill that belongs to something larger than you. The shadow is hiding in the group's standards so you never find out what your own work looks like."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m05",
+      "title": {
+        "en": "Teamwork that writes the manual"
+      },
+      "keywords": {
+        "en": [
+          "Good practice becomes a rule",
+          "From colleagues to teachers",
+          "Setting the standard",
+          "The craft passed on"
+        ]
+      },
+      "summary": {
+        "en": "You work well with others: the renovation crew, the research group, the café team that finally runs smoothly. What you discovered together starts to be taught. You write the training guide, take on an apprentice, or present your methods at a conference, so a way of working becomes something others follow."
+      },
+      "negative": {
+        "en": "Codifying what worked can freeze it. The guide written from one good project can become a rule that blocks the next team's better ideas."
+      },
+      "advice": {
+        "en": "When you write down your method, add a section on what you are still unsure about. Invite the next person to change it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collaboration was shakier than it looked, and turning it into a standard exposes the gaps. Fix the teamwork before you teach it."
+        },
+        "second": {
+          "en": "Your team did good work, but the institution will not adopt it or takes credit for it. Share the method directly with people who will use it."
+        },
+        "both": {
+          "en": "The team has drifted and no one is writing anything down. Gather the people who did the work for one conversation about what you learnt."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the senex as the archetype of order, structure and the elder who keeps what has been learnt. Here good collaboration matures into a body of knowledge. The gift is a lasting contribution others can stand on. The shadow is the senex turned controlling: insisting there is only one right way because it is the way you found."
+      }
+    }
+  ]
+}

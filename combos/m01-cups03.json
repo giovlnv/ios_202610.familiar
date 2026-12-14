@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "cups03",
+      "title": {
+        "en": "The work that draws a crowd"
+      },
+      "keywords": {
+        "en": [
+          "Making something worth celebrating",
+          "Effort gathering friends",
+          "A launch becoming a party",
+          "Your craft as a meeting point"
+        ]
+      },
+      "summary": {
+        "en": "You put your will and talent into something of your own and see it through. What you make draws people in. The pottery exhibition opens and friends you have not seen for years arrive with wine; the community oven you built becomes the place the whole street meets on Saturdays."
+      },
+      "negative": {
+        "en": "Success with a crowd can become the point. You start making things for the applause and feel flat whenever no one is watching."
+      },
+      "advice": {
+        "en": "Celebrate this one properly, then return to the work quietly. Ask yourself what you would make if nobody came."
+      },
+      "reversed": {
+        "first": {
+          "en": "The work was rushed or done without conviction, but people gather anyway. Enjoy their warmth, and be honest with yourself about what you would do better next time."
+        },
+        "second": {
+          "en": "You made something good, but the celebration is thin or late. Invite people yourself instead of waiting to be noticed."
+        },
+        "both": {
+          "en": "Both the drive to make and the wish to share are dimmed, and you keep to yourself. Ask two friends round for something small; making together can restart both."
+        }
+      },
+      "jungian": {
+        "en": "Extraversion, in Jung's sense, is the flow of interest outwards towards people and things. Someone focused on making turns outwards and finds that the work connects them to others. The gift is real belonging earned through something you did. The shadow is losing touch with the quieter, inner reasons you started, until only the crowd can tell you whether the work is good."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "m01",
+      "title": {
+        "en": "The party that sets a task"
+      },
+      "keywords": {
+        "en": [
+          "Friends sparking a project",
+          "Celebration turning into a plan",
+          "The organiser emerges",
+          "Joy put to work"
+        ]
+      },
+      "summary": {
+        "en": "You are among friends, celebrating a wedding, a birthday or a team win. In the warmth someone says it should happen more often, and you are the one who makes it real. The supper club, the five-a-side league or the group trip starts with a toast and needs your hands to become something people can count on."
+      },
+      "negative": {
+        "en": "Being the one who makes things happen can turn into carrying everyone. You end up doing the bookings while the others enjoy the result."
+      },
+      "advice": {
+        "en": "Share the work from the start. Ask each friend to take one job, and let the plan be a bit rougher if it means you can enjoy it too."
+      },
+      "reversed": {
+        "first": {
+          "en": "The gathering was strained or the friendship cooler than it looked, and the project is your attempt to rescue it. Check whether others want it as much as you do."
+        },
+        "second": {
+          "en": "The joy is real, but nobody picks up the idea, and it fades with the hangover. If it matters to you, take the first step yourself."
+        },
+        "both": {
+          "en": "The celebrations have thinned and the will to organise anything has gone, so friends drift apart. Send a simple invitation for a walk or a coffee; small gatherings rebuild the habit."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, in Jung's sense, holds what we do not want to see in ourselves. For the reliable organiser, it is often resentment: a sense of being used, kept hidden behind the cheerful lists. Its gift is a group that keeps meeting because someone cares enough to plan. Owning the resentment, and asking for help, keeps the care from turning sour."
+      }
+    }
+  ]
+}

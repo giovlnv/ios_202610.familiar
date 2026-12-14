@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "swords11",
+      "title": {
+        "en": "A beginner with sharp eyes"
+      },
+      "keywords": {
+        "en": [
+          "Curiosity with a notebook",
+          "Instinct meets vigilance",
+          "Questions as a compass",
+          "The alert newcomer"
+        ]
+      },
+      "summary": {
+        "en": "Trusting but wide awake, you step into something new. In the first weeks of the job or the course you ask everything, read the manuals, notice who really decides. Your openness becomes alert curiosity, learning fast by watching closely."
+      },
+      "negative": {
+        "en": "Watching can replace living. You risk gathering information forever, or picking up gossip and passing it on, instead of taking part."
+      },
+      "advice": {
+        "en": "Ask one good question a day and act on one answer a week."
+      },
+      "reversed": {
+        "first": {
+          "en": "You keep checking and questioning and never quite begin. Vigilance has become a wall; step in and learn by doing."
+        },
+        "second": {
+          "en": "You begin freely, but your attention scatters and ideas multiply without any taking shape. Pick one thread and follow it to the end."
+        },
+        "both": {
+          "en": "You plan the move in your head without making it. Get outside and walk the ground; that is how the picture clears."
+        }
+      },
+      "jungian": {
+        "en": "Thinking, one of Jung's four functions, here serves a beginner, sorting the flood of new impressions. The gift is a quick, honest mind that sees what others miss. The shadow is the clever observer who comments on everything and commits to nothing, keeping life safely at arm's length."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m00",
+      "title": {
+        "en": "A sharp idea sets you loose"
+      },
+      "keywords": {
+        "en": [
+          "Insight breaking the chain",
+          "A question that changes everything",
+          "Thinking your way out",
+          "Sudden lightness"
+        ]
+      },
+      "summary": {
+        "en": "A new idea or a blunt piece of news arrives first: a friend says what everyone thinks, or an article names exactly what you have felt. The mental knot loosens. You drop the old plan and step lightly into something unknown, eager to see if the idea holds."
+      },
+      "negative": {
+        "en": "A clever idea can justify a careless leap. You risk ignoring feelings and practical risks because the thought is so exciting."
+      },
+      "advice": {
+        "en": "Test the new idea on a small scale this week before you rearrange your life around it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The insight is still forming, and you cannot quite name it yet. Talk it through with someone; the words will come."
+        },
+        "second": {
+          "en": "You understand clearly, but the step feels heavy, taken because you must rather than because you want to. Look for the part that excites you."
+        },
+        "both": {
+          "en": "You overthink the new start, analysing every angle until the moment passes. Put the notebook down and take the step."
+        }
+      },
+      "jungian": {
+        "en": "Curiosity is a form of libido, Jung's word for psychic interest, and when it finds a new object it can pull the whole personality along. The gift is a fresh start powered by an idea. The shadow is a mind that loves the idea more than the living of it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "pents02",
+      "title": {
+        "en": "A leap into the daily dance"
+      },
+      "keywords": {
+        "en": [
+          "Starting with loose hands",
+          "Juggling from day one",
+          "Adapting on the move",
+          "Many jobs, one life"
+        ]
+      },
+      "summary": {
+        "en": "You jump into something new with no fixed plan, and life immediately asks you to juggle. Two part-time jobs, a move with bills arriving from both addresses, a gig that changes shifts every week. You keep it going by staying light on your feet."
+      },
+      "negative": {
+        "en": "Constant movement can pass for progress. You risk spreading yourself across so many small tasks that nothing solid gets built."
+      },
+      "advice": {
+        "en": "Pick the two things that matter most this month and let the rest wobble."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hesitate to start, so the juggling begins before you have chosen anything. Commit to one plan and the balance gets easier."
+        },
+        "second": {
+          "en": "You make the leap and the demands pile up faster than you can catch them. Ask for help or drop one ball on purpose before they all fall."
+        },
+        "both": {
+          "en": "Nothing new starts, and the old balancing act wobbles on. Write down every commitment and cross out one you can live without."
+        }
+      },
+      "jungian": {
+        "en": "Adaptability is a gift of the trickster, the figure in myth who survives by quick wits and by changing shape. A beginner who juggles well has some of that agility and enjoys it. The shadow is never stopping long enough to ask what you are juggling for."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "m00",
+      "title": {
+        "en": "Dropping a ball, going free"
+      },
+      "keywords": {
+        "en": [
+          "Release from the routine",
+          "One less thing to carry",
+          "Breaking the juggling act",
+          "Play after pressure"
+        ]
+      },
+      "summary": {
+        "en": "You have been keeping two lives in the air: a job and a carer's role, or two businesses that never quite balance. One day you let one fall, on purpose. The relief is enormous, and in the space it leaves you try something with no purpose at all."
+      },
+      "negative": {
+        "en": "Letting go can feel like losing control. You risk filling the gap at once with a new juggling act and calling it freedom."
+      },
+      "advice": {
+        "en": "Name the commitment you keep only out of habit, and end it cleanly this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The juggling was never admitted to, so the release comes as a shock. Acknowledge how hard it was before you move on."
+        },
+        "second": {
+          "en": "You clear the board but freeze at the edge of the new thing. Start with a day, not a life."
+        },
+        "both": {
+          "en": "You keep juggling half-heartedly and do not leap either. Ask someone to take one ball from you for a week, and use the space to think."
+        }
+      },
+      "jungian": {
+        "en": "The ego that has to manage everything tends to forget there is anything beyond the managing. When it drops one task, something from the Self can come through: play, curiosity, an old wish. The shadow is guilt at putting a burden down, which can send you straight back to it."
+      }
+    }
+  ]
+}

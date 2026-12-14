@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m12",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "pents11",
+      "title": {
+        "en": "Stillness starts a new study"
+      },
+      "keywords": {
+        "en": [
+          "Learning after surrender",
+          "Curiosity returns",
+          "Student mind after stillness",
+          "New skill, new view"
+        ]
+      },
+      "summary": {
+        "en": "An old role ends first: retirement, a career break, the close of a long relationship. In the new space, curiosity comes back. You sign up for a class, start learning a language, or dig into gardening, with the patient interest of a beginner who has nothing to prove."
+      },
+      "negative": {
+        "en": "The study becomes another way to avoid life. You collect courses and certificates without using them."
+      },
+      "advice": {
+        "en": "Choose one subject to learn this month. Practise it a little every day and use it once in real life."
+      },
+      "reversed": {
+        "first": {
+          "en": "You do not fully let go of the old role, so the new learning feels like a distraction. Give it real attention for one week."
+        },
+        "second": {
+          "en": "Curiosity is slow to grow back in the new space. Try something small and practical first."
+        },
+        "both": {
+          "en": "Boredom and an old role you will not drop keep you from learning. Ask a friend to teach you something simple; shared learning sparks both."
+        }
+      },
+      "jungian": {
+        "en": "A beginner's attitude approaches the unconscious, and life, with openness rather than expertise. After surrender, the person studies with fresh interest, free of the old need to be the one who knows. There is a version that never ends, the eternal student who collects courses and never moves from learning into doing."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m12",
+      "title": {
+        "en": "Study that turns things upside down"
+      },
+      "keywords": {
+        "en": [
+          "Learning changes your view",
+          "Student meets stillness",
+          "New knowledge, new values",
+          "Practical study reconsidered"
+        ]
+      },
+      "summary": {
+        "en": "You study first: an evening course in accounting, a training programme, an apprenticeship. As you learn, something in your thinking turns over, and the knowledge changes how you see your job, your money or your future. You pause and reconsider the path you were on."
+      },
+      "negative": {
+        "en": "The new view unsettles you, and you drop the study instead of letting it reshape your plans."
+      },
+      "advice": {
+        "en": "Write down one way your learning has changed your thinking. Act on it in a small way this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The study is half-hearted, so the new view does not come. Commit to one course fully before judging it."
+        },
+        "second": {
+          "en": "Studying goes on, but the pause it asks for does not come. You accumulate knowledge without letting it change you."
+        },
+        "both": {
+          "en": "Weak commitment and a refusal to reflect keep the learning shallow. Teach someone else one thing you learnt; it deepens both."
+        }
+      },
+      "jungian": {
+        "en": "Real knowledge changes the knower as well as the CV. Study can lead the person into a new perspective on their own work and money, and the course becomes a turning point. Information can also be a shield, collected to avoid the inner change it points towards."
+      }
+    }
+  ]
+}

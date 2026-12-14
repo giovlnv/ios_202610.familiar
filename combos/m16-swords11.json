@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "swords11",
+      "title": {
+        "en": "Reading every email twice"
+      },
+      "keywords": {
+        "en": [
+          "Betrayal sharpens the eyes",
+          "Vigilance after a shock",
+          "Watching everyone now",
+          "Suspicion that tires you"
+        ]
+      },
+      "summary": {
+        "en": "A colleague takes credit for your report in a meeting, and the shock of it changes how you work. Now you copy yourself into every email, save every draft and watch people's faces for the next betrayal. The surprise has made you sharp-eyed, and it is beginning to make you tired."
+      },
+      "negative": {
+        "en": "Vigilance turns into suspicion of everyone, and you lose the easy trust that made work bearable. You see threats where there are none."
+      },
+      "advice": {
+        "en": "Keep the sensible records, and pick one colleague you decide to trust. Talk to them about your work this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The betrayal is subtle or unclear, so the watchfulness grows without a clear reason. Ask directly what happened, and the suspicion has something to settle on."
+        },
+        "second": {
+          "en": "The watchfulness goes missing: you decide it was a one-off and stop paying attention. A little alertness, and a copy of your own work, would still be wise."
+        },
+        "both": {
+          "en": "The hurt is not named and the vigilance is half-hearted, leaving you uneasy at every meeting. Say what happened to one person you trust."
+        }
+      },
+      "jungian": {
+        "en": "After a betrayal, the thinking function goes on guard, scanning for danger in every exchange. Jung saw that a function used one-sidedly can take over the personality. The gift is clearer sight. The shadow is a paranoia that makes ordinary colleagues into enemies and keeps you alone."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m16",
+      "title": {
+        "en": "The question in the meeting"
+      },
+      "keywords": {
+        "en": [
+          "Curiosity that digs deep",
+          "A small question, a big answer",
+          "Exposure by accident",
+          "Truth that brings things down"
+        ]
+      },
+      "summary": {
+        "en": "Out of curiosity, you start looking into your company's accounts, just to understand them. You notice an odd payment and ask about it in a team meeting. Within a week, the finance director has resigned, and the firm you thought you knew is in upheaval because of your innocent question."
+      },
+      "negative": {
+        "en": "You did not think about what your digging might uncover, and you are not ready for the storm it brings."
+      },
+      "advice": {
+        "en": "Before you ask the next question, think through what the answer could mean. Have someone you trust ready to talk it through."
+      },
+      "reversed": {
+        "first": {
+          "en": "The curiosity is quieter, a hunch you do not follow up, and the shake-up comes from somewhere else. You knew, and that leaves you uneasy."
+        },
+        "second": {
+          "en": "The question is asked, but the fallout is slow or hushed up. Keep notes and stay alert; it is not over yet."
+        },
+        "both": {
+          "en": "You stop asking questions and nothing breaks, so the problem quietly continues. If it matters, put it in writing to someone who can act."
+        }
+      },
+      "jungian": {
+        "en": "Curiosity is a kind of youthful intuition, a feeling that something does not add up. Following it brings hidden material into the open, and the ego can be shocked by its own power. The gift is a sharper sense of truth. The risk is a taste for exposing things without thinking of the cost."
+      }
+    }
+  ]
+}

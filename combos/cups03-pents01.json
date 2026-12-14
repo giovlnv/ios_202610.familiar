@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "pents01"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents01",
+      "title": {
+        "en": "Friends toast a new venture"
+      },
+      "keywords": {
+        "en": [
+          "Celebration",
+          "A new opportunity",
+          "Practical beginnings",
+          "Friends who back you"
+        ]
+      },
+      "summary": {
+        "en": "After years of talking about it, you finally sign the lease on a tiny shop to sell second-hand records. Your friends turn up on opening day with balloons, a crate of their own old vinyl to donate, and a cake shaped like a turntable. The joy of the group gives the new venture a warm start."
+      },
+      "negative": {
+        "en": "Friends' enthusiasm can blur the hard sums. If you lean on their cheer instead of planning, the first quiet month may come as a shock."
+      },
+      "advice": {
+        "en": "Enjoy the opening, then spend the next morning with a spreadsheet and a realistic budget for the first six months."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group's celebration is louder than their actual support; few of them will buy anything. Plan for strangers as customers."
+        },
+        "second": {
+          "en": "The opportunity is shakier than it looks, with a lease that rises sharply in year two. Read the small print again before the cake is gone."
+        },
+        "both": {
+          "en": "The opening day is quiet and the friends do not turn up. Ring one of them and ask for help spreading the word."
+        }
+      },
+      "jungian": {
+        "en": "A new venture often needs a community to carry it into the world. The psyche takes courage from being witnessed, and friends who celebrate a beginning give it some of their own belief. The task is to keep that warmth while grounding the venture in practical reality."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "cups03",
+      "title": {
+        "en": "A windfall shared with friends"
+      },
+      "keywords": {
+        "en": [
+          "Unexpected money",
+          "Generosity",
+          "Celebrating together",
+          "Sharing good fortune"
+        ]
+      },
+      "summary": {
+        "en": "A distant cousin leaves you ten thousand pounds, and after paying off your credit card you decide to spend a slice of it on something joyful: a weekend in a big rented house in the Peak District for your six closest friends. You cook, walk and talk late, and it feels like the best possible use of luck."
+      },
+      "negative": {
+        "en": "Spending a windfall on friends can create unspoken expectations. If they come to expect you to pay, the friendships may tilt."
+      },
+      "advice": {
+        "en": "Make it clear this is a one-off gift, and put the rest of the money somewhere safe."
+      },
+      "reversed": {
+        "first": {
+          "en": "The friends enjoy it but one of them is awkward about not paying. Talk to her privately."
+        },
+        "second": {
+          "en": "The money is less than you thought after tax, and the weekend stretches your budget. Be honest about that next time."
+        },
+        "both": {
+          "en": "The money disappears on small things and the weekend never happens. Plan something simpler with what is left."
+        }
+      },
+      "jungian": {
+        "en": "Unexpected money can be a test of what we value. Sharing it with friends turns good fortune into a shared memory, which lasts longer than most purchases. The psyche finds meaning in generosity, as long as it does not become a way to buy affection."
+      }
+    }
+  ]
+}

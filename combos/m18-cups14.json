@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "cups14"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "cups14",
+      "title": {
+        "en": "Telling the team you are worried"
+      },
+      "keywords": {
+        "en": [
+          "Shared fear at Monday's meeting",
+          "A calm others can lean on",
+          "Honesty over reassurance",
+          "Fear held, not hidden"
+        ]
+      },
+      "summary": {
+        "en": "News of cuts has had your team on edge for a month, and you have lain awake with the same fears as everyone else. Instead of hiding it, you admit at Monday's meeting that you are worried too, share what you know and what you do not, and set up a weekly check-in. Fear faced honestly becomes a calm others can lean on."
+      },
+      "negative": {
+        "en": "Calm can become a lid. If you hold yourself together too tightly for the team, the fear comes out sideways at home, in sharp words over small things."
+      },
+      "advice": {
+        "en": "Keep the weekly check-in short and honest. Find one person outside work you can be worried with."
+      },
+      "reversed": {
+        "first": {
+          "en": "You deny the fear and present calm, and the team senses the gap. One honest sentence about your own worry will steady them more than reassurance."
+        },
+        "second": {
+          "en": "You feel the fear clearly, but your steadiness wobbles: you overpromise or snap. Say only what you know, and apologise quickly when you slip."
+        },
+        "both": {
+          "en": "Your fear stays hidden and your steadiness stays brittle, so meetings get shorter and tenser. Book one-to-ones this week and ask each person how they really are."
+        }
+      },
+      "jungian": {
+        "en": "Maturity of feeling is not the absence of fear but the capacity to hold it consciously. An ego that admits anxiety without being run by it has a relationship with the unconscious instead of a war. What we refuse to feel controls us from below. Leading from that admission is authority with a heart rather than a mask."
+      }
+    },
+    {
+      "first": "cups14",
+      "second": "m18",
+      "title": {
+        "en": "The neighbour's sneer"
+      },
+      "keywords": {
+        "en": [
+          "The steady one",
+          "Fury under the composure",
+          "Speeches rehearsed at midnight",
+          "The unsent email"
+        ]
+      },
+      "summary": {
+        "en": "Everyone counts on you as the steady one: you chair the residents' association and calm every row over parking and bins. Then a neighbour's sneer at a meeting sets off a fury that keeps you awake for nights, rehearsing speeches and small revenges. The composure had been resting on feelings you never looked at."
+      },
+      "negative": {
+        "en": "Rage kept under a calm surface can break out in the wrong place. A midnight email to the whole street would cost you trust you spent years building."
+      },
+      "advice": {
+        "en": "Draft the angry email and do not send it. Talk to one person you trust about why this jibe hit so hard."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your calm was already a performance, and the fury that follows is the part that was real. Notice how long you have been holding things for others."
+        },
+        "second": {
+          "en": "The composure holds, and the anger surfaces only as broken sleep and odd dreams. Pay attention to them; they say more than the meeting did."
+        },
+        "both": {
+          "en": "Composure cracks and the anger stays bottled, so you think of stepping down without saying why. Before you decide, tell one committee member the real reason, calmly."
+        }
+      },
+      "jungian": {
+        "en": "When someone identifies with a role, the mask of the calm mediator slowly grows over the face. Whatever the role leaves out gathers in the shadow, and one small insult can open it. The rage is not the true you, but it is part of you, and it has been waiting a long time for a hearing."
+      }
+    }
+  ]
+}

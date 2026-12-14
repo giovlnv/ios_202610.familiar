@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "swords07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "swords07",
+      "title": {
+        "en": "Strict rules, quiet workarounds"
+      },
+      "keywords": {
+        "en": [
+          "Rules that breed secrecy",
+          "Compliance on the surface",
+          "The side door out",
+          "Control that invites cunning"
+        ]
+      },
+      "summary": {
+        "en": "The rules are firm: a strict manager, a parent who checks everything, or your own tight system of budgets and schedules. Because nothing can be discussed openly, people start working around it. Receipts get hidden, plans are made in private chats, and you may be the one slipping out quietly while still looking compliant."
+      },
+      "negative": {
+        "en": "Control and secrecy feed each other. The tighter the order, the more goes on behind it, until the person in charge knows least about what is really happening."
+      },
+      "advice": {
+        "en": "If you hold the rules, make it safe to disagree openly. If you are the one working around them, say what you need instead of taking it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The authority is weak or absent, so cunning fills the gap: deals made in corridors, favours traded. Put one clear rule in place and much of the scheming loses its point."
+        },
+        "second": {
+          "en": "The structure is firm, and the urge to dodge it is kept inside. You comply and stew, rehearsing exits you never take. Write down what you would change if you could ask."
+        },
+        "both": {
+          "en": "Nobody enforces the rules and nobody admits to bending them, so the pretence carries on. One honest sentence about what happens behind the scenes clears the air."
+        }
+      },
+      "jungian": {
+        "en": "The trickster is the part of the psyche that finds the gap in any fixed order, and it turns up wherever control gets too tight. Under a rigid regime it shows itself as the small theft, the white lie, the plan kept secret. Its gift is flexibility and wit. Its shadow is a double life that leaves you alone with what you took."
+      }
+    },
+    {
+      "first": "swords07",
+      "second": "m04",
+      "title": {
+        "en": "A quiet plan becomes command"
+      },
+      "keywords": {
+        "en": [
+          "Strategy before the title",
+          "Working alone, then leading",
+          "Moves made in private",
+          "Power taken by stealth"
+        ]
+      },
+      "summary": {
+        "en": "You work things out on your own first: applying for the post without telling the team, saving in secret for the business, gathering the facts before the meeting. When the moment comes, the plan is ready and you take charge. The quiet preparation turns into real authority, a role you now have to hold in the open."
+      },
+      "negative": {
+        "en": "Power gained by stealth tends to be guarded by stealth. If you keep running things through private moves, people will never fully trust your command."
+      },
+      "advice": {
+        "en": "Now that you hold the position, explain your plan to the people it affects. Show your reasoning once, so the authority stands on more than surprise."
+      },
+      "reversed": {
+        "first": {
+          "en": "The strategy comes apart or is exposed before it is finished, and you step into command with less ground than you hoped. Own the plan openly; that repairs more than any cover story."
+        },
+        "second": {
+          "en": "The clever preparation works, but you hold back from taking the lead it earned. Stop waiting for permission and claim the role you set up."
+        },
+        "both": {
+          "en": "The plan stays secret and the role stays empty, while you watch others decide from the edge. Tell one person what you are aiming for, and the stalemate starts to move."
+        }
+      },
+      "jungian": {
+        "en": "What you once did in secret, the scheming and the private ambition, belongs to the shadow: the side of you that wants and takes. Here that ambition is brought into a legitimate role, which is a real gain, since disowned drive tends to leak out sideways. The risk is ruling as you schemed, keeping your aims hidden even when you no longer need to."
+      }
+    }
+  ]
+}

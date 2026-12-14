@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "pents13"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents13",
+      "title": {
+        "en": "Soup in a sleepless week"
+      },
+      "keywords": {
+        "en": [
+          "Unease turned into care",
+          "Hands steadying the mind",
+          "Trusting your own instinct",
+          "A kitchen late at night"
+        ]
+      },
+      "summary": {
+        "en": "Since your father moved in with you, the nights have been restless and full of half-formed worries about what comes next. Instead of lying awake, you make the next day's soup at eleven, iron his shirts and warm the spare room. The fear does not vanish, but your hands find a rhythm your mind could not."
+      },
+      "negative": {
+        "en": "Care can become a way of never sitting with the fear. You keep the house running perfectly and still have not asked your father what he actually wants."
+      },
+      "advice": {
+        "en": "Keep the evening routine that steadies you, and add one honest conversation to it. Ask your father one plain question about the months ahead."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry stays underground, so you do not notice how tense you are. The care is real but brisk and joyless; admit to yourself that the change frightens you, and it softens."
+        },
+        "second": {
+          "en": "The fear is there, but your trust in your own judgement wobbles. You read three websites on looking after a parent and second-guess every meal, though you already know more than they do."
+        },
+        "both": {
+          "en": "The worry is pushed away and the home slips: takeaways, unopened post, late nights on the phone. Pick one essential, a proper Sunday dinner together, and let the rest follow."
+        }
+      },
+      "jungian": {
+        "en": "The unconscious rises at night as moods without names, and the ego can either drown in them or give them a task. Sensation, in Jung's sense the function that deals with what is solid and present, offers that task: food, warmth, order. It does not answer the fear, but it gives you ground to stand on while you listen to it."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "m18",
+      "title": {
+        "en": "The capable one wakes at three"
+      },
+      "keywords": {
+        "en": [
+          "Competence meeting old fears",
+          "Dreams under a tidy life",
+          "Instinct asking for room",
+          "When coping is not enough"
+        ]
+      },
+      "summary": {
+        "en": "For years you have been the steady one at the nursery where you work: the rotas, the snacks, the calm word for a worried parent. Lately you wake at three from vivid dreams of losing a child on an outing, though nothing has gone wrong. Something you have no time for during the day wants your attention at night."
+      },
+      "negative": {
+        "en": "The habit of coping makes you treat the dreams as a fault to fix. You add more checklists at work, and the nights grow louder, not quieter."
+      },
+      "advice": {
+        "en": "Keep a notebook by the bed and write the dream down before you reach for your phone. Look for the feeling in it, not the plot."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ground is shakier than it looks: you have doubted your own judgement for months, and the night fears feed on that doubt. Remind yourself, with evidence, of three things you handle well."
+        },
+        "second": {
+          "en": "The dreams fade before you can catch them, and what is left is a vague low mood on Monday mornings. Give it ten quiet minutes before work instead of pushing past it."
+        },
+        "both": {
+          "en": "Confidence dips and the unease is shut away, so the days feel flat and slightly unreal. Take a long walk alone this weekend and let your mind wander where it wants."
+        }
+      },
+      "jungian": {
+        "en": "A person built around caring for others can lose touch with their own instinctual life, and the unconscious answers with dreams. The lost child in the dream is less about work than about a young, playful part of you that was left behind somewhere along the way. Taking the dream seriously, without obeying it literally, is how the ego makes room for that part again."
+      }
+    }
+  ]
+}

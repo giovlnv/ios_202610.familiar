@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "pents14"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "pents14",
+      "title": {
+        "en": "The house that became yours"
+      },
+      "keywords": {
+        "en": [
+          "A hopeful choice, years on",
+          "Something lasting built",
+          "Enjoying what you made",
+          "Worth beyond the price"
+        ]
+      },
+      "summary": {
+        "en": "Eight years ago, recovering from a bad stretch, you bought a run-down terrace nobody else wanted because it felt like a fresh start. Room by room you made it sound, and now friends gather in the kitchen every other Saturday. The hope that chose the house has grown into something solid you know how to enjoy."
+      },
+      "negative": {
+        "en": "Pride in the house can turn into measuring yourself by its value. If every visit ends in a tour and a mention of the latest valuation, friends stop feeling at home there."
+      },
+      "advice": {
+        "en": "Host this Saturday without showing anyone the new bathroom. Spend the evening on the people, not the property."
+      },
+      "reversed": {
+        "first": {
+          "en": "The house is fine, but the spirit that chose it has gone tired, and you maintain it out of habit. Change one room to suit who you are now."
+        },
+        "second": {
+          "en": "Your enthusiasm is alive, but the house has become a project at any cost, with new debts for one more extension. Pause the next job until the last one is paid off."
+        },
+        "both": {
+          "en": "Worn out and money-minded, you stop inviting anyone and the house goes quiet. Send one message asking two friends round for soup."
+        }
+      },
+      "jungian": {
+        "en": "The Self, Jung's word for the whole personality, does not fit inside an asset, though the ego often tries to make it. Eight years of work can quietly shift a person's worth onto the house and its price. What keeps the place alive is remembering the first hope that chose it, and letting the house serve the friendships rather than the other way round."
+      }
+    },
+    {
+      "first": "pents14",
+      "second": "m17",
+      "title": {
+        "en": "Beginner again at sixty"
+      },
+      "keywords": {
+        "en": [
+          "Success that leaves room",
+          "Worth beyond the balance sheet",
+          "A beginner's pleasure",
+          "Life after the sale"
+        ]
+      },
+      "summary": {
+        "en": "You sold the printing company last spring and, for the first time in thirty years, have nothing to manage. Bored by golf, you join a Wednesday painting class where nobody knows your name or your bank balance. Bad at it and happy, you find a part of yourself that never needed to succeed."
+      },
+      "negative": {
+        "en": "Old habits of mastery can spoil the pleasure. If you buy the best easel and start measuring progress like quarterly figures, the class becomes one more thing to win."
+      },
+      "advice": {
+        "en": "Paint badly on purpose for one session. Keep the cheapest brushes until you have filled a sketchbook."
+      },
+      "reversed": {
+        "first": {
+          "en": "The success cost more than it looked, and you arrive at the class carrying bitterness about the sale. Let the painting be the one place you do not talk about it."
+        },
+        "second": {
+          "en": "Time and money are there, but you cannot let yourself be a beginner; shyness or pride keeps you at home. Go to one class and sit at the back."
+        },
+        "both": {
+          "en": "Retired, restless and closed off, you fill the days checking the markets. Sign up for one class with a fixed start date before the month ends."
+        }
+      },
+      "jungian": {
+        "en": "Puer and senex, Jung's eternal youth and old man, are two poles of one psyche: the one who begins and the one who rules. A life spent as the senex, managing, building and keeping score, can leave the puer starving. The painting class is where someone used to running things lets an untrained young part of themselves out, and both are better for it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups05",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups05",
+      "second": "pents10",
+      "title": {
+        "en": "Sunday lunch after the funeral"
+      },
+      "keywords": {
+        "en": [
+          "Loss gathering the family",
+          "Old recipes, new hands",
+          "Generations at one table",
+          "Continuity noticed"
+        ]
+      },
+      "summary": {
+        "en": "After your great-aunt's funeral, you find her handwritten recipe book in a kitchen drawer. On a whim you invite the whole family to cook from it the next Sunday: your parents, your cousins, the toddlers underfoot. Around a crowded table, eating her lamb stew, you feel the loss soften into something that belongs to all of you."
+      },
+      "negative": {
+        "en": "The gatherings become a duty you carry alone, and you end up cooking every Sunday for relatives who take it for granted."
+      },
+      "advice": {
+        "en": "Photograph the recipe book and share it with everyone. Ask a different relative to host the next lunch."
+      },
+      "reversed": {
+        "first": {
+          "en": "You barely knew your great-aunt and feel strange about leading the remembering. Let the older relatives tell the stories."
+        },
+        "second": {
+          "en": "The family gathers but quarrels about old matters, and the lunch ends early. Keep the next one short and simple."
+        },
+        "both": {
+          "en": "The recipe book stays in your drawer and the family scatters back to their own lives. Sending everyone one recipe with a photograph would keep the link alive."
+        }
+      },
+      "jungian": {
+        "en": "Family traditions link each of us to the ancestors, a part of the psyche larger than any single life. A recipe is a small vessel for that link. Cooking it together lets grief pass into continuity, so your great-aunt is carried forward instead of only missed."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "cups05",
+      "title": {
+        "en": "Selling what three generations built"
+      },
+      "keywords": {
+        "en": [
+          "Family legacy",
+          "The end of a tradition",
+          "Grief for a shared name",
+          "What the family keeps"
+        ]
+      },
+      "summary": {
+        "en": "Your grandfather founded the printing firm, your father ran it, and you have managed it for fifteen years. This year, with nobody in the next generation wanting it, the family agrees to sell to a larger company. On the last day you take the old brass nameplate home and feel you are burying something bigger than any one of you."
+      },
+      "negative": {
+        "en": "Guilt makes you feel you have failed the dead, and the sale becomes a private shame instead of a sensible decision taken together."
+      },
+      "advice": {
+        "en": "Hold a gathering for staff past and present, and tell the firm's story. Keep a few objects for the family to share."
+      },
+      "reversed": {
+        "first": {
+          "en": "The legacy was more burden than pride for you, and the grief comes mixed with relief. Both are allowed."
+        },
+        "second": {
+          "en": "You treat the sale as a pure transaction and refuse to feel anything, then snap at your children. Let yourself mourn openly."
+        },
+        "both": {
+          "en": "The nameplate sits in a cupboard and the firm is never mentioned at family dinners. Telling the grandchildren one story about the business would start to free it."
+        }
+      },
+      "jungian": {
+        "en": "Identification with a role, here the keeper of the family firm, can carry three generations of expectation, so selling feels like betraying the dead. Grieving the role honestly lets you keep the family's values without having to keep its machines, and leaves you free to be more than its last manager."
+      }
+    }
+  ]
+}

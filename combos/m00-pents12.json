@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "pents12",
+      "title": {
+        "en": "A leap that settles into work"
+      },
+      "keywords": {
+        "en": [
+          "Impulse settling into practice",
+          "Steady steps after a jump",
+          "Learning the trade slowly",
+          "Faith backed by grit"
+        ]
+      },
+      "summary": {
+        "en": "You take a risk on a new trade or small business, and the excitement soon turns into a routine. Early mornings, the same deliveries, the slow accounts. The dash that started it settles into the plodding reliability that makes it last."
+      },
+      "negative": {
+        "en": "Routine can smother the spark. You risk staying in the role long after the fun has gone because starting over feels too reckless now."
+      },
+      "advice": {
+        "en": "Keep doing the dull work, and protect one hour a week for something that still feels like play."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hold back from the risk, preferring to plan for another year. Planning is useful, but at some point the first step must be taken."
+        },
+        "second": {
+          "en": "The routine becomes rigid and joyless, kept up from habit rather than purpose. Change one thing in how you work and see if the life returns."
+        },
+        "both": {
+          "en": "You are neither starting nor finishing, and a project waits in limbo. Set one small, dull task for tomorrow and do it."
+        }
+      },
+      "jungian": {
+        "en": "The ego needs both the leap and the long haul, and most people are better at one. Here the beginner learns the virtue of slow work. The gift is a venture that outlives its first excitement. The shadow is forgetting why you started, so reliability becomes a way to avoid asking whether you still want this."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m00",
+      "title": {
+        "en": "The steady worker breaks out"
+      },
+      "keywords": {
+        "en": [
+          "Duty giving way to wonder",
+          "Stagnation broken by chance",
+          "Leaving the plough",
+          "Risk after reliability"
+        ]
+      },
+      "summary": {
+        "en": "For years you were the dependable one: same job, same route, every bill paid on time. The routine that once felt safe now feels airless. One day you surprise everyone, and yourself, with a sudden change: a sabbatical, a move, a new trade."
+      },
+      "negative": {
+        "en": "You risk quitting without a plan, mistaking restlessness for direction. A sudden break can throw away what was working along with what was not."
+      },
+      "advice": {
+        "en": "Trust the urge to move, and keep the habits that made you reliable: a budget, a plan for the first month."
+      },
+      "reversed": {
+        "first": {
+          "en": "You stay in the role, feeling the itch to leave and waiting for a right moment that keeps slipping. Pick a date and tell someone."
+        },
+        "second": {
+          "en": "You leave the routine, but the new path feels ungrounded and a little foolish. Give it three months before deciding it was a mistake."
+        },
+        "both": {
+          "en": "The grip on the old routine loosens, yet you hesitate to go. Take one step in a new direction this week, however small."
+        }
+      },
+      "jungian": {
+        "en": "Enantiodromia, the swing of a one-sided attitude into its opposite, shows here as the reliable worker who suddenly needs chaos. The gift is renewal for a life that had gone grey. The shadow is a swing so wide that you lose the patience and care that were your real strengths."
+      }
+    }
+  ]
+}

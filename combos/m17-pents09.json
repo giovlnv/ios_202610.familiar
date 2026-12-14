@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "pents09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "pents09",
+      "title": {
+        "en": "Liking your own company"
+      },
+      "keywords": {
+        "en": [
+          "Calm after the separation",
+          "Independence that feels good",
+          "A home arranged for you",
+          "Treating yourself well"
+        ]
+      },
+      "summary": {
+        "en": "A year after the separation, the worst is over and something like peace has arrived. You repaint the bedroom the colour you always wanted, buy good coffee and spend Sunday mornings reading without hurry. The returned hope turns into a life built around your own taste, and you notice you are rarely lonely."
+      },
+      "negative": {
+        "en": "Contentment can gently close the door on everyone else. When your own company is this pleasant, turning down invitations becomes a habit, and independence slowly shades into withdrawal."
+      },
+      "advice": {
+        "en": "Enjoy the Sunday mornings, and say yes to one invitation a week. Have a friend round to see the repainted room."
+      },
+      "reversed": {
+        "first": {
+          "en": "The calm has not fully come, so the comfortable routine is partly a hiding place. Notice which pleasures rest you and which only fill the silence."
+        },
+        "second": {
+          "en": "Hope is back, but the new life is thin: projects started and dropped, money spent on things that do not last. Finish the bedroom before starting on the kitchen."
+        },
+        "both": {
+          "en": "Being alone feels flat and reaching out feels like too much. Pick one room and make it pleasant this weekend."
+        }
+      },
+      "jungian": {
+        "en": "Introversion, in Jung's sense, is the turning of attention and interest inward, towards one's own experience. After a separation it can be exactly what heals, a season of finding out what you like when nobody else decides. The open question is whether that inward turn stays a chosen rest or hardens into a wall."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "m17",
+      "title": {
+        "en": "Teaching what you know for free"
+      },
+      "keywords": {
+        "en": [
+          "Comfort ready to share",
+          "Skills passed on",
+          "Generosity from security",
+          "Being useful again"
+        ]
+      },
+      "summary": {
+        "en": "Your finances are steady, the flat is paid off and your evenings are your own. When the library asks for volunteers, you offer a free Tuesday class on household budgeting for young adults. The security you built for yourself starts to flow outward, and a room full of eager questions gives you a lift you had not expected."
+      },
+      "negative": {
+        "en": "Generosity from a comfortable position can come with a sermon. If the class becomes a showcase of how well you managed, the young people stop asking real questions."
+      },
+      "advice": {
+        "en": "Build the first session around their worries, not your achievements. Bring one mistake you made and what it cost you."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your own finances are shakier than you admit, and teaching others is a way to avoid your own statements. Check your accounts before the first class."
+        },
+        "second": {
+          "en": "Plenty is there to give, but you doubt anyone wants it, or you are simply too tired. Offer one session rather than a whole term, and see how it feels."
+        },
+        "both": {
+          "en": "Comfort has turned into isolation, and the wish to share has faded with it. Ring the library and ask what they need this month."
+        }
+      },
+      "jungian": {
+        "en": "Comfort can either seal the ego off or give it the steadiness to turn outward. Jung linked the second half of life with a shift from building a personal life to serving something beyond it. That shift is small and practical here: a weekly class where someone else's money worries matter more than the teacher's record."
+      }
+    }
+  ]
+}

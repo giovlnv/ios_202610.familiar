@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "pents07",
+      "title": {
+        "en": "Quick start, slow harvest"
+      },
+      "keywords": {
+        "en": [
+          "Action meeting patience",
+          "Waiting for growth",
+          "Taking stock",
+          "The work after the launch"
+        ]
+      },
+      "summary": {
+        "en": "You started fast and with confidence: the shop opened, the crops were planted, the course began. Now comes the slow part. For months you wait to see whether it pays, counting sales, checking the seedlings, weighing whether the effort will be worth it."
+      },
+      "negative": {
+        "en": "The quick starter hates waiting. You risk pulling the project up by the roots, or abandoning it just before it grows."
+      },
+      "advice": {
+        "en": "Set a date to review the results honestly. Until then, keep tending the basics and leave the rest alone."
+      },
+      "reversed": {
+        "first": {
+          "en": "The start was weak or rushed, and now you see the cost. Fix what you can and be patient with the rest."
+        },
+        "second": {
+          "en": "You started well, but you refuse to pause and assess, so you pour effort in blindly. Stop for one afternoon and look at the numbers."
+        },
+        "both": {
+          "en": "The drive is low and the patience is thin, so the project drifts. Decide this week whether to continue or stop, and then do it properly."
+        }
+      },
+      "jungian": {
+        "en": "The alchemists held that haste spoils the work, and Jung took their slow cooking over low heat as a picture of inner growth. A person who acts fast learns here to wait. The gift is a patience that lets things ripen. The shadow is anxious checking, digging up the seed every day to see whether it has sprouted."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "m01",
+      "title": {
+        "en": "A review that sparks action"
+      },
+      "keywords": {
+        "en": [
+          "Assessment turning into action",
+          "Choosing what to plant",
+          "Pausing, then deciding",
+          "Lessons put to work"
+        ]
+      },
+      "summary": {
+        "en": "You have been waiting and watching your efforts grow: the allotment, the savings plan, the career you have tended for years. Taking stock, you see clearly what worked and what did not. Then you act: you sell the part of the business that drags, plant only what thrives, or ask for the promotion your results have earned."
+      },
+      "negative": {
+        "en": "Assessing can become an excuse not to act. You risk weighing the options for so long that the season for planting passes."
+      },
+      "advice": {
+        "en": "Write down what grew and what did not. Act on the clearest lesson this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The review was clouded by disappointment, and your next move is a reaction. Take time to see the whole picture before you act."
+        },
+        "second": {
+          "en": "You see clearly what needs to change, but the will to do it is weak. Choose one change and make it before you think more."
+        },
+        "both": {
+          "en": "You neither look honestly at the results nor act on them, so the same pattern repeats. Ask someone outside to look at your situation with you."
+        }
+      },
+      "jungian": {
+        "en": "The thinking function, in Jung's model, sorts and weighs, deciding what is true and what is not. Here a person uses it to review years of effort and then acts on what they found. The gift is a choice grounded in evidence. The shadow is cold judgement that ignores how much you cared about what failed."
+      }
+    }
+  ]
+}

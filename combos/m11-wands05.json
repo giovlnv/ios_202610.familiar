@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "wands05",
+      "title": {
+        "en": "A ruling that starts the scrap"
+      },
+      "keywords": {
+        "en": [
+          "Fair rules, lively contest",
+          "The decision everyone argues",
+          "Competing on level ground",
+          "Truth stirs the team"
+        ]
+      },
+      "summary": {
+        "en": "A decision is made openly: the manager names the criteria for the new role, the family agrees how the holiday house will be shared. Clear rules do not end the friction; they start it, as everyone now competes and argues on the same ground. The squabbling is noisy but healthy, because nobody is fighting in the dark."
+      },
+      "negative": {
+        "en": "The fair ruling becomes a weapon. People quote the rules at each other to win, and the contest stops being play and starts leaving bruises."
+      },
+      "advice": {
+        "en": "Keep the rules simple and visible, then let people compete. Step in only when someone is hurt, not when it gets loud."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rules are biased or never quite stated, so the scrap that follows feels rigged. Fix the criteria before refereeing any more arguments."
+        },
+        "second": {
+          "en": "The decision is fair, but the contest that should follow is muted. People grumble privately instead of putting their case forward, and the best idea never gets argued for."
+        },
+        "both": {
+          "en": "Unclear rules and swallowed arguments keep everyone tense. Agree one ground rule together, then invite the disagreement out into the open."
+        }
+      },
+      "jungian": {
+        "en": "Jung valued the tension of opposites as the source of psychic life; a person who allows open disagreement keeps that tension productive. The gift is a team or family where conflict sharpens everyone. The shadow is the righteous ego that uses fairness to silence rivals and calls it principle."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "m11",
+      "title": {
+        "en": "Squabbles that need a judge"
+      },
+      "keywords": {
+        "en": [
+          "Rivalry looking for a referee",
+          "The argument asks for facts",
+          "Play that needs rules",
+          "Friction finally weighed"
+        ]
+      },
+      "summary": {
+        "en": "Friction comes first: housemates arguing over the bills, colleagues pitching rival ideas in every meeting. The noise grows until someone has to weigh it properly, check who actually did what and decide. The result is a settlement that ends the scrap and tells everyone where they stand."
+      },
+      "negative": {
+        "en": "You want to win more than you want a fair outcome. When the ruling comes, you treat it as a defeat to be appealed rather than a line to accept."
+      },
+      "advice": {
+        "en": "Before the next round, gather the facts of the dispute on one page. Ask a neutral person to read it and say what is fair."
+      },
+      "reversed": {
+        "first": {
+          "en": "The contest is stalled or sulky, so the judgement arrives without anyone having really argued. It settles the matter on paper while feelings stay raw."
+        },
+        "second": {
+          "en": "The rivalry is loud, but the fair decision is delayed or bent. Without a clear ruling, the argument keeps restarting in new forms."
+        },
+        "both": {
+          "en": "The quarrel goes underground and nobody wants to decide. Say plainly what you want and what you think is fair; one honest bid can end the stand-off."
+        }
+      },
+      "jungian": {
+        "en": "Competing brings up the shadow, the traits we deny in ourselves and see in rivals. Facing an impartial judgement, the person has to see their own part in the fight and learns to lose a point without losing face. Someone who cannot do this treats every ruling against them as proof of a plot."
+      }
+    }
+  ]
+}

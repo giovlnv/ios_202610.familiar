@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents01",
+    "pents02"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents01",
+      "second": "pents02",
+      "title": {
+        "en": "A first fee, two lives"
+      },
+      "keywords": {
+        "en": [
+          "A first commission",
+          "Money of your own",
+          "Two jobs at once",
+          "Learning to juggle"
+        ]
+      },
+      "summary": {
+        "en": "After years of drawing for friends, you are paid four hundred pounds for your first commissioned portrait, and two more commissions follow within a month. Now you juggle the portraits with your job at the council library: drawing before breakfast, sketching faces on your lunch break. The new income is real, and so is the balancing act it asks of you."
+      },
+      "negative": {
+        "en": "Excitement about the new money can make you take on too much. If you say yes to every commission, the drawing that brought joy becomes a treadmill."
+      },
+      "advice": {
+        "en": "Take on no more than two portraits a month for now, and set aside Sunday as a day with no work of either kind."
+      },
+      "reversed": {
+        "first": {
+          "en": "You doubt the first commission was earned and undercharge for the next two. Price your work at what it is worth."
+        },
+        "second": {
+          "en": "The juggling looks light but you are drawing until two in the morning and hiding it. Tell your partner, and cut one commission."
+        },
+        "both": {
+          "en": "The commissions dry up and you let the library job swallow everything. Draw one portrait this month for no fee, just to keep the hand alive."
+        }
+      },
+      "jungian": {
+        "en": "A talent that starts to earn changes its place in you: what was play becomes a promise to a client. The ego, now keeping a diary of sittings, wants to fill every slot, while the part of you that drew for friends only wanted to look at faces. Keeping Sundays free protects that part, because once the drawing is all duty, the delight that got you paid drains out of the portraits."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "pents01",
+      "title": {
+        "en": "Juggling ends in one offer"
+      },
+      "keywords": {
+        "en": [
+          "Three part-time jobs",
+          "A long balancing act",
+          "A permanent post",
+          "Security at last"
+        ]
+      },
+      "summary": {
+        "en": "For three years you juggled three part-time jobs: a school's admin office in the mornings, a bookshop in the afternoons, a pub on Fridays. This spring the school offers you a permanent post as business manager, with a salary and a pension. The juggling is over, and the solid ground under your feet feels almost strange."
+      },
+      "negative": {
+        "en": "Security after years of juggling can make you cling to it and stop taking any risks. If you never stretch again, the post may become a comfortable cage."
+      },
+      "advice": {
+        "en": "Accept the post, keep the Friday pub shift for a few months if you enjoy it, and ask the school about training in your first year."
+      },
+      "reversed": {
+        "first": {
+          "en": "The juggling was never as light as you claimed; you were exhausted. Let the new post be rest as well as security."
+        },
+        "second": {
+          "en": "The new salary makes you anxious and tight with money, saving every penny. Spend some of the first pay on something you enjoy."
+        },
+        "both": {
+          "en": "Afraid to let go, you keep all four jobs for a month and come home only to sleep. Hand in your notice at the pub and the bookshop before term starts."
+        }
+      },
+      "jungian": {
+        "en": "After years of balancing, a single solid gift can feel unfamiliar, almost like losing a skill. Enantiodromia, the swing of one state into its opposite, is at work: constant motion becomes stillness, and the ego that lived by quick moves has to learn to stand. The permanent post is a threshold, and crossing it means trusting ground that does not shift."
+      }
+    }
+  ]
+}

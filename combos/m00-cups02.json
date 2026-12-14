@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "cups02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "cups02",
+      "title": {
+        "en": "Leap into a shared heart"
+      },
+      "keywords": {
+        "en": [
+          "Spontaneous affection",
+          "Trust as a bridge",
+          "Two strangers becoming partners",
+          "Courage to be seen"
+        ]
+      },
+      "summary": {
+        "en": "You act on impulse and someone meets you halfway. A message sent on a whim, a conversation with a stranger on a train, a yes to a dinner you nearly skipped turns into a real connection. What began as a solitary risk becomes a meeting between two people who chose each other."
+      },
+      "negative": {
+        "en": "The thrill of being chosen can hide what you have not yet checked. Red flags get waved through because the start feels so light."
+      },
+      "advice": {
+        "en": "Reach out to the person you keep thinking about. Say plainly what you hope for, and let them see who you are before the first glow settles."
+      },
+      "reversed": {
+        "first": {
+          "en": "You want to reach out but hold back, afraid of looking naive. The other person is ready to meet you; the hesitation is yours, and it costs you the moment."
+        },
+        "second": {
+          "en": "You take the leap, but the other side does not meet you fully. The interest is uneven or brief, more crush than bond, so enjoy it without building plans on it."
+        },
+        "both": {
+          "en": "Both of you wait for the other to move first, so nothing happens. One small, low-stakes step, a coffee or a direct question, is enough to break the standstill."
+        }
+      },
+      "jungian": {
+        "en": "Projection is how attraction often starts: we see in a near-stranger a part of ourselves we have not yet lived. The leap towards them is real courage and also a leap towards that missing part. The gift is a bond that wakes you up. The shadow is falling for your own reflection and blaming the other person when they turn out to be themselves."
+      }
+    },
+    {
+      "first": "cups02",
+      "second": "m00",
+      "title": {
+        "en": "A safe bond, a bold leap"
+      },
+      "keywords": {
+        "en": [
+          "Love as a safe base",
+          "Shared risk",
+          "Partner as witness",
+          "Freedom inside commitment"
+        ]
+      },
+      "summary": {
+        "en": "A steady relationship gives you the footing to try something reckless. Because someone has your back, you can quit the safe job, move abroad or start the band you always talked about. The partnership is not a cage here; it is the ground you jump from."
+      },
+      "negative": {
+        "en": "Restlessness can pass itself off as adventure. You risk mistaking calm for boredom and testing a good bond with a leap that is really a way out."
+      },
+      "advice": {
+        "en": "Tell your partner about the plan before you act on it. Ask what they need from you while you try, and keep your word on that."
+      },
+      "reversed": {
+        "first": {
+          "en": "The bond is shaky, so the leap is a way to escape the tension rather than grow. Mend what is cracked first, or at least say out loud that it is cracked."
+        },
+        "second": {
+          "en": "The relationship is solid, but the urge to try something new is held back. You stay put out of loyalty, and the unlived plan slowly sours into resentment."
+        },
+        "both": {
+          "en": "The connection has gone quiet and neither of you is reaching for anything new. Plan one unfamiliar thing to do together this month; shared novelty often restarts both."
+        }
+      },
+      "jungian": {
+        "en": "The puer aeternus, the eternal youth who lives for the next beginning, wakes up inside a settled life. A secure attachment lets that youthful part play without being destructive. The shadow is the provisional life: always one foot out of the door, treating the bond as a waiting room until something better appears."
+      }
+    }
+  ]
+}

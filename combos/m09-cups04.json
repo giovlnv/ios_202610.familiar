@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "cups04",
+      "title": {
+        "en": "When solitude turns to sulking"
+      },
+      "keywords": {
+        "en": [
+          "Retreat sliding into apathy",
+          "Offers left unopened",
+          "Quiet that has gone stale",
+          "Brooding instead of searching"
+        ]
+      },
+      "summary": {
+        "en": "You stepped back from the world for good reasons: burnout, a need to think, a move to the countryside. But the solitude has gone stale. Invitations sit unanswered, the new job lead goes unread, and days at home blur into one long shrug that you call reflection."
+      },
+      "negative": {
+        "en": "You mistake boredom for wisdom. The habit of saying no hardens into isolation, and good chances pass while you wait to feel interested."
+      },
+      "advice": {
+        "en": "Say yes to the next offer that is even slightly appealing. Treat it as an experiment, not a commitment, and go for one hour."
+      },
+      "reversed": {
+        "first": {
+          "en": "The retreat never really happened; you stayed busy and now feel numb. Real solitude, a weekend truly alone, would cure the apathy better than more distraction."
+        },
+        "second": {
+          "en": "The time alone works, and you start to notice what is being offered again. Interest returns slowly; act on it before the old habit of waiting creeps back."
+        },
+        "both": {
+          "en": "Withdrawal and boredom both lift, and you drift back into ordinary life without much thought. Before the next busy spell, decide what you learnt from the quiet that is worth keeping."
+        }
+      },
+      "jungian": {
+        "en": "The alchemists called the darkening at the start of their work the nigredo, and Jung read it as the low, heavy phase before change. Withdrawal can lead there: a dull stretch where nothing pleases. It is a stage, not a home. The gift is the honesty of admitting nothing satisfies; the shadow is settling into the flatness as if it were peace."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "m09",
+      "title": {
+        "en": "Boredom that points inward"
+      },
+      "keywords": {
+        "en": [
+          "Dissatisfaction as a signal",
+          "From sulk to search",
+          "A retreat on purpose",
+          "Looking for what matters"
+        ]
+      },
+      "summary": {
+        "en": "Nothing on offer appeals: the steady job, the usual Friday plans, even the holiday you booked. Instead of forcing interest, you take the boredom seriously and go looking for its cause. You book a week's silent retreat, start walking alone on Sundays, or take unpaid leave to think about what you actually want."
+      },
+      "negative": {
+        "en": "The search becomes a longer way of avoiding life. You keep reflecting and never come back with an answer, while chances drift past outside."
+      },
+      "advice": {
+        "en": "Give the inner search a time limit and one question. Write down the answer you arrive at, and take one small step on it when you return."
+      },
+      "reversed": {
+        "first": {
+          "en": "The boredom lifts before you look into it, and you skip the reflection. It will come back; take a quiet afternoon now while it is still mild."
+        },
+        "second": {
+          "en": "You feel the need to withdraw, but fear of being alone keeps you in the same routines. Start small: one evening with the phone off."
+        },
+        "both": {
+          "en": "Apathy and the avoidance of solitude feed each other, and you fill the empty feeling with screens. Ten minutes of silence a day is a modest, real beginning."
+        }
+      },
+      "jungian": {
+        "en": "Jung noticed that dissatisfaction is often the first message of the Self, the deeper centre that wants a fuller life than the ego has arranged. The boredom is that message, and the retreat is the act of listening. The gift is a direction that truly belongs to you. The shadow is turning the search into a reason never to commit."
+      }
+    }
+  ]
+}

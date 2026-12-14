@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "swords09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "swords09",
+      "title": {
+        "en": "The rule that breaks you"
+      },
+      "keywords": {
+        "en": [
+          "Rigid belief causing pain",
+          "Dogma that cuts deep",
+          "Conformity as a wound",
+          "Anxiety from the outside in"
+        ]
+      },
+      "summary": {
+        "en": "You hold yourself to a standard you were taught: the perfect marriage, the steady career, the brave face. When reality cracks that structure, the pain hits in the middle of the night. The anxiety is not random; it is the fear that you have failed the very tradition that was supposed to keep you safe."
+      },
+      "negative": {
+        "en": "You may confuse fear with truth, letting the dread of breaking rules paralyse you. The routine becomes a cage where you hide from life rather than live it."
+      },
+      "advice": {
+        "en": "Ask who set the rule and why. Test the tradition against your own life, not the other way round."
+      },
+      "reversed": {
+        "first": {
+          "en": "The teaching is there, but it is stuck or ignored, so the pain feels unexplained. You know the structure should hold but it does not; the night anxiety is a sign that the old guide no longer works for you."
+        },
+        "second": {
+          "en": "The rigid standard is there, but it never sinks in. You follow the rule without the inner conviction that would make it bearable, and the discipline feels forced."
+        },
+        "both": {
+          "en": "The external structure and the internal pain are both out of sync. You are following a path that no longer fits, and the anxiety is the signal to stop and look at what is actually there."
+        }
+      },
+      "jungian": {
+        "en": "Jung separated moral code, the rules a culture hands down, from conscience, the inner voice that judges for itself. At three in the morning the two collide: the code says you failed the marriage or the career plan, and the dread repeats its verdict. The sleepless hours have one use: they force the question of whose judgement this is. The shadow is accepting the inherited verdict and punishing yourself with it night after night."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "m05",
+      "title": {
+        "en": "Finding structure in the dark"
+      },
+      "keywords": {
+        "en": [
+          "Pain seeking a guide",
+          "Night anxiety finding shape",
+          "Turning to tradition for comfort",
+          "Order after chaos"
+        ]
+      },
+      "summary": {
+        "en": "The night anxiety has been raw and shapeless, keeping you awake with fear of the unknown. You turn towards a structure, a teacher, a ritual, or a set of beliefs to give that pain a name and a place. The chaos of the mind is met with the order of the institution, and the fear begins to settle."
+      },
+      "negative": {
+        "en": "You may accept the first answer that offers comfort, even if it is not quite true. The structure becomes a crutch that stops you from facing the pain directly."
+      },
+      "advice": {
+        "en": "Seek the guide, but keep your eyes open. Use the structure to rest, not to hide forever."
+      },
+      "reversed": {
+        "first": {
+          "en": "The anxiety is real, but the search for structure is blocked or private. You know you need an answer but the usual guides feel out of reach; the night remains long until you find your own key."
+        },
+        "second": {
+          "en": "You turn to the structure, but it feels loose or unreliable. The ritual or the teacher does not quite hold the fear; the order is there, but the comfort is thin."
+        },
+        "both": {
+          "en": "The pain and the search for order are both stalled. You keep hoping that a teacher or an answer will arrive; start building a small structure yourself, a bedtime routine or a written list of the worries."
+        }
+      },
+      "jungian": {
+        "en": "Jung found that a living symbol can hold what reason cannot, which is why a prayer, a ritual or a familiar phrase calms a mind that facts do not reach. The night fears are given a frame, and the ego stops facing them alone. The gift is real relief and a way to sleep again. The shadow is letting the institution explain your pain instead of learning what it is telling you."
+      }
+    }
+  ]
+}

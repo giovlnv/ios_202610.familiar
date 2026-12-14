@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "wands12",
+      "title": {
+        "en": "Long thinking, sudden departure"
+      },
+      "keywords": {
+        "en": [
+          "Reflection that turns to motion",
+          "The quiet one sets off",
+          "A plan made alone, done fast",
+          "Wisdom on the move"
+        ]
+      },
+      "summary": {
+        "en": "On walks and late evenings alone, you have mulled something over for months: whether to change trade, move town, take the long trip. Once the answer is clear, you move fast. You hand in the notice on the flat, load the bike, or book the one-way ticket, surprising the people who thought you would never budge."
+      },
+      "negative": {
+        "en": "The leap after long thought can become flight. If the move is really a way to escape people or problems, the restlessness rides along with you."
+      },
+      "advice": {
+        "en": "Before you go, tell the people who matter what you decided and why, and keep one way to stay in touch."
+      },
+      "reversed": {
+        "first": {
+          "en": "The reflection was more hiding than thinking, and the sudden move is a way to avoid facing someone. Look at what you are leaving before you leave it."
+        },
+        "second": {
+          "en": "You know your direction, but the action comes out hot-headed or scattered. Slow the first step enough to plan the second."
+        },
+        "both": {
+          "en": "Both the insight and the drive are stuck, and you dream of going without moving. Take one short trip alone, even a day, and see what it tells you."
+        }
+      },
+      "jungian": {
+        "en": "Jung's hero is the part of us that leaves the familiar to face a task, and his wise old man is the inner guide who knows when the time has come. A person who has listened to that guide alone here finally rides out. The gift is action that carries real thought behind it. The shadow is the hero running so fast that the inner guide gets left behind."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m09",
+      "title": {
+        "en": "After the rush, alone"
+      },
+      "keywords": {
+        "en": [
+          "Adventure that needs digesting",
+          "Speed giving way to stillness",
+          "Making sense of the ride",
+          "The traveller comes home inward"
+        ]
+      },
+      "summary": {
+        "en": "The rush comes first: a startup launch with flights every week, a summer of festivals, a sudden move abroad. You lived at full speed and loved most of it. When it slows, you need to be alone, and in quiet weeks at home you sort out which parts of the adventure were really yours and which were just momentum."
+      },
+      "negative": {
+        "en": "Withdrawal after a rush can harden into avoiding people. If you stay away too long, the friends and colleagues who shared the adventure drift off."
+      },
+      "advice": {
+        "en": "Give yourself a few quiet days to rest, then write down the three things from the busy time worth keeping, and act on one."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rush ended badly, a project collapsing or a chase that led nowhere, and solitude feels like defeat. Treat it as a pause to learn, not a punishment."
+        },
+        "second": {
+          "en": "You come back from the rush ready to reflect, but the quiet turns into isolation or numbness. Keep one regular conversation going during the retreat."
+        },
+        "both": {
+          "en": "The drive and the reflection have both stalled, and you neither act nor make sense of what happened. Go for a long walk without music and let your thoughts catch up."
+        }
+      },
+      "jungian": {
+        "en": "Jung noticed that people under strain often draw or dream of mandalas, circles that gather the psyche around its centre again. A person who has been flung outward by months of speed here needs that circle of quiet to find themselves. The gift is wisdom made from adventure. The shadow is the hermit who uses retreat to avoid the next chapter."
+      }
+    }
+  ]
+}

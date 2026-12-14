@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "wands05",
+      "title": {
+        "en": "A newcomer in the scrum"
+      },
+      "keywords": {
+        "en": [
+          "Fresh start with friction",
+          "Entering the scramble",
+          "Tested by rivals",
+          "Finding your voice in the noise"
+        ]
+      },
+      "summary": {
+        "en": "You arrive somewhere new full of easy goodwill, and land in a noisy contest. The start-up where everyone argues, the football club with rival cliques, the shared house where nobody agrees on the bins. The open road turns into a crowded room, and you have to find your place in it."
+      },
+      "negative": {
+        "en": "You risk taking the friction personally and leaving, or getting so caught up in the squabbles that you forget why you came."
+      },
+      "advice": {
+        "en": "Join the debate with humour rather than defensiveness. State your view once, clearly, and let the rest go."
+      },
+      "reversed": {
+        "first": {
+          "en": "Fear of being judged keeps you on the edge of the group. Speak up once; nobody minds a newcomer's question."
+        },
+        "second": {
+          "en": "You join, but you hold back from every clash and the frustration turns inward. Say what you think, at least to one person."
+        },
+        "both": {
+          "en": "A low hum of disagreement and indecision hangs over everything. Suggest one small shared task; doing together often settles what talking cannot."
+        }
+      },
+      "jungian": {
+        "en": "Conflict helps the ego find its edges. A naive newcomer discovers through friction what they actually stand for and will not give up. The gift is a clearer sense of self. The shadow is losing the original lightness in the noise, becoming just another voice that has to win."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "m00",
+      "title": {
+        "en": "Stepping off the field"
+      },
+      "keywords": {
+        "en": [
+          "Clarity after the clash",
+          "Leaving the squabble",
+          "Play replacing rivalry",
+          "A lighter direction"
+        ]
+      },
+      "summary": {
+        "en": "Months of friction wear you down: rivalry at work, arguments in the band, debates that never end. One day you simply step away. The noise fades, and in the quiet you try something new with no competition in it at all."
+      },
+      "negative": {
+        "en": "You risk quitting because you are tired, not free, and meeting the same scramble on the next field."
+      },
+      "advice": {
+        "en": "Before you leave, note what the fights were really about. Then choose something that feels light rather than one more thing to fight for."
+      },
+      "reversed": {
+        "first": {
+          "en": "The conflict was quieter than it felt, and you leave partly to rest. Check whether you are running or just recovering."
+        },
+        "second": {
+          "en": "You step off the field, but the next step is unclear. Let the clarity form in its own time while you rest."
+        },
+        "both": {
+          "en": "You feel neither like fighting nor like resting. Wait for the dust to settle, then choose one direction for a month."
+        }
+      },
+      "jungian": {
+        "en": "The persona, the role we play for others, gets sharp in competition. Dropping out of the contest lets it soften. The gift is discovering that you are worth something without winning. The shadow is a habit of leaving whenever there is friction, so you never learn to stay and disagree well."
+      }
+    }
+  ]
+}

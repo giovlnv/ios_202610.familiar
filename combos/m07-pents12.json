@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "pents12",
+      "title": {
+        "en": "Charging start, steady road"
+      },
+      "keywords": {
+        "en": [
+          "Momentum settling into routine",
+          "The long middle of the plan",
+          "Will becoming reliability",
+          "Pace slowed to the job"
+        ]
+      },
+      "summary": {
+        "en": "You set off decisively: you bought the old house, took the job, began the long degree. Now the drama of the start gives way to the slow middle. Weekend after weekend the plastering, the shifts, the assignments get done, and the victory comes from turning up rather than from charging."
+      },
+      "negative": {
+        "en": "You lose sight of why you started. The routine takes over, you become the role, and the steadiness hardens into a rut."
+      },
+      "advice": {
+        "en": "Keep a simple weekly log of progress, and once a month read it back to see again where the road is going."
+      },
+      "reversed": {
+        "first": {
+          "en": "The initial push was weaker than it looked, so the steady work feels like a burden without purpose. Reconnect with the original reason or adjust the goal."
+        },
+        "second": {
+          "en": "The direction is clear, but the follow-through slows to a halt: inertia, procrastination, or rigid habits that no longer fit. Change one routine this week."
+        },
+        "both": {
+          "en": "The start has faded and the plod has stalled, and the project sits half-done. Set one small, dull task for tomorrow morning and finish it; momentum returns by the job, not by the plan."
+        }
+      },
+      "jungian": {
+        "en": "Jung warned against the ego identifying with its function, so that you become only what you do. The long middle of a plan invites exactly that: you become the person who works weekends and forget the one who chose it. The gift is staying power that finishes things. The shadow is a life reduced to a job description."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m07",
+      "title": {
+        "en": "Slow and steady, then the sprint"
+      },
+      "keywords": {
+        "en": [
+          "Reliability that earns a chance",
+          "The plodder's breakthrough",
+          "Steadiness turned into speed",
+          "Responsibility ready to lead"
+        ]
+      },
+      "summary": {
+        "en": "You have worked steadily and without fuss for a long time: the same shifts, the savings paid in, the training done in small pieces. That patient effort builds up until a clear chance appears. You apply for the management role, make the offer on the land, or take the step everyone said you were too cautious to take."
+      },
+      "negative": {
+        "en": "Moving too fast once you finally move throws away the care that got you here. Staying cautious too long does the opposite damage, and the chance passes."
+      },
+      "advice": {
+        "en": "When the opening comes, give yourself a firm deadline to decide, and plan the first month with the same care you put into your daily work."
+      },
+      "reversed": {
+        "first": {
+          "en": "The steady work became inertia, so the push forward has to start by breaking an old habit. Expect it to feel uncomfortable; that is the rust coming off."
+        },
+        "second": {
+          "en": "You are ready, but the will to change pace stalls, and you settle for doing the same job for longer. Ask what the caution is protecting you from."
+        },
+        "both": {
+          "en": "Routine and ambition both stall, and the days blur. Set one goal that would make the next six months different, and tell someone who will ask about it."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the psyche as self-balancing: a one-sided attitude invites its opposite, which he called compensation. Years of caution build up a need for decisive movement, and the sudden drive is that balance arriving. The gift is a well-prepared leap. The shadow is a leap so sudden that it betrays the patience that made it possible."
+      }
+    }
+  ]
+}

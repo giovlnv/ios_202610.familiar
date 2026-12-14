@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "swords11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "swords11",
+      "title": {
+        "en": "Watching the group from the edge"
+      },
+      "keywords": {
+        "en": [
+          "A group of friends",
+          "Vigilance",
+          "Suspicion",
+          "Finding trust"
+        ]
+      },
+      "summary": {
+        "en": "You joined a hiking club six months ago, and although the others are friendly, you find yourself watching them, noticing who sits with whom and wondering what they say about you when you are not there. The walks are lovely, but you never quite relax."
+      },
+      "negative": {
+        "en": "Constant watchfulness can make you seem cold. If you keep testing the group's warmth, they may give up trying."
+      },
+      "advice": {
+        "en": "On the next walk, ask one person a question about their life and listen to the whole answer."
+      },
+      "reversed": {
+        "first": {
+          "en": "The group does have cliques, and your watchfulness is partly accurate. Find the people outside them."
+        },
+        "second": {
+          "en": "Your vigilance has tipped into suspicion, and you read slights where none were meant. Notice when you do it."
+        },
+        "both": {
+          "en": "You stop going and tell yourself they never liked you. Give it one more walk before deciding."
+        }
+      },
+      "jungian": {
+        "en": "Watchfulness often comes from an old experience of being excluded. The psyche protects itself by staying on guard, but that guard can keep belonging away. Trusting a little, and seeing what happens, is how the old pattern begins to loosen. Most groups are kinder than the watcher expects, and the evidence only arrives once you step closer."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "cups03",
+      "title": {
+        "en": "A curious mind finds its people"
+      },
+      "keywords": {
+        "en": [
+          "Curiosity",
+          "New interests",
+          "Finding a group",
+          "Belonging through ideas"
+        ]
+      },
+      "summary": {
+        "en": "You have always been the one asking questions, reading late into the night about volcanoes, codes and medieval history. This year you join a pub science group that meets monthly to hear a talk and argue about it, and you discover a room full of people just as curious as you."
+      },
+      "negative": {
+        "en": "A curious mind can dominate a group. If you ask every question and correct every speaker, others may tire of you."
+      },
+      "advice": {
+        "en": "Let others ask the first questions, and save yours for the end."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your curiosity has been a way of staying at a distance from people. Notice when you prefer facts to feelings."
+        },
+        "second": {
+          "en": "The group is lively but shallow, all quick talk and no depth. Suggest a reading list."
+        },
+        "both": {
+          "en": "Back to reading alone, you lose the thread of the group. Offer to give a talk yourself next month."
+        }
+      },
+      "jungian": {
+        "en": "Curiosity is a form of libido, psychic interest turned outward to the world. Finding others who share it turns solitary interest into community. The group becomes a place where questions are welcome, and that welcome can be as nourishing as any answer. For someone who has always read alone, discovering a room of fellow questioners is a kind of homecoming."
+      }
+    }
+  ]
+}

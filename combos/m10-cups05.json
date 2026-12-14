@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "cups05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "cups05",
+      "title": {
+        "en": "The turn that leaves you behind"
+      },
+      "keywords": {
+        "en": [
+          "Loss forced by fate",
+          "Bad luck arriving",
+          "Grief without fault",
+          "Sudden downward turn"
+        ]
+      },
+      "summary": {
+        "en": "A turn you did not ask for brings a loss: a redundancy, a relationship that ends overnight, a house sale that falls through when the market shifts. You stand looking at what has gone while the world carries on. The grief is real, but the turn was not your fault."
+      },
+      "negative": {
+        "en": "Blaming yourself, or fate, for a turn you could not stop. The risk is staying with what was spilled while the rest of life moves on."
+      },
+      "advice": {
+        "en": "Acknowledge the hit without fighting it. Then name two things the turn did not take: a friend, a skill, a place to live."
+      },
+      "reversed": {
+        "first": {
+          "en": "The turn has not come yet, but you grieve it in advance. Bracing for a redundancy or a break-up that is only rumoured wears you down before anything has happened."
+        },
+        "second": {
+          "en": "The loss arrives, but the grieving is held back. You are distracted by other changes or simply refuse to look at what has fallen, leaving the grief unfinished."
+        },
+        "both": {
+          "en": "The turning point and the grief are both stuck. You feel the weight of a cycle closing but cannot quite let go of what it took; allow yourself the sorrow to clear the way."
+        }
+      },
+      "jungian": {
+        "en": "Loss of this kind meets the ego's wish to be in charge. It is a brush with the Self, the larger order the ego is only part of: the redundancy or the break-up was not yours to stop. The gift is humility that makes grief cleaner, free of self-blame. The shadow is negative inflation, the secret pride of believing fate has singled you out for harm."
+      }
+    },
+    {
+      "first": "cups05",
+      "second": "m10",
+      "title": {
+        "en": "Grief becoming the turning point"
+      },
+      "keywords": {
+        "en": [
+          "Sorrow shifting the axis",
+          "Healing through change",
+          "Turning towards the light",
+          "New cycle from the loss"
+        ]
+      },
+      "summary": {
+        "en": "You are mourning a job, a partner or a version of yourself that is gone, and for a while that is all you can see. Then the grief starts to move you: you sell the shared flat, apply for the course you put off, leave the town that holds the memory. The loss becomes the hinge on which a new phase turns."
+      },
+      "negative": {
+        "en": "You might use the change as an escape from the grief rather than a healing. The new cycle begins, but if you do not cross the bridge, you carry the old sorrow into the next round."
+      },
+      "advice": {
+        "en": "Turn around and count what remains. Let the change carry you forward instead of keeping you fixed on what fell."
+      },
+      "reversed": {
+        "first": {
+          "en": "The grief is private or minimised, so the turning point arrives without much feeling. It is a change you did not expect and did not earn, leaving you slightly detached from the cycle."
+        },
+        "second": {
+          "en": "You grieve the loss, but the wheel is stuck or moves too slowly. The new phase is delayed, and you are left waiting in the old sorrow instead of stepping onto the bridge."
+        },
+        "both": {
+          "en": "The sorrow is hidden and the change is stalled. You are caught between a past that is not fully mourned and a future that will not arrive; look at what remains to start the turn."
+        }
+      },
+      "jungian": {
+        "en": "Grief works like the nigredo, the alchemists' blackening, when everything familiar dissolves before something new can form. Selling the flat or starting the course is the first light after it, and the sorrow itself becomes fuel for the turn. The shadow is skipping the dark stage, moving fast so you never have to feel what was lost."
+      }
+    }
+  ]
+}

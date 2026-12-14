@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m08",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m08",
+      "second": "wands05",
+      "title": {
+        "en": "Calm enough to play rough"
+      },
+      "keywords": {
+        "en": [
+          "Steady nerves in a scrum",
+          "Competition as play",
+          "Rivalry without malice",
+          "Joining the Sunday league"
+        ]
+      },
+      "summary": {
+        "en": "You feel settled in yourself, so friction no longer frightens you. You join a Sunday football league, a climbing wall or a fierce pub quiz team, or you finally argue your case in a lively meeting. The contest becomes fun because you can push hard without needing to hurt anyone or win at any cost."
+      },
+      "negative": {
+        "en": "Confidence can tip into enjoying the fight too much. A friendly rivalry with a colleague turns into scoring points, and the game quietly stops being a game."
+      },
+      "advice": {
+        "en": "Agree the rules out loud before the contest, whether it is a match, a debate or a budget fight. Shake hands afterwards, whatever the score."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your composure is shaky, so ordinary competition feels like an attack. Before you withdraw or lash out, ask whether anyone actually meant harm."
+        },
+        "second": {
+          "en": "You are calm, but the play turns petty around you: squabbles over rotas, tricks to get ahead. Say plainly what is fair and refuse to join the sniping."
+        },
+        "both": {
+          "en": "Courage and appetite for the game are both low, and you avoid any friction at all. Pick one low-stakes contest, a board game or a fun run, and enjoy losing it."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw regression, a return to childlike states, as a way the psyche renews itself as well as a retreat. Play is that return at its healthiest: tackling, shouting, laughing like a ten-year-old. A steady adult self makes it safe to go back there. The shadow is the child who cannot lose and wants the game to wound."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "m08",
+      "title": {
+        "en": "Squabbles calmed by a steady hand"
+      },
+      "keywords": {
+        "en": [
+          "From bickering to teamwork",
+          "The calm one in the row",
+          "Friction finding a purpose",
+          "Rough edges handled kindly"
+        ]
+      },
+      "summary": {
+        "en": "It starts with friction: flatmates bickering over washing-up, a band arguing about the set list, a team where everyone talks and no one listens. The scrapping wears everyone down. Then someone, quite possibly you, brings a calm, warm firmness that turns the noise into a plan, and the same people start pulling together."
+      },
+      "negative": {
+        "en": "The peacemaker can end up holding everyone's temper. If you are always the calm one, your own frustration has nowhere to go and builds quietly."
+      },
+      "advice": {
+        "en": "Call a short meeting with one rule: each person speaks once without interruption. Then agree one change together and write it down."
+      },
+      "reversed": {
+        "first": {
+          "en": "The squabbling was mostly in your head or kept behind closed doors, yet it still drains you. Name it once, gently, so the calm has something to work on."
+        },
+        "second": {
+          "en": "The bickering is real, and your patience gives out. Step back before you shout; one cooled-down conversation tomorrow beats a row tonight."
+        },
+        "both": {
+          "en": "The tension goes underground and nobody has the nerve to raise it, so the household or team sulks. A shared task, cooking or tidying together, often breaks the ice."
+        }
+      },
+      "jungian": {
+        "en": "When two pulls are held long enough without choosing either, Jung said a third possibility can appear; he called it the transcendent function. Here the two pulls are the urge to fight and the urge to escape. Staying in the room, warm and steady, is the holding. What appears is a way of working together that nobody had suggested."
+      }
+    }
+  ]
+}

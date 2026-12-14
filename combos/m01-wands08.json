@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "wands08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "wands08",
+      "title": {
+        "en": "Intent that sets things moving"
+      },
+      "keywords": {
+        "en": [
+          "Clear intent, swift action",
+          "Aim before speed",
+          "The spark catching fire",
+          "Plans leaving the drawing board"
+        ]
+      },
+      "summary": {
+        "en": "You know exactly what you want, and that clarity sets things in motion. A pitch you rehearsed is sent and answered within a day, a trip you planned is suddenly booked, the first steps fall into place. What was a thought becomes a movement that carries you along."
+      },
+      "negative": {
+        "en": "The thrill of starting can pass for real progress. If the aim is vague, all that speed only sends you round in circles."
+      },
+      "advice": {
+        "en": "Check your aim before you let go. Make sure the speed serves a clear goal, not a habit of doing."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your will is there, but it is stuck or scattered. The speed comes, but without a clear aim it feels like frantic busywork; pause and choose one path before you move."
+        },
+        "second": {
+          "en": "The intention is sharp, but the movement is delayed. You have the tools and the plan, yet the event does not arrive; the delay is a signal to double-check your focus."
+        },
+        "both": {
+          "en": "The will is blocked and nothing is moving. You are waiting for inspiration before you begin. Start with one small, concrete action today and let the momentum come after it."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw libido as psychic drive in general, not only desire, and here it is gathered by conscious intent and sent towards one target. You can feel how focus turns into movement, and that is the gift. The shadow is the trickster in the skilled hand, the urge to use quick talk and fast moves to get your way rather than to make something that lasts."
+      }
+    },
+    {
+      "first": "wands08",
+      "second": "m01",
+      "title": {
+        "en": "Speed finds its shape"
+      },
+      "keywords": {
+        "en": [
+          "Movement turning to mastery",
+          "Speed with a purpose",
+          "Events settling into form",
+          "The arrow finding the mark"
+        ]
+      },
+      "summary": {
+        "en": "Things are moving fast around you: a flurry of emails, plans changed overnight, offers arriving at once. In that rush you find your centre and take charge. You turn the scattered speed into a result, such as a finished report, a booked date or a clear decision."
+      },
+      "negative": {
+        "en": "The pace can outrun your judgement. You act on impulse and use your skill to patch things together instead of solving the real problem."
+      },
+      "advice": {
+        "en": "Use the momentum to finish what matters most. Pick one thread from the rush and turn it into a single decisive action."
+      },
+      "reversed": {
+        "first": {
+          "en": "The movement is still private, building inside you rather than in the world. Use this time to sharpen your tools before the rush arrives."
+        },
+        "second": {
+          "en": "Events are moving, but your ability to shape them is held back. You lack focus or the right means to turn them into a result; wait for clarity before acting."
+        },
+        "both": {
+          "en": "Nothing is moving and your will is scattered. Instead of waiting for the right moment, ground yourself and choose one small thing to start."
+        }
+      },
+      "jungian": {
+        "en": "In Jung's terms the puer, the eternal youth, loves speed and the thrill of the new but resists the dull work of finishing. When events rush in, that part of you wants to ride every wave. The gift here is that conscious will steps in and gives the rush a form. The shadow is chasing the next exciting message while the last task lies half done."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "pents10",
+      "title": {
+        "en": "Heir to the feed shops"
+      },
+      "keywords": {
+        "en": [
+          "Inheritance",
+          "Indifference",
+          "Family expectation",
+          "Finding your own way"
+        ]
+      },
+      "summary": {
+        "en": "Your family has run three farm-supply shops in Shropshire for sixty years, and your father now expects you to take over. You know every farmer who comes in for feed, but the thought of the next thirty years behind the counter leaves you completely cold. At the Sunday roast, everyone talks as if it is settled."
+      },
+      "negative": {
+        "en": "Accepting an inheritance out of duty can lead to a lifetime of quiet resentment. If you say nothing, the decision will be made for you by default."
+      },
+      "advice": {
+        "en": "Tell your father honestly, in private, that you are unsure, and ask for a year to explore what you really want before deciding."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your indifference hides fear of disappointing the family. Name the fear to yourself before you speak to them."
+        },
+        "second": {
+          "en": "The business is sound but your father's plans are rigid. Suggest a different role that would let you contribute without running it."
+        },
+        "both": {
+          "en": "You take over out of guilt, and the shops lose their spark along with you. Talk to the family before resentment sets in."
+        }
+      },
+      "jungian": {
+        "en": "Family legacy can carry expectations that the individual never chose. Jung's idea of individuation is about becoming who you are rather than who you are expected to be. Indifference may be the psyche's way of saying that this inheritance is not your path, at least not yet."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "cups04",
+      "title": {
+        "en": "A family table that feels flat"
+      },
+      "keywords": {
+        "en": [
+          "Family wealth",
+          "Boredom",
+          "Routine gatherings",
+          "Rediscovering connection"
+        ]
+      },
+      "summary": {
+        "en": "Every Christmas your extended family gathers at your grandparents' large house in the Cotswolds, with the same menu, the same seating plan and the same stories told in the same order. This year you sit at the table feeling oddly detached, as if watching a play you have seen too many times. Your younger cousin, catching your eye, suggests a walk."
+      },
+      "negative": {
+        "en": "Family rituals can feel stale when they never change. If you sit through them in silence, you may grow resentful and drift away from the family altogether."
+      },
+      "advice": {
+        "en": "Accept the cousin's invitation, and use the walk to talk about what you each would like to change next year."
+      },
+      "reversed": {
+        "first": {
+          "en": "The detachment is a sign that you have outgrown your old role in the family, the quiet grandchild at the end of the table. Find a new one."
+        },
+        "second": {
+          "en": "The family's wealth and traditions are comforting but suffocating, and nobody dares alter the menu. Suggest one new tradition for next year."
+        },
+        "both": {
+          "en": "You skip Christmas next year and spend the day feeling guilty in an empty flat. Come for part of the day instead, on your own terms."
+        }
+      },
+      "jungian": {
+        "en": "Family traditions provide continuity, but they can also harden into empty ritual. Jung understood that rituals stay alive only when each generation renews them with its own meaning. Boredom at the grandparents' table may be the psyche's call to bring something new into an old pattern, and a walk with a cousin is a good place to begin."
+      }
+    }
+  ]
+}

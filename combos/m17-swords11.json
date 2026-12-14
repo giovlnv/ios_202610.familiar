@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "swords11",
+      "title": {
+        "en": "Curiosity comes back first"
+      },
+      "keywords": {
+        "en": [
+          "Questions waking up",
+          "Reading everything you can find",
+          "Watching before doing",
+          "A sharp new interest"
+        ]
+      },
+      "summary": {
+        "en": "With the hard months behind you, curiosity is the first thing to return. You start reading everything about restoring old furniture, watching videos late into the night and sketching how you would fix the broken chair in the hall. Your mind feels quick and alert again, eager for the next fact."
+      },
+      "negative": {
+        "en": "Research can become a way of never starting. Weeks pass in reading and the chair is still broken, because watching feels safer than sanding."
+      },
+      "advice": {
+        "en": "Pick one small repair and do it this weekend with what you already know. Let mistakes teach you what videos cannot."
+      },
+      "reversed": {
+        "first": {
+          "en": "The interest is more fantasy than hope, and the research keeps it pleasantly out of reach. Choose a real object to work on, not an ideal one."
+        },
+        "second": {
+          "en": "Your hope is steady, but the curiosity turns into nervous fact-checking. You worry about ruining the wood before you have touched it; start on something cheap."
+        },
+        "both": {
+          "en": "Low and restless, you flick between interests without finishing anything. Pick one and give it a single hour on Saturday."
+        }
+      },
+      "jungian": {
+        "en": "Jung counted intuition and sensation among the four functions, the ways the mind meets the world. A person who has been through a hard time often comes back through intuition first, seeing possibilities everywhere. The young, curious thinking that follows needs sensation, hands on actual wood, to ground it. Without that, the new interest stays a picture in the head."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m17",
+      "title": {
+        "en": "From watching to joining"
+      },
+      "keywords": {
+        "en": [
+          "Weeks on the sidelines",
+          "Sizing everything up",
+          "A first run with others",
+          "Trust replacing vigilance"
+        ]
+      },
+      "summary": {
+        "en": "For weeks you have watched the Thursday running group from across the park, checking their pace, reading their website, deciding whether you would fit. One evening you simply turn up. They wait for you at the corner, someone chats the whole way round, and you go home feeling open and hopeful in a way all the watching never gave you."
+      },
+      "negative": {
+        "en": "Old vigilance comes along with you. You keep scanning for signs you are not wanted, and you read a tired face as a judgement."
+      },
+      "advice": {
+        "en": "Go back the following week without analysing the first time. Ask one person a question about themselves."
+      },
+      "reversed": {
+        "first": {
+          "en": "You stay suspicious longer than you need to, sure there is a catch. When you finally join, part of you is still watching; let one ordinary run prove it wrong."
+        },
+        "second": {
+          "en": "You join, but feel exposed rather than welcomed and keep to the back. Give it three tries before deciding whether it suits you."
+        },
+        "both": {
+          "en": "Wary and tired, you keep watching from your window and never go. Put your trainers by the door on Wednesday night."
+        }
+      },
+      "jungian": {
+        "en": "Watching from a distance keeps the ego safe and in control; it can study life without being touched by it. That vigilance often hides a wish to belong that feels too risky to show. Stepping in lets feeling, the function that values and relates, do what analysis could not. The hope that comes is the reward for being seen."
+      }
+    }
+  ]
+}

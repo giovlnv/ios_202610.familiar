@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m08",
+    "swords08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m08",
+      "second": "swords08",
+      "title": {
+        "en": "Self-control turned into a cage"
+      },
+      "keywords": {
+        "en": [
+          "Restraint that binds",
+          "Coping until trapped",
+          "Holding back every wish",
+          "The loose knot unnoticed"
+        ]
+      },
+      "summary": {
+        "en": "You pride yourself on keeping your feelings and appetites in check, and for a long time that served you. Pushed too far, it becomes a set of rules nobody else imposed: never ask for help, never leave the job, never say you are unhappy. One day you feel boxed in by your own discipline, unable to see a way out that is in fact open."
+      },
+      "negative": {
+        "en": "Shame keeps the blindfold on. Because you are the strong one, admitting you feel stuck seems like failure, so you stay silent and the trap tightens."
+      },
+      "advice": {
+        "en": "List the rules you live by and mark which ones you chose and which you simply inherited. Break one small inherited rule this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "Courage is low and pessimism tells you there is no point trying, so the bindings feel real. They are mostly loose; test one."
+        },
+        "second": {
+          "en": "Strength holds and the cage starts to open. You speak up, ask for flexible hours or say no, and find the walls were thinner than they looked."
+        },
+        "both": {
+          "en": "Weariness and a sense of being trapped keep you very still. Talk to someone outside the situation who can name the exits you no longer see."
+        }
+      },
+      "jungian": {
+        "en": "Jung warned that when the ego identifies with an ideal, it stops having a value and the value starts to have it. The ideal of being strong and self-contained has that grip here. Its gift was resilience. Its shadow is a life arranged around never needing anything, which feels like strength and works like a prison."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "m08",
+      "title": {
+        "en": "Nerve that loosens the ropes"
+      },
+      "keywords": {
+        "en": [
+          "Helplessness giving way",
+          "Courage after confinement",
+          "The blindfold comes off",
+          "Gentle self-rescue"
+        ]
+      },
+      "summary": {
+        "en": "You have felt trapped for a while: in a contract, in debt, in a family role that leaves no room for you. The sense of being caught was partly real and partly a belief. Strength arrives quietly, as the nerve to make one call, cut one tie or ask one question, and the walls start to give."
+      },
+      "negative": {
+        "en": "The first freedom can make you lash out at whoever you blame for the cage. Anger released all at once burns bridges you will need later."
+      },
+      "advice": {
+        "en": "Pick the smallest binding you can cut and cut it today: cancel the subscription, make the appointment, send the email you have drafted."
+      },
+      "reversed": {
+        "first": {
+          "en": "The confinement is already loosening, but you have not noticed and still act as if trapped. Look again at what has changed in the last month."
+        },
+        "second": {
+          "en": "You see the way out, but courage falters and the old helplessness pulls you back. Lean on a friend for the first step rather than waiting to feel brave."
+        },
+        "both": {
+          "en": "The trap and the low nerve are both kept private, and isolation makes them worse. Telling one person how caught you feel is already the first cut."
+        }
+      },
+      "jungian": {
+        "en": "In Jung's account the animus can appear as a harsh inner judge whose verdicts sound like facts: you cannot, you are not allowed, it is too late. In the trap that voice did most of the binding. Courage here means hearing it as one opinion, not the law. Once tamed, the same voice becomes a clear, supportive inner authority."
+      }
+    }
+  ]
+}

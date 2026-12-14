@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "pents11",
+      "title": {
+        "en": "The boss becomes a beginner"
+      },
+      "keywords": {
+        "en": [
+          "Authority starting over",
+          "Curiosity after command",
+          "A student with a title",
+          "Learning from the bottom"
+        ]
+      },
+      "summary": {
+        "en": "You are used to knowing how things work and telling others what to do. Now something new catches your interest and you have to start from nothing. You enrol in a coding course at fifty, take up pottery with people half your age, or ask your junior colleague to teach you the new software."
+      },
+      "negative": {
+        "en": "A person used to command can find being a novice humiliating. You either quit when it gets awkward or try to run the class instead of learning in it."
+      },
+      "advice": {
+        "en": "Book the first lesson and go as a learner, not an expert. Ask one question this week that shows you do not know the answer."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your sense of authority is shaky or too stiff, and the new interest becomes an escape from problems at work. Learn, but face what you are avoiding too."
+        },
+        "second": {
+          "en": "You have the means and time to study, but the curiosity stays timid or turns into false hopes. Set one modest, real goal for the new skill and work towards it."
+        },
+        "both": {
+          "en": "Confidence and curiosity are both low right now, and you stall. Pick something small to learn for its own sake, like a recipe or a route, and enjoy being bad at it."
+        }
+      },
+      "jungian": {
+        "en": "Jung called the least developed of our four mental functions the inferior function, and said it is where new life tends to come from. For a person who has led through planning and judgement, the hands-on, curious learner is that underdeveloped side. The gift is a late freshness, the pleasure of discovery after years of mastery. The shadow is the pride that would rather stop learning than look clumsy."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m04",
+      "title": {
+        "en": "The apprentice grows a backbone"
+      },
+      "keywords": {
+        "en": [
+          "A hobby becoming a business",
+          "First money, first rules",
+          "Taking yourself seriously",
+          "Curiosity given authority"
+        ]
+      },
+      "summary": {
+        "en": "It started as a fascination: the candles you made in the kitchen, the photos you edited for friends, the coding tutorials you followed at night. People start paying, and you have to take charge. You register as self-employed, set your prices, keep proper books, and learn to say no to work that does not fit."
+      },
+      "negative": {
+        "en": "A beginner who takes on authority too fast can make stiff, borrowed rules. You copy how big companies do things and lose the curiosity that made your work good."
+      },
+      "advice": {
+        "en": "Set three simple business rules, about prices, hours and payment, and stick to them for a month. Keep one project purely for learning."
+      },
+      "reversed": {
+        "first": {
+          "en": "The skill is less developed than you hope, or the money is spent before it arrives. Build up the craft and savings a little before you formalise."
+        },
+        "second": {
+          "en": "The talent is real, but you avoid taking charge of it, letting clients set your terms. Write your prices down and send them before the next job."
+        },
+        "both": {
+          "en": "Both the learning and the organising have stalled, and the idea sits in a drawer. Make one small thing and sell or show it; a single result often restarts both."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the first half of life as the task of building a strong ego, able to work, earn and stand on its own. A curious apprentice who now takes responsibility is doing that work. The gift is a self-respect earned through real skill and real decisions. The shadow is immaturity hiding behind a title: wanting the authority without the patient work that should come with it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords12",
+    "pents10"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords12",
+      "second": "pents10",
+      "title": {
+        "en": "A rebel at the family table"
+      },
+      "keywords": {
+        "en": [
+          "Breaking with tradition",
+          "A family business",
+          "A bold proposal",
+          "Finding common ground"
+        ]
+      },
+      "summary": {
+        "en": "Your family has farmed dairy cattle in the same Cumbrian valley for five generations, and at twenty-six you announce at Sunday dinner that you want to turn the top fields into a solar farm. Your grandmother leaves the table. Your father says nothing for a week, then asks you to walk the fields with him and show him exactly where the panels would go."
+      },
+      "negative": {
+        "en": "Charging at a family tradition can make every disagreement a battle about loyalty, and a good idea can be lost in the fight over who belongs."
+      },
+      "advice": {
+        "en": "Walk the fields with your father, listen to what the land means to him, and adjust the plan so that some of the herd stays."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your rebellion was less about the panels than about being heard; no one ever asked what you wanted. Say that directly."
+        },
+        "second": {
+          "en": "The family accepts the plan but your grandmother stops speaking to you. Visit her alone and ask about the farm's history."
+        },
+        "both": {
+          "en": "The idea fades and nothing changes, and the farm's debts keep growing. Bring the figures to the next family meeting."
+        }
+      },
+      "jungian": {
+        "en": "Every family carries something like a shared unconscious, built from generations of habit, loyalty and unspoken rules about the land. The young rebel who charges at it is often its renewal rather than its enemy. Walking the fields with your father is the meeting of the two: tradition showing you what it protects, and you showing it how it might survive another five generations."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "swords12",
+      "title": {
+        "en": "Legacy pushed into action"
+      },
+      "keywords": {
+        "en": [
+          "Inherited wealth",
+          "Comfortable expectations",
+          "A call to act",
+          "Using what you were given"
+        ]
+      },
+      "summary": {
+        "en": "You grew up comfortable, the family trust paying your rent and your parents' friends offering you jobs. At thirty-two, when a friend's small bookshop is evicted to make way for luxury flats, you are angry in a way you have never been. Within a month you use part of the trust to buy the freehold of a shop on the next street and offer your friend a peppercorn rent."
+      },
+      "negative": {
+        "en": "Using family money on impulse can turn generosity into a power play, and your friend may feel more like a project than a partner."
+      },
+      "advice": {
+        "en": "Draw up a fair lease with your friend as an equal, and talk to your parents about why you used the trust this way."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your anger was less new than it feels; you have felt uneasy about your comfort for years. Look at where that comes from."
+        },
+        "second": {
+          "en": "The rush fades and you become a cautious landlord, checking the shop's takings and worrying about the roof. Go back to the reason you bought it, and talk to your friend about that."
+        },
+        "both": {
+          "en": "You feel the anger but do nothing, and the bookshop closes for good. Talk to your friend about what would help now."
+        }
+      },
+      "jungian": {
+        "en": "Inherited comfort can keep the psyche young and untested, shielded from the conflicts that shape a person. The eviction wakes a fiercer part of you, the one ready to fight for something. Using the family's wealth consciously, as a tool rather than a cushion, turns the legacy from something you were given into something you choose."
+      }
+    }
+  ]
+}

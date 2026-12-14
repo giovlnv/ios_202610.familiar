@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords05",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords05",
+      "second": "swords09",
+      "title": {
+        "en": "A cruel word, replayed at night"
+      },
+      "keywords": {
+        "en": [
+          "Winning a fight",
+          "Words that cut",
+          "Lying awake",
+          "Guilt in the dark"
+        ]
+      },
+      "summary": {
+        "en": "Your teenage daughter pushed back about her curfew, and you won the argument with a sentence you would give anything to take back. She went to her room, the house went quiet, and at three in the morning you are replaying it, word by word. The victory has become a weight you carry into the night."
+      },
+      "negative": {
+        "en": "Replaying the moment can become its own punishment, and it does nothing for your daughter. Guilt that stays in the dark does not repair anything."
+      },
+      "advice": {
+        "en": "In the morning, tell her plainly that what you said was wrong and unkind, and that the curfew still stands but the words do not."
+      },
+      "reversed": {
+        "first": {
+          "en": "The argument was not entirely your fault; she was cruel too. Say so later, calmly, but apologise for your part first."
+        },
+        "second": {
+          "en": "You apologise in daylight but cannot let it go, and the nights stay heavy. Write down what you said and what you wish you had said, then put the paper away."
+        },
+        "both": {
+          "en": "The unkind sentence hangs in the house for days, unmentioned by either of you. Knock on her door tomorrow evening and start with one honest line."
+        }
+      },
+      "jungian": {
+        "en": "The shadow, the part of us we would rather not see, often speaks in the heat of a fight and then haunts us after. The night replay is the psyche refusing to let you ignore it. Apologising in daylight is how you take responsibility instead of drowning in guilt."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "swords05",
+      "title": {
+        "en": "Night suspicion, then the accusation"
+      },
+      "keywords": {
+        "en": [
+          "Sleepless suspicion",
+          "Doubting a partner",
+          "A public accusation",
+          "A fight you regret"
+        ]
+      },
+      "summary": {
+        "en": "For weeks you have lain awake suspecting your business partner of moving money out of the shared account of your bridal shop. One Monday you confront her in front of the staff, and she shows you the receipts: it was a supplier refund. You were wrong, and the fight has done damage you cannot undo with an apology."
+      },
+      "negative": {
+        "en": "Suspicion acted on in public can cost you more than the money ever would. If you defend yourself instead of owning the mistake, the partnership may not recover."
+      },
+      "advice": {
+        "en": "Apologise to your partner in private and then to the staff, and agree a simple way to raise money questions together in future."
+      },
+      "reversed": {
+        "first": {
+          "en": "The suspicion was not baseless; the accounts were confusing. Ask for a clearer system, but apologise for the way you raised it."
+        },
+        "second": {
+          "en": "You avoid the confrontation and keep suspecting her silently, which eats at you. Ask one plain question about the account, in private, this week."
+        },
+        "both": {
+          "en": "Suspicion stays private and so does the money question, while the shop carries on in a strained hush. Look at the statements together over coffee, and say what has been keeping you awake."
+        }
+      },
+      "jungian": {
+        "en": "Suspicion that grows at night often feeds on projection, putting onto another person a fear that is partly our own, here your own worry about money slipping away. The public accusation is that fear acting before you have checked the facts. Owning the mistake openly is how trust begins to come back."
+      }
+    }
+  ]
+}

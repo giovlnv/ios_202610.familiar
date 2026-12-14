@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "pents04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "pents04",
+      "title": {
+        "en": "What you make, you keep"
+      },
+      "keywords": {
+        "en": [
+          "Earnings held tight",
+          "Skill turned into security",
+          "Locking in the gains",
+          "Will becoming control"
+        ]
+      },
+      "summary": {
+        "en": "You put your skill to work and it pays. Then the focus shifts to holding on. The freelancer gets a retainer and stops looking for new clients; the inventor keeps the method secret; the person who finally earns well checks the bank balance every night."
+      },
+      "negative": {
+        "en": "Holding on can choke what you built. If you refuse to spend, share or adapt, the skill that earned it stops growing."
+      },
+      "advice": {
+        "en": "Set aside a sensible safety margin, then spend a part of the rest on learning or on others. Let money move."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your will is blocked or misused, and holding on becomes a substitute for doing. Look at what you are guarding and why."
+        },
+        "second": {
+          "en": "You earn well, but you cannot keep it: money slips through or gets given away. Make a simple budget and stick to it for a month."
+        },
+        "both": {
+          "en": "The drive and the grip are both loose, and you neither make nor keep much. Start with one small saving habit and one small new effort."
+        }
+      },
+      "jungian": {
+        "en": "A complex, in Jung's sense, is a knot of feeling and memory that acts on its own. A money complex can grip someone who finally earns well, often rooted in an old fear of having nothing. The gift is security honestly built. The shadow is a life organised around guarding the gains, where the maker becomes the guard."
+      }
+    },
+    {
+      "first": "pents04",
+      "second": "m01",
+      "title": {
+        "en": "Security that frees your hands"
+      },
+      "keywords": {
+        "en": [
+          "Savings as a launch pad",
+          "Safety enabling risk",
+          "The grip loosens",
+          "Using what you held"
+        ]
+      },
+      "summary": {
+        "en": "You have held on tight for a long time: a steady job, money saved, a careful routine. That security now becomes a base for action. You use the savings to fund the course or the shop, or you finally take a risk because the floor is solid beneath you."
+      },
+      "negative": {
+        "en": "Fear of losing what you have can make the new effort timid. You start the project but keep one foot so firmly in safety that it never gets going."
+      },
+      "advice": {
+        "en": "Decide how much you are willing to risk, then commit that amount fully. Keep the rest safe and stop checking it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The security was always shaky or rigid, and the new action is a reaction to fear. Look at what you are really trying to protect."
+        },
+        "second": {
+          "en": "You feel secure, but the will to act does not come. Ask what you are saving for, and whether now is the time."
+        },
+        "both": {
+          "en": "Both the grip and the drive are loose, and resources drift without a plan. Sit down with your finances and name one thing worth investing in."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the way the psyche channels raw drive into culture as canalisation, like a river led into a mill race. Here a careful, saving temperament turns that stored drive into a deliberate act. The gift is change built on solid ground. The shadow is a dam that never opens, where all that holding only ever feeds the fear of loss."
+      }
+    }
+  ]
+}

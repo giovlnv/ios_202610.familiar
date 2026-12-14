@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "wands01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "wands01",
+      "title": {
+        "en": "Quiet that strikes a spark"
+      },
+      "keywords": {
+        "en": [
+          "A new drive after reflection",
+          "Purpose catching fire",
+          "Starting from a clear place",
+          "The idea that would not wait"
+        ]
+      },
+      "summary": {
+        "en": "You have been quiet for a while, after a burnout or simply a slow winter, not chasing anything. Out of that stillness a fresh urge rises: to start running, to write the book, to open the small bakery you used to joke about. Because it grew in the quiet, the new desire feels truly yours, and you are eager to begin."
+      },
+      "negative": {
+        "en": "A spark born in solitude can flare and fade if you keep it secret. You plan alone, burning with enthusiasm, and never test the idea against the real world."
+      },
+      "advice": {
+        "en": "Take one concrete step this week, buy the shoes, write the first page, make the call, and tell one person what you have started."
+      },
+      "reversed": {
+        "first": {
+          "en": "The quiet never came, so the new urge arrives as restless agitation. Give it a few calm days to see whether it is a real calling or just a need to escape."
+        },
+        "second": {
+          "en": "You know what you want to start, but the drive keeps fizzling out after a day or two. Pick the smallest possible beginning and repeat it daily."
+        },
+        "both": {
+          "en": "You avoid both stillness and starting, and life feels flat. Do one thing purely because it excites you, however small, and notice what wakes up."
+        }
+      },
+      "jungian": {
+        "en": "Jung used libido for the life drive in general, and after a long fallow time it often returns with a rush. Here the inward season gives way to a new beginning that feels like your own. The gift is fresh vitality with direction. The shadow is impatience, where the first heat of enthusiasm is mistaken for a lasting commitment."
+      }
+    },
+    {
+      "first": "wands01",
+      "second": "m09",
+      "title": {
+        "en": "A burst of fire, then reflection"
+      },
+      "keywords": {
+        "en": [
+          "Enthusiasm needing direction",
+          "Starting fast, then pausing",
+          "The spark asks a question",
+          "Passion looking for purpose"
+        ]
+      },
+      "summary": {
+        "en": "Something lights you up suddenly: a new love, a business idea, a sport you take up with passion. For weeks you throw yourself into it. Then the first excitement settles, and you feel the need to step back and ask what this fire is really for and whether it fits the life you want."
+      },
+      "negative": {
+        "en": "Reflection can put the fire out. You think so carefully about the new thing that the joy drains away, and you abandon it before giving it a fair chance."
+      },
+      "advice": {
+        "en": "Keep doing the new thing at a steady pace, and set aside one quiet evening to write down what draws you to it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark was weak or borrowed from someone else, and you withdraw when it fades. That is useful information; let it guide your next choice."
+        },
+        "second": {
+          "en": "You are full of fire but will not stop to think, and you burn through time and money fast. Take one quiet weekend before the next big step."
+        },
+        "both": {
+          "en": "The spark has gone and you avoid thinking about why. Return to something that used to excite you, without pressure, and see if it warms up again."
+        }
+      },
+      "jungian": {
+        "en": "Bursts of passion often come from the unconscious, carrying a wish the ego has not yet named. Stepping back lets you see what the fire is really about, perhaps a longing for freedom rather than for the specific project. What you gain is direction for your passion. What you risk is thinking it to death."
+      }
+    }
+  ]
+}

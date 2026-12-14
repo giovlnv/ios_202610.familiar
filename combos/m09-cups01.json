@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "cups01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "cups01",
+      "title": {
+        "en": "Solitude that fills the cup"
+      },
+      "keywords": {
+        "en": [
+          "Alone, then overflowing",
+          "Feeling found in quiet",
+          "Love after a long pause",
+          "A heart refilled"
+        ]
+      },
+      "summary": {
+        "en": "You have spent time on your own on purpose: a year without dating after the break-up, or long walks instead of busy weekends. In that quiet, feeling comes back. Something opens, a new love, a rush of tenderness towards an old friend, or simply the ability to cry and laugh freely again."
+      },
+      "negative": {
+        "en": "Solitude can become a habit you are reluctant to break. When the feeling arrives, you analyse it from a distance instead of letting it in, and the moment passes."
+      },
+      "advice": {
+        "en": "When warmth comes, say yes to it once without explaining it to yourself first. Accept the invitation, or tell someone you love them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The withdrawal was more hiding than searching, and the feeling that arrives catches you unprepared. Let it in anyway; it does not require you to have everything sorted."
+        },
+        "second": {
+          "en": "The time alone has done its work, but the heart stays cautious. Feeling trickles rather than flows, and you hold back to stay safe."
+        },
+        "both": {
+          "en": "You are cut off from people and from your own feelings at once, and life feels flat. One meeting with someone who knows you well can start things moving again."
+        }
+      },
+      "jungian": {
+        "en": "Introversion, for Jung, was interest turning inwards, towards the inner world rather than people and events. A long inward season is not a waste: it fills a reservoir. Here the gift is a feeling life that returns fresher and more honest. The shadow is staying inside so long that the first real feeling seems a threat to your hard-won calm."
+      }
+    },
+    {
+      "first": "cups01",
+      "second": "m09",
+      "title": {
+        "en": "A full heart seeks the quiet"
+      },
+      "keywords": {
+        "en": [
+          "Overflowing, then withdrawing",
+          "Love needing understanding",
+          "A new parent's inward turn",
+          "Making sense of the feeling"
+        ]
+      },
+      "summary": {
+        "en": "A great feeling arrives first: a new baby, a sudden love, or a moment at a funeral where grief opened into something tender. It is more than daily life can hold. You withdraw to understand it, saying no to parties and long calls, and spending evenings quietly working out what has changed in you."
+      },
+      "negative": {
+        "en": "You turn away from the very people who share the feeling. A partner or friend feels shut out, and the love that started it all goes cold in the silence."
+      },
+      "advice": {
+        "en": "Take the quiet you need, but say so out loud. Tell the people close to you that you are retreating for a while, and why."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling was weaker or less true than it seemed, and the withdrawal is partly disappointment. Use the time to ask what you really hoped for."
+        },
+        "second": {
+          "en": "The feeling is real, but you will not step back to understand it. You rush from one emotional high to the next and learn little from any of them."
+        },
+        "both": {
+          "en": "Feeling and reflection are both shut down, and you go through the days on autopilot. A notebook, a slow walk or ten minutes of silence will start the thaw."
+        }
+      },
+      "jungian": {
+        "en": "Jung's wise old man is the inner figure who knows how to wait and reflect, the part that asks what an experience means. After a rush of feeling, that figure shows up as a need to sit alone and think it over. The gift is love that becomes understanding. The shadow is using wisdom to keep feeling at a safe distance."
+      }
+    }
+  ]
+}

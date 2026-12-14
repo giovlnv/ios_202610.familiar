@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m02",
+    "pents13"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m02",
+      "second": "pents13",
+      "title": {
+        "en": "Inner knowing, outer care"
+      },
+      "keywords": {
+        "en": [
+          "Intuition grounding itself",
+          "Listening before tending",
+          "Trusting the quiet voice",
+          "Making the hidden visible"
+        ]
+      },
+      "summary": {
+        "en": "You feel a quiet pull towards a change, but the details are still hidden. Instead of rushing into action, you let the feeling settle until it points to a practical step. The result is a home that feels right, a garden you finally plant, or a budget that matches your actual values."
+      },
+      "negative": {
+        "en": "You stay inside your head too long, hoping the feeling will spell itself out. The garden stays a plan while the weeds grow, and intuition becomes a reason to do nothing."
+      },
+      "advice": {
+        "en": "Let the feeling guide your next chore: if the gut says 'stay', clean the house; if it says 'go', book the ticket. Move the body to match the mind."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inner voice is muffled, so the practical work feels empty. You tend the house out of habit rather than love; check whether you are following a feeling or a script."
+        },
+        "second": {
+          "en": "The intuition is strong, but the practical side is shaky. You get the message but lack the resources or confidence to act; wait for the ground to firm up before you step."
+        },
+        "both": {
+          "en": "The signal is weak and the footing is soft. You feel unsure of yourself and unsure of the way forward; take a small, physical step to see if the path appears."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw instinct and archetype as two ends of one range, body at one end and image at the other. A quiet inner pull finding its way into cooking, gardening and budgets is that range made whole. The gift is a daily life that feels meaningful in the hands. The shadow is caring for everything practical while ignoring the feeling that started it."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "m02",
+      "title": {
+        "en": "A locked room, a warm house"
+      },
+      "keywords": {
+        "en": [
+          "A caring life, a private core",
+          "Security with a hidden side",
+          "Nurturing the unseen",
+          "Needs kept behind a smile"
+        ]
+      },
+      "summary": {
+        "en": "You have built a warm, stable life: meals on the table, bills paid, everyone looked after. Underneath the routine something personal and unspoken is growing, a longing, a doubt, a talent you never mention. The house has one room you keep locked, and only you know what lives behind its door."
+      },
+      "negative": {
+        "en": "The comfort becomes a wall. You hide your own needs and fears behind a tidy home and a smile, so nobody sees the loneliness or the doubt."
+      },
+      "advice": {
+        "en": "Keep a small part of your life strictly for yourself. Write in a diary, sit in silence, or keep a hobby that no one else needs to understand."
+      },
+      "reversed": {
+        "first": {
+          "en": "The stability is shaky, and the inner world is the only thing holding you together. You withdraw into yourself because the outside world feels too demanding; trust that the inner resource is enough for now."
+        },
+        "second": {
+          "en": "The practical life is secure, but the inner life is blocked or forgotten. You have forgotten to look inside; take an evening to sit quietly and remember who you are when no one is watching."
+        },
+        "both": {
+          "en": "Both the outer world and the inner world feel disconnected. The routine continues, but it lacks meaning; you need to find a private practice that reconnects you to your own depth."
+        }
+      },
+      "jungian": {
+        "en": "Jung thought a well-kept secret can protect individuality, a private core the collective cannot reach, as long as it does not cut you off. The capable carer who keeps one inner room for herself is guarding that core. The gift is a self that is not entirely given away. The shadow is a loneliness that comes from never letting anyone in."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "wands12",
+      "title": {
+        "en": "A plan that rides out"
+      },
+      "keywords": {
+        "en": [
+          "Prepared, then off",
+          "Confidence on the move",
+          "A pitch delivered with flair",
+          "Aim before the gallop"
+        ]
+      },
+      "summary": {
+        "en": "You have a clear plan and the means to carry it out, so you go. The idea becomes a bold trip, a sales pitch delivered with total confidence, or a band finally booking its first tour. Because you prepared first, the momentum strikes its target instead of scattering."
+      },
+      "negative": {
+        "en": "Charm becomes a shortcut. You push through a task that needs patience with a slick performance, and the heavy lifting is left for someone else to finish."
+      },
+      "advice": {
+        "en": "Check your aim before you set off. Make sure the speed you are building matches the goal you actually want to reach."
+      },
+      "reversed": {
+        "first": {
+          "en": "The urge to start is there, but the preparation is missing. You launch with flair and without the real tools to finish, so the project stalls halfway."
+        },
+        "second": {
+          "en": "The plan is sound, but haste takes over in the doing. You skip the details, and what starts with a bang ends in a mess or a quarrel."
+        },
+        "both": {
+          "en": "The will is stuck and the action is shallow, so you pace about, ready to go but not moving. Do one concrete thing in the next hour, however small, to break the standstill."
+        }
+      },
+      "jungian": {
+        "en": "Jung warned of inflation: the ego swelling up when it identifies with a power larger than itself. A well-made plan plus a rush of confidence can make you feel unstoppable, and that is when you stop listening. The gift is courage to act on what you know. The shadow is believing your own pitch and riding past every warning sign."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m01",
+      "title": {
+        "en": "Haste learns to craft"
+      },
+      "keywords": {
+        "en": [
+          "Restlessness given a vessel",
+          "Impulse checked by skill",
+          "Haste meeting method",
+          "From rush to result"
+        ]
+      },
+      "summary": {
+        "en": "You are already moving fast, probably too fast, with a restless urge to change something. Then you stop and gather your tools: the messy idea gets a structure, the impulse purchase is checked against a budget, the move abroad gets an actual plan. A rush becomes a real piece of work."
+      },
+      "negative": {
+        "en": "The thrill of the start tempts you to skip the practical steps. You treat the skill as obvious, rush the details, and find the foundation weak when the pressure comes."
+      },
+      "advice": {
+        "en": "Pause and look at what you actually hold in your hands. Use the tools you have to shape the drive you already feel, rather than waiting for more momentum."
+      },
+      "reversed": {
+        "first": {
+          "en": "The restlessness is held back by fear or hesitation, so you never quite set off. It is a pause, not a failure; let the urge settle before you act on it."
+        },
+        "second": {
+          "en": "You slow down, but the focus is weak. The practical steps are taken without the fire that drove them, and overthinking the details smothers the original excitement."
+        },
+        "both": {
+          "en": "Restlessness and half-formed plans feed each other, and nothing gets made. Do one simple physical task, such as clearing the desk or packing one box, to bring body and plan back together."
+        }
+      },
+      "jungian": {
+        "en": "Jung described four functions of consciousness, and here intuition, the sense for possibilities, races ahead while sensation, attention to the concrete and practical, has to catch up. The gift is the moment the two meet: the wild idea gets measurements and a budget. The shadow is intuition refusing to slow down, so every fact feels like an insult to the dream."
+      }
+    }
+  ]
+}

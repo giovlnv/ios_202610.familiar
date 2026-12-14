@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "wands12",
+      "title": {
+        "en": "Luck meets the restless rider"
+      },
+      "keywords": {
+        "en": [
+          "Opportunity demanding speed",
+          "Fate that requires action",
+          "A sudden opening",
+          "Turning chance into motion"
+        ]
+      },
+      "summary": {
+        "en": "Things turn and an opportunity lands in your lap, but it will not wait. A job offer in a city you have never visited needs an answer by Friday, or a band needs a stand-in for a tour that leaves tomorrow. Fortune opens the door, and you run through it with all the fire you have before it swings shut."
+      },
+      "negative": {
+        "en": "You act on impulse without checking where the road goes. The enthusiasm is high, but the pace might be too fast for solid ground, and the venture crashes."
+      },
+      "advice": {
+        "en": "Say yes fast, but pack properly. Make the call and sign the paper, then check the details on the way."
+      },
+      "reversed": {
+        "first": {
+          "en": "Luck turns the wrong way, or you hesitate, and the chance slips past while you are still saddling up."
+        },
+        "second": {
+          "en": "You move at once, but your haste runs ahead of the chance: you burn bridges, overpromise, or leave before the plan is clear. Slow down by half."
+        },
+        "both": {
+          "en": "The cycle stalls and your actions scatter; you feel restless but cannot find the right move. Choose one direction and give it a month before you change course."
+        }
+      },
+      "jungian": {
+        "en": "The Self has its own timing, and the hot-blooded part of the ego wants to match it at a gallop. When the two line up, it feels like riding a wave. The gift is courage in the moment. The shadow is hot-headedness, mistaking speed for direction and leaving half-built plans behind in every town."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m10",
+      "title": {
+        "en": "Setting off sets things turning"
+      },
+      "keywords": {
+        "en": [
+          "Willpower shifting fate",
+          "Action creating the turn",
+          "Breaking the cycle",
+          "Riding the wheel's crest"
+        ]
+      },
+      "summary": {
+        "en": "Restlessness comes first: you are tired of drifting, so you set off. You hand in your notice, pack the car, start the business you kept talking about. The leap throws you into a new cycle with ups and downs you could not have planned, and you learn quickly whether your fire was purpose or escape."
+      },
+      "negative": {
+        "en": "Your own impatience can pass for a sign from fate. Things do change, but it is your restlessness driving them, and you keep moving to avoid staying anywhere."
+      },
+      "advice": {
+        "en": "Pick the one area of life that has drifted longest and move. Make one bold choice this week, and plan the second step before you take the first."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your drive is scattered, and the situation continues as it was. You feel restless, but your actions do not create the change you want."
+        },
+        "second": {
+          "en": "You make your move, and the cycle shifts, but the result is unexpected. The change brings a new phase you did not plan for; adapt to the new rhythm rather than resisting it."
+        },
+        "both": {
+          "en": "Your action is blocked and the cycle feels heavy. Rest and gather your strength before you try to steer again."
+        }
+      },
+      "jungian": {
+        "en": "The urge to set off is the hero's call, the ego leaving a stale situation to find something truer. Jung also noticed the shadow of that call: flight disguised as a quest. The gift is the nerve to move. The shadow is a life of departures, where each new cycle is begun to escape the last."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "pents03",
+      "title": {
+        "en": "Invited onto the team"
+      },
+      "keywords": {
+        "en": [
+          "Disengagement",
+          "Collaboration",
+          "Being asked",
+          "Rekindled interest"
+        ]
+      },
+      "summary": {
+        "en": "You have been coasting at the architecture practice for a year, doing the drawings you are given and leaving at half past five. Then the senior partner asks you to join the small team designing a new library for a market town, working with a landscape architect and a group of local residents. You nearly say you are too busy."
+      },
+      "negative": {
+        "en": "Disengagement can make you refuse the very work that would bring you back to life. If you join reluctantly and hold back, the team will feel it and stop asking for your ideas."
+      },
+      "advice": {
+        "en": "Say yes, and go to the first residents' meeting with one honest question of your own rather than a ready-made plan."
+      },
+      "reversed": {
+        "first": {
+          "en": "The coasting has been a quiet protest about being overlooked. Notice that being asked now is the recognition you wanted."
+        },
+        "second": {
+          "en": "The team is lively but chaotic, with too many voices and no clear lead. Offer to keep the drawings and decisions in one place."
+        },
+        "both": {
+          "en": "You turn down the project and keep coasting, and someone else's name goes on the library. Ask to join the next team before the old habit sets in."
+        }
+      },
+      "jungian": {
+        "en": "Apathy can be the psyche's answer to work that has no meaning beyond the task. Being invited into a shared creation, with real people who will use the building, offers that meaning back. Jung valued work that connects the individual to the community, because the psyche comes alive when it serves something larger than its own routine."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "cups04",
+      "title": {
+        "en": "Skilled, respected and bored"
+      },
+      "keywords": {
+        "en": [
+          "Craft",
+          "Routine",
+          "Stagnation",
+          "Seeking challenge"
+        ]
+      },
+      "summary": {
+        "en": "You are the senior joiner in a family firm that fits kitchens across Hertfordshire, and the others look to you for every awkward corner. After twenty years, though, every kitchen feels the same. When a customer asks whether you would build a curved staircase, a job you have never done, you feel a flicker of interest for the first time in months."
+      },
+      "negative": {
+        "en": "Mastery can turn into monotony. If you keep turning down unusual jobs to stay safe, your skill will stay sharp but your interest may dull completely."
+      },
+      "advice": {
+        "en": "Take on the staircase, even if it means asking an older joiner for advice, and let the challenge refresh your craft."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your boredom has made you short with the apprentices, and the workshop feels it. Share the unusual job with one of them."
+        },
+        "second": {
+          "en": "The staircase is exciting but risky, and you worry about getting it wrong in front of the team. Make a scale model first."
+        },
+        "both": {
+          "en": "You refuse the staircase and settle into another year of identical kitchens. Look for one new technique to learn this winter."
+        }
+      },
+      "jungian": {
+        "en": "Skill that is no longer stretched can harden into routine, and the psyche registers this as boredom. Development, for Jung, is lifelong; even a master needs a new problem to keep the craft alive. The curved staircase is that problem, inviting the joiner back into the state of learning."
+      }
+    }
+  ]
+}

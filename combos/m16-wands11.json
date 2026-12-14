@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "wands11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "wands11",
+      "title": {
+        "en": "A message from the ruins"
+      },
+      "keywords": {
+        "en": [
+          "News after the break",
+          "Curiosity in the wreckage",
+          "Fresh start, young heart",
+          "The first idea after loss"
+        ]
+      },
+      "summary": {
+        "en": "The thing you counted on falls away, a scholarship withdrawn, a band split, a relationship ended. In the quiet after, a small new interest arrives: a flyer for a class, a message from someone you had forgotten, a sudden urge to learn the guitar. It is modest, but it is yours, and it points the way out."
+      },
+      "negative": {
+        "en": "The new interest can be dropped as fast as it came. Without the old structure to hold you, you chase each fresh idea for a week and then move on."
+      },
+      "advice": {
+        "en": "Follow up the first new idea that excites you after the loss. Commit to it for a month before judging whether it is the right one."
+      },
+      "reversed": {
+        "first": {
+          "en": "The loss is private, and the new message arrives quietly too. Listen for it: it may be a thought that surprises you, not an outside event."
+        },
+        "second": {
+          "en": "The collapse clears the ground, but the new enthusiasm is slow to come. You feel flat. Give yourself small, low-stakes things to try until something sparks."
+        },
+        "both": {
+          "en": "The break is muted and the new idea is faint. Spend time with someone younger or newer to things; their curiosity can rekindle yours."
+        }
+      },
+      "jungian": {
+        "en": "After a fall the psyche often sends a young figure, the divine child of Jung's writing, carrying new possibility. In a life, this looks like the unexpected hobby or the fresh friendship. Its gift is renewal through play. Its shadow is a restlessness that never settles long enough to grow."
+      }
+    },
+    {
+      "first": "wands11",
+      "second": "m16",
+      "title": {
+        "en": "Eagerness that topples the routine"
+      },
+      "keywords": {
+        "en": [
+          "New idea, old life cracks",
+          "Youthful push for change",
+          "Too big to stay contained",
+          "The news that changes things"
+        ]
+      },
+      "summary": {
+        "en": "A new idea, a new love, a message about an opportunity abroad stirs you up. The enthusiasm grows faster than your life can accommodate, and something has to give: you quit the course, end the lease, tell your parents you are changing plans. The upheaval follows straight from wanting more than the old shape allowed."
+      },
+      "negative": {
+        "en": "Youthful excitement can break things that cannot be mended. You tear up commitments before testing whether the new idea will last."
+      },
+      "advice": {
+        "en": "Share the exciting news with one sensible person before acting. Let them ask awkward questions, and answer them honestly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The enthusiasm is bottled up, so the pressure builds until it bursts out in a sudden, poorly timed decision. Letting it out earlier, in small ways, is safer."
+        },
+        "second": {
+          "en": "The new idea is strong, and the disruption it causes stays mostly internal. You feel the old life cracking while it still looks intact."
+        },
+        "both": {
+          "en": "The excitement is muted and the upheaval held off. Keep the idea alive in a notebook; there will be a better time to act on it."
+        }
+      },
+      "jungian": {
+        "en": "The puer, Jung's eternal youth, brings the gift of fresh beginnings and the danger of never staying with anything. Here the youthful urge breaks an old structure. The person must decide whether to build on the ruins or simply to move on to the next excitement."
+      }
+    }
+  ]
+}

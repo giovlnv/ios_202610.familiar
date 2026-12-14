@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "cups03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "cups03",
+      "title": {
+        "en": "Coming back to the table"
+      },
+      "keywords": {
+        "en": [
+          "Return from solitude",
+          "Friends after the quiet",
+          "Wisdom shared in company",
+          "A welcome reunion"
+        ]
+      },
+      "summary": {
+        "en": "You have been away from the crowd for a while, after a bereavement or months of focused study. Now you come back. A school reunion, a friend's wedding or a Sunday lunch puts you among people again, and you find you bring something new: you are calmer, and the one others seek out for a real talk."
+      },
+      "negative": {
+        "en": "After solitude the noise can be too much. You sit at the edge of the party judging the small talk, and leave early feeling more alone than before."
+      },
+      "advice": {
+        "en": "Accept one invitation this week and stay at least two hours. Talk properly with one person rather than trying to keep up with everyone."
+      },
+      "reversed": {
+        "first": {
+          "en": "The withdrawal was lonely rather than chosen, and returning feels awkward. Go anyway; old friends usually forgive the silence more easily than you expect."
+        },
+        "second": {
+          "en": "You return, but the celebration falls flat or the group has moved on. It is a sign to find the people who fit who you are now."
+        },
+        "both": {
+          "en": "You are not alone in a useful way and not with others either, and the days blur. Ring one old friend; a single good conversation can do what a party cannot."
+        }
+      },
+      "jungian": {
+        "en": "Jung distinguished the individual from the collective, the shared customs and moods of a group. The time alone has made you more of an individual, and now you rejoin the collective without dissolving into it. The gift is belonging with your own voice. The shadow is a quiet superiority, treating the group's simple joys as beneath you."
+      }
+    },
+    {
+      "first": "cups03",
+      "second": "m09",
+      "title": {
+        "en": "Leaving the party early"
+      },
+      "keywords": {
+        "en": [
+          "Belonging that grows too loud",
+          "Stepping out of the circle",
+          "Your own path after the group",
+          "Quiet after the celebrations"
+        ]
+      },
+      "summary": {
+        "en": "Life has been full of company: a tight group of friends, a summer of weddings, a band that rehearses three nights a week. Lately you feel lost in the crowd, laughing at jokes that are not yours. The direction is to step back for a while and find out what you think and want when nobody else is in the room."
+      },
+      "negative": {
+        "en": "The group can take your withdrawal personally, and guilt tempts you to drop the plan. Or you vanish without a word and lose friendships you meant to keep."
+      },
+      "advice": {
+        "en": "Tell your friends you are taking some time for yourself and that it is not about them. Then spend one evening a week alone, on purpose."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fun was partly a façade, and the retreat is overdue. Step back without blaming anyone; the group gave you what it could."
+        },
+        "second": {
+          "en": "You want time alone but fear missing out, so you keep saying yes. Notice how tired you are after each night out; that is your answer."
+        },
+        "both": {
+          "en": "You have dropped the group without finding any inner direction, and loneliness sets in. Choose one reflective habit, a walk or a journal, and one friend to keep close."
+        }
+      },
+      "jungian": {
+        "en": "Jung worried about mass-mindedness, the way a person can dissolve into the opinions and moods of a group. A happy circle of friends is not a mob, but even good company can quietly do your thinking for you. Withdrawing is how you hear your own voice again. The gift is clearer values; the shadow is a lonely pride in being different."
+      }
+    }
+  ]
+}

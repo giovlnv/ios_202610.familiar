@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents01",
+    "pents12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents01",
+      "second": "pents12",
+      "title": {
+        "en": "Investing slowly and well"
+      },
+      "keywords": {
+        "en": [
+          "A lump sum",
+          "Patient planning",
+          "A long horizon",
+          "Building steadily"
+        ]
+      },
+      "summary": {
+        "en": "After selling your late father's narrow terraced house, you have forty thousand pounds and no clear idea. A friend recommends fast crypto trading; your old maths teacher recommends patience. You sit with an independent adviser for three sessions and set up a plain index fund with monthly reviews."
+      },
+      "negative": {
+        "en": "Patience can become paralysis: you review and review and never let the plan run, moving the money every time the news frightens you."
+      },
+      "advice": {
+        "en": "Set the plan, check it twice a year and no more, and leave the money to grow."
+      },
+      "reversed": {
+        "first": {
+          "en": "The sum is smaller than you think after fees and tax; check the real figure before planning."
+        },
+        "second": {
+          "en": "You chase a faster return after a dull year and lose some of it. Go back to the original plan."
+        },
+        "both": {
+          "en": "You never invest at all, leaving it in a current account losing value. Book the adviser meeting you keep postponing."
+        }
+      },
+      "jungian": {
+        "en": "Sensation is the function that trusts what can be measured and touched, and it is often underrated beside quick intuition. Your friend's crypto advice speaks to intuition's love of the leap. Choosing the adviser's slow plan uses sensation well with a sudden gift: it keeps the house money from becoming a fantasy and lets it turn, year by year, into something solid you can stand on."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "pents01",
+      "title": {
+        "en": "Methodical work meets an opening"
+      },
+      "keywords": {
+        "en": [
+          "Patient preparation",
+          "Years of routine",
+          "A sudden chance",
+          "Ready when it came"
+        ]
+      },
+      "summary": {
+        "en": "For six years you have trained as a part-time lifeboat volunteer, never missing a Tuesday drill. This winter the coxswain retires, and the station asks whether you will train for the post. The salary is small, but it is the role you have quietly wanted since you joined."
+      },
+      "negative": {
+        "en": "A long apprenticeship can make you doubt your readiness, so you refuse the post out of modesty and let someone less prepared take it."
+      },
+      "advice": {
+        "en": "Say yes, and ask the retiring coxswain to spend three shifts with you before he goes."
+      },
+      "reversed": {
+        "first": {
+          "en": "The opening is less certain than it sounds; the regional board still has to approve it. Prepare without counting on it."
+        },
+        "second": {
+          "en": "You accept but keep drilling as if nothing had changed. Start making the small decisions that are now yours."
+        },
+        "both": {
+          "en": "You hesitate so long that the station starts asking someone else. Give the coxswain your answer by the end of the week, whatever it is."
+        }
+      },
+      "jungian": {
+        "en": "Steady work done unseen builds a kind of readiness that the ego hardly notices until it is called on. Six years of Tuesday drills have been shaping a coxswain while you thought you were only a volunteer. The offer is the gift arriving at the moment the ground is prepared. Saying yes is how years of routine become a life's direction rather than a habit."
+      }
+    }
+  ]
+}

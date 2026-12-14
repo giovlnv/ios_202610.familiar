@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m11",
+    "swords12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "swords12",
+      "title": {
+        "en": "A fair cause, a fast charge"
+      },
+      "keywords": {
+        "en": [
+          "Justice drives action",
+          "Charging after the verdict",
+          "Decisive response",
+          "A clear cause, full speed"
+        ]
+      },
+      "summary": {
+        "en": "A fair judgement comes first: you discover your rights were violated, or you see clearly what needs fixing at work. Then you act fast, filing a complaint, launching a campaign, confronting the person directly. The cause gives you courage, and you move with conviction."
+      },
+      "negative": {
+        "en": "Charging so hard that you trample others in the name of fairness turns righteousness into recklessness."
+      },
+      "advice": {
+        "en": "Act on the cause, but pause once to check your facts and your tone. Speed is useful, precision more so."
+      },
+      "reversed": {
+        "first": {
+          "en": "The cause is unclear or biased, so the charge goes in the wrong direction. Check the facts first."
+        },
+        "second": {
+          "en": "The cause is fair, but the action stalls. You know what to do and hesitate; take the first step today."
+        },
+        "both": {
+          "en": "The cause feels muddy and the drive is gone. Choose one clear goal, write it down, and act on it once this week."
+        }
+      },
+      "jungian": {
+        "en": "Jung's hero archetype charges towards the dragon, but without fair judgement it can become a crusader who causes damage. Here fairness gives the hero direction. The gift is courageous action for a good cause. Overreaching, it becomes fanaticism, so convinced of being right that the means stop mattering."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "m11",
+      "title": {
+        "en": "A charge meets the ruling"
+      },
+      "keywords": {
+        "en": [
+          "Action under review",
+          "Speed checked by fairness",
+          "The crusade examined",
+          "Courage held to account"
+        ]
+      },
+      "summary": {
+        "en": "Fast action comes first: you quit in protest, send the angry email, launch the new venture without hesitation. Then a fair review arrives, consequences, feedback, a formal process. Your bold move is examined, and you learn whether it was courage or recklessness."
+      },
+      "negative": {
+        "en": "Every action gets defended instead of reflected on. You treat any criticism as an attack on your courage."
+      },
+      "advice": {
+        "en": "Listen to the feedback on your action. Keep what was brave and adjust what was rash."
+      },
+      "reversed": {
+        "first": {
+          "en": "The charge was half-hearted, so the review finds little to judge. Decide whether you are really committed."
+        },
+        "second": {
+          "en": "You acted boldly, and the verdict has not come yet. Keep your conduct clean while you wait for it."
+        },
+        "both": {
+          "en": "You stall after the charge and avoid those it hurt. Talk to one of them; their perspective often restarts things."
+        }
+      },
+      "jungian": {
+        "en": "Impulsiveness can mean the ego is being driven by an autonomous complex, a cluster of feeling that acts on its own. A fair review brings that complex into consciousness. The gift is learning to aim courage where it is needed. The shadow is rationalising reckless choices as heroism."
+      }
+    }
+  ]
+}

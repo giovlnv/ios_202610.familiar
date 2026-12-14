@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "pents08",
+      "title": {
+        "en": "Talent learning the hard part"
+      },
+      "keywords": {
+        "en": [
+          "Gift meeting practice",
+          "From flash to discipline",
+          "Daily hours at the bench",
+          "Patience with your own skill"
+        ]
+      },
+      "summary": {
+        "en": "You have a natural flair and quick ideas, and now you choose to put in the hours. The gifted cook takes a job in a strict kitchen; the self-taught guitarist starts scales every morning; the bright student commits to the long degree. Talent becomes skill through repetition and care."
+      },
+      "negative": {
+        "en": "Natural talent can make the slow part feel humiliating. You risk quitting when you stop being the best in the room."
+      },
+      "advice": {
+        "en": "Set a fixed practice time each day and keep it for a month. Measure progress weekly, not daily."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is shaky, and you hide in the routine work to avoid testing yourself. Take on one task that stretches you."
+        },
+        "second": {
+          "en": "You start the practice, but it slides into box-ticking or perfectionism. Remember what you love about the craft and let that guide the work."
+        },
+        "both": {
+          "en": "The spark and the discipline have both faded, and the work feels like a chore. Go back to the simplest exercise you enjoyed and start there."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw sacrifice as giving up a childish attitude for a fuller one. For the gifted, that means letting go of being instantly good. Here a person trades the thrill of the flash for the quiet work of practice, and the gift is real mastery. The shadow is pride that cannot stand being a beginner."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m01",
+      "title": {
+        "en": "Years of practice come into view"
+      },
+      "keywords": {
+        "en": [
+          "Hidden work going public",
+          "Skill ready to show",
+          "Mastery taking initiative",
+          "The craft speaks"
+        ]
+      },
+      "summary": {
+        "en": "You have worked carefully for years, piece by piece, mostly unseen. Now the practice turns into confident action. The quiet carpenter takes his first big commission; the nurse who studied at night applies to lead the ward; the translator publishes under her own name."
+      },
+      "negative": {
+        "en": "Used to working in the background, you can undersell what you can do. You risk letting others take the credit for your work."
+      },
+      "advice": {
+        "en": "Show your work to someone who can open a door this week. Name your price or your title clearly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The practice was patchy, and you act before you are fully ready. Fill the gaps honestly, then go."
+        },
+        "second": {
+          "en": "You have the skill, but you hold back from showing it. Fear of judgement keeps you at the bench; take one public step."
+        },
+        "both": {
+          "en": "The craft has gone dull and the drive to use it has faded. Take a course or visit a master in your field to remember why you started."
+        }
+      },
+      "jungian": {
+        "en": "The alchemists called their long labour the opus, the great work, which can also be read as the making of a whole person. Here years of patient practice become a work that can stand in public. The gift is confidence that rests on real skill. The shadow is the worker who hides behind the craft and never says what they want."
+      }
+    }
+  ]
+}

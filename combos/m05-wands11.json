@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "wands11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "wands11",
+      "title": {
+        "en": "Tradition meets fresh fire"
+      },
+      "keywords": {
+        "en": [
+          "Old rules, new spark",
+          "Apprenticeship with passion",
+          "Learning to stand out",
+          "Discipline with a pulse"
+        ]
+      },
+      "summary": {
+        "en": "You are learning the ropes of a familiar structure, an apprenticeship, a choir, the family trade, while your heart is already racing towards something new. Then a fresh idea lights up the routine: a new recipe in the old bakery, a song of your own in the choir. You take the established path and announce your own version of it."
+      },
+      "negative": {
+        "en": "The old system may feel like a cage that stifles your natural enthusiasm. You resent the rules because they slow down the message you are desperate to share."
+      },
+      "advice": {
+        "en": "Use the structure as your stage, not your wall. Let the training give your excitement a shape that lasts longer than the first week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition is there but you cannot quite connect to it; it feels like empty ceremony. Your excitement is real, but it bounces off the walls instead of finding a teacher or a place to land."
+        },
+        "second": {
+          "en": "You have the discipline, but the spark is delayed or kept private. The message is ready to go out but you are hesitating to break the mould; the fire is burning without being seen."
+        },
+        "both": {
+          "en": "You hover between the old way and a new impulse, unsure which one to follow. The structure feels rigid and your enthusiasm feels scattered; pause to see whether the new idea actually fits the old framework."
+        }
+      },
+      "jungian": {
+        "en": "Jung counted the creative urge among the basic instincts, as strong in some people as hunger. Here it shows up in an apprentice who cannot wait to change the recipe or write the new song. The gift is enthusiasm that learns a craft instead of burning out in a week. The shadow is the institution swallowing that urge, forcing every spark into the approved shape until you stop offering any."
+      }
+    },
+    {
+      "first": "wands11",
+      "second": "m05",
+      "title": {
+        "en": "The spark finds its school"
+      },
+      "keywords": {
+        "en": [
+          "Impulse seeking a home",
+          "Finding the right teacher",
+          "Making the fire last",
+          "Passion with purpose"
+        ]
+      },
+      "summary": {
+        "en": "A sudden piece of news or a bright idea arrives: a place on a course, a calling you had not considered, an invitation to try something. It needs a place to grow without burning out, and you find the classroom, the club or the community that can hold it. Bright, fleeting enthusiasm gets a home in something that has lasted."
+      },
+      "negative": {
+        "en": "The excitement can be tamed too quickly, turning a unique idea into a standardised product. You may force your bright new thing into a box that dulls its edge."
+      },
+      "advice": {
+        "en": "Find the community that matches your fire, not the one that wants to put it out. Share the news and look for the mentor who will help you build it properly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The spark is there but it feels weak or unfocused, as if the idea is not quite ready for the world. You look for a teacher but find only empty dogma; the inspiration needs more time to mature before it can be taught."
+        },
+        "second": {
+          "en": "You have the enthusiasm, but the structure is delayed or unavailable. The news arrives but there is no one to receive it yet; the tradition is not ready for your new message."
+        },
+        "both": {
+          "en": "The fire is dim and the school is closed. You feel disconnected from both your passion and the people who could help you; wait for the right moment to rekindle the flame and find the right guide."
+        }
+      },
+      "jungian": {
+        "en": "Initiation, as Jung understood it, is how a culture turns a raw young impulse into a recognised member: a test, a teacher, a rite. The excited newcomer at the first rehearsal or the first lecture is asking to be initiated. The gift is a calling that finds people to grow with. The shadow is a teacher or a club that demands conformity and puts out the very fire it was meant to tend."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m13",
+    "wands11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m13",
+      "second": "wands11",
+      "title": {
+        "en": "News after the quiet"
+      },
+      "keywords": {
+        "en": [
+          "A message after loss",
+          "The first idea that sticks",
+          "Eagerness returning",
+          "Beginner again"
+        ]
+      },
+      "summary": {
+        "en": "For weeks after the break-up or the redundancy, the days have been quiet and grey. Then news arrives: an invitation, a call about a job, an idea that suddenly makes you want to begin. A fresh impulse comes out of the empty space, and you feel the eagerness of someone starting out again."
+      },
+      "negative": {
+        "en": "Excitement fades fast when the old chapter has not quite closed. The first new thing you grab may only be a way to skip the grief."
+      },
+      "advice": {
+        "en": "Answer the message or follow the idea with one small step. Give yourself permission to be a beginner."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are still half in the old chapter, so good news is met with suspicion. Let the old door close and the new one can open."
+        },
+        "second": {
+          "en": "Letting go is done, but the new eagerness is shaky and you hesitate to declare yourself. Say yes to one small thing."
+        },
+        "both": {
+          "en": "Quiet stays quiet and no news comes. Send a message yourself, to someone you have been meaning to contact."
+        }
+      },
+      "jungian": {
+        "en": "The divine child, Jung's image of new life appearing where it is least expected, often turns up after a loss as a sudden enthusiasm. It brings the joy of beginning again. Its risk is instability: starting many things on a wave of excitement and finishing none."
+      }
+    },
+    {
+      "first": "wands11",
+      "second": "m13",
+      "title": {
+        "en": "Enthusiasm that clears the desk"
+      },
+      "keywords": {
+        "en": [
+          "A new love closes a door",
+          "Young eagerness, old routine",
+          "Starting over",
+          "Fresh fire, old ashes"
+        ]
+      },
+      "summary": {
+        "en": "A new enthusiasm takes hold: a pottery class that becomes a passion, a plan for a whole different working life. As the excitement grows, you see something must go, the long commute, the job you only tolerate, the evenings spent on things you no longer care about. Eagerness comes first and makes the ending necessary."
+      },
+      "negative": {
+        "en": "Following every new spark leaves a trail of half-finished chapters and puzzled people. Whims make poor reasons for endings."
+      },
+      "advice": {
+        "en": "Test the new enthusiasm for a month before quitting anything. If it holds, let the old thing go with thanks."
+      },
+      "reversed": {
+        "first": {
+          "en": "The excitement is immature or borrowed, so the old life gets dropped too soon. Make sure the new path holds weight first."
+        },
+        "second": {
+          "en": "You are eager, but the old routine will not be released. You keep the day job and only dream about the clay."
+        },
+        "both": {
+          "en": "Excitement fades and nothing changes. Remind yourself what lit you up and take one step towards it."
+        }
+      },
+      "jungian": {
+        "en": "The puer, Jung's eternal youth, is how the psyche renews itself with fresh enthusiasm. Here that young drive ends an arrangement that had gone stale. It keeps a life curious and alive. Left unchecked, it becomes the eternal beginner who ends everything before it can ripen."
+      }
+    }
+  ]
+}

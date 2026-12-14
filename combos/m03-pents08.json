@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m03",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m03",
+      "second": "pents08",
+      "title": {
+        "en": "Nurturing the craft"
+      },
+      "keywords": {
+        "en": [
+          "Patience in the making",
+          "Sensory discipline",
+          "Love in the details",
+          "Growing what you make"
+        ]
+      },
+      "summary": {
+        "en": "You bring warmth and patience to your work instead of pressure. Learning a trade or building a project becomes a way of caring for yourself and the world. You are the baker who measures flour by feel, the nurse who learns each patient's habits, the writer who tends a sentence until it breathes."
+      },
+      "negative": {
+        "en": "Comfort in the process can hide a lack of focus. Loving the making, you avoid the rigour of finishing, and the work stays a soothing hobby rather than a craft you master."
+      },
+      "advice": {
+        "en": "Let your love for the work guide your hands. Keep your standards gentle but firm, and trust that consistent care produces real results."
+      },
+      "reversed": {
+        "first": {
+          "en": "The motivation is there but feels blocked or stifled. You want to create and care, but the practical details feel heavy; check if you are ignoring the hard work needed to bring your vision into form."
+        },
+        "second": {
+          "en": "The routine continues, but the joy has gone out of it. You are going through the motions of your craft without the nurturing spirit behind it; find a way to reconnect with why you started."
+        },
+        "both": {
+          "en": "Inspiration is low and the effort is patchy, so work feels like a chore and care feels forced. Step back and ask what you are actually trying to grow in yourself."
+        }
+      },
+      "jungian": {
+        "en": "Jung often found that his hands solved what his intellect could not; he painted, carved and built when stuck, a bodily form of active imagination. Warm, patient care for the work lets the hands lead the mind. The gift is craft that is also a way of thinking and healing. The shadow is staying with the soothing rhythm and never letting the work be judged by anyone else."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m03",
+      "title": {
+        "en": "Skill opens the harvest"
+      },
+      "keywords": {
+        "en": [
+          "Mastery bearing fruit",
+          "Discipline becoming abundance",
+          "Reward for the routine",
+          "The apprentice blooms"
+        ]
+      },
+      "summary": {
+        "en": "The hours of practice finally pay off, and the work begins to yield. A skill you have honed quietly now brings recognition, income, or a deep sense of satisfaction. The solitary hours of the apprentice turn into the rich, overflowing garden of the master."
+      },
+      "negative": {
+        "en": "You may mistake the harvest for the only goal. When the fruit is ready, the temptation is to consume it quickly or show it off, rather than tending the soil for next season."
+      },
+      "advice": {
+        "en": "Accept the reward, but stay connected to the process. Share what you have made, and use the success to plant something new."
+      },
+      "reversed": {
+        "first": {
+          "en": "The skill is there, but the reward is delayed or hidden. You are putting in the work without seeing the bloom; do not let the lack of immediate praise make you doubt your progress."
+        },
+        "second": {
+          "en": "The harvest arrives, but it feels unfulfilled or messy. The result is there, but it lacks the nourishment you hoped for; look at what you are actually creating and whether it meets your needs."
+        },
+        "both": {
+          "en": "Work and reward are both stuck, and the tools sit unused while you wait for the bloom. Restart with one small, manageable task you can finish in a day."
+        }
+      },
+      "jungian": {
+        "en": "Inflation, in Jung's sense, is the ego taking credit for something larger than itself. After years of practice, the success and comfort that arrive are partly yours and partly the slow gift of time, teachers and luck. The gift is enjoying the fruit with gratitude. The danger is believing the harvest proves you are special, and stopping the humble practice that grew it."
+      }
+    }
+  ]
+}

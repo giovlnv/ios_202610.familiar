@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents12",
+      "title": {
+        "en": "Duty learnt, duty done"
+      },
+      "keywords": {
+        "en": [
+          "Rules taken on as routine",
+          "The reliable employee",
+          "Procedures followed faithfully",
+          "Steady work within a system"
+        ]
+      },
+      "summary": {
+        "en": "You are trained into an organisation with its own way of doing things: the bank, the council, the family farm. You accept the procedures and do your part reliably, day after day. Colleagues know the reports will be on time and the fences mended; you become the person the system depends on."
+      },
+      "negative": {
+        "en": "Faithful routine can become a cage. Following procedure so closely, you stop asking whether the work still makes sense or still suits you."
+      },
+      "advice": {
+        "en": "Once a week, question one procedure you follow. If it is pointless, suggest a better way to the person who set it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rules were never explained, and you follow them without belief. Ask why things are done this way before your reliability turns to resentment."
+        },
+        "second": {
+          "en": "You know the rules, but the steady work slips into inertia or rigidity. Change one habit in your working day to stay awake to it."
+        },
+        "both": {
+          "en": "Both the system and your commitment have gone slack. Choose one task you can finish well and let that restore your sense of purpose."
+        }
+      },
+      "jungian": {
+        "en": "Jung warned against identifying with a function or role so completely that the ego forgets it has a life beyond it. Here a person absorbs an institution's rules and makes them a daily practice. The gift is trustworthiness. The shadow is becoming nothing but the job, so retirement or a reorganisation feels like losing who you are."
+      }
+    },
+    {
+      "first": "pents12",
+      "second": "m05",
+      "title": {
+        "en": "The workhorse becomes the keeper"
+      },
+      "keywords": {
+        "en": [
+          "Steady effort earns authority",
+          "Promoted to supervise",
+          "Patience turned into rules",
+          "Guardian of how it is done"
+        ]
+      },
+      "summary": {
+        "en": "You have done the work slowly and well for years: the night shifts, the bookkeeping, the careful fieldwork. Eventually you are trusted to set the standards. You are made supervisor, asked to write the procedures, or become the elder at the allotment whom everyone asks before planting, and steady habits become a role with authority."
+      },
+      "negative": {
+        "en": "Authority won through endurance can make you rigid. You insist on doing things your way because that is how you earned your place."
+      },
+      "advice": {
+        "en": "When a younger person suggests a change, try it on a small scale before you say no."
+      },
+      "reversed": {
+        "first": {
+          "en": "You took the role before the work was fully mastered, and the new title rests on weak foundations. Keep learning quietly while you lead."
+        },
+        "second": {
+          "en": "You earned your place, but the institution offering it is stiff or dogmatic. Bring your practical sense to the rules and loosen them where you can."
+        },
+        "both": {
+          "en": "The work and the role have both gone stale. Go back to the plain tasks for a while; meaning often returns through the hands."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the senex as the archetype of age, order and endurance. Here it grows naturally from years of patient work. The gift is authority grounded in practice. The shadow is the senex hardening into rigidity, so the person who once did everything carefully now blocks every new idea because change feels like disrespect."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "pents08",
+      "title": {
+        "en": "Willpower at the workbench"
+      },
+      "keywords": {
+        "en": [
+          "Ambition becoming practice",
+          "The win in the repetitions",
+          "Steering into discipline",
+          "Speed slowed to skill"
+        ]
+      },
+      "summary": {
+        "en": "You know what you want and have the will to get there: a qualification, a new trade, a body of work. The driving force now has to become daily practice, the same scales, the same joints sanded, the same chapter rewritten. Victory turns out to be made of hours, and the will is what keeps you at the bench."
+      },
+      "negative": {
+        "en": "Practice becomes a race. You rush the pieces to reach the title, and the work stays shallow because you only care about where it leads."
+      },
+      "advice": {
+        "en": "Choose one skill the goal depends on and give it a fixed daily slot this week, even thirty minutes, with no shortcut."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive is weak or borrowed, so the practice feels like drudgery with no point. Find your own reason for learning this, or choose a different craft."
+        },
+        "second": {
+          "en": "The will is strong but the discipline slips: you want the result without the apprenticeship. Accept being a beginner for a while; it is faster in the end."
+        },
+        "both": {
+          "en": "The goal has blurred and the practice has turned into routine without thought. Change one thing about how you work, the hour, the tool or the teacher, and both wake up."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the mature ego as the one that can hold opposites without letting either win. Here the opposites are speed and patience: the will wants the finish line, the craft wants the next careful piece. Holding both is the gift, steady progress that is also good work. The shadow is ambition that despises the hours it is built from."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m07",
+      "title": {
+        "en": "Hours of practice, one decisive run"
+      },
+      "keywords": {
+        "en": [
+          "Practice paying off",
+          "The test after training",
+          "Discipline becoming confidence",
+          "Skill taken onto the track"
+        ]
+      },
+      "summary": {
+        "en": "Week after week you have practised in private: the driving lessons, the piano pieces, the portfolio slowly filled. Now the work is tested in public. The exam, the audition or the first big commission arrives, and the hours turn into a calm, steady confidence that lets you take the wheel."
+      },
+      "negative": {
+        "en": "At the moment of performance you freeze, because practice felt safer than being judged. Or you believe one good result means the learning is over."
+      },
+      "advice": {
+        "en": "Book the test or send the work out by a fixed date. Rehearse the performance itself once, not only the skill."
+      },
+      "reversed": {
+        "first": {
+          "en": "The training was patchy, so the push for the result comes too early. Ask a teacher honestly whether you are ready, and listen."
+        },
+        "second": {
+          "en": "The skill is solid but the nerve wobbles, and you keep delaying the moment of showing it. Go before you feel completely ready; nobody ever does."
+        },
+        "both": {
+          "en": "Practice has gone stale and the goal no longer pulls. Take a short break from both, then pick one modest target that would make the hours feel worth it again."
+        }
+      },
+      "jungian": {
+        "en": "Jung noticed that steady, humble work can strengthen the ego the way ritual does, giving it a reliable shape to stand in. The long practice builds that shape; the test shows that it holds. The gift is confidence based on evidence, not hope. The shadow is a performer who measures the whole self by one result."
+      }
+    }
+  ]
+}

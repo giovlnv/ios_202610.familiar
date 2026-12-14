@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "swords04",
+      "title": {
+        "en": "The ruler takes leave"
+      },
+      "keywords": {
+        "en": [
+          "Authority that schedules its rest",
+          "Rules that protect a pause",
+          "Stepping down to recover",
+          "The boss off duty"
+        ]
+      },
+      "summary": {
+        "en": "You have held things together for months: the team, the budget, the family timetable. Now the same sense of order has to be turned on yourself. You book the leave, hand over the keys for two weeks and make the rest as non-negotiable as any meeting you would chair."
+      },
+      "negative": {
+        "en": "Control does not switch off easily. You can end up running your rest like a project, checking messages from the sofa and calling it a break."
+      },
+      "advice": {
+        "en": "Put the pause in the calendar with a start and an end, name who covers for you, and keep your phone in another room for the first day."
+      },
+      "reversed": {
+        "first": {
+          "en": "The order you kept was already brittle, and the retreat comes as a collapse more than a choice. Use it to rebuild the rules, not to defend the old ones."
+        },
+        "second": {
+          "en": "You plan the rest but never take it, or you take it and cannot let go. The structure you built leaves no room for you to be absent."
+        },
+        "both": {
+          "en": "The rules have lapsed and the rest never comes, so you drift through tired days without deciding anything. Decide one small thing about your hours and keep it for a week."
+        }
+      },
+      "jungian": {
+        "en": "Jung described a one-sided attitude as one that pushes its opposite into the unconscious, where it returns as a symptom. Someone who identifies with being in charge pushes away their need to be looked after, and it comes back as exhaustion. The gift is a ruler who knows his limits. The shadow is treating rest as weakness and getting ill instead of stopping."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "m04",
+      "title": {
+        "en": "Rest that sets the terms"
+      },
+      "keywords": {
+        "en": [
+          "Recovery before command",
+          "Quiet that clarifies the rules",
+          "Coming back with conditions",
+          "A clear head takes charge"
+        ]
+      },
+      "summary": {
+        "en": "After a stretch of burnout or a long illness, you withdraw and let your mind go quiet. In that stillness you work out what you will and will not accept. You return to work with fixed hours, say no to weekend emails and run your own diary instead of letting others fill it."
+      },
+      "negative": {
+        "en": "Retreat can harden into rigid rules. Coming back with a list of demands and no warmth makes people obey you without trusting you."
+      },
+      "advice": {
+        "en": "Write down the three conditions that would keep you well, then tell the people they affect in plain words before you go back."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rest does not happen: you skip the break and go straight to imposing order. Authority built on a tired mind turns harsh; give yourself the pause first."
+        },
+        "second": {
+          "en": "You recover well, but you hesitate to take charge afterwards. The clarity you found stays private while others keep deciding for you."
+        },
+        "both": {
+          "en": "The retreat drags on and the return keeps being postponed. Pick a date to come back to one responsibility, a small one, and let the rest follow."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw introversion of libido, interest turning inward, as a necessary phase before a new attitude can form. Here a person withdraws and, in the quiet, the ego regains its footing and its sense of what it is responsible for. The gift is authority grounded in self-knowledge. The shadow is using the new firmness to keep everyone at a distance, so the wall built for rest becomes a wall against people."
+      }
+    }
+  ]
+}

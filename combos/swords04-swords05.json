@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords04",
+    "swords05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords04",
+      "second": "swords05",
+      "title": {
+        "en": "The pause that cost the story"
+      },
+      "keywords": {
+        "en": [
+          "Time away",
+          "A loose end",
+          "A credit taken",
+          "Learning to hand over"
+        ]
+      },
+      "summary": {
+        "en": "You take two weeks' leave from the newsroom to clear your head after a long investigation. While you are away, a colleague pitches the story as his own and the editor runs it. The rest was real and needed, but you come back to a lost battle and a sharp lesson about leaving work unguarded."
+      },
+      "negative": {
+        "en": "Brooding over the theft can undo every good day of the rest. If you spend the next month planning revenge on your colleague, the defeat keeps winning long after it happened."
+      },
+      "advice": {
+        "en": "Tell the editor plainly, once, what the notes and dates show, then agree a rule for how unfinished stories are handed over before anyone takes leave."
+      },
+      "reversed": {
+        "first": {
+          "en": "The leave was never really rest: you answered emails from the beach and came back already tired. Losing the story then lands on someone with no reserves, so take the real pause first."
+        },
+        "second": {
+          "en": "The colleague apologises quickly and the matter is closed, but you decide to say nothing about how it happened. Name what you would do differently, or the same gap opens next time."
+        },
+        "both": {
+          "en": "You cut the leave short to guard your desk, then say nothing when the story runs under his name. Show the editor your dated notes on Monday, and book the rest of the leave for next month."
+        }
+      },
+      "jungian": {
+        "en": "Coming back rested to a lost fight can stir the shadow, the part of you that you would rather not own. Here it is the wish to have stayed away for good and let others do the fighting, and it hides behind the louder urge for revenge. Raising the theft calmly with the editor lets you own both the rest and the ambition."
+      }
+    },
+    {
+      "first": "swords05",
+      "second": "swords04",
+      "title": {
+        "en": "Losing the vote, then stepping back"
+      },
+      "keywords": {
+        "en": [
+          "Defeat",
+          "Words you regret",
+          "A season off",
+          "Looking back"
+        ]
+      },
+      "summary": {
+        "en": "You lose the vote to stay captain of the Sunday five-a-side team after a bitter row in which you said things you would rather take back. Instead of firing off replies in the group chat, you step away for a season. In the quiet you start to see why winning every argument mattered so much to you."
+      },
+      "negative": {
+        "en": "Stepping back can turn into sulking at a distance. If the season off becomes a way to punish the team with your absence, the defeat hardens into a grudge."
+      },
+      "advice": {
+        "en": "Send one short message apologising for what you said, without reopening the vote, then let yourself enjoy the free Sundays without checking the scores."
+      },
+      "reversed": {
+        "first": {
+          "en": "You refuse to admit the row went badly and keep telling yourself you were right, so the break feels like exile instead of rest. Admit the defeat to yourself first."
+        },
+        "second": {
+          "en": "You say you are taking a break but turn up at the pitch every week to watch from the side. Either rest properly or rejoin as a player, not as a ghost."
+        },
+        "both": {
+          "en": "The bitterness stays private and so does the tiredness, and nobody knows why you vanished. A coffee with the new captain would clear the air and free your Sundays."
+        }
+      },
+      "jungian": {
+        "en": "The ego, the part of you that says 'I', had fused with the armband, so losing it felt like losing yourself. Withdrawing for a season is a kind of introversion of libido: the interest you spent on winning turns inward, where it can look at the need to be right. What comes back can play without needing to command."
+      }
+    }
+  ]
+}

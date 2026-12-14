@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents05",
+      "title": {
+        "en": "Left out by the rules"
+      },
+      "keywords": {
+        "en": [
+          "The institution closes its door",
+          "Belonging that has conditions",
+          "Cold outside the circle",
+          "Help that judges"
+        ]
+      },
+      "summary": {
+        "en": "You trusted an institution: a church, a firm, a family with firm standards. Then you break one of its rules or fall outside its idea of a proper member, and the warmth stops. A divorce leaves you unwelcome at the old congregation, or a benefits office turns you away on a technicality and the bills pile up."
+      },
+      "negative": {
+        "en": "Rejection can turn into self-blame. You start believing the institution's verdict, that you deserve to be outside, and stop looking for other doors."
+      },
+      "advice": {
+        "en": "Make a list of people and places outside the old circle who could help. Contact one of them this week, even briefly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The institution you relied on was failing before you fell out of it. Seeing that clearly makes the hardship less personal and easier to face."
+        },
+        "second": {
+          "en": "You are excluded, but the hardship is less severe than you feared, or help is closer than you think. Look around before you assume you are alone."
+        },
+        "both": {
+          "en": "Both the institution and your circumstances are shaky, and you feel unseen. Find one small community, a neighbour or a free group, where you can show up as you are."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw that every collective has a shadow: the people and parts it pushes out to keep its image clean. Here you become, for a time, what the group excluded. The gift is seeing the institution honestly and finding belonging on new terms. The shadow is carrying its rejection inside you as proof that you are worth less."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m05",
+      "title": {
+        "en": "Hard times knock at the hall"
+      },
+      "keywords": {
+        "en": [
+          "Need that seeks a community",
+          "Asking the institution for help",
+          "Hardship meets old values",
+          "Shelter in a tradition"
+        ]
+      },
+      "summary": {
+        "en": "You are struggling: money is short, the flat is cold, or a long illness has left you without work. Eventually you go somewhere for help. You walk into the church hall where the food bank meets, ask the union for advice, or call the relative who always said family looks after its own."
+      },
+      "negative": {
+        "en": "Pride or shame can keep you outside the door. Accepting help can also come with a price if the institution wants obedience in return."
+      },
+      "advice": {
+        "en": "Ask for help from one place this week and accept what it offers. Keep your own judgement about any conditions attached."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is partly inside, a habit of expecting the worst, and the institution helps you see that. Accept the practical help and the new view."
+        },
+        "second": {
+          "en": "You ask for help, but the institution is rigid, slow or preachy. Take the practical support and look elsewhere for warmth."
+        },
+        "both": {
+          "en": "Your need is real, and the old sources of help have dried up. Look for peers in the same situation; mutual help can start a new circle."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the hero as the part of us that goes out to meet trouble; part of that path is admitting you cannot do it alone. Here hardship leads to a community that can hold you. The gift is belonging found through need. The shadow is staying dependent because the shelter is easier than standing up again."
+      }
+    }
+  ]
+}

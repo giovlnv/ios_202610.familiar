@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m19",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m19",
+      "second": "wands05",
+      "title": {
+        "en": "Fit enough to want rivals"
+      },
+      "keywords": {
+        "en": [
+          "A good spring of running",
+          "Tuesday intervals",
+          "Friendly rivals",
+          "Play with an edge"
+        ]
+      },
+      "summary": {
+        "en": "Feeling fit and pleased with yourself after a good spring of running, you join a local club, and Tuesday intervals turn into a friendly war with two other runners. The rivalry is fun, brings your times down and gives the week a playful edge."
+      },
+      "negative": {
+        "en": "The game tips into needing to win, and you skip rest days to beat the other two. Then the fun becomes a grudge and the club feels like a test."
+      },
+      "advice": {
+        "en": "Keep one easy run a week with the watch left at home. Buy your rivals a coffee after the next race."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is shakier than it looks, so the rivalry stings more than it should. Run for your own times for a month before racing anyone."
+        },
+        "second": {
+          "en": "The friendly contest turns petty: remarks about who cut a corner, a cold shoulder at the start line. Say plainly that you miss the fun, and see who agrees."
+        },
+        "both": {
+          "en": "You have lost the urge to run and the club feels like a quarrel. Go to one social run instead of a training night, and just talk."
+        }
+      },
+      "jungian": {
+        "en": "Healthy rivalry lets the ego test itself against others without real harm, a kind of play that keeps libido, the psyche's interest, moving. The shadow shows up when the contest stops being play and starts carrying old wounds: the wish to beat someone because you once felt beaten."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "m19",
+      "title": {
+        "en": "A week of arguing, then this"
+      },
+      "keywords": {
+        "en": [
+          "Sketches torn up",
+          "Two camps in the kitchen",
+          "The combined idea",
+          "Friction that clears the air"
+        ]
+      },
+      "summary": {
+        "en": "The restaurant staff spend a week arguing over two designs for the new menu, voices raised and sketches torn up. On Friday a waiter combines the best parts of both, and everyone laughs at how hard they fought. The scrap clears the way to the best idea the team has had all year."
+      },
+      "negative": {
+        "en": "Some people remember the week of fighting more than the Friday, and a grudge stays in the team. Sorting out who felt hurt matters as much as the result."
+      },
+      "advice": {
+        "en": "When the work is done, thank each side by name for the part of their idea that made it in."
+      },
+      "reversed": {
+        "first": {
+          "en": "The argument was avoided, so the good idea arrives late and half formed. Next time let the disagreement happen sooner, with a few ground rules."
+        },
+        "second": {
+          "en": "The idea is found, but nobody feels good about it; people are tired and sore. Take the team out for a meal before the next project starts."
+        },
+        "both": {
+          "en": "Arguments simmer and nothing gets decided. Put both proposals on the table with a deadline and one person to choose."
+        }
+      },
+      "jungian": {
+        "en": "Conflict between people often mirrors a conflict inside each of them, intuition pushing for the bold idea and sensation for the practical one. When the tension is held long enough, a third option appears that neither side could reach alone. Jung called this the transcendent function, and here it shows up as a menu everyone likes."
+      }
+    }
+  ]
+}

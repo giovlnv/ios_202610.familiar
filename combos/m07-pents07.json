@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "pents07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "pents07",
+      "title": {
+        "en": "Pulling over to count the harvest"
+      },
+      "keywords": {
+        "en": [
+          "Speed meeting slow growth",
+          "Pausing after the push",
+          "Measuring what the drive produced",
+          "Patience after victory"
+        ]
+      },
+      "summary": {
+        "en": "You drove hard for months: the first year of a business, a training plan, a campaign to change something at work. Now the speed has to stop. Some of it has taken root and some has not, and the only way to know which is to pull over and look, patiently, before choosing where to push next."
+      },
+      "negative": {
+        "en": "Impatience with slow results. You either push on blindly or decide it was all wasted, when the growth simply needs another season."
+      },
+      "advice": {
+        "en": "Set aside an afternoon to review what the effort actually produced, in numbers and in how you feel, and choose one thing to keep tending."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive was scattered, so the review shows a little growth everywhere and nothing finished. Pick the strongest shoot and give it your attention."
+        },
+        "second": {
+          "en": "You push hard but refuse to stop and assess, or the stocktake brings worry about money lent and time spent. Look at it anyway; the numbers are less frightening on paper."
+        },
+        "both": {
+          "en": "The momentum is lost and the reckoning keeps being postponed. Start with one honest list of what has worked, and the direction will follow from it."
+        }
+      },
+      "jungian": {
+        "en": "Jung described four ways of meeting the world; sensation is the one that sees what is actually there. The driving will tends to look only ahead. Here it is made to use sensation: to look at the crop, the account, the body after training, as they really are. The gift is a plan built on fact; the shadow is restless will that cannot bear to wait."
+      }
+    },
+    {
+      "first": "pents07",
+      "second": "m07",
+      "title": {
+        "en": "Weighing it up, then driving"
+      },
+      "keywords": {
+        "en": [
+          "Stocktake becoming decision",
+          "Patience that ends in action",
+          "Choosing what to grow",
+          "Midpoint turned to course"
+        ]
+      },
+      "summary": {
+        "en": "You have been weighing things up for a while: whether the shop pays, whether the degree still fits, whether the house is worth the work. The appraisal ends in a decision. You drop what is not growing, back what is, and steer the next year with a clear aim instead of vague hope."
+      },
+      "negative": {
+        "en": "Once you finally decide, you decide too fast, and you cut things that only needed a little more time to grow."
+      },
+      "advice": {
+        "en": "Give yourself a deadline for the review, then commit to one direction and tell someone, so you do not slide back into waiting."
+      },
+      "reversed": {
+        "first": {
+          "en": "The pause has gone on too long, or the work you are assessing never meant much to you, so the push comes out of frustration. Make sure you are driving towards something, not only away."
+        },
+        "second": {
+          "en": "You have reached clarity, but the will to act stalls, and the decision stays on paper. Take one practical step that cannot easily be undone."
+        },
+        "both": {
+          "en": "Doubt about the work and doubt about yourself circle each other. Talk the numbers through with someone outside it; an outside eye breaks the circle."
+        }
+      },
+      "jungian": {
+        "en": "Jung believed that holding two possibilities in tension, without forcing an answer, lets a third way emerge. The long look at the field is that holding: keep going or stop, invest or sell. When the answer comes, the will can act with its whole weight. The shadow side is endless weighing, a way of never risking the drive at all."
+      }
+    }
+  ]
+}

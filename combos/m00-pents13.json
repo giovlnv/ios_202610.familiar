@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "pents13"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "pents13",
+      "title": {
+        "en": "Landing in a warm kitchen"
+      },
+      "keywords": {
+        "en": [
+          "Fresh start, warm base",
+          "Someone who feeds you",
+          "Instinct meeting care",
+          "A home after the jump"
+        ]
+      },
+      "summary": {
+        "en": "You leave the old routine with a light bag and land somewhere that feeds you. A partner who cooks when you arrive, a landlady who leaves soup at the door, a job that pays enough to breathe. A blank new start becomes a real life with meals, plants and a budget."
+      },
+      "negative": {
+        "en": "Being looked after can turn you passive. You risk expecting the new home to heal old wounds without any effort from you."
+      },
+      "advice": {
+        "en": "Bring your curiosity to the kitchen table. Learn one practical thing from the person who cares for you, a recipe, a budget, a repair."
+      },
+      "reversed": {
+        "first": {
+          "en": "Fear of falling keeps you at the edge, even though a warm place is waiting. Accept the invitation to stay for a weekend and see how it feels."
+        },
+        "second": {
+          "en": "You arrive, but the care you hoped for is missing or stretched thin; the provider is exhausted. Help with the chores and ask how they are."
+        },
+        "both": {
+          "en": "You are not going and not settling. Cook a meal for someone this week; looking after another person often shows you where you belong."
+        }
+      },
+      "jungian": {
+        "en": "The Great Mother, Jung's figure of nourishment and earth, receives the wanderer and gives him a body: food, sleep, a garden. The gift is learning that care is practical, not abstract. The shadow is a comfortable dependence, letting someone else hold your life so you never learn to hold it yourself."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "m00",
+      "title": {
+        "en": "The provider takes a day off"
+      },
+      "keywords": {
+        "en": [
+          "Breaking routine for a spark",
+          "Leaving the comfort zone",
+          "Practicality meeting play",
+          "Care turned towards yourself"
+        ]
+      },
+      "summary": {
+        "en": "You are the one who keeps everything running: the meals, the bills, the garden, the children's kit. One day you do something purely for yourself, a solo holiday, an art course, a job you always wanted. The carer becomes a beginner, and the family has to manage without you for a while."
+      },
+      "negative": {
+        "en": "Guilt can spoil the leap before it starts. Or you risk going too far, dropping everyone at once instead of handing over the tasks properly."
+      },
+      "advice": {
+        "en": "Make a simple handover list, stock the freezer, and then go. Let the others learn that the house survives without you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The home life is already strained, and the leap is half an escape from the mess. Sort the most urgent problem first, then go with a clearer head."
+        },
+        "second": {
+          "en": "You are free for once, but you do not know how to enjoy it. Treat yourself with the same care you give others; rest is allowed."
+        },
+        "both": {
+          "en": "You are not quite settled and not quite gone. Take one afternoon a week that belongs to you alone, and build from there."
+        }
+      },
+      "jungian": {
+        "en": "The persona of the capable provider can become so complete that the person behind it forgets how to play. Here the playful self breaks through. The gift is spontaneity returning to a serious life. The shadow is a rebound into carelessness, as if the only alternative to doing everything were doing nothing."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "cups06"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "cups06",
+      "title": {
+        "en": "Fate sends you home"
+      },
+      "keywords": {
+        "en": [
+          "Circumstance calling to childhood",
+          "Turning point into memory",
+          "Healing through luck",
+          "Roots meeting change"
+        ]
+      },
+      "summary": {
+        "en": "A sudden turn of events sends you back to where you started. A job loss means moving into your old bedroom for a while, or a chance meeting with a school friend reopens a familiar warmth. The change you feared turns out to give you the rest and kindness you needed."
+      },
+      "negative": {
+        "en": "That comfort becomes a place to hide from the wider world. It is easy to let months pass in the old house, waiting for the same safe feeling to come back by itself."
+      },
+      "advice": {
+        "en": "Accept the change but do not let it trap you. Use the comfort of the past to recharge, then step back out when you are ready."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change is stalled or resisted, so the comfort turns into nostalgia with no way forward. You replay the good years while the luck that would carry you on is slow to arrive."
+        },
+        "second": {
+          "en": "Life turns, but the comfort of the past is out of reach: the old friends have moved, the family home is sold. Look for warmth in the people around you now."
+        },
+        "both": {
+          "en": "Both the change and the comfort hold back, and life feels like a faded photograph with no next page. Take up one small habit from your past, a Sunday walk or a recipe, to steady yourself until things move."
+        }
+      },
+      "jungian": {
+        "en": "A blow of fortune can trigger regression, the psyche's step back to an earlier and safer time. Moving back home or ringing a childhood friend is that step taken in the open. The gift is repair: old warmth refills what the loss emptied. The shadow is settling there, letting a remembered kitchen replace the risk of a life of your own."
+      }
+    },
+    {
+      "first": "cups06",
+      "second": "m10",
+      "title": {
+        "en": "Childhood meets the turning wheel"
+      },
+      "keywords": {
+        "en": [
+          "Past shaping the future",
+          "Innocence entering change",
+          "Nostalgia as fuel",
+          "Roots in the turning soil"
+        ]
+      },
+      "summary": {
+        "en": "An old source of strength comes first: a grandparent's way of facing trouble, a childhood hobby, a friend who has known you since school. With that behind you, a big change, the move abroad or a new role, feels less daunting. What kept you safe as a child becomes the footing for a new cycle."
+      },
+      "negative": {
+        "en": "You lean so heavily on yesterday that the present feels foreign. Life speeds up, and the comfort of old ways becomes a weight that slows you down."
+      },
+      "advice": {
+        "en": "Bring the curious child into the new phase. Play, explore and trust your instincts, but keep your eyes on what is in front of you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The memory is blocked or idealised, so it does not help with the change. You may be avoiding the present by dwelling on a past that was not as perfect as you remember, making the new turn feel even more alien."
+        },
+        "second": {
+          "en": "The change arrives, but the old supports are not there to meet it. You feel unmoored without the people or rituals that usually steady you; rebuild one of them."
+        },
+        "both": {
+          "en": "The past is inaccessible and the future is uncertain. You are caught in a limbo where old comforts are gone and new luck has not yet arrived. Focus on the present moment to find a new kind of safety."
+        }
+      },
+      "jungian": {
+        "en": "The divine child, the psyche's image of a fresh and unspoilt beginning, carries a strength that the adult often forgets. Drawing on it at a turning point lets you meet change with curiosity instead of dread. The shadow is wanting the new life to look exactly like the old one, so that every change feels like a loss of home."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "cups06"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "cups06",
+      "title": {
+        "en": "Old customs, childhood warmth"
+      },
+      "keywords": {
+        "en": [
+          "Traditions that bring you home",
+          "Recipes and hymns remembered",
+          "Passing customs to children",
+          "Comfort in the familiar"
+        ]
+      },
+      "summary": {
+        "en": "A family or community tradition sets the scene: the Christmas carol service, a grandmother's recipe, the festival you went to every year as a child. Keeping it brings back the tenderness of being small and looked after. You find yourself teaching it to a niece or your own children, and the past becomes something you can give."
+      },
+      "negative": {
+        "en": "Tradition can turn into a museum of childhood. You insist things be done exactly as they were, and newcomers or grown children feel there is no room for their own way."
+      },
+      "advice": {
+        "en": "Keep one custom from your childhood this season and invite someone new into it. Let them change one small detail."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition feels stiff or was tied to people who hurt you, so the memories are mixed. Keep only the pieces that were truly warm."
+        },
+        "second": {
+          "en": "The customs continue, but the tenderness has gone, and the old songs leave you oddly flat. Call someone who shared those years and talk about them."
+        },
+        "both": {
+          "en": "Traditions have lapsed and the past feels far away, and you miss something without knowing what. Look through old photographs or cook one dish from childhood, and see what comes back."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw regression, going back to earlier feelings, as sometimes healing: the psyche returns to childhood warmth to gather strength. A tradition gives that return a safe, shared form. The gift is renewed tenderness you can pass on. The shadow is living in the remembered past so fully that the present family has to play supporting roles."
+      }
+    },
+    {
+      "first": "cups06",
+      "second": "m05",
+      "title": {
+        "en": "Memories lead back to roots"
+      },
+      "keywords": {
+        "en": [
+          "Nostalgia seeking meaning",
+          "Returning to an old faith",
+          "Studying where you come from",
+          "The past becomes a teaching"
+        ]
+      },
+      "summary": {
+        "en": "Something stirs old memories: a school reunion, a parent growing frail, finding your grandfather's letters. You start wanting to understand where you come from. You learn the language your family lost, return to the faith of your childhood with adult eyes, or trace your family tree, and the sweet ache of the past becomes a source of meaning."
+      },
+      "negative": {
+        "en": "You can idealise the old ways and treat them as rules for today. The teaching becomes a way back into childhood, and you lose the adult judgement you need."
+      },
+      "advice": {
+        "en": "Pick one thread from your heritage and learn about it properly this month. Keep what speaks to you now, not what you were told to keep."
+      },
+      "reversed": {
+        "first": {
+          "en": "The memories are painful or patchy, so returning to the old faith or family stories feels risky. Go slowly, with someone who can listen."
+        },
+        "second": {
+          "en": "You feel drawn to your roots, but the institutions that keep them feel closed or preachy. Learn from books, elders or a single relative instead."
+        },
+        "both": {
+          "en": "The past feels distant and no teaching speaks to you, so the longing has nowhere to go. Write down one memory a day for a week; meaning often follows memory."
+        }
+      },
+      "jungian": {
+        "en": "Jung believed that below personal memories lie older, shared layers, which he called the collective unconscious. Looking into family roots or an old faith can touch that layer and give a sense of belonging in time. The gift is a past that steadies you. The shadow is taking the ancestors' rules as your own without asking whether they fit your life."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m02",
+    "wands09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m02",
+      "second": "wands09",
+      "title": {
+        "en": "The quiet watch"
+      },
+      "keywords": {
+        "en": [
+          "Waiting for the sign",
+          "Defence born of intuition",
+          "Trust and vigilance",
+          "Stillness as strategy"
+        ]
+      },
+      "summary": {
+        "en": "You sense trouble before the facts arrive: a restructuring rumour at work, a friend whose tone has changed. Trusting that hunch, you take up your post and keep your guard up. You stay alert and patient, holding your position quietly until the situation shows its hand."
+      },
+      "negative": {
+        "en": "Intuition can tip into suspicion. Old fears start to pass for signals, and you spend your strength watching for an attack that only exists in your head."
+      },
+      "advice": {
+        "en": "Trust what you feel, but check your feet. Wait for the physical sign before you brace for impact, so your vigilance is earned rather than imagined."
+      },
+      "reversed": {
+        "first": {
+          "en": "The warning sits in your body rather than your mind, so you feel tense without knowing why. Name the worry out loud or on paper; a nameless alarm is harder to judge."
+        },
+        "second": {
+          "en": "The hunch is clear, but the instinct to defend yourself is muddled. You keep your head down without deciding whether to trust the calm or prepare for a strike, and that indecision tires you."
+        },
+        "both": {
+          "en": "The inner signal is faint and your guard is low, so you drift in a vague unease. Check one concrete fact, the email, the contract, the bank balance, and take your bearings from that."
+        }
+      },
+      "jungian": {
+        "en": "A complex, in Jung's sense, is a cluster of old hurt that reacts before you think. After past betrayals, the guard rises at the faintest hint, and it can be hard to tell intuition from the complex speaking. The gift is real perceptiveness, earned the hard way. The shadow is treating every quiet moment as the lull before an attack."
+      }
+    },
+    {
+      "first": "wands09",
+      "second": "m02",
+      "title": {
+        "en": "Rest after the watch"
+      },
+      "keywords": {
+        "en": [
+          "The wound goes deep",
+          "Looking inward for answers",
+          "Exhaustion leading to mystery",
+          "Falling back on instinct"
+        ]
+      },
+      "summary": {
+        "en": "You have been holding the fort for months: a sick parent, a hostile manager, a debt you kept chipping at. Exhaustion finally forces a pause, and you stop scanning for the next blow. Turning inward, you find that what you were guarding against has less hold on you than the guarding itself."
+      },
+      "negative": {
+        "en": "The retreat becomes a permanent hiding place. You use your inner world to escape the very life you were fighting to protect, letting the silence turn into isolation."
+      },
+      "advice": {
+        "en": "Lower your guard for one evening. Sit somewhere quiet without trying to solve anything, and let your tired mind settle into its own rhythm."
+      },
+      "reversed": {
+        "first": {
+          "en": "The watch is relaxed or half-hearted, so the retreat feels like a loss of direction. You move towards the inner world but with no clear intuition to guide you, only a vague need to escape."
+        },
+        "second": {
+          "en": "You seek the inner sanctuary, but the old defensiveness follows you there. You sit quietly but keep one eye on the door, unable to truly surrender to the stillness you crave."
+        },
+        "both": {
+          "en": "The guard is down but the inner voice is also muted. You are in a state of suspension, neither fighting nor understanding. Move slowly towards a small concrete truth to break the stalemate."
+        }
+      },
+      "jungian": {
+        "en": "Myths tell of the hero swallowed by a whale and carried through the dark before being returned; Jung read this night sea journey as the psyche's way of renewing a worn-out ego. After a long siege you sink into tiredness and silence, and something reorganises down there. The gift is coming back with new strength. The shadow is staying in the belly of the whale, treating withdrawal as safety for good."
+      }
+    }
+  ]
+}

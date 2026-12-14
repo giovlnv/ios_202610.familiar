@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords11",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords11",
+      "second": "pents05",
+      "title": {
+        "en": "Seeing who needs help"
+      },
+      "keywords": {
+        "en": [
+          "Sharp attention",
+          "Hardship noticed",
+          "Speaking up",
+          "Help that reaches"
+        ]
+      },
+      "summary": {
+        "en": "As the school's new attendance officer, you notice that three children from the same block of flats miss every Monday. You make one visit and find their mother has lost her cleaning job and cannot afford the bus fares on the weekend's leftover money. You put her in touch with the local food bank and a travel grant the same afternoon."
+      },
+      "negative": {
+        "en": "Observation without care can turn into a case file, and a family that feels watched will hide rather than accept help."
+      },
+      "advice": {
+        "en": "Visit again with no forms, ask the mother what would help most, and let her decide what you pass on."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your attention was less complete than you think; two other families share the same pattern. Look at the whole register."
+        },
+        "second": {
+          "en": "You find help but do it for her, and she feels shamed. Make the call together."
+        },
+        "both": {
+          "en": "You notice the absences and file them, and nobody visits. Ring the family before the next report is due."
+        }
+      },
+      "jungian": {
+        "en": "Helping has a shadow: the wish to be the rescuer, which can quietly turn the people helped into a case. The sharp eye that spotted the Monday absences could serve that wish as easily as it serves the children. Walking to the door was the right instinct. Letting the mother choose what she needs, and how, keeps your help honest and leaves her dignity where it belongs."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "swords11",
+      "title": {
+        "en": "Hardship that sharpens the eye"
+      },
+      "keywords": {
+        "en": [
+          "Lean times",
+          "Learning fast",
+          "Spotting a way out",
+          "Help in the right place"
+        ]
+      },
+      "summary": {
+        "en": "After your restaurant closed, you take work as a night porter and spend the quiet hours reading. You start noticing which hotels nearby are short of breakfast cooks, and which pay well. Within two months you are offering a small breakfast service to three guesthouses, getting up at five and grinning on the bus."
+      },
+      "negative": {
+        "en": "Hardship can make the mind too sharp: you see every risk and no chance, and talk yourself out of each opening."
+      },
+      "advice": {
+        "en": "Pitch to two more guesthouses, and ask one of them to pay a month in advance so you can buy ingredients."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship was less complete than you felt; old suppliers would give you credit if you asked. Ring them."
+        },
+        "second": {
+          "en": "You spot the opening but take it on alone, cooking every breakfast yourself. Hire a second cook when the third guesthouse signs."
+        },
+        "both": {
+          "en": "You read and watch and do nothing, and the porter job becomes permanent. Make one pitch this month."
+        }
+      },
+      "jungian": {
+        "en": "Losing the restaurant pulled your interest inward, a turning of libido, the mind's working drive, away from a world that had shut its door. The quiet hours at the porter's desk were not idle: reading, you were gathering that drive back. When it turned outwards again it came with a new aim, the breakfast service, leaner than the restaurant and more your own."
+      }
+    }
+  ]
+}

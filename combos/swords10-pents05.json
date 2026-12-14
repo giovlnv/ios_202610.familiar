@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "swords10",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords10",
+      "second": "pents05",
+      "title": {
+        "en": "A winter after the agency fails"
+      },
+      "keywords": {
+        "en": [
+          "The agency goes bust",
+          "Deposit and rent gone",
+          "Lean months",
+          "Help across the landing"
+        ]
+      },
+      "summary": {
+        "en": "The letting agency you paid a deposit and two months' rent to goes into administration a week before you move, and the money goes with it. The winter that follows is lean: a friend's box room, soup most nights and a pride that will not let you tell anyone at work. Then your friend's neighbour Kwabena knocks with a spare heater and the name of a good solicitor."
+      },
+      "negative": {
+        "en": "Pride can turn hardship into a private test you insist on failing alone. Refusing help that is plainly offered keeps you cold longer than the money does."
+      },
+      "advice": {
+        "en": "Accept Kwabena's help, register your claim with the administrators, and ask Citizens Advice what support is available for the winter."
+      },
+      "reversed": {
+        "first": {
+          "en": "You will not admit the money is lost and keep ringing the agency's dead number, sure someone will answer. The real hardship cannot be faced until the old hope ends; file the claim and stop waiting."
+        },
+        "second": {
+          "en": "The lean winter is shorter than you feared: a small payout from your insurance covers part of it. Use the relief to ask for help with the rest, rather than going back to silence."
+        },
+        "both": {
+          "en": "The boxes stay taped in the corner of the box room and you tell everyone the move is only delayed. Tell one person the truth; that conversation is the start of fixing it."
+        }
+      },
+      "jungian": {
+        "en": "Losing money to someone you trusted can stir a complex, a cluster of old feelings around one theme, here the conviction that you must never need anyone. That complex keeps you cold and quiet. When Kwabena knocks, the outer world offers what the complex forbids, and letting him in is a small but real change in how you see yourself."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "swords10",
+      "title": {
+        "en": "The old car finally fails"
+      },
+      "keywords": {
+        "en": [
+          "Running on loans",
+          "Refusing lifts",
+          "A failed inspection",
+          "Joining the rota"
+        ]
+      },
+      "summary": {
+        "en": "For three years you have kept an old estate car running on short-term loans and favours, refusing every offer of a lift because it felt like admitting you were struggling. This autumn it fails its inspection on six counts and goes to the scrapyard. The ending stings, and within a fortnight you are on your street's school-run rota, sharing petrol money and talking to neighbours you had only waved at."
+      },
+      "negative": {
+        "en": "Taking the loss of the car as one more proof that things never go your way is the easy story. That story kept you in debt for three years."
+      },
+      "advice": {
+        "en": "Pay off the last car loan before taking on anything new, and say yes to the rota for a full term before deciding what comes next."
+      },
+      "reversed": {
+        "first": {
+          "en": "The struggle was easing before the car failed; a pay rise had come through. Scrapping it is a choice now, not a defeat, so put the money towards the loan instead of a replacement."
+        },
+        "second": {
+          "en": "The car scrapes through on a borrowed part, and you keep going while the debt grows. Ask a mechanic what the next repair will cost, and decide before you pay for it."
+        },
+        "both": {
+          "en": "The car sits on the drive, untaxed and unsold, and you take long buses rather than ask anyone. Phone the scrapyard for a price and ask one neighbour for a lift on Monday."
+        }
+      },
+      "jungian": {
+        "en": "Refusing lifts for three years rested on projection: you saw in your neighbours the harsh judge that was really your own shame. When the car goes, so does the prop that kept you away from them. On the rota they turn out to be ordinary people with their own tight months, and the judge shrinks back to its real size."
+      }
+    }
+  ]
+}

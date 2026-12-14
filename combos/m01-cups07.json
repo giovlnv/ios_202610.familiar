@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "cups07"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "cups07",
+      "title": {
+        "en": "Too many doors, too many talents"
+      },
+      "keywords": {
+        "en": [
+          "Skill scattered across options",
+          "Starting five things at once",
+          "Cleverness feeding daydreams",
+          "Possibility as distraction"
+        ]
+      },
+      "summary": {
+        "en": "You are capable and full of ideas, and that strength starts to spread in every direction. You begin an app, a garden, a novel and an online shop in the same month. Each one looks promising, none gets your full attention, and soon the possibilities feel more real than anything you have finished."
+      },
+      "negative": {
+        "en": "Talent can make you believe you can do everything at once. You end up with many beginnings and a growing fear of being found out."
+      },
+      "advice": {
+        "en": "List every plan you are carrying, then choose one to finish this month. Park the others on paper, not in your head."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your focus is already weak, and the options become an escape from doing anything. Pick the smallest plan and do it before you dream another."
+        },
+        "second": {
+          "en": "You are focused and skilled, but you refuse to dream and cut every idea down too quickly. Let one wild option sit for a week before you judge it."
+        },
+        "both": {
+          "en": "Drive and imagination are both muted, and the choices seem equally grey. Go back to an idea that once excited you and take one practical step on it."
+        }
+      },
+      "jungian": {
+        "en": "The trickster, Jung's figure of cleverness and play, can turn its tricks on its owner. Here a quick, inventive mind keeps itself busy with dazzling options and so avoids the plain work of choosing. The gift is real creative range. The shadow is fooling yourself that keeping every door open is freedom, when it is fear of committing to one."
+      }
+    },
+    {
+      "first": "cups07",
+      "second": "m01",
+      "title": {
+        "en": "From daydream to working model"
+      },
+      "keywords": {
+        "en": [
+          "Choosing one dream",
+          "Fantasy given a body",
+          "Out of the fog",
+          "Testing the wish"
+        ]
+      },
+      "summary": {
+        "en": "For a while you have lived among possibilities: other careers, other cities, other lives you might lead. Then you choose one, and suddenly you have the will and skills to make it real. The dream of a ceramics studio becomes a kiln in the garage, the vague plan to move becomes a lease signed."
+      },
+      "negative": {
+        "en": "The dream you pick can still be an illusion. Without testing it against real costs and real days, the plan wears thin once the first problems appear."
+      },
+      "advice": {
+        "en": "Before you commit, try the chosen dream for one weekend in practice. Let reality tell you what to keep."
+      },
+      "reversed": {
+        "first": {
+          "en": "The options still have you confused, and you act on a whim to end the uncertainty. Give yourself a deadline to choose properly rather than jumping."
+        },
+        "second": {
+          "en": "You choose a dream, but your hands will not follow and it stays on paper. Book one concrete step, a class or a viewing, for this week."
+        },
+        "both": {
+          "en": "You keep circling options and nothing moves, so the fog thickens. Talk the choices through with someone practical; saying them aloud shows which ones are real."
+        }
+      },
+      "jungian": {
+        "en": "Jung distinguished passive fantasy, which drifts and soothes, from active imagination, where you meet your images with full attention and let them speak. Moving from daydreams to a chosen plan is that shift. Its gift is a wish grounded enough to be lived. The shadow is a mind so used to imagining that it panics when a dream starts to make demands."
+      }
+    }
+  ]
+}

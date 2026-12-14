@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups03",
+    "cups04"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "cups04",
+      "title": {
+        "en": "The party you would rather miss"
+      },
+      "keywords": {
+        "en": [
+          "Celebration",
+          "Boredom",
+          "Withdrawal in company",
+          "Finding your way back in"
+        ]
+      },
+      "summary": {
+        "en": "Your oldest friends are throwing a big fortieth for one of the group, with a band and a marquee. You go, but you spend most of the night at the edge of the marquee, bored and faintly irritated, wondering why the old jokes no longer land. Everyone else seems to be having the time of their lives."
+      },
+      "negative": {
+        "en": "Withdrawal in company can look like sulking to others. If you leave early without explanation, your friends may take it personally."
+      },
+      "advice": {
+        "en": "Find one friend you have not talked to properly in years and spend half an hour with them away from the noise."
+      },
+      "reversed": {
+        "first": {
+          "en": "Fraying has been happening for a while, and the party only shows how far. Accept that some bonds change."
+        },
+        "second": {
+          "en": "The boredom is passing tiredness, not a deeper change. Go home early and see how you feel in a week."
+        },
+        "both": {
+          "en": "You stop going to the group's gatherings and they stop inviting you. Ring one friend and suggest something smaller."
+        }
+      },
+      "jungian": {
+        "en": "Groups we have belonged to for years can begin to feel like old clothes, comfortable but no longer quite fitting. The psyche may be signalling a need for something different, or simply for rest. Paying attention to which friendships still nourish you is part of becoming more fully yourself."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "cups03",
+      "title": {
+        "en": "A picnic you could not refuse"
+      },
+      "keywords": {
+        "en": [
+          "Apathy",
+          "Friends who insist",
+          "Joining in again",
+          "Celebration returns"
+        ]
+      },
+      "summary": {
+        "en": "For months you have turned down every invitation, comfortable in a grey routine of work and television. Then your three closest friends turn up at your door with a picnic and refuse to leave until you come to the park. By the end of the afternoon you are laughing harder than you have in a year."
+      },
+      "negative": {
+        "en": "Being rescued from a slump can make you rely on others to lift you. If you wait for them to drag you out every time, the slump will return."
+      },
+      "advice": {
+        "en": "Make the next plan yourself, and invite them to something you choose."
+      },
+      "reversed": {
+        "first": {
+          "en": "The slump was deeper than boredom, and one afternoon does not fix it. Talk to someone you trust about how you have been."
+        },
+        "second": {
+          "en": "Your friends' cheerfulness feels forced, and you are not sure they understand. Tell one of them how you really feel."
+        },
+        "both": {
+          "en": "You refuse the picnic and they leave. Send them a message later saying thank you for trying."
+        }
+      },
+      "jungian": {
+        "en": "Apathy can be the psyche drawing back to rest, but it can also become a habit. Friends who refuse to let you disappear are acting as the outer voice of the part of you that still wants life. Following them back into company is a way of listening to that voice."
+      }
+    }
+  ]
+}

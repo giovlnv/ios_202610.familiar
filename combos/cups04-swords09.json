@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "swords09",
+      "title": {
+        "en": "Idle days, restless nights"
+      },
+      "keywords": {
+        "en": [
+          "Daytime apathy",
+          "Night worry",
+          "Avoidance",
+          "Unresolved questions"
+        ]
+      },
+      "summary": {
+        "en": "During the day you drift, watching television and turning down invitations, insisting that nothing interests you. At three in the morning, though, your mind races through money, your career and whether you have wasted your thirties. The two states seem unrelated, but they feed each other."
+      },
+      "negative": {
+        "en": "Avoiding things by day can leave the mind to do its worrying by night. If you keep ignoring the questions in daylight, they will keep waking you up."
+      },
+      "advice": {
+        "en": "Give the worries a daylight slot: twenty minutes each afternoon to write them down and decide one small action for each."
+      },
+      "reversed": {
+        "first": {
+          "en": "The daytime flatness is a way of not facing the worries, which only makes them louder at night. Face one of them before lunch tomorrow."
+        },
+        "second": {
+          "en": "The night thoughts are exaggerated, but they point to real questions you have been avoiding. Take the questions seriously and the panic less so."
+        },
+        "both": {
+          "en": "You try to fill every hour with busy distraction and still lie awake. Sit quietly with the worries instead, at a time of your choosing."
+        }
+      },
+      "jungian": {
+        "en": "The psyche compensates. What is ignored by day returns at night, often in exaggerated form. In Jung's model the unconscious balances the conscious attitude; daytime indifference may be matched by nighttime anxiety. Bringing the worries into daylight lets the two halves meet and calm each other."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "cups04",
+      "title": {
+        "en": "Worry that drains the colour"
+      },
+      "keywords": {
+        "en": [
+          "Night worry",
+          "Weariness",
+          "Withdrawal",
+          "Lost pleasures"
+        ]
+      },
+      "summary": {
+        "en": "For months you have lain awake going over the café's falling takings, the lease renewal in March and your brother's unpaid loan. By day you are so tired that you have stopped going to your Friday quiz and no longer feel like seeing anyone. Life has narrowed to the spreadsheet by day and the ceiling at three in the morning."
+      },
+      "negative": {
+        "en": "Persistent worry can drain the colour from everything. If you let it take over, you lose the very pleasures that would help you think straight about the café."
+      },
+      "advice": {
+        "en": "Keep one pleasure in the week fixed, such as the Friday quiz, even if you only manage an hour and leave before the last round."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry has become a habit that crowds out everything else, including useful planning. Notice when you are worrying from habit rather than need."
+        },
+        "second": {
+          "en": "Your withdrawal is understandable, but it leaves you alone with the numbers. Tell your quiz team what is going on; one of them may know about leases."
+        },
+        "both": {
+          "en": "You force yourself to be cheerful at the counter and feel worse at night. Let at least one person see how worried you really are."
+        }
+      },
+      "jungian": {
+        "en": "Worry that runs for months wears the psyche down, and indifference follows. Jung understood that the mind needs rest and pleasure to restore its balance, just as it needs effort. Keeping one source of enjoyment alive gives the worried mind a place to set its load down, and problems often look smaller when you come back to them."
+      }
+    }
+  ]
+}

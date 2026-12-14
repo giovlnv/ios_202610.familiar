@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups05",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups05",
+      "second": "pents05",
+      "title": {
+        "en": "Grief that empties the purse"
+      },
+      "keywords": {
+        "en": [
+          "Loss followed by hardship",
+          "Too proud to ask",
+          "Help close by",
+          "Getting through together"
+        ]
+      },
+      "summary": {
+        "en": "After your best client, a wedding magazine, closes, your photography work dries up within months. The sadness about the magazine slides into money trouble: the rent is late, the heating stays off and you eat toast for supper. Your oldest friend has offered help twice, and each time pride makes you say you are managing."
+      },
+      "negative": {
+        "en": "Pride keeps you struggling alone while help sits a phone call away, and the hardship lasts longer than it needs to."
+      },
+      "advice": {
+        "en": "Accept your friend's offer for one month's rent, and book an appointment with a debt adviser. Tell two former clients you are taking bookings."
+      },
+      "reversed": {
+        "first": {
+          "en": "The loss of the magazine is not what hurts most; the work had felt stale for years. Admit that, and look for clients you would enjoy."
+        },
+        "second": {
+          "en": "The hardship eases sooner than you feared once you accept a little help. Use the breathing room to rebuild your client list, not to forget the lesson."
+        },
+        "both": {
+          "en": "Debts and sadness are both hidden from everyone, and you get by quietly. Telling one person the real numbers would end the isolation."
+        }
+      },
+      "jungian": {
+        "en": "Pride that refuses help often hides a shadow of shame, the belief that needing others makes you less. Grief and money trouble together press on that belief. Letting a friend pay one month's rent is a small act of humility that loosens the shame and reminds you that being helped is ordinary."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "cups05",
+      "title": {
+        "en": "The strike ends, the sorrow starts"
+      },
+      "keywords": {
+        "en": [
+          "Shared hardship",
+          "Defeat after a long struggle",
+          "Missing the solidarity",
+          "What was gained anyway"
+        ]
+      },
+      "summary": {
+        "en": "For four months you and your workmates at the bus depot have been on strike, living on savings and food parcels, keeping each other going on the picket line. Then the union accepts a deal that gives you almost nothing. You return to work with empty pockets and a strange grief, as much for the warmth of those mornings as for the lost demands."
+      },
+      "negative": {
+        "en": "Bitterness at the union turns into bitterness at your colleagues, and the solidarity that carried you through the hard months breaks apart."
+      },
+      "advice": {
+        "en": "Meet the people from your picket line for a drink, and name what you did achieve together. Then sort out the arrears one bill at a time."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship was less extreme for you than for others, and you feel awkward grieving. Offer some help to those hit hardest."
+        },
+        "second": {
+          "en": "Defeat is shrugged off as if it does not matter, and you avoid the meetings where it is discussed. Go to one, and listen."
+        },
+        "both": {
+          "en": "Debts and disappointment are both kept quiet, and the depot is subdued. One honest conversation in the canteen would bring people back together."
+        }
+      },
+      "jungian": {
+        "en": "Kinship libido is the drive that binds people into a tribe through shared effort. On the picket line it was fully alive, and its loss hurts more than the lost pay. It does not have to vanish with the strike; it can be kept alive in smaller ways, through the people who stood beside you."
+      }
+    }
+  ]
+}

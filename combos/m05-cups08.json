@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "cups08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "cups08",
+      "title": {
+        "en": "Leaving the fold"
+      },
+      "keywords": {
+        "en": [
+          "Outgrowing a shared faith",
+          "Walking away from the expected",
+          "Meaning beyond the institution",
+          "A quiet departure"
+        ]
+      },
+      "summary": {
+        "en": "You were raised in or joined a shared way of life: a church, a profession, a family business with clear expectations. It gave you a lot, and now it no longer fits. One day you stop going, hand in your notice or tell your parents, and set off to find a meaning you can call your own, even though it means walking alone for a while."
+      },
+      "negative": {
+        "en": "Leaving can be a reaction rather than a search. You walk out on the whole community, including people who loved you, to escape one rule you could have questioned from inside."
+      },
+      "advice": {
+        "en": "Before you leave, name what you are taking with you from the old way. Say goodbye properly to the people who mattered."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition has already lost its hold, so leaving is quieter than you feared. Do not invent a dramatic break that is not needed."
+        },
+        "second": {
+          "en": "You know the old way is over for you but keep postponing the departure out of guilt. Set a date to tell the people concerned."
+        },
+        "both": {
+          "en": "You stay inside, unconvinced, and do not search either, so meaning drains from both. Spend one hour a week exploring a question the old way never let you ask."
+        }
+      },
+      "jungian": {
+        "en": "Jung said individuation sometimes requires separating from the collective norms that raised you, not out of spite but to find what is yours. Walking away from a shared faith or path is that separation made visible. The gift is a life you choose. The shadow is guilt, or a lonely pride that refuses all company on the way."
+      }
+    },
+    {
+      "first": "cups08",
+      "second": "m05",
+      "title": {
+        "en": "The seeker takes vows"
+      },
+      "keywords": {
+        "en": [
+          "Search ending in commitment",
+          "A new community found",
+          "Training for a calling",
+          "From wanderer to teacher"
+        ]
+      },
+      "summary": {
+        "en": "You walked away from something that looked fine on paper: the corporate job, the marriage that had gone quiet, the town you grew up in. After months of searching you find what you were looking for in a structured path: training as a nurse, a retreat that becomes a yearly practice, a community with its own rules. The search turns into a commitment."
+      },
+      "negative": {
+        "en": "After so long adrift, you can take on the new path too completely. You adopt every rule and opinion of the new group and lose the independence that made you leave in the first place."
+      },
+      "advice": {
+        "en": "Commit to the training or community for a set period, such as a year. Keep a journal of what you agree with and what you do not."
+      },
+      "reversed": {
+        "first": {
+          "en": "The departure was not finished, and part of you still looks back. Settle what you left before you take new vows."
+        },
+        "second": {
+          "en": "The search has led you to a path, yet you hover at the door and will not sign up. Ask what you fear the commitment would cost."
+        },
+        "both": {
+          "en": "You stopped searching and have not committed to anything, so the restlessness simmers. Visit one place or group you have been curious about and simply attend."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the Self, the centre of the whole psyche, as what quietly steers a long search. When the seeker finally commits to a path, it can feel like finding something that was already waiting. The gift is a vocation that fits. The shadow is mistaking the new institution for the Self, and handing it the authority you only just reclaimed."
+      }
+    }
+  ]
+}

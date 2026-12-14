@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m10",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m10",
+      "second": "swords04",
+      "title": {
+        "en": "Fate asks for a pause"
+      },
+      "keywords": {
+        "en": [
+          "Rest as response",
+          "Stillness in the turn",
+          "Recovering from the shift",
+          "Waiting for the next beat"
+        ]
+      },
+      "summary": {
+        "en": "Life throws a curveball, and you take a moment to catch your breath. The job changes overnight, or a sudden move upends your routine, and the wisest thing to do is lie still for a while. You let the dust settle before you decide where to go next."
+      },
+      "negative": {
+        "en": "You use the rest as an excuse to avoid the new shape of things. Staying in bed feels like safety, but it can become a delay that lets the opportunity pass."
+      },
+      "advice": {
+        "en": "Stop doing for a day. Sleep, walk, sit in silence, and let the shock of the change wear off before you make your next move."
+      },
+      "reversed": {
+        "first": {
+          "en": "The change is there, but the rest is stuck or denied. You try to push through the confusion without a pause, and the fatigue makes the shift harder to handle."
+        },
+        "second": {
+          "en": "You needed the break, but it does not land. You lie down but your mind is still racing about the new situation; the recovery is delayed until you stop fighting the turn."
+        },
+        "both": {
+          "en": "Change and recovery both stall: things have stopped moving and you are too tired to get up. One honest hour of rest, or one small practical step, gets you going again."
+        }
+      },
+      "jungian": {
+        "en": "After a shock the psyche often withdraws, and Jung saw this kind of introversion as the time when the unconscious sorts what the ego cannot. Lying low after the move is not laziness; something is reorganising underneath. The gift is a decision that arrives rested. The shadow is hiding there, letting the retreat become a tomb while life moves on outside."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "m10",
+      "title": {
+        "en": "Rest meets the turn"
+      },
+      "keywords": {
+        "en": [
+          "Recovery interrupted",
+          "Peace with a deadline",
+          "Waking up to change",
+          "Strength back for the turn"
+        ]
+      },
+      "summary": {
+        "en": "The quiet period ends when the world decides it is time to move. The phone rings, the deadline arrives, or the family needs you, and you rise from your rest with fresh strength. The rest becomes the foundation for the next turn rather than an escape from it."
+      },
+      "negative": {
+        "en": "The return is abrupt and you are not ready. You may feel dragged out of your sanctuary into a situation you have not processed, leading to a rushed reaction."
+      },
+      "advice": {
+        "en": "Use your rest well. Take the clarity you gained in silence and apply it to the next move, rather than rushing back into the noise."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rest is incomplete, but the change forces you up anyway. You wake up groggy and unprepared, having to face the turn without the full benefit of your recovery."
+        },
+        "second": {
+          "en": "You rise, but things outside feel unpredictable. Strength returns, yet the direction is unclear; you are moving without knowing where the change is taking you."
+        },
+        "both": {
+          "en": "The rest was a delay, and the change is now a burden. You are back in the world but still carrying the weight of the pause. Clarify what the new cycle actually requires before you start running."
+        }
+      },
+      "jungian": {
+        "en": "Jung described two movements of attention, inward in introversion and outward in extraversion, and health lies in the rhythm between them. Here the inward phase ends because life calls: the phone, the deadline, the family. The gift is returning rested and clearer. The danger is swinging fully outward again and losing what the quiet taught you."
+      }
+    }
+  ]
+}

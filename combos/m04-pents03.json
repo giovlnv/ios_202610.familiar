@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "pents03",
+      "title": {
+        "en": "The planner who trusts the crew"
+      },
+      "keywords": {
+        "en": [
+          "Leadership meeting craft",
+          "A plan for skilled hands",
+          "Building with a team",
+          "Authority that delegates"
+        ]
+      },
+      "summary": {
+        "en": "You have the overview and the authority: you set the budget, the timeline, the standards. The work itself now needs other people's skills. You hire the builders for the loft conversion and let the electrician tell you where the sockets should go, or hand the design to the colleague who is better at it than you."
+      },
+      "negative": {
+        "en": "Command can smother craft. If you check every step and overrule the experts, good people stop offering their judgement and the work becomes merely adequate."
+      },
+      "advice": {
+        "en": "Agree the goal and the deadline clearly, then step back. Ask one skilled person on the job what they would do differently, and act on it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your authority is uncertain or too heavy, and the team picks up on it. Settle what you actually want before asking others to build it."
+        },
+        "second": {
+          "en": "The plan is sound, but the collaboration falters: the right skills are missing or people do the minimum. Look for the one person who cares about quality and involve them more."
+        },
+        "both": {
+          "en": "Leadership is vague and the work careless, and the project drags. Meet everyone involved, agree one standard together, and set the next small milestone."
+        }
+      },
+      "jungian": {
+        "en": "Jung described projection: we see in others what we have not owned in ourselves. A leader who cannot trust the team is often projecting his own doubt about his competence. The gift here is a leader who knows his part and respects the others' craft. The shadow is the boss who needs to feel superior to the people whose hands actually do the work."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m04",
+      "title": {
+        "en": "From good work to leading"
+      },
+      "keywords": {
+        "en": [
+          "Skill earning authority",
+          "The craftsman steps up",
+          "Vocation becoming responsibility",
+          "Leading from the bench"
+        ]
+      },
+      "summary": {
+        "en": "You have been doing careful, skilled work alongside others: on a building site, in a kitchen, in a software team. People notice, and the role changes. You are asked to run the crew, train the new starters, or set up on your own with a name on the door and others depending on you."
+      },
+      "negative": {
+        "en": "A good craftsperson can make an awkward boss. You might keep doing the work yourself because it is easier, and the team waits on you instead of growing."
+      },
+      "advice": {
+        "en": "Teach one skill this week instead of doing the task. Decide which parts of the job are now yours to lead and which still need your hands."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your craft is not quite where you think it is, or you have been coasting. Brush up before you take charge, or the team will notice."
+        },
+        "second": {
+          "en": "You have earned the authority but refuse to use it, staying one of the gang. Somebody has to decide; say clearly what you expect."
+        },
+        "both": {
+          "en": "The work has gone slack and nobody leads, and the project goes in circles. Return to the basics of your craft for a week; good work done visibly brings back the standing to lead."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw individuation as becoming the whole person you already are underneath, and for many that happens through work. Here a vocation, learnt by doing, ripens into responsibility for others. The gift is authority rooted in real competence, which people trust. The shadow is losing the love of the craft once you sit at the top, and becoming a manager who has forgotten how things are made."
+      }
+    }
+  ]
+}

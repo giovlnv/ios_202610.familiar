@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "cups10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "cups10",
+      "title": {
+        "en": "Custom that keeps a family warm"
+      },
+      "keywords": {
+        "en": [
+          "Rituals that gather everyone",
+          "Faith turned into a home",
+          "Belonging before happiness",
+          "The long table on Sundays"
+        ]
+      },
+      "summary": {
+        "en": "You grow up inside a set of customs: Sunday lunch at your grandmother's, the same songs at every birthday, a shared faith or a family code. Kept with care, those habits turn into a home people want to come back to. Years later the whole family still crowds round one table, and the joy feels earned rather than lucky."
+      },
+      "negative": {
+        "en": "Custom can be kept for its own sake. When smiling at the table matters more than what anyone actually feels, the family looks happy and is quietly tense."
+      },
+      "advice": {
+        "en": "Keep the ritual that still brings people together and drop one that only survives out of duty. Ask the youngest at the table what they would change."
+      },
+      "reversed": {
+        "first": {
+          "en": "The customs have gone stiff or empty, yet the affection between you holds anyway. Let the family invent a new habit that fits who you are now."
+        },
+        "second": {
+          "en": "The rituals are kept, but the warmth is missing or forced. Talk about the strain directly rather than hoping one more celebration will fix it."
+        },
+        "both": {
+          "en": "Old customs have lapsed and the family rarely meets, each in their own corner. One unforced invitation, a meal with no occasion, can start something again."
+        }
+      },
+      "jungian": {
+        "en": "Jung wrote about the archetype of the family as something larger than its members, carried in rituals that hold feeling across generations. A person here finds that inherited forms, kept alive, give love somewhere to live. The gift is belonging that does not have to be earned. The shadow is conformity: playing a role at the table so the picture stays intact while your own truth goes unsaid."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "m05",
+      "title": {
+        "en": "Happiness asks for a vow"
+      },
+      "keywords": {
+        "en": [
+          "Joy that wants to be witnessed",
+          "Making a happy home official",
+          "A ceremony for what is true",
+          "Love seeking a shape"
+        ]
+      },
+      "summary": {
+        "en": "Life at home is good: you and your partner have built something warm, the children are thriving, friends drop by. That fullness wants to be marked and shared. You decide to marry after ten years together, name godparents, or start a yearly gathering so the happiness has a form others can witness and keep."
+      },
+      "negative": {
+        "en": "Making it official can bring in other people's rules. Family or community expectations can start telling you how your happy home ought to look."
+      },
+      "advice": {
+        "en": "Choose a ritual that says something true about your life together. Write your own words for it, and invite only people who know you as you are."
+      },
+      "reversed": {
+        "first": {
+          "en": "The happiness is shaky or partly pretend, and a ceremony is being asked to fix it. Look at what is wrong at home before making any vow about it."
+        },
+        "second": {
+          "en": "The love is real, but the institution does not welcome it: a family that disapproves, a church that will not bless it. Find or build the circle that does."
+        },
+        "both": {
+          "en": "The joy has dimmed and no form fits it, so you put off every decision. Start with a small private ritual of your own, a dinner or a walk, before anything formal."
+        }
+      },
+      "jungian": {
+        "en": "A ritual, for Jung, was a way of giving an inner experience a shared form so it could be held and remembered. Here a person feels the Self, the sense of wholeness, in an ordinary family life and looks for a way to honour it. The gift is joy anchored in something lasting. The shadow is handing the meaning over to an institution and forgetting that you were the ones who made it."
+      }
+    }
+  ]
+}

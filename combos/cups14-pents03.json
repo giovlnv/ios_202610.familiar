@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups14",
+    "pents03"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups14",
+      "second": "pents03",
+      "title": {
+        "en": "Calm lead, shared craft"
+      },
+      "keywords": {
+        "en": [
+          "Patient organiser",
+          "Volunteer restorers",
+          "Skills combined",
+          "A shared project"
+        ]
+      },
+      "summary": {
+        "en": "At your local heritage railway, you are asked to lead the restoration of an old signal box, because you keep volunteers happy. You find a retired engineer, a teenage welder and a sign painter, and you spend the first evening listening to what each wants to learn. By summer the signal box has new windows, painted lettering and a team that turns up every Saturday."
+      },
+      "negative": {
+        "en": "Keeping everyone happy can blur who decides. If you avoid settling disagreements about the paintwork, the project stalls while the strongest personality quietly takes over."
+      },
+      "advice": {
+        "en": "Give each volunteer one part of the building they are responsible for, and hold a short monthly meeting where decisions are made and written down."
+      },
+      "reversed": {
+        "first": {
+          "en": "Behind the easy manner sits frustration that nobody else organises anything, and you are doing every task between sessions. Hand the tool inventory and the rota to someone else by the next Saturday."
+        },
+        "second": {
+          "en": "The team never gels: the engineer redoes the welder's joins, and people stop turning up. Pair the two of them on one task with a set deadline, and thank them in front of the group when it is finished."
+        },
+        "both": {
+          "en": "The signal box sits half-stripped under scaffolding, the group chat goes quiet and the trust starts asking questions. Inviting everyone to one Saturday with a simple goal, finishing a single panel, would restart the project."
+        }
+      },
+      "jungian": {
+        "en": "Wholeness, in the psychological sense, means each part of a person having a role without one part taking over. The team is a picture of it: the engineer's precision, the young welder's nerve, the painter's eye and your patience. Keeping each part in play is your task on the project, and it is also what you do inside yourself on a good day."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "cups14",
+      "title": {
+        "en": "From the team to its head"
+      },
+      "keywords": {
+        "en": [
+          "A promotion",
+          "Former peers",
+          "Calm authority",
+          "Respect earned"
+        ]
+      },
+      "summary": {
+        "en": "After five years on the IT support desk of a university, you are promoted to lead the team you used to joke with at lunch. The first weeks are awkward: old friends test you, and you are tempted to act tough. Instead you hold one-to-one chats, keep your temper when a server fails on a Monday, and let your steadiness speak for you."
+      },
+      "negative": {
+        "en": "Wanting to stay liked can stop you making hard calls. If you go easy on an old friend who keeps missing tickets, the rest of the team will lose respect for both of you."
+      },
+      "advice": {
+        "en": "Set out your expectations in writing for everyone equally, and have the difficult conversation with your old friend early, in private."
+      },
+      "reversed": {
+        "first": {
+          "en": "The team was never as close as you remember, and some resented you before the promotion. Ask each person what they need from a team lead, and act on one of the answers."
+        },
+        "second": {
+          "en": "Your calm turns distant, and you eat lunch at your desk and stop joining the jokes. Join the team for lunch once a week and let them see you are the same person."
+        },
+        "both": {
+          "en": "You avoid leading and the team avoids being led, and tickets pile up unanswered. Calling a short Monday meeting to share out the week's tasks would get things moving again."
+        }
+      },
+      "jungian": {
+        "en": "Moving from peer to leader asks you to hold a new role without becoming it. Identification with a role, mistaking the position for who you are, pushes some new managers into a toughness that is not theirs. The steadier path is to let authority grow from the person you already are, which the team can recognise and trust."
+      }
+    }
+  ]
+}

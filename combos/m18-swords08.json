@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m18",
+    "swords08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "swords08",
+      "title": {
+        "en": "Fear builds its own walls"
+      },
+      "keywords": {
+        "en": [
+          "Anxiety that shrinks the world",
+          "Believing there is no way",
+          "Isolation by small steps",
+          "Free to walk out"
+        ]
+      },
+      "summary": {
+        "en": "Late in your degree, a creeping fear that you are not clever enough settles in. Bit by bit it becomes a conviction: you cannot finish, cannot ask for an extension, cannot face your supervisor. You stop going to the library and sit at home with the thesis open, sure there is no way out, though nobody is stopping you."
+      },
+      "negative": {
+        "en": "The belief in your own helplessness feels like plain realism. The longer you stay alone with it, the more convincing it sounds, and the fewer people know you need a hand."
+      },
+      "advice": {
+        "en": "Email your supervisor two lines today: where you are, and that you need help. Ask for one meeting, not a solution."
+      },
+      "reversed": {
+        "first": {
+          "en": "Panic has eased, but the habits it built remain: the closed door, the unanswered emails. Undo one habit this week and the rest will loosen."
+        },
+        "second": {
+          "en": "Anxiety runs high, yet the trap is already loosening: a friend checks in, the deadline moves. Accept the help before your fear explains it away."
+        },
+        "both": {
+          "en": "The dread is muffled and the sense of being trapped has become routine, so nothing hurts and nothing moves. Go to the library for one hour tomorrow, with no goal but showing up."
+        }
+      },
+      "jungian": {
+        "en": "A complex is a cluster of feeling around a core belief, here \"I am not capable\", and it can take over the ego's view of the world. Under its spell every fact seems to confirm the belief, and the exits look like walls. Seeing the complex for what it is, a mood with a history, is often enough to make the door visible again."
+      }
+    },
+    {
+      "first": "swords08",
+      "second": "m18",
+      "title": {
+        "en": "Hours lost in daydreams"
+      },
+      "keywords": {
+        "en": [
+          "Feeling hemmed in",
+          "Escape into fantasy",
+          "Late hours on the screen",
+          "Dreams that point somewhere"
+        ]
+      },
+      "summary": {
+        "en": "You feel boxed in by a job you think you cannot leave and a rent you can barely cover. Since you see no practical way out, you leave in the only way available: late nights in an online game, long daydreams of another life on the bus. The situation stays exactly where it was while your inner life drifts further from it."
+      },
+      "negative": {
+        "en": "The daydreams become a soft second home that makes the real one easier to tolerate and harder to change. Months go by in which you never once check whether the limits are real."
+      },
+      "advice": {
+        "en": "Treat one daydream as information: what does it keep giving you that daily life lacks? Find one small, real version of it this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hemmed-in feeling is lifting, but the escape habit runs on by itself. Notice when you reach for the screen out of habit rather than need."
+        },
+        "second": {
+          "en": "Trapped as you feel, you refuse yourself any escape and grimly push on. Let the imagination have some room; it can show you a door the will cannot see."
+        },
+        "both": {
+          "en": "You feel neither trapped nor dreamy, only tired and flat. Write down three things you would change if you were sure nobody would judge you."
+        }
+      },
+      "jungian": {
+        "en": "Fantasy is not only escape. Jung treated it as the psyche's way of rehearsing what the conscious mind will not yet allow. The game worlds and daydreams carry a message about freedom and competence that daily life is starved of. Active imagination, holding a fantasy on purpose and asking what it wants, turns escape into direction."
+      }
+    }
+  ]
+}

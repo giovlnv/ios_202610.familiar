@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "pents01",
+    "pents13"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "pents01",
+      "second": "pents13",
+      "title": {
+        "en": "A small fund for the nursery"
+      },
+      "keywords": {
+        "en": [
+          "A practical gift",
+          "Care that provides",
+          "Steady hands",
+          "Feeding others well"
+        ]
+      },
+      "summary": {
+        "en": "You run the kitchen at a council nursery for forty children, cooking on a budget that barely covers pasta. A local supermarket's community fund gives you two thousand pounds for fresh produce. Within a month the menu has proper vegetables, the toddlers are eating lentil stew, and the staff start asking for your recipes."
+      },
+      "negative": {
+        "en": "Practical care given with new money can become martyrdom: you take on the shopping, the cooking and the fundraising alone, and run yourself ragged by spring."
+      },
+      "advice": {
+        "en": "Share the recipes with the staff, train one assistant to cook two days a week, and apply for the fund again next year."
+      },
+      "reversed": {
+        "first": {
+          "en": "The fund is smaller than the need; two thousand pounds lasts one term. Plan the menu for that term, not for the year."
+        },
+        "second": {
+          "en": "You spend the money carefully but stop enjoying the cooking, every meal a sum. Keep one dish a week just for the pleasure of it."
+        },
+        "both": {
+          "en": "Two thousand pounds sits unspent while you worry about spending it wrongly. Buy one week's vegetables and see what the children actually eat."
+        }
+      },
+      "jungian": {
+        "en": "The nourishing mother is one of the oldest images in the psyche, and it lives in practical acts as much as in feeling. Cooking for forty children on a real budget is that image made ordinary. The gift lets you feed them well, and the care in how you do it is the part no fund can buy."
+      }
+    },
+    {
+      "first": "pents13",
+      "second": "pents01",
+      "title": {
+        "en": "Caring that turns into a business"
+      },
+      "keywords": {
+        "en": [
+          "Natural kindness",
+          "Practical skill",
+          "A first paying client",
+          "Value in what you give"
+        ]
+      },
+      "summary": {
+        "en": "For years neighbours have asked you to look after their elderly parents' paperwork, the bills, the pension forms, the council letters, and you have done it for biscuits. This year a solicitor asks whether you would do it professionally for her clients. You register as a sole trader and set an hourly rate for the first time."
+      },
+      "negative": {
+        "en": "Turning care into income can make you feel mercenary, so you undercharge and feel exploited, or charge fairly and feel guilty."
+      },
+      "advice": {
+        "en": "Set a fair hourly rate, keep one free hour a week for neighbours who cannot pay, and write both down."
+      },
+      "reversed": {
+        "first": {
+          "en": "The care was less effortless than it looked; you have been tired for years. Charge enough that you can rest."
+        },
+        "second": {
+          "en": "The business opens but the first clients haggle and you give way. Keep your rate and let the hagglers go elsewhere."
+        },
+        "both": {
+          "en": "You keep doing it for biscuits and resent it quietly. Send the solicitor your rates before the end of the month."
+        }
+      },
+      "jungian": {
+        "en": "Kindness offered for years without return can swing into its opposite, enantiodromia, so that the helpful neighbour slowly becomes the bitter one. The giving side of the psyche forgets that it also needs to be fed. Setting an hourly rate is the generous self learning to receive, so that it can keep giving without draining away or keeping score."
+      }
+    }
+  ]
+}

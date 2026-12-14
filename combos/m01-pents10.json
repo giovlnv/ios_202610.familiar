@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "pents10",
+      "title": {
+        "en": "A start that becomes a legacy"
+      },
+      "keywords": {
+        "en": [
+          "Building something that lasts",
+          "Personal skill, shared wealth",
+          "From founder to tradition",
+          "Work for generations"
+        ]
+      },
+      "summary": {
+        "en": "You start something with your own skill and will: a shop, a school, a way of farming. Over years it grows into something bigger than you, a family business your children help run or a community centre the whole town relies on. What began as your idea becomes a tradition."
+      },
+      "negative": {
+        "en": "Building for the long term can make you rigid. You risk insisting on doing things your way long after the next generation needs room."
+      },
+      "advice": {
+        "en": "Write down what you want to pass on and what you are willing to let change. Talk to those who will carry it."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your start was rushed or half-hearted, and the legacy is built on shaky foundations. Review the agreements and the money now."
+        },
+        "second": {
+          "en": "You build well, but it does not take root: family members are not interested, or the structure is fragile. Ask what they want before you plan more."
+        },
+        "both": {
+          "en": "The drive and the sense of continuity are both weak, and nothing feels worth building. Talk to an older relative about what they built and why."
+        }
+      },
+      "jungian": {
+        "en": "The senex, as Jung used the image, is the old ruler who wants order and things that last. A founder can grow into that role, and here a personal start turns into a structure for others. The gift is stability that outlives you. The shadow is a ruler who cannot hand over the keys."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m01",
+      "title": {
+        "en": "Inheritance put to new use"
+      },
+      "keywords": {
+        "en": [
+          "Tradition meeting invention",
+          "Old wealth, fresh hands",
+          "Remaking the family trade",
+          "A legacy reworked"
+        ]
+      },
+      "summary": {
+        "en": "You inherit something: the family farm, a house, a business, or simply a way of doing things. With your own skill and ideas, you put it to new use. The farm becomes an organic box scheme, the family shop goes online, your grandmother's recipes become a cookbook."
+      },
+      "negative": {
+        "en": "Changing an inheritance can upset those who built it. You risk throwing out what was valuable just to make your mark."
+      },
+      "advice": {
+        "en": "Learn the old ways first, then change one thing at a time. Ask the older generation what they would keep."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inheritance comes with debts or family conflict, and you try to fix it with clever plans. Deal with the people before the plans."
+        },
+        "second": {
+          "en": "You receive a solid base, but your will to change it is weak. You stay the keeper; ask yourself whether that is your choice."
+        },
+        "both": {
+          "en": "The inheritance feels heavy and your drive to remake it is low, so nothing changes. Talk openly with family about what each of you wants."
+        }
+      },
+      "jungian": {
+        "en": "Jung felt that we carry questions our ancestors left unanswered, along with their houses and habits. Taking over a family trade means answering some of them in your own way. The gift is continuity with fresh life. The shadow is either clinging to the old ways or rejecting them so hard that you repeat their mistakes."
+      }
+    }
+  ]
+}

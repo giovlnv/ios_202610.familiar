@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups04",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "pents11",
+      "title": {
+        "en": "A course you nearly skip"
+      },
+      "keywords": {
+        "en": [
+          "Apathy",
+          "New study",
+          "Reluctant start",
+          "Curiosity returning"
+        ]
+      },
+      "summary": {
+        "en": "Your manager at the logistics firm has put your name down for a fully funded evening diploma in supply-chain management, and the first session is on Tuesday. You feel no spark and spend Monday night drafting an email to pull out. In the end you go, sit at the back and are surprised when the tutor's first case study, about a single container stuck in Felixstowe, makes you laugh."
+      },
+      "negative": {
+        "en": "Starting something new while feeling flat can make you look for reasons to quit before you have given it a chance. If you drop out in week one, you will never know whether the interest would have grown."
+      },
+      "advice": {
+        "en": "Commit to the first six sessions before judging the course, and ask one question in each, however small."
+      },
+      "reversed": {
+        "first": {
+          "en": "The flatness is partly resentment at being sent rather than choosing. Find one part of the subject you would have chosen anyway."
+        },
+        "second": {
+          "en": "The course is dry in places and the reading list long. Focus on the case studies, where the subject comes alive."
+        },
+        "both": {
+          "en": "You send the withdrawal email and spend Tuesday evenings at home feeling no better. Ask whether the next intake has space."
+        }
+      },
+      "jungian": {
+        "en": "The humble act of beginning can loosen apathy. The psyche does not always need enthusiasm before it acts; sometimes enthusiasm follows the action. Jung valued the attitude of the beginner, open and unknowing, as a way of letting new interests take root. A shipping container stuck in Felixstowe can be the unlikely door."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "cups04",
+      "title": {
+        "en": "An eager student goes quiet"
+      },
+      "keywords": {
+        "en": [
+          "Early enthusiasm",
+          "Waning interest",
+          "Plateau",
+          "Renewing commitment"
+        ]
+      },
+      "summary": {
+        "en": "You began your Open University degree in geology with great zeal, filling notebooks and joining every field trip. Halfway through the second year, the modules have become technical and the field trips cancelled, and you find yourself skipping tutorials and staring at the textbooks without taking anything in."
+      },
+      "negative": {
+        "en": "The middle of a long course can feel like a desert. If you drift away now, the effort of the first year may be wasted."
+      },
+      "advice": {
+        "en": "Talk to your tutor about the slump, and plan one field trip of your own to remind you why you started."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your early excitement was partly novelty, and now the real work begins. Find a slower, steadier reason to continue, such as the rocks on your own coastline."
+        },
+        "second": {
+          "en": "The course has lost its practical side, and you miss being outdoors. Join a local geology society for field walks."
+        },
+        "both": {
+          "en": "You defer the course indefinitely and the books gather dust on the landing. Set a date to decide properly, rather than letting the drift decide."
+        }
+      },
+      "jungian": {
+        "en": "Early enthusiasm often fades when study becomes difficult and the novelty wears thin. Jung recognised that the psyche needs a deeper motive than novelty to sustain long effort. Reconnecting with the original wonder, the first time a cliff face read like a history book, can turn a tired student back into a curious one."
+      }
+    }
+  ]
+}

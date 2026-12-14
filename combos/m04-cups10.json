@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m04",
+    "cups10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m04",
+      "second": "cups10",
+      "title": {
+        "en": "A firm roof, a warm home"
+      },
+      "keywords": {
+        "en": [
+          "Order that shelters the family",
+          "Rules that make room for love",
+          "Provider at the table",
+          "Structure under the warmth"
+        ]
+      },
+      "summary": {
+        "en": "You have done the unglamorous work: the budget, the rota, the repairs, the agreement with an ex about the children's weekends. That framework now holds something warm. Sunday lunches happen because someone made them possible, and the house feels like a home rather than a project."
+      },
+      "negative": {
+        "en": "A head of the household can start managing the happiness too. When everyone must be cheerful on schedule, family life turns into a performance kept up for your sake."
+      },
+      "advice": {
+        "en": "Keep the practical arrangements steady, then step back at the table. Let someone else choose this weekend's plan and follow it without correcting."
+      },
+      "reversed": {
+        "first": {
+          "en": "The structure under the home is shaky or run with too heavy a hand, and the warmth is partly forced. Look at which rule people tiptoe around and loosen it."
+        },
+        "second": {
+          "en": "You provide well, yet the closeness you built it for does not come. People share a roof and a calendar but not their lives; ask one of them how they really are."
+        },
+        "both": {
+          "en": "The household is disorganised and the affection thin, and everyone retreats to separate rooms. Fix one shared practical thing together, a meal or a repair, and let talk follow the task."
+        }
+      },
+      "jungian": {
+        "en": "Jung wrote about the persona, the mask that fits a social role, and families have one too: the picture of the perfect household. A firm, protective attitude can build the real thing, a place where people feel safe. The gift is a home that stands because someone carries responsibility. The shadow is a provider who needs the family photo to be flawless and quietly punishes anyone who spoils it."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "m04",
+      "title": {
+        "en": "Love that asks for a guardian"
+      },
+      "keywords": {
+        "en": [
+          "Happiness needing protection",
+          "Family first, then the rules",
+          "Taking charge of the circle",
+          "From celebration to stewardship"
+        ]
+      },
+      "summary": {
+        "en": "The good part has come first: a wedding, a new baby, a reunion that finally healed an old rift. Joy like that asks someone to look after it. You take out life insurance, draw up a will, or become the one who keeps the family calendar and settles disputes about who hosts Christmas."
+      },
+      "negative": {
+        "en": "Guarding the circle can turn into ruling it. Rules meant to protect the family start deciding who belongs and who has fallen out of favour."
+      },
+      "advice": {
+        "en": "Choose one practical step that protects those you love, a will or a shared savings plan, and agree it together. Explain your reasons instead of announcing them."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family happiness is partly a story you tell, with real strain underneath. Adding rules will only press the lid down; talk about the strain first."
+        },
+        "second": {
+          "en": "The love is real, but nobody takes responsibility, and bills, plans and promises drift. Someone has to hold the practical side; offer to do it for a defined time."
+        },
+        "both": {
+          "en": "Closeness is fragile and nobody wants to take charge, so everyone waits for someone else. Call a short family meeting about one concrete matter; deciding together starts to steady both."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the father archetype as the image of protection, law and provision that every culture builds. When happiness arrives first, that archetype is called up in someone who may never have wanted it. The gift is a person who grows into responsibility out of love. The shadow is the tyrant hidden in that image, who protects the family by controlling it and calls this care."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "pents03",
+      "title": {
+        "en": "The leap into the workshop"
+      },
+      "keywords": {
+        "en": [
+          "Beginner's instinct in craft",
+          "Trust turning into skill",
+          "New hands finding the tool",
+          "Learning by doing"
+        ]
+      },
+      "summary": {
+        "en": "Curiosity, not a plan, takes you into a new role or training course. Before long you are in a workshop, a kitchen or a studio, learning a craft beside people who know more than you. The leap turns into a specific skill, built by hand and in company."
+      },
+      "negative": {
+        "en": "A beginner who never commits stays a beginner. You risk treating the training as a game and leaving each project before it is good."
+      },
+      "advice": {
+        "en": "Ask the most skilled person in the room for feedback on one piece of work, and act on it."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hold back from starting because you fear looking clumsy. Everyone in the workshop began clumsy; join anyway."
+        },
+        "second": {
+          "en": "You start eagerly, but the training is thin or the team does not gel. Find one person to learn from directly."
+        },
+        "both": {
+          "en": "Nothing new begins and the skills you have lie unused. Pick the task that truly interests you and practise it for an hour a week."
+        }
+      },
+      "jungian": {
+        "en": "Shoshin, the beginner's mind, is not Jung's term, but he valued the same attitude: approaching the unknown without the ego's ready answers. Here it meets the discipline of a craft. The gift is skill that grows from play. The shadow is the eternal student who enjoys learning and fears being judged on finished work."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m00",
+      "title": {
+        "en": "The master steps back to begin"
+      },
+      "keywords": {
+        "en": [
+          "Expertise clearing the way",
+          "Mastery becoming play",
+          "Knowing how to start fresh",
+          "Craft leading to freedom"
+        ]
+      },
+      "summary": {
+        "en": "You have built a real skill and a name for good work, as a carpenter, a nurse or an editor. That competence gives you the nerve to try a different path, perhaps abroad or in a new trade. Mastery of one thing makes it easier to be a beginner at another."
+      },
+      "negative": {
+        "en": "Expert pride can stop you starting over. Or you risk throwing away years of craft on a whim and regretting it."
+      },
+      "advice": {
+        "en": "Use your experience to take the risk, not to avoid it. Teach someone what you know before you go."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your skill is there but unrecognised, even by you, so you doubt you can start again. List what you have built; it is your passport."
+        },
+        "second": {
+          "en": "You make the move but underrate the new field because you are used to being the expert. Ask questions as if you know nothing."
+        },
+        "both": {
+          "en": "You neither trust your craft nor feel free to leave it. Take a short course in something unrelated and let it remind you how learning feels."
+        }
+      },
+      "jungian": {
+        "en": "The persona, here the role of the reliable expert, can come to feel like the whole self. Stepping out of it lets the playful part breathe again. The gift is a second beginning taken with seasoned hands. The shadow is an expert who cannot bear to be seen not knowing, and so never begins."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "pents08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "pents08",
+      "title": {
+        "en": "Focus learnt alone, applied daily"
+      },
+      "keywords": {
+        "en": [
+          "Concentration grown in solitude",
+          "Quiet hours, steady practice",
+          "Mastery without an audience",
+          "Detail that rewards attention"
+        ]
+      },
+      "summary": {
+        "en": "Time away from distraction, a phone left in a drawer or a winter with no social plans, trains your concentration. You bring that focus to a craft: woodwork, code, a language, a musical instrument. Hour after hour you improve quietly, and the work becomes a source of calm in itself."
+      },
+      "negative": {
+        "en": "Absorption can become a way to hide. You disappear into practice so completely that friends stop calling and the skill becomes the only place you feel at ease."
+      },
+      "advice": {
+        "en": "Keep your practice hours, and once a week show your work to someone or take a class where others can see what you do."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never get enough quiet, so your practice is scattered and frustrating. Cut one distraction completely and see how much better your hours become."
+        },
+        "second": {
+          "en": "You have the focus, but the work itself feels dull or repetitive. Find a new challenge within the same craft, a harder piece or a different tool."
+        },
+        "both": {
+          "en": "You avoid both solitude and steady effort, and skills you care about rust. Commit to fifteen minutes a day of practice, alone and unhurried, for one month."
+        }
+      },
+      "jungian": {
+        "en": "Long practice in solitude can become a kind of meditation in which the ego steps aside and the work itself leads. Jung linked such absorbed attention with the slow shaping of the Self through ordinary tasks. The gift is calm, skilled hands. The shadow is a perfectionism that never lets the work be finished."
+      }
+    },
+    {
+      "first": "pents08",
+      "second": "m09",
+      "title": {
+        "en": "Long practice turning into wisdom"
+      },
+      "keywords": {
+        "en": [
+          "Skill maturing into understanding",
+          "Craft that teaches about life",
+          "Stepping back from the bench",
+          "The master's quiet"
+        ]
+      },
+      "summary": {
+        "en": "You have put in years of repetition: apprenticeships, night classes, the same recipe made a hundred times. One day you notice that the craft has taught you things beyond technique, about patience, failure and attention. You start to step back from busy production to reflect on what you know, and perhaps to write it down for others."
+      },
+      "negative": {
+        "en": "Stepping back can mean losing your edge. You reflect on the craft so much that you stop doing it, and the hands lose what the head now understands."
+      },
+      "advice": {
+        "en": "Keep practising a little every week, and set aside quiet time to record what years of work have taught you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The years of effort feel wasted, and you withdraw in disappointment. Look again at what you can do now that you could not do at the start."
+        },
+        "second": {
+          "en": "The work has matured you, but you will not stop long enough to notice it. Take one day away from the bench to see what you have become."
+        },
+        "both": {
+          "en": "You stop both working and thinking about the work, and a dull restlessness sets in. Pick up one simple task you love doing, then reflect while your hands are busy."
+        }
+      },
+      "jungian": {
+        "en": "Repetition can wear the ego smooth until something wiser shows through, and the craft becomes a mirror of the person. Jung also warned of the mana personality, the master who comes to believe the wisdom is all their own and starts to perform it. The gift here is hard-earned depth. The danger is turning that depth into a pose and forgetting the work that produced it."
+      }
+    }
+  ]
+}

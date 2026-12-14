@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m16",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m16",
+      "second": "wands12",
+      "title": {
+        "en": "Riding out of the wreck"
+      },
+      "keywords": {
+        "en": [
+          "Action after shock",
+          "Leaving at a gallop",
+          "Adrenaline as rescue",
+          "Moving to stay sane"
+        ]
+      },
+      "summary": {
+        "en": "A sudden loss knocks the floor away: the job vanishes, the flat is lost to a fire, the marriage ends in a single evening. Your response is to move, to sign the new lease that week, book the flight, start the business. Action keeps panic at bay, and the rush carries you clear of the rubble."
+      },
+      "negative": {
+        "en": "Speed can be a way to avoid feeling. You ride so fast and so far that the loss is never grieved, and it follows you into the next place."
+      },
+      "advice": {
+        "en": "Act, but set one evening this week aside to sit with what happened. Write down what you lost and what you want to carry forward."
+      },
+      "reversed": {
+        "first": {
+          "en": "The collapse is felt inside but not admitted, so the restless action seems to come from nowhere. Naming the loss calms the urge to run."
+        },
+        "second": {
+          "en": "The shock is real, but the drive to move stalls. You want to leave and cannot find the will. Take one small step to break the inertia."
+        },
+        "both": {
+          "en": "The upheaval is muted and the urge to act is low. Rest while it lasts, and plan your next move calmly rather than in the heat of a crisis."
+        }
+      },
+      "jungian": {
+        "en": "After a collapse the ego may seize on movement as its defence. Jung would see in this rider the hero's quest, but also a flight from the descent the loss demands. The person who keeps galloping avoids the stillness where real change happens. Stopping is not failure; it is part of the turn."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m16",
+      "title": {
+        "en": "The reckless charge that crashes"
+      },
+      "keywords": {
+        "en": [
+          "Too fast, too sure",
+          "Action without sight",
+          "The wall you did not see",
+          "Momentum meets reality"
+        ]
+      },
+      "summary": {
+        "en": "You charge ahead: launching the business without a plan, moving across the country on a whim, proposing after three weeks. The speed feels like courage. Then the plan hits something solid, a debt you did not foresee, a partner's sudden doubt, a contract you never read, and the whole undertaking breaks at once."
+      },
+      "negative": {
+        "en": "Impatience brings the crash. You treated caution as cowardice, and now you pay for skipping the steps others told you to take."
+      },
+      "advice": {
+        "en": "Before the next bold move, ask someone careful to look for the wall. Listen, then act at a speed that lets you steer."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive is blocked, and the frustration builds until you lash out with one wild move that brings the collapse. Patience is the quieter form of courage."
+        },
+        "second": {
+          "en": "You charge forward, and the crash is delayed. You have a window to slow down and check the ground before the wall appears."
+        },
+        "both": {
+          "en": "The momentum has stalled and the crisis has not come. Take the pause to rethink the direction, and set off again with a map."
+        }
+      },
+      "jungian": {
+        "en": "The hero who will not slow down is a familiar figure in myth, and Jung saw him as the ego in its youthful form. The crash is the psyche correcting a course it could no longer steer. Its gift is the end of illusions about invincibility. The lesson is that courage and care can ride together."
+      }
+    }
+  ]
+}

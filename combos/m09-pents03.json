@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "pents03",
+      "title": {
+        "en": "Expertise brought to the team"
+      },
+      "keywords": {
+        "en": [
+          "Solitary study, shared work",
+          "Quiet skill finding colleagues",
+          "From learning alone to building",
+          "Offering what you mastered"
+        ]
+      },
+      "summary": {
+        "en": "Years of solitary study or practice, learning a trade at night or perfecting a craft in a shed, have given you real skill. Now that knowledge is called into a team: a building project, a renovation, a joint business. You become the one the others consult, and the work improves because you took the time to learn it well."
+      },
+      "negative": {
+        "en": "Used to working alone, you can find collaboration frustrating. You redo other people's work, keep your methods to yourself, and the team starts to work around you."
+      },
+      "advice": {
+        "en": "Teach one colleague a part of what you know this week, and let their way of doing it stand if it works."
+      },
+      "reversed": {
+        "first": {
+          "en": "You rushed the learning, and in the team your gaps show. Ask for a quiet week to catch up rather than bluffing through."
+        },
+        "second": {
+          "en": "You have the knowledge, but the team does not listen or the project stalls. Keep your standards and document your method; it will be needed later."
+        },
+        "both": {
+          "en": "You neither study nor build with others, and your talent stays private. Join one small group project, a local repair or a shared garden, to put it to use."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the wise old man as an inner figure who carries knowledge earned in solitude, the master who appears when the hero needs advice. Here you become that figure in a practical team. Its gift is mastery placed in service of others. Its shadow is the expert who cannot bear anyone else's way of doing things."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m09",
+      "title": {
+        "en": "Teamwork, then going it alone"
+      },
+      "keywords": {
+        "en": [
+          "Leaving the group to deepen skill",
+          "A project ending, a craft continuing",
+          "Mastery needs quiet",
+          "Apprentice turning master"
+        ]
+      },
+      "summary": {
+        "en": "You have been part of a good team, a theatre crew, a workshop, a start-up, learning from others and making something together. Once the project ends, you notice that your growth now needs solitude. You start working alone in the evenings to refine your own approach, the one nobody taught you."
+      },
+      "negative": {
+        "en": "Leaving the group can cut you off from feedback. You grow skilled but rigid, and nobody is near enough to tell you when your work has gone off track."
+      },
+      "advice": {
+        "en": "Keep one colleague as a sounding board while you work alone, and show them your progress once a month."
+      },
+      "reversed": {
+        "first": {
+          "en": "The teamwork was frustrating or unfair, and you withdraw out of hurt rather than ambition. Take what you learnt and leave the grievance behind."
+        },
+        "second": {
+          "en": "You feel the call to develop your own craft, but you stay in the group out of loyalty or fear. Give yourself one evening a week for your own work."
+        },
+        "both": {
+          "en": "The collaboration has fizzled and you avoid working at all, alone or with others. Begin with a small personal piece, finished in a weekend, to restart your hands."
+        }
+      },
+      "jungian": {
+        "en": "Shared work often gives you a collective identity, what you are to the team. Individuation, growing into the full person you are, asks you to find your own voice inside the craft. The reward is a style that is truly yours. The risk is isolation dressed as excellence, where you stop learning from anyone."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups01",
+    "swords01"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "swords01",
+      "title": {
+        "en": "A feeling that needs naming"
+      },
+      "keywords": {
+        "en": [
+          "Love arrives",
+          "Clarity cuts in",
+          "Saying it plainly",
+          "Honest beginnings"
+        ]
+      },
+      "summary": {
+        "en": "You have spent the summer falling for your climbing partner without saying a word, the feeling growing every weekend on the crag. One evening in the car park you realise you cannot keep pretending it is only friendship. You decide to tell them, clearly and kindly, before the season ends."
+      },
+      "negative": {
+        "en": "Clear words can come out too sharp when feeling is high. If you blurt it out as an ultimatum, you may lose the friendship as well as the chance."
+      },
+      "advice": {
+        "en": "Choose a quiet moment, say what you feel in two sentences, and give them time to answer."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling is more fantasy than love, built on weekends when you only see their best side. Spend an ordinary day together first."
+        },
+        "second": {
+          "en": "You find the words but they come out muddled, half joke and half confession. Say it again, plainly, the next time you meet."
+        },
+        "both": {
+          "en": "The feeling stays unspoken and the season ends. Write it down for yourself, then decide whether to send it."
+        }
+      },
+      "jungian": {
+        "en": "Eros, the pull to connect, and Logos, the power to name and distinguish, need each other. A feeling left unnamed stays private and vague; named, it can become a relationship or be let go. Finding the right words is a way of honouring the feeling while giving it a clear shape."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "cups01",
+      "title": {
+        "en": "A clear decision opens the heart"
+      },
+      "keywords": {
+        "en": [
+          "A moment of truth",
+          "Feeling released",
+          "Clearing the way",
+          "A fresh start"
+        ]
+      },
+      "summary": {
+        "en": "After months of weighing up whether to swap your job at the bank for training as a primary teacher, you finally decide. You hand in your notice on a Monday, and by Wednesday you feel lighter than you have in years, a warm, open feeling you had forgotten."
+      },
+      "negative": {
+        "en": "Relief can make you dismiss the doubts you had. If you rush into the training without checking the practical side, the joy may turn into panic in the first term."
+      },
+      "advice": {
+        "en": "Enjoy the lightness, then spend a day in a school before your course starts."
+      },
+      "reversed": {
+        "first": {
+          "en": "The decision was less clear than it felt, and part of you is still unsure. Let the doubts speak once more before you sign anything."
+        },
+        "second": {
+          "en": "The joy is real but fragile; it dips on the first hard day. Expect that, and do not take it as a sign you chose wrong."
+        },
+        "both": {
+          "en": "You keep weighing and the feeling never arrives. Set a date for the decision and keep it."
+        }
+      },
+      "jungian": {
+        "en": "A clear decision can release feeling that indecision had locked away. Doubt holds libido in suspension; choosing lets it flow again, often as joy. The task is to keep some of that clarity alive in the months ahead, when the first rush settles into ordinary work."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m00",
+    "wands02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "wands02",
+      "title": {
+        "en": "The leap lands on a map"
+      },
+      "keywords": {
+        "en": [
+          "Impulse finding direction",
+          "Curiosity turning into plans",
+          "The world in your hands",
+          "First real choice"
+        ]
+      },
+      "summary": {
+        "en": "You set out without guarantees, and once you are out there the options come into view. A gap year turns into weighing two job offers abroad, or a hobby becomes a choice about where to take it. You are no longer just wandering; you are deciding where to go."
+      },
+      "negative": {
+        "en": "Looking at the map can replace walking. You risk standing at the window for months, planning routes and taking none."
+      },
+      "advice": {
+        "en": "Gather the facts for a week, then pick one direction and take a concrete step in it."
+      },
+      "reversed": {
+        "first": {
+          "en": "You feel the pull to go but stay put, weighing everything. Plans are easier once you are moving; take a small first step."
+        },
+        "second": {
+          "en": "You have begun, but your plans stay small and cautious. Let the vision grow a little; the courage that got you started can carry more."
+        },
+        "both": {
+          "en": "You are neither moving forward nor comfortable staying. Pick a direction, even a small one, to break the standstill."
+        }
+      },
+      "jungian": {
+        "en": "The puer aeternus, the eternal youth who loves possibility, faces the first adult task: choosing, which means closing some doors. The gift is a future taken in hand. The shadow is keeping every option open forever, watching the world from the battlements without ever entering it."
+      }
+    },
+    {
+      "first": "wands02",
+      "second": "m00",
+      "title": {
+        "en": "Leaving the castle wall"
+      },
+      "keywords": {
+        "en": [
+          "Plans dropped for adventure",
+          "Leaving the known world",
+          "Success that feels small",
+          "The map becomes a toy"
+        ]
+      },
+      "summary": {
+        "en": "You have done the planning: the career mapped out, the house bought, the next five years in view. Looking out from that safe height, the plan suddenly feels too small. You leave the well-made route for something unplanned, a move, a sabbatical, a new field."
+      },
+      "negative": {
+        "en": "Running away can look like adventure. You risk abandoning a good opportunity simply because it no longer thrills you."
+      },
+      "advice": {
+        "en": "Keep the plan in a drawer, not the bin. Do something unpredictable this week and see how it feels."
+      },
+      "reversed": {
+        "first": {
+          "en": "The urge to leave is real but you stay on the wall, unsure. Look for a small risk within your safe zone to test it."
+        },
+        "second": {
+          "en": "You leave, but without any plan at all, and it feels chaotic. Allow yourself to stumble, and borrow a little structure from the old life."
+        },
+        "both": {
+          "en": "Inside feels too tight and outside too vague. Take one small risk today, just to remind yourself that you can move."
+        }
+      },
+      "jungian": {
+        "en": "Enantiodromia, Jung's word for the swing of one attitude into its opposite, shows here as the careful planner who suddenly needs to wander. The gift is freedom from a self-made cage. The shadow is the swing itself: going from total control to none, and calling it freedom."
+      }
+    }
+  ]
+}

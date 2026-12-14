@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups09",
+    "swords09"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups09",
+      "second": "swords09",
+      "title": {
+        "en": "Having it all, losing sleep"
+      },
+      "keywords": {
+        "en": [
+          "Success",
+          "Fear of losing it",
+          "Nights awake",
+          "Imposter worry"
+        ]
+      },
+      "summary": {
+        "en": "You land the creative director job you have wanted for ten years, with a good salary and your name on the door. Within a month you are awake at three most nights, replaying meetings and imagining the moment someone realises you are not good enough. The pleasure of the daytime is real, and so is the fear that comes after midnight."
+      },
+      "negative": {
+        "en": "Fear of losing a good thing can become the thing that spoils it. You start micromanaging your team out of anxiety, and they feel your distrust."
+      },
+      "advice": {
+        "en": "Keep a notebook by the bed and write the three-in-the-morning worry down, then read it again at lunchtime and see how big it looks."
+      },
+      "reversed": {
+        "first": {
+          "en": "The success was never quite something you felt you had earned, and the night fears grow from that. List what you actually did to get here."
+        },
+        "second": {
+          "en": "The fear is real but you hide it under a cheerful face, and it leaks out as irritability. Tell one trusted colleague how new and shaky you feel."
+        },
+        "both": {
+          "en": "Numb to both the role and the fear, you simply get through the days. Talking it through with a mentor who has sat in the same chair would break the loop."
+        }
+      },
+      "jungian": {
+        "en": "The night worries are the shadow of a wish fulfilled: everything you avoided feeling on the way up arrives once you stop climbing. Naming the fear plainly, \"I am afraid of being found out\", turns it from a monster into a thought. The task is to bring it into daytime conversation, where it shrinks to its real size."
+      }
+    },
+    {
+      "first": "swords09",
+      "second": "cups09",
+      "title": {
+        "en": "After the long nights, enough"
+      },
+      "keywords": {
+        "en": [
+          "Debt worry",
+          "Sleepless months",
+          "Facing the figures",
+          "Relief and plenty"
+        ]
+      },
+      "summary": {
+        "en": "For most of the year you lie awake over a credit card debt that grew after your hours were cut, too ashamed to open the statements. In March you finally spread them across the kitchen table, ring a free debt advice line and agree a plan. By winter the balance is cleared, and buying a round for friends feels like the luxury it is."
+      },
+      "negative": {
+        "en": "Relief can make you forget how you got into trouble. Within months the card creeps back up, because the pleasure of spending again is so sweet."
+      },
+      "advice": {
+        "en": "Keep the monthly budget you made with the adviser for another year, and set aside a small, guilt-free amount purely for enjoyment."
+      },
+      "reversed": {
+        "first": {
+          "en": "Part of you still expects disaster, and the old fear colours the new calm. Check your figures once a month, then put them away and get on with your evening."
+        },
+        "second": {
+          "en": "You are out of debt yet still feel poor, refusing every treat. Spend a small, planned sum on something you enjoy and notice that nothing collapses."
+        },
+        "both": {
+          "en": "The statements stay unopened and the worry continues with neither action nor relief. Opening just the most recent one, with a friend in the room, is enough to start."
+        }
+      },
+      "jungian": {
+        "en": "The months of dread follow the old pattern of descent, going down into the dark place you most want to avoid in order to bring something back. Spreading the statements on the table is the bottom of that descent, and dread turns into problem-solving. The plenty you feel at the end is what you brought back, and it needs a budget to stay real."
+      }
+    }
+  ]
+}

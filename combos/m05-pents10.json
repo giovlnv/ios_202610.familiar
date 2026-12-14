@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents10",
+      "title": {
+        "en": "Custom that becomes inheritance"
+      },
+      "keywords": {
+        "en": [
+          "Values passed down with property",
+          "The family firm and its ways",
+          "Heirlooms with instructions",
+          "Continuity across generations"
+        ]
+      },
+      "summary": {
+        "en": "Your family lives by a set of values: how the shop is run, who sits where at Christmas, what is owed to the village. Over years those customs become a real inheritance. The family business is passed to you with its rules, or the house comes to you with its traditions and its expectations about who will live there."
+      },
+      "negative": {
+        "en": "Inherited wealth can come with an unspoken contract. Accepting it, you also accept the role your family assigned you, whether or not it fits."
+      },
+      "advice": {
+        "en": "Before you sign anything, write down which family customs you will keep and which you will change. Discuss that list with your relatives openly."
+      },
+      "reversed": {
+        "first": {
+          "en": "The tradition was strained or hypocritical, yet the inheritance still arrives. Take it without pretending the family story was simpler than it was."
+        },
+        "second": {
+          "en": "The values are sound, but the inheritance is lost, divided or fought over. Keep the customs that matter even if the property goes."
+        },
+        "both": {
+          "en": "Old ways have lapsed and the family wealth is thin or scattered. Gather the stories while the older relatives can still tell them."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw ancestors as living on in the psyche through inherited patterns, a kind of family unconscious. Here those patterns arrive with real property attached. The gift is continuity and a place in a long line. The shadow is living out the family's unlived wishes, running the shop because your father could not leave it, not because you chose it."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m05",
+      "title": {
+        "en": "Inherited wealth asks whose rules"
+      },
+      "keywords": {
+        "en": [
+          "Money questioning tradition",
+          "Prosperity seeking legitimacy",
+          "Family fortune, family faith",
+          "Owning what you were given"
+        ]
+      },
+      "summary": {
+        "en": "You come from a settled family with property and history: the farm, the trust fund, a famous surname. At some point you want to understand the values behind it. You study the family archive, take the church vows your grandparents took, or ask whether the old ways still deserve to guide how the wealth is used."
+      },
+      "negative": {
+        "en": "Comfort can make doctrine easy. Taking on the family's beliefs without question keeps the money safe and your own conscience asleep."
+      },
+      "advice": {
+        "en": "Ask one older relative why the family lives as it does. Then decide what you would do differently, and why."
+      },
+      "reversed": {
+        "first": {
+          "en": "The family bond is strained or the fortune was gambled, and you turn to tradition for repair. Fix the practical breach first."
+        },
+        "second": {
+          "en": "The wealth is there, but the faith or values offered with it feel rigid or empty. You can honour the family without adopting every belief."
+        },
+        "both": {
+          "en": "Both the fortune and the old values feel distant. Make one small tradition of your own and see whether it lasts."
+        }
+      },
+      "jungian": {
+        "en": "Jung described the collective conscious, the shared values of a culture, as something each person must both receive and question. Here a person born into comfort looks for the meaning behind it. The gift is wealth held with a sense of duty. The shadow is conformity: adopting the family faith because questioning it might cost you your place at the table."
+      }
+    }
+  ]
+}

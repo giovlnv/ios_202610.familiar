@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m03",
+    "wands12"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m03",
+      "second": "wands12",
+      "title": {
+        "en": "Comfort grows wild feet"
+      },
+      "keywords": {
+        "en": [
+          "Contentment turning to wanderlust",
+          "The homebody hits the road",
+          "Passion stirred by ease",
+          "Leaving the warm kitchen"
+        ]
+      },
+      "summary": {
+        "en": "Your life has been warm and well fed, maybe too much so. One day the restlessness wins and you act: a camper van bought on a whim, a motorbike lesson booked, a passionate new admirer you do not send away. The comfort that held you for years becomes the launch pad for an adventure, and the house watches you go."
+      },
+      "negative": {
+        "en": "Bolting from comfort can leave a mess behind. People who rely on your care are suddenly on their own, and the adventure becomes an escape from a conversation you needed to have."
+      },
+      "advice": {
+        "en": "Go, but tell the people at home what you are doing and why. Plan the first trip with a return date."
+      },
+      "reversed": {
+        "first": {
+          "en": "The comfort had already gone sour, and the adventure is a way out. Name what went wrong at home so the trip does not have to carry all the hope."
+        },
+        "second": {
+          "en": "You feel the itch to move and keep sitting on it. The van brochure stays on the table; take one short trip this month, even a weekend away."
+        },
+        "both": {
+          "en": "Home feels heavy and the urge to roam is stifled, so you are irritable and caught in between. A walk somewhere new, alone, tells you which way you really want to go."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the unlived life as a strong force in the psyche: whatever you never let yourself do tends to come back as longing or as sudden, reckless action. A comfortable, giving life leaves a lot of adventure unlived. Reclaiming some of it while you can is the gift. The danger is acting it out blindly, as an affair or a flight, instead of choosing it with open eyes."
+      }
+    },
+    {
+      "first": "wands12",
+      "second": "m03",
+      "title": {
+        "en": "The rider learns to tend"
+      },
+      "keywords": {
+        "en": [
+          "Wanderer turning nurturer",
+          "Passion settling into care",
+          "The adventurer's garden",
+          "Fire that starts to feed"
+        ]
+      },
+      "summary": {
+        "en": "You have lived at full gallop: years of travel, short jobs, love affairs that burned out by spring. Now something asks you to stay and care for it. A partner's child who needs you, a plot of land, a business that needs feeding every day, and you discover that the same fire can warm a house instead of driving you away from it."
+      },
+      "negative": {
+        "en": "The old restlessness can return in the dull weeks. You start planning escapes from the very life you chose, and the people relying on you feel it."
+      },
+      "advice": {
+        "en": "Build some adventure into the settled life: a monthly trip, a new skill, a wild swim. Then show up for the daily care without counting the days."
+      },
+      "reversed": {
+        "first": {
+          "en": "The adventures ended in exhaustion or a crash, and you settle because you have to. Let the rest heal you first; the care will come more easily."
+        },
+        "second": {
+          "en": "You are ready to stay, but the nest is not ready for you. The relationship or the land needs more time; be patient and keep turning up."
+        },
+        "both": {
+          "en": "The fire is low and the home is not working, so you feel neither free nor settled. Choose one place and one person to commit to for a season."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the Self as the centre of the whole psyche, and it often pulls the ego away from what it has been chasing towards what it actually needs. Here the chaser of horizons is called home to tend something living. Passion finally has somewhere to go. The shadow is resentment, treating the call as a cage and secretly blaming those you care for."
+      }
+    }
+  ]
+}

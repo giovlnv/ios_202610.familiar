@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m07",
+    "swords11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m07",
+      "second": "swords11",
+      "title": {
+        "en": "Victory that keeps watch"
+      },
+      "keywords": {
+        "en": [
+          "Drive turned into vigilance",
+          "Learning the new ground",
+          "Questions after the win",
+          "Watching every move"
+        ]
+      },
+      "summary": {
+        "en": "You pushed through and won a place: the new job, the new club, the new city. Now the will turns into watchfulness. You listen at meetings, ask sharp questions, read everything, and learn how this place really works, alert to opportunities and also to threats."
+      },
+      "negative": {
+        "en": "Your vigilance tips into suspicion. You read slights into every email and make enemies of people who were only curious about you."
+      },
+      "advice": {
+        "en": "Ask three good questions this week and listen fully to the answers before you form an opinion."
+      },
+      "reversed": {
+        "first": {
+          "en": "The drive is uncertain, so the curiosity has no aim and turns into gossip or scrolling. Decide what you actually want to find out."
+        },
+        "second": {
+          "en": "You win your place, but you are caught off guard: a rumour, an unexpected change, a question you were not ready for. Prepare the basics before you go on."
+        },
+        "both": {
+          "en": "Will and attention both scatter, and you watch life from the sidelines without acting. Choose one thing to learn properly and start today."
+        }
+      },
+      "jungian": {
+        "en": "Projection, in Jung's sense, is seeing in others what belongs to us. A newly won position often fills with it: the colleagues seem to plot, because part of you feels you do not belong yet. The gift of the alert mind is quick learning. The shadow is turning your own insecurity into a story about everyone else."
+      }
+    },
+    {
+      "first": "swords11",
+      "second": "m07",
+      "title": {
+        "en": "Research becomes a run"
+      },
+      "keywords": {
+        "en": [
+          "Ideas ready to drive",
+          "From watching to acting",
+          "Questions answered, course set",
+          "Homework done, wheels turning"
+        ]
+      },
+      "summary": {
+        "en": "For a while you have watched and asked questions: reading up on the market, following the debate, studying how others did it. The curiosity gathers into a clear aim. You put in the offer, launch the newsletter, apply for the role, and drive the idea forward with the confidence of someone who has done the homework."
+      },
+      "negative": {
+        "en": "Charging ahead on clever ideas that were never tested in practice, and treating every objection as an attack."
+      },
+      "advice": {
+        "en": "Turn your notes into one decision this week, and choose one person who disagrees with you to talk it through."
+      },
+      "reversed": {
+        "first": {
+          "en": "The research was shallow or anxious, so the drive forward rests on half-facts. Check the one assumption that everything else depends on."
+        },
+        "second": {
+          "en": "The ideas are good, but the will to act slips into endless watching. Set a date after which you stop researching and start."
+        },
+        "both": {
+          "en": "Curiosity sours into worry and ambition stalls. Step away from screens for a day; the plan is clearer from outside the noise."
+        }
+      },
+      "jungian": {
+        "en": "Jung described attention as flowing either inward, introversion, or out to the world, extraversion. The watcher with questions lives mostly inward, in ideas about things. Here that attention turns outward and becomes action. The gift is a plan with knowledge behind it; the shadow is a mind that prefers being clever about life to living it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "wands08"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "wands08",
+      "title": {
+        "en": "Long patience, then sudden speed"
+      },
+      "keywords": {
+        "en": [
+          "Waiting that ends in a rush",
+          "Things moving at last",
+          "Ready when the news comes",
+          "Quiet preparation paying off"
+        ]
+      },
+      "summary": {
+        "en": "For months you have been waiting quietly: for a visa, a planning decision, a reply to an application you sent long ago. You used the time to think and prepare. Then everything moves at once, the emails arrive, the dates are set, the boxes are packed, and because you prepared in the quiet, you can keep up with the speed."
+      },
+      "negative": {
+        "en": "After a long pause, sudden speed can overwhelm you. You may say yes to everything in the rush and lose the calm you built while you waited."
+      },
+      "advice": {
+        "en": "When things start moving, keep a short daily list of the three most important tasks and let the rest wait."
+      },
+      "reversed": {
+        "first": {
+          "en": "You did not use the waiting well, so the rush catches you unprepared. Deal with the most urgent thing first and ask for help with the rest."
+        },
+        "second": {
+          "en": "You are ready, but things keep stalling: delays, missed messages, plans that do not land. Keep your preparation fresh and follow up politely."
+        },
+        "both": {
+          "en": "Nothing moves and you avoid thinking about why, drifting from week to week. Send one message that gets things going again."
+        }
+      },
+      "jungian": {
+        "en": "Jung noticed that the psyche works in rhythms, long periods of gestation followed by sudden movement. The quiet time here was the gestation. Done well, the speed carries real purpose. Done badly, the long stillness bursts into a scramble that leaves no room for the wisdom you gathered."
+      }
+    },
+    {
+      "first": "wands08",
+      "second": "m09",
+      "title": {
+        "en": "A whirlwind, then a quiet halt"
+      },
+      "keywords": {
+        "en": [
+          "Rushing until it stops",
+          "Speed giving way to stillness",
+          "After the deadline, silence",
+          "Making sense of the rush"
+        ]
+      },
+      "summary": {
+        "en": "Life has been a blur: a house move, a product launch, a fortnight of travel and messages answered on the run. Then it ends almost as suddenly as it began. You are left in an unexpected quiet, and you need time alone to understand what happened and whether you want to live at that pace again."
+      },
+      "negative": {
+        "en": "The sudden quiet can feel like a crash. Without the rush you feel lost or low, and you are tempted to fill the gap with the next frantic project."
+      },
+      "advice": {
+        "en": "Give yourself a few slow days without new commitments, and write down what the busy period taught you."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rush was more chaos than progress, and you withdraw in exhaustion. Rest first, then sort out what still needs doing."
+        },
+        "second": {
+          "en": "The whirlwind is over, but you will not stop, and you go straight into the next one. Take one deliberately empty day before you agree to anything else."
+        },
+        "both": {
+          "en": "You are neither moving nor resting, stuck in a tired limbo. Choose one: a real rest, or one task finished. Either will break the stall."
+        }
+      },
+      "jungian": {
+        "en": "After a long outward rush, the psyche often needs to swing back inwards to restore balance, a movement Jung saw as natural compensation. The quiet lets the experience settle into memory and meaning. The gift is understanding what the rush was for. The shadow is a fear of stillness that drives you straight into the next whirlwind."
+      }
+    }
+  ]
+}

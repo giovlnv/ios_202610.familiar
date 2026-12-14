@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "cups05",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups05",
+      "second": "swords12",
+      "title": {
+        "en": "Grief charging into battle"
+      },
+      "keywords": {
+        "en": [
+          "Loss turned into a crusade",
+          "Anger with a target",
+          "Rushing to act",
+          "Fighting before feeling"
+        ]
+      },
+      "summary": {
+        "en": "The builder you paid for a new kitchen vanishes with half the money and a gutted room. Within a week you have filed a court claim, posted reviews on every site and driven to his yard twice to confront him. The fight feels better than the sadness, so you throw everything you have into it."
+      },
+      "negative": {
+        "en": "The charge burns through your evenings and your savings, while the actual kitchen stays gutted and the grief for your plans goes unmet."
+      },
+      "advice": {
+        "en": "Let the small claims process run its course without daily attention. Meanwhile get a quote from another builder for the basics, so you have a working kitchen."
+      },
+      "reversed": {
+        "first": {
+          "en": "Real as it is, the loss never gets to land, so the crusade carries the force of other things as well. Ask what this kitchen meant to you."
+        },
+        "second": {
+          "en": "You want to fight but cannot find the drive, and the claim form sits half filled in. Finish it in one sitting, then let it go."
+        },
+        "both": {
+          "en": "The anger and the sorrow both stall, and you live with the gutted kitchen as though it were normal. One phone call to a new builder would get things moving."
+        }
+      },
+      "jungian": {
+        "en": "The hero archetype is the drive to overcome, and after a loss it wants an enemy to defeat. Sometimes there is a real one, as with this builder. The danger is fanaticism, when the hero rides on to avoid the quieter task of mourning. Let the fight be one part of your life, not all of it."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "cups05",
+      "title": {
+        "en": "A charge that cost allies"
+      },
+      "keywords": {
+        "en": [
+          "Zeal outrunning others",
+          "Pushing too hard",
+          "A split in the group",
+          "Regret for the pace"
+        ]
+      },
+      "summary": {
+        "en": "At the food bank where you volunteer, you push to modernise everything at once: new rota software, new opening hours, a new partner charity. You argue down every objection. By summer four of the longest-serving volunteers have quietly left, and the place feels emptier than any old system ever made it."
+      },
+      "negative": {
+        "en": "Regret turns into self-blame so heavy that you stop offering ideas at all, and the food bank loses your drive along with the volunteers who went."
+      },
+      "advice": {
+        "en": "Write to the volunteers who left and thank them for their years. Ask the current team which change to slow down."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your push was more tentative than it looked, and the others had their own reasons to go. Ask them, rather than assuming it was all your doing."
+        },
+        "second": {
+          "en": "You shrug off the departures as the price of progress, but you miss the old faces on the Tuesday shift. Say so to someone there."
+        },
+        "both": {
+          "en": "Pushing and caring both fade, and you come in only to do your hours. Raising one small idea, slowly and with others, would bring both the care and the drive back."
+        }
+      },
+      "jungian": {
+        "en": "One-sided drive provokes its opposite: the harder you pushed, the more the group pulled away, a swing called enantiodromia. The grief that follows is the counterweight arriving. Taking it seriously, without collapsing into it, can give you a steadier kind of leadership, one that carries people with you."
+      }
+    }
+  ]
+}

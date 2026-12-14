@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m17",
+    "swords01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m17",
+      "second": "swords01",
+      "title": {
+        "en": "Hope that does the sums"
+      },
+      "keywords": {
+        "en": [
+          "Hope put to the test",
+          "One clear figure on paper",
+          "Optimism with an edge",
+          "Facing the statements at last"
+        ]
+      },
+      "summary": {
+        "en": "After a long, tight year the bills are finally under control and you feel hopeful again. That hope gives you the nerve to look at the real numbers instead of avoiding them. One Sunday you open every statement, write the total on a single page, and see plainly which debt to clear first."
+      },
+      "negative": {
+        "en": "Fresh clarity can turn cold. You start judging every past choice by the numbers and lose the gentleness that got you through the hard months."
+      },
+      "advice": {
+        "en": "Put the one true figure where you can see it, then decide a single next payment. Keep the plan sharp and the tone with yourself kind."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are too tired or too afraid to hope, so the clear look keeps being postponed. The statements stay unopened in a drawer; rest a little first, then open just one."
+        },
+        "second": {
+          "en": "The hope is real, but the thinking stays foggy. You feel better about money without knowing why, and a vague sense that it will work out replaces a plan."
+        },
+        "both": {
+          "en": "Tiredness and muddled thinking feed each other, and the money question drifts for another month. Spend twenty minutes listing what comes in and what goes out, nothing more."
+        }
+      },
+      "jungian": {
+        "en": "After a hard season the ego often wants to rest in a good mood and not look too closely. Thinking, one of the four functions Jung described, is the part of the mind that names and sorts. Bringing it in now does not spoil the hope; it gives the hope a footing. Skipping it leaves an optimism that cannot survive the next bill."
+      }
+    },
+    {
+      "first": "swords01",
+      "second": "m17",
+      "title": {
+        "en": "One honest remark, then courage"
+      },
+      "keywords": {
+        "en": [
+          "The sentence that ends the excuse",
+          "Truth before hope",
+          "Showing what you made",
+          "No more false modesty"
+        ]
+      },
+      "summary": {
+        "en": "A friend looks at the drawings you keep in a folder and says plainly that you hide them because you are scared, not because they are bad. The remark stings, then clears your head. Within a week three of them are pinned up at the café where you work, and you feel lighter than you have in years."
+      },
+      "negative": {
+        "en": "The relief of being seen can rush ahead of you. You show everything at once, to everyone, and one cool response sends you back into hiding."
+      },
+      "advice": {
+        "en": "Choose one place and one person to show your work to this week. Ask for a reaction, then keep drawing whatever it is."
+      },
+      "reversed": {
+        "first": {
+          "en": "The honest remark never quite lands, or you argue with it in your head for weeks. Hope stirs anyway, but it rests on a guess about yourself rather than a clear look."
+        },
+        "second": {
+          "en": "You see the truth clearly and agree with it, yet nothing opens. Fear and tiredness keep the folder shut; knowing is not the same as feeling ready."
+        },
+        "both": {
+          "en": "The truth stays blurred and the courage stays low, so the drawings stay in the drawer. Show one piece to one trusted person before the month is out."
+        }
+      },
+      "jungian": {
+        "en": "A single clear sentence from outside can puncture a complex, the knot of fear and old shame that decides what a person dares to show. Once it is named, the interest tied up in guarding it is free again, and it goes into hope and making. The risk is a quick inflation, feeling suddenly larger than life, which the first lukewarm reply then deflates."
+      }
+    }
+  ]
+}

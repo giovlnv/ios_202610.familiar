@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "pents09"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents09",
+      "title": {
+        "en": "Discipline that buys a garden"
+      },
+      "keywords": {
+        "en": [
+          "Prudence repaid in comfort",
+          "Living by sound advice",
+          "Self-sufficiency earned",
+          "The rules that built independence"
+        ]
+      },
+      "summary": {
+        "en": "You followed sound advice for years: save regularly, study, keep your word, do not chase easy money. Bit by bit it gives you a life of your own making. You buy the small flat with the balcony full of plants, work hours you choose and spend evenings on things you love, answerable to no one."
+      },
+      "negative": {
+        "en": "Comfort built on rules can turn smug. You might look down on people who took a different path, as if their struggle were proof they did not try."
+      },
+      "advice": {
+        "en": "Thank the people who taught you good habits, in person or in writing. Then use some of your freedom to help one person starting out."
+      },
+      "reversed": {
+        "first": {
+          "en": "The guidance you followed was patchy, but you built your security anyway, partly by your own wits. Credit yourself for what you worked out alone."
+        },
+        "second": {
+          "en": "The rules were sound, but the reward slips through neglect or poor choices. Pick up the one project you abandoned and finish it."
+        },
+        "both": {
+          "en": "The old advice no longer fits and your independence feels shaky. Look at one area, money or time, and set a new rule for it."
+        }
+      },
+      "jungian": {
+        "en": "Jung thought of individuation as becoming a whole, separate person, and saw that tradition can either help or hinder it. Here structure and discipline are the soil in which independence grows. The gift is a self-made life with roots. The shadow is isolation: so self-sufficient you no longer belong to anything beyond your own garden."
+      }
+    },
+    {
+      "first": "pents09",
+      "second": "m05",
+      "title": {
+        "en": "Comfort looks for meaning"
+      },
+      "keywords": {
+        "en": [
+          "Independence seeking belonging",
+          "The garden needs a temple",
+          "Success asks why",
+          "Sharing what you have built"
+        ]
+      },
+      "summary": {
+        "en": "You have built a comfortable, independent life: your own home, steady income, time for pleasure. Yet something asks for more than comfort. You start going to a meditation group, join a society devoted to your craft, or become a patron of the village festival, looking for a shared meaning your good life does not supply alone."
+      },
+      "negative": {
+        "en": "You can try to buy belonging. Joining for status, or giving money instead of yourself, leaves you a guest at the edge of the circle."
+      },
+      "advice": {
+        "en": "Offer time, not only money, to one group you respect. Show up regularly for a month before deciding if it fits."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your independence is less secure than it looks, and the search for meaning is partly a search for safety. Address the practical worry directly."
+        },
+        "second": {
+          "en": "You seek belonging, but the group is rigid or asks you to conform. Stay true to the life you built and look for a freer circle."
+        },
+        "both": {
+          "en": "Comfort has slipped and no community draws you. Go back to basics: tend your home, call an old friend, and wait for interest to return."
+        }
+      },
+      "jungian": {
+        "en": "Jung noticed that outward success in the first half of life often leaves the soul asking for something else later. Here a person with comfort and freedom looks for the Self, the deeper centre, through a tradition. The gift is a prosperous life given meaning. The shadow is treating spiritual life as another possession to acquire and display."
+      }
+    }
+  ]
+}

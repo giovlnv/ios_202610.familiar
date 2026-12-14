@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "wands05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "wands05",
+      "title": {
+        "en": "Skill entering the contest"
+      },
+      "keywords": {
+        "en": [
+          "Testing yourself against rivals",
+          "Talent meets friction",
+          "The maker joins the game",
+          "Sharpened by competition"
+        ]
+      },
+      "summary": {
+        "en": "You have built a real skill: a recipe people love, a coding talent, a solid five-a-side game. Now you take it where others are just as keen. You enter the cooking contest or the hackathon, and the friction with rivals wakes you up, showing you both your strengths and what you still need to learn."
+      },
+      "negative": {
+        "en": "Competition can tempt a capable person into tricks. Bending the rules or quietly undermining a rival turns a good game into a fight nobody enjoys, including you."
+      },
+      "advice": {
+        "en": "Enter one contest or open challenge this month for the fun of testing yourself, and talk to at least one rival about how they work."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence or focus is low, so you enter the fray badly prepared and take every defeat personally. Train before you compete again."
+        },
+        "second": {
+          "en": "You bring real skill, but the contest turns petty or the rules are dropped. Walk away from a game that has become a fight; find a fairer one."
+        },
+        "both": {
+          "en": "The talent is unused and the competitive spark is gone, so you watch others play. Join something small and low-stakes, a quiz night or a club, to feel the friction again."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the trickster as a part of the psyche that plays with rules, clever and sometimes disruptive. A skilled person here meets others in open competition and has to decide how to play. The gift is the trickster's quick wit used for fun. The shadow is the trickster used to win at any cost, where skill turns into cheating."
+      }
+    },
+    {
+      "first": "wands05",
+      "second": "m01",
+      "title": {
+        "en": "Order made out of the scramble"
+      },
+      "keywords": {
+        "en": [
+          "Chaos that teaches focus",
+          "Arguments turned into a plan",
+          "Finding your tools in the fray",
+          "The one who makes it work"
+        ]
+      },
+      "summary": {
+        "en": "You are in the middle of friction: a group project where everyone argues, a shared flat with five opinions about the kitchen, a team scrambling for the same budget. Out of the noise you find your own method. You build the prototype that settles the debate, or draw up the rota everyone actually follows."
+      },
+      "negative": {
+        "en": "Winning the argument with skill can turn into manipulation. Steering a group to your plan by clever tricks rather than honest persuasion leaves quiet resentment behind."
+      },
+      "advice": {
+        "en": "Stop arguing for a day, make a small working version of your idea, and show it to the group without comment."
+      },
+      "reversed": {
+        "first": {
+          "en": "The friction turns nasty or aimless, and you reach for your tools to defend yourself rather than to build. Cool the conflict down first, then make something."
+        },
+        "second": {
+          "en": "You come out of the scramble clear, but the will to act on it stalls. Use one free evening this week to produce the first draft."
+        },
+        "both": {
+          "en": "The fight has fizzled and nobody, including you, takes the lead. Offer one practical suggestion with a clear first step and see who joins."
+        }
+      },
+      "jungian": {
+        "en": "In Jung's view, opposites in conflict create tension that can lead to something new, the transcendent function, a third way that neither side held. A person caught in group friction here finds that third way by making it. The gift is turning arguments into solutions. The shadow is enjoying being the clever one who outplays everyone."
+      }
+    }
+  ]
+}

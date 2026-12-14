@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m05",
+    "swords14"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "swords14",
+      "title": {
+        "en": "Tradition sharpened to truth"
+      },
+      "keywords": {
+        "en": [
+          "Rules put to the test",
+          "Institutional authority questioned",
+          "Dogma meeting logic",
+          "Learning to lead"
+        ]
+      },
+      "summary": {
+        "en": "You have learned the rules and accepted the structure, and now you are ready to apply your own judgement. The familiar path becomes a place to exercise authority, as when a new manager enforces the company code or a student teacher breaks from the textbook to speak plainly. The structure holds, but it is no longer a blindfold."
+      },
+      "negative": {
+        "en": "You may use the title to silence the argument rather than listen to it. Authority can become a wall, and the tradition is defended as a weapon rather than a foundation."
+      },
+      "advice": {
+        "en": "State the rule, then explain why it matters to the person standing in front of you. Use the structure to support the truth, not to hide behind it."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rules feel outdated, and you are ready to question them, but the authority is not quite ready to let go. It is a clash of generations in the office or at the family table; the ground is shifting beneath your feet."
+        },
+        "second": {
+          "en": "You have the foundation, but your judgement is clouded or too rigid. You enforce the letter of the law while missing the spirit of the matter; the structure becomes a cage for everyone involved."
+        },
+        "both": {
+          "en": "The tradition has lost its sense and your mind refuses to look for another way. Stop defending the system out of habit; decide which single rule you are actually willing to live by, and drop the others."
+        }
+      },
+      "jungian": {
+        "en": "Clear judgement inside an institution makes a judge, and the danger Jung saw in any such role is identification: the ego merges with the office. The manager who quotes policy and the parent who says because I said so both speak with borrowed weight. The gift is fair, clear authority. The shadow is reason used to win, forgetting that the person in front of you also has a heart."
+      }
+    },
+    {
+      "first": "swords14",
+      "second": "m05",
+      "title": {
+        "en": "The verdict finds its home"
+      },
+      "keywords": {
+        "en": [
+          "Logic seeking belonging",
+          "Judgement becoming tradition",
+          "Order from clear thought",
+          "Wisdom settling down"
+        ]
+      },
+      "summary": {
+        "en": "You have reached a clear decision or a sharp insight, and now you look for a way to make it last. The solitary truth is brought into the circle, as when you share a hard-won lesson with a mentor or join a group that values your specific expertise. The cutting edge of the sword is sheathed in something that endures."
+      },
+      "negative": {
+        "en": "The insight becomes a dogma you refuse to revisit. You bring your sharp logic into a warm room and demand everyone agree, turning a personal truth into a rigid rule for others to follow."
+      },
+      "advice": {
+        "en": "Find the community that matches your mind. Share your clear thinking in a space where it can be tested and used, rather than keeping it locked in your own head."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your judgement is sharp, but you cannot find a place for it. You feel like an outsider in your own life, or your logic is dismissed by the group you want to join; wait for the right circle."
+        },
+        "second": {
+          "en": "You seek structure, but the authority you find is out of touch. The institution cannot hold your complex view; you may have to teach your own way rather than learn theirs."
+        },
+        "both": {
+          "en": "You have the logic, but no one to hear it, and the structure feels empty. It is a time to write down what you know and keep it safe until the right moment to share it arrives."
+        }
+      },
+      "jungian": {
+        "en": "The father archetype, the inherited image of law, order and protection, takes hold of a clear mind here. The expert who writes the guidelines or the parent who lays down the house rules turns a verdict into a lasting form. The gift is order others can rely on. The shadow is mistaking your own habits of mind for universal truth, so the rule outlives its reason."
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "pents11"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "pents11",
+      "title": {
+        "en": "The expert becomes a student"
+      },
+      "keywords": {
+        "en": [
+          "Skill bowing to study",
+          "Starting a careful apprenticeship",
+          "Learning from the ground up",
+          "Will meeting patience"
+        ]
+      },
+      "summary": {
+        "en": "You are used to being quick and capable. Now something calls you to learn slowly and from scratch: the confident speaker enrols in a pottery class, the manager starts an apprenticeship in carpentry, the coder learns to grow vegetables. Your will turns into careful study."
+      },
+      "negative": {
+        "en": "Being used to quick success, you can lose patience with the slow learning. You risk skipping basics and wondering why the results are poor."
+      },
+      "advice": {
+        "en": "Accept being a beginner for a set time, say three months. Learn the basics thoroughly before you improvise."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your confidence is low, and studying is a way to avoid acting. Set a date when you will put the new skill to use."
+        },
+        "second": {
+          "en": "You want to learn, but your focus scatters or the practice is careless. Choose one teacher and follow their method for a while."
+        },
+        "both": {
+          "en": "The drive and the curiosity are both low, and learning feels pointless. Visit a place where people practise a craft, and watch."
+        }
+      },
+      "jungian": {
+        "en": "Jung spoke of vocation as an inner call that pulls a person towards their own path, sometimes against reason. Here it pulls a skilled person back to being a student. The gift is a new talent and humility. The shadow is the ego that wants to be already good, and treats learning as a waste of its time."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "m01",
+      "title": {
+        "en": "A new interest, a firm will"
+      },
+      "keywords": {
+        "en": [
+          "Discovery becoming mastery",
+          "A hobby with purpose",
+          "Talent taken seriously",
+          "From curious to capable"
+        ]
+      },
+      "summary": {
+        "en": "Something catches your interest: a computer course, an old camera, a hand-me-down sewing machine. You study it with care and find a talent you did not know you had. Then the will takes over, and the teenager's coding becomes a working app, the retiree's watercolours sell at the village fair."
+      },
+      "negative": {
+        "en": "Moving too fast from hobby to business can kill the joy. You risk turning a new love into a source of pressure."
+      },
+      "advice": {
+        "en": "Keep learning while you start to use the skill. Share your first results with a small, kind audience."
+      },
+      "reversed": {
+        "first": {
+          "en": "The interest is shallow or fleeting, and you build plans on it too fast. Give it a few months before investing heavily."
+        },
+        "second": {
+          "en": "You have found your talent, but you hold back from acting on it. Take one step towards showing or selling what you make."
+        },
+        "both": {
+          "en": "Curiosity and drive are both muted, and the talent sits unused. Pick up the old interest for one evening and see if it still sparks."
+        }
+      },
+      "jungian": {
+        "en": "Jung noted that the shadow holds good qualities as well as bad ones, gifts we have not yet claimed. A new interest can reveal such a hidden talent. The gift is a part of yourself that finally gets used. The shadow is rushing to profit from it before you have learnt what it really is."
+      }
+    }
+  ]
+}

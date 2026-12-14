@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m09",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m09",
+      "second": "pents05",
+      "title": {
+        "en": "Withdrawal that leaves you short"
+      },
+      "keywords": {
+        "en": [
+          "Isolation turning into hardship",
+          "Too proud to ask",
+          "Alone in a lean season",
+          "Help nearby, unseen"
+        ]
+      },
+      "summary": {
+        "en": "You have been keeping to yourself for a while, working freelance from home or living far from family. When money gets tight or your health dips, there is nobody close enough to notice. You struggle on alone through a cold winter, though a neighbour, a charity or an old friend would help if you asked."
+      },
+      "negative": {
+        "en": "The habit of solitude can make asking feel impossible. You read your hardship as proof that you must manage alone, and the help that is close by stays out of reach."
+      },
+      "advice": {
+        "en": "Make one call this week to a person or service that could help, and say plainly what you need."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are surrounded by people, but you still feel shut out, and the lack hits harder because of it. Tell one person how bad things are; the loneliness eases when it is named."
+        },
+        "second": {
+          "en": "You live quietly, but the hardship is lighter than you fear, or already passing. Do not keep acting poor out of habit; let yourself accept some comfort again."
+        },
+        "both": {
+          "en": "You are neither truly alone nor truly in need, but you feel both. Checking the real figures and reaching out to one friend would show you where you actually stand."
+        }
+      },
+      "jungian": {
+        "en": "Withdrawal can hide pride, the ego's wish to be the one who never needs anything. Here that pride meets real hardship. The shadow is the belief that accepting help would make you smaller. The gift, once you ask, is learning that solitude and dependence can live together, and that solidarity is not a defeat."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m09",
+      "title": {
+        "en": "Hard times, then a clearer life"
+      },
+      "keywords": {
+        "en": [
+          "Loss bringing clarity",
+          "Hardship stripping to essentials",
+          "A lean year of reflection",
+          "Finding what matters in less"
+        ]
+      },
+      "summary": {
+        "en": "Hard times come first: redundancy, an illness, a relationship that leaves you broke. The usual distractions fall away because you cannot afford them. In that enforced quiet you see what really matters, and you start to rebuild your life around fewer, truer things."
+      },
+      "negative": {
+        "en": "Hardship can turn into a lasting retreat. You stop going out because you cannot pay your way, and the isolation deepens the lack instead of teaching you anything."
+      },
+      "advice": {
+        "en": "Accept any practical help that is offered, and use the quiet evenings to write down what you want your life to keep when things improve."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worst of the hardship has eased, yet you still withdraw as if it had not. Let yourself come back out a little, and test whether the old fear still fits."
+        },
+        "second": {
+          "en": "You are struggling, but you cannot find the calm to think, because every day is spent firefighting. One quiet hour with a pen and the bills would bring more order than another frantic week."
+        },
+        "both": {
+          "en": "The trouble drags on and you avoid both people and reflection. Start with something small and solid: a food bank visit, a call to a debt adviser, a walk with one friend."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the psyche as self-correcting: when a life grows one-sided, the unconscious pushes back, a process he called compensation. A life built on busyness and spending meets a forced halt, and the halt makes you look at what you neglected. Handled well, you come out simpler and clearer. Handled badly, hardship becomes an identity you are afraid to leave."
+      }
+    }
+  ]
+}

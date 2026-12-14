@@ -1,0 +1,86 @@
+{
+  "pair": [
+    "m01",
+    "wands01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "wands01",
+      "title": {
+        "en": "Skill catching fire"
+      },
+      "keywords": {
+        "en": [
+          "Know-how meets fresh drive",
+          "Routine work lit up",
+          "Ready hands, new appetite",
+          "The expert starts again"
+        ]
+      },
+      "summary": {
+        "en": "You already know your craft and use it well, perhaps too routinely: the mechanic doing the same services, the teacher on the same syllabus. Then a fresh appetite arrives out of nowhere. You buy a wreck of a motorbike to restore, or start the after-school club, and get up early because you want to."
+      },
+      "negative": {
+        "en": "Skill plus a sudden fire can scatter. You start three new things at once because you can, and none gets the steady attention your know-how deserves."
+      },
+      "advice": {
+        "en": "Choose the one new project that excites you most, give it a fixed slot in your week, and say no to the others for now."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your focus is blurred or your confidence low, yet a new urge arrives anyway. Let the urge rebuild your belief in your own skill, one small piece of work at a time."
+        },
+        "second": {
+          "en": "The craft is ready, but the fresh drive is delayed or flares and fades. Do the first hour anyway; appetite often comes once the hands are busy."
+        },
+        "both": {
+          "en": "Both the skill and the spark feel far away, and you go through the motions. Visit someone who loves their work and watch them for an afternoon."
+        }
+      },
+      "jungian": {
+        "en": "Jung used libido to mean life force in general, the current that flows towards whatever matters. A person whose will had become routine here feels that current return and pour into something new. The gift is mastery that becomes play again. The shadow is the restless ego that needs a new start every month to feel alive."
+      }
+    },
+    {
+      "first": "wands01",
+      "second": "m01",
+      "title": {
+        "en": "A spark that gets a workshop"
+      },
+      "keywords": {
+        "en": [
+          "Enthusiasm given a form",
+          "From urge to method",
+          "First fire, then craft",
+          "The beginner gets serious"
+        ]
+      },
+      "summary": {
+        "en": "It begins with a rush of wanting: a pottery weekend leaves you buzzing, or a single idea for an app keeps you awake. Instead of letting it fade, you find the will and the means to make it real. You set up a wheel in the garage, learn the glazes properly, and sell a first set of bowls at the market."
+      },
+      "negative": {
+        "en": "A spark can be bent into a trick. Rushing to sell or show off something before you have learnt it turns the gift into a performance."
+      },
+      "advice": {
+        "en": "Write down the three skills the new idea needs, pick the first one, and practise it for twenty minutes a day this week."
+      },
+      "reversed": {
+        "first": {
+          "en": "The enthusiasm is low or chaotic, and the will has to drag it along. Work with what is left of the urge and keep the plan small."
+        },
+        "second": {
+          "en": "The desire to begin is strong, but the will to give it form is blocked or scattered. Find one tool, one place and one time, and use them."
+        },
+        "both": {
+          "en": "The urge has gone quiet and the hands are idle, so the idea becomes a story you tell about yourself. Make a crude version this weekend; finishing something ugly teaches more than waiting."
+        }
+      },
+      "jungian": {
+        "en": "Jung's divine child is the image of new life, fragile and full of promise. Here that new life finds the adult will to look after it: someone gives a sudden enthusiasm a room, tools and practice. The gift is a passion that survives its first month. The shadow is taking credit for the spark while neglecting the slow work it asks for."
+      }
+    }
+  ]
+}
