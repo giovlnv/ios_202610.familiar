@@ -163,6 +163,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 5 | 28 | m02 (High Priestess) with Cups and Pentacles; written by the lead, read by a helper |
 | 6 | 28 | m02 (High Priestess) with Swords and Wands; written by the lead, read by a helper |
 | 7 | 28 | m03 (Empress) with Cups and Pentacles; written by a helper, read by the lead |
+| 8 | 28 | m03 (Empress) with Swords and Wands; written by the lead, read by a helper |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
