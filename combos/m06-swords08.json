@@ -10,7 +10,8 @@
       "first": "m06",
       "second": "swords08",
       "title": {
-        "en": "Love that leaves you bound"
+        "en": "Love that leaves you bound",
+        "pt": "O amor que amarra"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Love as a cage",
           "Seeing clearly, staying put",
           "Vow with no way out"
+        ],
+        "pt": [
+          "A escolha que se torna armadilha",
+          "O amor como cela",
+          "Enxergar claro e ficar",
+          "Um voto sem saída"
         ]
       },
       "summary": {
-        "en": "A commitment that once felt light has become restrictive: the marriage that turned into duty, the business partnership you no longer believe you can leave. You chose it freely, yet now you tell yourself there is no way out. The bars are mostly made of thoughts: what people would say, what you would lose, who you would be."
+        "en": "A commitment that once felt light has become restrictive: the marriage that turned into duty, the business partnership you no longer believe you can leave. You chose it freely, yet now you tell yourself there is no way out. The bars are mostly made of thoughts: what people would say, what you would lose, who you would be.",
+        "pt": "Um compromisso que já foi leve passou a apertar: o casamento que se tornou obrigação, a sociedade nos negócios da qual você já não acredita poder sair. Você escolheu livremente, e agora se convence de que não há saída. As grades são feitas quase só de pensamentos: o que as pessoas diriam, o que você perderia, quem você seria."
       },
       "negative": {
-        "en": "Staying in a union that has stopped fitting because the choice to leave feels impossible. Fear of being alone passes itself off as loyalty, and the known discomfort wins over the unknown."
+        "en": "Staying in a union that has stopped fitting because the choice to leave feels impossible. Fear of being alone passes itself off as loyalty, and the known discomfort wins over the unknown.",
+        "pt": "O risco é ficar numa união que deixou de servir porque a escolha de sair parece impossível. O medo da solidão se disfarça de lealdade, e o desconforto conhecido ganha do desconhecido."
       },
       "advice": {
-        "en": "Look at the relationship without the story you have been telling yourself. List what is truly fixed and what is only feared, then decide whether the bond can be reshaped."
+        "en": "Look at the relationship without the story you have been telling yourself. List what is truly fixed and what is only feared, then decide whether the bond can be reshaped.",
+        "pt": "Olhe para a relação sem a história que você vem contando para si. Liste o que é de fato fixo e o que é só medo, e então decida se o laço pode ganhar outra forma."
       },
       "reversed": {
         "first": {
-          "en": "The choice was hesitant or half-made, so the confinement feels like a mistake you have to live with. The indecision itself is the trap; get clear about what you want before you commit to anything more."
+          "en": "The choice was hesitant or half-made, so the confinement feels like a mistake you have to live with. The indecision itself is the trap; get clear about what you want before you commit to anything more.",
+          "pt": "A escolha foi hesitante ou feita pela metade, então o confinamento parece um erro com que é preciso conviver. A própria indecisão é a armadilha; tenha clareza sobre o que quer antes de se comprometer com mais alguma coisa."
         },
         "second": {
-          "en": "The commitment is real, but the restriction is temporary or self-imposed. You are holding back your full self in the relationship; loosen your guard so the bond becomes a choice rather than a sentence."
+          "en": "The commitment is real, but the restriction is temporary or self-imposed. You are holding back your full self in the relationship; loosen your guard so the bond becomes a choice rather than a sentence.",
+          "pt": "O compromisso é real, mas a restrição é temporária ou imposta por você. Você retém uma parte de si na relação; baixe a guarda para que o laço seja uma escolha e não uma sentença."
         },
         "both": {
-          "en": "The choice is blocked and the feeling of being trapped is internal. You are hiding from the decision and from your own needs. Speak your truth to the other person, even if it changes everything."
+          "en": "The choice is blocked and the feeling of being trapped is internal. You are hiding from the decision and from your own needs. Speak your truth to the other person, even if it changes everything.",
+          "pt": "A escolha está bloqueada e a sensação de aprisionamento vem de dentro. Você se esconde da decisão e das próprias necessidades. Diga a sua verdade à outra pessoa, mesmo que isso mude tudo."
         }
       },
       "jungian": {
-        "en": "Jung remarked that what is not made conscious meets us from outside as fate. The trapped feeling is partly that: needs you never voiced in the relationship now press back as walls. The gift of seeing this is that a belief can be examined, unlike a wall. The shadow is the martyr who prefers the cage to the risk of choosing again."
+        "en": "Jung remarked that what is not made conscious meets us from outside as fate. The trapped feeling is partly that: needs you never voiced in the relationship now press back as walls. The gift of seeing this is that a belief can be examined, unlike a wall. The shadow is the martyr who prefers the cage to the risk of choosing again.",
+        "pt": "Jung observou que o que não se torna consciente vem ao nosso encontro de fora, como destino. A sensação de estar sem saída é em parte isso: necessidades que você nunca disse na relação agora empurram de volta em forma de paredes. A vantagem de enxergar isso é que uma crença pode ser examinada, ao contrário de uma parede. A sombra é o martírio de preferir a cela ao risco de escolher de novo."
       }
     },
     {
       "first": "swords08",
       "second": "m06",
       "title": {
-        "en": "Breaking free into a choice"
+        "en": "Breaking free into a choice",
+        "pt": "A liberdade que abre a escolha"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Freedom to love",
           "Choosing after isolation",
           "Unbinding the heart"
+        ],
+        "pt": [
+          "Enxergar a saída",
+          "Liberdade para amar",
+          "Escolher depois do isolamento",
+          "Desamarrar o coração"
         ]
       },
       "summary": {
-        "en": "For a long time you believed you had no options: the family rule about who you could marry, the voice that said nobody would want you. Then the belief cracks, and you see the walls were made of thoughts. Free to look up, you choose a person or a path with clear eyes."
+        "en": "For a long time you believed you had no options: the family rule about who you could marry, the voice that said nobody would want you. Then the belief cracks, and you see the walls were made of thoughts. Free to look up, you choose a person or a path with clear eyes.",
+        "pt": "Por muito tempo você acreditou que não tinha opções: a regra da família sobre com quem casar, a voz que dizia que ninguém ia querer você. Então a crença racha, e você percebe que as paredes eram feitas de pensamentos. Com liberdade para erguer os olhos, você escolhe uma pessoa ou um caminho com nitidez."
       },
       "negative": {
-        "en": "The freedom feels strange after so long inside the old limits. You may rush into a new choice to escape the silence, without checking whether it is right for you."
+        "en": "The freedom feels strange after so long inside the old limits. You may rush into a new choice to escape the silence, without checking whether it is right for you.",
+        "pt": "A liberdade parece estranha depois de tanto tempo dentro dos velhos limites. Você pode correr para uma escolha nova só para fugir do silêncio, sem ver se ela é certa para você."
       },
       "advice": {
-        "en": "Take the first step out of the mud. Talk to someone you trust, or simply say no to the obligation that no longer fits, and see where that leads you."
+        "en": "Take the first step out of the mud. Talk to someone you trust, or simply say no to the obligation that no longer fits, and see where that leads you.",
+        "pt": "Dê o primeiro passo para fora da lama. Converse com alguém de confiança, ou simplesmente diga não à obrigação que já não serve, e veja aonde isso leva."
       },
       "reversed": {
         "first": {
-          "en": "The confinement is still felt, but the choice is already available. You are delaying your own freedom by waiting for permission; trust your own judgement and make the move."
+          "en": "The confinement is still felt, but the choice is already available. You are delaying your own freedom by waiting for permission; trust your own judgement and make the move.",
+          "pt": "O confinamento ainda se faz sentir, mas a escolha já está disponível. Você adia a própria liberdade esperando licença; confie no seu juízo e faça o movimento."
         },
         "second": {
-          "en": "The choice is there, but you are hesitant to take it. You are afraid that once you step out, you will have to face something difficult. Take the step; the choice will clarify the path."
+          "en": "The choice is there, but you are hesitant to take it. You are afraid that once you step out, you will have to face something difficult. Take the step; the choice will clarify the path.",
+          "pt": "A escolha está ali, mas você hesita em fazê-la. O medo é que, ao sair, seja preciso encarar algo difícil. Dê o passo; a escolha vai clarear o caminho."
         },
         "both": {
-          "en": "The belief that you are trapped and the avoided choice keep each other going. Name the fear aloud to someone you trust; once spoken, it shrinks to a size you can step past."
+          "en": "The belief that you are trapped and the avoided choice keep each other going. Name the fear aloud to someone you trust; once spoken, it shrinks to a size you can step past.",
+          "pt": "A crença de estar sem saída e a escolha evitada se alimentam. Diga o medo em voz alta a alguém de confiança; uma vez dito, ele encolhe até um tamanho que dá para ultrapassar."
         }
       },
       "jungian": {
-        "en": "Jung saw that while we identify with a role, we cannot choose; the role chooses for us. Here the role was the one with no way out, and choosing a person or path freely ends it, because the ego takes responsibility for wanting. The gift is a life that feels authored. The shadow is swapping the old cage for a rescuer and calling it freedom."
+        "en": "Jung saw that while we identify with a role, we cannot choose; the role chooses for us. Here the role was the one with no way out, and choosing a person or path freely ends it, because the ego takes responsibility for wanting. The gift is a life that feels authored. The shadow is swapping the old cage for a rescuer and calling it freedom.",
+        "pt": "Jung via que, enquanto nos identificamos com um papel, não conseguimos escolher; o papel escolhe por nós. Aqui o papel era o de quem não tem saída, e escolher livremente uma pessoa ou um caminho encerra esse papel, porque o ego responde pelo próprio desejo. O ganho é uma vida que parece de autoria própria. A sombra é trocar a cela antiga por alguém que venha salvar e chamar isso de liberdade."
       }
     }
   ]
