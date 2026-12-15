@@ -260,6 +260,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 102 | 14 | wands01 cups pairs; lead draft, helper review: 39 fixes, mostly stiff or calqued phrasing and plural imperatives mixed with você |
 | 103 | 14 | wands01 pents pairs; helper draft, lead review: 3 fixes (masculine plurals that included the reader, a colleague made gender-neutral) |
 | 104 | 14 | wands01 swords pairs; helper draft, lead review: 13 fixes, mostly gendered third parties (guests, siblings, volunteers) made neutral, one 'cada irmã' that gendered the reader |
+| 105 | 13 | wands01 wands pairs; lead draft, helper review: 25 fixes, mostly forms that gendered or included the reader (os dois lados, plural imperatives), plus stiff reflexives |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
