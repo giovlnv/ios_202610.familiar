@@ -233,6 +233,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 75 | 12 | pents02 with pents03-14 (lead-written, helper reviewed); review fixed mostly calques (estação magra, o presente dela, põe você no chão), a keyword meaning, an ambiguous 'balanço' and a partner gendered male |
 | 76 | 21 | pents03 with pents04-14, pents04 with pents05-14 (helper-written, lead reviewed); review found nothing to change; the helper's own pass caught reader-gender slips (preparado) and gave unnamed colleagues and partners neutral forms |
 | 77 | 24 | pents05-07 with later pents (lead-written, helper reviewed); review fixed 'vocês' and plural agreement where only the reader was meant, calques (aluguel volta, sulco), repeated 'o seu par', a child given a gender the English lacks |
+| 78 | 21 | pents08-13 with later pents (helper-written, lead reviewed); review fixed a teenager and a youngest child given a gender the English lacks; the helper adapted local details (pastelaria for the chip shop, português for English at home) and kept role nouns off the reader |
 | 79 | 13 | swords01 with swords02-14 (lead-written, helper reviewed); review fixed unnatural wording (a cadeira mais nova, perder a pose), two meaning slips (rescuing, retired) and 'uma amizade' used for a single friend |
 | 80 | 13 | swords01 with pents02-14 (helper-written, lead reviewed); review found nothing to change; the helper moved UK institutions to Brazilian ones (prefeitura, núcleo de assistência jurídica) and kept unnamed partners, tutors and flatmates neutral |
 
