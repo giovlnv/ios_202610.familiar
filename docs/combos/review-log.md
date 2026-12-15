@@ -236,6 +236,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 78 | 21 | pents08-13 with later pents (helper-written, lead reviewed); review fixed a teenager and a youngest child given a gender the English lacks; the helper adapted local details (pastelaria for the chip shop, português for English at home) and kept role nouns off the reader |
 | 79 | 13 | swords01 with swords02-14 (lead-written, helper reviewed); review fixed unnatural wording (a cadeira mais nova, perder a pose), two meaning slips (rescuing, retired) and 'uma amizade' used for a single friend |
 | 80 | 13 | swords01 with pents02-14 (helper-written, lead reviewed); review found nothing to change; the helper moved UK institutions to Brazilian ones (prefeitura, núcleo de assistência jurídica) and kept unnamed partners, tutors and flatmates neutral |
+| 81 | 12 | swords02 with swords03-14 (lead-written, helper reviewed); review fixed mostly reader-inclusive plurals (juntos, os dois, prontos), a repeated 'o seu par' for unspecified partners, a role noun for the reader and the trickster gloss |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
