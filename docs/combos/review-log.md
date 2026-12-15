@@ -220,6 +220,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 62 | 17 | cups09 with pents12-14 and swords01-14; review fixed reader-gender slips (juntos, alimentado), regência, an ambiguous landlord/tenant phrase |
 | 63 | 18 | cups10 with cups11-14 and pents01-14 (helper-written); review fixed reader-inclusive 'dois', an adoption adaptation (Vara da Infância), an ambiguous title |
 | 64 | 14 | cups10 with swords01-14; review fixed one reader-gender slip (acostumado) and a dangling participle |
+| 65 | 17 | cups11 with cups12-14 and pents01-14 (helper-written, lead reviewed); review fixed single quotes, a reader-inclusive 'nenhum de vocês', a calque |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
