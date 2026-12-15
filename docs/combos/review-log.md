@@ -287,6 +287,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 129 | 14 | wands07-wands08..14 and wands08-cups01..07; helper drafted, lead reviewed: 3 fixes (participation mystique left untranslated, a missing object, a masculine generic for coaches); netball as vôlei, allotment as horta comunitária |
 | 130 | 14 | wands08-cups08..14 and wands08-pents01..07; lead drafted, helper reviewed: 8 fixes (two participles agreeing with você, three unclear or wrong meanings, two calques, a missing subject) |
 | 131 | 14 | wands08-pents08..14 and wands08-swords01..07; lead drafted, helper reviewed: 6 fixes (unclear references, a masculine generic, a calqued 'depois' construction, a wrong word for a tax follow-up) |
+| 132 | 13 | wands08-swords08..14 and wands08-wands09..14; helper drafted, lead reviewed: 1 fix (Glasgow kept, not swapped for Recife). Note: wands08-wands11 adapts Portuguese lessons for a Porto wedding to Italian lessons for Bologna, since learning Portuguese means nothing to a Brazilian reader |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
