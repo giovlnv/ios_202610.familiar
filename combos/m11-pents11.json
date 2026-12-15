@@ -10,7 +10,8 @@
       "first": "m11",
       "second": "pents11",
       "title": {
-        "en": "A clear lesson, a new skill"
+        "en": "A clear lesson, a new skill",
+        "pt": "Uma lição clara, uma habilidade nova"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Fair feedback, fresh study",
           "A student after the verdict",
           "Starting again properly"
+        ],
+        "pt": [
+          "Aprender com erros honestos",
+          "Retorno justo, estudo novo",
+          "De volta aos estudos depois do veredito",
+          "Recomeçar do jeito certo"
         ]
       },
       "summary": {
-        "en": "An honest look at a mistake comes first: you failed an exam, botched a project, or lost money through ignorance. Instead of hiding, you start learning properly, signing up for a course, reading the manual, asking someone who knows. The fair reckoning becomes the start of a real skill."
+        "en": "An honest look at a mistake comes first: you failed an exam, botched a project, or lost money through ignorance. Instead of hiding, you start learning properly, signing up for a course, reading the manual, asking someone who knows. The fair reckoning becomes the start of a real skill.",
+        "pt": "Primeiro vem um olhar honesto para um erro: você reprovou numa prova, estragou um projeto ou perdeu dinheiro por falta de conhecimento. Em vez de se esconder, você começa a aprender de verdade, se inscreve num curso, lê o manual, pergunta a quem entende. O acerto justo vira o começo de uma habilidade real."
       },
       "negative": {
-        "en": "Studying out of guilt rather than interest drains the work. You learn to prove a point and lose the curiosity that makes learning stick."
+        "en": "Studying out of guilt rather than interest drains the work. You learn to prove a point and lose the curiosity that makes learning stick.",
+        "pt": "Estudar por culpa, e não por interesse, esvazia o trabalho. Você aprende para provar um ponto e perde a curiosidade que faz o aprendizado ficar."
       },
       "advice": {
-        "en": "Choose one practical skill that would have prevented the mistake. Book a class or find a tutor this week."
+        "en": "Choose one practical skill that would have prevented the mistake. Book a class or find a tutor this week.",
+        "pt": "Escolha uma habilidade prática que teria evitado o erro. Marque uma aula ou encontre um professor esta semana."
       },
       "reversed": {
         "first": {
-          "en": "Avoid looking at the mistake and the new learning lacks focus. Face it first; it shows what to learn."
+          "en": "Avoid looking at the mistake and the new learning lacks focus. Face it first; it shows what to learn.",
+          "pt": "Se você evita olhar para o erro, o novo aprendizado fica sem foco. Encare-o primeiro; ele mostra o que aprender."
         },
         "second": {
-          "en": "The lesson is clear, but you are slow to start. Begin with fifteen minutes a day."
+          "en": "The lesson is clear, but you are slow to start. Begin with fifteen minutes a day.",
+          "pt": "A lição está clara, mas você demora a começar. Comece com quinze minutos por dia."
         },
         "both": {
-          "en": "You stop reflecting and stop studying. Write down one thing you want to understand better and look for one resource today."
+          "en": "You stop reflecting and stop studying. Write down one thing you want to understand better and look for one resource today.",
+          "pt": "Você para de refletir e para de estudar. Anote uma coisa que quer entender melhor e procure um recurso hoje mesmo."
         }
       },
       "jungian": {
-        "en": "The inner student, the curious and humble part of the psyche, often appears after a fair reckoning. The gift is learning from mistakes without shame. The shadow is the inner judge who keeps you studying forever, never feeling qualified enough to act on what you have learnt."
+        "en": "The inner student, the curious and humble part of the psyche, often appears after a fair reckoning. The gift is learning from mistakes without shame. The shadow is the inner judge who keeps you studying forever, never feeling qualified enough to act on what you have learnt.",
+        "pt": "O estudante interior, a parte curiosa e humilde da psique, costuma aparecer depois de um acerto justo. O dom é aprender com os erros sem vergonha. A sombra é o juiz interior que mantém você estudando para sempre, sem nunca se sentir com qualificação suficiente para agir sobre o que aprendeu."
       }
     },
     {
       "first": "pents11",
       "second": "m11",
       "title": {
-        "en": "A student meets the review"
+        "en": "A student meets the review",
+        "pt": "Quem aprende encontra a avaliação"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Fair grades, honest effort",
           "Apprentice put to the test",
           "Practice judged fairly"
+        ],
+        "pt": [
+          "O aprendizado sob avaliação",
+          "Notas justas, esforço honesto",
+          "A hora de provar o que aprendeu",
+          "A prática julgada com justiça"
         ]
       },
       "summary": {
-        "en": "Study comes first: you are learning a trade, training as a nurse, saving towards a certification. Then the assessment comes, an exam, a probation review, feedback from a mentor. The result reflects your effort, and you learn where to focus next."
+        "en": "Study comes first: you are learning a trade, training as a nurse, saving towards a certification. Then the assessment comes, an exam, a probation review, feedback from a mentor. The result reflects your effort, and you learn where to focus next.",
+        "pt": "Tudo começa com o estudo: você está aprendendo um ofício, se formando em enfermagem, juntando dinheiro para uma certificação. Então vem a avaliação, uma prova, o fim do período de experiência, o retorno de um mentor. O resultado reflete o seu esforço, e você descobre onde focar em seguida."
       },
       "negative": {
-        "en": "Fear of the review grows until you avoid it altogether. You keep studying but never take the test."
+        "en": "Fear of the review grows until you avoid it altogether. You keep studying but never take the test.",
+        "pt": "O medo da avaliação cresce até você fugir dela de vez. Você continua estudando, mas nunca faz a prova."
       },
       "advice": {
-        "en": "Book the exam or assessment now. Prepare honestly and accept the result as a guide."
+        "en": "Book the exam or assessment now. Prepare honestly and accept the result as a guide.",
+        "pt": "Marque a prova ou a avaliação agora. Prepare-se com honestidade e aceite o resultado como um guia."
       },
       "reversed": {
         "first": {
-          "en": "Your studies were patchy, so the review is disappointing. Use it to build a clear plan."
+          "en": "Your studies were patchy, so the review is disappointing. Use it to build a clear plan.",
+          "pt": "Os seus estudos foram irregulares, então a avaliação decepciona. Use-a para montar um plano claro."
         },
         "second": {
-          "en": "The learning is solid, but results are slow to come. Keep practising while you wait for results."
+          "en": "The learning is solid, but results are slow to come. Keep practising while you wait for results.",
+          "pt": "O aprendizado é sólido, mas os resultados demoram. Continue praticando enquanto espera por eles."
         },
         "both": {
-          "en": "Without a test in sight, study drifts. Set a date for a practice test; seeing your level clearly gets you moving."
+          "en": "Without a test in sight, study drifts. Set a date for a practice test; seeing your level clearly gets you moving.",
+          "pt": "Sem uma prova à vista, o estudo vai à deriva. Marque a data de um simulado; ver o seu nível com clareza põe você em movimento."
         }
       },
       "jungian": {
-        "en": "The ego needs feedback from the outer world to grow. A fair assessment gives the student honest information. The gift is growth based on reality. Fear of being judged is the danger, since it can keep the student from ever stepping into the role of practitioner."
+        "en": "The ego needs feedback from the outer world to grow. A fair assessment gives the student honest information. The gift is growth based on reality. Fear of being judged is the danger, since it can keep the student from ever stepping into the role of practitioner.",
+        "pt": "O ego precisa do retorno do mundo de fora para crescer. Uma avaliação justa dá ao estudante uma informação honesta. O dom é um crescimento baseado na realidade. O perigo é o medo do julgamento, que pode impedir o estudante de algum dia assumir o papel de quem exerce o ofício."
       }
     }
   ]
