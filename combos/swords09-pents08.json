@@ -10,7 +10,8 @@
       "first": "swords09",
       "second": "pents08",
       "title": {
-        "en": "A mistake caught, a habit made"
+        "en": "A mistake caught, a habit made",
+        "pt": "Um erro pego, um hábito criado"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Replaying it at night",
           "Checking everything twice",
           "Learning the craft"
+        ],
+        "pt": [
+          "Um erro no trabalho",
+          "Repassar à noite",
+          "Conferir tudo duas vezes",
+          "Aprender o ofício"
         ]
       },
       "summary": {
-        "en": "As a junior structural engineer, you put a wrong load figure in a drawing for a school extension, and a senior colleague caught it before it went out. You lie awake for a week replaying the moment. Then you start checking every calculation twice and ask her to teach you how she spots errors so fast."
+        "en": "As a junior structural engineer, you put a wrong load figure in a drawing for a school extension, and a senior colleague caught it before it went out. You lie awake for a week replaying the moment. Then you start checking every calculation twice and ask her to teach you how she spots errors so fast.",
+        "pt": "Em início de carreira na engenharia estrutural, você põe um valor de carga errado no projeto da ampliação de uma escola, e uma colega mais experiente pega o erro antes de o projeto sair. Você passa uma semana de noites em claro repassando o momento. Então começa a conferir cada cálculo duas vezes e pede a ela que ensine como encontra erros tão depressa."
       },
       "negative": {
-        "en": "Fear of another mistake can harden into perfectionism, checking so much that you slow the whole team and never trust your own work."
+        "en": "Fear of another mistake can harden into perfectionism, checking so much that you slow the whole team and never trust your own work.",
+        "pt": "O medo de errar de novo pode endurecer em perfeccionismo, conferindo tanto que você atrasa a equipe inteira e nunca confia no próprio trabalho."
       },
       "advice": {
-        "en": "Ask your colleague for an hour each month to review your work together, and keep a list of what she teaches you."
+        "en": "Ask your colleague for an hour each month to review your work together, and keep a list of what she teaches you.",
+        "pt": "Peça à sua colega uma hora por mês para revisarem o seu trabalho lado a lado, e mantenha uma lista do que ela ensina."
       },
       "reversed": {
         "first": {
-          "en": "You barely let the mistake register, and it shows as nerves at every review. Talk it through with her, and the lesson can land."
+          "en": "You barely let the mistake register, and it shows as nerves at every review. Talk it through with her, and the lesson can land.",
+          "pt": "Você mal deixa o erro ser registrado, e ele aparece como nervosismo em cada revisão. Converse sobre isso com ela, e a lição pode assentar."
         },
         "second": {
-          "en": "The checking becomes routine without thought: you tick boxes but stop thinking about loads. Ask why each check matters, not only whether it is done."
+          "en": "The checking becomes routine without thought: you tick boxes but stop thinking about loads. Ask why each check matters, not only whether it is done.",
+          "pt": "A conferência vira rotina sem pensamento: você marca caixinhas mas para de pensar nas cargas. Pergunte por que cada conferência importa, além de conferir se foi feita."
         },
         "both": {
-          "en": "The error stays unspoken and you keep your head down, avoiding the colleague who caught it. Thank her for the catch; it opens the door to learning from her."
+          "en": "The error stays unspoken and you keep your head down, avoiding the colleague who caught it. Thank her for the catch; it opens the door to learning from her.",
+          "pt": "O erro fica sem ser dito e você baixa a cabeça, evitando a colega que o pegou. Agradeça a ela por ter pegado; isso abre a porta para aprender com ela."
         }
       },
       "jungian": {
-        "en": "A young professional's ego likes to stake its worth on being right first time. The caught mistake shakes that belief, and at night it either defends itself or collapses into shame. Asking your colleague to teach you is the ego growing up: it accepts that skill comes from practice and correction, not from never being wrong, and lets a senior's eye become part of your own judgement."
+        "en": "A young professional's ego likes to stake its worth on being right first time. The caught mistake shakes that belief, and at night it either defends itself or collapses into shame. Asking your colleague to teach you is the ego growing up: it accepts that skill comes from practice and correction, not from never being wrong, and lets a senior's eye become part of your own judgement.",
+        "pt": "O ego de quem está começando na profissão gosta de apostar o próprio valor em acertar de primeira. O erro pego abala essa crença, e à noite o ego ou se defende ou desaba na vergonha. Pedir à colega que ensine é o ego amadurecendo: ele aceita que a habilidade vem da prática e da correção, e não de nunca errar, e deixa o olhar de quem tem mais experiência virar parte do seu próprio juízo."
       }
     },
     {
       "first": "pents08",
       "second": "swords09",
       "title": {
-        "en": "Before the recital, at night"
+        "en": "Before the recital, at night",
+        "pt": "Antes do recital, à noite"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Routine without joy",
           "Fear on the eve",
           "Remembering why"
+        ],
+        "pt": [
+          "Meses de estudo",
+          "Rotina sem alegria",
+          "Medo na véspera",
+          "Lembrar o porquê"
         ]
       },
       "summary": {
-        "en": "For eight months you have practised two hours a day for your piano diploma recital, scales first, every evening the same. Three nights before the exam you lie awake sure you will freeze in the first bar. At two you realise you cannot remember the last time you played something just because you loved it."
+        "en": "For eight months you have practised two hours a day for your piano diploma recital, scales first, every evening the same. Three nights before the exam you lie awake sure you will freeze in the first bar. At two you realise you cannot remember the last time you played something just because you loved it.",
+        "pt": "Há oito meses você estuda duas horas por dia para o recital do seu diploma de piano, escalas primeiro, toda noite igual. Três noites antes da prova você perde o sono com a certeza de que vai travar no primeiro compasso. Às duas da manhã você percebe que não lembra a última vez que tocou alguma coisa só porque amava."
       },
       "negative": {
-        "en": "Night fear can make you cram more practice into the last days, drilling the pieces until they lose whatever life they had."
+        "en": "Night fear can make you cram more practice into the last days, drilling the pieces until they lose whatever life they had.",
+        "pt": "O medo noturno pode levar você a enfiar mais estudo nos últimos dias, repetindo as peças até elas perderem a vida que tinham."
       },
       "advice": {
-        "en": "Play one piece you love just for yourself each evening before the recital, and practise the programme only once a day."
+        "en": "Play one piece you love just for yourself each evening before the recital, and practise the programme only once a day.",
+        "pt": "Toque toda noite, até o recital, uma peça que você ama só para si, e passe o programa uma vez só por dia."
       },
       "reversed": {
         "first": {
-          "en": "The routine was emptier than you admitted, discipline without pleasure for months. Bring one joyful piece back into it now."
+          "en": "The routine was emptier than you admitted, discipline without pleasure for months. Bring one joyful piece back into it now.",
+          "pt": "A rotina estava mais vazia do que você admitia, disciplina sem prazer por meses. Traga de volta a ela uma peça alegre agora."
         },
         "second": {
-          "en": "The fear goes underground and you sleep, but play stiffly in rehearsals. Say aloud to your teacher that you are frightened; naming it loosens the hands."
+          "en": "The fear goes underground and you sleep, but play stiffly in rehearsals. Say aloud to your teacher that you are frightened; naming it loosens the hands.",
+          "pt": "O medo vai para debaixo da terra e você dorme, mas os ensaios saem duros. Diga em voz alta a quem dá as suas aulas que está com medo; dar nome a isso solta as mãos."
         },
         "both": {
-          "en": "Practice and worry both go flat, and you play mechanically and lie awake mechanically. Take a day off the piano altogether and listen to a recording you love."
+          "en": "Practice and worry both go flat, and you play mechanically and lie awake mechanically. Take a day off the piano altogether and listen to a recording you love.",
+          "pt": "O estudo e a preocupação ficam sem vida, e você toca no automático e passa a noite em claro no automático. Tire um dia inteiro longe do piano e ouça uma gravação que você ama."
         }
       },
       "jungian": {
-        "en": "Compensation is the unconscious balancing what the conscious attitude leaves out. Eight months of disciplined routine have left out joy, and the night fear before the recital arrives to say so. It is less a warning of failure than a correction from inside. Letting pleasure back into the practice, even one piece played for its own sake, answers it better than another hour of drilling."
+        "en": "Compensation is the unconscious balancing what the conscious attitude leaves out. Eight months of disciplined routine have left out joy, and the night fear before the recital arrives to say so. It is less a warning of failure than a correction from inside. Letting pleasure back into the practice, even one piece played for its own sake, answers it better than another hour of drilling.",
+        "pt": "A compensação é o inconsciente equilibrando o que a atitude consciente deixa de fora. Oito meses de rotina disciplinada deixaram de fora a alegria, e o medo noturno antes do recital chega para dizer isso. Ele é menos um aviso de fracasso do que uma correção vinda de dentro. Deixar o prazer voltar ao estudo, nem que seja uma peça tocada por ela mesma, responde a ele melhor do que mais uma hora de repetição."
       }
     }
   ]
