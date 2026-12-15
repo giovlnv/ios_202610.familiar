@@ -10,7 +10,8 @@
       "first": "cups14",
       "second": "swords05",
       "title": {
-        "en": "Fair chair, unfair vote"
+        "en": "Fair chair, unfair vote",
+        "pt": "Presidência justa, votação injusta"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "An underhand win",
           "Losing gracefully",
           "Learning the rules"
+        ],
+        "pt": [
+          "Conduzir com calma",
+          "Uma vitória por baixo dos panos",
+          "Perder com elegância",
+          "Aprender as regras"
         ]
       },
       "summary": {
-        "en": "As chair of the parents' association at your children's school, you run meetings calmly and let everyone speak, even about the car park. This month a parent who wants a new uniform supplier packs the meeting with proxy votes nobody else knew were allowed. The motion passes, and you walk home shaken, realising your fairness left the door open to someone who never meant to play fair."
+        "en": "As chair of the parents' association at your children's school, you run meetings calmly and let everyone speak, even about the car park. This month a parent who wants a new uniform supplier packs the meeting with proxy votes nobody else knew were allowed. The motion passes, and you walk home shaken, realising your fairness left the door open to someone who never meant to play fair.",
+        "pt": "Na presidência da associação de pais da escola dos seus filhos, você conduz as reuniões com calma e deixa todos falarem, até sobre o estacionamento. Neste mês, um pai que quer trocar o fornecedor de uniformes enche a reunião de procurações que ninguém sabia serem permitidas. A proposta passa, e você volta para casa com o chão balançando, percebendo que a sua justiça deixou a porta aberta para alguém que nunca quis jogar limpo."
       },
       "negative": {
-        "en": "Defeat can turn your calm into bitterness. If you spend the next months trying to catch that parent out, you become the very kind of player you dislike."
+        "en": "Defeat can turn your calm into bitterness. If you spend the next months trying to catch that parent out, you become the very kind of player you dislike.",
+        "pt": "A derrota pode transformar a sua calma em amargura. Se você passar os próximos meses tentando pegar esse pai em falta, acaba jogando do jeito que você detesta."
       },
       "advice": {
-        "en": "Read the association's constitution properly this weekend, propose a rule on proxy votes for the next meeting, and keep your tone polite with the parent."
+        "en": "Read the association's constitution properly this weekend, propose a rule on proxy votes for the next meeting, and keep your tone polite with the parent.",
+        "pt": "Leia com atenção o estatuto da associação neste fim de semana, proponha uma regra sobre procurações para a próxima reunião e mantenha o tom educado com esse pai."
       },
       "reversed": {
         "first": {
-          "en": "The calm chairing had been hiding a temper, and you snap at the parent in front of everyone after the vote. Write a short apology to the meeting, then raise the proxy issue in writing."
+          "en": "The calm chairing had been hiding a temper, and you snap at the parent in front of everyone after the vote. Write a short apology to the meeting, then raise the proxy issue in writing.",
+          "pt": "A condução calma escondia um gênio forte, e depois da votação você estoura com esse pai na frente de todos. Escreva um pedido de desculpas curto à assembleia e depois levante a questão das procurações por escrito."
         },
         "second": {
-          "en": "The loss feels so humiliating that you think of resigning as chair. Hold on for one more meeting, explain what went wrong, and let the members decide whether they want you to continue."
+          "en": "The loss feels so humiliating that you think of resigning as chair. Hold on for one more meeting, explain what went wrong, and let the members decide whether they want you to continue.",
+          "pt": "A derrota parece tão humilhante que você pensa em largar a presidência. Aguente mais uma reunião, explique o que deu errado e deixe os membros decidirem se querem que você continue."
         },
         "both": {
-          "en": "The new supplier goes ahead, nobody discusses the vote, and attendance at meetings falls. Putting a single item on the next agenda, \"how we vote\", would bring the grievance into the open without naming anyone."
+          "en": "The new supplier goes ahead, nobody discusses the vote, and attendance at meetings falls. Putting a single item on the next agenda, \"how we vote\", would bring the grievance into the open without naming anyone.",
+          "pt": "O novo fornecedor é contratado, ninguém discute a votação e a presença nas reuniões cai. Pôr um único item na próxima pauta, \"como votamos\", traria a mágoa à tona sem citar ninguém."
         }
       },
       "jungian": {
-        "en": "A fair person often assumes others share their fairness, and the shock of being outplayed is partly a shock about their own innocence. Projection works this way: we see in others the good faith we carry ourselves. Withdrawing that assumption is painful, but it lets you protect what you care about without turning cynical."
+        "en": "A fair person often assumes others share their fairness, and the shock of being outplayed is partly a shock about their own innocence. Projection works this way: we see in others the good faith we carry ourselves. Withdrawing that assumption is painful, but it lets you protect what you care about without turning cynical.",
+        "pt": "Uma pessoa justa costuma supor que os outros compartilham essa justiça, e o choque de levar uma rasteira é em parte um choque com a própria inocência. A projeção funciona assim: vemos nos outros a boa-fé que carregamos. Abrir mão dessa suposição dói, mas permite proteger o que importa para você sem cair no cinismo."
       }
     },
     {
       "first": "swords05",
       "second": "cups14",
       "title": {
-        "en": "Bitter final, gracious captain"
+        "en": "Bitter final, gracious captain",
+        "pt": "Final amarga, aperto de mão elegante"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Anger cooling",
           "A captain's composure",
           "Shaking hands"
+        ],
+        "pt": [
+          "Uma derrota suja",
+          "A raiva esfriando",
+          "Calma com a braçadeira",
+          "Apertar as mãos"
         ]
       },
       "summary": {
-        "en": "Your five-a-side team loses the league final after the other side wins a penalty with an obvious dive. In the changing room your teammates are shouting about the referee. You let them shout for five minutes, then walk back out, shake hands with the opposing captain and book the pitch for the first training session of next season."
+        "en": "Your five-a-side team loses the league final after the other side wins a penalty with an obvious dive. In the changing room your teammates are shouting about the referee. You let them shout for five minutes, then walk back out, shake hands with the opposing captain and book the pitch for the first training session of next season.",
+        "pt": "O seu time de futebol society perde a final da liga depois que o adversário ganha um pênalti com um mergulho descarado. No vestiário, os seus companheiros gritam contra o juiz. Você deixa que gritem por cinco minutos, depois volta ao campo, aperta a mão do capitão adversário e reserva a quadra para o primeiro treino da próxima temporada."
       },
       "negative": {
-        "en": "Swallowing the anger can look mature while it festers. If you never admit how cheated you felt, it leaks out later as sharp tackles or sniping at your own players."
+        "en": "Swallowing the anger can look mature while it festers. If you never admit how cheated you felt, it leaks out later as sharp tackles or sniping at your own players.",
+        "pt": "Engolir a raiva pode parecer maturidade enquanto ela apodrece por dentro. Se você nunca admitir o tamanho da injustiça que sentiu, ela vaza depois em entradas duras ou em alfinetadas nos seus próprios jogadores."
       },
       "advice": {
-        "en": "Tell your team honestly that you are furious too, then set one thing to practise before the new season, such as defending set pieces."
+        "en": "Tell your team honestly that you are furious too, then set one thing to practise before the new season, such as defending set pieces.",
+        "pt": "Diga ao time com franqueza que a fúria é sua também, e escolha uma coisa para treinar antes da nova temporada, como a defesa em bolas paradas."
       },
       "reversed": {
         "first": {
-          "en": "The defeat has started a feud, and someone on your team is posting about the dive online. Ask them privately to take it down, and send the league a factual complaint instead."
+          "en": "The defeat has started a feud, and someone on your team is posting about the dive online. Ask them privately to take it down, and send the league a factual complaint instead.",
+          "pt": "A derrota deu início a uma rixa, e alguém do seu time está postando sobre o mergulho na internet. Peça em particular que a pessoa apague o post e mande à liga uma reclamação objetiva."
         },
         "second": {
-          "en": "Your gracious handshake is a front, and you go home and replay the dive for hours. Go for a long run that evening and write the anger out before you see your team again."
+          "en": "Your gracious handshake is a front, and you go home and replay the dive for hours. Go for a long run that evening and write the anger out before you see your team again.",
+          "pt": "O seu aperto de mão elegante é fachada, e você vai para casa rever o mergulho por horas. Faça uma corrida longa nessa noite e ponha a raiva no papel antes de rever o time."
         },
         "both": {
-          "en": "The team stops turning up on Thursdays after the final, and nobody says why. Sending a message offering a relaxed kickabout with no score kept would bring people back before the season starts."
+          "en": "The team stops turning up on Thursdays after the final, and nobody says why. Sending a message offering a relaxed kickabout with no score kept would bring people back before the season starts.",
+          "pt": "Depois da final, o time para de aparecer às quintas, e ninguém diz por quê. Mandar uma mensagem chamando para uma pelada sem placar traria o pessoal de volta antes do começo da temporada."
         }
       },
       "jungian": {
-        "en": "Losing unfairly invites a choice between revenge and resignation. Enantiodromia, the swing of a strong attitude into its opposite, is the danger: today's fury can become next season's indifference. A captain who feels the anger and still shakes hands keeps both ends in view, and that is what the team learns from."
+        "en": "Losing unfairly invites a choice between revenge and resignation. Enantiodromia, the swing of a strong attitude into its opposite, is the danger: today's fury can become next season's indifference. A captain who feels the anger and still shakes hands keeps both ends in view, and that is what the team learns from.",
+        "pt": "Perder de forma injusta convida a escolher entre vingança e resignação. A enantiodromia, a virada de uma atitude forte no seu oposto, é o perigo: a fúria de hoje pode virar a indiferença da próxima temporada. Quem lidera o time, sente a raiva e ainda aperta a mão mantém as duas pontas à vista, e é isso que o time aprende."
       }
     }
   ]
