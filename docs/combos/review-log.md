@@ -298,4 +298,5 @@ What the review reads fixed most often in the pt drafts (lead and helpers alike)
 - **Gendered address.** Adjectives and participles agreeing with você slip in ("cansado", "sozinho", "pronto", "ser levado", "fica sentado") and, harder to spot, in keywords and titles ("o novato", "o vencedor"). The validator catches the common patterns; the read catches the rest.
 - **Repeated reversal wording.** "A voz interior está abafada", "emperrou", "bloqueado", "saber quieto" across a whole batch with one major fixed. Varied.
 - **Translationese and drift.** Calques ("ligação" for connection), garbled idioms, and a few meaning slips ("early train" read as "último ônibus"). Rewritten from the English meaning.
-- **Adapted places.** One helper swapped British places for Brazilian ones; reverted, since pt.md keeps concrete examples unless they make no sense in Brazil.
+- **Adapted places.** One helper swapped British places for Brazilian ones; reverted, since pt.md keeps concrete examples unless they make no sense in Brazil. (Happened again in batch 132: Recife reverted to Glasgow.)
+- **Masculine generics for groups.** "Voluntários", "vizinhos", "funcionários", "os dois" for mixed or unknown people, and "Si-mesmo" where the files use "Self" (batches 134 and 135). Rewritten as "a equipe", "a vizinhança", "quem…" and so on.
