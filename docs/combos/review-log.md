@@ -243,6 +243,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 85 | 10 | swords04 with swords05-14 (lead-written, helper reviewed); review fixed mostly 'o seu par' for partners the English leaves ungendered, 'juntos' including the reader, a role noun and a pronoun for the reader, and 'early nights' read as short nights |
 | 86 | 9 | swords05 with swords06-14 (lead-written, helper reviewed); review fixed plural imperatives and an adjective that included or gendered the reader, a stiff title, and two calques (replay, como pessoas) |
 | 87 | 13 | swords04 pents pairs; helper draft, lead review: no changes |
+| 88 | 13 | swords05 pents pairs; helper draft, lead review: manager made gender-neutral (a gerência) |
 | 89 | 8 | swords06 with swords07-14 (lead-written, helper reviewed); review fixed mostly gender (neighbours and colleagues the English leaves open, 'juntos' with the reader, 'grown men'), clumsy 'sem comprar/sem escrever' constructions and one meaning slip (retiring, not retired) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
