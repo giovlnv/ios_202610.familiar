@@ -226,6 +226,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 68 | 14 | cups12 with swords01-14 (drafted by an earlier run, read by the lead); review fixed a validator-caught gendered participle, calques ('ligação' for connection, 'feita carne'), a doubled 'desculpas' |
 | 69 | 15 | cups13 with cups14 and pents01-14 (first 6 drafted by an earlier run and read by the lead, 9 lead-written and read by a helper); review fixed reader-gender slips (sozinho, necessário, seja voluntário, mais caloroso), a calque title, plural imperatives, an ambiguous 'inquilina idosa de oito anos' |
 | 70 | 14 | cups13 with swords01-14 (helper-written, lead reviewed); review fixed single quotes back to double, two reader-gender slips (admirada, alguém bom), 'à distância' |
+| 71 | 14 | cups14 with pents01-14 (lead-written, helper reviewed); review fixed calques and stiff phrasing, a title that made the horse calm instead of the rider; the lead's own pass caught reader-gender slips (promovido, cheio de, preocupado) and converted pounds to reais |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
