@@ -10,7 +10,8 @@
       "first": "cups04",
       "second": "cups10",
       "title": {
-        "en": "Sunday lunches you nearly refused"
+        "en": "Sunday lunches you nearly refused",
+        "pt": "Os almoços de domingo que você quase recusou"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Family welcome",
           "Belonging",
           "Accepting warmth"
+        ],
+        "pt": [
+          "Desânimo",
+          "A acolhida da família",
+          "Pertencimento",
+          "Aceitar o calor"
         ]
       },
       "summary": {
-        "en": "Since moving to Bristol for work, you have spent most weekends on the sofa, turning down invitations without quite knowing why. Your older sister, who lives twenty minutes away with her partner and three children, keeps asking you to Sunday lunch. One week you finally go, and a long board game with the children after pudding pulls you back into the world."
+        "en": "Since moving to Bristol for work, you have spent most weekends on the sofa, turning down invitations without quite knowing why. Your older sister, who lives twenty minutes away with her partner and three children, keeps asking you to Sunday lunch. One week you finally go, and a long board game with the children after pudding pulls you back into the world.",
+        "pt": "Desde que se mudou para Bristol por causa do trabalho, você passa a maior parte dos fins de semana no sofá, recusando convites sem saber bem por quê. A sua irmã mais velha, que mora a vinte minutos com o companheiro e três filhos, não para de chamar você para o almoço de domingo. Numa semana você finalmente vai, e um jogo de tabuleiro comprido com as crianças depois da sobremesa puxa você de volta para o mundo."
       },
       "negative": {
-        "en": "Listlessness can make warm invitations feel like obligations. If you keep saying no, the family may stop asking, and the distance will set like concrete."
+        "en": "Listlessness can make warm invitations feel like obligations. If you keep saying no, the family may stop asking, and the distance will set like concrete.",
+        "pt": "O desânimo pode fazer convites calorosos parecerem obrigações. Se você continua dizendo não, a família pode parar de chamar, e a distância vai endurecer feito concreto."
       },
       "advice": {
-        "en": "Accept the next invitation and stay for the whole afternoon. Offer to bring dessert so that you arrive with something to give."
+        "en": "Accept the next invitation and stay for the whole afternoon. Offer to bring dessert so that you arrive with something to give.",
+        "pt": "Aceite o próximo convite e fique a tarde inteira. Ofereça-se para levar a sobremesa, para chegar com algo para dar."
       },
       "reversed": {
         "first": {
-          "en": "Part of you feels you have nothing to contribute and so stays away. Your presence is the contribution; the children only want an uncle or aunt on the floor with them."
+          "en": "Part of you feels you have nothing to contribute and so stays away. Your presence is the contribution; the children only want an uncle or aunt on the floor with them.",
+          "pt": "Uma parte de você sente que não tem nada a oferecer e por isso fica longe. A sua presença é a contribuição; as crianças só querem um tio ou uma tia no chão com elas."
         },
         "second": {
-          "en": "The family is warm, but you compare their full house with your empty flat and come home sadder. Let their happiness be a place to visit, not a verdict on your life."
+          "en": "The family is warm, but you compare their full house with your empty flat and come home sadder. Let their happiness be a place to visit, not a verdict on your life.",
+          "pt": "A família é calorosa, mas você compara a casa cheia deles com o seu apartamento vazio e volta para casa mais triste. Deixe a felicidade deles ser um lugar para visitar, e não um veredito sobre a sua vida."
         },
         "both": {
-          "en": "You turn down every lunch and then feel hurt when the invitations stop. Send your sister a message this week and ask when you can come."
+          "en": "You turn down every lunch and then feel hurt when the invitations stop. Send your sister a message this week and ask when you can come.",
+          "pt": "Você recusa todos os almoços e depois sente mágoa quando os convites param. Mande uma mensagem para a sua irmã esta semana perguntando quando pode ir."
         }
       },
       "jungian": {
-        "en": "When interest in life has gone quiet, a household full of ordinary love can wake it again. The psyche responds to belonging before it responds to argument. The family, in Jung's view, is the first container of psychic life; returning to that kind of container, even in someone else's home, can rekindle a sense of being part of something larger than one's own flat moods."
+        "en": "When interest in life has gone quiet, a household full of ordinary love can wake it again. The psyche responds to belonging before it responds to argument. The family, in Jung's view, is the first container of psychic life; returning to that kind of container, even in someone else's home, can rekindle a sense of being part of something larger than one's own flat moods.",
+        "pt": "Quando o interesse pela vida silencia, uma casa cheia de amor comum pode despertá-lo de novo. A psique responde ao pertencimento antes de responder a argumentos. A família, na visão de Jung, é o primeiro recipiente da vida psíquica; voltar a um recipiente assim, mesmo na casa de outra pessoa, pode reacender a sensação de fazer parte de algo maior do que os próprios humores sem cor."
       }
     },
     {
       "first": "cups10",
       "second": "cups04",
       "title": {
-        "en": "Watching the family through glass"
+        "en": "Watching the family through glass",
+        "pt": "Ver a família por trás do vidro"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Family routine",
           "Unspoken longing",
           "Rediscovering desire"
+        ],
+        "pt": [
+          "Distanciamento",
+          "A rotina da família",
+          "Um anseio não dito",
+          "Redescobrir o desejo"
         ]
       },
       "summary": {
-        "en": "Your home is busy and loving: two teenagers, a partner who cooks on Fridays, grandparents ten minutes away. Yet at the long Sunday table you catch yourself drifting, as if watching the scene from behind a window. When your partner suggests a weekend away for just the two of you, you shrug and say you do not mind either way."
+        "en": "Your home is busy and loving: two teenagers, a partner who cooks on Fridays, grandparents ten minutes away. Yet at the long Sunday table you catch yourself drifting, as if watching the scene from behind a window. When your partner suggests a weekend away for just the two of you, you shrug and say you do not mind either way.",
+        "pt": "A sua casa é movimentada e amorosa: dois adolescentes, um par que cozinha às sextas, avós a dez minutos. Ainda assim, na longa mesa de domingo você se pega longe, como se assistisse à cena por trás de uma janela. Quando o seu par sugere um fim de semana fora só para o casal, você dá de ombros e diz que tanto faz."
       },
       "negative": {
-        "en": "Feeling distant in a happy home can bring guilt, and the guilt deepens the distance. If you hide the feeling behind a pleasant face, it may harden into resentment no one understands."
+        "en": "Feeling distant in a happy home can bring guilt, and the guilt deepens the distance. If you hide the feeling behind a pleasant face, it may harden into resentment no one understands.",
+        "pt": "Sentir distância num lar feliz pode trazer culpa, e a culpa aprofunda a distância. Se você esconde o sentimento atrás de um rosto simpático, ele pode endurecer num ressentimento que ninguém entende."
       },
       "advice": {
-        "en": "Tell your partner honestly that you feel far away, without blaming anyone, and say yes to the weekend away."
+        "en": "Tell your partner honestly that you feel far away, without blaming anyone, and say yes to the weekend away.",
+        "pt": "Diga ao seu par, com franqueza, que você se sente longe, sem culpar ninguém, e diga sim ao fim de semana fora."
       },
       "reversed": {
         "first": {
-          "en": "You have given so much to the household that you lost track of your own wishes. Find one evening a week that belongs only to you."
+          "en": "You have given so much to the household that you lost track of your own wishes. Find one evening a week that belongs only to you.",
+          "pt": "Você deu tanto à casa que perdeu de vista os próprios desejos. Encontre uma noite por semana que seja só sua."
         },
         "second": {
-          "en": "The family is happy, but the role you play in it no longer fits. Roles can be renegotiated when you name what has changed."
+          "en": "The family is happy, but the role you play in it no longer fits. Roles can be renegotiated when you name what has changed.",
+          "pt": "A família é feliz, mas o papel que você tem nela já não serve. Os papéis podem ser renegociados quando você dá nome ao que mudou."
         },
         "both": {
-          "en": "You withdraw further, spending evenings alone with headphones in the spare room. Let one person in before the gap becomes the new normal."
+          "en": "You withdraw further, spending evenings alone with headphones in the spare room. Let one person in before the gap becomes the new normal.",
+          "pt": "Você se afasta ainda mais, passando as noites de fone de ouvido no quarto de hóspedes, sem companhia. Deixe uma pessoa entrar antes que a distância vire o novo normal."
         }
       },
       "jungian": {
-        "en": "Even in a contented household, a person can lose contact with their own desires by living entirely for others. The centre of the psyche, the Self in Jung's language, is larger than any role in a family. The blankness at the Sunday table may be that larger centre asking to be heard, not a sign that the love has gone."
+        "en": "Even in a contented household, a person can lose contact with their own desires by living entirely for others. The centre of the psyche, the Self in Jung's language, is larger than any role in a family. The blankness at the Sunday table may be that larger centre asking to be heard, not a sign that the love has gone.",
+        "pt": "Mesmo numa casa contente, uma pessoa pode perder contato com os próprios desejos por viver inteiramente para os outros. O centro da psique, o Self na linguagem de Jung, é maior do que qualquer papel numa família. O vazio na mesa de domingo pode ser esse centro maior pedindo para ser ouvido, e não um sinal de que o amor acabou."
       }
     }
   ]
