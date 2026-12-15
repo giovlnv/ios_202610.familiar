@@ -10,7 +10,8 @@
       "first": "cups03",
       "second": "pents08",
       "title": {
-        "en": "Friends learning a craft together"
+        "en": "Friends learning a craft together",
+        "pt": "Amigos aprendendo um ofício em grupo"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Diligence",
           "Group joy",
           "Skill grows together"
+        ],
+        "pt": [
+          "Aprender em conjunto",
+          "Dedicação",
+          "Alegria em grupo",
+          "A habilidade cresce em conjunto"
         ]
       },
       "summary": {
-        "en": "Five friends sign up together for a year-long course in upholstery, meeting every Thursday evening in a draughty room above a print shop. By summer each of you has re-covered three chairs, and you hold an exhibition in the café downstairs."
+        "en": "Five friends sign up together for a year-long course in upholstery, meeting every Thursday evening in a draughty room above a print shop. By summer each of you has re-covered three chairs, and you hold an exhibition in the café downstairs.",
+        "pt": "A sua turma de cinco amigos se inscreve num curso de um ano de estofaria, e vocês se encontram toda quinta à noite numa sala cheia de correntes de ar em cima de uma gráfica. No verão cada pessoa já reformou três cadeiras, e vocês fazem uma exposição no café do térreo."
       },
       "negative": {
-        "en": "Learning together can turn competitive. If one of you is much more skilled, the others may feel discouraged."
+        "en": "Learning together can turn competitive. If one of you is much more skilled, the others may feel discouraged.",
+        "pt": "Aprender em grupo pode virar competição. Se uma pessoa tem muito mais habilidade, as outras podem desanimar."
       },
       "advice": {
-        "en": "Celebrate each person's progress at the exhibition, not only the most polished chair."
+        "en": "Celebrate each person's progress at the exhibition, not only the most polished chair.",
+        "pt": "Celebre na exposição o progresso de cada pessoa, além da cadeira mais caprichada."
       },
       "reversed": {
         "first": {
-          "en": "The group's fun has sometimes replaced practice, and the work is uneven. Commit to one serious chair each."
+          "en": "The group's fun has sometimes replaced practice, and the work is uneven. Commit to one serious chair each.",
+          "pt": "A diversão do grupo às vezes tomou o lugar da prática, e o trabalho está desigual. Assumam o compromisso de uma cadeira séria por pessoa."
         },
         "second": {
-          "en": "The routine becomes tedious and the joy fades. Take a break and come back to it."
+          "en": "The routine becomes tedious and the joy fades. Take a break and come back to it.",
+          "pt": "A rotina fica tediosa e a alegria se apaga. Façam uma pausa e depois voltem."
         },
         "both": {
-          "en": "The course lapses and the group drifts. Meet once more to finish one chair together."
+          "en": "The course lapses and the group drifts. Meet once more to finish one chair together.",
+          "pt": "O curso fica pelo caminho e o grupo se dispersa. Encontrem-se mais uma vez para terminar uma cadeira em conjunto."
         }
       },
       "jungian": {
-        "en": "Learning a craft together combines two goods: the satisfaction of skill and the pleasure of company. The psyche grows through steady effort, and sharing that effort makes it lighter. The exhibition marks a shared achievement, proof that five people kept turning up on cold Thursdays long after the novelty wore off."
+        "en": "Learning a craft together combines two goods: the satisfaction of skill and the pleasure of company. The psyche grows through steady effort, and sharing that effort makes it lighter. The exhibition marks a shared achievement, proof that five people kept turning up on cold Thursdays long after the novelty wore off.",
+        "pt": "Aprender um ofício em grupo junta dois bens: a satisfação da habilidade e o prazer da companhia. A psique cresce pelo esforço constante, e dividir esse esforço o torna mais leve. A exposição marca uma conquista comum, a prova de que cinco pessoas continuaram aparecendo nas quintas frias muito depois de a novidade passar."
       }
     },
     {
       "first": "pents08",
       "second": "cups03",
       "title": {
-        "en": "Diligent work finds a crowd"
+        "en": "Diligent work finds a crowd",
+        "pt": "Um trabalho dedicado encontra a multidão"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Recognition",
           "Community",
           "Celebrating craft"
+        ],
+        "pt": [
+          "Dedicação",
+          "Reconhecimento",
+          "Comunidade",
+          "Celebrar o ofício"
         ]
       },
       "summary": {
-        "en": "You have been restoring old sewing machines alone in your spare room for years. This spring you join a community sewing workshop, and within months you are teaching teenagers how to thread a bobbin and fix a jammed foot. At the summer fair, the workshop's stall is the busiest on the green."
+        "en": "You have been restoring old sewing machines alone in your spare room for years. This spring you join a community sewing workshop, and within months you are teaching teenagers how to thread a bobbin and fix a jammed foot. At the summer fair, the workshop's stall is the busiest on the green.",
+        "pt": "Há anos você restaura máquinas de costura antigas no quarto dos fundos, sem companhia. Nesta primavera você entra numa oficina comunitária de costura e, em poucos meses, está ensinando adolescentes a encher uma bobina e a consertar um calcador emperrado. Na feira de verão, a barraca da oficina é a mais movimentada da praça."
       },
       "negative": {
-        "en": "A skilled worker can take over a group. If you correct every repair, the teenagers may stop coming."
+        "en": "A skilled worker can take over a group. If you correct every repair, the teenagers may stop coming.",
+        "pt": "Quem tem muita habilidade pode tomar conta de um grupo. Se você corrige cada conserto, os adolescentes podem parar de vir."
       },
       "advice": {
-        "en": "Let the teenagers learn from their mistakes, and praise what they get right."
+        "en": "Let the teenagers learn from their mistakes, and praise what they get right.",
+        "pt": "Deixe os adolescentes aprenderem com os próprios erros, e elogie o que eles acertam."
       },
       "reversed": {
         "first": {
-          "en": "Your perfectionism has kept you working alone. Let the group's mess be part of the fun."
+          "en": "Your perfectionism has kept you working alone. Let the group's mess be part of the fun.",
+          "pt": "O seu perfeccionismo manteve você trabalhando sem companhia. Deixe a bagunça do grupo fazer parte da diversão."
         },
         "second": {
-          "en": "The workshop is lively but chaotic, with tools vanishing every week. Suggest a simple system for putting them back."
+          "en": "The workshop is lively but chaotic, with tools vanishing every week. Suggest a simple system for putting them back.",
+          "pt": "A oficina é animada, mas caótica, com ferramentas sumindo toda semana. Sugira um sistema simples para guardá-las."
         },
         "both": {
-          "en": "You stay in your spare room and the workshop never knows you exist. Go to one session this month."
+          "en": "You stay in your spare room and the workshop never knows you exist. Go to one session this month.",
+          "pt": "Você fica no quarto dos fundos e a oficina nem sabe que você existe. Vá a um encontro este mês."
         }
       },
       "jungian": {
-        "en": "Skill developed alone can flourish when shared. The psyche finds new meaning in teaching, because explaining a craft shows you how much you know. A community workshop turns private craft into a shared gift, and the teenagers who learn from you carry it on in ways you will never see."
+        "en": "Skill developed alone can flourish when shared. The psyche finds new meaning in teaching, because explaining a craft shows you how much you know. A community workshop turns private craft into a shared gift, and the teenagers who learn from you carry it on in ways you will never see.",
+        "pt": "Uma habilidade desenvolvida sem companhia pode florescer quando é dividida. A psique encontra um sentido novo em ensinar, porque explicar um ofício mostra o quanto você sabe. Uma oficina comunitária transforma um ofício particular num presente comum, e os adolescentes que aprendem com você o levam adiante de jeitos que você nunca vai ver."
       }
     }
   ]
