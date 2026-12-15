@@ -264,6 +264,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 106 | 14 | wands02 cups pairs; helper draft, lead review: 5 fixes, a child turned 'quem ela criou' made natural, a stray 'maior do que si', one clumsy aside |
 | 107 | 14 | wands02 pents pairs; lead draft, helper review: 21 fixes, mostly feminine plurals used for a mixed pair, a few meaning drifts and stiff phrasings |
 | 108 | 12 | wands02 swords pairs; helper draft, lead review: 9 fixes, a pound sum not converted at 5x, masculine plurals for friends and colleagues made neutral |
+| 109 | 12 | wands02-wands03..14; lead drafted, helper reviewed: 12 fixes (calques, gendered agreement, 'Admitir isso para si') |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
