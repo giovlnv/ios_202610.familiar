@@ -10,7 +10,8 @@
       "first": "swords14",
       "second": "pents03",
       "title": {
-        "en": "The foreman who judges the work"
+        "en": "The foreman who judges the work",
+        "pt": "O olhar exigente que julga a obra"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A restoration team",
           "Fair criticism",
           "Craft lifted by judgement"
+        ],
+        "pt": [
+          "Padrões rigorosos",
+          "Uma equipe de restauração",
+          "Crítica justa",
+          "O ofício elevado pelo juízo"
         ]
       },
       "summary": {
-        "en": "You lead the team restoring the Victorian bandstand in the park, known for your exacting eye and blunt verdicts. When the young blacksmith's first railings come in uneven, you tell her exactly why, in front of nobody, and show her what the original maker did. Her next batch is the best work on the site, and the whole team starts asking for your eye."
+        "en": "You lead the team restoring the Victorian bandstand in the park, known for your exacting eye and blunt verdicts. When the young blacksmith's first railings come in uneven, you tell her exactly why, in front of nobody, and show her what the original maker did. Her next batch is the best work on the site, and the whole team starts asking for your eye.",
+        "pt": "Você comanda a equipe que restaura o coreto vitoriano do parque e tem fama de olho exigente e veredictos secos. Quando as primeiras grades da jovem ferreira chegam tortas, você explica a ela exatamente o porquê, sem plateia, e mostra o que fez o artesão original. O lote seguinte dela é o melhor trabalho da obra, e a equipe inteira passa a pedir o seu olhar."
       },
       "negative": {
-        "en": "Sharp judgement can freeze a team if every piece is met with a verdict. People stop trying new things when they expect only correction."
+        "en": "Sharp judgement can freeze a team if every piece is met with a verdict. People stop trying new things when they expect only correction.",
+        "pt": "Um juízo afiado pode congelar uma equipe se cada peça recebe um veredicto. As pessoas param de tentar coisas novas quando só esperam correção."
       },
       "advice": {
-        "en": "Praise one piece of good work out loud at each site meeting, and keep the hard criticism for one-to-one talks."
+        "en": "Praise one piece of good work out loud at each site meeting, and keep the hard criticism for one-to-one talks.",
+        "pt": "Elogie em voz alta um bom trabalho em cada reunião de obra e guarde as críticas duras para as conversas a sós."
       },
       "reversed": {
         "first": {
-          "en": "Your standards have turned into arrogance; you redo other people's work instead of teaching them. Stop, and explain instead."
+          "en": "Your standards have turned into arrogance; you redo other people's work instead of teaching them. Stop, and explain instead.",
+          "pt": "Os seus padrões viraram arrogância; você refaz o trabalho dos outros em vez de ensinar. Pare, e explique."
         },
         "second": {
-          "en": "The team takes your criticism too much to heart and stops taking any risk. Ask each person to try one new thing on the next section."
+          "en": "The team takes your criticism too much to heart and stops taking any risk. Ask each person to try one new thing on the next section.",
+          "pt": "A equipe leva as suas críticas a sério demais e para de arriscar. Peça a cada pessoa que experimente uma coisa nova no próximo trecho."
         },
         "both": {
-          "en": "Criticism turns to sniping and the work slows to a crawl. Call the team together, admit your part, and agree how feedback will be given."
+          "en": "Criticism turns to sniping and the work slows to a crawl. Call the team together, admit your part, and agree how feedback will be given.",
+          "pt": "A crítica vira alfinetada e a obra anda a passo de tartaruga. Reúna a equipe, admita a sua parte e combine com todos como os comentários vão ser feitos."
         }
       },
       "jungian": {
-        "en": "An exacting mind serves the craft of others when it judges the work and not the person. Showing the blacksmith what the Victorian maker did puts the standard outside you both, in the railings themselves, which is fairer than a verdict from above. The risk is a critic who cannot praise, and a team led that way stops taking the risks good restoration needs."
+        "en": "An exacting mind serves the craft of others when it judges the work and not the person. Showing the blacksmith what the Victorian maker did puts the standard outside you both, in the railings themselves, which is fairer than a verdict from above. The risk is a critic who cannot praise, and a team led that way stops taking the risks good restoration needs.",
+        "pt": "Uma mente exigente serve ao ofício dos outros quando julga o trabalho, e não a pessoa. Mostrar à ferreira o que fez o mestre vitoriano coloca o padrão fora de você e dela, nas próprias grades, o que é mais justo do que um veredicto vindo de cima. O risco é um olhar crítico que não sabe elogiar, e uma equipe conduzida assim deixa de correr os riscos de que uma boa restauração precisa."
       }
     },
     {
       "first": "pents03",
       "second": "swords14",
       "title": {
-        "en": "Craftspeople need a fair arbiter"
+        "en": "Craftspeople need a fair arbiter",
+        "pt": "A oficina pede um juízo justo"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A dispute over credit",
           "Someone to judge",
           "Fairness restores the team"
+        ],
+        "pt": [
+          "Uma cooperativa de marcenaria",
+          "Briga pelo crédito",
+          "Alguém para julgar",
+          "A justiça refaz a equipe"
         ]
       },
       "summary": {
-        "en": "The woodworking co-operative you belong to has split over who gets the credit and the fee for a church screen made by four members. Everyone turns to you, the one known for fairness, to judge. You hear each person separately, look at the work, and divide the fee by hours and by skill, with your reasons written down."
+        "en": "The woodworking co-operative you belong to has split over who gets the credit and the fee for a church screen made by four members. Everyone turns to you, the one known for fairness, to judge. You hear each person separately, look at the work, and divide the fee by hours and by skill, with your reasons written down.",
+        "pt": "A cooperativa de marcenaria de que você faz parte rachou por causa do crédito e do pagamento de um anteparo entalhado para uma igreja, feito por quatro membros. Todo mundo recorre a você, que tem fama de justiça, para decidir. Você ouve cada pessoa em separado, examina a peça e divide o valor por horas e por habilidade, com os seus motivos por escrito."
       },
       "negative": {
-        "en": "Acting as judge among peers can leave you isolated. If your ruling is seen as favouring one side, the co-operative may split anyway."
+        "en": "Acting as judge among peers can leave you isolated. If your ruling is seen as favouring one side, the co-operative may split anyway.",
+        "pt": "Julgar entre colegas pode afastar você de todos. Se a sua decisão parecer favorecer um lado, a cooperativa pode rachar do mesmo jeito."
       },
       "advice": {
-        "en": "Share your reasoning with all four members at once, and ask the co-operative to agree a rule for future joint work."
+        "en": "Share your reasoning with all four members at once, and ask the co-operative to agree a rule for future joint work.",
+        "pt": "Apresente o seu raciocínio aos quatro membros ao mesmo tempo e peça à cooperativa que combine uma regra para os próximos trabalhos em conjunto."
       },
       "reversed": {
         "first": {
-          "en": "The team was never really united; old rivalries were there before the screen. Name them, gently, before you rule."
+          "en": "The team was never really united; old rivalries were there before the screen. Name them, gently, before you rule.",
+          "pt": "A equipe nunca esteve unida de verdade; as velhas rivalidades vinham de antes do anteparo. Dê nome a elas, com delicadeza, antes de decidir."
         },
         "second": {
-          "en": "Your ruling is too rigid, counting hours to the minute and ignoring the design work. Include judgement of quality as well as time."
+          "en": "Your ruling is too rigid, counting hours to the minute and ignoring the design work. Include judgement of quality as well as time.",
+          "pt": "A sua decisão é rígida demais, conta as horas no minuto e ignora o trabalho de desenho. Pese também a qualidade, além do tempo."
         },
         "both": {
-          "en": "Nobody accepts the ruling and you withdraw, hurt. Ask an outside craftsman to review it, and stay in the conversation."
+          "en": "Nobody accepts the ruling and you withdraw, hurt. Ask an outside craftsman to review it, and stay in the conversation.",
+          "pt": "Ninguém aceita a decisão e você se retira, com mágoa. Peça a um marceneiro de fora que revise o caso e continue na conversa."
         }
       },
       "jungian": {
-        "en": "A team doing fine work together still needs a way to settle disputes, and a fair mind can be that. The four functions show it: thinking weighs the hours, but feeling must also weigh the craft and the people. A judgement that includes both is one the team can live with."
+        "en": "A team doing fine work together still needs a way to settle disputes, and a fair mind can be that. The four functions show it: thinking weighs the hours, but feeling must also weigh the craft and the people. A judgement that includes both is one the team can live with.",
+        "pt": "Uma equipe que faz um belo trabalho em conjunto ainda precisa de um jeito de resolver disputas, e uma mente justa pode ser esse jeito. As quatro funções mostram isso: o pensamento pesa as horas, mas o sentimento também precisa pesar o ofício e as pessoas. Um julgamento que inclui os dois é um julgamento com o qual a equipe consegue viver."
       }
     }
   ]

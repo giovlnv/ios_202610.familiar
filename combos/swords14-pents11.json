@@ -10,7 +10,8 @@
       "first": "swords14",
       "second": "pents11",
       "title": {
-        "en": "A mentor for a curious student"
+        "en": "A mentor for a curious student",
+        "pt": "Uma mentoria para uma aluna curiosa"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A first-year's question",
           "Taking her seriously",
           "Judgement that teaches"
+        ],
+        "pt": [
+          "A mente afiada da cátedra",
+          "A pergunta de uma caloura",
+          "Levá-la a sério",
+          "Juízo que ensina"
         ]
       },
       "summary": {
-        "en": "You are a professor of economics known for your sharp seminars and few compliments. A first-year student stays behind with a question about local housing data that you cannot answer. Instead of brushing her off, you give her access to your datasets and an hour a fortnight, and by spring she is presenting her own findings to the department."
+        "en": "You are a professor of economics known for your sharp seminars and few compliments. A first-year student stays behind with a question about local housing data that you cannot answer. Instead of brushing her off, you give her access to your datasets and an hour a fortnight, and by spring she is presenting her own findings to the department.",
+        "pt": "Você dá aula de economia na universidade, com fama de seminários afiados e poucos elogios. Uma aluna do primeiro ano fica depois da aula com uma pergunta sobre dados de moradia da cidade que você não sabe responder. Em vez de dispensá-la, você abre a ela os seus bancos de dados e uma hora a cada quinze dias, e na primavera ela já apresenta as próprias descobertas ao departamento."
       },
       "negative": {
-        "en": "A mentor's exacting standards can crush a young mind if every draft returns covered in red. She may stop bringing ideas if criticism is all she gets."
+        "en": "A mentor's exacting standards can crush a young mind if every draft returns covered in red. She may stop bringing ideas if criticism is all she gets.",
+        "pt": "Os padrões exigentes de quem orienta podem esmagar uma mente jovem se cada rascunho volta coberto de vermelho. Ela pode parar de trazer ideias se só receber crítica."
       },
       "advice": {
-        "en": "Start each meeting with one thing she has done well, and let her lead the next presentation without rehearsing it with you."
+        "en": "Start each meeting with one thing she has done well, and let her lead the next presentation without rehearsing it with you.",
+        "pt": "Comece cada encontro com algo que ela fez bem e deixe que ela conduza a próxima apresentação sem ensaiar com você."
       },
       "reversed": {
         "first": {
-          "en": "Your authority makes you impatient with her slow pace. Remember how you learned, and give her time."
+          "en": "Your authority makes you impatient with her slow pace. Remember how you learned, and give her time.",
+          "pt": "A sua autoridade deixa você sem paciência com o ritmo lento dela. Lembre como você aprendeu e dê tempo a ela."
         },
         "second": {
-          "en": "Her curiosity runs ahead of her method, and she announces conclusions the data cannot carry. Teach her to check before she claims, without dimming the questions."
+          "en": "Her curiosity runs ahead of her method, and she announces conclusions the data cannot carry. Teach her to check before she claims, without dimming the questions.",
+          "pt": "A curiosidade dela corre à frente do método, e ela anuncia conclusões que os dados não sustentam. Ensine-a a conferir antes de afirmar, sem apagar as perguntas."
         },
         "both": {
-          "en": "The fortnightly meetings lapse during marking season and her emails go unanswered for a month. Send her one message inviting her back, with a date."
+          "en": "The fortnightly meetings lapse during marking season and her emails go unanswered for a month. Send her one message inviting her back, with a date.",
+          "pt": "Os encontros quinzenais somem na época das provas e os e-mails dela ficam um mês sem resposta. Mande uma mensagem chamando a aluna de volta, já com uma data."
         }
       },
       "jungian": {
-        "en": "Her question surprises an ego that has settled into always knowing the answer, and that surprise is the opening. Your exacting care and her quick curiosity are two halves of learning, and each limps without the other. Giving her your datasets is trust; giving her honest criticism with it is respect, and it reminds you why you chose the subject."
+        "en": "Her question surprises an ego that has settled into always knowing the answer, and that surprise is the opening. Your exacting care and her quick curiosity are two halves of learning, and each limps without the other. Giving her your datasets is trust; giving her honest criticism with it is respect, and it reminds you why you chose the subject.",
+        "pt": "A pergunta dela surpreende um ego que se acomodou a sempre saber a resposta, e essa surpresa é a abertura. O seu cuidado exigente e a curiosidade rápida dela são duas metades do aprendizado, e cada uma manca sem a outra. Dar a ela os seus dados é confiança; dar junto uma crítica honesta é respeito, e isso lembra você de por que escolheu essa área."
       }
     },
     {
       "first": "pents11",
       "second": "swords14",
       "title": {
-        "en": "Fast reports, a precise judge"
+        "en": "Fast reports, a precise judge",
+        "pt": "Laudos rápidos, uma juíza precisa"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Enthusiasm and errors",
           "A senior partner's review",
           "Learning precision"
+        ],
+        "pt": [
+          "Estágio em vistoria predial",
+          "Entusiasmo e erros",
+          "A revisão da sócia sênior",
+          "Aprender a precisão"
         ]
       },
       "summary": {
-        "en": "Six months into your training as a building surveyor, you love the work and race through every report. Then the senior partner, known for her sharp judgement, reviews your last three and finds the same mistake in each. She is not unkind, but she is clear: speed is worthless without precision."
+        "en": "Six months into your training as a building surveyor, you love the work and race through every report. Then the senior partner, known for her sharp judgement, reviews your last three and finds the same mistake in each. She is not unkind, but she is clear: speed is worthless without precision.",
+        "pt": "Seis meses depois de começar a formação em vistoria predial, você ama o trabalho e corre com cada laudo. Então a sócia sênior, conhecida pelo juízo afiado, revisa os seus três últimos e encontra o mesmo erro em todos. Ela não é cruel, mas é clara: rapidez não vale nada sem precisão."
       },
       "negative": {
-        "en": "A hard review can dampen your enthusiasm. If you take it as proof you are not cut out for the job, you may give up too soon."
+        "en": "A hard review can dampen your enthusiasm. If you take it as proof you are not cut out for the job, you may give up too soon.",
+        "pt": "Uma revisão dura pode apagar o seu entusiasmo. Se você toma isso como prova de que não leva jeito para a profissão, pode desistir cedo demais."
       },
       "advice": {
-        "en": "Ask the partner to walk you through one report line by line, and make a checklist for your next ten."
+        "en": "Ask the partner to walk you through one report line by line, and make a checklist for your next ten.",
+        "pt": "Peça à sócia que repasse um laudo com você linha por linha e faça uma lista de verificação para os próximos dez."
       },
       "reversed": {
         "first": {
-          "en": "Your speed was partly showing off; you wanted to be the trainee who finished first. Let accuracy matter more than the clock."
+          "en": "Your speed was partly showing off; you wanted to be the trainee who finished first. Let accuracy matter more than the clock.",
+          "pt": "A sua rapidez era em parte exibição; você queria ser quem terminava primeiro. Deixe a exatidão valer mais que o relógio."
         },
         "second": {
-          "en": "Her review is harsh and she mentions nothing you did well, and you walk out deflated. Ask her for that too; good judges can give both."
+          "en": "Her review is harsh and she mentions nothing you did well, and you walk out deflated. Ask her for that too; good judges can give both.",
+          "pt": "A revisão dela é dura, sem uma palavra sobre o que você fez bem, e o seu ânimo murcha. Peça isso a ela também; quem julga bem sabe dar as duas coisas."
         },
         "both": {
-          "en": "Defensive after the review, you stop asking questions and hand in reports late. Go to her office tomorrow with one specific question about the next survey."
+          "en": "Defensive after the review, you stop asking questions and hand in reports late. Go to her office tomorrow with one specific question about the next survey.",
+          "pt": "Na defensiva depois da revisão, você para de fazer perguntas e entrega os laudos atrasados. Vá à sala dela amanhã com uma pergunta concreta sobre a próxima vistoria."
         }
       },
       "jungian": {
-        "en": "An eager mind meets the authority of experience, and both have something to give. The puer, the young and quick part of the psyche, brings appetite; the senex, the old and exact one, brings standards. Welcoming her correction is how talent becomes skill, and the checklist is where the two of them meet on paper."
+        "en": "An eager mind meets the authority of experience, and both have something to give. The puer, the young and quick part of the psyche, brings appetite; the senex, the old and exact one, brings standards. Welcoming her correction is how talent becomes skill, and the checklist is where the two of them meet on paper.",
+        "pt": "Uma mente ansiosa por aprender encontra a autoridade da experiência, e as duas têm algo a dar. O puer, a parte jovem e rápida da psique, traz apetite; o senex, a parte velha e exata, traz padrões. Acolher a correção dela é como o talento vira habilidade, e a lista de verificação é onde os dois se encontram no papel."
       }
     }
   ]
