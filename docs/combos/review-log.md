@@ -267,6 +267,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 109 | 12 | wands02-wands03..14; lead drafted, helper reviewed: 12 fixes (calques, gendered agreement, 'Admitir isso para si') |
 | 110 | 14 | wands03-cups; helper drafted, lead reviewed: no changes needed (neutral siblings/twins phrasing kept) |
 | 111 | 14 | wands03-pents; lead drafted, helper reviewed: 10 fixes (children of unknown gender as 'crianças', reader gendered in the English, awkward clauses) |
+| 113 | 11 | wands03-wands04..14; helper drafted, lead reviewed: 1 fix (a calque) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
