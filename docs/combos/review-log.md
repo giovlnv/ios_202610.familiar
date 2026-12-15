@@ -286,6 +286,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 128 | 14 | wands07-swords; lead drafted, helper reviewed: 15 fixes (calques like 'ombros frios' and 'segurar a linha', word-meaning drift, small grammar slips); pound sums at 5x, HMRC as the Receita Federal |
 | 129 | 14 | wands07-wands08..14 and wands08-cups01..07; helper drafted, lead reviewed: 3 fixes (participation mystique left untranslated, a missing object, a masculine generic for coaches); netball as vôlei, allotment as horta comunitária |
 | 130 | 14 | wands08-cups08..14 and wands08-pents01..07; lead drafted, helper reviewed: 8 fixes (two participles agreeing with você, three unclear or wrong meanings, two calques, a missing subject) |
+| 131 | 14 | wands08-pents08..14 and wands08-swords01..07; lead drafted, helper reviewed: 6 fixes (unclear references, a masculine generic, a calqued 'depois' construction, a wrong word for a tax follow-up) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
