@@ -181,6 +181,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 23 | 28 | m11 (Justice) with Cups and Pentacles; written by the lead, read by a helper |
 | 24 | 28 | m11 (Justice) with Swords and Wands; written by a helper, read by the lead |
 | 25 | 28 | m12 (Hanged Man) with Cups and Pentacles; written by the lead, read by a helper |
+| 26 | 28 | m12 (Hanged Man) with Swords and Wands; written by a helper, read by the lead |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
