@@ -10,7 +10,8 @@
       "first": "cups07",
       "second": "swords14",
       "title": {
-        "en": "Facts over vivid stories"
+        "en": "Facts over vivid stories",
+        "pt": "Fatos acima de histórias vívidas"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Fair judgement",
           "Evidence first",
           "Standing by a decision"
+        ],
+        "pt": [
+          "Versões em disputa",
+          "Julgamento justo",
+          "Primeiro as provas",
+          "Sustentar uma decisão"
         ]
       },
       "summary": {
-        "en": "Four people on your shift give you four versions of how cash went missing from the till, each vivid and certain. You set the stories aside, pull the rota and the camera log, and decide on facts alone. Someone is unhappy with the outcome, but everyone can see how you reached it."
+        "en": "Four people on your shift give you four versions of how cash went missing from the till, each vivid and certain. You set the stories aside, pull the rota and the camera log, and decide on facts alone. Someone is unhappy with the outcome, but everyone can see how you reached it.",
+        "pt": "Quatro pessoas do seu turno dão quatro versões de como sumiu dinheiro do caixa, cada uma vívida e cheia de certeza. Você deixa as histórias de lado, puxa a escala e o registro das câmeras e decide só pelos fatos. Alguém fica insatisfeito com o resultado, mas todo mundo consegue ver como você chegou a ele."
       },
       "negative": {
-        "en": "Judging by facts alone can make you deaf to what the stories reveal. Someone who told a muddled version may have been frightened rather than dishonest."
+        "en": "Judging by facts alone can make you deaf to what the stories reveal. Someone who told a muddled version may have been frightened rather than dishonest.",
+        "pt": "Julgar só pelos fatos pode fechar os seus ouvidos para o que as histórias revelam. Quem contou uma versão confusa pode ter agido por medo, e não por desonestidade."
       },
       "advice": {
-        "en": "Explain your decision to each person privately, and ask what made their version feel true to them."
+        "en": "Explain your decision to each person privately, and ask what made their version feel true to them.",
+        "pt": "Explique a sua decisão a cada pessoa em particular e pergunte o que fazia a versão dela parecer verdadeira."
       },
       "reversed": {
         "first": {
-          "en": "The stories are thinner than they sound; most people barely remember the evening. Gather what can be checked before you ask anyone to explain."
+          "en": "The stories are thinner than they sound; most people barely remember the evening. Gather what can be checked before you ask anyone to explain.",
+          "pt": "As histórias são mais ralas do que parecem; a maioria mal se lembra da noite. Reúna o que pode ser conferido antes de pedir explicações a alguém."
         },
         "second": {
-          "en": "You decide, but with a heavy hand and a suspicion of everyone, and the whole team feels accused. Firmness without fairness only breeds new stories."
+          "en": "You decide, but with a heavy hand and a suspicion of everyone, and the whole team feels accused. Firmness without fairness only breeds new stories.",
+          "pt": "Você decide, mas com mão pesada e desconfiança de todo mundo, e a equipe inteira sente o peso da acusação. Firmeza sem justiça só gera novas histórias."
         },
         "both": {
-          "en": "Nothing is decided, and rumours fill the gap where the decision should be. Set a date, share the process, and keep to it."
+          "en": "Nothing is decided, and rumours fill the gap where the decision should be. Set a date, share the process, and keep to it.",
+          "pt": "Nada é decidido, e os boatos ocupam o lugar onde a decisão deveria estar. Marque uma data, compartilhe o processo e cumpra."
         }
       },
       "jungian": {
-        "en": "The senex, the old judge in the psyche, keeps order by trusting what can be checked over what can be imagined. Its gift here is fairness: nobody wins by telling the better story. Its risk is coldness, so once the facts are settled, listen again to what the frightened people were trying to say."
+        "en": "The senex, the old judge in the psyche, keeps order by trusting what can be checked over what can be imagined. Its gift here is fairness: nobody wins by telling the better story. Its risk is coldness, so once the facts are settled, listen again to what the frightened people were trying to say.",
+        "pt": "O senex, o velho juiz da psique, mantém a ordem confiando mais no que pode ser conferido do que no que pode ser imaginado. O dom dele aqui é a justiça: ninguém vence por contar a história melhor. O risco é a frieza, então, depois que os fatos estiverem assentados, escute de novo o que as pessoas assustadas tentavam dizer."
       }
     },
     {
       "first": "swords14",
       "second": "cups07",
       "title": {
-        "en": "Authority tempted by grand visions"
+        "en": "Authority tempted by grand visions",
+        "pt": "A autoridade tentada por grandes visões"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Overreaching",
           "A seductive plan",
           "Staying grounded"
+        ],
+        "pt": [
+          "Poder",
+          "Passar da conta",
+          "Um plano sedutor",
+          "Manter os pés no chão"
         ]
       },
       "summary": {
-        "en": "Your agency has run well under you for years, and lately you have fallen for a consultant's vision: a merger, a new brand, expansion abroad. The plan flatters you, so you begin to imagine yourself as a much bigger figure in your industry. Your directors look uneasy."
+        "en": "Your agency has run well under you for years, and lately you have fallen for a consultant's vision: a merger, a new brand, expansion abroad. The plan flatters you, so you begin to imagine yourself as a much bigger figure in your industry. Your directors look uneasy.",
+        "pt": "A sua agência vai bem sob o seu comando há anos, e ultimamente você se encantou com a visão de um consultor: uma fusão, uma marca nova, expansão para o exterior. O plano lisonjeia você, e você começa a se imaginar como uma figura muito maior no seu setor. Os seus diretores parecem incomodados."
       },
       "negative": {
-        "en": "Grand visions can corrupt sound judgement. You may risk what you built for a dream that mostly feeds your vanity."
+        "en": "Grand visions can corrupt sound judgement. You may risk what you built for a dream that mostly feeds your vanity.",
+        "pt": "Grandes visões podem corromper um bom julgamento. Você pode arriscar o que construiu por um sonho que alimenta sobretudo a sua vaidade."
       },
       "advice": {
-        "en": "Ask your directors for written objections to the plan and read them carefully before any decision."
+        "en": "Ask your directors for written objections to the plan and read them carefully before any decision.",
+        "pt": "Peça aos seus diretores objeções por escrito ao plano e leia tudo com atenção antes de qualquer decisão."
       },
       "reversed": {
         "first": {
-          "en": "Your authority has weakened, and the fantasy is a way to feel powerful again. Look at what is happening inside the agency."
+          "en": "Your authority has weakened, and the fantasy is a way to feel powerful again. Look at what is happening inside the agency.",
+          "pt": "A sua autoridade enfraqueceu, e a fantasia é um jeito de voltar a sentir poder. Olhe para o que está acontecendo dentro da agência."
         },
         "second": {
-          "en": "Sensible as ever, you reject the consultant's plan, then quietly start a smaller version of it without telling the board. Bring it into the open, or let it go."
+          "en": "Sensible as ever, you reject the consultant's plan, then quietly start a smaller version of it without telling the board. Bring it into the open, or let it go.",
+          "pt": "Com o bom senso de sempre, você rejeita o plano do consultor e depois começa em silêncio uma versão menor dele sem avisar a diretoria. Traga isso à luz ou deixe para lá."
         },
         "both": {
-          "en": "Leadership shrinks to maintenance and no idea survives the agenda. A board away day with one open question would bring fresh thought."
+          "en": "Leadership shrinks to maintenance and no idea survives the agenda. A board away day with one open question would bring fresh thought.",
+          "pt": "A liderança encolhe para a manutenção e nenhuma ideia sobrevive à pauta. Um dia fora do escritório com a diretoria, em torno de uma única pergunta aberta, traria ar novo."
         }
       },
       "jungian": {
-        "en": "Power invites inflation, the ego's swelling when it identifies with a role or a great idea. The consultant's vision feeds that inflation. You need to return to the plain questions: does it serve the people who work for you? Does it serve your own values?"
+        "en": "Power invites inflation, the ego's swelling when it identifies with a role or a great idea. The consultant's vision feeds that inflation. You need to return to the plain questions: does it serve the people who work for you? Does it serve your own values?",
+        "pt": "O poder convida à inflação, o inchaço do ego quando ele se identifica com um papel ou com uma grande ideia. A visão do consultor alimenta essa inflação. Você precisa voltar às perguntas simples: isso serve às pessoas que trabalham para você? Isso serve aos seus próprios valores?"
       }
     }
   ]

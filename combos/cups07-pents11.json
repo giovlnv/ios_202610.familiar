@@ -10,7 +10,8 @@
       "first": "cups07",
       "second": "pents11",
       "title": {
-        "en": "Too many subjects to love"
+        "en": "Too many subjects to love",
+        "pt": "Matérias demais para amar"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Scattered study",
           "Choosing a subject",
           "Going further"
+        ],
+        "pt": [
+          "Fascínio",
+          "Estudo disperso",
+          "Escolher uma área",
+          "Ir mais fundo"
         ]
       },
       "summary": {
-        "en": "In your first year at university you fall in love with every lecture: history, chemistry, film, philosophy. Each one comes with a fantasy career, and you sign up for four societies. At the end of term your tutor suggests you pick one subject to go further with, and you feel both relieved and bereaved."
+        "en": "In your first year at university you fall in love with every lecture: history, chemistry, film, philosophy. Each one comes with a fantasy career, and you sign up for four societies. At the end of term your tutor suggests you pick one subject to go further with, and you feel both relieved and bereaved.",
+        "pt": "No primeiro ano da faculdade, você se apaixona por todas as aulas: história, química, cinema, filosofia. Cada uma vem com uma carreira imaginada, e você entra em quatro grupos estudantis. No fim do semestre, o seu orientador sugere que você escolha uma matéria para aprofundar, e você sente alívio e luto ao mesmo tempo."
       },
       "negative": {
-        "en": "Loving everything can keep you from mastering anything. Three years on, you might have a wide knowledge and no skill anyone can hire."
+        "en": "Loving everything can keep you from mastering anything. Three years on, you might have a wide knowledge and no skill anyone can hire.",
+        "pt": "Amar tudo pode impedir você de dominar alguma coisa. Daqui a três anos, você pode ter um conhecimento amplo e nenhuma habilidade que alguém queira contratar."
       },
       "advice": {
-        "en": "Choose one subject to study properly next term and keep one other as an evening pleasure."
+        "en": "Choose one subject to study properly next term and keep one other as an evening pleasure.",
+        "pt": "Escolha uma matéria para estudar a sério no próximo semestre e mantenha outra como prazer de fim de tarde."
       },
       "reversed": {
         "first": {
-          "en": "The excitement about study is partly a way of escaping a tense home. Notice what you are running from before deciding what to run towards."
+          "en": "The excitement about study is partly a way of escaping a tense home. Notice what you are running from before deciding what to run towards.",
+          "pt": "A empolgação com os estudos é em parte um jeito de fugir de uma casa tensa. Repare do que você está fugindo antes de decidir para onde correr."
         },
         "second": {
-          "en": "You choose a subject but study it carelessly, distracted by the others. Give it one full term of real effort before judging."
+          "en": "You choose a subject but study it carelessly, distracted by the others. Give it one full term of real effort before judging.",
+          "pt": "Você escolhe uma matéria, mas estuda sem cuidado, com a cabeça nas outras. Dê a ela um semestre inteiro de esforço real antes de julgar."
         },
         "both": {
-          "en": "The lectures blur and the fascination dies down; you just get through the weeks. A frank conversation with your tutor about what once excited you could restart it."
+          "en": "The lectures blur and the fascination dies down; you just get through the weeks. A frank conversation with your tutor about what once excited you could restart it.",
+          "pt": "As aulas se embaralham e o fascínio se apaga; você só vai empurrando as semanas. Uma conversa franca com o seu orientador sobre o que um dia empolgou você poderia reacender isso."
         }
       },
       "jungian": {
-        "en": "Libido, in the broad sense of life interest, is looking for a home, and the young mind offers it many. Enchantment with every subject is a healthy sign of that search. Choosing narrows it: you follow the subject that keeps pulling at you when no one is grading, and the others become pleasures rather than rivals."
+        "en": "Libido, in the broad sense of life interest, is looking for a home, and the young mind offers it many. Enchantment with every subject is a healthy sign of that search. Choosing narrows it: you follow the subject that keeps pulling at you when no one is grading, and the others become pleasures rather than rivals.",
+        "pt": "A libido, no sentido amplo de interesse pela vida, procura uma casa, e a mente jovem oferece muitas. O encantamento por todas as matérias é um sinal saudável dessa busca. Escolher estreita o caminho: você segue a matéria que continua puxando você quando ninguém está dando nota, e as outras viram prazeres em vez de rivais."
       }
     },
     {
       "first": "pents11",
       "second": "cups07",
       "title": {
-        "en": "An apprentice dreaming ahead"
+        "en": "An apprentice dreaming ahead",
+        "pt": "Curso técnico, sonhos grandes"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Growing skill",
           "Visions of later",
           "Skipped basics"
+        ],
+        "pt": [
+          "Formação paciente",
+          "Habilidade crescendo",
+          "Visões do futuro",
+          "O básico deixado de lado"
         ]
       },
       "summary": {
-        "en": "In the second year of training as an electrician, you are becoming genuinely good at it. Lately you imagine running your own firm, teaching apprentices, designing smart homes for rich clients. The visions make the slow lessons feel tiny, and you start skipping the Thursday evening class."
+        "en": "In the second year of training as an electrician, you are becoming genuinely good at it. Lately you imagine running your own firm, teaching apprentices, designing smart homes for rich clients. The visions make the slow lessons feel tiny, and you start skipping the Thursday evening class.",
+        "pt": "No segundo ano do curso de eletricista, o seu trabalho está ficando bom de verdade. Ultimamente você imagina ter a sua própria empresa, ensinar aprendizes, projetar casas inteligentes para clientes ricos. As visões fazem as aulas lentas parecerem minúsculas, e você começa a faltar à aula de quinta à noite."
       },
       "negative": {
-        "en": "Big visions can make the present lessons look beneath you. If you neglect the basics now, the firm you dream of will rest on weak skills."
+        "en": "Big visions can make the present lessons look beneath you. If you neglect the basics now, the firm you dream of will rest on weak skills.",
+        "pt": "Visões grandes podem fazer as lições de agora parecerem pouco para você. Se você descuidar do básico agora, a empresa dos seus sonhos vai se apoiar em habilidades fracas."
       },
       "advice": {
-        "en": "Finish the qualification first. Keep a notebook for the business ideas and promise yourself to read it the week you qualify."
+        "en": "Finish the qualification first. Keep a notebook for the business ideas and promise yourself to read it the week you qualify.",
+        "pt": "Termine primeiro o curso. Mantenha um caderno para as ideias de negócio e prometa lê-lo na semana em que receber o diploma."
       },
       "reversed": {
         "first": {
-          "en": "The training is harder than you admit, and the dreams are a way of avoiding it. Ask a tutor for help with the part you dread."
+          "en": "The training is harder than you admit, and the dreams are a way of avoiding it. Ask a tutor for help with the part you dread.",
+          "pt": "A formação é mais difícil do que você admite, e os sonhos são um jeito de evitá-la. Peça ajuda a um professor com a parte que você teme."
         },
         "second": {
-          "en": "You study well, but the visions harden into certainties, and you talk to friends about the firm as if it already existed. Keep the dream, and save the announcements for the week you qualify."
+          "en": "You study well, but the visions harden into certainties, and you talk to friends about the firm as if it already existed. Keep the dream, and save the announcements for the week you qualify.",
+          "pt": "Você estuda bem, mas as visões endurecem em certezas, e você fala da empresa com os amigos como se ela já existisse. Mantenha o sonho e guarde os anúncios para a semana em que receber o diploma."
         },
         "both": {
-          "en": "Study and vision both stall, and the course drifts towards dropping out. A morning shadowing an electrician who runs their own business would rekindle both."
+          "en": "Study and vision both stall, and the course drifts towards dropping out. A morning shadowing an electrician who runs their own business would rekindle both.",
+          "pt": "O estudo e a visão empacam, e o curso caminha para a desistência. Uma manhã acompanhando uma eletricista que tem o próprio negócio reacenderia os dois."
         }
       },
       "jungian": {
-        "en": "Patient learning builds ego strength, the capacity to carry a task without losing heart, and the fantasies show what that strength could one day serve. Each needs the other. The hero of many stories first serves a long apprenticeship before the quest; the vision is kept alive, but the dull lessons are what make it possible."
+        "en": "Patient learning builds ego strength, the capacity to carry a task without losing heart, and the fantasies show what that strength could one day serve. Each needs the other. The hero of many stories first serves a long apprenticeship before the quest; the vision is kept alive, but the dull lessons are what make it possible.",
+        "pt": "O aprendizado paciente constrói a força do ego, a capacidade de levar uma tarefa adiante sem perder o ânimo, e as fantasias mostram a que essa força poderia servir um dia. Um precisa do outro. O herói de muitas histórias passa primeiro por um longo aprendizado antes da busca; a visão continua viva, mas são as aulas sem graça que a tornam possível."
       }
     }
   ]
