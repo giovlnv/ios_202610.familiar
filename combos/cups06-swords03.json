@@ -10,7 +10,8 @@
       "first": "cups06",
       "second": "swords03",
       "title": {
-        "en": "Sweet memory, sudden grief"
+        "en": "Sweet memory, sudden grief",
+        "pt": "Lembrança doce, luto repentino"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A loss not yet mourned",
           "Tender pain",
           "Letting the tears come"
+        ],
+        "pt": [
+          "Nostalgia que abre o luto",
+          "Uma perda ainda não chorada",
+          "Dor terna",
+          "Deixar as lágrimas virem"
         ]
       },
       "summary": {
-        "en": "On a whim you drive to the seaside cottage where your grandfather took you every Easter, only to find it torn down for flats. Standing on the pavement, a grief you never let yourself feel at his funeral arrives all at once, years late and very real."
+        "en": "On a whim you drive to the seaside cottage where your grandfather took you every Easter, only to find it torn down for flats. Standing on the pavement, a grief you never let yourself feel at his funeral arrives all at once, years late and very real.",
+        "pt": "Num impulso, você vai de carro até a casinha na praia aonde o seu avô levava você toda Páscoa e descobre que ela foi demolida para dar lugar a um prédio. Ali na calçada, um luto que você nunca se permitiu sentir no enterro dele chega de uma vez, com anos de atraso e muito real."
       },
       "negative": {
-        "en": "The pain can make the past feel ruined for good. If you push the sadness away again, it stays as a lump that sours every sweet memory."
+        "en": "The pain can make the past feel ruined for good. If you push the sadness away again, it stays as a lump that sours every sweet memory.",
+        "pt": "A dor pode fazer o passado parecer arruinado para sempre. Se você empurrar a tristeza para longe outra vez, ela fica como um nó que azeda toda lembrança doce."
       },
       "advice": {
-        "en": "Let yourself cry, then write him a letter about those Easters and keep it somewhere you can reread it."
+        "en": "Let yourself cry, then write him a letter about those Easters and keep it somewhere you can reread it.",
+        "pt": "Permita-se chorar e depois escreva a ele uma carta sobre aquelas Páscoas, guardando a carta num lugar onde você possa relê-la."
       },
       "reversed": {
         "first": {
-          "en": "The memory was already complicated, and the grief comes mixed with anger. Allow both, because neither cancels the love."
+          "en": "The memory was already complicated, and the grief comes mixed with anger. Allow both, because neither cancels the love.",
+          "pt": "A lembrança já era complicada, e o luto vem misturado com raiva. Permita os dois, porque nenhum deles anula o amor."
         },
         "second": {
-          "en": "The sorrow is held back, and you make a joke and drive home. Find one person who knew him and tell them what happened today."
+          "en": "The sorrow is held back, and you make a joke and drive home. Find one person who knew him and tell them what happened today.",
+          "pt": "A tristeza fica contida, você faz uma piada e volta para casa. Procure uma pessoa que conhecia o seu avô e conte o que aconteceu hoje."
         },
         "both": {
-          "en": "You avoid the place and the feeling alike, and a dull heaviness stays. Looking at one old photograph on purpose would let some of it move."
+          "en": "You avoid the place and the feeling alike, and a dull heaviness stays. Looking at one old photograph on purpose would let some of it move.",
+          "pt": "Você evita o lugar e o sentimento, e fica um peso surdo. Olhar de propósito para uma foto antiga deixaria parte disso se mover."
         }
       },
       "jungian": {
-        "en": "Grief turns libido, your psychic interest, inward and backwards, so the outer world goes quiet while the psyche does its sorting. This introversion of libido is not a failure but a necessary season. You give it time and attention, and the memory slowly changes from a wound into something you can hold."
+        "en": "Grief turns libido, your psychic interest, inward and backwards, so the outer world goes quiet while the psyche does its sorting. This introversion of libido is not a failure but a necessary season. You give it time and attention, and the memory slowly changes from a wound into something you can hold.",
+        "pt": "O luto volta a libido, o seu interesse psíquico, para dentro e para trás, e o mundo de fora silencia enquanto a psique faz a sua triagem. Essa introversão da libido não é um fracasso, e sim uma estação necessária. Você dá a ela tempo e atenção, e a lembrança aos poucos deixa de ser uma ferida e vira algo que você consegue segurar."
       }
     },
     {
       "first": "swords03",
       "second": "cups06",
       "title": {
-        "en": "Heartbreak, back in the old bedroom"
+        "en": "Heartbreak, back in the old bedroom",
+        "pt": "Coração partido, de volta ao antigo quarto"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Returning to childhood comfort",
           "Being looked after again",
           "Mending in a safe place"
+        ],
+        "pt": [
+          "Dor que busca abrigo",
+          "A volta ao conforto da infância",
+          "Receber cuidado de novo",
+          "Sarar num lugar seguro"
         ]
       },
       "summary": {
-        "en": "After the break-up you move back to your parents' house for a few weeks and sleep under the glow-in-the-dark stickers on your old bedroom ceiling. Your mum makes the soup she made after bad days at school, and for the first time since it ended you sleep through the night."
+        "en": "After the break-up you move back to your parents' house for a few weeks and sleep under the glow-in-the-dark stickers on your old bedroom ceiling. Your mum makes the soup she made after bad days at school, and for the first time since it ended you sleep through the night.",
+        "pt": "Depois do término, você volta para a casa dos seus pais por algumas semanas e dorme sob as estrelinhas que brilham no escuro no teto do seu antigo quarto. A sua mãe faz a sopa que fazia depois dos dias ruins na escola, e pela primeira vez desde o fim você dorme a noite inteira."
       },
       "negative": {
-        "en": "The comfort can turn into hiding. If the old bedroom becomes a place to wait for life to start again, you stay younger than you are."
+        "en": "The comfort can turn into hiding. If the old bedroom becomes a place to wait for life to start again, you stay younger than you are.",
+        "pt": "O conforto pode virar esconderijo. Se o antigo quarto virar um lugar para esperar a vida recomeçar, você fica mais jovem do que é."
       },
       "advice": {
-        "en": "Accept the care fully for now, and set yourself a gentle date for finding your own place again."
+        "en": "Accept the care fully for now, and set yourself a gentle date for finding your own place again.",
+        "pt": "Aceite o cuidado por inteiro por enquanto e marque, com gentileza, uma data para voltar a ter um canto seu."
       },
       "reversed": {
         "first": {
-          "en": "The heartbreak is denied, and the move home is framed as practical. Let your family see that you are sad, because the soup is for that."
+          "en": "The heartbreak is denied, and the move home is framed as practical. Let your family see that you are sad, because the soup is for that.",
+          "pt": "O coração partido é negado, e a volta para casa é apresentada como uma questão prática. Deixe a família ver a sua tristeza, porque a sopa existe para isso."
         },
         "second": {
-          "en": "Home does not soothe as you hoped; old family tensions rise and you feel twelve again in the wrong way. Keep the stay short and see friends too."
+          "en": "Home does not soothe as you hoped; old family tensions rise and you feel twelve again in the wrong way. Keep the stay short and see friends too.",
+          "pt": "A casa não acalma como você esperava; as velhas tensões da família sobem e você volta a ter doze anos do jeito errado. Faça uma estadia curta e veja os amigos também."
         },
         "both": {
-          "en": "You stay in the flat alone, neither grieving nor asking for help. One weekend away with people who love you would start to shift it."
+          "en": "You stay in the flat alone, neither grieving nor asking for help. One weekend away with people who love you would start to shift it.",
+          "pt": "Você fica no apartamento sem companhia, sem viver o luto e sem pedir ajuda. Um fim de semana fora com pessoas que amam você começaria a mudar isso."
         }
       },
       "jungian": {
-        "en": "A broken heart needs what the Greeks called a temenos: a protected enclosure where something fragile can change without being disturbed. Your childhood room becomes that for a while. You let yourself be small there, and once the pain has been held, you walk back out at your own size."
+        "en": "A broken heart needs what the Greeks called a temenos: a protected enclosure where something fragile can change without being disturbed. Your childhood room becomes that for a while. You let yourself be small there, and once the pain has been held, you walk back out at your own size.",
+        "pt": "Um coração partido precisa do que os gregos chamavam de temenos: um espaço protegido onde algo frágil pode mudar sem ser perturbado. O seu quarto de infância cumpre esse papel por um tempo. Ali você se permite a pequenez, e depois que a dor recebeu colo, você sai de volta no seu tamanho de verdade."
       }
     }
   ]
