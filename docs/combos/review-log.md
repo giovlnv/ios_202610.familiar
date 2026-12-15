@@ -281,6 +281,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 123 | 14 | wands06 pents pairs; lead draft, helper review: 12 fixes, plural imperatives and mixed pairs in masculine plural, two calqued titles |
 | 124 | 14 | wands06 swords pairs; lead drafted, helper reviewed: 24 fixes (missing subjects and 'aquilo de que' grammar, two meaning slips, calques like 'corta através', missing quotes) |
 | 125 | 8 | wands06-wands07..14; helper drafted, lead reviewed: 6 fixes (a gendered participle, masculine generics for partners and volunteers, two stiff phrasings) |
+| 126 | 14 | wands07-cups; lead drafted, helper reviewed: 10 fixes (a reader-gendered title, an unnamed manager made masculine, calques, dropped quotes) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
