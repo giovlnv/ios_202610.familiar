@@ -10,7 +10,8 @@
       "first": "swords08",
       "second": "pents12",
       "title": {
-        "en": "Out of the rented flat, slowly"
+        "en": "Out of the rented flat, slowly",
+        "pt": "Saindo do apartamento alugado, devagar"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A bad credit file",
           "Fourteen months of saving",
           "Patience as the exit"
+        ],
+        "pt": [
+          "Um proprietário que nunca conserta nada",
+          "Um nome sujo na praça",
+          "Catorze meses guardando dinheiro",
+          "A paciência como saída"
         ]
       },
       "summary": {
-        "en": "Your landlord ignores every repair, and you have believed you cannot move because one old missed payment wrecked your credit file. Instead of waiting for rescue, you set a plan you can keep: bills paid on the same day each month, eighty pounds saved every Friday, your file checked each quarter. Fourteen months later an agent accepts you for a flat with windows that close."
+        "en": "Your landlord ignores every repair, and you have believed you cannot move because one old missed payment wrecked your credit file. Instead of waiting for rescue, you set a plan you can keep: bills paid on the same day each month, eighty pounds saved every Friday, your file checked each quarter. Fourteen months later an agent accepts you for a flat with windows that close.",
+        "pt": "O proprietário ignora todo pedido de conserto, e você acreditava que não podia se mudar porque um único atraso antigo arruinou o seu histórico de crédito. Em vez de esperar um resgate, você monta um plano que consegue cumprir: contas pagas no mesmo dia todo mês, quatrocentos reais guardados toda sexta, o histórico conferido a cada três meses. Catorze meses depois, uma imobiliária aprova você para um apartamento com janelas que fecham."
       },
       "negative": {
-        "en": "Slow progress can feel like no progress, and that is when people give up in month nine. If you measure the plan only by how far there is to go, the old belief creeps back."
+        "en": "Slow progress can feel like no progress, and that is when people give up in month nine. If you measure the plan only by how far there is to go, the old belief creeps back.",
+        "pt": "Um progresso lento pode parecer nenhum progresso, e é aí que as pessoas desistem, lá pelo nono mês. Se você medir o plano só pelo quanto falta, a velha crença volta de mansinho."
       },
       "advice": {
-        "en": "Keep a simple chart of what you have saved and paid on time, and look at it whenever the plan feels pointless."
+        "en": "Keep a simple chart of what you have saved and paid on time, and look at it whenever the plan feels pointless.",
+        "pt": "Mantenha uma tabela simples do que você guardou e pagou em dia e olhe para ela sempre que o plano parecer inútil."
       },
       "reversed": {
         "first": {
-          "en": "The credit file was less damaged than you assumed: the missed payment drops off next spring. Check the date, and let it shorten the wait in your head."
+          "en": "The credit file was less damaged than you assumed: the missed payment drops off next spring. Check the date, and let it shorten the wait in your head.",
+          "pt": "O histórico estava menos estragado do que você supunha: o atraso sai do registro na próxima primavera. Confira a data e deixe que ela encurte a espera na sua cabeça."
         },
         "second": {
-          "en": "The plan slips into a grind: you save so hard that you stop seeing friends and resent every week. Keep a little back for a life while you wait."
+          "en": "The plan slips into a grind: you save so hard that you stop seeing friends and resent every week. Keep a little back for a life while you wait.",
+          "pt": "O plano vira uma moenda: você guarda tanto que para de ver os amigos e se ressente de cada semana. Reserve um pouco para viver enquanto espera."
         },
         "both": {
-          "en": "The repairs stay undone, the savings stall in month three, and you stop checking the file. Restart with twenty pounds a week, an amount you can keep even in a bad month."
+          "en": "The repairs stay undone, the savings stall in month three, and you stop checking the file. Restart with twenty pounds a week, an amount you can keep even in a bad month.",
+          "pt": "Os consertos continuam por fazer, a poupança emperra no terceiro mês e você para de conferir o histórico. Recomece com cem reais por semana, um valor que dá para manter até num mês ruim."
         }
       },
       "jungian": {
-        "en": "A trap can be real and still be made worse by belief, and here both are true. Sensation, the function that trusts what can be counted and touched, works against a dread that only sees the worst outcome. Fourteen months of dated payments and Friday savings give the ego a record to stand on, and a record is harder to argue with than a mood."
+        "en": "A trap can be real and still be made worse by belief, and here both are true. Sensation, the function that trusts what can be counted and touched, works against a dread that only sees the worst outcome. Fourteen months of dated payments and Friday savings give the ego a record to stand on, and a record is harder to argue with than a mood.",
+        "pt": "Uma armadilha pode ser real e ainda assim piorar por causa de uma crença, e aqui as duas coisas são verdade. A sensação, a função que confia no que pode ser contado e tocado, trabalha contra um pavor que só enxerga o pior desfecho. Catorze meses de pagamentos datados e de poupança às sextas dão ao ego um registro onde se apoiar, e um registro é mais difícil de contestar do que um humor."
       }
     },
     {
       "first": "pents12",
       "second": "swords08",
       "title": {
-        "en": "Eleven years of overpayments"
+        "en": "Eleven years of overpayments",
+        "pt": "Onze anos pagando a mais"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Prices falling in town",
           "A job offer elsewhere",
           "Owing more than it is worth"
+        ],
+        "pt": [
+          "Um financiamento pago com constância",
+          "Preços caindo na cidade",
+          "Uma proposta de emprego em outro lugar",
+          "Dever mais do que a casa vale"
         ]
       },
       "summary": {
-        "en": "Every month for eleven years you have overpaid the mortgage on your terraced house, steady and proud of it. Then the town's biggest employer closes, prices fall, and you owe more than the house would fetch, just as a job you want comes up in Leeds. The care that built your security has become a wall around it, and you tell yourself nothing can move until it is paid."
+        "en": "Every month for eleven years you have overpaid the mortgage on your terraced house, steady and proud of it. Then the town's biggest employer closes, prices fall, and you owe more than the house would fetch, just as a job you want comes up in Leeds. The care that built your security has become a wall around it, and you tell yourself nothing can move until it is paid.",
+        "pt": "Todo mês, por onze anos, você amortizou a mais o financiamento da sua casa geminada, com constância e com orgulho disso. Então o maior empregador da cidade fecha, os preços caem e você passa a dever mais do que a casa valeria, bem quando surge em Leeds um emprego que você quer. O cuidado que construiu a sua segurança virou um muro em volta dela, e você diz a si que nada pode mudar até a dívida acabar."
       },
       "negative": {
-        "en": "Treating the mortgage as a sentence can make you turn down every chance until the debt is cleared. A plan that once served you starts quietly deciding for you."
+        "en": "Treating the mortgage as a sentence can make you turn down every chance until the debt is cleared. A plan that once served you starts quietly deciding for you.",
+        "pt": "Tratar o financiamento como uma pena pode fazer você recusar toda chance até a dívida ser quitada. Um plano que antes servia a você começa a decidir por você em silêncio."
       },
       "advice": {
-        "en": "Talk to your lender about consent to let or moving the mortgage, and ask the Leeds employer whether a later start date is possible."
+        "en": "Talk to your lender about consent to let or moving the mortgage, and ask the Leeds employer whether a later start date is possible.",
+        "pt": "Converse com o banco sobre autorização para alugar a casa ou transferir o financiamento, e pergunte à empresa de Leeds se dá para começar mais tarde."
       },
       "reversed": {
         "first": {
-          "en": "The steadiness had already turned into habit: you overpaid out of routine, not because it was still the best use of the money. Look at the numbers as if you were starting fresh."
+          "en": "The steadiness had already turned into habit: you overpaid out of routine, not because it was still the best use of the money. Look at the numbers as if you were starting fresh.",
+          "pt": "A constância já tinha virado hábito: você pagava a mais por rotina, e não porque ainda fosse o melhor uso do dinheiro. Olhe os números como se estivesse começando do zero."
         },
         "second": {
-          "en": "Panic replaces patience and you put the house on the market at a loss before speaking to the lender. Get two pieces of advice before you sell anything."
+          "en": "Panic replaces patience and you put the house on the market at a loss before speaking to the lender. Get two pieces of advice before you sell anything.",
+          "pt": "O pânico toma o lugar da paciência e você põe a casa à venda com prejuízo antes de falar com o banco. Ouça duas opiniões antes de vender qualquer coisa."
         },
         "both": {
-          "en": "You stop overpaying, turn the Leeds job down and tell everyone the house is the problem. Phone one mortgage adviser this month, if only to hear the options."
+          "en": "You stop overpaying, turn the Leeds job down and tell everyone the house is the problem. Phone one mortgage adviser this month, if only to hear the options.",
+          "pt": "Você para de amortizar, recusa o emprego em Leeds e diz a todo mundo que o problema é a casa. Ligue para alguém que entenda de financiamento imobiliário neste mês, nem que seja só para ouvir as opções."
         }
       },
       "jungian": {
-        "en": "A virtue held too long tips into its opposite, which is enantiodromia: the patience that protected you begins to hold you in place. Being the one who always pays on time is part of who you are, so selling at a loss feels like a moral failure rather than a sum. Asking the lender what is allowed turns the wall back into options with prices attached."
+        "en": "A virtue held too long tips into its opposite, which is enantiodromia: the patience that protected you begins to hold you in place. Being the one who always pays on time is part of who you are, so selling at a loss feels like a moral failure rather than a sum. Asking the lender what is allowed turns the wall back into options with prices attached.",
+        "pt": "Uma virtude mantida por tempo demais vira o seu oposto, e isso é a enantiodromia: a paciência que protegia você começa a prender você no lugar. Ser quem sempre paga em dia faz parte de quem você é, então vender com prejuízo parece uma falha moral, e não uma conta. Perguntar ao banco o que é permitido transforma o muro de novo em opções com preço."
       }
     }
   ]
