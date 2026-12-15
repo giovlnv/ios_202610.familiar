@@ -10,7 +10,8 @@
       "first": "swords02",
       "second": "pents05",
       "title": {
-        "en": "Prices frozen, rent missed"
+        "en": "Prices frozen, rent missed",
+        "pt": "Preços congelados, aluguel atrasado"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Prices left alone",
           "Costs climbing",
           "Too proud to ask"
+        ],
+        "pt": [
+          "Um banho e tosa",
+          "Preços parados",
+          "Custos subindo",
+          "Orgulho demais para pedir"
         ]
       },
       "summary": {
-        "en": "For a year you could not decide whether to raise prices at your dog-grooming business, afraid of losing loyal customers. Costs climbed while you waited, and this winter you missed the rent on your unit. Now you are short, and too proud to ask your family or your bank for help."
+        "en": "For a year you could not decide whether to raise prices at your dog-grooming business, afraid of losing loyal customers. Costs climbed while you waited, and this winter you missed the rent on your unit. Now you are short, and too proud to ask your family or your bank for help.",
+        "pt": "Durante um ano você não conseguiu decidir se aumentava os preços do seu banho e tosa, com medo de perder clientes fiéis. Os custos subiram enquanto você esperava, e neste inverno o aluguel do ponto atrasou. Agora falta dinheiro, e o orgulho impede você de pedir ajuda à família ou ao banco."
       },
       "negative": {
-        "en": "Pride that refuses help turns a hard patch into a long one. Each week of silence makes the hole deeper and the eventual conversation harder."
+        "en": "Pride that refuses help turns a hard patch into a long one. Each week of silence makes the hole deeper and the eventual conversation harder.",
+        "pt": "O orgulho que recusa ajuda transforma uma fase difícil numa fase longa. Cada semana de silêncio aprofunda o buraco e torna mais difícil a conversa que vai ter de acontecer."
       },
       "advice": {
-        "en": "Raise your prices by a fair amount with a short note to customers, and ask your bank about a payment plan for the rent."
+        "en": "Raise your prices by a fair amount with a short note to customers, and ask your bank about a payment plan for the rent.",
+        "pt": "Aumente os preços num valor justo, com um aviso curto aos clientes, e pergunte ao banco sobre um parcelamento do aluguel."
       },
       "reversed": {
         "first": {
-          "en": "Your delay came from undervaluing your own work rather than fear of customers. Price it at what it is worth, and the rent becomes manageable again."
+          "en": "Your delay came from undervaluing your own work rather than fear of customers. Price it at what it is worth, and the rent becomes manageable again.",
+          "pt": "A demora vinha de dar pouco valor ao próprio trabalho, mais do que do medo dos clientes. Cobre o que ele vale, e o aluguel volta a caber no orçamento."
         },
         "second": {
-          "en": "The hardship is felt more in your head than in the accounts: the numbers are tight but survivable. Sit with your accountant for an hour and look at the real figures."
+          "en": "The hardship is felt more in your head than in the accounts: the numbers are tight but survivable. Sit with your accountant for an hour and look at the real figures.",
+          "pt": "A dificuldade pesa mais na cabeça do que nas contas: os números estão apertados, mas dá para sobreviver. Sente uma hora com quem cuida da sua contabilidade e olhe os números reais."
         },
         "both": {
-          "en": "Undecided and unwilling to ask, you keep grooming and hoping. Tell one person you trust about the rent, and let them help you make the next call."
+          "en": "Undecided and unwilling to ask, you keep grooming and hoping. Tell one person you trust about the rent, and let them help you make the next call.",
+          "pt": "Sem decidir e sem querer pedir, você segue dando banho nos cães e torcendo. Conte a uma pessoa de confiança sobre o aluguel e deixe que ela ajude você a dar o próximo passo."
         }
       },
       "jungian": {
-        "en": "The ego is the part of us that says 'I' and wants to look capable. Here it guards its image so hard that it refuses both the price rise and the help, because each would admit a struggle. Letting the ego be seen struggling is what opens the door to practical solutions."
+        "en": "The ego is the part of us that says 'I' and wants to look capable. Here it guards its image so hard that it refuses both the price rise and the help, because each would admit a struggle. Letting the ego be seen struggling is what opens the door to practical solutions.",
+        "pt": "O ego é a parte de nós que diz 'eu' e quer parecer capaz. Aqui ele protege tanto a própria imagem que recusa o aumento e a ajuda, porque os dois admitiriam uma dificuldade. Deixar que o ego seja visto em apuros é o que abre a porta para soluções práticas."
       }
     },
     {
       "first": "pents05",
       "second": "swords02",
       "title": {
-        "en": "Help offered, kept at bay"
+        "en": "Help offered, kept at bay",
+        "pt": "Ajuda oferecida, mantida à distância"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A lean winter",
           "A friend's offer",
           "Thanks without an answer"
+        ],
+        "pt": [
+          "Turnos cortados",
+          "Um inverno magro",
+          "A oferta de um amigo",
+          "Agradecer sem responder"
         ]
       },
       "summary": {
-        "en": "After your warehouse shifts were cut, the winter turned lean: cheaper food, the heating low. Your friend Tom offers to lend you money or let you stay in his spare room. You neither accept nor refuse, thanking him and changing the subject, while the gas bill sits unpaid."
+        "en": "After your warehouse shifts were cut, the winter turned lean: cheaper food, the heating low. Your friend Tom offers to lend you money or let you stay in his spare room. You neither accept nor refuse, thanking him and changing the subject, while the gas bill sits unpaid.",
+        "pt": "Depois que os seus turnos no depósito foram cortados, o inverno ficou magro: comida mais barata, aquecedor no mínimo. O seu amigo Tom se oferece para emprestar dinheiro ou deixar você ficar no quarto de hóspedes. Você não aceita nem recusa, agradece e muda de assunto, enquanto a conta de gás continua sem pagar."
       },
       "negative": {
-        "en": "Keeping help at arm's length protects your pride and prolongs the hardship. Tom can stop offering, not from unkindness but because you never answered."
+        "en": "Keeping help at arm's length protects your pride and prolongs the hardship. Tom can stop offering, not from unkindness but because you never answered.",
+        "pt": "Manter a ajuda à distância protege o orgulho e prolonga a dificuldade. Tom pode parar de oferecer, não por maldade, mas porque você nunca respondeu."
       },
       "advice": {
-        "en": "Accept one concrete thing from Tom, the room for a month or a small loan with a repayment date, and tell him what it means to you."
+        "en": "Accept one concrete thing from Tom, the room for a month or a small loan with a repayment date, and tell him what it means to you.",
+        "pt": "Aceite uma coisa concreta de Tom, o quarto por um mês ou um empréstimo pequeno com data para devolver, e diga a ele o que isso significa para você."
       },
       "reversed": {
         "first": {
-          "en": "The hardship is shorter than you fear, because your shifts are due back next month. Knowing that, accepting a short bridge from Tom is easier."
+          "en": "The hardship is shorter than you fear, because your shifts are due back next month. Knowing that, accepting a short bridge from Tom is easier.",
+          "pt": "O aperto dura menos do que você teme, porque os seus turnos voltam no mês que vem. Sabendo disso, fica mais fácil aceitar uma ponte curta de Tom."
         },
         "second": {
-          "en": "You overshoot and accept everything, moving in and borrowing more than you need. Agree limits with Tom so the friendship stays equal."
+          "en": "You overshoot and accept everything, moving in and borrowing more than you need. Agree limits with Tom so the friendship stays equal.",
+          "pt": "Você exagera e aceita tudo, muda para a casa dele e pega mais dinheiro do que precisa. Combine limites com Tom para a amizade continuar equilibrada."
         },
         "both": {
-          "en": "Tom stops offering and you stop mentioning the gas bill, and the silence grows awkward. Send him a message tonight saying you would like to talk properly."
+          "en": "Tom stops offering and you stop mentioning the gas bill, and the silence grows awkward. Send him a message tonight saying you would like to talk properly.",
+          "pt": "Tom para de oferecer, você para de falar da conta de gás, e o silêncio fica constrangedor. Mande uma mensagem a ele hoje à noite dizendo que quer conversar com calma."
         }
       },
       "jungian": {
-        "en": "The hero archetype, the figure who overcomes trials alone, can help in a crisis by giving you the will to endure. Its downside is the belief that accepting help is defeat. Your stalemate with Tom is that belief at work, and the braver move here is letting someone stand with you."
+        "en": "The hero archetype, the figure who overcomes trials alone, can help in a crisis by giving you the will to endure. Its downside is the belief that accepting help is defeat. Your stalemate with Tom is that belief at work, and the braver move here is letting someone stand with you.",
+        "pt": "O arquétipo do herói, a figura que vence as provas por conta própria, pode ajudar numa crise ao dar a vontade de aguentar. O lado ruim é a crença de que aceitar ajuda é derrota. O seu impasse com Tom é essa crença em ação, e o gesto mais corajoso aqui é deixar alguém ficar ao seu lado."
       }
     }
   ]
