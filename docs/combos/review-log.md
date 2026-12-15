@@ -205,6 +205,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 47 | 20 | cups02 (Two of Cups) with cups and pents 01-08; lead wrote, fresh helper read: fixed masculine plurals for reader and partner, calques and dangling pronouns, small meaning slips (neighbour vs neighbourhood) |
 | 48 | 20 | cups02 with pents 09-14 and swords; helper wrote, another helper read: removed small additions padding short lines, fixed three meaning slips (trusted vs confident, a lost partner) |
 | 49 | 19 | cups03 (Three of Cups) with cups and pents 01-08; lead wrote, helper read: fixed forms presuming the reader's gender (curso de gestantes, culpadas), unclear pronouns, two meaning slips |
+| 50 | 20 | cups03 + pents09-14, swords; review fixed a static-caravan adaptation (trailer), 'no lugar' for 'instead', two awkward lines |
 | 51 | 19 | cups04 (Four of Cups) with cups and pents 01-09; lead wrote, helper read: smoothed calques, fixed three reader-gender slips (esvaziado, morarem juntos), two meaning slips |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
