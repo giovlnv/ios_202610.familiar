@@ -212,6 +212,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 54 | 19 | cups05 + pents10-14, swords; lead's review read found the helper's drafts clean, fixed a calque (se achatam), quote marks and one stiff Jungian line |
 | 55 | 17 | cups06 + cups07-14, pents01-09; review fixed reader-inclusive masculine plurals, one keyword meaning, one repetition |
 | 56 | 19 | cups06 + pents10-14, swords; review kept the adaptations, fixed two gendered phrasings, agreement and an ambiguous line |
+| 57 | 16 | cups07 + cups08-14, pents01-09; review fixed calques (two titles and a keyword), two agreement slips, one awkward line |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
