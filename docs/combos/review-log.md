@@ -251,6 +251,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 93 | 9 | swords09, swords10 swords pairs; lead draft, helper review: 11 fixes, mostly third parties given a gender the English leaves open |
 | 94 | 13 | swords08 pents pairs; helper draft, lead review: 2 fixes (a colleague left without gender, one plural imperative) |
 | 95 | 6 | swords11-swords13 swords pairs; lead draft, helper review: 11 fixes, mostly third parties given a gender |
+| 97 | 13 | swords10 pents pairs; lead draft, helper review: 14 fixes, mostly third parties made gender-neutral |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
