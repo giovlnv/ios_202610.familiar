@@ -202,6 +202,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 44 | 28 | m21 (World) with swords and wands; helper wrote, another helper read: four one-off fixes (literal phrasing, Eros capitalised); cleanest batch so far |
 | 45 | 21 | cups01 (Ace of Cups) with cups and pents 01-08; lead wrote, helper read: fixed plurals presuming gender (juntos, vocês dois), Si-mesmo for Self, a few literal phrasings |
 | 46 | 20 | cups01 with pents 09-14 and swords; lead wrote, helper read: fixed plurals presuming gender, a role noun, two meaning slips (word order, chess sense) |
+| 47 | 20 | cups02 (Two of Cups) with cups and pents 01-08; lead wrote, fresh helper read: fixed masculine plurals for reader and partner, calques and dangling pronouns, small meaning slips (neighbour vs neighbourhood) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 

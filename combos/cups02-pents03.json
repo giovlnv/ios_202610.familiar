@@ -10,7 +10,8 @@
       "first": "cups02",
       "second": "pents03",
       "title": {
-        "en": "Two people learn a craft together"
+        "en": "Two people learn a craft together",
+        "pt": "Duas pessoas aprendem um ofício lado a lado"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Shared work",
           "Skill and care",
           "Building something together"
+        ],
+        "pt": [
+          "Parceria",
+          "Trabalho dividido",
+          "Habilidade e cuidado",
+          "Construir algo a dois"
         ]
       },
       "summary": {
-        "en": "You and your grown-up daughter decide to restore a run-down Victorian terrace together, learning plastering and joinery from evening classes and a patient builder named Callum. Weekends are spent side by side, covered in dust, arguing over cornices and laughing at your mistakes. The bond deepens through the work."
+        "en": "You and your grown-up daughter decide to restore a run-down Victorian terrace together, learning plastering and joinery from evening classes and a patient builder named Callum. Weekends are spent side by side, covered in dust, arguing over cornices and laughing at your mistakes. The bond deepens through the work.",
+        "pt": "Você e a sua filha adulta decidem restaurar uma casa vitoriana caindo aos pedaços, aprendendo reboco e marcenaria em cursos noturnos e com um mestre de obras paciente chamado Callum. Os fins de semana passam lado a lado, na poeira, discutindo por causa das sancas e rindo dos próprios erros. O vínculo se aprofunda com o trabalho."
       },
       "negative": {
-        "en": "Working together can turn every disagreement about the house into a disagreement about being parent and child. If you cannot separate the two, the restoration will become a battleground."
+        "en": "Working together can turn every disagreement about the house into a disagreement about being parent and child. If you cannot separate the two, the restoration will become a battleground.",
+        "pt": "Trabalhar a dois pode transformar cada discordância sobre a casa numa discordância sobre a relação entre mãe ou pai e filha. Se vocês não conseguem separar as duas coisas, a restauração vira campo de batalha."
       },
       "advice": {
-        "en": "Agree that Callum has the final word on technical questions, so that you two do not have to."
+        "en": "Agree that Callum has the final word on technical questions, so that you two do not have to.",
+        "pt": "Combinem que Callum tem a palavra final nas questões técnicas, para que vocês não precisem ter."
       },
       "reversed": {
         "first": {
-          "en": "Old parent-and-child tensions come out over the plastering, mostly about who is in charge. Name them before the next big job."
+          "en": "Old parent-and-child tensions come out over the plastering, mostly about who is in charge. Name them before the next big job.",
+          "pt": "Tensões antigas entre gerações aparecem no meio do reboco, quase todas sobre quem manda. Deem nome a elas antes da próxima obra grande."
         },
         "second": {
-          "en": "The work drags and the house becomes a burden rather than a shared joy. Finish one room fully and celebrate it."
+          "en": "The work drags and the house becomes a burden rather than a shared joy. Finish one room fully and celebrate it.",
+          "pt": "O trabalho se arrasta e a casa vira um fardo em vez de uma alegria dividida. Terminem um cômodo por inteiro e comemorem."
         },
         "both": {
-          "en": "The project stalls and you stop working together. Book Callum for a day and do one job side by side again."
+          "en": "The project stalls and you stop working together. Book Callum for a day and do one job side by side again.",
+          "pt": "O projeto empaca e vocês param de trabalhar lado a lado. Chamem Callum por um dia e façam de novo um serviço lado a lado."
         }
       },
       "jungian": {
-        "en": "Working with your hands alongside your grown child can create a bond that words cannot. The craft becomes a third presence in the relationship, demanding patience and cooperation. A parent and an adult child who build something together often find a new relationship being built at the same time, one between two adults rather than a parent and a child."
+        "en": "Working with your hands alongside your grown child can create a bond that words cannot. The craft becomes a third presence in the relationship, demanding patience and cooperation. A parent and an adult child who build something together often find a new relationship being built at the same time, one between two adults rather than a parent and a child.",
+        "pt": "Trabalhar com as mãos ao lado de uma filha adulta pode criar um vínculo que as palavras não criam. O ofício vira uma terceira presença na relação, exigindo paciência e cooperação. Quem tem uma filha ou um filho adulto e constrói algo com essa pessoa muitas vezes descobre uma relação nova sendo construída ao mesmo tempo, entre dois adultos, e não mais entre quem criou e quem foi criado."
       }
     },
     {
       "first": "pents03",
       "second": "cups02",
       "title": {
-        "en": "Skilled work meets a kindred spirit"
+        "en": "Skilled work meets a kindred spirit",
+        "pt": "O trabalho de mão encontra uma alma afim"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A new bond",
           "Shared values",
           "Respect between makers"
+        ],
+        "pt": [
+          "Ofício",
+          "Um vínculo novo",
+          "Valores em comum",
+          "Respeito entre quem faz"
         ]
       },
       "summary": {
-        "en": "You have worked as a stonemason on cathedral repairs for fifteen years, careful and proud of your craft. On a new job you are paired with a younger mason who works with the same care, and you discover a friendship built on shared respect for the stone."
+        "en": "You have worked as a stonemason on cathedral repairs for fifteen years, careful and proud of your craft. On a new job you are paired with a younger mason who works with the same care, and you discover a friendship built on shared respect for the stone.",
+        "pt": "Há quinze anos você trabalha com cantaria na restauração de catedrais, com cuidado e orgulho do seu ofício. Numa obra nova, você forma dupla com uma pessoa mais jovem do ofício que trabalha com o mesmo cuidado, e descobre uma amizade construída sobre o respeito comum pela pedra."
       },
       "negative": {
-        "en": "Pride in a craft can make you critical of a newcomer. If you correct every chisel stroke, the younger mason may stop learning from you."
+        "en": "Pride in a craft can make you critical of a newcomer. If you correct every chisel stroke, the younger mason may stop learning from you.",
+        "pt": "O orgulho de um ofício pode deixar você exigente demais com quem chega. Se você corrige cada golpe de cinzel, essa pessoa pode parar de aprender com você."
       },
       "advice": {
-        "en": "Let the younger mason lead one section of the work, and praise what they do well."
+        "en": "Let the younger mason lead one section of the work, and praise what they do well.",
+        "pt": "Deixe essa pessoa conduzir uma parte da obra, e elogie o que ela faz bem."
       },
       "reversed": {
         "first": {
-          "en": "Your craft has become rigid, and you resist new methods. Learn one technique from the younger mason."
+          "en": "Your craft has become rigid, and you resist new methods. Learn one technique from the younger mason.",
+          "pt": "O seu ofício endureceu, e você resiste a métodos novos. Aprenda uma técnica com quem é mais jovem."
         },
         "second": {
-          "en": "You teach the younger mason far more than you let them teach you. Ask for their view on the next awkward joint."
+          "en": "You teach the younger mason far more than you let them teach you. Ask for their view on the next awkward joint.",
+          "pt": "Você ensina a essa pessoa muito mais do que deixa que ela ensine a você. Peça a opinião dela sobre o próximo encaixe difícil."
         },
         "both": {
-          "en": "Rivalry replaces respect and the friendship fades. Share a lunch on the scaffolding and talk about something other than stone."
+          "en": "Rivalry replaces respect and the friendship fades. Share a lunch on the scaffolding and talk about something other than stone.",
+          "pt": "A rivalidade toma o lugar do respeito e a amizade se apaga. Dividam um almoço no andaime e conversem sobre outra coisa que não pedra."
         }
       },
       "jungian": {
-        "en": "Shared work can be a quiet path to friendship, built on respect rather than words. The psyche finds meaning in work done well, and meeting someone who shares that meaning can feel like recognition. Such bonds often last because they rest on something both people value more than praise."
+        "en": "Shared work can be a quiet path to friendship, built on respect rather than words. The psyche finds meaning in work done well, and meeting someone who shares that meaning can feel like recognition. Such bonds often last because they rest on something both people value more than praise.",
+        "pt": "O trabalho em comum pode ser um caminho silencioso para a amizade, construído sobre o respeito mais do que sobre as palavras. A psique encontra sentido no trabalho bem feito, e conhecer alguém que divide esse sentido pode parecer um reconhecimento. Vínculos assim muitas vezes duram porque se apoiam em algo que as duas pessoas valorizam mais do que o elogio."
       }
     }
   ]
