@@ -194,6 +194,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 36 | 28 | m17 swords and wands; lead read accepted, helper cut overused esperança |
 | 37 | 28 | m18 cups and pents; earlier-run drafts read by the lead, fixed gendered 'ser usado/levado' and 'ligação' calques |
 | 38 | 28 | m18 swords and wands; earlier-run drafts read by a helper, fixed gendered nouns (o chefe, um freelancer) and calques |
+| 39 | 28 | m19 cups and pents; written by a helper, read by another helper; reverted needless local swaps, fixed gendered 'ajudado', 'necessário' |
 | 40 | 28 | m19 swords and wands; earlier-run drafts plus 8 by a helper, all read by the lead; fixed gendered 'seja honesto', 'de professor', 'despercebido' |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):

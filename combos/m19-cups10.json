@@ -10,7 +10,8 @@
       "first": "m19",
       "second": "cups10",
       "title": {
-        "en": "His recipe at your mum's table"
+        "en": "His recipe at your mum's table",
+        "pt": "A receita dele na mesa da sua mãe"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A first Christmas together",
           "Family that fits you",
           "Harmony without pretending"
+        ],
+        "pt": [
+          "Viver às claras em família",
+          "Um primeiro Natal juntos",
+          "Uma família que cabe em você",
+          "Harmonia sem fingimento"
         ]
       },
       "summary": {
-        "en": "Since you came out to your parents and stopped editing your life for them, visits have become easier. This Christmas your partner sits at their table for the first time, and your mum asks for his stuffing recipe. Living openly turns into a family that is actually yours, not a performance of one."
+        "en": "Since you came out to your parents and stopped editing your life for them, visits have become easier. This Christmas your partner sits at their table for the first time, and your mum asks for his stuffing recipe. Living openly turns into a family that is actually yours, not a performance of one.",
+        "pt": "Desde que você se assumiu para os seus pais e parou de editar a sua vida para eles, as visitas ficaram mais fáceis. Neste Natal o seu namorado se senta à mesa deles pela primeira vez, e a sua mãe pede a receita da farofa dele. Viver às claras vira uma família que é sua de fato, e não a encenação de uma."
       },
       "negative": {
-        "en": "Happiness can make you smooth over what still hurts. If your dad stays stiff and everyone pretends not to notice, the warm picture rests on one person's silence."
+        "en": "Happiness can make you smooth over what still hurts. If your dad stays stiff and everyone pretends not to notice, the warm picture rests on one person's silence.",
+        "pt": "A felicidade pode fazer você alisar o que ainda dói. Se o seu pai continua duro e todo mundo finge não notar, o retrato caloroso se apoia no silêncio de uma pessoa."
       },
       "advice": {
-        "en": "Enjoy the table you have, and find a quiet moment with the person who is still finding it hard. Ask, without pushing, what would help."
+        "en": "Enjoy the table you have, and find a quiet moment with the person who is still finding it hard. Ask, without pushing, what would help.",
+        "pt": "Aproveite a mesa que você tem, e encontre um momento tranquilo com quem ainda está achando isso difícil. Pergunte, sem pressionar, o que ajudaria."
       },
       "reversed": {
         "first": {
-          "en": "You are still editing parts of your life, so the family harmony is partly staged. Choose one small thing you will stop hiding at the next visit."
+          "en": "You are still editing parts of your life, so the family harmony is partly staged. Choose one small thing you will stop hiding at the next visit.",
+          "pt": "Você ainda edita partes da sua vida, então a harmonia familiar é em parte encenada. Escolha uma pequena coisa que você vai parar de esconder na próxima visita."
         },
         "second": {
-          "en": "You live openly and feel well, but the family does not follow yet, and visits stay polite and short. Build the home you want with friends meanwhile, and keep the door open to them."
+          "en": "You live openly and feel well, but the family does not follow yet, and visits stay polite and short. Build the home you want with friends meanwhile, and keep the door open to them.",
+          "pt": "Você vive às claras e em paz, mas a família ainda não acompanha, e as visitas continuam educadas e curtas. Enquanto isso, construa com os amigos o lar que você quer, e deixe a porta aberta para os seus."
         },
         "both": {
-          "en": "Pretence on both sides keeps the peace and the visits empty. Have one honest phone call with the parent you find easier, and start there."
+          "en": "Pretence on both sides keeps the peace and the visits empty. Have one honest phone call with the parent you find easier, and start there.",
+          "pt": "O fingimento dos dois lados mantém a paz e as visitas vazias. Tenha uma conversa sincera por telefone com o pai ou a mãe com quem é mais fácil falar, e comece por aí."
         }
       },
       "jungian": {
-        "en": "When the persona, the role you show the world, finally matches who you are, the family no longer relates to a mask. Belonging becomes possible because there is someone real to belong. The shadow risk sits with the group: a family picture of perfect harmony that needs every member to keep smiling."
+        "en": "When the persona, the role you show the world, finally matches who you are, the family no longer relates to a mask. Belonging becomes possible because there is someone real to belong. The shadow risk sits with the group: a family picture of perfect harmony that needs every member to keep smiling.",
+        "pt": "Quando a persona, o papel que você mostra ao mundo, enfim coincide com quem você é, a família deixa de se relacionar com uma máscara. O pertencimento se torna possível porque há alguém real para pertencer. O risco de sombra fica com o grupo: um retrato de família em harmonia perfeita que exige que cada membro continue sorrindo."
       }
     },
     {
       "first": "cups10",
       "second": "m19",
       "title": {
-        "en": "Loved enough to choose differently"
+        "en": "Loved enough to choose differently",
+        "pt": "Amor que deixa você escolher outro caminho"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Choosing a quieter life",
           "Security that frees you",
           "Your wish, not theirs"
+        ],
+        "pt": [
+          "Uma família barulhenta e amorosa",
+          "Escolher uma vida mais quieta",
+          "Uma segurança que liberta",
+          "O seu desejo, não o deles"
         ]
       },
       "summary": {
-        "en": "Your family is close, loud and loving, and you have always been the one who fits in. At your sister's wedding you realise you want something different for yourself: a quieter life, maybe abroad, maybe single for a while. The security of their love is what lets you choose freely."
+        "en": "Your family is close, loud and loving, and you have always been the one who fits in. At your sister's wedding you realise you want something different for yourself: a quieter life, maybe abroad, maybe single for a while. The security of their love is what lets you choose freely.",
+        "pt": "A sua família é unida, barulhenta e amorosa, e você sempre foi quem se encaixa. No casamento da sua irmã você percebe que quer algo diferente para si: uma vida mais quieta, talvez em outro país, talvez sem par por um tempo. A segurança do amor deles é o que deixa você escolher com liberdade."
       },
       "negative": {
-        "en": "Belonging can make your own wishes feel like disloyalty. If you wait for everyone to approve the different life, you live theirs and call it happiness."
+        "en": "Belonging can make your own wishes feel like disloyalty. If you wait for everyone to approve the different life, you live theirs and call it happiness.",
+        "pt": "O pertencimento pode fazer os seus próprios desejos parecerem traição. Se você espera que todos aprovem a vida diferente, acaba vivendo a deles e chamando isso de felicidade."
       },
       "advice": {
-        "en": "Tell one family member your plan in plain words this month. Let them have their feelings about it without taking those feelings as a veto."
+        "en": "Tell one family member your plan in plain words this month. Let them have their feelings about it without taking those feelings as a veto.",
+        "pt": "Conte o seu plano com palavras simples a uma pessoa da família neste mês. Deixe que ela sinta o que sentir sem tomar esse sentimento como veto."
       },
       "reversed": {
         "first": {
-          "en": "The family is less harmonious than the photos suggest, and that strain pushes you towards clarity. Your own wishes are clearer than the family story; trust them."
+          "en": "The family is less harmonious than the photos suggest, and that strain pushes you towards clarity. Your own wishes are clearer than the family story; trust them.",
+          "pt": "A família é menos harmoniosa do que as fotos sugerem, e essa tensão empurra você para a lucidez. Os seus desejos estão mais nítidos do que a história da família; confie neles."
         },
         "second": {
-          "en": "You see what you want, but guilt clouds it, and the plan shrinks to a vague someday. Put one concrete step in the calendar, such as a visit or an application."
+          "en": "You see what you want, but guilt clouds it, and the plan shrinks to a vague someday. Put one concrete step in the calendar, such as a visit or an application.",
+          "pt": "Você vê o que quer, mas a culpa embaça tudo, e o plano encolhe num vago algum dia. Ponha um passo concreto na agenda, como uma visita ou uma inscrição."
         },
         "both": {
-          "en": "Family life feels strained and your own path feels foggy, so you stay in the role you know. Spend a weekend away alone and write down what you want without anyone's voice in it."
+          "en": "Family life feels strained and your own path feels foggy, so you stay in the role you know. Spend a weekend away alone and write down what you want without anyone's voice in it.",
+          "pt": "A vida em família parece tensa e o seu caminho parece enevoado, então você fica no papel que conhece. Passe um fim de semana fora, a sós, e anote o que você quer sem a voz de ninguém no meio."
         }
       },
       "jungian": {
-        "en": "Individuation, the slow work of becoming the person you are, often starts inside a loving family rather than a cold one. Their care gives the ego enough security to separate without a rupture. The shadow is the family complex, the inner voice that says a good child stays near, and it can sound exactly like love."
+        "en": "Individuation, the slow work of becoming the person you are, often starts inside a loving family rather than a cold one. Their care gives the ego enough security to separate without a rupture. The shadow is the family complex, the inner voice that says a good child stays near, and it can sound exactly like love.",
+        "pt": "A individuação, o trabalho lento de se tornar a pessoa que você é, muitas vezes começa dentro de uma família amorosa e não de uma fria. O cuidado deles dá ao ego segurança suficiente para se separar sem ruptura. A sombra é o complexo familiar, a voz interior que diz que quem ama a família fica por perto, e ela pode soar exatamente como amor."
       }
     }
   ]
