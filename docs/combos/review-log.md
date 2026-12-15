@@ -171,6 +171,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 13 | 28 | m06 (Lovers) with Cups and Pentacles; written by the lead, read by a helper |
 | 14 | 28 | m06 (Lovers) with Swords and Wands; written by a helper, read by the lead |
 | 15 | 28 | m07 (Chariot) with Cups and Pentacles; written by the lead, read by a helper |
+| 17 | 28 | m08 (Strength) with Cups and Pentacles; written by a helper, read by a helper |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
