@@ -10,7 +10,8 @@
       "first": "swords03",
       "second": "swords07",
       "title": {
-        "en": "A slight turned into plans"
+        "en": "A slight turned into plans",
+        "pt": "Uma desfeita que vira plano"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Hurt kept quiet",
           "A plan made in secret",
           "Going it alone"
+        ],
+        "pt": [
+          "Preterição na família",
+          "Mágoa calada",
+          "Um plano feito em segredo",
+          "Seguir por conta própria"
         ]
       },
       "summary": {
-        "en": "When your parents hand the running of the family pub to your younger sister, you smile at the announcement and say nothing about how it stings. Within a month you are quietly pricing a street-food trailer, sketching menus at night and telling no one. The plan is clever, and it is also a way of winning without having to admit you were hurt."
+        "en": "When your parents hand the running of the family pub to your younger sister, you smile at the announcement and say nothing about how it stings. Within a month you are quietly pricing a street-food trailer, sketching menus at night and telling no one. The plan is clever, and it is also a way of winning without having to admit you were hurt.",
+        "pt": "Quando os seus pais passam o comando do bar da família para a sua irmã mais nova, você sorri no anúncio e não diz nada sobre o quanto isso arde. Em um mês você já está cotando em segredo um trailer de comida de rua, rabiscando cardápios à noite e sem contar a ninguém. O plano é esperto, e também é um jeito de vencer sem ter de admitir a mágoa."
       },
       "negative": {
-        "en": "Acting in secret out of wounded pride can cost you the family's support right when you need it. If they hear about the trailer from someone else, the hurt multiplies on every side."
+        "en": "Acting in secret out of wounded pride can cost you the family's support right when you need it. If they hear about the trailer from someone else, the hurt multiplies on every side.",
+        "pt": "Agir em segredo por orgulho ferido pode custar o apoio da família justo quando você precisa dele. Se ficarem sabendo do trailer por outra pessoa, a mágoa se multiplica para todos os lados."
       },
       "advice": {
-        "en": "Say to your parents that the decision hurt, then tell them about the trailer in the same conversation. Ask your sister for her supplier list."
+        "en": "Say to your parents that the decision hurt, then tell them about the trailer in the same conversation. Ask your sister for her supplier list.",
+        "pt": "Diga aos seus pais que a decisão doeu e conte sobre o trailer na mesma conversa. Peça à sua irmã a lista de fornecedores dela."
       },
       "reversed": {
         "first": {
-          "en": "The hurt has not landed yet; you keep telling yourself you never wanted the café. The secret plan has no clear purpose until you admit what you are reacting to."
+          "en": "The hurt has not landed yet; you keep telling yourself you never wanted the café. The secret plan has no clear purpose until you admit what you are reacting to.",
+          "pt": "A mágoa ainda não caiu: você vive dizendo a si que nunca quis o bar. O plano secreto não tem propósito claro enquanto você não admitir a que está reagindo."
         },
         "second": {
-          "en": "You want to act but cannot settle on a plan, and you swing between the trailer, a pop-up and nothing at all. Pick one, cost it properly with someone you trust, and stop working alone."
+          "en": "You want to act but cannot settle on a plan, and you swing between the trailer, a pop-up and nothing at all. Pick one, cost it properly with someone you trust, and stop working alone.",
+          "pt": "Você quer agir mas não se decide por um plano, e oscila entre o trailer, uma loja temporária e nada. Escolha um, faça as contas direito com alguém de confiança e pare de trabalhar sem ninguém."
         },
         "both": {
-          "en": "Buried feelings and a plan left in a drawer change nothing except a new coolness with your sister. A frank breakfast with her, just the two of you, would thaw it and give the plan a reason to leave the drawer."
+          "en": "Buried feelings and a plan left in a drawer change nothing except a new coolness with your sister. A frank breakfast with her, just the two of you, would thaw it and give the plan a reason to leave the drawer.",
+          "pt": "Sentimentos enterrados e um plano na gaveta não mudam nada, além de uma frieza nova com a sua irmã. Um café da manhã franco com ela, só vocês, desfaria o gelo e daria ao plano um motivo para sair da gaveta."
         }
       },
       "jungian": {
-        "en": "A complex is a cluster of feeling around one theme that reacts before you can think, here the old sense of being the overlooked sibling. The announcement presses on it, and the secret trailer plan is the complex steering: proving yourself instead of speaking. Recognising the old pattern lets you keep the good idea and drop the secrecy."
+        "en": "A complex is a cluster of feeling around one theme that reacts before you can think, here the old sense of being the overlooked sibling. The announcement presses on it, and the secret trailer plan is the complex steering: proving yourself instead of speaking. Recognising the old pattern lets you keep the good idea and drop the secrecy.",
+        "pt": "Um complexo é um aglomerado de sentimento em torno de um tema que reage antes que você consiga pensar, aqui a velha sensação de ser quem a família deixa de lado. O anúncio aperta esse ponto, e o plano secreto do trailer é o complexo no volante: provar o seu valor em vez de falar. Reconhecer o padrão antigo permite ficar com a boa ideia e largar o segredo."
       }
     },
     {
       "first": "swords07",
       "second": "swords03",
       "title": {
-        "en": "Found out watching in secret"
+        "en": "Found out watching in secret",
+        "pt": "Flagra na vigilância secreta"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Covering your tracks",
           "Found out on a Saturday",
           "Truth that stings"
+        ],
+        "pt": [
+          "Ler as mensagens dela",
+          "Apagar os rastros",
+          "Descoberta num sábado",
+          "Uma verdade que arde"
         ]
       },
       "summary": {
-        "en": "For a year, worried about who your sixteen-year-old daughter is talking to, you have been reading her messages on the family tablet and wiping the history. One Saturday she finds a trace you missed. The look on her face hurts more than any argument: you see that the spying, not the worry, is what wounded her."
+        "en": "For a year, worried about who your sixteen-year-old daughter is talking to, you have been reading her messages on the family tablet and wiping the history. One Saturday she finds a trace you missed. The look on her face hurts more than any argument: you see that the spying, not the worry, is what wounded her.",
+        "pt": "Há um ano, com medo de com quem a sua filha de dezesseis anos anda conversando, você lê as mensagens dela no tablet da família e apaga o histórico. Num sábado ela encontra um rastro que você deixou passar. O olhar dela dói mais que qualquer briga: você vê que foi a espionagem, e não a preocupação, que a feriu."
       },
       "negative": {
-        "en": "Explaining your reasons in detail can become another way of dodging the real wound, which is that you went behind her back. Defending yourself now repeats the hiding."
+        "en": "Explaining your reasons in detail can become another way of dodging the real wound, which is that you went behind her back. Defending yourself now repeats the hiding.",
+        "pt": "Explicar os seus motivos em detalhe pode virar mais um jeito de fugir da ferida real, que é você ter agido pelas costas dela. Defender-se agora repete o esconderijo."
       },
       "advice": {
-        "en": "Tell her plainly what you did, for how long and why, and apologise without a 'but'. Then agree together what you can ask her openly from now on."
+        "en": "Tell her plainly what you did, for how long and why, and apologise without a 'but'. Then agree together what you can ask her openly from now on.",
+        "pt": "Conte a ela com clareza o que fez, por quanto tempo e por quê, e peça desculpas sem nenhum \"mas\". Depois combine com ela o que você pode perguntar abertamente daqui para frente."
       },
       "reversed": {
         "first": {
-          "en": "The secret never quite worked: she had noticed the tablet moved and was waiting for you to say something. Ask her what she noticed, and listen without correcting."
+          "en": "The secret never quite worked: she had noticed the tablet moved and was waiting for you to say something. Ask her what she noticed, and listen without correcting.",
+          "pt": "O segredo nunca funcionou de fato: ela tinha notado o tablet fora do lugar e esperava que você dissesse algo. Pergunte o que ela notou e escute sem corrigir."
         },
         "second": {
-          "en": "The truth comes out but the hurt gets skipped: you both argue about screen rules and nobody says how betrayed she feels. Make room for that conversation before the new rules."
+          "en": "The truth comes out but the hurt gets skipped: you both argue about screen rules and nobody says how betrayed she feels. Make room for that conversation before the new rules.",
+          "pt": "A verdade aparece, mas a mágoa é pulada: a conversa vira uma briga sobre regras de tela e ninguém diz o quanto ela se sente traída. Abra espaço para essa conversa antes das regras novas."
         },
         "both": {
-          "en": "She says nothing, you keep checking, and the distance between you widens without a word. Telling her yourself, before she finds out a second way, is the only way to stop it."
+          "en": "She says nothing, you keep checking, and the distance between you widens without a word. Telling her yourself, before she finds out a second way, is the only way to stop it.",
+          "pt": "Ela não diz nada, você continua conferindo, e a distância entre as duas partes cresce sem palavras. Contar por iniciativa própria, antes que ela descubra de outro jeito, é a única forma de parar isso."
         }
       },
       "jungian": {
-        "en": "The shadow is the part of us we keep out of sight, here the frightened parent who would rather watch in secret than ask and risk the answer. Wiping the history was that hidden side at work, and the Saturday drags it into daylight. The hurt is real, yet it also opens the door to being known by her as you are, fear included."
+        "en": "The shadow is the part of us we keep out of sight, here the frightened parent who would rather watch in secret than ask and risk the answer. Wiping the history was that hidden side at work, and the Saturday drags it into daylight. The hurt is real, yet it also opens the door to being known by her as you are, fear included.",
+        "pt": "A sombra é a parte de nós que mantemos fora de vista, aqui o lado assustado de quem cuida, que prefere vigiar em segredo a perguntar e arriscar a resposta. Apagar o histórico era esse lado escondido em ação, e o sábado o arrasta para a luz do dia. A mágoa é real, mas também abre a porta para que ela conheça você como você é, medo incluído."
       }
     }
   ]
