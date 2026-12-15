@@ -190,6 +190,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 32 | 28 | m15 swords and wands; lead read fixed one gendered adjective (farto) |
 | 33 | 28 | m16 cups and pents; review swapped generic Tower words for the concrete event and fixed gendered participles |
 | 34 | 28 | m16 swords and wands; lead read accepted, helper renamed one title that duplicated an m10 title |
+| 36 | 28 | m17 swords and wands; lead read accepted, helper cut overused esperança |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
