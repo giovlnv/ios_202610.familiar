@@ -10,7 +10,8 @@
       "first": "m11",
       "second": "swords02",
       "title": {
-        "en": "A fair case, a frozen choice"
+        "en": "A fair case, a frozen choice",
+        "pt": "Um caso justo, uma escolha congelada"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Weighing until stuck",
           "Fairness becomes stalemate",
           "The blindfold of balance"
+        ],
+        "pt": [
+          "Os dois lados parecem certos",
+          "Pesar até travar",
+          "A imparcialidade vira impasse",
+          "A venda do equilíbrio"
         ]
       },
       "summary": {
-        "en": "You try hard to be fair: you hear your partner's side and your own, compare two job offers point by point, listen to both quarrelling friends. The scales balance so evenly that you stop moving. Fairness turns into a stalemate where every option feels equally right and equally risky."
+        "en": "You try hard to be fair: you hear your partner's side and your own, compare two job offers point by point, listen to both quarrelling friends. The scales balance so evenly that you stop moving. Fairness turns into a stalemate where every option feels equally right and equally risky.",
+        "pt": "Você se esforça para agir com justiça: ouve o lado de quem vive com você e o seu, compara duas propostas de emprego ponto a ponto, escuta os dois amigos brigados. Os pratos da balança se equilibram tanto que você para de se mexer. A imparcialidade vira um impasse em que cada opção parece igualmente certa e igualmente arriscada."
       },
       "negative": {
-        "en": "Balance becomes a place to hide from choosing. Saying both sides have a point turns into a way of never committing to either."
+        "en": "Balance becomes a place to hide from choosing. Saying both sides have a point turns into a way of never committing to either.",
+        "pt": "O equilíbrio vira esconderijo para não escolher. Dizer que os dois lados têm razão passa a ser um jeito de nunca se comprometer com nenhum."
       },
       "advice": {
-        "en": "Set a date to decide and stick to it. Choose the option that fits your values, even if the facts are even."
+        "en": "Set a date to decide and stick to it. Choose the option that fits your values, even if the facts are even.",
+        "pt": "Marque uma data para decidir e cumpra. Escolha a opção que combina com os seus valores, mesmo que os fatos empatem."
       },
       "reversed": {
         "first": {
-          "en": "Your sense of fairness is skewed, so the stalemate rests on a false balance. Check the facts again."
+          "en": "Your sense of fairness is skewed, so the stalemate rests on a false balance. Check the facts again.",
+          "pt": "O seu senso de justiça está torto, e o impasse se apoia num falso equilíbrio. Confira os fatos de novo."
         },
         "second": {
-          "en": "The facts are clear, but you still cannot choose. The block is emotional; ask what you fear losing."
+          "en": "The facts are clear, but you still cannot choose. The block is emotional; ask what you fear losing.",
+          "pt": "Os fatos estão claros, e ainda assim a escolha não sai. O bloqueio é emocional; pergunte-se o que tem medo de perder."
         },
         "both": {
-          "en": "Stuck between two options with no clear facts, you freeze. Talk to someone outside the situation and tell them which option scares you less; that is often your answer."
+          "en": "Stuck between two options with no clear facts, you freeze. Talk to someone outside the situation and tell them which option scares you less; that is often your answer.",
+          "pt": "Entre duas opções e sem fatos claros, tudo congela. Converse com alguém de fora da situação e diga qual opção assusta menos; muitas vezes essa é a resposta."
         }
       },
       "jungian": {
-        "en": "Holding two opposites without collapsing into one is what Jung meant by the tension of opposites. Fair judgement makes that tension visible. The gift is patience that waits for a real answer. Left unchecked, it becomes paralysis, staying in the middle forever because any choice would mean losing something."
+        "en": "Holding two opposites without collapsing into one is what Jung meant by the tension of opposites. Fair judgement makes that tension visible. The gift is patience that waits for a real answer. Left unchecked, it becomes paralysis, staying in the middle forever because any choice would mean losing something.",
+        "pt": "Sustentar dois opostos sem desabar em um deles é o que Jung chamava de tensão dos opostos. Um julgamento justo torna essa tensão visível. O dom é a paciência que espera uma resposta verdadeira. Sem vigilância, ela vira paralisia: ficar no meio para sempre, porque qualquer escolha significaria perder algo."
       }
     },
     {
       "first": "swords02",
       "second": "m11",
       "title": {
-        "en": "From stalemate to a ruling"
+        "en": "From stalemate to a ruling",
+        "pt": "Do impasse a um veredito"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "The standoff ends",
           "A choice made at last",
           "Lowering the swords"
+        ],
+        "pt": [
+          "A fuga encontra a decisão",
+          "O impasse termina",
+          "Uma escolha feita, enfim",
+          "Baixar as espadas"
         ]
       },
       "summary": {
-        "en": "You avoid a choice for a long time: whether to sell the flat, whether to confront a friend, whether to report a colleague. Then the situation forces a ruling, a deadline, a mediator, a direct question you must answer. The stalemate ends, and you face the facts honestly."
+        "en": "You avoid a choice for a long time: whether to sell the flat, whether to confront a friend, whether to report a colleague. Then the situation forces a ruling, a deadline, a mediator, a direct question you must answer. The stalemate ends, and you face the facts honestly.",
+        "pt": "Por muito tempo você evita uma escolha: vender ou não o apartamento, confrontar um amigo, denunciar um colega. Então a situação força um veredito, um prazo, um mediador, uma pergunta direta que exige resposta. O impasse acaba, e você encara os fatos com honestidade."
       },
       "negative": {
-        "en": "The deadline feels like a corner rather than a release from indecision, so you resent it instead of using it."
+        "en": "The deadline feels like a corner rather than a release from indecision, so you resent it instead of using it.",
+        "pt": "O prazo parece um encurralamento, e não uma libertação da indecisão, e por isso vira motivo de ressentimento em vez de ferramenta."
       },
       "advice": {
-        "en": "Gather the facts you have avoided and make the call. Tell the people involved clearly what you decided."
+        "en": "Gather the facts you have avoided and make the call. Tell the people involved clearly what you decided.",
+        "pt": "Reúna os fatos que vinha evitando e tome a decisão. Diga com clareza às pessoas envolvidas o que decidiu."
       },
       "reversed": {
         "first": {
-          "en": "The stalemate has become denial, so the ruling hits hard. Accept it and look at what it requires of you."
+          "en": "The stalemate has become denial, so the ruling hits hard. Accept it and look at what it requires of you.",
+          "pt": "O impasse virou negação, e o veredito bate forte. Aceite-o e veja o que ele exige de você."
         },
         "second": {
-          "en": "Ready to decide, you find others slow to settle. Keep your own position clear and do not drift back into avoidance."
+          "en": "Ready to decide, you find others slow to settle. Keep your own position clear and do not drift back into avoidance.",
+          "pt": "A decisão está madura do seu lado, mas os outros demoram a resolver. Mantenha clara a sua posição e não volte a escorregar para a fuga."
         },
         "both": {
-          "en": "Avoidance and delay have locked together. Write down your choice even if you cannot act on it yet; commitment on paper loosens the knot."
+          "en": "Avoidance and delay have locked together. Write down your choice even if you cannot act on it yet; commitment on paper loosens the knot.",
+          "pt": "Fuga e adiamento se travaram um no outro. Escreva a sua escolha, mesmo que ainda não possa agir; o compromisso no papel afrouxa o nó."
         }
       },
       "jungian": {
-        "en": "The ego often avoids decisions to protect itself from loss. When outer events force a ruling, the psyche moves forward despite the ego's hesitation. The gift is release from paralysis. The shadow is feeling victimised by necessity rather than recognising your own part in the delay."
+        "en": "The ego often avoids decisions to protect itself from loss. When outer events force a ruling, the psyche moves forward despite the ego's hesitation. The gift is release from paralysis. The shadow is feeling victimised by necessity rather than recognising your own part in the delay.",
+        "pt": "O ego muitas vezes evita decisões para se proteger da perda. Quando os fatos de fora forçam um veredito, a psique avança apesar da hesitação do ego. O dom é sair da paralisia. A sombra é sentir-se vítima da necessidade em vez de reconhecer a própria parte no atraso."
       }
     }
   ]

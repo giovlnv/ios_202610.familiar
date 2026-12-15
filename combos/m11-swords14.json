@@ -10,7 +10,8 @@
       "first": "m11",
       "second": "swords14",
       "title": {
-        "en": "Fair judgement becomes authority"
+        "en": "Fair judgement becomes authority",
+        "pt": "O julgamento justo vira autoridade"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Decisions with standing",
           "The fair mind in charge",
           "Leadership through truth"
+        ],
+        "pt": [
+          "A integridade conquista respeito",
+          "Decisões com peso",
+          "A mente justa no comando",
+          "Liderar pela verdade"
         ]
       },
       "summary": {
-        "en": "An honest reckoning comes first: you take responsibility for a team's failure, or you resolve a family dispute fairly. From that, authority grows, people start asking your opinion, you are promoted, you become the one who makes the call. Your judgement is trusted because it was earned through honesty."
+        "en": "An honest reckoning comes first: you take responsibility for a team's failure, or you resolve a family dispute fairly. From that, authority grows, people start asking your opinion, you are promoted, you become the one who makes the call. Your judgement is trusted because it was earned through honesty.",
+        "pt": "No início, um acerto de contas honesto: você assume a responsabilidade pelo fracasso de uma equipe, ou resolve com justiça uma disputa de família. Disso cresce autoridade: as pessoas começam a pedir a sua opinião, vem uma promoção, a palavra final passa a ser sua. Confiam no seu julgamento porque ele foi conquistado com honestidade."
       },
       "negative": {
-        "en": "Authority makes you rigid. You start ruling rather than judging, and people stop bringing you problems."
+        "en": "Authority makes you rigid. You start ruling rather than judging, and people stop bringing you problems.",
+        "pt": "A autoridade enrijece você. Você passa a mandar em vez de julgar, e as pessoas param de trazer os problemas até você."
       },
       "advice": {
-        "en": "Make one important decision this week and explain your reasoning openly. Invite questions."
+        "en": "Make one important decision this week and explain your reasoning openly. Invite questions.",
+        "pt": "Tome uma decisão importante esta semana e explique o seu raciocínio às claras. Abra espaço para perguntas."
       },
       "reversed": {
         "first": {
-          "en": "The reckoning was incomplete or unfair, so the authority is shaky. Fix the foundation before taking on more."
+          "en": "The reckoning was incomplete or unfair, so the authority is shaky. Fix the foundation before taking on more.",
+          "pt": "O acerto de contas foi incompleto ou injusto, e a autoridade fica bamba. Conserte a base antes de assumir mais."
         },
         "second": {
-          "en": "You have judged fairly, but you hesitate to lead. People are waiting for your decision; make it."
+          "en": "You have judged fairly, but you hesitate to lead. People are waiting for your decision; make it.",
+          "pt": "O seu julgamento foi justo, mas você hesita em liderar. As pessoas esperam a sua decisão; tome-a."
         },
         "both": {
-          "en": "Fairness and authority both falter. Ask a mentor how they handle difficult calls; their example often steadies you."
+          "en": "Fairness and authority both falter. Ask a mentor how they handle difficult calls; their example often steadies you.",
+          "pt": "A equidade e a autoridade fraquejam. Pergunte a alguém mais experiente como lida com decisões difíceis; o exemplo dessa pessoa muitas vezes devolve firmeza."
         }
       },
       "jungian": {
-        "en": "The senex, the archetype of mature authority and order, appears here as a fair-minded leader. Honest judgement gives that authority its legitimacy. The gift is leadership people trust. The shadow is the tyrant, who uses intellectual authority to silence others and avoid examining his own motives."
+        "en": "The senex, the archetype of mature authority and order, appears here as a fair-minded leader. Honest judgement gives that authority its legitimacy. The gift is leadership people trust. The shadow is the tyrant, who uses intellectual authority to silence others and avoid examining his own motives.",
+        "pt": "O senex, o arquétipo da autoridade madura e da ordem, aparece aqui como um líder de espírito justo. O julgamento honesto dá legitimidade a essa autoridade. O dom é uma liderança em que as pessoas confiam. A sombra é o tirano, que usa a autoridade intelectual para calar os outros e fugir de examinar os próprios motivos."
       }
     },
     {
       "first": "swords14",
       "second": "m11",
       "title": {
-        "en": "Authority faces the scales"
+        "en": "Authority faces the scales",
+        "pt": "A autoridade diante da balança"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "The judge judged",
           "Leadership held to account",
           "Integrity tested"
+        ],
+        "pt": [
+          "O poder sob revisão",
+          "O juiz julgado",
+          "Uma liderança que presta contas",
+          "A integridade posta à prova"
         ]
       },
       "summary": {
-        "en": "Authority comes first: you are the manager, the head of the family, the expert people defer to. Then a fair review arrives, a complaint, an audit, an honest challenge from someone below you. Your authority is tested, and you have to show you can be held to the same standards you apply."
+        "en": "Authority comes first: you are the manager, the head of the family, the expert people defer to. Then a fair review arrives, a complaint, an audit, an honest challenge from someone below you. Your authority is tested, and you have to show you can be held to the same standards you apply.",
+        "pt": "Primeiro vem a autoridade: você chefia a equipe, comanda a família, é a voz especializada a quem todos recorrem. Depois chega uma revisão justa: uma reclamação, uma auditoria, uma contestação honesta de alguém abaixo de você. A sua autoridade é posta à prova, e é preciso mostrar que os padrões que você aplica também valem para você."
       },
       "negative": {
-        "en": "Your position becomes a shield against the review. You dismiss the challenge because of who raised it."
+        "en": "Your position becomes a shield against the review. You dismiss the challenge because of who raised it.",
+        "pt": "O cargo vira escudo contra a revisão. Você descarta a contestação por causa de quem a levantou."
       },
       "advice": {
-        "en": "Welcome the review and answer it honestly. Admit any mistakes and correct them visibly."
+        "en": "Welcome the review and answer it honestly. Admit any mistakes and correct them visibly.",
+        "pt": "Receba bem a revisão e responda com honestidade. Admita os erros e corrija-os à vista de todos."
       },
       "reversed": {
         "first": {
-          "en": "Your authority was already shaky, so the reckoning reveals more than you hoped. Listen and learn."
+          "en": "Your authority was already shaky, so the reckoning reveals more than you hoped. Listen and learn.",
+          "pt": "A sua autoridade já estava bamba, e o acerto de contas revela mais do que você queria. Escute e aprenda."
         },
         "second": {
-          "en": "You lead well, but the fair review has not happened yet. Do your own audit in the meantime."
+          "en": "You lead well, but the fair review has not happened yet. Do your own audit in the meantime.",
+          "pt": "A sua liderança é boa, mas a revisão justa ainda não aconteceu. Faça a sua própria auditoria enquanto isso."
         },
         "both": {
-          "en": "Leadership wobbles and fairness slips. Step back from one decision and let someone else lead it; shared power restores balance."
+          "en": "Leadership wobbles and fairness slips. Step back from one decision and let someone else lead it; shared power restores balance.",
+          "pt": "A liderança balança e a equidade escorrega. Afaste-se de uma decisão e deixe outra pessoa conduzi-la; poder dividido devolve o equilíbrio."
         }
       },
       "jungian": {
-        "en": "Jung warned that power can inflate the ego until it identifies with its role. A fair review punctures that inflation and returns the ego to its proper size. The gift is humble authority. Its failure mode is the inflated judge, who believes his position places him above the rules he enforces."
+        "en": "Jung warned that power can inflate the ego until it identifies with its role. A fair review punctures that inflation and returns the ego to its proper size. The gift is humble authority. Its failure mode is the inflated judge, who believes his position places him above the rules he enforces.",
+        "pt": "Jung advertia que o poder pode inflar o ego até ele se identificar com o próprio papel. Uma revisão justa fura essa inflação e devolve o ego ao seu tamanho certo. O dom é uma autoridade humilde. O modo de falhar é o juiz inflado, que acredita que o cargo o põe acima das regras que ele mesmo aplica."
       }
     }
   ]
