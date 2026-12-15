@@ -273,6 +273,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 115 | 14 | wands04-pents; lead drafted, helper reviewed: 11 fixes (third parties gendered or misread, unclear wording, plural 'jornadas') |
 | 116 | 14 | wands04-swords; helper drafted, lead reviewed: 1 fix (participation mystique left in Latin form) |
 | 117 | 10 | wands04-wands05..14; lead drafted, helper reviewed: 23 fixes (calques, masculine generics for gender-open people, 'admitir para si') |
+| 118 | 14 | wands05-cups; lead drafted, helper reviewed: 22 fixes (third parties gendered, reader gendered in titles/keywords, a plural imperative) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
