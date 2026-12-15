@@ -275,6 +275,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 117 | 10 | wands04-wands05..14; lead drafted, helper reviewed: 23 fixes (calques, masculine generics for gender-open people, 'admitir para si') |
 | 118 | 14 | wands05-cups; lead drafted, helper reviewed: 22 fixes (third parties gendered, reader gendered in titles/keywords, a plural imperative) |
 | 119 | 14 | wands05 pents pairs; lead draft, helper review: 19 fixes, mostly masculine generics for groups (adults, cousins, partners) and two reader-gendered phrases |
+| 120 | 14 | wands05 swords pairs; helper draft, lead review: 4 fixes, masculine generics (a stranger, older pupils, strangers, 'os outros'); UK settings adapted (Porto→Berlin, netball→volleyball, cricket→street football, fete→quermesse) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
