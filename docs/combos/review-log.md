@@ -217,6 +217,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 59 | 16 | cups08 + cups09-14, pents01-10; review fixed reader-inclusive masculine plurals and nouns, awkward phrasing |
 | 60 | 18 | cups08 with pents11-14 and swords01-14 (helper-written); review fixed a role noun for the reader (fiador), a Portuguese-class adaptation (now Spanish, Madrid), calques in titles |
 | 61 | 16 | cups09 with cups10-14 and pents01-11; review fixed wrong-sense keywords, regência slips, BR adaptations (financiamento estudantil) |
+| 62 | 17 | cups09 with pents12-14 and swords01-14; review fixed reader-gender slips (juntos, alimentado), regência, an ambiguous landlord/tenant phrase |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 

@@ -10,7 +10,8 @@
       "first": "cups09",
       "second": "swords02",
       "title": {
-        "en": "Too comfortable to choose"
+        "en": "Too comfortable to choose",
+        "pt": "Bem demais para escolher"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A question unanswered",
           "Holding both",
           "Postponing"
+        ],
+        "pt": [
+          "Uma república feliz",
+          "Uma pergunta sem resposta",
+          "Segurar os dois lados",
+          "Adiar"
         ]
       },
       "summary": {
-        "en": "Your flatshare is the best you have lived in: good friends, cheap rent, Sunday roasts together. Your partner of three years asks whether you will move in with them next spring, and you find yourself saying \"let's see\" every time it comes up. Both lives feel good, and choosing either seems to mean losing something you love."
+        "en": "Your flatshare is the best you have lived in: good friends, cheap rent, Sunday roasts together. Your partner of three years asks whether you will move in with them next spring, and you find yourself saying \"let's see\" every time it comes up. Both lives feel good, and choosing either seems to mean losing something you love.",
+        "pt": "A sua república é a melhor casa em que você já morou: bons amigos, aluguel barato, almoço de domingo à mesa com todo mundo. O seu par de três anos pergunta se vocês vão morar sob o mesmo teto na próxima primavera, e você se pega respondendo \"vamos ver\" toda vez que o assunto aparece. As duas vidas são boas, e escolher qualquer uma parece significar perder algo que você ama."
       },
       "negative": {
-        "en": "Comfort makes indecision look like contentment. If you keep stalling, your partner reads the silence as an answer, and the choice gets made for you."
+        "en": "Comfort makes indecision look like contentment. If you keep stalling, your partner reads the silence as an answer, and the choice gets made for you.",
+        "pt": "O conforto faz a indecisão parecer contentamento. Se você continuar enrolando, o seu par vai ler o silêncio como resposta, e a escolha vai ser feita por você."
       },
       "advice": {
-        "en": "Give yourself a date, a month from now, and before it list honestly what you would miss and what you would gain in each home."
+        "en": "Give yourself a date, a month from now, and before it list honestly what you would miss and what you would gain in each home.",
+        "pt": "Marque uma data, daqui a um mês, e antes dela liste com honestidade o que você perderia e o que ganharia em cada casa."
       },
       "reversed": {
         "first": {
-          "en": "The flatshare is less happy than you claim, and the stalemate protects you from admitting it. Look at what you are avoiding at home before you weigh the move."
+          "en": "The flatshare is less happy than you claim, and the stalemate protects you from admitting it. Look at what you are avoiding at home before you weigh the move.",
+          "pt": "A república é menos feliz do que você diz, e o impasse protege você de admitir isso. Olhe para o que está evitando em casa antes de pesar a mudança."
         },
         "second": {
-          "en": "You refuse even to think about the question, changing the subject whenever it comes up. Agree to one proper conversation about it, with no decision required yet."
+          "en": "You refuse even to think about the question, changing the subject whenever it comes up. Agree to one proper conversation about it, with no decision required yet.",
+          "pt": "Você se recusa até a pensar na pergunta e muda de assunto sempre que ela aparece. Aceite uma conversa de verdade sobre isso, sem nenhuma decisão exigida ainda."
         },
         "both": {
-          "en": "Nothing moves and nobody enjoys the waiting. A weekend at your partner's place, living as if you already lived there, would turn the abstract choice into something you can feel."
+          "en": "Nothing moves and nobody enjoys the waiting. A weekend at your partner's place, living as if you already lived there, would turn the abstract choice into something you can feel.",
+          "pt": "Nada se mexe e ninguém gosta da espera. Um fim de semana na casa do seu par, vivendo como se já morasse lá, transformaria a escolha abstrata em algo que dá para sentir."
         }
       },
       "jungian": {
-        "en": "Two goods held in tension can be painful, and the temptation is to settle in the middle and call it peace. The tension of opposites, kept up honestly, is what lets the psyche produce a third way, but only if you feel both pulls fully instead of numbing them with comfort. Often the third way is a different shape of living together, one you had not considered."
+        "en": "Two goods held in tension can be painful, and the temptation is to settle in the middle and call it peace. The tension of opposites, kept up honestly, is what lets the psyche produce a third way, but only if you feel both pulls fully instead of numbing them with comfort. Often the third way is a different shape of living together, one you had not considered.",
+        "pt": "Dois bens mantidos em tensão podem doer, e a tentação é se acomodar no meio e chamar isso de paz. A tensão dos opostos, sustentada com honestidade, é o que permite à psique produzir um terceiro caminho, mas só se você sentir por inteiro as duas forças, em vez de anestesiá-las com conforto. Muitas vezes o terceiro caminho é outra forma de vida a dois, uma que você ainda não tinha considerado."
       }
     },
     {
       "first": "swords02",
       "second": "cups09",
       "title": {
-        "en": "A truce that turns sweet"
+        "en": "A truce that turns sweet",
+        "pt": "Uma trégua que fica doce"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Lowering defences",
           "A choice made",
           "Warmth restored"
+        ],
+        "pt": [
+          "Silêncio na defensiva",
+          "Baixar a guarda",
+          "Uma escolha feita",
+          "Calor de volta"
         ]
       },
       "summary": {
-        "en": "For a year you and your oldest friend have been politely avoiding each other after a row about money lent for a car. You keep refusing to decide whether to forgive or to let the friendship go. One evening you finally ring, say you miss the friendship more than the money, and by the end of the call you are both laughing about the car, which never ran properly anyway."
+        "en": "For a year you and your oldest friend have been politely avoiding each other after a row about money lent for a car. You keep refusing to decide whether to forgive or to let the friendship go. One evening you finally ring, say you miss the friendship more than the money, and by the end of the call you are both laughing about the car, which never ran properly anyway.",
+        "pt": "Há um ano você e a sua amizade mais antiga se evitam com educação, depois de uma briga por um dinheiro emprestado para um carro. Você segue sem decidir entre perdoar ou deixar a amizade ir. Numa noite, enfim, você liga, diz que sente mais falta da amizade do que do dinheiro, e no fim da ligação vocês estão rindo do carro, que nunca funcionou direito mesmo."
       },
       "negative": {
-        "en": "Relief can make you skip the part that hurt. If the money question stays unspoken, the same stalemate will return at the next loan or favour."
+        "en": "Relief can make you skip the part that hurt. If the money question stays unspoken, the same stalemate will return at the next loan or favour.",
+        "pt": "O alívio pode fazer você pular a parte que doeu. Se a questão do dinheiro ficar sem ser dita, o mesmo impasse volta no próximo empréstimo ou favor."
       },
       "advice": {
-        "en": "Agree with your friend, simply and soon, what happens about the money, even if the answer is that it is forgotten."
+        "en": "Agree with your friend, simply and soon, what happens about the money, even if the answer is that it is forgotten.",
+        "pt": "Combine com essa pessoa, de forma simples e logo, o que acontece com o dinheiro, mesmo que a resposta seja deixar para lá."
       },
       "reversed": {
         "first": {
-          "en": "The silence was more stubborn than wise, and you waited for the other person to move first. Admit that to yourself before you claim the reconciliation as your doing."
+          "en": "The silence was more stubborn than wise, and you waited for the other person to move first. Admit that to yourself before you claim the reconciliation as your doing.",
+          "pt": "O silêncio era mais teimosia do que sabedoria, e você esperou o outro lado dar o primeiro passo. Admita isso para si antes de tomar a reconciliação como mérito seu."
         },
         "second": {
-          "en": "You make up, but you hold back from enjoying it fully, half expecting the row to come back. Plan something you both used to love doing."
+          "en": "You make up, but you hold back from enjoying it fully, half expecting the row to come back. Plan something you both used to love doing.",
+          "pt": "Vocês fazem as pazes, mas você se segura para não aproveitar por inteiro, meio esperando a briga voltar. Planeje algo que vocês adoravam fazer."
         },
         "both": {
-          "en": "The phone stays silent on both sides, and the friendship sits in a drawer. A short message with an old photo would break the stalemate without forcing a big talk."
+          "en": "The phone stays silent on both sides, and the friendship sits in a drawer. A short message with an old photo would break the stalemate without forcing a big talk.",
+          "pt": "O telefone fica mudo dos dois lados e a amizade fica guardada numa gaveta. Uma mensagem curta com uma foto antiga quebraria o impasse sem forçar uma conversa grande."
         }
       },
       "jungian": {
-        "en": "Refusing to choose is often a defence against a feeling too strong to face, here grief at losing someone. When you finally lower your guard, the vitality that went into keeping the wall up is freed, and it returns as pleasure. Enantiodromia, the swing of a state into its opposite, describes this: a long cold silence turning into easy warmth."
+        "en": "Refusing to choose is often a defence against a feeling too strong to face, here grief at losing someone. When you finally lower your guard, the vitality that went into keeping the wall up is freed, and it returns as pleasure. Enantiodromia, the swing of a state into its opposite, describes this: a long cold silence turning into easy warmth.",
+        "pt": "Recusar-se a escolher muitas vezes é uma defesa contra um sentimento forte demais para encarar, aqui o luto de perder alguém. Quando você enfim baixa a guarda, a vitalidade que ia para manter o muro de pé se solta e volta como prazer. A enantiodromia, a virada de um estado no seu oposto, descreve isso: um longo silêncio frio se transformando num calor fácil."
       }
     }
   ]
