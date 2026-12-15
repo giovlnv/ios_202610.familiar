@@ -246,6 +246,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 88 | 13 | swords05 pents pairs; helper draft, lead review: manager made gender-neutral (a gerência) |
 | 89 | 8 | swords06 with swords07-14 (lead-written, helper reviewed); review fixed mostly gender (neighbours and colleagues the English leaves open, 'juntos' with the reader, 'grown men'), clumsy 'sem comprar/sem escrever' constructions and one meaning slip (retiring, not retired) |
 | 90 | 13 | swords07, swords08 swords pairs; lead draft, helper review: 17 fixes, mostly plurals or agreement that included the reader |
+| 92 | 13 | swords07 pents pairs; helper draft, lead review: one title made gender-neutral |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
