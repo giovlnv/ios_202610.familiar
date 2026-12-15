@@ -230,6 +230,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 72 | 14 | cups14 with swords01-14 (helper-written, lead reviewed); review found nothing to change, the helper's own pass had already cleared reader-gender slips |
 | 73 | 13 | pents01 with pents02-14 (lead-written, helper reviewed); review fixed a reader-gender participle (ser pago), a calque, a repetition, a grammar slip and one meaning drift |
 | 74 | 14 | swords01-14 with pents01 (helper-written, lead reviewed); review fixed one awkward idiom, an unclear phrase and one reflexive that read oddly; the helper's own pass caught reader-gender slips (sozinho, desligado, cauteloso) |
+| 75 | 12 | pents02 with pents03-14 (lead-written, helper reviewed); review fixed mostly calques (estação magra, o presente dela, põe você no chão), a keyword meaning, an ambiguous 'balanço' and a partner gendered male |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
