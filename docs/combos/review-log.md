@@ -197,6 +197,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 39 | 28 | m19 cups and pents; written by a helper, read by another helper; reverted needless local swaps, fixed gendered 'ajudado', 'necessário' |
 | 40 | 28 | m19 swords and wands; earlier-run drafts plus 8 by a helper, all read by the lead; fixed gendered 'seja honesto', 'de professor', 'despercebido' |
 | 41 | 28 | m20 cups and pents; written by the lead, read by a helper; fixed reader-gendered plurals and roles, cut overused chamado |
+| 42 | 28 | m20 swords and wands; written by a helper, read by another helper; reverted localised months, fixed two calques |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
