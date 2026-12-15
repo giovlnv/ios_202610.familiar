@@ -185,6 +185,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 27 | 28 | m13 (Death) with Cups and Pentacles; written by the lead, read by a helper |
 | 28 | 28 | m13 (Death) with Swords and Wands; written by a helper, read by the lead |
 | 29 | 28 | m14 (Temperance) with Cups and Pentacles; written by the lead, read by a helper |
+| 30 | 28 | m14 swords and wands; lead read varied "Nem X nem Y" reversal openers |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
