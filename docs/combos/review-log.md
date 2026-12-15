@@ -177,6 +177,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 19 | 28 | m09 (Hermit) with Cups and Pentacles; Cups 1-8 written in an earlier run, the rest by the lead; all read by a helper |
 | 20 | 28 | m09 (Hermit) with Swords and Wands; written by a helper, read by the lead |
 | 21 | 28 | m10 (Wheel of Fortune) with Cups and Pentacles; written by the lead, read by a helper |
+| 22 | 28 | m10 (Wheel of Fortune) with Swords and Wands; written by a helper, read by the lead |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
