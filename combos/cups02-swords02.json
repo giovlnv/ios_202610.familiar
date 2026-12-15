@@ -10,7 +10,8 @@
       "first": "cups02",
       "second": "swords02",
       "title": {
-        "en": "Two people at a standstill"
+        "en": "Two people at a standstill",
+        "pt": "Duas pessoas num impasse"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Avoiding a choice",
           "Holding back",
           "Breaking the stalemate"
+        ],
+        "pt": [
+          "Um vínculo travado",
+          "Evitar uma escolha",
+          "Segurar-se",
+          "Quebrar o impasse"
         ]
       },
       "summary": {
-        "en": "For three months neither you nor your partner has been able to decide whether to move abroad for their job offer in Toronto. Every conversation ends in silence, each of you waiting for the other to choose. The bond is strong, but it has frozen around a decision neither will make."
+        "en": "For three months neither you nor your partner has been able to decide whether to move abroad for their job offer in Toronto. Every conversation ends in silence, each of you waiting for the other to choose. The bond is strong, but it has frozen around a decision neither will make.",
+        "pt": "Há três meses nem você nem a pessoa com quem vive conseguem decidir se vão se mudar por causa da proposta de emprego dela em Toronto. Toda conversa termina em silêncio, cada lado esperando que o outro escolha. O vínculo é forte, mas congelou em torno de uma decisão que nenhum lado quer tomar."
       },
       "negative": {
-        "en": "Avoiding a decision together can be as damaging as choosing badly. If the deadline passes while you both wait, resentment will fill the space."
+        "en": "Avoiding a decision together can be as damaging as choosing badly. If the deadline passes while you both wait, resentment will fill the space.",
+        "pt": "Evitar uma decisão a dois pode fazer tanto estrago quanto escolher mal. Se o prazo passar enquanto cada lado espera, o ressentimento vai ocupar o espaço."
       },
       "advice": {
-        "en": "Each write down what you want, without trying to protect the other, and read the lists together."
+        "en": "Each write down what you want, without trying to protect the other, and read the lists together.",
+        "pt": "Que cada pessoa escreva o que quer, sem tentar proteger a outra, e leiam as listas a dois."
       },
       "reversed": {
         "first": {
-          "en": "The silence hides a fear that whoever gives way will lose for good. Name the fear out loud."
+          "en": "The silence hides a fear that whoever gives way will lose for good. Name the fear out loud.",
+          "pt": "O silêncio esconde o medo de que quem ceder perca para sempre. Diga esse medo em voz alta."
         },
         "second": {
-          "en": "The stalemate breaks suddenly when the job offer is withdrawn. Talk about what you both felt when it happened."
+          "en": "The stalemate breaks suddenly when the job offer is withdrawn. Talk about what you both felt when it happened.",
+          "pt": "O impasse se rompe de repente quando a proposta de emprego é retirada. Conversem sobre o que cada lado sentiu quando isso aconteceu."
         },
         "both": {
-          "en": "The silence continues and the bond cools. Ask a friend you both trust to sit with you while you talk."
+          "en": "The silence continues and the bond cools. Ask a friend you both trust to sit with you while you talk.",
+          "pt": "O silêncio continua e o vínculo esfria. Peçam a uma pessoa da confiança dos dois lados que esteja presente enquanto vocês conversam."
         }
       },
       "jungian": {
-        "en": "Deadlock in a relationship is often two people protecting themselves from loss. Holding the tension of opposites can lead to a third way that neither had imagined, but only if both are honest about what they want. Silence does not hold tension; it avoids it."
+        "en": "Deadlock in a relationship is often two people protecting themselves from loss. Holding the tension of opposites can lead to a third way that neither had imagined, but only if both are honest about what they want. Silence does not hold tension; it avoids it.",
+        "pt": "Um impasse numa relação costuma ser duas pessoas se protegendo de uma perda. Sustentar a tensão dos opostos pode levar a um terceiro caminho que nenhum lado tinha imaginado, mas só se cada pessoa for honesta sobre o que quer. O silêncio não sustenta a tensão; foge dela."
       }
     },
     {
       "first": "swords02",
       "second": "cups02",
       "title": {
-        "en": "From a closed heart, an opening"
+        "en": "From a closed heart, an opening",
+        "pt": "De um coração fechado, uma abertura"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A gentle approach",
           "Lowering defences",
           "A bond begins"
+        ],
+        "pt": [
+          "Sentimentos protegidos",
+          "Uma aproximação delicada",
+          "Baixar as defesas",
+          "Um vínculo começa"
         ]
       },
       "summary": {
-        "en": "Since your last relationship ended badly, you have kept everyone at arm's length, friendly but closed. A colleague on the night shift at the taxi firm's switchboard starts sharing their sandwiches with you, asking nothing in return, and over the winter you find yourself telling them about your life."
+        "en": "Since your last relationship ended badly, you have kept everyone at arm's length, friendly but closed. A colleague on the night shift at the taxi firm's switchboard starts sharing their sandwiches with you, asking nothing in return, and over the winter you find yourself telling them about your life.",
+        "pt": "Desde que o seu último relacionamento terminou mal, você mantém todo mundo a um braço de distância, com simpatia mas sem abertura. Alguém do turno da noite na central de rádio-táxi começa a dividir os sanduíches com você sem pedir nada em troca, e ao longo do inverno você se pega contando a essa pessoa sobre a sua vida."
       },
       "negative": {
-        "en": "A guarded heart can open too quickly once it starts. If you pour everything out at once, you may feel exposed and retreat again."
+        "en": "A guarded heart can open too quickly once it starts. If you pour everything out at once, you may feel exposed and retreat again.",
+        "pt": "Um coração protegido pode se abrir rápido demais quando começa. Se você despeja tudo de uma vez, a sensação de exposição pode fazer você recuar de novo."
       },
       "advice": {
-        "en": "Share a little more each week, at a pace that feels safe."
+        "en": "Share a little more each week, at a pace that feels safe.",
+        "pt": "Divida um pouco mais a cada semana, num ritmo que pareça seguro."
       },
       "reversed": {
         "first": {
-          "en": "Your guard is deeper than you thought, and every kindness feels suspicious. Notice that and give the colleague a chance."
+          "en": "Your guard is deeper than you thought, and every kindness feels suspicious. Notice that and give the colleague a chance.",
+          "pt": "A sua guarda é mais funda do que você pensava, e toda gentileza parece suspeita. Repare nisso e dê uma chance a essa pessoa."
         },
         "second": {
-          "en": "The sandwiches and the talk are warm, but you cannot tell what they mean to your colleague. Let it stay friendship for now."
+          "en": "The sandwiches and the talk are warm, but you cannot tell what they mean to your colleague. Let it stay friendship for now.",
+          "pt": "Os sanduíches e a conversa são calorosos, mas você não sabe o que significam para a outra pessoa. Por enquanto, deixe que seja amizade."
         },
         "both": {
-          "en": "You close up again and the sandwiches stop. Bring something to share on your next shift."
+          "en": "You close up again and the sandwiches stop. Bring something to share on your next shift.",
+          "pt": "Você se fecha de novo e os sanduíches param. Leve algo para dividir no seu próximo turno."
         }
       },
       "jungian": {
-        "en": "Defences protect a wounded heart, but they also keep love out. A gentle, undemanding companion can be the key that loosens them. The psyche often heals in relationships where nothing is asked, because only then does the guard feel safe enough to drop. What you tell them over the sandwiches is a rehearsal for trusting again."
+        "en": "Defences protect a wounded heart, but they also keep love out. A gentle, undemanding companion can be the key that loosens them. The psyche often heals in relationships where nothing is asked, because only then does the guard feel safe enough to drop. What you tell them over the sandwiches is a rehearsal for trusting again.",
+        "pt": "As defesas protegem um coração ferido, mas também mantêm o amor do lado de fora. Uma companhia delicada e sem exigências pode ser a chave que as afrouxa. A psique muitas vezes se cura em relações em que nada é pedido, porque só então baixar a guarda parece seguro. O que você conta entre um sanduíche e outro é um ensaio para voltar a confiar."
       }
     }
   ]
