@@ -188,6 +188,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 30 | 28 | m14 swords and wands; lead read varied "Nem X nem Y" reversal openers |
 | 31 | 28 | m15 cups and pents; review cut pet words (fissura, corrente, puxão, amarra) and gendered "ser necessário" |
 | 32 | 28 | m15 swords and wands; lead read fixed one gendered adjective (farto) |
+| 34 | 28 | m16 swords and wands; lead read accepted, helper renamed one title that duplicated an m10 title |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
