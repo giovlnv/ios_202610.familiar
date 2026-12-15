@@ -187,6 +187,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 29 | 28 | m14 (Temperance) with Cups and Pentacles; written by the lead, read by a helper |
 | 30 | 28 | m14 swords and wands; lead read varied "Nem X nem Y" reversal openers |
 | 31 | 28 | m15 cups and pents; review cut pet words (fissura, corrente, puxão, amarra) and gendered "ser necessário" |
+| 32 | 28 | m15 swords and wands; lead read fixed one gendered adjective (farto) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 

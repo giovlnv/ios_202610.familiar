@@ -10,7 +10,8 @@
       "first": "m15",
       "second": "swords05",
       "title": {
-        "en": "Winning what you crave"
+        "en": "Winning what you crave",
+        "pt": "Vencer o que se deseja"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A fight that feeds the need",
           "Victory with few friends",
           "Being right at any cost"
+        ],
+        "pt": [
+          "O rancor por cima do muro",
+          "Uma briga que alimenta a necessidade",
+          "Vitória com poucos amigos",
+          "Ter razão a qualquer preço"
         ]
       },
       "summary": {
-        "en": "A hunger for control or for being right has been feeding on you: a grudge against a neighbour, a rivalry with a sister over your late father's house. It drives you into a fight you win: the boundary dispute, the bigger share, the last word. You walk away holding the prize and very few friends."
+        "en": "A hunger for control or for being right has been feeding on you: a grudge against a neighbour, a rivalry with a sister over your late father's house. It drives you into a fight you win: the boundary dispute, the bigger share, the last word. You walk away holding the prize and very few friends.",
+        "pt": "Uma fome de controle ou de ter razão vem se alimentando de você: um rancor contra um vizinho, uma rivalidade com uma irmã pela casa do seu falecido pai. Ela empurra você para uma briga que você ganha: a disputa pela divisa, a parte maior, a última palavra. Você sai com o prêmio na mão e pouquíssimos amigos."
       },
       "negative": {
-        "en": "The win becomes the next fix. You start looking for fights, because beating someone is the only time the old hunger goes quiet."
+        "en": "The win becomes the next fix. You start looking for fights, because beating someone is the only time the old hunger goes quiet.",
+        "pt": "A vitória vira a próxima dose. Você começa a procurar briga, porque derrotar alguém é o único momento em que a velha fome se cala."
       },
       "advice": {
-        "en": "Ask what the victory actually gives you. Offer the other side something, even small, before the bitterness sets."
+        "en": "Ask what the victory actually gives you. Offer the other side something, even small, before the bitterness sets.",
+        "pt": "Pergunte o que a vitória de fato dá a você. Ofereça algo ao outro lado, mesmo pequeno, antes que a amargura endureça."
       },
       "reversed": {
         "first": {
-          "en": "The obsession has faded, yet you still fight out of habit. Without the hunger behind it, the conflict loses its point, and stepping back gets easier."
+          "en": "The obsession has faded, yet you still fight out of habit. Without the hunger behind it, the conflict loses its point, and stepping back gets easier.",
+          "pt": "A obsessão esmoreceu, mas você ainda briga por hábito. Sem a fome por trás, o conflito perde o sentido, e recuar fica mais fácil."
         },
         "second": {
-          "en": "The conflict is over but you keep replaying it, who said what and what you should have said. The grudge lives on in your head long after the fight."
+          "en": "The conflict is over but you keep replaying it, who said what and what you should have said. The grudge lives on in your head long after the fight.",
+          "pt": "O conflito passou, mas você continua repassando tudo, quem disse o quê e o que você deveria ter dito. O rancor sobrevive na sua cabeça muito depois da briga."
         },
         "both": {
-          "en": "The grudge and the hunger behind it both go underground: polite nods over the fence, resentment inside. A short, honest conversation would do more than another year of cold silence."
+          "en": "The grudge and the hunger behind it both go underground: polite nods over the fence, resentment inside. A short, honest conversation would do more than another year of cold silence.",
+          "pt": "O rancor e a fome por trás dele vão para debaixo da terra: acenos educados por cima do muro, ressentimento por dentro. Uma conversa curta e honesta faria mais do que outro ano de silêncio frio."
         }
       },
       "jungian": {
-        "en": "Projecting the shadow means seeing your own unwanted traits in an enemy. The neighbour or sister becomes the greedy, petty one, which lets you fight them instead of the greed in yourself. You may win the fight and still be left alone with the very trait you were fighting."
+        "en": "Projecting the shadow means seeing your own unwanted traits in an enemy. The neighbour or sister becomes the greedy, petty one, which lets you fight them instead of the greed in yourself. You may win the fight and still be left alone with the very trait you were fighting.",
+        "pt": "Projetar a sombra significa ver os próprios traços indesejados num inimigo. O vizinho ou a irmã vira o ganancioso, o mesquinho, e isso permite brigar com eles em vez de brigar com a ganância em si. A briga pode ser vencida e ainda deixar você frente a frente com o mesmo traço que combatia."
       }
     },
     {
       "first": "swords05",
       "second": "m15",
       "title": {
-        "en": "Nursing the defeat"
+        "en": "Nursing the defeat",
+        "pt": "Acalentando a derrota"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Grievance as comfort",
           "Rereading old messages",
           "Losing, then clinging"
+        ],
+        "pt": [
+          "A briga que não termina",
+          "A mágoa como consolo",
+          "Reler mensagens antigas",
+          "Perder e depois se agarrar"
         ]
       },
       "summary": {
-        "en": "You lost a fight that mattered: a dispute with your boss that ended in redundancy, a family row that ended in silence. The humiliation does not leave, so you start to soothe it with online arguments late at night, a drink before calling home, rereading the old messages. Defeat turns into a habit of nursing it."
+        "en": "You lost a fight that mattered: a dispute with your boss that ended in redundancy, a family row that ended in silence. The humiliation does not leave, so you start to soothe it with online arguments late at night, a drink before calling home, rereading the old messages. Defeat turns into a habit of nursing it.",
+        "pt": "Você perdeu uma briga que importava: um embate com o chefe que acabou em demissão, uma discussão de família que acabou em silêncio. A humilhação não vai embora, então você começa a aliviá-la com discussões na internet tarde da noite, uma bebida antes de ligar para casa, a releitura das mensagens antigas. A derrota vira o hábito de ficar cuidando dela."
       },
       "negative": {
-        "en": "Bitterness becomes the comfort. You get attached to the story of how you were wronged and refuse anything that would loosen it."
+        "en": "Bitterness becomes the comfort. You get attached to the story of how you were wronged and refuse anything that would loosen it.",
+        "pt": "A amargura vira consolo. Você se apega à história da injustiça sofrida e recusa tudo o que a afrouxaria."
       },
       "advice": {
-        "en": "Write down what the defeat taught you in three lines. Then delete the old messages or put them out of reach."
+        "en": "Write down what the defeat taught you in three lines. Then delete the old messages or put them out of reach.",
+        "pt": "Escreva em três linhas o que a derrota ensinou. Depois apague as mensagens antigas ou ponha-as fora de alcance."
       },
       "reversed": {
         "first": {
-          "en": "The fight is past and you have started to make peace with it, yet the coping habit stayed behind. Drop the habit now that the wound no longer needs it."
+          "en": "The fight is past and you have started to make peace with it, yet the coping habit stayed behind. Drop the habit now that the wound no longer needs it.",
+          "pt": "A briga ficou para trás e você começou a fazer as pazes com ela, mas o hábito de consolo ficou. Largue o hábito agora que a ferida já não precisa dele."
         },
         "second": {
-          "en": "The grievance asks to be nursed, but it does not take hold. You notice the late-night arguments starting and close the laptop sooner."
+          "en": "The grievance asks to be nursed, but it does not take hold. You notice the late-night arguments starting and close the laptop sooner.",
+          "pt": "A mágoa pede colo, mas não pega. Você percebe as discussões noturnas começando e fecha o notebook mais cedo."
         },
         "both": {
-          "en": "The defeat is unspoken and the coping is secret, so the hurt goes stale. Telling one person the whole story, without polishing it, lets it finally be over."
+          "en": "The defeat is unspoken and the coping is secret, so the hurt goes stale. Telling one person the whole story, without polishing it, lets it finally be over.",
+          "pt": "A derrota não é dita e o consolo é secreto, então a dor fica rançosa. Contar a história inteira a uma pessoa, sem enfeitar, deixa que ela enfim se encerre."
         }
       },
       "jungian": {
-        "en": "A complex is a knot of feeling around an old wound that switches on whenever it is touched. A public defeat can tie one, and soothing it with a habit keeps it tight. The gift is honest knowledge of where you are hurt. The shadow is building your identity around the loss and quietly needing it to stay."
+        "en": "A complex is a knot of feeling around an old wound that switches on whenever it is touched. A public defeat can tie one, and soothing it with a habit keeps it tight. The gift is honest knowledge of where you are hurt. The shadow is building your identity around the loss and quietly needing it to stay.",
+        "pt": "Um complexo é um nó de sentimento em torno de uma ferida antiga que se acende sempre que é tocado. Uma derrota pública pode atar um, e aliviá-lo com um hábito o mantém apertado. O dom é saber com honestidade onde dói. A sombra é construir a identidade em torno da perda e, em silêncio, precisar que ela fique."
       }
     }
   ]
