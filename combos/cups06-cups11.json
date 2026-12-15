@@ -10,7 +10,8 @@
       "first": "cups06",
       "second": "cups11",
       "title": {
-        "en": "Letter from an old pen pal"
+        "en": "Letter from an old pen pal",
+        "pt": "Carta de um velho correspondente"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Tender news",
           "Imagination reawakened",
           "Writing back"
+        ],
+        "pt": [
+          "Uma mensagem do passado",
+          "Notícias ternas",
+          "A imaginação desperta de novo",
+          "Responder"
         ]
       },
       "summary": {
-        "en": "An envelope arrives with handwriting you know instantly: your pen pal from school has found your address after twenty years. Reading about their life, you start remembering the drawings you used to send, and that night you sketch for the first time in a decade."
+        "en": "An envelope arrives with handwriting you know instantly: your pen pal from school has found your address after twenty years. Reading about their life, you start remembering the drawings you used to send, and that night you sketch for the first time in a decade.",
+        "pt": "Chega um envelope com uma letra que você reconhece na hora: a pessoa com quem você trocava cartas na escola encontrou o seu endereço depois de vinte anos. Lendo sobre a vida dela, você começa a se lembrar dos desenhos que mandava, e naquela noite você rabisca pela primeira vez em uma década."
       },
       "negative": {
-        "en": "A sweet message can set off fantasies about a friendship that no longer exists. One letter is not enough to build a whole story on."
+        "en": "A sweet message can set off fantasies about a friendship that no longer exists. One letter is not enough to build a whole story on.",
+        "pt": "Uma mensagem doce pode disparar fantasias sobre uma amizade que já não existe. Uma carta só não basta para construir uma história inteira."
       },
       "advice": {
-        "en": "Write back honestly about who you are now and include a small drawing, without expecting the old closeness straight away."
+        "en": "Write back honestly about who you are now and include a small drawing, without expecting the old closeness straight away.",
+        "pt": "Responda com honestidade sobre quem você é hoje e mande junto um pequeno desenho, sem esperar a velha proximidade logo de cara."
       },
       "reversed": {
         "first": {
-          "en": "The past it stirs up is uncomfortable, and you hesitate to answer. A short reply is enough; you do not have to reopen everything."
+          "en": "The past it stirs up is uncomfortable, and you hesitate to answer. A short reply is enough; you do not have to reopen everything.",
+          "pt": "O passado que a carta remexe é desconfortável, e você hesita em responder. Uma resposta curta basta; você não precisa reabrir tudo."
         },
         "second": {
-          "en": "You feel the urge to reply and to draw, then let both slide. Put the letter on your desk where you will see it each morning."
+          "en": "You feel the urge to reply and to draw, then let both slide. Put the letter on your desk where you will see it each morning.",
+          "pt": "Você sente vontade de responder e de desenhar, e depois deixa as duas coisas escaparem. Ponha a carta na sua mesa, onde você a veja toda manhã."
         },
         "both": {
-          "en": "The envelope stays unopened on the shelf, half wanted and half feared. Open it on a quiet evening when nothing else is pressing."
+          "en": "The envelope stays unopened on the shelf, half wanted and half feared. Open it on a quiet evening when nothing else is pressing.",
+          "pt": "O envelope fica fechado na estante, meio desejado e meio temido. Abra numa noite tranquila, quando nada mais estiver apertando."
         }
       },
       "jungian": {
-        "en": "Images that rise unbidden can be met on purpose, which is called active imagination: you let the picture speak and you answer it. A message from childhood can open that door. You draw whatever comes up without deciding yet what it means, and let the conversation with your younger self continue on paper."
+        "en": "Images that rise unbidden can be met on purpose, which is called active imagination: you let the picture speak and you answer it. A message from childhood can open that door. You draw whatever comes up without deciding yet what it means, and let the conversation with your younger self continue on paper.",
+        "pt": "Imagens que surgem sem ser chamadas podem ser recebidas de propósito, o que se chama imaginação ativa: você deixa a imagem falar e responde a ela. Uma mensagem da infância pode abrir essa porta. Você desenha o que vier sem decidir ainda o que significa, e deixa a conversa com a sua versão mais nova continuar no papel."
       }
     },
     {
       "first": "cups11",
       "second": "cups06",
       "title": {
-        "en": "News that sends you back"
+        "en": "News that sends you back",
+        "pt": "Uma notícia que leva você de volta"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Sensitivity to the past",
           "Farewell to a school",
           "Tender curiosity"
+        ],
+        "pt": [
+          "Uma mensagem pequena desperta memórias",
+          "Sensibilidade ao passado",
+          "Despedida de uma escola",
+          "Uma curiosidade terna"
         ]
       },
       "summary": {
-        "en": "A text from the village group says your old primary school will close in the summer. The news is minor, yet all day you feel soft and strange, and you end up signing up for the farewell open day to walk the corridors where you learnt to read."
+        "en": "A text from the village group says your old primary school will close in the summer. The news is minor, yet all day you feel soft and strange, and you end up signing up for the farewell open day to walk the corridors where you learnt to read.",
+        "pt": "Uma mensagem no grupo do bairro avisa que a sua antiga escola primária vai fechar no meio do ano. A notícia é pequena, mas o dia inteiro você carrega uma ternura estranha, e acaba se inscrevendo na visita de despedida para andar pelos corredores onde aprendeu a ler."
       },
       "negative": {
-        "en": "A light piece of news can tip you into sentiment out of all proportion. If you only mourn the building, you miss what the memories are saying about now."
+        "en": "A light piece of news can tip you into sentiment out of all proportion. If you only mourn the building, you miss what the memories are saying about now.",
+        "pt": "Uma notícia leve pode empurrar você para um sentimentalismo fora de qualquer proporção. Se você só chora o prédio, perde o que as memórias estão dizendo sobre o agora."
       },
       "advice": {
-        "en": "Go to the open day, notice which room moves you most, and ask what you were learning there that you still need."
+        "en": "Go to the open day, notice which room moves you most, and ask what you were learning there that you still need.",
+        "pt": "Vá à visita, repare em qual sala mais comove você, e pergunte o que você estava aprendendo ali de que ainda precisa."
       },
       "reversed": {
         "first": {
-          "en": "You brush the news off as silly and refuse to feel anything. The feeling will find another way in, so let it come now."
+          "en": "You brush the news off as silly and refuse to feel anything. The feeling will find another way in, so let it come now.",
+          "pt": "Você descarta a notícia como bobagem e se recusa a sentir qualquer coisa. O sentimento vai achar outra porta, então deixe que ele venha agora."
         },
         "second": {
-          "en": "The visit turns into wallowing, and you come home low. Balance it by calling one friend from those years and laughing together."
+          "en": "The visit turns into wallowing, and you come home low. Balance it by calling one friend from those years and laughing together.",
+          "pt": "A visita vira um mergulho na melancolia, e você volta para casa no desânimo. Equilibre ligando para alguém daqueles anos e rindo em boa companhia."
         },
         "both": {
-          "en": "You mean to go and keep forgetting the date. Put it in the calendar today, or write down three memories of the place instead."
+          "en": "You mean to go and keep forgetting the date. Put it in the calendar today, or write down three memories of the place instead.",
+          "pt": "Você pretende ir e continua esquecendo a data. Ponha na agenda hoje, ou, em vez disso, escreva três memórias do lugar."
         }
       },
       "jungian": {
-        "en": "A complex, a charged knot of memory and feeling, is constellated when an outer event touches it and it suddenly fills the room. A small piece of news can constellate the whole of childhood. Rather than being swept along, you name what has been touched: safety, learning, being known by a small world. Once named, it becomes something you can carry forward."
+        "en": "A complex, a charged knot of memory and feeling, is constellated when an outer event touches it and it suddenly fills the room. A small piece of news can constellate the whole of childhood. Rather than being swept along, you name what has been touched: safety, learning, being known by a small world. Once named, it becomes something you can carry forward.",
+        "pt": "Um complexo, um nó carregado de memória e sentimento, é constelado quando um acontecimento de fora o toca e de repente ele enche a sala. Uma notícia pequena pode constelar a infância inteira. Em vez de se deixar arrastar, você dá nome ao que foi tocado: segurança, aprendizado, um mundo pequeno onde todos conheciam você. Uma vez nomeado, vira algo que você pode levar adiante."
       }
     }
   ]

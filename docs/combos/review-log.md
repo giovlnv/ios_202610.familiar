@@ -210,6 +210,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 52 | 19 | cups04 + pents10-14, swords; review fixed 'apagamento' for flatness (now desânimo/apatia), a few gendered agreements, calques |
 | 53 | 18 | cups05 + cups06-14, pents01-09; review fixed gendered agreement via group plurals, grammar slips, a few unnatural phrasings |
 | 54 | 19 | cups05 + pents10-14, swords; lead's review read found the helper's drafts clean, fixed a calque (se achatam), quote marks and one stiff Jungian line |
+| 55 | 17 | cups06 + cups07-14, pents01-09; review fixed reader-inclusive masculine plurals, one keyword meaning, one repetition |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
