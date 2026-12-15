@@ -238,6 +238,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 80 | 13 | swords01 with pents02-14 (helper-written, lead reviewed); review found nothing to change; the helper moved UK institutions to Brazilian ones (prefeitura, núcleo de assistência jurídica) and kept unnamed partners, tutors and flatmates neutral |
 | 81 | 12 | swords02 with swords03-14 (lead-written, helper reviewed); review fixed mostly reader-inclusive plurals (juntos, os dois, prontos), a repeated 'o seu par' for unspecified partners, a role noun for the reader and the trickster gloss |
 | 82 | 13 | swords02 with pents02-14 (helper-written, lead reviewed); review found nothing to change; the helper wrote unspecified co-parents, partners and a teenager without gender and caught a repeated title against m19-pents09 |
+| 85 | 10 | swords04 with swords05-14 (lead-written, helper reviewed); review fixed mostly 'o seu par' for partners the English leaves ungendered, 'juntos' including the reader, a role noun and a pronoun for the reader, and 'early nights' read as short nights |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
