@@ -10,7 +10,8 @@
       "first": "swords03",
       "second": "pents06",
       "title": {
-        "en": "Money sent instead of words"
+        "en": "Money sent instead of words",
+        "pt": "Dinheiro no lugar das palavras"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Monthly transfers",
           "Giving from a distance",
           "Generosity as a shield"
+        ],
+        "pt": [
+          "Uma briga com seu filho",
+          "Transferências mensais",
+          "Dar de longe",
+          "A generosidade como escudo"
         ]
       },
       "summary": {
-        "en": "After a painful row with your adult son about his decision to drop out of university, you stop calling but start transferring two hundred pounds a month to his account. He thanks you by text, and you tell yourself the relationship is fine. Underneath, the money has replaced the conversation you are both avoiding."
+        "en": "After a painful row with your adult son about his decision to drop out of university, you stop calling but start transferring two hundred pounds a month to his account. He thanks you by text, and you tell yourself the relationship is fine. Underneath, the money has replaced the conversation you are both avoiding.",
+        "pt": "Depois de uma briga dolorosa com seu filho adulto sobre a decisão dele de largar a faculdade, você para de ligar, mas começa a transferir mil reais por mês para a conta dele. Ele agradece por mensagem, e você se convence de que a relação vai bem. Por baixo, o dinheiro tomou o lugar da conversa que você e ele vêm evitando."
       },
       "negative": {
-        "en": "Giving to avoid a hurt keeps you on top and him in your debt, and neither of you heals. The transfers start to feel like a quiet way of staying in control."
+        "en": "Giving to avoid a hurt keeps you on top and him in your debt, and neither of you heals. The transfers start to feel like a quiet way of staying in control.",
+        "pt": "Dar para fugir de uma dor mantém você por cima e ele em dívida, e ninguém se cura. As transferências começam a parecer um jeito silencioso de manter o controle."
       },
       "advice": {
-        "en": "Keep the transfer if it helps him, but phone him on Sunday and ask how he is, without mentioning university."
+        "en": "Keep the transfer if it helps him, but phone him on Sunday and ask how he is, without mentioning university.",
+        "pt": "Mantenha a transferência se ela ajuda, mas ligue para ele no domingo e pergunte como ele está, sem falar da faculdade."
       },
       "reversed": {
         "first": {
-          "en": "The row never fully happened, so you give without knowing why you feel uneasy. Tell him, gently, what you really thought of his decision."
+          "en": "The row never fully happened, so you give without knowing why you feel uneasy. Tell him, gently, what you really thought of his decision.",
+          "pt": "A briga nunca aconteceu por inteiro, então você dá sem entender de onde vem o incômodo. Diga a ele, com delicadeza, o que você pensou de verdade sobre a decisão."
         },
         "second": {
-          "en": "You stop the transfers suddenly as a punishment, and the hurt spreads. Restore them or explain clearly why you stopped."
+          "en": "You stop the transfers suddenly as a punishment, and the hurt spreads. Restore them or explain clearly why you stopped.",
+          "pt": "Você corta as transferências de repente, como castigo, e a mágoa se espalha. Retome-as ou explique com clareza por que parou."
         },
         "both": {
-          "en": "No money and no words go to him now, and the distance grows without either of you choosing it. A short visit with no agenda, and no envelope, is the place to start."
+          "en": "No money and no words go to him now, and the distance grows without either of you choosing it. A short visit with no agenda, and no envelope, is the place to start.",
+          "pt": "Agora nem dinheiro nem palavras chegam até ele, e a distância cresce sem que ninguém a escolha. Uma visita curta, sem pauta e sem envelope, é por onde começar."
         }
       },
       "jungian": {
-        "en": "Inflation is when the ego takes on a larger role than it can carry, here the role of the generous provider who never needs anything back. Sending money lets you feel big while the hurt of the row stays untouched. Coming down to size means calling as a parent who was also hurt, not as a benefactor."
+        "en": "Inflation is when the ego takes on a larger role than it can carry, here the role of the generous provider who never needs anything back. Sending money lets you feel big while the hurt of the row stays untouched. Coming down to size means calling as a parent who was also hurt, not as a benefactor.",
+        "pt": "Inflação do ego é quando ele assume um papel maior do que consegue sustentar, aqui o papel de quem dá com generosidade e nunca precisa de nada em troca. Mandar dinheiro deixa você se sentir grande enquanto a dor da briga fica intocada. Voltar ao tamanho real é ligar com a mágoa de quem criou esse filho, e não do alto de quem patrocina."
       }
     },
     {
       "first": "pents06",
       "second": "swords03",
       "title": {
-        "en": "Giving, then unthanked"
+        "en": "Giving, then unthanked",
+        "pt": "Dar e não ouvir obrigado"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Fixing for free",
           "Left out of the thanks",
           "Seeing why you give"
+        ],
+        "pt": [
+          "Sábados no café de reparos",
+          "Consertos de graça",
+          "Fora dos agradecimentos",
+          "Entender por que você dá"
         ]
       },
       "summary": {
-        "en": "For three years you have given your Saturdays to the repair café, mending lamps and toasters for anyone who comes. At the anniversary evening the coordinator thanks every volunteer by name except you. It is probably an oversight, but it stings badly, and the sting shows you how much of your giving was quietly asking to be seen."
+        "en": "For three years you have given your Saturdays to the repair café, mending lamps and toasters for anyone who comes. At the anniversary evening the coordinator thanks every volunteer by name except you. It is probably an oversight, but it stings badly, and the sting shows you how much of your giving was quietly asking to be seen.",
+        "pt": "Há três anos você dedica os sábados ao café de reparos, consertando abajures e torradeiras para quem aparecer. Na festa de aniversário do projeto, quem coordena agradece pelo nome cada pessoa que ajuda, menos você. Provavelmente foi um descuido, mas dói muito, e a dor mostra quanto do que você dava pedia, em silêncio, para ser visto."
       },
       "negative": {
-        "en": "Giving that waits for thanks turns to resentment when the thanks do not come. You risk dropping the work you love over one missed name."
+        "en": "Giving that waits for thanks turns to resentment when the thanks do not come. You risk dropping the work you love over one missed name.",
+        "pt": "Dar esperando agradecimento vira ressentimento quando o agradecimento não vem. Você pode largar o trabalho que ama por causa de um nome esquecido."
       },
       "advice": {
-        "en": "Tell the coordinator lightly that you felt missed, and go back next Saturday for the lamps, not for the thanks."
+        "en": "Tell the coordinator lightly that you felt missed, and go back next Saturday for the lamps, not for the thanks.",
+        "pt": "Diga a quem coordena, sem peso, que sentiu falta do seu nome, e volte no sábado pelos abajures, não pelo agradecimento."
       },
       "reversed": {
         "first": {
-          "en": "Your giving had already started to feel like duty, and the missed thanks only confirms a tiredness you ignored. Take a month off and come back if you want to."
+          "en": "Your giving had already started to feel like duty, and the missed thanks only confirms a tiredness you ignored. Take a month off and come back if you want to.",
+          "pt": "O que você dava já tinha começado a parecer obrigação, e o agradecimento que faltou só confirma um cansaço que você ignorou. Tire um mês de folga e volte se quiser."
         },
         "second": {
-          "en": "The hurt turns inward and you decide you are not valued anywhere. Ask a fellow volunteer what they see you bringing to the place."
+          "en": "The hurt turns inward and you decide you are not valued anywhere. Ask a fellow volunteer what they see you bringing to the place.",
+          "pt": "A mágoa se volta para dentro e você decide que ninguém dá valor a você em lugar nenhum. Pergunte a alguém da equipe o que, na visão dessa pessoa, você traz para o lugar."
         },
         "both": {
-          "en": "You stop going and do not say why, and the café loses its best lamp fixer without understanding. One honest message to the coordinator would clear it."
+          "en": "You stop going and do not say why, and the café loses its best lamp fixer without understanding. One honest message to the coordinator would clear it.",
+          "pt": "Você para de ir e não diz por quê, e o café perde quem melhor consertava abajures sem entender o motivo. Uma mensagem honesta a quem coordena resolveria isso."
         }
       },
       "jungian": {
-        "en": "The Self is the whole of you, including the needs the ego would rather not admit. Your giving was real, but the ego had tied it to recognition. The sting at the anniversary shows the Self asking for that need to be owned openly, so that you can give freely and also ask, plainly, to be valued."
+        "en": "The Self is the whole of you, including the needs the ego would rather not admit. Your giving was real, but the ego had tied it to recognition. The sting at the anniversary shows the Self asking for that need to be owned openly, so that you can give freely and also ask, plainly, to be valued.",
+        "pt": "O Self é você por inteiro, inclusive as necessidades que o ego preferiria não admitir. O que você dava era verdadeiro, mas o ego tinha amarrado isso ao reconhecimento. A dor na festa mostra o Self pedindo que essa necessidade seja assumida às claras, para que você possa dar com liberdade e também pedir, sem rodeios, que deem valor a você."
       }
     }
   ]
