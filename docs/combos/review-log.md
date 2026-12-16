@@ -291,6 +291,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 133 | 14 | wands09-cups01..14; lead drafted, helper reviewed: 5 fixes (broken sentences with dangling gerunds, one verb agreement, one meaning drift) |
 | 134 | 14 | wands09-pents01..14; lead drafted, helper reviewed: 30 fixes (masculine generics for mixed or unknown groups, Si-mesmo changed to Self, calques and stiff phrasing) |
 | 135 | 14 | wands09-swords01..14; lead drafted, helper reviewed: 9 fixes (pt.md form of the night sea journey, one reader-gendered word, a few stiff phrasings) |
+| 136 | 14 | wands09-wands10..14 and wands10-cups01..09; lead drafted, helper reviewed: 52 fixes (gendered words for the reader and masculine generics for unknown people, European forms such as senhorio and depósito for a rental deposit, a few word choices) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
