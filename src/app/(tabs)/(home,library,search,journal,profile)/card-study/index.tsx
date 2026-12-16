@@ -5,7 +5,7 @@ import { router } from 'expo-router';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { CARDS, cardName } from '../../../../decks';
 import { hasStudy, intro, lx, PAGES, rwsUri, studyCount } from '../../../../cardStudy';
-import { BookletCover } from '../../../../components/CardStudy';
+import { BookletHead } from '../../../../components/CardStudy';
 import { PhotosNote } from '../../../../components/PhotosNote';
 import { Page } from '../../../../components/settings-ui';
 import { c, F, themed } from '../../../../theme';
@@ -19,20 +19,13 @@ export default function Booklet() {
   return (
     <Page>
       <PhotosNote />
-      <View style={s.top}>
-        <BookletCover size={260} />
-        <Text style={s.title}>{lx(intro.title)}</Text>
-        <Text style={s.tag}>{lx(intro.tagline)}</Text>
-        <Text style={s.count}>{tr("{0} of 78 cards", { 0: studyCount() })}</Text>
-        <Pressable style={s.start} onPress={() => open(PAGES[0])}>
-          <Text style={s.startText}>{tr("Start reading")}</Text>
-        </Pressable>
-        {!!first && (
-          <Pressable onPress={() => open(first)}>
-            <Text style={s.link}>{tr("Go to the cards")}</Text>
-          </Pressable>
-        )}
-      </View>
+      <BookletHead
+        title={intro.title}
+        tagline={intro.tagline}
+        count={tr("{0} of 78 cards", { 0: studyCount() })}
+        onStart={() => open(PAGES[0])}
+        onCards={first ? () => open(first) : undefined}
+      />
 
       <Text accessibilityRole="header" style={s.h2}>{tr("Introduction")}</Text>
       {PAGES.map((p) => (
@@ -68,13 +61,6 @@ export default function Booklet() {
 }
 
 const s = themed(() => ({
-  top: { alignItems: 'center', gap: 4, marginBottom: 8 },
-  title: { color: c.text, fontFamily: F.heading, fontSize: 28, marginTop: 4 },
-  tag: { color: c.gold, fontFamily: F.headingItalic, fontSize: 17 },
-  count: { color: c.dim, fontSize: 13, marginTop: 4 },
-  start: { backgroundColor: c.gold, borderRadius: 12, paddingVertical: 12, paddingHorizontal: 28, marginTop: 12 },
-  startText: { color: c.bg, fontWeight: '700', fontSize: 17 },
-  link: { fontSize: 15, color: c.gold, fontWeight: '600', marginTop: 12 },
   h2: { color: c.text, fontSize: 22, marginTop: 24, marginBottom: 8, fontFamily: F.heading },
   small: { color: c.dim, fontSize: 13 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: c.panel, borderRadius: 12, padding: 12, marginBottom: 6 },
