@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m18",
+    "pents03"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents03",
+      "title": {
+        "en": "Fixing lamps at the library",
+        "pt": "Consertar luminárias na biblioteca"
+      },
+      "keywords": {
+        "en": [
+          "Hands that want work",
+          "The Saturday repair café",
+          "A mood finding a task",
+          "Learning from the electrician"
+        ],
+        "pt": [
+          "Mãos que querem trabalho",
+          "O café de reparos de sábado",
+          "Um humor que encontra uma tarefa",
+          "Aprender com o eletricista"
+        ]
+      },
+      "summary": {
+        "en": "A restless feeling has dogged you for months, as if your hands want something your desk job does not give. Following it, you turn up at the Saturday repair café in the library and find yourself fixing lamps beside a retired electrician. The vague longing finds a task and a team.",
+        "pt": "Uma inquietação persegue você há meses, como se as suas mãos quisessem algo que o trabalho de escritório não dá. Seguindo isso, você aparece no café de reparos de sábado na biblioteca e se vê consertando luminárias ao lado de um eletricista aposentado. O anseio vago encontra uma tarefa e uma equipe."
+      },
+      "negative": {
+        "en": "One good Saturday can be mistaken for a vocation, and you overcommit. Or you hang back as the helper and never let anyone see what you can do.",
+        "pt": "Um sábado bom pode ser confundido com vocação, e vem um compromisso grande demais. Ou você fica atrás, no papel de ajudante, e nunca deixa ninguém ver o que sabe fazer."
+      },
+      "advice": {
+        "en": "Go back next Saturday and ask the electrician to show you one thing properly. Tell him what you would like to learn.",
+        "pt": "Volte no próximo sábado e peça ao eletricista que mostre uma coisa direito. Diga a ele o que você gostaria de aprender."
+      },
+      "reversed": {
+        "first": {
+          "en": "The restlessness is ignored and you join out of duty, sorting screws. Ask for the work that actually draws you.",
+          "pt": "A inquietação é ignorada e você entra por obrigação, separando parafusos. Peça o trabalho que de fato atrai você."
+        },
+        "second": {
+          "en": "You follow the urge, but the team is awkward or the work dull at first. Give it three sessions before deciding.",
+          "pt": "Você segue o impulso, mas a equipe é estranha ou o trabalho é monótono no começo. Dê três sessões antes de decidir."
+        },
+        "both": {
+          "en": "The longing stays vague and the Saturdays stay empty. Look up one local workshop this evening and send them an email.",
+          "pt": "O anseio continua vago e os sábados continuam vazios. Procure hoje à noite uma oficina da sua região e mande um e-mail."
+        }
+      },
+      "jungian": {
+        "en": "Restless hands often point to sensation, the function of the body and of things, neglected in a life of screens. Its call arrives as a mood because it has no other voice. Real work alongside others gives it a form. Craft joins the inner life to the outer world through skill, which is why it settles what talking cannot.",
+        "pt": "Mãos inquietas muitas vezes apontam para a sensação, a função do corpo e das coisas, negligenciada numa vida de telas. O chamado dela chega como humor porque ela não tem outra voz. Um trabalho real ao lado de outras pessoas dá a ela uma forma. O ofício liga a vida interior ao mundo de fora pela habilidade, e é por isso que acalma o que a conversa não acalma."
+      }
+    },
+    {
+      "first": "pents03",
+      "second": "m18",
+      "title": {
+        "en": "Who wrote which section",
+        "pt": "Quem escreveu cada parte"
+      },
+      "keywords": {
+        "en": [
+          "A good term together",
+          "Rumours before the deadline",
+          "Shared work turning murky",
+          "Agreeing it in writing"
+        ],
+        "pt": [
+          "Um bom semestre juntos",
+          "Boatos antes do prazo",
+          "Um trabalho comum que fica turvo",
+          "Combinar por escrito"
+        ]
+      },
+      "summary": {
+        "en": "Your study group has worked well all term, sharing notes and splitting the dissertation reading. As the deadline nears, things go murky: one section looks copied from another, a rumour says someone complained to the tutor, and nobody is sure who wrote what. Good shared work slides into suspicion.",
+        "pt": "O seu grupo de estudos funcionou bem o semestre inteiro, dividindo anotações e a leitura para o trabalho de conclusão. Com o prazo chegando, as coisas turvam: uma parte parece copiada de outra, um boato diz que alguém reclamou com o orientador, e ninguém sabe ao certo quem escreveu o quê. Um bom trabalho em conjunto escorrega para a desconfiança."
+      },
+      "negative": {
+        "en": "Suspicion spreads fastest where nobody checks. Acting on a rumour, by cutting someone out or reporting them, can wreck a term's good work.",
+        "pt": "A desconfiança se espalha mais rápido onde ninguém confere. Agir sobre um boato, excluindo ou denunciando alguém, pode arruinar o bom trabalho de um semestre."
+      },
+      "advice": {
+        "en": "Call a short meeting and agree in writing who wrote which section. Take anything that worries you straight to the tutor.",
+        "pt": "Convoque uma reunião curta e combinem por escrito quem escreveu cada parte. Leve direto ao orientador qualquer coisa que preocupe você."
+      },
+      "reversed": {
+        "first": {
+          "en": "The teamwork was weaker than it looked, with one person carrying the rest, and the murk now exposes it. Name the imbalance kindly.",
+          "pt": "O trabalho em equipe era mais fraco do que parecia, com uma pessoa carregando as outras, e a turvação agora expõe isso. Dê nome ao desequilíbrio com gentileza."
+        },
+        "second": {
+          "en": "The group holds, and the doubts stay minor, a few crossed wires. Clear them up in a message before they grow.",
+          "pt": "O grupo se mantém, e as dúvidas continuam pequenas, alguns fios cruzados. Esclareça tudo numa mensagem antes que cresça."
+        },
+        "both": {
+          "en": "The group goes quiet and everyone works alone, suspicious and tired. Suggest one last session in the library and bring biscuits.",
+          "pt": "O grupo silencia e cada um trabalha por conta própria, entre a desconfiança e o cansaço. Sugira uma última sessão na biblioteca e leve biscoitos."
+        }
+      },
+      "jungian": {
+        "en": "People who work closely develop something like a shared unconscious, and a mood spreads through them quickly. Under deadline pressure each person's fear of being found lacking gets projected onto the others. The rumour is that projection made public. Checking facts together takes it back.",
+        "pt": "Pessoas que trabalham de perto desenvolvem algo como um inconsciente compartilhado, e um humor se espalha entre elas depressa. Sob a pressão do prazo, o medo de cada um de ser achado em falta é projetado nos outros. O boato é essa projeção tornada pública. Conferir os fatos juntos a recolhe."
+      }
+    }
+  ]
+}

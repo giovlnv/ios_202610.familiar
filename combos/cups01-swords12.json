@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "cups01",
+    "swords12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups01",
+      "second": "swords12",
+      "title": {
+        "en": "A heart that rushes in",
+        "pt": "Um coração que entra correndo"
+      },
+      "keywords": {
+        "en": [
+          "Sudden feeling",
+          "Charging ahead",
+          "Passion and haste",
+          "Slowing down"
+        ],
+        "pt": [
+          "Sentimento repentino",
+          "Avançar de cabeça",
+          "Paixão e pressa",
+          "Desacelerar"
+        ]
+      },
+      "summary": {
+        "en": "You meet someone at a conference in Berlin, and by the second evening you are already planning to move there. Your feeling is so strong that thinking it through feels unnecessary. You book a flat viewing on your phone at the airport.",
+        "pt": "Você conhece alguém numa conferência em Berlim e, na segunda noite, já está planejando se mudar para lá. O seu sentimento é tão forte que pensar com calma parece desnecessário. Você marca pelo celular a visita a um apartamento, ainda no aeroporto."
+      },
+      "negative": {
+        "en": "Charging ahead on a new feeling can lead you to make big decisions on very little information. If you move before you know each other, the relationship may not survive the reality.",
+        "pt": "Avançar de cabeça num sentimento novo pode levar você a tomar grandes decisões com pouquíssima informação. Se você se muda antes de vocês se conhecerem, a relação pode não sobreviver à realidade."
+      },
+      "advice": {
+        "en": "Plan three visits over the next few months before you decide anything about moving or jobs.",
+        "pt": "Planeje três visitas nos próximos meses antes de decidir qualquer coisa sobre mudança ou emprego."
+      },
+      "reversed": {
+        "first": {
+          "en": "The feeling is more excitement at a new city than love for a person. Let it calm before deciding.",
+          "pt": "O sentimento é mais empolgação com uma cidade nova do que amor por uma pessoa. Deixe que ele se acalme antes de decidir."
+        },
+        "second": {
+          "en": "You charge in, sign for the flat, and then panic and pull back hard. Find a middle path you can explain.",
+          "pt": "Você entra de cabeça, assina o contrato do apartamento, e então entra em pânico e recua com força. Encontre um meio-termo que você consiga explicar."
+        },
+        "both": {
+          "en": "The feeling and the haste both collapse into confusion. Give yourself a month without decisions.",
+          "pt": "O sentimento e a pressa desabam juntos numa confusão. Dê a si um mês sem decisões."
+        }
+      },
+      "jungian": {
+        "en": "Strong feeling can carry the ego along like a current. The force that rushes in may come from an archetype rather than from the person in front of you. Slowing down lets you see which is which, and keeps you from building a life on a single wave.",
+        "pt": "Um sentimento forte pode arrastar o ego como uma correnteza. A força que entra correndo pode vir de um arquétipo, e não da pessoa à sua frente. Desacelerar deixa você ver qual é qual, e impede que você construa uma vida em cima de uma única onda."
+      }
+    },
+    {
+      "first": "swords12",
+      "second": "cups01",
+      "title": {
+        "en": "Charging into a gentler heart",
+        "pt": "A pressa encontra um coração mais manso"
+      },
+      "keywords": {
+        "en": [
+          "Speed and drive",
+          "An unexpected feeling",
+          "Slowing down",
+          "Love interrupts"
+        ],
+        "pt": [
+          "Velocidade e garra",
+          "Um sentimento inesperado",
+          "Desacelerar",
+          "O amor interrompe"
+        ]
+      },
+      "summary": {
+        "en": "You are a sales director who runs everything at full speed, always on the move; on a work trip to Copenhagen you get stuck for two days by a rail strike and spend them wandering the city, eating pastries and watching boats. By the second evening you notice a gentleness in yourself you had forgotten was there.",
+        "pt": "Você dirige a área de vendas e faz tudo a toda velocidade, sempre em movimento; numa viagem de trabalho a Copenhague, uma greve de trens segura você por dois dias, e você os passa andando pela cidade, comendo doces e olhando os barcos. Na segunda noite você nota em si uma mansidão que tinha esquecido que existia."
+      },
+      "negative": {
+        "en": "The new feeling may make you want to escape your life entirely. If you treat a two-day pause as a revelation, you may make rash changes.",
+        "pt": "O sentimento novo pode dar vontade de fugir da sua vida por inteiro. Se você trata uma pausa de dois dias como uma revelação, pode fazer mudanças precipitadas."
+      },
+      "advice": {
+        "en": "Take one day a month at the same gentle pace at home, and see whether the feeling stays.",
+        "pt": "Tire um dia por mês no mesmo ritmo manso em casa, e veja se o sentimento fica."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your drive was partly a way of running from feeling. Notice what you have been avoiding by never stopping.",
+          "pt": "A sua garra era em parte um jeito de fugir do sentimento. Repare no que você vem evitando por nunca parar."
+        },
+        "second": {
+          "en": "The gentle feeling fades as soon as you are back at work. Protect a little of it.",
+          "pt": "O sentimento manso se apaga assim que você volta ao trabalho. Proteja um pouco dele."
+        },
+        "both": {
+          "en": "You rush back to the old pace and forget the pause. Write down what you felt in Copenhagen.",
+          "pt": "Você volta correndo ao ritmo antigo e esquece a pausa. Anote o que você sentiu em Copenhague."
+        }
+      },
+      "jungian": {
+        "en": "The psyche sometimes needs an outside interruption to show what the ego has been neglecting. A sudden pause can open the feeling function in someone who has lived by speed. Keeping a little of that slower pace afterwards, on purpose, lets the change last beyond the strike.",
+        "pt": "A psique às vezes precisa de uma interrupção de fora para mostrar o que o ego vem negligenciando. Uma pausa repentina pode abrir a função sentimento em quem vive de velocidade. Manter um pouco desse ritmo mais lento depois, de propósito, deixa a mudança durar além da greve."
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m00",
+    "swords10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "swords10",
+      "title": {
+        "en": "A reckless leap, a hard landing",
+        "pt": "Salto sem rede, queda dura"
+      },
+      "keywords": {
+        "en": [
+          "Trust without a net",
+          "Leap into a crash",
+          "Consequences of haste",
+          "An abrupt end"
+        ],
+        "pt": [
+          "Confiança sem rede de proteção",
+          "Salto que acaba em queda",
+          "Consequências da pressa",
+          "Um fim abrupto"
+        ]
+      },
+      "summary": {
+        "en": "You throw yourself into something with total trust, and it ends badly and fast. The business fails in its first season, the move leaves you stranded, the whirlwind romance collapses. The lightness of the beginning turns into a painful, final ending.",
+        "pt": "Você se joga em algo com confiança total, e tudo termina mal e rápido. O negócio quebra na primeira temporada, a mudança deixa você sem chão, o romance arrebatador desmorona. A leveza do começo vira um fim doloroso e definitivo."
+      },
+      "negative": {
+        "en": "You risk confusing courage with carelessness, and the next time either leaping just as blindly or never leaping again.",
+        "pt": "O perigo é confundir coragem com descuido e, da próxima vez, pular às cegas do mesmo jeito ou nunca mais pular."
+      },
+      "advice": {
+        "en": "Let the ending be an ending. Rest, get support, and write down what you would check before the next jump.",
+        "pt": "Deixe o fim ser um fim. Descanse, procure apoio e anote o que você verificaria antes do próximo salto."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hesitate, but the ending comes anyway. The delay only made the fall heavier; accept it and look after yourself.",
+          "pt": "Você hesita, mas o fim chega mesmo assim. A demora só deixou a queda mais pesada; aceite e cuide de si."
+        },
+        "second": {
+          "en": "You leap, and the crash is softened or put off. Use the reprieve to fix what is shaky before it falls apart.",
+          "pt": "Você salta, e o tombo vem amortecido ou adiado. Use a trégua para consertar o que está bambo antes que desabe."
+        },
+        "both": {
+          "en": "The start is blocked and the end is stalled, leaving you in limbo. Admit what is already over; it frees you to begin again.",
+          "pt": "O começo está travado e o fim não se completa, e tudo fica num limbo. Admita o que já acabou; isso libera você para recomeçar."
+        }
+      },
+      "jungian": {
+        "en": "The hero of myth often meets defeat early, and the defeat is part of the making. Jung saw collapse as the ego's chance to discover that it is not the whole personality. The gift is learning from a fall. The shadow is concluding that hope itself was the mistake.",
+        "pt": "O herói dos mitos, o arquétipo de quem parte e enfrenta provas, muitas vezes conhece a derrota cedo, e a derrota faz parte da sua formação. Jung via o colapso como a chance de o ego descobrir que não é a personalidade inteira. O dom é aprender com a queda. A sombra é concluir que o erro foi ter esperança."
+      }
+    },
+    {
+      "first": "swords10",
+      "second": "m00",
+      "title": {
+        "en": "Nothing left to lose",
+        "pt": "Nada mais a perder"
+      },
+      "keywords": {
+        "en": [
+          "Rock bottom becoming freedom",
+          "Relief after the crash",
+          "Starting from zero",
+          "A strange new lightness"
+        ],
+        "pt": [
+          "O fundo do poço vira liberdade",
+          "Alívio depois do tombo",
+          "Começar do zero",
+          "Uma leveza nova e estranha"
+        ]
+      },
+      "summary": {
+        "en": "The worst has happened: the job is gone, the relationship is over, the plan has failed. With nothing left to protect, the fear goes, and a strange lightness returns. You get up off the floor and try something new on instinct.",
+        "pt": "O pior já aconteceu: o emprego acabou, o relacionamento terminou, o plano fracassou. Sem nada para proteger, o medo vai embora e uma leveza estranha volta. Você se levanta do chão e tenta algo novo por instinto."
+      },
+      "negative": {
+        "en": "Exhaustion can masquerade as enlightenment. You risk rebounding into the next thing before healing and repeating the pattern.",
+        "pt": "O esgotamento pode se fantasiar de iluminação. Talvez você acabe pulando para a próxima coisa antes de se curar e repetindo o padrão."
+      },
+      "advice": {
+        "en": "Rest until the hurt is bearable, then take one small step towards something that feels alive.",
+        "pt": "Descanse até a dor ficar suportável e então dê um passo pequeno em direção a algo que pareça vivo."
+      },
+      "reversed": {
+        "first": {
+          "en": "The ending is less final than it looks, so the freedom is delayed. Let go of the last thread and see what is left.",
+          "pt": "O fim é menos definitivo do que parece, e a liberdade demora. Solte o último fio e veja o que sobra."
+        },
+        "second": {
+          "en": "The crash is over, but you start again timidly, carrying the fear of the fall. Let the new start be small and kind.",
+          "pt": "O tombo passou, mas você recomeça com timidez, carregando o medo da queda. Deixe o recomeço ser pequeno e gentil."
+        },
+        "both": {
+          "en": "You are not grieving the loss and not ready to begin. One honest look at what broke is what lets the light back in.",
+          "pt": "Você não vive o luto da perda e ainda não tem como começar. Um olhar honesto para o que quebrou é o que deixa a luz voltar."
+        }
+      },
+      "jungian": {
+        "en": "When the persona, the role that kept us safe, collapses, Jung saw a chance for the Self to appear. The beginner rises from the wreckage without the old baggage. The gift is a return to simple curiosity. The shadow is a manic cheerfulness that skips the grief.",
+        "pt": "Quando a persona, o papel que nos mantinha em segurança, desmorona, Jung via uma chance de o Self, o centro mais amplo da psique, aparecer. Quem recomeça se levanta dos escombros sem a bagagem antiga. O dom é a volta a uma curiosidade simples. A sombra é uma alegria eufórica que pula o luto."
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m00",
+    "pents02"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "pents02",
+      "title": {
+        "en": "A leap into the daily dance",
+        "pt": "Um salto na dança de todo dia"
+      },
+      "keywords": {
+        "en": [
+          "Starting with loose hands",
+          "Juggling from day one",
+          "Adapting on the move",
+          "Many jobs, one life"
+        ],
+        "pt": [
+          "Começar de mãos soltas",
+          "Malabarismo desde o primeiro dia",
+          "Adaptar-se em movimento",
+          "Muitos trabalhos, uma vida"
+        ]
+      },
+      "summary": {
+        "en": "You jump into something new with no fixed plan, and life immediately asks you to juggle. Two part-time jobs, a move with bills arriving from both addresses, a gig that changes shifts every week. You keep it going by staying light on your feet.",
+        "pt": "Você pula em algo novo sem plano fixo, e a vida logo pede malabarismo. Dois empregos de meio período, uma mudança com contas chegando nos dois endereços, um bico que muda de turno toda semana. Tudo se mantém de pé porque você anda com passos leves."
+      },
+      "negative": {
+        "en": "Constant movement can pass for progress. You risk spreading yourself across so many small tasks that nothing solid gets built.",
+        "pt": "Movimento constante pode se passar por progresso. Talvez você se espalhe por tantas tarefas pequenas que nada sólido chega a ser construído."
+      },
+      "advice": {
+        "en": "Pick the two things that matter most this month and let the rest wobble.",
+        "pt": "Escolha as duas coisas que mais importam este mês e deixe o resto balançar."
+      },
+      "reversed": {
+        "first": {
+          "en": "You hesitate to start, so the juggling begins before you have chosen anything. Commit to one plan and the balance gets easier.",
+          "pt": "Você hesita em começar, e o malabarismo começa antes de você escolher qualquer coisa. Comprometa-se com um plano e o equilíbrio fica mais fácil."
+        },
+        "second": {
+          "en": "You make the leap and the demands pile up faster than you can catch them. Ask for help or drop one ball on purpose before they all fall.",
+          "pt": "Você salta e as exigências se acumulam mais rápido do que você consegue pegar. Peça ajuda ou deixe cair uma bola de propósito antes que caiam todas."
+        },
+        "both": {
+          "en": "Nothing new starts, and the old balancing act wobbles on. Write down every commitment and cross out one you can live without.",
+          "pt": "Nada novo começa, e o velho número de equilibrismo segue bambo. Anote cada compromisso e risque um sem o qual você consegue viver."
+        }
+      },
+      "jungian": {
+        "en": "Adaptability is a gift of the trickster, the figure in myth who survives by quick wits and by changing shape. A beginner who juggles well has some of that agility and enjoys it. The shadow is never stopping long enough to ask what you are juggling for.",
+        "pt": "A adaptabilidade é um dom do trickster, a figura dos mitos que sobrevive pela esperteza e mudando de forma. Um principiante que equilibra bem tem um pouco dessa agilidade e se diverte com ela. A sombra é nunca parar o suficiente para perguntar para que serve todo esse malabarismo."
+      }
+    },
+    {
+      "first": "pents02",
+      "second": "m00",
+      "title": {
+        "en": "Dropping a ball, going free",
+        "pt": "Deixar uma bola cair e respirar"
+      },
+      "keywords": {
+        "en": [
+          "Release from the routine",
+          "One less thing to carry",
+          "Breaking the juggling act",
+          "Play after pressure"
+        ],
+        "pt": [
+          "Saída da rotina",
+          "Uma coisa a menos para carregar",
+          "O fim do malabarismo",
+          "Brincar depois da pressão"
+        ]
+      },
+      "summary": {
+        "en": "You have been keeping two lives in the air: a job and a carer's role, or two businesses that never quite balance. One day you let one fall, on purpose. The relief is enormous, and in the space it leaves you try something with no purpose at all.",
+        "pt": "Você vem mantendo duas vidas no ar: um emprego e o cuidado de alguém da família, ou dois negócios que nunca fecham as contas. Um dia você deixa uma delas cair, de propósito. O alívio é enorme, e no espaço que sobra você tenta algo sem propósito nenhum."
+      },
+      "negative": {
+        "en": "Letting go can feel like losing control. You risk filling the gap at once with a new juggling act and calling it freedom.",
+        "pt": "Soltar pode parecer perder o controle. Você pode encher o vazio na hora com um novo malabarismo e chamar isso de liberdade."
+      },
+      "advice": {
+        "en": "Name the commitment you keep only out of habit, and end it cleanly this week.",
+        "pt": "Dê nome ao compromisso que você mantém só por hábito, e encerre-o de forma limpa esta semana."
+      },
+      "reversed": {
+        "first": {
+          "en": "The juggling was never admitted to, so the release comes as a shock. Acknowledge how hard it was before you move on.",
+          "pt": "O malabarismo nunca foi admitido, e a liberação chega como choque. Reconheça o quanto foi difícil antes de seguir em frente."
+        },
+        "second": {
+          "en": "You clear the board but freeze at the edge of the new thing. Start with a day, not a life.",
+          "pt": "Você limpa a mesa, mas congela na beira da novidade. Comece por um dia, não por uma vida."
+        },
+        "both": {
+          "en": "You keep juggling half-heartedly and do not leap either. Ask someone to take one ball from you for a week, and use the space to think.",
+          "pt": "Você continua equilibrando sem vontade e também não salta. Peça a alguém que segure uma das bolas por uma semana, e use o espaço para pensar."
+        }
+      },
+      "jungian": {
+        "en": "The ego that has to manage everything tends to forget there is anything beyond the managing. When it drops one task, something from the Self can come through: play, curiosity, an old wish. The shadow is guilt at putting a burden down, which can send you straight back to it.",
+        "pt": "O ego que precisa administrar tudo tende a esquecer que existe algo além da administração. Quando ele larga uma tarefa, algo do Self pode passar: brincadeira, curiosidade, um desejo antigo. A sombra é a culpa por pôr um fardo no chão, que pode mandar você direto de volta para ele."
+      }
+    }
+  ]
+}

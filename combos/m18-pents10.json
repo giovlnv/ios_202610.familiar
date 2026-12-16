@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m18",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m18",
+      "second": "pents10",
+      "title": {
+        "en": "Asking about your father's pension",
+        "pt": "Perguntar sobre a aposentadoria do seu pai"
+      },
+      "keywords": {
+        "en": [
+          "A dread never raised",
+          "Siblings with the same fear",
+          "Shared family business",
+          "Old roles at the table"
+        ],
+        "pt": [
+          "Um pavor nunca levantado",
+          "Irmãos com o mesmo medo",
+          "Um assunto de família dividido",
+          "Papéis antigos à mesa"
+        ]
+      },
+      "summary": {
+        "en": "Worry about your father's finances has hung over you for months, a vague fear you never raised. At a family lunch you finally ask, and your siblings admit they share it; together you start a plan for his house and pension. A private dread becomes shared family business.",
+        "pt": "A preocupação com as finanças do seu pai paira sobre você há meses, um medo vago que você nunca levantou. Num almoço de família você enfim pergunta, e os seus irmãos admitem que sentem o mesmo; juntos vocês começam um plano para a casa e a aposentadoria dele. Um pavor particular vira um assunto de família dividido."
+      },
+      "negative": {
+        "en": "Family plans can stir up old roles, the responsible one and the absent one. If the meetings become a stage for old rivalries, the practical work stalls.",
+        "pt": "Os planos de família podem atiçar papéis antigos, o responsável e o ausente. Se as reuniões viram palco de velhas rivalidades, o trabalho prático emperra."
+      },
+      "advice": {
+        "en": "Agree one task each before you leave the table. Include your father in the conversation as well as the decisions.",
+        "pt": "Combinem uma tarefa para cada um antes de sair da mesa. Inclua o seu pai na conversa, além das decisões."
+      },
+      "reversed": {
+        "first": {
+          "en": "The worry was never voiced, so it surfaces as a row at the lunch instead of a question. Apologise, and ask again calmly.",
+          "pt": "A preocupação nunca foi dita, então ela vem à tona como briga no almoço em vez de pergunta. Peça desculpas, e pergunte de novo com calma."
+        },
+        "second": {
+          "en": "You raise the fear, but the family comes together only on the surface: promises, no plan. Set a date to look at the papers.",
+          "pt": "Você levanta o medo, mas a família só se une na superfície: promessas, nenhum plano. Marque uma data para olhar os papéis."
+        },
+        "both": {
+          "en": "The worry stays private and the family stays scattered, each in their own world. Message your siblings this week and suggest a call.",
+          "pt": "A preocupação continua guardada e a família continua dispersa, cada um no seu mundo. Mande uma mensagem aos seus irmãos esta semana e proponha uma chamada."
+        }
+      },
+      "jungian": {
+        "en": "A family has a psyche of its own, with shared fears that each member carries alone. Speaking the fear out loud turns a scattered, unconscious worry into conscious cooperation. The family is the first container of the psyche; here its adult members renew it on their own terms.",
+        "pt": "Uma família tem uma psique própria, com medos compartilhados que cada membro carrega sozinho. Dizer o medo em voz alta transforma uma preocupação dispersa e inconsciente numa cooperação consciente. A família é o primeiro recipiente da psique; aqui os seus membros adultos a renovam nos próprios termos."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m18",
+      "title": {
+        "en": "Taking over the family firm",
+        "pt": "Assumir a empresa da família"
+      },
+      "keywords": {
+        "en": [
+          "Three generations of clients",
+          "Dreams of empty offices",
+          "Whose life is this",
+          "An inheritance made your own"
+        ],
+        "pt": [
+          "Três gerações de clientes",
+          "Sonhos com escritórios vazios",
+          "De quem é esta vida",
+          "Uma herança tornada sua"
+        ]
+      },
+      "summary": {
+        "en": "The family firm has passed from your grandfather to your mother and now to you, with its old clients and Friday drinks. Taking it on, you sleep badly, dream of empty offices, and cannot tell whether you want the life or only the inheritance. Solid tradition has led into a private uncertainty about whose life this is.",
+        "pt": "A empresa da família passou do seu avô para a sua mãe e agora para você, com os clientes antigos e o happy hour de sexta. Ao assumi-la, você dorme mal, sonha com escritórios vazios e não sabe dizer se quer a vida ou só a herança. Uma tradição sólida levou a uma incerteza particular sobre de quem é esta vida."
+      },
+      "negative": {
+        "en": "Duty to the family can drown out your own question. Pushing on without asking it can mean years of running something you quietly resent.",
+        "pt": "O dever com a família pode abafar a sua própria pergunta. Seguir em frente sem fazê-la pode significar anos tocando algo de que você se ressente em silêncio."
+      },
+      "advice": {
+        "en": "Keep a note for one week of what you enjoy in the work and what you do only for the family. Talk it over with your mother.",
+        "pt": "Anote por uma semana o que você gosta no trabalho e o que faz só pela família. Converse sobre isso com a sua mãe."
+      },
+      "reversed": {
+        "first": {
+          "en": "The inheritance was already fraught, with resentful siblings or messier books than anyone said, and the unease has a basis. Go through the accounts with someone independent.",
+          "pt": "A herança já vinha carregada, com irmãos ressentidos ou contas mais bagunçadas do que alguém disse, e o desconforto tem fundamento. Revise as contas com alguém independente."
+        },
+        "second": {
+          "en": "You take it on willingly and the doubts stay small, the usual nerves of a new role. Give them a hearing anyway.",
+          "pt": "Você assume de bom grado e as dúvidas continuam pequenas, o nervosismo comum de um papel novo. Dê ouvidos a elas assim mesmo."
+        },
+        "both": {
+          "en": "The handover stalls and nobody says why, while the office runs on habit. Arrange a proper sit-down with your mother and set a date.",
+          "pt": "A passagem emperra e ninguém diz por quê, enquanto o escritório funciona no hábito. Marque uma conversa de verdade com a sua mãe e definam uma data."
+        }
+      },
+      "jungian": {
+        "en": "Inheriting a role can mean inheriting a family's unlived life too, the hopes a parent placed on the next generation. Children often carry what their parents left unlived. The dreams of empty offices ask whether you are filling the firm or yourself. Telling the two apart is the first step towards making the inheritance your own.",
+        "pt": "Herdar um papel pode significar herdar também a vida não vivida de uma família, as esperanças que um dos pais depositou na geração seguinte. Os filhos muitas vezes carregam o que os pais deixaram de viver. Os sonhos com escritórios vazios perguntam se você está preenchendo a empresa ou a si. Distinguir uma coisa da outra é o primeiro passo para tornar a herança sua."
+      }
+    }
+  ]
+}

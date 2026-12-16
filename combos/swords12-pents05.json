@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "swords12",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "swords12",
+      "second": "pents05",
+      "title": {
+        "en": "Rushing past those left behind",
+        "pt": "Correr e deixar gente para trás"
+      },
+      "keywords": {
+        "en": [
+          "Fast ambition",
+          "A promotion",
+          "A struggling colleague",
+          "Turning back to help"
+        ],
+        "pt": [
+          "Ambição acelerada",
+          "Uma promoção",
+          "Um colega em apuros",
+          "Voltar para ajudar"
+        ]
+      },
+      "summary": {
+        "en": "You win a promotion to team leader at a call centre after a year of chasing targets harder than anyone. The same week your former desk partner, a single dad, is put on a performance plan and quietly told he might lose his job. You are too busy with your new role to notice until he stops coming to the canteen.",
+        "pt": "A promoção à liderança de equipe na central de atendimento chega depois de um ano correndo atrás de metas com mais garra do que todo mundo. Na mesma semana, quem dividia a baia com você, um pai solo, entra num plano de desempenho e ouve em particular que pode perder o emprego. O novo cargo ocupa você tanto que você só repara quando ele para de aparecer no refeitório."
+      },
+      "negative": {
+        "en": "Speed can make you blind to the people who cannot keep up, and a team leader who leaves the struggling behind soon leads a team that does not trust them.",
+        "pt": "A velocidade pode cegar você para quem não consegue acompanhar, e uma liderança que deixa para trás quem está em dificuldade logo comanda uma equipe que não confia nela."
+      },
+      "advice": {
+        "en": "Meet him before the plan's first review, find out what is going on, and use your new role to give him the support the plan does not.",
+        "pt": "Encontre-se com ele antes da primeira avaliação do plano, descubra o que está acontecendo e use o seu novo cargo para dar a ele o apoio que o plano não dá."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your ambition was less ruthless than it looks; you have noticed, and pretended not to. Act on what you saw.",
+          "pt": "A sua ambição é menos implacável do que parece; você reparou, e fingiu que não. Faça alguma coisa com o que viu."
+        },
+        "second": {
+          "en": "You help him, but grudgingly and in public, and he feels shamed. Offer help in private.",
+          "pt": "Você ajuda, mas de má vontade e em público, e isso o humilha. Ofereça ajuda em particular."
+        },
+        "both": {
+          "en": "You keep charging ahead and he leaves the firm without a word. Write to him and ask how he is.",
+          "pt": "Você segue em disparada e ele sai da empresa sem uma palavra. Escreva a ele e pergunte como está."
+        }
+      },
+      "jungian": {
+        "en": "Ambition can make the shadow very convenient: the colleague who is struggling becomes the part of yourself you are running from, the one who might fail. Not noticing him is a way of not noticing that fear. Turning back for him is a moment of conscience, and it changes the meaning of the promotion from a prize you won into a responsibility you carry for the whole team.",
+        "pt": "A ambição pode deixar a sombra muito conveniente: o colega em dificuldade vira a parte de você da qual você foge, a que poderia fracassar. Não reparar nele é um jeito de não reparar nesse medo. Voltar para buscá-lo é um momento de consciência, e muda o sentido da promoção: de um prêmio que você ganhou para uma responsabilidade que você carrega pela equipe inteira."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "swords12",
+      "title": {
+        "en": "Hardship that sharpens the will",
+        "pt": "A dificuldade que afia a vontade"
+      },
+      "keywords": {
+        "en": [
+          "Hard times",
+          "Exclusion",
+          "Sudden resolve",
+          "Fighting for a fair share"
+        ],
+        "pt": [
+          "Tempos duros",
+          "Exclusão",
+          "Determinação repentina",
+          "Lutar pelo que é justo"
+        ]
+      },
+      "summary": {
+        "en": "After the factory where you worked for eighteen years closes, you spend a winter on universal credit, turned away from jobs as too old. One morning a letter cuts your benefit for a missed appointment you were never told about. Something hardens in you, and by afternoon you are at the welfare rights office with every letter in a folder.",
+        "pt": "Depois que a fábrica onde você trabalhou dezoito anos fecha, você passa um inverno vivendo de auxílio do governo, ouvindo não em vaga atrás de vaga por causa da idade. Uma manhã chega uma carta cortando o seu benefício por uma consulta perdida da qual ninguém avisou você. Algo endurece em você, e à tarde você já está na Defensoria Pública com todas as cartas numa pasta."
+      },
+      "negative": {
+        "en": "Anger born of hardship can become a war on every official, exhausting you and alienating the people who could help.",
+        "pt": "A raiva nascida da dificuldade pode virar uma guerra contra cada funcionário público, esgotando você e afastando quem poderia ajudar."
+      },
+      "advice": {
+        "en": "Let the welfare rights adviser lead the appeal, and channel your anger into getting every letter and date in order.",
+        "pt": "Deixe a defensoria conduzir o recurso, e canalize a sua raiva para pôr em ordem cada carta e cada data."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship was worse than you let anyone see; the heating has been off since November. Tell the adviser everything, including what you are going without.",
+          "pt": "A dificuldade era pior do que você deixava ver; o aquecimento está desligado desde novembro. Conte tudo à defensoria, inclusive do que você está abrindo mão."
+        },
+        "second": {
+          "en": "The fight starts but you give up after the first refusal. Appeal again; most sanctions are overturned on review.",
+          "pt": "A luta começa, mas você desiste depois da primeira recusa. Recorra de novo; muitos cortes assim são revertidos na revisão."
+        },
+        "both": {
+          "en": "You stay angry at home and never go to the office. Ring the welfare rights line tomorrow morning.",
+          "pt": "Você fica em casa com raiva e nunca vai à defensoria. Ligue para o atendimento amanhã de manhã."
+        }
+      },
+      "jungian": {
+        "en": "Years of quiet endurance can store up a force that the psyche releases only when a line is crossed. The sanction letter crosses it. What comes up is a fierce, fighting resolve you did not know you still had. Used with the adviser's help, it becomes advocacy rather than a war on every official, and someone turned away as too old finds a voice again.",
+        "pt": "Anos de resistência calada podem acumular uma força que a psique só libera quando um limite é cruzado. A carta do corte cruza esse limite. O que sobe é uma determinação feroz, de luta, que você nem sabia que ainda tinha. Usada com a ajuda da defensoria, ela vira defesa de direitos, e não uma guerra contra cada funcionário, e quem ouvia não por causa da idade encontra a voz de novo."
+      }
+    }
+  ]
+}

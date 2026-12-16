@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m01",
+    "cups04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m01",
+      "second": "cups04",
+      "title": {
+        "en": "Every tool, no appetite",
+        "pt": "Todas as ferramentas, nenhum apetite"
+      },
+      "keywords": {
+        "en": [
+          "Ready but unwilling",
+          "Capability without desire",
+          "The flat after the push",
+          "Staring at the toolbox"
+        ],
+        "pt": [
+          "Condições de sobra, vontade nenhuma",
+          "Capacidade sem desejo",
+          "O vazio depois do esforço",
+          "Olhando para a caixa de ferramentas"
+        ]
+      },
+      "summary": {
+        "en": "You have the skills, the time and everything you need to begin. Then the appetite drains away. The new laptop sits closed while you scroll, the paid course waits unopened, and the project you fought for feels like someone else's idea.",
+        "pt": "Você tem as habilidades, o tempo e tudo de que precisa para começar. Então o apetite escoa. O notebook novo fica fechado enquanto você rola a tela, o curso pago espera sem ser aberto, e o projeto pelo qual você lutou parece ideia de outra pessoa."
+      },
+      "negative": {
+        "en": "Apathy can look like rest while it hides a loss of meaning. Push through it blindly and you burn out; ignore it and the offer in front of you slips past.",
+        "pt": "A apatia pode parecer descanso enquanto esconde uma perda de sentido. Forçar às cegas leva ao esgotamento; ignorar deixa passar a oferta que está à sua frente."
+      },
+      "advice": {
+        "en": "Stop forcing yourself for a few days. Ask what you would do if no one were watching, and notice which small thing still sparks interest.",
+        "pt": "Pare de se forçar por alguns dias. Pergunte o que você faria se ninguém estivesse olhando, e repare em que coisa pequena ainda desperta interesse."
+      },
+      "reversed": {
+        "first": {
+          "en": "The will to act was already weak, and boredom settles in on top of it. Look at your sleep and your body first; tiredness is often what looks like indifference.",
+          "pt": "A vontade de agir já estava fraca, e o tédio se instala por cima. Olhe primeiro para o sono e para o corpo; muitas vezes é o cansaço que parece indiferença."
+        },
+        "second": {
+          "en": "You are capable and focused, but you refuse to be bored and fill every gap with tasks. The pause you avoid is where the next idea would come from.",
+          "pt": "Capacidade e foco não faltam, mas você se recusa a sentir tédio e enche cada brecha com tarefas. A pausa que você evita é justamente de onde viria a próxima ideia."
+        },
+        "both": {
+          "en": "Both the drive and the discontent are held in, and you go through the motions without noticing. One honest afternoon alone, without a phone, shows you what has gone stale.",
+          "pt": "O impulso e o descontentamento ficam guardados, e você cumpre tabela sem perceber. Uma tarde honesta só com você, sem celular, mostra o que perdeu o gosto."
+        }
+      },
+      "jungian": {
+        "en": "Introversion of libido, as Jung put it, is the moment when interest pulls back from the world into the inner life. It feels like laziness, but it is often the psyche refusing a task that has lost its meaning. The gift is time to find out what you really want. The shadow is staying withdrawn so long that the offer on the table is gone when you look up.",
+        "pt": "A introversão da libido, como dizia Jung, é o momento em que o interesse se retira do mundo para a vida interior. Parece preguiça, mas muitas vezes é a psique recusando uma tarefa que perdeu o sentido. O ganho é tempo para descobrir o que você de fato quer. A sombra é passar tanto tempo no recolhimento que, ao levantar os olhos, a oferta na mesa já foi embora."
+      }
+    },
+    {
+      "first": "cups04",
+      "second": "m01",
+      "title": {
+        "en": "Boredom that wakes up",
+        "pt": "O tédio que acorda"
+      },
+      "keywords": {
+        "en": [
+          "Apathy giving way to action",
+          "A passing offer taken up",
+          "Getting up from the tree",
+          "Interest returning"
+        ],
+        "pt": [
+          "A apatia dá lugar à ação",
+          "Uma oferta passageira aceita",
+          "Levantar-se debaixo da árvore",
+          "O interesse que volta"
+        ]
+      },
+      "summary": {
+        "en": "For months you have been unmoved: the job is fine, the evenings are the same, nothing seems worth the effort. Then something small is offered and, for once, you take it. A colleague's offhand suggestion becomes a side business; a friend's spare ticket becomes a new hobby, and the old skills wake up.",
+        "pt": "Há meses nada mexe com você: o emprego vai bem, as noites são iguais, nada parece valer o esforço. Então oferecem algo pequeno e, pela primeira vez, você aceita. Uma sugestão de passagem de um colega vira um negócio paralelo; o ingresso que sobrou de uma amiga vira um hobby novo, e as velhas habilidades acordam."
+      },
+      "negative": {
+        "en": "Coming out of a slump, you can grab the first thing that moves you and pour everything into it. A new start bought with boredom is not always the right one.",
+        "pt": "Ao sair de uma fase parada, você pode agarrar a primeira coisa que mexe com você e despejar tudo nela. Um recomeço comprado com tédio nem sempre é o certo."
+      },
+      "advice": {
+        "en": "Say yes to the offer, but try it for a set time first. Give it a month, then decide whether it is yours.",
+        "pt": "Diga sim à oferta, mas experimente primeiro por um tempo definido. Dê um mês, depois decida se é sua."
+      },
+      "reversed": {
+        "first": {
+          "en": "You are still sulking, and the chance to act comes before you feel ready. Take a small step anyway; interest often follows action.",
+          "pt": "O emburramento continua, e a chance de agir vem antes da sensação de prontidão. Dê um passo pequeno assim mesmo; o interesse muitas vezes vem depois da ação."
+        },
+        "second": {
+          "en": "The apathy lifts, but the will to act is weak or turns into scheming. Make sure what wakes you up is something you want, not a way to prove a point.",
+          "pt": "A apatia passa, mas a vontade de agir é fraca ou vira tramoia. Confira se o que desperta você é algo que você quer, e não um jeito de provar alguma coisa."
+        },
+        "both": {
+          "en": "The boredom and the stalled will feed each other, and you do nothing while complaining that nothing happens. Change one habit this week, your route or your morning, and see what comes into view.",
+          "pt": "O tédio e a vontade emperrada alimentam um ao outro, e você não faz nada enquanto reclama que nada acontece. Mude um hábito esta semana, o caminho ou a manhã, e veja o que aparece."
+        }
+      },
+      "jungian": {
+        "en": "Compensation, in Jung's sense, is the unconscious offering what the conscious attitude lacks. After a long stretch of indifference, an offer appears that speaks to a neglected part of you. The gift is a sudden sense of purpose. The shadow is treating the new thing as rescue, then sinking back into apathy as soon as it demands discipline.",
+        "pt": "A compensação, no sentido de Jung, é o inconsciente oferecendo o que falta à atitude consciente. Depois de um longo trecho de indiferença, aparece uma oferta que fala com uma parte esquecida de você. Daí nasce uma súbita sensação de propósito. A sombra é tratar a novidade como salvação, e depois afundar de volta na apatia assim que ela exige disciplina."
+      }
+    }
+  ]
+}

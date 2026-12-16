@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m11",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m11",
+      "second": "swords04",
+      "title": {
+        "en": "A fair pause to recover",
+        "pt": "Uma pausa justa para se recuperar"
+      },
+      "keywords": {
+        "en": [
+          "Rest after the reckoning",
+          "Quiet after the verdict",
+          "Healing on clear terms",
+          "Time out, well earned"
+        ],
+        "pt": [
+          "Descanso depois do acerto de contas",
+          "Silêncio depois do veredito",
+          "Cura em termos claros",
+          "Uma folga merecida"
+        ]
+      },
+      "summary": {
+        "en": "The dispute is finally settled, the exam is over, the difficult conversation has been had. Now you need rest. You take a few quiet days, switch off your phone, sleep properly, and let your mind recover from the strain.",
+        "pt": "A disputa enfim se resolveu, a prova acabou, a conversa difícil já aconteceu. Agora é hora de descansar. Você tira alguns dias quietos, desliga o celular, dorme direito e deixa a mente se recuperar da tensão."
+      },
+      "negative": {
+        "en": "Rest turns into a way to avoid the next responsibility. The pause becomes hiding, and new obligations pile up unseen.",
+        "pt": "O descanso vira um jeito de fugir da próxima responsabilidade. A pausa vira esconderijo, e as obrigações novas se acumulam sem ninguém ver."
+      },
+      "advice": {
+        "en": "Book a real break, even just a weekend, and protect it. Plan what you will do when you return.",
+        "pt": "Marque uma folga de verdade, nem que seja um fim de semana, e proteja-a. Planeje o que vai fazer na volta."
+      },
+      "reversed": {
+        "first": {
+          "en": "The resolution is unfair or unfinished, so rest feels uneasy. Settle what is still open before switching off.",
+          "pt": "A solução foi injusta ou ficou pela metade, e o descanso vem com inquietação. Resolva o que ainda está aberto antes de desligar."
+        },
+        "second": {
+          "en": "The matter is settled, but you cannot rest. The mind keeps replaying it; try a walk or a quiet routine instead.",
+          "pt": "A questão está resolvida, mas o descanso não vem. A mente segue repassando tudo; experimente uma caminhada ou uma rotina tranquila."
+        },
+        "both": {
+          "en": "Loose ends keep you from resting. Take one evening off and write down what still needs to be done; seeing it on paper helps you rest.",
+          "pt": "Pontas soltas impedem o descanso. Tire uma noite de folga e anote o que ainda falta fazer; ver tudo no papel ajuda a descansar."
+        }
+      },
+      "jungian": {
+        "en": "Introversion of libido, Jung's term for withdrawing interest from the outer world, is natural after a hard reckoning. The psyche needs time to integrate what happened. The gift is recovery that leaves you stronger. Withdrawal that never ends is the danger, a retreat that becomes a hiding place.",
+        "pt": "A introversão da libido, o termo de Jung para retirar o interesse do mundo de fora, é natural depois de um acerto de contas difícil. A psique precisa de tempo para integrar o que aconteceu. O dom é uma recuperação que devolve mais força. O perigo é um recolhimento que nunca termina e vira esconderijo."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "m11",
+      "title": {
+        "en": "Rest ends in a decision",
+        "pt": "O descanso termina numa decisão"
+      },
+      "keywords": {
+        "en": [
+          "Recovery meets the ruling",
+          "Back from the pause",
+          "Clearer after rest",
+          "Returning to accountability"
+        ],
+        "pt": [
+          "A recuperação encontra o veredito",
+          "De volta da pausa",
+          "Mais clareza depois do descanso",
+          "A volta à responsabilidade"
+        ]
+      },
+      "summary": {
+        "en": "Rest comes first: sick leave, a sabbatical, a period of grief or quiet. Then you return and face a decision, whether to go back to the old job, how to settle a debt, what to tell people. The rest helped, and now you can judge fairly with a clearer head.",
+        "pt": "Primeiro vem o descanso: uma licença médica, um sabático, um período de luto ou de silêncio. Depois você volta e encara uma decisão: retomar ou não o antigo emprego, como quitar uma dívida, o que contar às pessoas. O descanso ajudou, e agora dá para julgar com justiça e com a cabeça mais clara."
+      },
+      "negative": {
+        "en": "If you rush the decision because the rest felt like wasted time, you throw away the clarity you gained.",
+        "pt": "Se você apressa a decisão porque o descanso pareceu tempo perdido, joga fora a clareza que ganhou."
+      },
+      "advice": {
+        "en": "Use the clarity from your rest to make one fair decision. Write down your reasons before you act.",
+        "pt": "Use a clareza do descanso para tomar uma decisão justa. Anote os seus motivos antes de agir."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rest was disturbed or incomplete, so the decision is made tired. Take a little more time if you can.",
+          "pt": "O descanso foi perturbado ou incompleto, e a decisão sai do cansaço. Tome um pouco mais de tempo, se puder."
+        },
+        "second": {
+          "en": "You are rested, but the others are not ready to decide. Stay calm and prepare.",
+          "pt": "O descanso fez efeito, mas os outros ainda não estão em condições de decidir. Mantenha a calma e prepare-se."
+        },
+        "both": {
+          "en": "Still tired and still undecided, you circle. Set yourself a gentle deadline; a clear date often restores both rest and resolve.",
+          "pt": "O cansaço continua, a indecisão também, e tudo anda em círculos. Dê a si um prazo gentil; uma data clara muitas vezes devolve o descanso e a determinação."
+        }
+      },
+      "jungian": {
+        "en": "Rest gives the unconscious time to work on problems the ego cannot solve. Returning from rest to a fair decision allows those insights to emerge. The gift is wisdom gained in stillness. The shadow is fear of re-entering the world, using the decision as a reason to stay away longer.",
+        "pt": "O descanso dá ao inconsciente tempo para trabalhar em problemas que o ego não resolve. Voltar do descanso para uma decisão justa deixa essas percepções aparecerem. O dom é a sabedoria ganha na quietude. A sombra é o medo de voltar ao mundo, que usa a decisão como desculpa para ficar longe por mais tempo."
+      }
+    }
+  ]
+}

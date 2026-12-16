@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "cups03",
+    "pents14"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "pents14",
+      "title": {
+        "en": "A patron for friends",
+        "pt": "Bancar o sonho dos amigos"
+      },
+      "keywords": {
+        "en": [
+          "Generosity",
+          "Shared success",
+          "Responsibility",
+          "Investing in others"
+        ],
+        "pt": [
+          "Generosidade",
+          "Sucesso compartilhado",
+          "Responsabilidade",
+          "Investir nos outros"
+        ]
+      },
+      "summary": {
+        "en": "Your consultancy has done well and three old friends are struggling to launch a theatre company. You offer to pay for their first season's rehearsal space, and when the opening night sells out you stand at the back of the hall, prouder than you have ever been of your own work.",
+        "pt": "A sua consultoria vai bem, e três velhos amigos estão lutando para lançar uma companhia de teatro. Você se oferece para pagar o espaço de ensaio da primeira temporada, e quando a estreia esgota, você assiste do fundo da sala com mais orgulho do que jamais sentiu do próprio trabalho."
+      },
+      "negative": {
+        "en": "Money given between friends can change the friendship. If you start offering notes on the scripts, they may feel they owe you their creative freedom.",
+        "pt": "Dinheiro dado entre amigos pode mudar a amizade. Se você começa a dar palpites nos roteiros, o grupo pode sentir que deve a você a própria liberdade criativa."
+      },
+      "advice": {
+        "en": "Give the money freely and make clear that it carries no say in the work. Enjoy the show as an audience member.",
+        "pt": "Dê o dinheiro de mão aberta e deixe claro que ele não dá direito a opinar no trabalho. Aproveite o espetáculo da plateia, sem outro papel além de assistir."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your success has made you feel distant from the old friends. Funding them is good, but spend time with them too.",
+          "pt": "O sucesso criou uma distância entre você e os velhos amigos. Financiar o grupo é bom, mas passe tempo com eles também."
+        },
+        "second": {
+          "en": "The friends are grateful but nervous of disappointing you. Reassure them that the risk is yours to carry.",
+          "pt": "Os amigos sentem gratidão, mas têm medo de decepcionar você. Deixe claro que o risco é seu."
+        },
+        "both": {
+          "en": "You hold back the money, afraid of losing it, and the theatre company folds. Ask yourself what the money is for.",
+          "pt": "Você segura o dinheiro, com medo de perdê-lo, e a companhia de teatro fecha. Pergunte-se para que serve esse dinheiro."
+        }
+      },
+      "jungian": {
+        "en": "Wealth carries a symbolic weight beyond its value. The psyche can use it to dominate or to bless. In Jung's terms the king archetype is a figure of order and generosity, whose shadow is hoarding and control. Giving to friends without strings is a way of letting that archetype serve life rather than the ego.",
+        "pt": "A riqueza carrega um peso simbólico além do seu valor. A psique pode usá-la para dominar ou para abençoar. Nos termos de Jung, o arquétipo do rei é uma figura de ordem e generosidade, cuja sombra é o acúmulo e o controle. Dar aos amigos sem amarras é um modo de deixar esse arquétipo servir à vida, e não ao ego."
+      }
+    },
+    {
+      "first": "pents14",
+      "second": "cups03",
+      "title": {
+        "en": "The boss who throws the party",
+        "pt": "A chefia que dá a festa"
+      },
+      "keywords": {
+        "en": [
+          "Leadership",
+          "Celebration",
+          "Responsibility",
+          "Team bonds"
+        ],
+        "pt": [
+          "Liderança",
+          "Celebração",
+          "Responsabilidade",
+          "Laços de equipe"
+        ]
+      },
+      "summary": {
+        "en": "You run a family haulage firm, and after a hard year of rising diesel prices, the company has finally broken even. You hire a function room, pay for a buffet and a band, and spend the evening thanking each driver by name. For the first time in months, people are laughing.",
+        "pt": "Você comanda uma transportadora de família, e depois de um ano duro de diesel cada vez mais caro, a empresa finalmente fecha no zero a zero. Você aluga um salão de festas, paga um bufê e uma banda, e passa a noite agradecendo a cada motorista pelo nome. Pela primeira vez em meses, as pessoas estão rindo."
+      },
+      "negative": {
+        "en": "A boss who parties with staff can blur lines. If you drink too much and make promises you cannot keep, the next Monday will be awkward.",
+        "pt": "Quem chefia e festeja com a equipe pode borrar os limites. Se você bebe demais e faz promessas que não pode cumprir, a segunda-feira vai ser constrangedora."
+      },
+      "advice": {
+        "en": "Thank people sincerely and keep any promises about pay or bonuses for the working day, in writing.",
+        "pt": "Agradeça com sinceridade e deixe qualquer promessa sobre salário ou bônus para o expediente, por escrito."
+      },
+      "reversed": {
+        "first": {
+          "en": "The party covers up worries about the future. Be honest with your team about what next year holds.",
+          "pt": "A festa encobre preocupações com o futuro. Fale com franqueza com a equipe sobre o que o próximo ano reserva."
+        },
+        "second": {
+          "en": "The celebration is warm but you hold yourself apart, as if leadership forbids joy. Join in.",
+          "pt": "A comemoração é calorosa, mas você se mantém à parte, como se liderar proibisse a alegria. Entre na festa."
+        },
+        "both": {
+          "en": "You cancel the party to save money, and morale drops further. A small thank-you still matters.",
+          "pt": "Você cancela a festa para economizar, e o ânimo cai ainda mais. Um pequeno agradecimento ainda faz diferença."
+        }
+      },
+      "jungian": {
+        "en": "Leaders carry the group's projections, and a celebration can show whether they rule from fear or from care. Jung's king archetype, when healthy, holds the group together and lets it flourish. Sharing joy with those who work under you is a way of humanising authority without giving it up.",
+        "pt": "Os líderes carregam as projeções do grupo, e uma comemoração pode mostrar se eles governam pelo medo ou pelo cuidado. O arquétipo do rei em Jung, quando saudável, mantém o grupo unido e deixa que ele floresça. Dividir a alegria com quem trabalha sob o seu comando é um modo de humanizar a autoridade sem abrir mão dela."
+      }
+    }
+  ]
+}

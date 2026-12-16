@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m05",
+    "pents01"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "pents01",
+      "title": {
+        "en": "Training that pays its first wage",
+        "pt": "A formação paga o primeiro salário"
+      },
+      "keywords": {
+        "en": [
+          "Qualification turning into income",
+          "The apprentice's first contract",
+          "Learning before earning",
+          "A door opened by the guild"
+        ],
+        "pt": [
+          "O diploma vira renda",
+          "O primeiro contrato de quem aprende o ofício",
+          "Aprender antes de ganhar",
+          "Uma porta aberta pela corporação"
+        ]
+      },
+      "summary": {
+        "en": "You did things the established way: the apprenticeship, the exams, the years of learning from people who knew the trade. Now it pays off in something you can hold. The first proper contract arrives, a client books you on your teacher's recommendation, or the bank finally says yes because your credentials are in order.",
+        "pt": "Você fez as coisas do jeito estabelecido: o aprendizado, as provas, os anos aprendendo com quem conhecia o ofício. Agora isso rende algo que dá para segurar na mão. Chega o primeiro contrato de verdade, um cliente contrata você por indicação de quem ensinou você, ou o banco enfim diz sim porque a sua documentação está em ordem."
+      },
+      "negative": {
+        "en": "Credentials can make you cautious. Waiting for the institution's permission at every step, you let the new opportunity sit unused while others move.",
+        "pt": "As credenciais podem trazer cautela demais. À espera da permissão da instituição a cada passo, você deixa a oportunidade nova parada enquanto os outros se mexem."
+      },
+      "advice": {
+        "en": "Take the offer and set up one practical thing this week: an invoice template, a separate account, a list of what you charge.",
+        "pt": "Aceite a oferta e organize uma coisa prática nesta semana: um modelo de nota fiscal, uma conta separada, uma lista do que você cobra."
+      },
+      "reversed": {
+        "first": {
+          "en": "The training was poor or you never believed in it, yet an opportunity comes anyway. Use it, and learn the missing basics on the job.",
+          "pt": "A formação foi fraca ou você nunca acreditou nela, e mesmo assim surge uma oportunidade. Use-a, e aprenda o básico que falta no próprio trabalho."
+        },
+        "second": {
+          "en": "You did everything right, but the reward is late or smaller than promised. Keep the skills sharp and look for a second door.",
+          "pt": "Você fez tudo certo, mas a recompensa atrasa ou vem menor do que o prometido. Mantenha as habilidades afiadas e procure uma segunda porta."
+        },
+        "both": {
+          "en": "The old route feels pointless and nothing concrete is on offer. Ask one experienced person how they found their first paid work.",
+          "pt": "O caminho antigo parece inútil e não há nada concreto à vista. Pergunte a alguém experiente como encontrou o primeiro trabalho pago."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw individuation as becoming fully yourself, and he did not think it meant rejecting the collective. Here a person learns from a tradition and receives something solid in return: income, a place, a footing. The gift is a talent backed by knowledge others trust. The shadow is believing the qualification is the talent, and stopping learning once the certificate is framed.",
+        "pt": "Jung via a individuação como tornar-se plenamente quem se é, e não achava que isso significasse rejeitar o coletivo. Aqui, quem aprende com uma tradição recebe algo sólido em troca: renda, um lugar, um chão. O dom é um talento sustentado por um saber em que os outros confiam. A sombra é acreditar que o diploma é o talento, e parar de aprender depois que o certificado vai para a moldura."
+      }
+    },
+    {
+      "first": "pents01",
+      "second": "m05",
+      "title": {
+        "en": "A windfall seeks wise counsel",
+        "pt": "Um dinheiro inesperado pede bons conselhos"
+      },
+      "keywords": {
+        "en": [
+          "New money looks for guidance",
+          "Talent asking for a teacher",
+          "Asking the elders before spending",
+          "Gift meets responsibility"
+        ],
+        "pt": [
+          "Dinheiro novo procura orientação",
+          "Um talento pede professor",
+          "Consultar os mais velhos antes de gastar",
+          "O dom encontra a responsabilidade"
+        ]
+      },
+      "summary": {
+        "en": "Something tangible lands in your hands: an inheritance, a bonus, a plot of land, or a talent suddenly recognised. You realise you do not know how to look after it. You see a financial adviser, ask a grandparent how they managed the farm, or find a master who can turn a raw gift into a trade.",
+        "pt": "Algo concreto cai nas suas mãos: uma herança, um bônus, um terreno, ou um talento de repente reconhecido. Você percebe que não sabe cuidar disso. Procura um consultor financeiro, pergunta a um avô ou uma avó como administrava a fazenda, ou encontra um mestre capaz de transformar um dom bruto em ofício."
+      },
+      "negative": {
+        "en": "Advice can come with strings. An adviser or relative who knows best might steer your windfall towards their plans rather than yours.",
+        "pt": "O conselho pode vir com condições. Um consultor ou um parente que sabe tudo talvez puxe o seu dinheiro para os planos dele, e não para os seus."
+      },
+      "advice": {
+        "en": "Write down what you want the money or gift to do for you in five years. Take that note to anyone you ask for advice.",
+        "pt": "Escreva o que quer que o dinheiro ou o dom faça por você em cinco anos. Leve essa anotação a qualquer pessoa a quem pedir conselho."
+      },
+      "reversed": {
+        "first": {
+          "en": "The windfall is smaller or less secure than it looked, and you seek counsel to make it bigger. Ask instead how to protect what is there.",
+          "pt": "O dinheiro inesperado é menor ou menos garantido do que parecia, e você busca conselho para aumentá-lo. Pergunte, em vez disso, como proteger o que existe."
+        },
+        "second": {
+          "en": "You have the gift, but the advice you find is dogmatic or out of date. Get a second opinion before you lock anything in.",
+          "pt": "Você tem o dom, mas os conselhos que encontra são dogmáticos ou ultrapassados. Ouça uma segunda opinião antes de fechar qualquer coisa."
+        },
+        "both": {
+          "en": "Money is tight and good guidance is hard to find right now. Start with what you can control: one small saving habit, one free class.",
+          "pt": "O dinheiro está curto e uma boa orientação anda difícil de achar. Comece pelo que você controla: um pequeno hábito de poupar, uma aula gratuita."
+        }
+      },
+      "jungian": {
+        "en": "Jung wrote of the wise old man as an inner guide who appears when the ego faces something it cannot handle alone. Here a sudden gift calls that figure up, in a real mentor or in your own sober judgement. The gift is resources used with meaning. The shadow is handing all responsibility to an expert so that if it goes wrong, it was never your choice.",
+        "pt": "Jung escreveu sobre o velho sábio como um guia interior que aparece quando o ego enfrenta algo com que não consegue lidar sem ajuda. Aqui um dom repentino convoca essa figura, num mentor de verdade ou no seu próprio juízo sóbrio. O ganho é usar os recursos com sentido. A sombra é entregar toda a responsabilidade a um especialista para que, se der errado, nunca tenha sido escolha sua."
+      }
+    }
+  ]
+}

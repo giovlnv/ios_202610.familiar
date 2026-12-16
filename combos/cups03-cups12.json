@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "cups03",
+    "cups12"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups03",
+      "second": "cups12",
+      "title": {
+        "en": "A proposal for Paris",
+        "pt": "Um convite para Paris"
+      },
+      "keywords": {
+        "en": [
+          "Celebration",
+          "A romantic gesture",
+          "Friends involved",
+          "Love in public"
+        ],
+        "pt": [
+          "Celebração",
+          "Um gesto romântico",
+          "Os amigos envolvidos",
+          "O amor em público"
+        ]
+      },
+      "summary": {
+        "en": "At your best friend's thirtieth birthday, her shy flatmate stands up and asks her, in front of everyone, to come with him to Paris for the weekend. The whole room cheers, and you find yourself caught up in the romance, hugging strangers. The friendship circle becomes the stage for a love story.",
+        "pt": "No aniversário de trinta anos da sua melhor amiga, o colega de apartamento dela, um rapaz tímido, se levanta e a convida, na frente de todos, para passar o fim de semana em Paris com ele. A sala inteira vibra, e você se pega no meio do romance, dando abraços em desconhecidos. O círculo de amigos vira o palco de uma história de amor."
+      },
+      "negative": {
+        "en": "A public romantic gesture can put pressure on the person receiving it. If she feels she cannot say no in front of everyone, the joy may be hollow.",
+        "pt": "Um gesto romântico em público pode pressionar quem o recebe. Se ela sente que não pode dizer não na frente de todo mundo, a alegria pode ficar oca."
+      },
+      "advice": {
+        "en": "Find her later in the kitchen and ask quietly how she really feels about Paris.",
+        "pt": "Encontre a sua amiga mais tarde na cozinha e pergunte baixinho o que ela realmente acha de Paris."
+      },
+      "reversed": {
+        "first": {
+          "en": "The celebration is more about the crowd's excitement than about her. Make sure her voice is heard.",
+          "pt": "A celebração tem mais a ver com a empolgação da plateia do que com ela. Garanta que a voz dela seja ouvida."
+        },
+        "second": {
+          "en": "The romantic gesture is charming but impulsive, and he has not thought through the details. Let them sort it out between themselves.",
+          "pt": "O gesto romântico é encantador, mas impulsivo, e ele não pensou nos detalhes. Deixe que os dois resolvam isso entre si."
+        },
+        "both": {
+          "en": "The moment falls flat and the party feels awkward for everyone, the flatmate most of all. Change the music, cut the cake and move the evening on.",
+          "pt": "O momento murcha e a festa fica constrangedora para todos, principalmente para o colega de apartamento. Troque a música, corte o bolo e faça a noite seguir."
+        }
+      },
+      "jungian": {
+        "en": "Love in public can carry the weight of the group's hopes, as if the friends were living a romance through the couple. The psyche of a group often projects its longings onto a pair. Letting the couple find their own way, beyond the cheers, gives the love a chance to be their own.",
+        "pt": "O amor em público pode carregar o peso das esperanças do grupo, como se os amigos vivessem um romance pelo casal. A psique de um grupo muitas vezes projeta os seus anseios num par. Deixar o casal encontrar o próprio caminho, longe dos aplausos, dá ao amor a chance de ser dos dois."
+      }
+    },
+    {
+      "first": "cups12",
+      "second": "cups03",
+      "title": {
+        "en": "A romantic brings friends together",
+        "pt": "O romantismo reúne os amigos"
+      },
+      "keywords": {
+        "en": [
+          "Charm",
+          "Invitation",
+          "Gathering people",
+          "Joy shared"
+        ],
+        "pt": [
+          "Encanto",
+          "Convite",
+          "Reunir pessoas",
+          "Alegria dividida"
+        ]
+      },
+      "summary": {
+        "en": "You have always been the romantic in your group, the one who plans surprise picnics and writes long birthday cards. This year you organise a midsummer supper for twenty friends in a borrowed barn, with candles and folk music, and for one night everyone feels part of something lovely.",
+        "pt": "Você sempre foi a pessoa romântica do grupo, que planeja piqueniques surpresa e escreve cartões de aniversário longos. Este ano você organiza uma ceia de meio de ano para vinte amigos num celeiro emprestado, com velas e música folclórica, e por uma noite todo mundo se sente parte de algo lindo."
+      },
+      "negative": {
+        "en": "A romantic host can try too hard to make every moment perfect. If you spend the evening fussing over details, you may miss the joy you created.",
+        "pt": "Quem recebe com romantismo pode se esforçar demais para que cada momento seja perfeito. Se você passa a noite ajeitando detalhes, pode perder a alegria que criou."
+      },
+      "advice": {
+        "en": "Let one friend take charge of the food, and spend the evening at the table.",
+        "pt": "Deixe um amigo cuidar da comida e passe a noite à mesa."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your gestures have been partly a way of being loved. Notice how much you need the thanks.",
+          "pt": "Os seus gestos têm sido em parte um jeito de receber amor. Repare no quanto você precisa do agradecimento."
+        },
+        "second": {
+          "en": "The supper is lovely but some friends feel it was a show. Ask for their honest feedback.",
+          "pt": "A ceia é linda, mas alguns amigos acham que foi um espetáculo. Peça a opinião sincera deles."
+        },
+        "both": {
+          "en": "The supper never happens, the barn is let to someone else and the group drifts. Plan something smaller, just for six.",
+          "pt": "A ceia nunca acontece, o celeiro é alugado para outra pessoa e o grupo se dispersa. Planeje algo menor, só para seis."
+        }
+      },
+      "jungian": {
+        "en": "The romantic gathers people around beauty and feeling, and a group can be renewed by that. The risk is that the gatherer stays outside the circle, organising rather than belonging. Sitting down at the table lets the romantic be part of what was made, a guest at their own party.",
+        "pt": "Quem tem alma romântica reúne as pessoas em torno da beleza e do sentimento, e um grupo pode se renovar com isso. O risco é quem reúne ficar fora do círculo, organizando em vez de pertencer. Sentar-se à mesa deixa essa pessoa fazer parte do que foi criado, convidada da própria festa."
+      }
+    }
+  ]
+}

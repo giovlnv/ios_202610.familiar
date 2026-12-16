@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m12",
+    "pents10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "pents10",
+      "title": {
+        "en": "Surrender to family roots",
+        "pt": "Entregar-se às raízes da família"
+      },
+      "keywords": {
+        "en": [
+          "Letting go of independence",
+          "Belonging after the pause",
+          "Family legacy seen anew",
+          "Values from the generations"
+        ],
+        "pt": [
+          "Abrir mão da independência",
+          "Pertencer depois da pausa",
+          "O legado da família visto de novo",
+          "Valores que vêm das gerações"
+        ]
+      },
+      "summary": {
+        "en": "Doing it all alone stops being the point: you move back near family, accept help with childcare, or let parents contribute to the house. From that new position, you see the value of the family's support and traditions. Slowly you begin to build something that will last beyond you.",
+        "pt": "Fazer tudo sem ajuda deixa de ser o ponto: você volta a morar perto da família, aceita ajuda com as crianças ou deixa os pais contribuírem com a casa. Dessa nova posição você vê o valor do apoio e das tradições da família. Aos poucos começa a construir algo que vai durar além de você."
+      },
+      "negative": {
+        "en": "Surrender turns into losing yourself in the family. You do what is expected and forget your own wishes.",
+        "pt": "A entrega vira se perder na família. Você faz o que se espera e esquece os próprios desejos."
+      },
+      "advice": {
+        "en": "Accept one form of family support this week. Decide which tradition you want to keep and which to change.",
+        "pt": "Aceite uma forma de apoio da família esta semana. Decida qual tradição você quer manter e qual quer mudar."
+      },
+      "reversed": {
+        "first": {
+          "en": "You never fully let go of the old independence, so the family ties feel like a cage. Notice what you resist and why.",
+          "pt": "Você nunca largou de todo a independência antiga, então os laços de família parecem uma jaula. Repare ao que você resiste e por quê."
+        },
+        "second": {
+          "en": "Family welcome is slower or cooler than you hoped. Give it time and keep showing up.",
+          "pt": "A acolhida da família é mais lenta ou mais fria do que você esperava. Dê tempo e continue aparecendo."
+        },
+        "both": {
+          "en": "Resistance and coolness keep everyone at arm's length. Share a meal with family without an agenda; belonging starts there.",
+          "pt": "A resistência e a frieza mantêm todos à distância. Divida uma refeição com a família sem pauta; o pertencimento começa aí."
+        }
+      },
+      "jungian": {
+        "en": "Jung's collective unconscious holds the patterns passed down through generations. When the person stops insisting on going alone, that inheritance can be felt as support rather than as pressure. The gift is rootedness. The shadow is living second-hand, following family patterns without asking whether they fit.",
+        "pt": "O inconsciente coletivo de Jung guarda os padrões passados de geração em geração. Quando a pessoa para de insistir em seguir sem ninguém, essa herança pode ser sentida como apoio, e não como pressão. O dom é o enraizamento. A sombra é viver de segunda mão, seguindo padrões da família sem perguntar se eles servem."
+      }
+    },
+    {
+      "first": "pents10",
+      "second": "m12",
+      "title": {
+        "en": "Legacy that turns your view",
+        "pt": "Um legado que vira o seu olhar"
+      },
+      "keywords": {
+        "en": [
+          "Inheritance asks for reflection",
+          "Tradition questioned",
+          "Family wealth seen differently",
+          "Roots, then a pause"
+        ],
+        "pt": [
+          "A herança pede reflexão",
+          "A tradição em questão",
+          "O patrimônio da família visto de outro jeito",
+          "Raízes, depois uma pausa"
+        ]
+      },
+      "summary": {
+        "en": "Family security comes first: the house that has been in the family for decades, the business you are expected to take over. Then something asks you to pause, a death, a sale, a question about your future. From that suspended place, you see the legacy differently and decide what to keep and what to let go.",
+        "pt": "Na base está a segurança da família: a casa que está na família há décadas, o negócio que esperam que você assuma. Então algo pede uma pausa, uma morte, uma venda, uma pergunta sobre o seu futuro. Desse lugar suspenso você vê o legado de outro jeito e decide o que manter e o que soltar."
+      },
+      "negative": {
+        "en": "You feel trapped between loyalty and your own life, and the pause becomes guilt rather than clarity.",
+        "pt": "Você se sente entre a lealdade e a própria vida, sem saída, e o intervalo vira culpa em vez de clareza."
+      },
+      "advice": {
+        "en": "List what the family legacy gives you and what it costs you. Talk about it openly with one relative.",
+        "pt": "Liste o que o legado da família dá a você e o que custa. Converse abertamente sobre isso com um parente."
+      },
+      "reversed": {
+        "first": {
+          "en": "The legacy was already strained, so the pause brings conflict. Face it calmly rather than avoiding it.",
+          "pt": "O legado já estava sob tensão, então parar para pensar traz conflito. Encare com calma em vez de fugir."
+        },
+        "second": {
+          "en": "You enjoy the family security but refuse the pause it asks for. The question stays, waiting for the next crisis.",
+          "pt": "Você aproveita a segurança da família, mas evita a reflexão que ela pede. A pergunta fica, à espera da próxima crise."
+        },
+        "both": {
+          "en": "Old tension and a refusal to reflect keep the family stuck. Ask the oldest relative what they hope for; their answer can shift everyone's view.",
+          "pt": "Uma tensão antiga e a recusa em refletir deixam a família emperrada. Pergunte ao parente mais velho o que ele espera; a resposta pode mudar o olhar de todos."
+        }
+      },
+      "jungian": {
+        "en": "The senex, the archetype of tradition and order, can carry wisdom or rigidity. A pause lets the person see the family legacy from another angle and renew it by choice. Obedience without thought is the alternative, carrying on because it was always done that way.",
+        "pt": "O senex, o arquétipo da tradição e da ordem, pode carregar sabedoria ou rigidez. Uma pausa deixa a pessoa ver o legado da família de outro ângulo e renová-lo por escolha. A alternativa é a obediência sem pensamento, seguir em frente porque sempre foi feito assim."
+      }
+    }
+  ]
+}

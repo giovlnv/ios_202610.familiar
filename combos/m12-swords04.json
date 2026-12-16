@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m12",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m12",
+      "second": "swords04",
+      "title": {
+        "en": "Surrender into rest",
+        "pt": "Largar a luta para descansar"
+      },
+      "keywords": {
+        "en": [
+          "Pause that heals",
+          "Letting go to recover",
+          "Stillness after struggle",
+          "Rest as a new view"
+        ],
+        "pt": [
+          "Uma parada que cura",
+          "Soltar para se recuperar",
+          "Quietude depois da luta",
+          "O descanso como olhar novo"
+        ]
+      },
+      "summary": {
+        "en": "You give up the fight first: with an illness, with overwork, with a conflict that has drained you. Then you rest properly, a long weekend of sleep, a few weeks of quiet, a break from social media. From that stillness, your mind recovers, and you see your situation with fresh eyes.",
+        "pt": "Você desiste da briga: com uma doença, com o excesso de trabalho, com um conflito que esgotou as suas forças. Então descansa de verdade, um fim de semana prolongado de sono, algumas semanas de sossego, um tempo longe das redes sociais. Dessa quietude a mente se recupera, e você vê a sua situação com olhos novos."
+      },
+      "negative": {
+        "en": "Rest becomes withdrawal. You stay hidden so long that the world moves on without you.",
+        "pt": "O descanso vira retraimento. Você some por tanto tempo que o mundo segue sem você."
+      },
+      "advice": {
+        "en": "Plan a rest with a clear end. Afterwards, return to one task with fresh attention.",
+        "pt": "Planeje um descanso com fim marcado. Depois volte a uma tarefa com atenção renovada."
+      },
+      "reversed": {
+        "first": {
+          "en": "Rest that is not really rest leaves the mind running. Notice what thoughts keep pulling you back to work.",
+          "pt": "Um descanso que não descansa deixa a mente correndo. Repare em que pensamentos puxam você de volta para o trabalho."
+        },
+        "second": {
+          "en": "Recovery takes longer than you hoped, and the tiredness lingers past the holiday. Be patient with your body and mind.",
+          "pt": "A recuperação demora mais do que você esperava, e o cansaço continua depois das férias. Tenha paciência com o corpo e com a mente."
+        },
+        "both": {
+          "en": "Anxiety and avoidance keep you tired. Do one restful thing every day for a week; recovery builds slowly.",
+          "pt": "Ansiedade e fuga mantêm o cansaço. Faça uma coisa repousante por dia durante uma semana; a recuperação se constrói devagar."
+        }
+      },
+      "jungian": {
+        "en": "Introversion of libido, interest turning inwards, is part of how the psyche renews itself. Surrender lets the person rest without guilt, and that is when the mind actually starts to mend. The same retreat can become a hiding place, with recovery used as an excuse to put off returning to life.",
+        "pt": "A introversão da libido, o interesse se voltando para dentro, faz parte de como a psique se renova. Abrir mão da briga deixa a pessoa descansar sem culpa, e é aí que a mente de fato começa a se consertar. O mesmo recolhimento pode virar esconderijo, com a recuperação servindo de desculpa para adiar a volta à vida."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "m12",
+      "title": {
+        "en": "Rest that changes your view",
+        "pt": "Um retiro que vira as coisas do avesso"
+      },
+      "keywords": {
+        "en": [
+          "Recovery turns values around",
+          "Quiet leads to insight",
+          "Retreat, then a new angle",
+          "Stillness questioned"
+        ],
+        "pt": [
+          "A recuperação inverte os valores",
+          "O sossego leva à percepção",
+          "Recolhimento, depois um ângulo novo",
+          "A quietude posta em questão"
+        ]
+      },
+      "summary": {
+        "en": "You retreat first: a holiday, a medical leave, a few days alone after a hard month. In the quiet, something shifts, and you see your work or relationship from a new angle. When you return, you change how you live, perhaps working less or speaking up more.",
+        "pt": "Você se recolhe: umas férias, uma licença médica, alguns dias a sós depois de um mês difícil. No silêncio algo se desloca, e você vê o trabalho ou a relação por um ângulo novo. Quando volta, muda o jeito de viver, talvez trabalhando menos ou falando mais."
+      },
+      "negative": {
+        "en": "The new view unsettles you, so you go back to the old ways as soon as the rest is over.",
+        "pt": "O olhar novo incomoda, então você volta aos velhos hábitos assim que o descanso termina."
+      },
+      "advice": {
+        "en": "Bring one insight back from your retreat and make one change based on it within a week of returning.",
+        "pt": "Traga uma percepção do seu retiro e faça uma mudança baseada nela até uma semana depois da volta."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rest is restless or interrupted, so the new view does not come. Protect one full day of quiet.",
+          "pt": "O descanso é inquieto ou interrompido, e o olhar novo não chega. Proteja um dia inteiro de silêncio."
+        },
+        "second": {
+          "en": "You rest but refuse to let it change you. The insight fades as you slip back into habit.",
+          "pt": "Você descansa, mas não deixa que isso mude você. A percepção se apaga enquanto o hábito volta."
+        },
+        "both": {
+          "en": "Restlessness and a refusal to change keep you tired. Take another short break and act on what it shows you.",
+          "pt": "A inquietação e a recusa em mudar mantêm o cansaço. Faça outra parada curta e aja de acordo com o que ela mostrar."
+        }
+      },
+      "jungian": {
+        "en": "Jung valued withdrawal as a way to let the unconscious speak. Rest gives the person space to see their life differently. The gift is a new direction. The shadow is resting without listening, treating the retreat as a pause button rather than a turning point.",
+        "pt": "Jung valorizava o recolhimento como modo de deixar o inconsciente falar. O descanso dá à pessoa espaço para ver a própria vida de outro jeito. O dom é uma direção nova. A sombra é descansar sem escutar, tratando o retiro como um botão de pausa e não como um ponto de mudança."
+      }
+    }
+  ]
+}
