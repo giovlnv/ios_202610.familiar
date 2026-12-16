@@ -10,7 +10,8 @@
       "first": "pents10",
       "second": "pents13",
       "title": {
-        "en": "A family house, warmly kept"
+        "en": "A family house, warmly kept",
+        "pt": "Uma casa de família, mantida com calor"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Caring for many",
           "Rooted daily life",
           "Love in simple things"
+        ],
+        "pt": [
+          "Um lar herdado",
+          "Cuidar de muita gente",
+          "Uma rotina com raízes",
+          "Amor nas coisas simples"
         ]
       },
       "summary": {
-        "en": "Your parents leave you the family house, full of furniture, photographs and the smell of old wood. You turn it into a warm home where cousins stay, children run up and down the stairs and Sunday lunch lasts all afternoon. Caring for the place and the people becomes your daily rhythm, and you find a confidence you never had at work."
+        "en": "Your parents leave you the family house, full of furniture, photographs and the smell of old wood. You turn it into a warm home where cousins stay, children run up and down the stairs and Sunday lunch lasts all afternoon. Caring for the place and the people becomes your daily rhythm, and you find a confidence you never had at work.",
+        "pt": "Os seus pais deixam para você a casa da família, cheia de móveis, fotografias e cheiro de madeira velha. Você a transforma num lar acolhedor onde os primos se hospedam, as crianças sobem e descem a escada e o almoço de domingo dura a tarde toda. Cuidar do lugar e das pessoas vira o seu ritmo diário, e você encontra uma confiança que nunca teve no trabalho."
       },
       "negative": {
-        "en": "Caring for everyone can swallow you, so that the house runs on your exhaustion and nobody notices."
+        "en": "Caring for everyone can swallow you, so that the house runs on your exhaustion and nobody notices.",
+        "pt": "Cuidar de todos pode engolir você, e a casa passa a funcionar à custa do seu esgotamento sem que ninguém perceba."
       },
       "advice": {
-        "en": "Ask two relatives to take on one regular task each, and keep one evening a week for yourself."
+        "en": "Ask two relatives to take on one regular task each, and keep one evening a week for yourself.",
+        "pt": "Peça a dois parentes que assumam uma tarefa fixa cada um e guarde uma noite por semana para você."
       },
       "reversed": {
         "first": {
-          "en": "The house is kept like a museum: nothing can be moved, every room still arranged the way your parents left it, and the cousins feel like visitors. Let each of them change one thing before the next gathering."
+          "en": "The house is kept like a museum: nothing can be moved, every room still arranged the way your parents left it, and the cousins feel like visitors. Let each of them change one thing before the next gathering.",
+          "pt": "A casa é mantida como um museu: nada pode sair do lugar, cada cômodo continua arrumado como os seus pais deixaram, e os primos se sentem visitas. Deixe que cada um mude uma coisa antes do próximo encontro."
         },
         "second": {
-          "en": "You try to host like a hotel, with printed menus, matching linen and a rota, and the warmth goes stiff. Cook something simple, leave the table messy, and sit down with everyone."
+          "en": "You try to host like a hotel, with printed menus, matching linen and a rota, and the warmth goes stiff. Cook something simple, leave the table messy, and sit down with everyone.",
+          "pt": "Você tenta receber como um hotel, com cardápios impressos, roupa de cama combinando e escala de tarefas, e o calor fica rígido. Cozinhe algo simples, deixe a mesa bagunçada e sente-se com todo mundo."
         },
         "both": {
-          "en": "The gatherings stop and you stop pushing for them, and the house falls quiet room by room. Invite one cousin for one plain meal this month, and let the rest follow if it wants to."
+          "en": "The gatherings stop and you stop pushing for them, and the house falls quiet room by room. Invite one cousin for one plain meal this month, and let the rest follow if it wants to.",
+          "pt": "Os encontros param, você para de insistir neles, e a casa vai ficando em silêncio cômodo por cômodo. Convide um primo para uma refeição simples neste mês e deixe o resto vir, se quiser vir."
         }
       },
       "jungian": {
-        "en": "The Great Mother, the archetype of nourishing and holding, takes shape here as the keeper of a house that spans generations: the full fridge, the spare beds made, everyone's allergies remembered. Taking on that role gives your days weight and warmth, and it can also swallow the person who plays it. Keeping an evening and an interest outside the family's needs is what lets the care stay warm rather than dutiful."
+        "en": "The Great Mother, the archetype of nourishing and holding, takes shape here as the keeper of a house that spans generations: the full fridge, the spare beds made, everyone's allergies remembered. Taking on that role gives your days weight and warmth, and it can also swallow the person who plays it. Keeping an evening and an interest outside the family's needs is what lets the care stay warm rather than dutiful.",
+        "pt": "A Grande Mãe, o arquétipo que nutre e sustenta, toma forma aqui como quem guarda uma casa que atravessa gerações: a geladeira cheia, as camas extras arrumadas, as alergias de todo mundo lembradas. Assumir esse papel dá peso e calor aos seus dias, e também pode engolir quem o desempenha. Manter uma noite e um interesse fora das necessidades da família é o que deixa o cuidado continuar caloroso, e não obrigatório."
       }
     },
     {
       "first": "pents13",
       "second": "pents10",
       "title": {
-        "en": "Small kindnesses, a family made"
+        "en": "Small kindnesses, a family made",
+        "pt": "Pequenas gentilezas fazem uma família"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Neighbours who become kin",
           "A tradition born",
           "Bonds across years"
+        ],
+        "pt": [
+          "Cuidado do dia a dia",
+          "Vizinhos que viram parentes",
+          "Uma tradição nasce",
+          "Laços que atravessam os anos"
         ]
       },
       "summary": {
-        "en": "For years you have fed neighbours, looked after friends' pets and remembered everyone's birthday. Slowly that care turns into something larger: an annual street lunch, a shared tool library, a group of households who now treat each other as kin. You did not plan it, but you have built a kind of family out of ordinary kindness."
+        "en": "For years you have fed neighbours, looked after friends' pets and remembered everyone's birthday. Slowly that care turns into something larger: an annual street lunch, a shared tool library, a group of households who now treat each other as kin. You did not plan it, but you have built a kind of family out of ordinary kindness.",
+        "pt": "Há anos você alimenta vizinhos, cuida dos bichos dos amigos e lembra o aniversário de todo mundo. Aos poucos esse cuidado vira algo maior: um almoço anual na rua, uma biblioteca de ferramentas compartilhada, um grupo de casas que agora se tratam como parentes. Você não planejou nada disso, mas construiu uma espécie de família a partir da gentileza comum."
       },
       "negative": {
-        "en": "When care becomes tradition it can become obligation, and the people who rely on you may stop noticing the work you do."
+        "en": "When care becomes tradition it can become obligation, and the people who rely on you may stop noticing the work you do.",
+        "pt": "Quando o cuidado vira tradição, pode virar obrigação, e as pessoas que contam com você podem deixar de notar o trabalho que você faz."
       },
       "advice": {
-        "en": "Hand the organising of the next street lunch to someone else, and enjoy it as a guest."
+        "en": "Hand the organising of the next street lunch to someone else, and enjoy it as a guest.",
+        "pt": "Passe a organização do próximo almoço da rua para outra pessoa e aproveite o dia na mesa dos convidados."
       },
       "reversed": {
         "first": {
-          "en": "Underneath, you never trusted that you were liked for yourself, so you overdid the care, and the street leans on you too heavily. Let others step in."
+          "en": "Underneath, you never trusted that you were liked for yourself, so you overdid the care, and the street leans on you too heavily. Let others step in.",
+          "pt": "No fundo, você nunca confiou que gostassem de você por quem você é, então exagerou no cuidado, e a rua se apoia demais em você. Deixe que outras pessoas assumam."
         },
         "second": {
-          "en": "The kinship is slow to come: for a year the lunches are polite and nobody borrows from the tool library. Keep going through a second year, because trust between neighbours is built by turning up."
+          "en": "The kinship is slow to come: for a year the lunches are polite and nobody borrows from the tool library. Keep going through a second year, because trust between neighbours is built by turning up.",
+          "pt": "O parentesco demora a chegar: por um ano os almoços são educados e ninguém pega nada emprestado na biblioteca de ferramentas. Continue por um segundo ano, porque a confiança entre vizinhos se constrói aparecendo."
         },
         "both": {
-          "en": "You run out of steam, and the street, used to you doing everything, waits instead of stepping in. Say plainly that you are stepping back, and ask who will take the next lunch."
+          "en": "You run out of steam, and the street, used to you doing everything, waits instead of stepping in. Say plainly that you are stepping back, and ask who will take the next lunch.",
+          "pt": "Você perde o fôlego, e a rua, acostumada a ver você fazer tudo, espera em vez de agir. Diga com clareza que vai dar um passo atrás e pergunte quem cuida do próximo almoço."
         }
       },
       "jungian": {
-        "en": "Kinship libido, the human need to belong to a group the way one belongs to a family, finds an outlet here in a street full of neighbours. Your care was the thread that wove it, which is why it can feel as if you are holding everything. Letting others take a turn shows whether the kinship is real, and usually it is."
+        "en": "Kinship libido, the human need to belong to a group the way one belongs to a family, finds an outlet here in a street full of neighbours. Your care was the thread that wove it, which is why it can feel as if you are holding everything. Letting others take a turn shows whether the kinship is real, and usually it is.",
+        "pt": "A libido de parentesco, a necessidade humana de pertencer a um grupo como se pertence a uma família, encontra aqui uma saída numa rua cheia de vizinhos. O seu cuidado foi o fio que teceu essa rede, e é por isso que pode parecer que tudo depende de você. Deixar que outros assumam a vez mostra se o parentesco é real, e em geral ele é."
       }
     }
   ]

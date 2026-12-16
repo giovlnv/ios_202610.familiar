@@ -10,7 +10,8 @@
       "first": "swords02",
       "second": "pents11",
       "title": {
-        "en": "A truce at the coding club"
+        "en": "A truce at the coding club",
+        "pt": "Uma trégua no clube de programação"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A parent and a teenager",
           "Learning side by side",
           "Curiosity shared"
+        ],
+        "pt": [
+          "O impasse do tempo de tela",
+          "Duas gerações na mesma mesa",
+          "Aprender lado a lado",
+          "Curiosidade compartilhada"
         ]
       },
       "summary": {
-        "en": "You and your fourteen-year-old have been locked in a standoff over screen time for months, each defending a position and neither giving ground. Then you sign up together for a Saturday coding club at the library. Building a small maze game side by side, you see how quick your teenager is, and they see you struggle and keep going."
+        "en": "You and your fourteen-year-old have been locked in a standoff over screen time for months, each defending a position and neither giving ground. Then you sign up together for a Saturday coding club at the library. Building a small maze game side by side, you see how quick your teenager is, and they see you struggle and keep going.",
+        "pt": "Há meses o tempo de tela virou uma queda de braço na sua casa, com alguém de catorze anos de um lado e você do outro, cada lado defendendo a sua posição e nenhum cedendo terreno. Até que vocês se inscrevem num clube de programação aos sábados, na biblioteca. Montando lado a lado um pequeno jogo de labirinto, você percebe a rapidez do raciocínio adolescente, e do outro lado da mesa alguém vê você empacar e seguir em frente."
       },
       "negative": {
-        "en": "The club can become a pleasant way around the old disagreement. If screen time is never actually discussed, the standoff waits for you at home."
+        "en": "The club can become a pleasant way around the old disagreement. If screen time is never actually discussed, the standoff waits for you at home.",
+        "pt": "O clube pode virar um jeito agradável de contornar a velha discordância. Se o tempo de tela nunca for de fato discutido, o impasse espera vocês em casa."
       },
       "advice": {
-        "en": "Talk about screen time on the walk back from the club, while the mood is good, and agree one rule you both helped write."
+        "en": "Talk about screen time on the walk back from the club, while the mood is good, and agree one rule you both helped write.",
+        "pt": "Fale sobre o tempo de tela na volta do clube, enquanto o clima está bom, e combine uma regra que os dois lados ajudaram a escrever."
       },
       "reversed": {
         "first": {
-          "en": "The standoff was more about your own worry than their screen time. Seeing that makes the club a real truce rather than a tactic."
+          "en": "The standoff was more about your own worry than their screen time. Seeing that makes the club a real truce rather than a tactic.",
+          "pt": "O impasse tinha mais a ver com a sua preocupação do que com o tempo de tela. Ver isso faz do clube uma trégua de verdade, e não uma tática."
         },
         "second": {
-          "en": "Curiosity fades after a few weeks and the club turns into a chore you both drag yourselves to. Choose a project you both want to finish and give it a deadline."
+          "en": "Curiosity fades after a few weeks and the club turns into a chore you both drag yourselves to. Choose a project you both want to finish and give it a deadline.",
+          "pt": "A curiosidade some depois de algumas semanas, e o clube vira uma obrigação que se arrasta. Escolha um projeto que valha a pena terminar a dois e dê a ele um prazo."
         },
         "both": {
-          "en": "Saturdays slip back to separate rooms, and the argument and the club both lapse. Suggest one small thing to build together at the kitchen table, and see where it leads."
+          "en": "Saturdays slip back to separate rooms, and the argument and the club both lapse. Suggest one small thing to build together at the kitchen table, and see where it leads.",
+          "pt": "Os sábados voltam a ser de portas fechadas, cada pessoa no seu quarto, e tanto a briga quanto o clube perdem força. Proponha montar alguma coisa pequena a dois na mesa da cozinha e veja aonde isso leva."
         }
       },
       "jungian": {
-        "en": "The divine child is the image of new beginnings, the part of us that is curious and starts again without shame. In the club you both touch it: you as the slow beginner, your teenager as the quick one. Meeting as learners softens the standoff, because neither of you has to be the authority for an afternoon."
+        "en": "The divine child is the image of new beginnings, the part of us that is curious and starts again without shame. In the club you both touch it: you as the slow beginner, your teenager as the quick one. Meeting as learners softens the standoff, because neither of you has to be the authority for an afternoon.",
+        "pt": "A criança divina é a imagem dos recomeços, a parte de nós que é curiosa e começa de novo sem vergonha. No clube, os dois lados tocam nela: você no papel de quem aprende devagar, a outra pessoa no de quem aprende rápido. Encontrar-se como aprendizes suaviza o impasse, porque por uma tarde ninguém precisa ser a autoridade."
       }
     },
     {
       "first": "pents11",
       "second": "swords02",
       "title": {
-        "en": "Pastry or the hot line"
+        "en": "Pastry or the hot line",
+        "pt": "Confeitaria ou praça quente"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Fascinated by everything",
           "The head chef's question",
           "Avoiding the answer"
+        ],
+        "pt": [
+          "Primeiro ano de aprendizagem",
+          "Fascínio por tudo",
+          "A pergunta do chef",
+          "Fugir da resposta"
         ]
       },
       "summary": {
-        "en": "As a first-year apprentice chef, you are fascinated by every corner of the kitchen and stay late to practise sauces and laminated dough alike. The head chef now asks you to choose between specialising in pastry or the hot line. You keep saying you need more time, and the question follows you through every service."
+        "en": "As a first-year apprentice chef, you are fascinated by every corner of the kitchen and stay late to practise sauces and laminated dough alike. The head chef now asks you to choose between specialising in pastry or the hot line. You keep saying you need more time, and the question follows you through every service.",
+        "pt": "No primeiro ano de aprendizagem na cozinha, tudo fascina você, e você fica até tarde treinando molhos e massa folhada com o mesmo gosto. Agora o chef pede que você escolha entre se especializar na confeitaria ou na praça quente. Você continua dizendo que precisa de mais tempo, e a pergunta segue você em cada serviço."
       },
       "negative": {
-        "en": "Avoiding the choice makes you look uncommitted, and the head chef will choose for you. Your curiosity can turn into a reason never to settle on anything."
+        "en": "Avoiding the choice makes you look uncommitted, and the head chef will choose for you. Your curiosity can turn into a reason never to settle on anything.",
+        "pt": "Fugir da escolha passa a impressão de falta de compromisso, e o chef vai escolher por você. A sua curiosidade pode virar um motivo para nunca se firmar em nada."
       },
       "advice": {
-        "en": "Ask to work a full week in each section, write down what you looked forward to each morning, and give your answer at the end."
+        "en": "Ask to work a full week in each section, write down what you looked forward to each morning, and give your answer at the end.",
+        "pt": "Peça para trabalhar uma semana inteira em cada praça, anote o que dava vontade de fazer a cada manhã e dê a sua resposta no fim."
       },
       "reversed": {
         "first": {
-          "en": "Your fascination was partly fear of failing; trying everything kept you from being judged on one thing. Pick one and let yourself be a beginner there."
+          "en": "Your fascination was partly fear of failing; trying everything kept you from being judged on one thing. Pick one and let yourself be a beginner there.",
+          "pt": "O fascínio era em parte medo de errar; experimentar de tudo evitava que julgassem você por uma coisa só. Escolha uma e se permita começar do zero ali."
         },
         "second": {
-          "en": "The choice comes too fast, made to please the chef rather than yourself. Go back and tell him which section you would pick if nobody were watching."
+          "en": "The choice comes too fast, made to please the chef rather than yourself. Go back and tell him which section you would pick if nobody were watching.",
+          "pt": "A escolha vem rápido demais, feita para agradar ao chef e não a você. Volte e diga a ele que praça escolheria se ninguém estivesse olhando."
         },
         "both": {
-          "en": "Undecided and less curious by the week, you start to dread the kitchen you loved. Ask a chef you admire outside work how they chose their own line."
+          "en": "Undecided and less curious by the week, you start to dread the kitchen you loved. Ask a chef you admire outside work how they chose their own line.",
+          "pt": "Sem decidir e com menos curiosidade a cada semana, você começa a temer a cozinha que amava. Pergunte a alguém da área que você admira, fora do trabalho, como fez a própria escolha."
         }
       },
       "jungian": {
-        "en": "The inferior function is the way of meeting life we use least and trust least. If you lead with intuition, seeing all the possibilities at once, your weaker side is sensation, the plain choice of what your hands will do each day. The stalemate is that weaker side being asked to decide, and it needs a concrete test, not more imagining."
+        "en": "The inferior function is the way of meeting life we use least and trust least. If you lead with intuition, seeing all the possibilities at once, your weaker side is sensation, the plain choice of what your hands will do each day. The stalemate is that weaker side being asked to decide, and it needs a concrete test, not more imagining.",
+        "pt": "A função inferior é o modo de lidar com a vida que usamos menos e em que menos confiamos. Se você se guia pela intuição, vendo todas as possibilidades de uma vez, o seu lado mais fraco é a sensação, a escolha simples do que as suas mãos vão fazer todo dia. O impasse é esse lado mais fraco sendo chamado a decidir, e ele precisa de um teste concreto, não de mais imaginação."
       }
     }
   ]

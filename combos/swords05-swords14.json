@@ -10,7 +10,8 @@
       "first": "swords05",
       "second": "swords14",
       "title": {
-        "en": "After the strike, in charge"
+        "en": "After the strike, in charge",
+        "pt": "Depois da greve, no comando"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A promotion",
           "Fair or revengeful",
           "Judging well"
+        ],
+        "pt": [
+          "Uma greve perdida",
+          "Uma promoção",
+          "Justiça ou vingança",
+          "Julgar bem"
         ]
       },
       "summary": {
-        "en": "The strike at the packaging factory ended in defeat, and you, one of the loudest voices, were promoted to shift manager a month later. Now you hold the rota and the discipline for the same people who walked out with you. The question is whether you can judge fairly, without revenge and without favour."
+        "en": "The strike at the packaging factory ended in defeat, and you, one of the loudest voices, were promoted to shift manager a month later. Now you hold the rota and the discipline for the same people who walked out with you. The question is whether you can judge fairly, without revenge and without favour.",
+        "pt": "A greve na fábrica de embalagens terminou em derrota, e você, uma das vozes mais altas, ganhou um mês depois a promoção para a supervisão de turno. Agora a escala e a disciplina das mesmas pessoas que cruzaram os braços com você estão nas suas mãos. A questão é se você consegue julgar com justiça, sem vingança e sem favor."
       },
       "negative": {
-        "en": "Authority after defeat can turn into control. If you punish old rivals or protect old friends, you become the unfair boss you struck against."
+        "en": "Authority after defeat can turn into control. If you punish old rivals or protect old friends, you become the unfair boss you struck against.",
+        "pt": "A autoridade depois da derrota pode virar controle. Se você punir antigos rivais ou proteger antigos amigos, vira a chefia injusta contra a qual você fez greve."
       },
       "advice": {
-        "en": "Write down the rules you will use for rota and discipline, share them openly, and apply them the same to everyone."
+        "en": "Write down the rules you will use for rota and discipline, share them openly, and apply them the same to everyone.",
+        "pt": "Escreva as regras que vai usar para a escala e a disciplina, divulgue-as abertamente e aplique-as igual a todo mundo."
       },
       "reversed": {
         "first": {
-          "en": "The strike was lost partly because of choices you pushed. Admit that to yourself before you judge others."
+          "en": "The strike was lost partly because of choices you pushed. Admit that to yourself before you judge others.",
+          "pt": "A greve foi perdida em parte por escolhas que você defendeu. Admita isso para si antes de julgar os outros."
         },
         "second": {
-          "en": "You hold the authority but hide behind the rules, cold and distant. Talk to the shift as people, not as a manager."
+          "en": "You hold the authority but hide behind the rules, cold and distant. Talk to the shift as people, not as a manager.",
+          "pt": "Você tem a autoridade, mas se esconde atrás das regras, com frieza e distância. Converse com o pessoal do turno de pessoa para pessoa, não como chefia."
         },
         "both": {
-          "en": "Old wounds and new power mix badly, and the shift starts talking behind your back. Ask a former colleague from the strike for honest feedback on how you are doing."
+          "en": "Old wounds and new power mix badly, and the shift starts talking behind your back. Ask a former colleague from the strike for honest feedback on how you are doing.",
+          "pt": "Feridas antigas e poder novo se misturam mal, e o turno começa a falar pelas suas costas. Peça a um ex-colega da greve um retorno honesto sobre como você está se saindo."
         }
       },
       "jungian": {
-        "en": "Moving from rebel to manager wakes the senex in you, the part that loves order and fixed rules, just when old scores from the strike are fresh. Left to itself, it would turn the rota into a punishment for the people who walked out beside you. Writing the rules down and applying them to friends and rivals alike keeps that order fair rather than vengeful."
+        "en": "Moving from rebel to manager wakes the senex in you, the part that loves order and fixed rules, just when old scores from the strike are fresh. Left to itself, it would turn the rota into a punishment for the people who walked out beside you. Writing the rules down and applying them to friends and rivals alike keeps that order fair rather than vengeful.",
+        "pt": "Passar da rebeldia à chefia desperta o senex em você, a parte que ama a ordem e as regras fixas, justo quando as contas antigas da greve ainda estão frescas. Deixado por conta própria, ele transformaria a escala num castigo para quem cruzou os braços ao seu lado. Escrever as regras e aplicá-las a amigos e rivais do mesmo jeito mantém essa ordem justa, e não vingativa."
       }
     },
     {
       "first": "swords14",
       "second": "swords05",
       "title": {
-        "en": "Overruled, then outbid"
+        "en": "Overruled, then outbid",
+        "pt": "Voto vencido, proposta perdida"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Overruling your daughter",
           "Electric lorries",
           "Authority kept, contract lost"
+        ],
+        "pt": [
+          "No comando da firma da família",
+          "Desautorizar a sua filha",
+          "Caminhões elétricos",
+          "A autoridade mantida, o contrato perdido"
         ]
       },
       "summary": {
-        "en": "As head of the family haulage firm, you overruled your daughter's idea to bid for the supermarket contract with electric lorries. A bigger rival took that very approach and won. You kept your authority, and the firm lost the contract."
+        "en": "As head of the family haulage firm, you overruled your daughter's idea to bid for the supermarket contract with electric lorries. A bigger rival took that very approach and won. You kept your authority, and the firm lost the contract.",
+        "pt": "No comando da transportadora da família, você vetou a ideia da sua filha de disputar o contrato do supermercado com caminhões elétricos. Um concorrente maior usou exatamente essa abordagem e venceu. Você manteve a sua autoridade, e a firma perdeu o contrato."
       },
       "negative": {
-        "en": "Holding on to authority after a defeat can push your daughter away. If you defend the decision, she may stop bringing ideas at all."
+        "en": "Holding on to authority after a defeat can push your daughter away. If you defend the decision, she may stop bringing ideas at all.",
+        "pt": "Agarrar-se à autoridade depois de uma derrota pode afastar a sua filha. Se você defender a decisão, ela pode parar de trazer ideias de vez."
       },
       "advice": {
-        "en": "Tell your daughter plainly that she was right, and ask her to lead the next bid."
+        "en": "Tell your daughter plainly that she was right, and ask her to lead the next bid.",
+        "pt": "Diga à sua filha com clareza que ela tinha razão e peça que ela lidere a próxima proposta."
       },
       "reversed": {
         "first": {
-          "en": "Money was tight that year, and the caution had its reasons. Explain that, but admit the mistake too."
+          "en": "Money was tight that year, and the caution had its reasons. Explain that, but admit the mistake too.",
+          "pt": "O dinheiro estava curto naquele ano, e a cautela tinha os seus motivos. Explique isso, mas admita o erro também."
         },
         "second": {
-          "en": "You keep your authority but stop using it, letting everyone drift. Make one clear decision this month and own it."
+          "en": "You keep your authority but stop using it, letting everyone drift. Make one clear decision this month and own it.",
+          "pt": "Você mantém a autoridade, mas para de usá-la, e deixa todo mundo à deriva. Tome uma decisão clara neste mês e assuma-a."
         },
         "both": {
-          "en": "The lost contract is never discussed, and your daughter has stopped coming to the Monday meetings. Take her for lunch and listen to her ideas without judging them."
+          "en": "The lost contract is never discussed, and your daughter has stopped coming to the Monday meetings. Take her for lunch and listen to her ideas without judging them.",
+          "pt": "O contrato perdido nunca é discutido, e a sua filha parou de ir às reuniões de segunda. Leve-a para almoçar e escute as ideias dela sem julgar."
         }
       },
       "jungian": {
-        "en": "Authority that refuses to learn hardens, and losing the contract is the psyche's correction. Enantiodromia, the swing of anything one-sided into its opposite, is at work: the firm's caution, pushed too far, has become its risk. Handing the next bid to your daughter lets the new idea in before the swing goes further."
+        "en": "Authority that refuses to learn hardens, and losing the contract is the psyche's correction. Enantiodromia, the swing of anything one-sided into its opposite, is at work: the firm's caution, pushed too far, has become its risk. Handing the next bid to your daughter lets the new idea in before the swing goes further.",
+        "pt": "A autoridade que se recusa a aprender endurece, e perder o contrato é a correção da psique. A enantiodromia, a virada de tudo o que é unilateral no seu oposto, está em ação: a cautela da firma, levada longe demais, virou o seu risco. Entregar a próxima proposta à sua filha deixa a ideia nova entrar antes que a virada vá mais longe."
       }
     }
   ]

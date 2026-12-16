@@ -10,7 +10,8 @@
       "first": "cups01",
       "second": "swords01",
       "title": {
-        "en": "A feeling that needs naming"
+        "en": "A feeling that needs naming",
+        "pt": "Um sentimento que pede nome"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Clarity cuts in",
           "Saying it plainly",
           "Honest beginnings"
+        ],
+        "pt": [
+          "O amor chega",
+          "A clareza corta",
+          "Dizer com simplicidade",
+          "Começos honestos"
         ]
       },
       "summary": {
-        "en": "You have spent the summer falling for your climbing partner without saying a word, the feeling growing every weekend on the crag. One evening in the car park you realise you cannot keep pretending it is only friendship. You decide to tell them, clearly and kindly, before the season ends."
+        "en": "You have spent the summer falling for your climbing partner without saying a word, the feeling growing every weekend on the crag. One evening in the car park you realise you cannot keep pretending it is only friendship. You decide to tell them, clearly and kindly, before the season ends.",
+        "pt": "Você passou o verão se apaixonando, sem dizer uma palavra, pela pessoa com quem escala, e o sentimento cresceu a cada fim de semana na rocha. Numa noite, no estacionamento, você percebe que não dá mais para fingir que é só amizade. Você decide contar a ela, com clareza e delicadeza, antes de a temporada acabar."
       },
       "negative": {
-        "en": "Clear words can come out too sharp when feeling is high. If you blurt it out as an ultimatum, you may lose the friendship as well as the chance."
+        "en": "Clear words can come out too sharp when feeling is high. If you blurt it out as an ultimatum, you may lose the friendship as well as the chance.",
+        "pt": "Palavras claras podem sair afiadas demais quando o sentimento está alto. Se você despeja tudo como um ultimato, pode perder a amizade junto com a chance."
       },
       "advice": {
-        "en": "Choose a quiet moment, say what you feel in two sentences, and give them time to answer."
+        "en": "Choose a quiet moment, say what you feel in two sentences, and give them time to answer.",
+        "pt": "Escolha um momento tranquilo, diga o que sente em duas frases e dê tempo para a resposta."
       },
       "reversed": {
         "first": {
-          "en": "The feeling is more fantasy than love, built on weekends when you only see their best side. Spend an ordinary day together first."
+          "en": "The feeling is more fantasy than love, built on weekends when you only see their best side. Spend an ordinary day together first.",
+          "pt": "O sentimento é mais fantasia do que amor, construído em fins de semana em que você só vê o melhor lado dessa pessoa. Passe primeiro um dia comum na companhia dela."
         },
         "second": {
-          "en": "You find the words but they come out muddled, half joke and half confession. Say it again, plainly, the next time you meet."
+          "en": "You find the words but they come out muddled, half joke and half confession. Say it again, plainly, the next time you meet.",
+          "pt": "Você encontra as palavras, mas elas saem embaralhadas, metade piada e metade confissão. Diga de novo, com simplicidade, no próximo encontro."
         },
         "both": {
-          "en": "The feeling stays unspoken and the season ends. Write it down for yourself, then decide whether to send it."
+          "en": "The feeling stays unspoken and the season ends. Write it down for yourself, then decide whether to send it.",
+          "pt": "O sentimento fica sem ser dito e a temporada acaba. Escreva tudo para você e depois decida se vai mandar."
         }
       },
       "jungian": {
-        "en": "Eros, the pull to connect, and Logos, the power to name and distinguish, need each other. A feeling left unnamed stays private and vague; named, it can become a relationship or be let go. Finding the right words is a way of honouring the feeling while giving it a clear shape."
+        "en": "Eros, the pull to connect, and Logos, the power to name and distinguish, need each other. A feeling left unnamed stays private and vague; named, it can become a relationship or be let go. Finding the right words is a way of honouring the feeling while giving it a clear shape.",
+        "pt": "Eros, o impulso de se ligar, e Logos, o poder de nomear e distinguir, precisam um do outro. Um sentimento sem nome continua íntimo e vago; com nome, pode virar uma relação ou ser deixado ir. Encontrar as palavras certas é um jeito de honrar o sentimento dando a ele uma forma clara."
       }
     },
     {
       "first": "swords01",
       "second": "cups01",
       "title": {
-        "en": "A clear decision opens the heart"
+        "en": "A clear decision opens the heart",
+        "pt": "Uma decisão clara abre o coração"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Feeling released",
           "Clearing the way",
           "A fresh start"
+        ],
+        "pt": [
+          "Um momento de verdade",
+          "Sentimento liberado",
+          "Abrir caminho",
+          "Um recomeço"
         ]
       },
       "summary": {
-        "en": "After months of weighing up whether to swap your job at the bank for training as a primary teacher, you finally decide. You hand in your notice on a Monday, and by Wednesday you feel lighter than you have in years, a warm, open feeling you had forgotten."
+        "en": "After months of weighing up whether to swap your job at the bank for training as a primary teacher, you finally decide. You hand in your notice on a Monday, and by Wednesday you feel lighter than you have in years, a warm, open feeling you had forgotten.",
+        "pt": "Depois de meses pesando se troca o emprego no banco por uma formação em pedagogia, você enfim decide. Você pede demissão numa segunda-feira e, na quarta, sente uma leveza que não sentia havia anos, um sentimento quente e aberto que você tinha esquecido."
       },
       "negative": {
-        "en": "Relief can make you dismiss the doubts you had. If you rush into the training without checking the practical side, the joy may turn into panic in the first term."
+        "en": "Relief can make you dismiss the doubts you had. If you rush into the training without checking the practical side, the joy may turn into panic in the first term.",
+        "pt": "O alívio pode fazer você descartar as dúvidas que tinha. Se você mergulha na formação sem olhar o lado prático, a alegria pode virar pânico no primeiro semestre."
       },
       "advice": {
-        "en": "Enjoy the lightness, then spend a day in a school before your course starts."
+        "en": "Enjoy the lightness, then spend a day in a school before your course starts.",
+        "pt": "Aproveite a leveza e depois passe um dia numa escola antes de o curso começar."
       },
       "reversed": {
         "first": {
-          "en": "The decision was less clear than it felt, and part of you is still unsure. Let the doubts speak once more before you sign anything."
+          "en": "The decision was less clear than it felt, and part of you is still unsure. Let the doubts speak once more before you sign anything.",
+          "pt": "A decisão era menos clara do que pareceu, e uma parte de você ainda tem dúvidas. Deixe as dúvidas falarem mais uma vez antes de assinar qualquer coisa."
         },
         "second": {
-          "en": "The joy is real but fragile; it dips on the first hard day. Expect that, and do not take it as a sign you chose wrong."
+          "en": "The joy is real but fragile; it dips on the first hard day. Expect that, and do not take it as a sign you chose wrong.",
+          "pt": "A alegria é real, mas frágil; ela cai no primeiro dia difícil. Conte com isso e não tome como sinal de que você escolheu errado."
         },
         "both": {
-          "en": "You keep weighing and the feeling never arrives. Set a date for the decision and keep it."
+          "en": "You keep weighing and the feeling never arrives. Set a date for the decision and keep it.",
+          "pt": "Você continua pesando e o sentimento nunca chega. Marque uma data para a decisão e cumpra."
         }
       },
       "jungian": {
-        "en": "A clear decision can release feeling that indecision had locked away. Doubt holds libido in suspension; choosing lets it flow again, often as joy. The task is to keep some of that clarity alive in the months ahead, when the first rush settles into ordinary work."
+        "en": "A clear decision can release feeling that indecision had locked away. Doubt holds libido in suspension; choosing lets it flow again, often as joy. The task is to keep some of that clarity alive in the months ahead, when the first rush settles into ordinary work.",
+        "pt": "Uma decisão clara pode liberar o sentimento que a indecisão mantinha trancado. A dúvida mantém a libido em suspenso; escolher a deixa correr de novo, muitas vezes como alegria. A tarefa é manter viva um pouco dessa clareza nos meses seguintes, quando o primeiro impulso assentar no trabalho de todo dia."
       }
     }
   ]

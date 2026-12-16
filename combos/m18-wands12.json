@@ -10,7 +10,8 @@
       "first": "m18",
       "second": "wands12",
       "title": {
-        "en": "Restless nights, a sudden road trip"
+        "en": "Restless nights, a sudden road trip",
+        "pt": "Noites inquietas, viagem de repente"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Booking on impulse",
           "Flight dressed as adventure",
           "Knowing how far to go"
+        ],
+        "pt": [
+          "Inquietação procurando uma porta",
+          "Reservar por impulso",
+          "Fuga vestida de aventura",
+          "Saber até onde ir"
         ]
       },
       "summary": {
-        "en": "Weeks of restless nights and a mood you cannot shake end one Thursday when you book a ferry and a week of hostels, leaving on Saturday. The rush of packing feels wonderful. Somewhere on the motorway it occurs to you that you have not sorted things with work properly, and that you are not sure what you are driving away from."
+        "en": "Weeks of restless nights and a mood you cannot shake end one Thursday when you book a ferry and a week of hostels, leaving on Saturday. The rush of packing feels wonderful. Somewhere on the motorway it occurs to you that you have not sorted things with work properly, and that you are not sure what you are driving away from.",
+        "pt": "Semanas de noites agitadas e de um humor que não larga você terminam numa quinta-feira, quando você reserva uma balsa e uma semana de albergues, com saída no sábado. A pressa de fazer as malas é uma delícia. Em algum ponto da estrada ocorre a você que não acertou direito as coisas no trabalho, e que não sabe bem do que está fugindo."
       },
       "negative": {
-        "en": "Acting on a mood without knowing what it is turns adventure into flight. Plans made in a rush tend to collapse halfway, and the restlessness comes back with you."
+        "en": "Acting on a mood without knowing what it is turns adventure into flight. Plans made in a rush tend to collapse halfway, and the restlessness comes back with you.",
+        "pt": "Agir por um humor sem saber o que ele é transforma aventura em fuga. Planos feitos às pressas costumam desmoronar no meio do caminho, e a inquietação volta junto com você."
       },
       "advice": {
-        "en": "Go, but call work today and sort the time off properly. On the trip, keep a notebook of what you notice yourself feeling."
+        "en": "Go, but call work today and sort the time off properly. On the trip, keep a notebook of what you notice yourself feeling.",
+        "pt": "Vá, mas ligue hoje para o trabalho e acerte a folga como se deve. Na viagem, leve um caderno e anote o que você percebe sentir."
       },
       "reversed": {
         "first": {
-          "en": "The restlessness was never felt, only acted out, so even you are surprised by the trip. Ask yourself on the first evening what you needed."
+          "en": "The restlessness was never felt, only acted out, so even you are surprised by the trip. Ask yourself on the first evening what you needed.",
+          "pt": "A inquietação nunca foi sentida, só posta em ato, então a viagem pega de surpresa até você. Na primeira noite, pergunte a si do que precisava."
         },
         "second": {
-          "en": "The mood is strong but the urge to act stalls; you browse ferries every night and book nothing. Take a single day trip this weekend."
+          "en": "The mood is strong but the urge to act stalls; you browse ferries every night and book nothing. Take a single day trip this weekend.",
+          "pt": "O humor é forte, mas o impulso de agir empaca; você olha horários de balsa toda noite e não reserva nada. Faça um único passeio de um dia neste fim de semana."
         },
         "both": {
-          "en": "The restlessness sinks into lethargy and the urge to move disappears. Walk a route you have never taken, starting from your front door."
+          "en": "The restlessness sinks into lethargy and the urge to move disappears. Walk a route you have never taken, starting from your front door.",
+          "pt": "A inquietação afunda em letargia e a vontade de se mexer desaparece. Faça a pé um trajeto que você nunca fez, saindo da porta de casa."
         }
       },
       "jungian": {
-        "en": "Restlessness is often the unconscious calling for change, and action is the ego's quickest answer. The question is whether the movement is outer only. A trip helps when it carries a question; without one it repeats the mood in a new place. The hot impulse needs some intuition, Jung's function of sensing where things lead, about where and why."
+        "en": "Restlessness is often the unconscious calling for change, and action is the ego's quickest answer. The question is whether the movement is outer only. A trip helps when it carries a question; without one it repeats the mood in a new place. The hot impulse needs some intuition, Jung's function of sensing where things lead, about where and why.",
+        "pt": "A inquietação muitas vezes é o inconsciente pedindo mudança, e a ação é a resposta mais rápida do ego. A questão é se o movimento é só exterior. Uma viagem ajuda quando leva uma pergunta junto; sem ela, repete o humor num lugar novo. O impulso quente precisa de alguma intuição, a função que para Jung pressente aonde as coisas levam, sobre o onde e o porquê."
       }
     },
     {
       "first": "wands12",
       "second": "m18",
       "title": {
-        "en": "Half-finished and second-guessing"
+        "en": "Half-finished and second-guessing",
+        "pt": "Obra pela metade, cabeça em dúvida"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Walls knocked down too soon",
           "Doubts in the dust",
           "Joining drive and purpose"
+        ],
+        "pt": [
+          "Uma explosão de entusiasmo",
+          "Paredes derrubadas cedo demais",
+          "Dúvidas na poeira",
+          "Unir ímpeto e propósito"
         ]
       },
       "summary": {
-        "en": "You bought the old flat and started knocking walls down the first weekend, full of plans and certain of the vision. Three months in, the money is thinner, the builder is unreliable, and you stand in the dust at night unsure what you were thinking. The bold charge has run into a long, confusing middle."
+        "en": "You bought the old flat and started knocking walls down the first weekend, full of plans and certain of the vision. Three months in, the money is thinner, the builder is unreliable, and you stand in the dust at night unsure what you were thinking. The bold charge has run into a long, confusing middle.",
+        "pt": "Você comprou o apartamento antigo e começou a derrubar paredes já no primeiro fim de semana, com muitos planos e a certeza da visão. Três meses depois, o dinheiro está mais curto, o empreiteiro some e reaparece, e à noite você fica de pé no meio da poeira sem entender o que tinha na cabeça. A investida ousada esbarrou num meio de caminho longo e confuso."
       },
       "negative": {
-        "en": "Doubt after a rushed start makes you swing between abandoning the project and charging at it again. Either way, decisions get made on mood rather than on the plans."
+        "en": "Doubt after a rushed start makes you swing between abandoning the project and charging at it again. Either way, decisions get made on mood rather than on the plans.",
+        "pt": "A dúvida depois de um começo apressado faz você oscilar entre abandonar a obra e atacá-la de novo. Nos dois casos, as decisões saem do humor, e não do projeto."
       },
       "advice": {
-        "en": "Write down what has to be finished for the flat to be liveable, and do only that. Get one second opinion on the budget."
+        "en": "Write down what has to be finished for the flat to be liveable, and do only that. Get one second opinion on the budget.",
+        "pt": "Anote o que precisa ficar pronto para o apartamento ser habitável e faça só isso. Peça uma segunda opinião sobre o orçamento."
       },
       "reversed": {
         "first": {
-          "en": "The start was hesitant rather than rushed, and the confusion now comes from never having a clear plan. Draw one up before you buy anything else."
+          "en": "The start was hesitant rather than rushed, and the confusion now comes from never having a clear plan. Draw one up before you buy anything else.",
+          "pt": "O começo foi hesitante, e não apressado, e a confusão de agora vem de nunca ter havido um plano claro. Desenhe um antes de comprar mais qualquer coisa."
         },
         "second": {
-          "en": "The charge goes on and you refuse to feel any doubt, adding new jobs to the list. Stop for a week and look at what you have."
+          "en": "The charge goes on and you refuse to feel any doubt, adding new jobs to the list. Stop for a week and look at what you have.",
+          "pt": "A investida continua e você se recusa a sentir qualquer dúvida, acrescentando serviços novos à lista. Pare por uma semana e olhe o que você já tem."
         },
         "both": {
-          "en": "The drive is gone and the doubts are buried; you have simply stopped going round to the flat. Visit it this weekend and finish one small job."
+          "en": "The drive is gone and the doubts are buried; you have simply stopped going round to the flat. Visit it this weekend and finish one small job.",
+          "pt": "O ímpeto se foi e as dúvidas estão enterradas; você simplesmente parou de ir ao apartamento. Vá lá neste fim de semana e termine um serviço pequeno."
         }
       },
       "jungian": {
-        "en": "The fire of a bold start is close to what Jung called inflation, a sense of being bigger and surer than you are. The long middle brings the deflation: money worries, doubts, a wish to be rescued. That drop is painful but useful, because the plan that comes out of it fits the actual person and budget."
+        "en": "The fire of a bold start is close to what Jung called inflation, a sense of being bigger and surer than you are. The long middle brings the deflation: money worries, doubts, a wish to be rescued. That drop is painful but useful, because the plan that comes out of it fits the actual person and budget.",
+        "pt": "O fogo de um começo ousado fica perto do que Jung chamava de inflação, a sensação de ter mais tamanho e mais certeza do que se tem. O longo meio traz a desinflação: aperto financeiro, dúvidas, vontade de que alguém salve a situação. Essa queda dói, mas serve, porque o plano que sai dela cabe na pessoa e no orçamento reais."
       }
     }
   ]

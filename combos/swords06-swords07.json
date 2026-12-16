@@ -10,7 +10,8 @@
       "first": "swords06",
       "second": "swords07",
       "title": {
-        "en": "The tractor sale nobody knew"
+        "en": "The tractor sale nobody knew",
+        "pt": "A venda do trator que ninguém sabia"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "The farmhouse emptied",
           "A sale kept quiet",
           "Sparing your siblings"
+        ],
+        "pt": [
+          "A mudança do seu pai",
+          "A casa da fazenda esvaziada",
+          "Uma venda calada",
+          "Poupar os irmãos"
         ]
       },
       "summary": {
-        "en": "You have steered your father's move from the farmhouse to a flat in town, and it went more calmly than anyone expected. Now, with the house empty, you start arranging the sale of the old tractor and tools on your own, telling your brother and sister nothing. You say it is to spare them the hassle, but the plan is entirely yours."
+        "en": "You have steered your father's move from the farmhouse to a flat in town, and it went more calmly than anyone expected. Now, with the house empty, you start arranging the sale of the old tractor and tools on your own, telling your brother and sister nothing. You say it is to spare them the hassle, but the plan is entirely yours.",
+        "pt": "Você conduziu a mudança do seu pai da casa da fazenda para um apartamento na cidade, e tudo correu com mais calma do que qualquer um esperava. Agora, com a casa vazia, você começa a acertar por conta própria a venda do trator velho e das ferramentas, sem contar nada ao seu irmão e à sua irmã. Você diz que é para poupá-los do trabalho, mas o plano é inteiramente seu."
       },
       "negative": {
-        "en": "Acting alone after a shared transition can look like taking control of what is not only yours. If your siblings hear about the sale from a neighbour, the calm of the move will be forgotten."
+        "en": "Acting alone after a shared transition can look like taking control of what is not only yours. If your siblings hear about the sale from a neighbour, the calm of the move will be forgotten.",
+        "pt": "Agir a sós depois de uma passagem vivida em família pode parecer tomar o controle do que não é só seu. Se os seus irmãos souberem da venda por alguém da vizinhança, a calma da mudança vai ser esquecida."
       },
       "advice": {
-        "en": "Send your siblings the list of what you plan to sell and the prices, and ask if either wants anything kept before you call a dealer."
+        "en": "Send your siblings the list of what you plan to sell and the prices, and ask if either wants anything kept before you call a dealer.",
+        "pt": "Mande aos seus irmãos a lista do que você pretende vender, com os preços, e pergunte se alguém quer guardar alguma coisa antes de você chamar um comprador."
       },
       "reversed": {
         "first": {
-          "en": "The move was rougher than it looked; your father still asks when he is going home. Attend to him first, and let the sale wait a month."
+          "en": "The move was rougher than it looked; your father still asks when he is going home. Attend to him first, and let the sale wait a month.",
+          "pt": "A mudança foi mais áspera do que pareceu; o seu pai ainda pergunta quando vai voltar para casa. Cuide dele primeiro e deixe a venda esperar um mês."
         },
         "second": {
-          "en": "The private plan stalls: you take photos of the tools but never list them, unsure if you have the right. Raise it at the next family call and decide together."
+          "en": "The private plan stalls: you take photos of the tools but never list them, unsure if you have the right. Raise it at the next family call and decide together.",
+          "pt": "O plano particular emperra: você fotografa as ferramentas, mas nunca as anuncia, sem saber se tem esse direito. Levante o assunto na próxima conversa em família e decida com eles."
         },
         "both": {
-          "en": "The farmhouse sits empty and the tools rust while you wait for someone else to act. Book one Saturday with your brother to sort the barn side by side."
+          "en": "The farmhouse sits empty and the tools rust while you wait for someone else to act. Book one Saturday with your brother to sort the barn side by side.",
+          "pt": "A casa da fazenda fica vazia e as ferramentas enferrujam enquanto você espera que outra pessoa aja. Marque um sábado com o seu irmão para arrumar o galpão lado a lado."
         }
       },
       "jungian": {
-        "en": "A smooth passage can leave the person who managed it feeling they own what comes next. The hero who carried the family through the move now wants to finish the job alone, and that is where cunning creeps in. Sharing the list lets the work stay a family act instead of a quiet seizure."
+        "en": "A smooth passage can leave the person who managed it feeling they own what comes next. The hero who carried the family through the move now wants to finish the job alone, and that is where cunning creeps in. Sharing the list lets the work stay a family act instead of a quiet seizure.",
+        "pt": "Uma passagem tranquila pode deixar quem a conduziu com a sensação de mandar no que vem depois. O lado herói, que carregou a família pela mudança, agora quer terminar o trabalho sem ninguém, e é aí que a astúcia se infiltra. Dividir a lista deixa o trabalho continuar sendo um ato da família, e não uma tomada silenciosa."
       }
     },
     {
       "first": "swords07",
       "second": "swords06",
       "title": {
-        "en": "A secret audition"
+        "en": "A secret audition",
+        "pt": "Um teste de elenco secreto"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A place at drama school",
           "Breaking the news",
           "Leaving the office calmly"
+        ],
+        "pt": [
+          "Um teste que ninguém soube",
+          "Uma vaga na escola de teatro",
+          "Dar a notícia",
+          "Deixar o escritório em paz"
         ]
       },
       "summary": {
-        "en": "Without telling anyone, you auditioned for a drama school at thirty-eight, and a letter offering you a place has arrived. Now the secret has to become a crossing: telling your partner, working out the fees, giving notice at the insurance office. You feel calm about the change, but the people around you are hearing it all at once."
+        "en": "Without telling anyone, you auditioned for a drama school at thirty-eight, and a letter offering you a place has arrived. Now the secret has to become a crossing: telling your partner, working out the fees, giving notice at the insurance office. You feel calm about the change, but the people around you are hearing it all at once.",
+        "pt": "Sem contar a ninguém, você fez um teste para uma escola de teatro aos trinta e oito anos, e chegou uma carta oferecendo uma vaga. Agora o segredo precisa virar uma travessia: contar a quem divide a vida com você, resolver as mensalidades, pedir demissão na seguradora. A mudança traz calma para você, mas as pessoas à sua volta estão ouvindo tudo de uma vez."
       },
       "negative": {
-        "en": "A plan hatched alone can leave hurt behind. If you treat the change as purely practical, your partner may feel they were never part of the decision."
+        "en": "A plan hatched alone can leave hurt behind. If you treat the change as purely practical, your partner may feel they were never part of the decision.",
+        "pt": "Um plano tramado a sós pode deixar mágoa para trás. Se você tratar a mudança como algo só prático, a pessoa com quem você vive pode sentir que nunca fez parte da decisão."
       },
       "advice": {
-        "en": "Tell your partner before anyone else, at home and without hurry, and give them room to ask every question about the money."
+        "en": "Tell your partner before anyone else, at home and without hurry, and give them room to ask every question about the money.",
+        "pt": "Conte primeiro a quem divide a vida com você, em casa e sem pressa, e dê espaço para todas as perguntas sobre dinheiro."
       },
       "reversed": {
         "first": {
-          "en": "The secrecy was less strategic than fearful; you did not want to be talked out of it. Admit that to the people you tell."
+          "en": "The secrecy was less strategic than fearful; you did not want to be talked out of it. Admit that to the people you tell.",
+          "pt": "O segredo foi menos estratégia do que medo: você não queria que ninguém tirasse essa ideia da sua cabeça. Admita isso para as pessoas a quem contar."
         },
         "second": {
-          "en": "Fees, forms and notice periods crowd out any feeling about what you are leaving. Give yourself one evening to say goodbye to the person who sold insurance for fifteen years."
+          "en": "Fees, forms and notice periods crowd out any feeling about what you are leaving. Give yourself one evening to say goodbye to the person who sold insurance for fifteen years.",
+          "pt": "Mensalidades, formulários e aviso prévio tomam o espaço de qualquer sentimento sobre o que você está deixando. Dê a si uma noite para se despedir da pessoa que vendeu seguros por quinze anos."
         },
         "both": {
-          "en": "Word of the audition leaks before you tell anyone, and the plan stalls in guilt and awkward calls. Sit down with your partner, explain why you kept it quiet, and set the start date together."
+          "en": "Word of the audition leaks before you tell anyone, and the plan stalls in guilt and awkward calls. Sit down with your partner, explain why you kept it quiet, and set the start date together.",
+          "pt": "A notícia do teste vaza antes que você conte a alguém, e o plano emperra entre culpa e telefonemas constrangidos. Sente com a pessoa com quem você vive, explique por que guardou segredo e combine com essa pessoa a data de início."
         }
       },
       "jungian": {
-        "en": "A plan made alone protects a wish from other people's doubts, which is sometimes necessary. Fifteen sensible years built up a compensation: the more the office asked you to be careful, the louder the part of you that wanted a stage. Telling people properly now lets that part come out in daylight, carrying their blessing rather than their shock."
+        "en": "A plan made alone protects a wish from other people's doubts, which is sometimes necessary. Fifteen sensible years built up a compensation: the more the office asked you to be careful, the louder the part of you that wanted a stage. Telling people properly now lets that part come out in daylight, carrying their blessing rather than their shock.",
+        "pt": "Um plano feito a sós protege um desejo das dúvidas alheias, o que às vezes é necessário. Quinze anos sensatos acumularam uma compensação: quanto mais o escritório pedia cuidado, mais alto falava a parte de você que queria um palco. Contar direito agora deixa essa parte sair à luz do dia, levando a bênção das pessoas, e não o susto delas."
       }
     }
   ]

@@ -10,7 +10,8 @@
       "first": "swords05",
       "second": "pents05",
       "title": {
-        "en": "Lost the fight, found the co-op"
+        "en": "Lost the fight, found the co-op",
+        "pt": "Perdeu a briga, achou a cooperativa"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Money running out",
           "Joining a food co-op",
           "Strength in numbers"
+        ],
+        "pt": [
+          "Uma disputa salarial perdida",
+          "O dinheiro acabando",
+          "Entrar numa cooperativa de alimentos",
+          "A força do grupo"
         ]
       },
       "summary": {
-        "en": "You fought your employer over unpaid overtime and lost, and the months since have been tight. A neighbour invites you to the food co-op on your estate, where people pool money for bulk shopping. You go reluctantly, and find not only cheaper food but people who know exactly what you are going through."
+        "en": "You fought your employer over unpaid overtime and lost, and the months since have been tight. A neighbour invites you to the food co-op on your estate, where people pool money for bulk shopping. You go reluctantly, and find not only cheaper food but people who know exactly what you are going through.",
+        "pt": "Você brigou com o seu empregador por horas extras não pagas e perdeu, e os meses desde então têm sido apertados. Alguém da vizinhança convida você para a cooperativa de alimentos do conjunto habitacional, onde as pessoas juntam dinheiro para comprar no atacado. Você vai sem muita vontade e encontra mais que comida barata: gente que sabe exatamente o que você está passando."
       },
       "negative": {
-        "en": "Pride can keep you away from the help, as if needing it proved you lost twice. If you keep struggling alone, the defeat spreads into every part of life."
+        "en": "Pride can keep you away from the help, as if needing it proved you lost twice. If you keep struggling alone, the defeat spreads into every part of life.",
+        "pt": "O orgulho pode manter você longe da ajuda, como se precisar dela provasse uma segunda derrota. Se você continuar lutando sem ajuda, a derrota se espalha por todos os cantos da vida."
       },
       "advice": {
-        "en": "Go to the co-op meeting every week this month, and offer one skill you have, even if it is only tidying shelves."
+        "en": "Go to the co-op meeting every week this month, and offer one skill you have, even if it is only tidying shelves.",
+        "pt": "Vá à reunião da cooperativa toda semana neste mês e ofereça uma habilidade sua, nem que seja arrumar prateleiras."
       },
       "reversed": {
         "first": {
-          "en": "The pay dispute was not lost completely; you won part of it. Count that before you see yourself as defeated."
+          "en": "The pay dispute was not lost completely; you won part of it. Count that before you see yourself as defeated.",
+          "pt": "A disputa salarial não foi perdida por inteiro; você ganhou uma parte. Conte isso antes de se ver como quem perdeu tudo."
         },
         "second": {
-          "en": "You join the co-op but keep your hardship hidden, pretending you are only there to help. Let one person know how things really are."
+          "en": "You join the co-op but keep your hardship hidden, pretending you are only there to help. Let one person know how things really are.",
+          "pt": "Você entra na cooperativa mas esconde a dificuldade, fingindo que está ali só para ajudar. Deixe uma pessoa saber como as coisas realmente estão."
         },
         "both": {
-          "en": "Defeat and want sit with you at home, and the co-op meetings go on without you. Knock on your neighbour's door and ask when the next one is."
+          "en": "Defeat and want sit with you at home, and the co-op meetings go on without you. Knock on your neighbour's door and ask when the next one is.",
+          "pt": "A derrota e a falta ficam em casa com você, e as reuniões da cooperativa seguem sem a sua presença. Bata na porta de quem convidou você e pergunte quando é a próxima."
         }
       },
       "jungian": {
-        "en": "Defeat brings the ego, the conscious self, down from the height where it believed it could manage alone. What it finds there is the oldest kind of strength, people pooling what little they have. Accepting a place in the co-op is not a second defeat but the ego rejoining the community it belongs to, on equal terms."
+        "en": "Defeat brings the ego, the conscious self, down from the height where it believed it could manage alone. What it finds there is the oldest kind of strength, people pooling what little they have. Accepting a place in the co-op is not a second defeat but the ego rejoining the community it belongs to, on equal terms.",
+        "pt": "A derrota tira o ego, o eu consciente, da altura de onde ele achava que dava conta de tudo por conta própria. O que ele encontra lá embaixo é a força mais antiga que existe, pessoas juntando o pouco que têm. Aceitar um lugar na cooperativa não é uma segunda derrota, mas o ego voltando para a comunidade a que pertence, de igual para igual."
       }
     },
     {
       "first": "pents05",
       "second": "swords05",
       "title": {
-        "en": "The appeal that went against you"
+        "en": "The appeal that went against you",
+        "pt": "O recurso que deu errado"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A housing benefit appeal",
           "Losing the hearing",
           "Feeling judged"
+        ],
+        "pt": [
+          "Horas cortadas",
+          "Um recurso pelo auxílio-aluguel",
+          "Perder a audiência",
+          "O peso do julgamento"
         ]
       },
       "summary": {
-        "en": "Money has been short since the nursery where you work cut your hours, and the council stopped part of your housing benefit over a form you filled in wrongly. You prepare for the appeal for weeks and lose it, and the officer's tone makes you feel like a cheat. You walk home angry, sure that nobody on that side of the desk ever listens."
+        "en": "Money has been short since the nursery where you work cut your hours, and the council stopped part of your housing benefit over a form you filled in wrongly. You prepare for the appeal for weeks and lose it, and the officer's tone makes you feel like a cheat. You walk home angry, sure that nobody on that side of the desk ever listens.",
+        "pt": "O dinheiro anda curto desde que a creche onde você trabalha cortou as suas horas, e a prefeitura suspendeu parte do seu auxílio-aluguel por causa de um formulário preenchido errado. Você passa semanas preparando o recurso e perde, e o tom de quem atende faz parecer que você tentou trapacear. Você volta para casa com raiva, com a certeza de que ninguém daquele lado do balcão escuta."
       },
       "negative": {
-        "en": "Losing one hearing can turn into a fight with everyone in authority. If you walk into every office expecting to be called a cheat, you will miss the help that is there."
+        "en": "Losing one hearing can turn into a fight with everyone in authority. If you walk into every office expecting to be called a cheat, you will miss the help that is there.",
+        "pt": "Perder uma audiência pode virar uma briga com qualquer autoridade. Se você entrar em todo guichê esperando ouvir que você é uma fraude, vai deixar passar a ajuda que existe."
       },
       "advice": {
-        "en": "Ask Citizens Advice to read the decision letter with you, and find out whether there is a second stage of appeal or other support."
+        "en": "Ask Citizens Advice to read the decision letter with you, and find out whether there is a second stage of appeal or other support.",
+        "pt": "Peça à Defensoria Pública que leia a decisão com você, e descubra se existe uma segunda instância de recurso ou outro apoio."
       },
       "reversed": {
         "first": {
-          "en": "The hardship is sharper than you let anyone see, and pride kept you from asking for help with the form. Let someone check the next one before it goes in."
+          "en": "The hardship is sharper than you let anyone see, and pride kept you from asking for help with the form. Let someone check the next one before it goes in.",
+          "pt": "A dificuldade é mais aguda do que você deixa ver, e o orgulho impediu você de pedir ajuda com o formulário. Deixe alguém conferir o próximo antes de entregar."
         },
         "second": {
-          "en": "You lose the appeal and turn the anger on yourself, going over every answer you gave. Write down the two things you would say differently, then put the list away."
+          "en": "You lose the appeal and turn the anger on yourself, going over every answer you gave. Write down the two things you would say differently, then put the list away.",
+          "pt": "Você perde o recurso e vira a raiva contra si, repassando cada resposta que deu. Anote as duas coisas que diria de outro jeito e depois guarde a lista."
         },
         "both": {
-          "en": "Letters from the council pile up unopened, because the hearing made every envelope feel like another verdict. Open them with a friend this weekend, one at a time."
+          "en": "Letters from the council pile up unopened, because the hearing made every envelope feel like another verdict. Open them with a friend this weekend, one at a time.",
+          "pt": "As cartas da prefeitura se acumulam fechadas, porque a audiência fez cada envelope parecer mais um veredito. Abra-as com alguém de confiança neste fim de semana, uma de cada vez."
         }
       },
       "jungian": {
-        "en": "Hardship can turn an institution into a stern parent who has already decided against you. This is projection, an old picture from inside cast onto the officer across the desk, and it makes a ruling on a form feel like a judgement on your worth. Taking the letter to an adviser puts a human ally between you and that picture."
+        "en": "Hardship can turn an institution into a stern parent who has already decided against you. This is projection, an old picture from inside cast onto the officer across the desk, and it makes a ruling on a form feel like a judgement on your worth. Taking the letter to an adviser puts a human ally between you and that picture.",
+        "pt": "A dificuldade pode transformar uma instituição num pai severo que já decidiu contra você. Isso é projeção, uma imagem antiga de dentro lançada sobre quem está do outro lado do balcão, e ela faz a decisão sobre um formulário parecer um julgamento sobre o seu valor. Levar a carta à Defensoria põe um aliado humano entre você e essa imagem."
       }
     }
   ]

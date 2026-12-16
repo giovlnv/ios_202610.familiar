@@ -10,7 +10,8 @@
       "first": "wands10",
       "second": "cups03",
       "title": {
-        "en": "The party you nearly skipped"
+        "en": "The party you nearly skipped",
+        "pt": "A festa que você quase perdeu"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Friends insist you come",
           "Laughter takes the weight off",
           "Being one of many"
+        ],
+        "pt": [
+          "Um ano que esgotou tudo",
+          "Amizades insistem que você vá",
+          "O riso tira o peso",
+          "Uma voz entre muitas"
         ]
       },
       "summary": {
-        "en": "After a year of night shifts and looking after the house alone, you almost send a message saying you cannot make Priya's fortieth. Your oldest friend turns up at your door and drives you there herself. Halfway through the evening you are singing badly along to old songs, and for a few hours nobody needs anything from you."
+        "en": "After a year of night shifts and looking after the house alone, you almost send a message saying you cannot make Priya's fortieth. Your oldest friend turns up at your door and drives you there herself. Halfway through the evening you are singing badly along to old songs, and for a few hours nobody needs anything from you.",
+        "pt": "Depois de um ano de plantões noturnos e de cuidar da casa sem ajuda, você quase manda uma mensagem dizendo que não vai conseguir ir aos quarenta anos de Priya. Sua amiga mais antiga aparece na sua porta e leva você de carro até lá. No meio da noite você está cantando desafinado músicas antigas, e por algumas horas ninguém precisa de nada de você."
       },
       "negative": {
-        "en": "Celebration can turn into another performance when you are this tired. If you spend the night being the helpful one in the kitchen, you go home just as drained as you arrived."
+        "en": "Celebration can turn into another performance when you are this tired. If you spend the night being the helpful one in the kitchen, you go home just as drained as you arrived.",
+        "pt": "Quando o cansaço é tanto, a festa pode virar mais uma encenação. Se você passar a noite ajudando na cozinha, volta para casa com o mesmo esgotamento com que chegou."
       },
       "advice": {
-        "en": "Accept the next invitation and stay out of the kitchen. Ask a friend to check on you if you start clearing plates."
+        "en": "Accept the next invitation and stay out of the kitchen. Ask a friend to check on you if you start clearing plates.",
+        "pt": "Aceite o próximo convite e fique fora da cozinha. Peça a alguém que fique de olho se você começar a recolher pratos."
       },
       "reversed": {
         "first": {
-          "en": "The tiredness is real, but you also use it to avoid people who might see how you are. Let one friend at the party ask how you really are."
+          "en": "The tiredness is real, but you also use it to avoid people who might see how you are. Let one friend at the party ask how you really are.",
+          "pt": "O cansaço é real, mas você também o usa para evitar quem poderia ver como você está. Deixe que uma amizade, na festa, pergunte como você está de verdade."
         },
         "second": {
-          "en": "You go, but the party is loud and showy, and you feel lonelier among the crowd. Find the two people you actually want to talk to and stay with them."
+          "en": "You go, but the party is loud and showy, and you feel lonelier among the crowd. Find the two people you actually want to talk to and stay with them.",
+          "pt": "Você vai, mas a festa é barulhenta e cheia de exibição, e no meio da multidão a solidão aumenta. Encontre as duas pessoas com quem você quer de fato conversar e fique com elas."
         },
         "both": {
-          "en": "Home every night, tired, you notice the friends have stopped asking. Invite two of them round for something small this week, like soup and an hour."
+          "en": "Home every night, tired, you notice the friends have stopped asking. Invite two of them round for something small this week, like soup and an hour.",
+          "pt": "Em casa toda noite, sem forças, você percebe que as amizades pararam de chamar. Convide duas delas nesta semana para algo pequeno, como uma sopa e uma hora de conversa."
         }
       },
       "jungian": {
-        "en": "The ego that carries everything sees itself as separate, the one who copes. Being swept up by a group is a form of relief: the ego lets the collective hold it for a while. The risk is the opposite one, losing yourself in the crowd; the gift is remembering that you belong somewhere."
+        "en": "The ego that carries everything sees itself as separate, the one who copes. Being swept up by a group is a form of relief: the ego lets the collective hold it for a while. The risk is the opposite one, losing yourself in the crowd; the gift is remembering that you belong somewhere.",
+        "pt": "O ego que carrega tudo se vê como separado, quem dá conta. Deixar-se levar por um grupo é uma forma de alívio: o ego deixa o coletivo segurá-lo por um tempo. O risco é o oposto, se perder na multidão; o presente é lembrar que você pertence a algum lugar."
       }
     },
     {
       "first": "cups03",
       "second": "wands10",
       "title": {
-        "en": "Celebration that turns heavy"
+        "en": "Celebration that turns heavy",
+        "pt": "A comemoração que fica pesada"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Everyone helps at first",
           "One person left with clearing up",
           "Joy needs sharing too"
+        ],
+        "pt": [
+          "Um grande encontro de família",
+          "Todo mundo ajuda no começo",
+          "Uma pessoa fica com a arrumação",
+          "A alegria também precisa ser dividida"
         ]
       },
       "summary": {
-        "en": "You suggested a summer reunion for the whole family, and everyone was thrilled. Forty people agreed to come, and slowly the venue, the food, the cousin who cannot eat gluten and the uncle who is not speaking to anyone became your problem. A week before, you wish you had never said a word."
+        "en": "You suggested a summer reunion for the whole family, and everyone was thrilled. Forty people agreed to come, and slowly the venue, the food, the cousin who cannot eat gluten and the uncle who is not speaking to anyone became your problem. A week before, you wish you had never said a word.",
+        "pt": "Você sugeriu um encontro de verão com a família inteira, e todo mundo adorou. Quarenta pessoas confirmaram, e aos poucos o local, a comida, a pessoa da família que não pode comer glúten e o tio que não fala com ninguém viraram problema seu. Uma semana antes, você queria nunca ter aberto a boca."
       },
       "negative": {
-        "en": "The person with the idea often ends up with the work. If you go on organising alone, you will spend the day itself in the kitchen, watching others enjoy what you built."
+        "en": "The person with the idea often ends up with the work. If you go on organising alone, you will spend the day itself in the kitchen, watching others enjoy what you built.",
+        "pt": "Quem tem a ideia muitas vezes fica com o trabalho. Se continuar organizando tudo sem ajuda, você vai passar o próprio dia na cozinha, vendo o resto da família aproveitar o que você construiu."
       },
       "advice": {
-        "en": "Ring three cousins today and give each a clear job: food, venue, the uncle. Plan to spend the day as a guest for at least two hours."
+        "en": "Ring three cousins today and give each a clear job: food, venue, the uncle. Plan to spend the day as a guest for at least two hours.",
+        "pt": "Ligue hoje para três parentes e dê a cada pessoa uma tarefa clara: comida, local, o tio. Planeje passar pelo menos duas horas da festa só aproveitando."
       },
       "reversed": {
         "first": {
-          "en": "You suggested the reunion partly so the family would see you as the one who holds it together. Ask yourself what you would enjoy if you were a guest."
+          "en": "You suggested the reunion partly so the family would see you as the one who holds it together. Ask yourself what you would enjoy if you were a guest.",
+          "pt": "Você sugeriu o encontro em parte para que a família visse você como quem mantém a família unida. Imagine o que você curtiria se fosse só mais uma pessoa da festa."
         },
         "second": {
-          "en": "The burden is real, but you refuse to drop any part of it because you want it perfect. Choose the one detail you can let go of and let it be imperfect."
+          "en": "The burden is real, but you refuse to drop any part of it because you want it perfect. Choose the one detail you can let go of and let it be imperfect.",
+          "pt": "O peso é real, mas você se recusa a largar qualquer parte porque quer tudo perfeito. Escolha o único detalhe que dá para soltar e deixe que ele saia imperfeito."
         },
         "both": {
-          "en": "The plans have stalled and you are quietly dreading the date. Send the family a short message this week asking for help, and set a smaller plan if that is all you can manage."
+          "en": "The plans have stalled and you are quietly dreading the date. Send the family a short message this week asking for help, and set a smaller plan if that is all you can manage.",
+          "pt": "Os planos empacaram e a data se aproxima trazendo um pavor calado. Mande nesta semana uma mensagem curta à família pedindo ajuda, e faça um plano menor se for só isso que dá."
         }
       },
       "jungian": {
-        "en": "Every group carries a collective atmosphere, and someone often becomes its servant. You took the role of keeper of family joy, which is generous, but the shadow of that role is the person who gives a party and never attends it. Being a guest at your own reunion is the cure."
+        "en": "Every group carries a collective atmosphere, and someone often becomes its servant. You took the role of keeper of family joy, which is generous, but the shadow of that role is the person who gives a party and never attends it. Being a guest at your own reunion is the cure.",
+        "pt": "Todo grupo carrega um clima coletivo, e muitas vezes alguém passa a servir esse clima. Você assumiu o papel de quem guarda a alegria da família, o que é generoso, mas a sombra desse papel é quem dá a festa e nunca chega a estar nela. Ser parte da festa no seu próprio encontro é o remédio."
       }
     }
   ]

@@ -10,7 +10,8 @@
       "first": "m01",
       "second": "swords05",
       "title": {
-        "en": "Winning cleverly, losing people"
+        "en": "Winning cleverly, losing people",
+        "pt": "Vencer com esperteza, perder gente"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "The argument won",
           "A victory that costs",
           "Cleverness as a weapon"
+        ],
+        "pt": [
+          "Habilidade usada para vencer",
+          "A discussão ganha",
+          "Uma vitória que custa caro",
+          "Esperteza como arma"
         ]
       },
       "summary": {
-        "en": "You have the skill and the words, and you use them to win. You out-argue the team in the meeting, outmanoeuvre a rival for the promotion, or prove your partner wrong point by point. You get what you wanted, and look up to find people have turned away."
+        "en": "You have the skill and the words, and you use them to win. You out-argue the team in the meeting, outmanoeuvre a rival for the promotion, or prove your partner wrong point by point. You get what you wanted, and look up to find people have turned away.",
+        "pt": "Você tem a habilidade e as palavras, e as usa para ganhar. Vence a equipe no argumento durante a reunião, passa a perna num rival na disputa pela promoção ou prova, ponto por ponto, que a pessoa com quem você vive está errada. Você consegue o que queria, e ao levantar os olhos percebe que as pessoas viraram as costas."
       },
       "negative": {
-        "en": "Winning by cleverness makes enemies who will not say so. You risk a string of victories and nobody left to enjoy them with."
+        "en": "Winning by cleverness makes enemies who will not say so. You risk a string of victories and nobody left to enjoy them with.",
+        "pt": "Vencer pela esperteza cria inimigos que nunca vão dizer que são. Talvez você junte uma vitória atrás da outra e não sobre ninguém para comemorar junto."
       },
       "advice": {
-        "en": "Before the next argument, ask what you want from the relationship, not only from the point. Concede something small."
+        "en": "Before the next argument, ask what you want from the relationship, not only from the point. Concede something small.",
+        "pt": "Antes da próxima discussão, pergunte o que você quer da relação, além do ponto em questão. Ceda em alguma coisa pequena."
       },
       "reversed": {
         "first": {
-          "en": "Your will is shaky and you fight dirty to make up for it. Step back and check what you are trying to prove."
+          "en": "Your will is shaky and you fight dirty to make up for it. Step back and check what you are trying to prove.",
+          "pt": "Sua vontade anda vacilante, e você joga sujo para compensar. Dê um passo atrás e veja o que está tentando provar."
         },
         "second": {
-          "en": "You use your skill fairly, but you lose the fight or walk away bruised. Take what you learnt and let the rest go."
+          "en": "You use your skill fairly, but you lose the fight or walk away bruised. Take what you learnt and let the rest go.",
+          "pt": "Você usa sua habilidade de forma justa, mas perde a briga ou sai dela com marcas. Fique com o que aprendeu e deixe o resto ir."
         },
         "both": {
-          "en": "The fight has gone quiet but nothing is settled, and resentment lingers. Have one honest conversation about what happened, without trying to win it."
+          "en": "The fight has gone quiet but nothing is settled, and resentment lingers. Have one honest conversation about what happened, without trying to win it.",
+          "pt": "A briga silenciou, mas nada se resolveu, e o ressentimento fica no ar. Tenha uma conversa honesta sobre o que aconteceu, sem tentar ganhá-la."
         }
       },
       "jungian": {
-        "en": "One-sidedness, in Jung's sense, is building one strength so hard that the rest of the person is left behind. A sharp mind that only learns to win becomes such a strength. The gift is real skill with words. The shadow is the lonely victor who does not notice that the cleverness is driving people away."
+        "en": "One-sidedness, in Jung's sense, is building one strength so hard that the rest of the person is left behind. A sharp mind that only learns to win becomes such a strength. The gift is real skill with words. The shadow is the lonely victor who does not notice that the cleverness is driving people away.",
+        "pt": "Unilateralidade, no sentido de Jung, é desenvolver uma força com tanto empenho que o resto da pessoa fica para trás. Uma mente afiada que só aprende a vencer vira uma força assim. O dom é uma habilidade real com as palavras. A sombra é a vitória solitária de quem não percebe que a esperteza está afastando as pessoas."
       }
     },
     {
       "first": "swords05",
       "second": "m01",
       "title": {
-        "en": "Losing, then learning the craft"
+        "en": "Losing, then learning the craft",
+        "pt": "Perder, e então aprender o ofício"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Humiliation as a teacher",
           "Back to the drawing board",
           "The comeback planned"
+        ],
+        "pt": [
+          "A derrota vira habilidade",
+          "A humilhação como professora",
+          "De volta à prancheta",
+          "A volta planejada"
         ]
       },
       "summary": {
-        "en": "You lost: the case, the tender, the argument that mattered. The defeat stung and left you bruised. Then you look at what happened and use it, retraining, preparing better, practising the skill you lacked, so that next time you come in stronger and fairer."
+        "en": "You lost: the case, the tender, the argument that mattered. The defeat stung and left you bruised. Then you look at what happened and use it, retraining, preparing better, practising the skill you lacked, so that next time you come in stronger and fairer.",
+        "pt": "Você perdeu: o processo, a licitação, a discussão que importava. A derrota ardeu e deixou marcas. Então você olha para o que aconteceu e tira proveito disso, estudando de novo, se preparando melhor, treinando a habilidade que faltou, para da próxima vez entrar com mais força e mais justiça."
       },
       "negative": {
-        "en": "Coming back from defeat can turn into revenge. You risk building your skill to beat one person, and staying tied to them."
+        "en": "Coming back from defeat can turn into revenge. You risk building your skill to beat one person, and staying tied to them.",
+        "pt": "A volta por cima pode virar vingança. Você pode afiar sua habilidade só para derrotar uma pessoa, e seguir com a vida amarrada a ela."
       },
       "advice": {
-        "en": "Write down what you would do differently and start practising it. Let go of who beat you."
+        "en": "Write down what you would do differently and start practising it. Let go of who beat you.",
+        "pt": "Escreva o que faria diferente e comece a praticar. Deixe para lá quem venceu você."
       },
       "reversed": {
         "first": {
-          "en": "The defeat is still raw, and you rush into action to cover the hurt. Give it a few days before you plan the comeback."
+          "en": "The defeat is still raw, and you rush into action to cover the hurt. Give it a few days before you plan the comeback.",
+          "pt": "A derrota ainda está em carne viva, e você corre para a ação para cobrir a dor. Espere alguns dias antes de planejar a volta."
         },
         "second": {
-          "en": "You have learnt from the loss, but the will to try again is weak. Set one small goal to rebuild confidence."
+          "en": "You have learnt from the loss, but the will to try again is weak. Set one small goal to rebuild confidence.",
+          "pt": "Você aprendeu com a perda, mas a vontade de tentar de novo está fraca. Defina uma meta pequena para reconstruir a confiança."
         },
         "both": {
-          "en": "The defeat lingers and the drive to improve is gone. Talk the loss through with someone who will be honest with you."
+          "en": "The defeat lingers and the drive to improve is gone. Talk the loss through with someone who will be honest with you.",
+          "pt": "A derrota ainda pesa e a vontade de melhorar sumiu. Repasse a perda com alguém que fale a verdade para você."
         }
       },
       "jungian": {
-        "en": "For Jung, meeting the Self, the larger centre of the psyche, always comes as a defeat for the ego. A painful loss can be that kind of opening: the ego learns its limits. The gift is a more grounded skill, built on honest failure. The shadow is turning the lesson into a grudge."
+        "en": "For Jung, meeting the Self, the larger centre of the psyche, always comes as a defeat for the ego. A painful loss can be that kind of opening: the ego learns its limits. The gift is a more grounded skill, built on honest failure. The shadow is turning the lesson into a grudge.",
+        "pt": "Para Jung, o encontro com o Self, o centro maior da psique, sempre chega como uma derrota para o ego. Uma perda dolorosa pode ser esse tipo de abertura: o ego aprende os próprios limites. O ganho é uma habilidade mais assentada, construída sobre um fracasso honesto. A sombra é transformar a lição em rancor."
       }
     }
   ]

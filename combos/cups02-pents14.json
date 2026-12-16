@@ -10,7 +10,8 @@
       "first": "cups02",
       "second": "pents14",
       "title": {
-        "en": "A partnership with a wealthy patron"
+        "en": "A partnership with a wealthy patron",
+        "pt": "Uma parceria com um mecenas"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Generous support",
           "A balanced alliance",
           "Love and power"
+        ],
+        "pt": [
+          "Confiança mútua",
+          "Apoio generoso",
+          "Uma aliança equilibrada",
+          "Amor e poder"
         ]
       },
       "summary": {
-        "en": "Your small touring puppet company has always scraped by, until a retired businessman who saw your show in Leeds offers to fund the next three seasons. He asks for nothing except tickets for his grandchildren, and over coffee you find you genuinely like him. A friendship forms across a wide gap in wealth."
+        "en": "Your small touring puppet company has always scraped by, until a retired businessman who saw your show in Leeds offers to fund the next three seasons. He asks for nothing except tickets for his grandchildren, and over coffee you find you genuinely like him. A friendship forms across a wide gap in wealth.",
+        "pt": "A sua pequena companhia itinerante de teatro de bonecos sempre viveu no aperto, até que um empresário aposentado que viu o espetáculo em Leeds se oferece para bancar as próximas três temporadas. Ele não pede nada além de ingressos para os netos, e num café você descobre que gosta dele de verdade. Nasce uma amizade por cima de uma grande diferença de patrimônio."
       },
       "negative": {
-        "en": "Money from a patron can tilt the relationship, even when he means well. If you start shaping the work to please him, the company will lose what he admired."
+        "en": "Money from a patron can tilt the relationship, even when he means well. If you start shaping the work to please him, the company will lose what he admired.",
+        "pt": "O dinheiro de um mecenas pode inclinar a relação, mesmo com a melhor das intenções. Se você começa a moldar o trabalho para agradá-lo, a companhia perde aquilo que ele admirava."
       },
       "advice": {
-        "en": "Agree in writing that artistic decisions stay with you, and invite him to rehearsals as a friend."
+        "en": "Agree in writing that artistic decisions stay with you, and invite him to rehearsals as a friend.",
+        "pt": "Combine por escrito que as decisões artísticas ficam com você, e convide-o aos ensaios como amigo."
       },
       "reversed": {
         "first": {
-          "en": "You are less sure of the friendship than you seem, and part of you wonders what he really wants. Ask him openly why he chose your company."
+          "en": "You are less sure of the friendship than you seem, and part of you wonders what he really wants. Ask him openly why he chose your company.",
+          "pt": "A amizade é menos firme para você do que parece, e uma parte sua se pergunta o que ele quer de fato. Pergunte abertamente por que ele escolheu a sua companhia."
         },
         "second": {
-          "en": "His generosity comes with growing opinions about the programme. Thank him for them and keep the final say."
+          "en": "His generosity comes with growing opinions about the programme. Thank him for them and keep the final say.",
+          "pt": "A generosidade dele vem acompanhada de opiniões cada vez maiores sobre o repertório. Agradeça por elas e mantenha a palavra final."
         },
         "both": {
-          "en": "The funding becomes awkward and the friendship cools. Talk honestly about what each of you expected."
+          "en": "The funding becomes awkward and the friendship cools. Talk honestly about what each of you expected.",
+          "pt": "O financiamento fica constrangedor e a amizade esfria. Conversem com honestidade sobre o que cada lado esperava."
         }
       },
       "jungian": {
-        "en": "Patronage is an old relationship, and it always carries a question of power. When money flows from one side, both people need to keep the bond equal in other ways: respect, honesty, the freedom to disagree. A friendship that holds those things can make patronage a gift rather than a lever."
+        "en": "Patronage is an old relationship, and it always carries a question of power. When money flows from one side, both people need to keep the bond equal in other ways: respect, honesty, the freedom to disagree. A friendship that holds those things can make patronage a gift rather than a lever.",
+        "pt": "O mecenato é uma relação antiga, e sempre carrega uma questão de poder. Quando o dinheiro corre de um lado só, as duas pessoas precisam manter o vínculo igual de outras formas: respeito, honestidade, liberdade para discordar. Uma amizade que guarda essas coisas pode fazer do mecenato um presente, e não uma alavanca."
       }
     },
     {
       "first": "pents14",
       "second": "cups02",
       "title": {
-        "en": "Thirty years of lorries"
+        "en": "Thirty years of lorries",
+        "pt": "Trinta anos de caminhões"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A new bond",
           "Sharing success",
           "Love beyond money"
+        ],
+        "pt": [
+          "Riqueza e estabilidade",
+          "Um vínculo novo",
+          "Dividir o sucesso",
+          "Amor além do dinheiro"
         ]
       },
       "summary": {
-        "en": "You have run a successful haulage firm for thirty years and live comfortably in a house far too big for one. At a charity auction you meet a woman who restores old clocks and has no interest in your money, only in your stories about the lorries. Over the winter you begin to look forward to her visits more than anything else."
+        "en": "You have run a successful haulage firm for thirty years and live comfortably in a house far too big for one. At a charity auction you meet a woman who restores old clocks and has no interest in your money, only in your stories about the lorries. Over the winter you begin to look forward to her visits more than anything else.",
+        "pt": "Há trinta anos você toca uma transportadora de sucesso e vive com conforto numa casa grande demais para uma pessoa só. Num leilão beneficente você conhece uma mulher que restaura relógios antigos e não tem interesse nenhum no seu dinheiro, só nas suas histórias sobre os caminhões. Ao longo do inverno, as visitas dela passam a ser o que você mais espera."
       },
       "negative": {
-        "en": "A wealthy person can find it hard to trust affection. If you keep testing her motives, she may leave before you believe her."
+        "en": "A wealthy person can find it hard to trust affection. If you keep testing her motives, she may leave before you believe her.",
+        "pt": "Quem tem muito dinheiro pode ter dificuldade de confiar no afeto. Se você continua testando as intenções dela, ela pode ir embora antes que você acredite nela."
       },
       "advice": {
-        "en": "Visit her workshop and let her show you her world, where your money means nothing."
+        "en": "Visit her workshop and let her show you her world, where your money means nothing.",
+        "pt": "Visite a oficina dela e deixe que ela mostre o mundo dela, onde o seu dinheiro não significa nada."
       },
       "reversed": {
         "first": {
-          "en": "Your success has made you guarded, and you assume everyone wants something. Notice that habit."
+          "en": "Your success has made you guarded, and you assume everyone wants something. Notice that habit.",
+          "pt": "O sucesso deixou você na defensiva, e você supõe que todo mundo quer alguma coisa. Repare nesse hábito."
         },
         "second": {
-          "en": "She keeps a careful distance, wary of what your money might expect from her. Let her set the pace of the visits."
+          "en": "She keeps a careful distance, wary of what your money might expect from her. Let her set the pace of the visits.",
+          "pt": "Ela mantém uma distância cuidadosa, desconfiada do que o seu dinheiro poderia esperar dela. Deixe que ela dê o ritmo das visitas."
         },
         "both": {
-          "en": "You withdraw into the big house and the visits stop. Write to her and ask to see the clocks again."
+          "en": "You withdraw into the big house and the visits stop. Write to her and ask to see the clocks again.",
+          "pt": "Você se recolhe na casa grande e as visitas param. Escreva para ela e peça para ver os relógios de novo."
         }
       },
       "jungian": {
-        "en": "Wealth can isolate the psyche behind a wall of suspicion. A companion who values you for something other than money offers a way through. Accepting that is an act of trust that can make a late life far richer than any balance sheet. The big house has been quiet for a long time; letting someone into it, slowly, is the real investment."
+        "en": "Wealth can isolate the psyche behind a wall of suspicion. A companion who values you for something other than money offers a way through. Accepting that is an act of trust that can make a late life far richer than any balance sheet. The big house has been quiet for a long time; letting someone into it, slowly, is the real investment.",
+        "pt": "A riqueza pode isolar a psique atrás de um muro de desconfiança. Uma companhia que valoriza você por algo que não é dinheiro oferece uma passagem. Aceitar isso é um ato de confiança que pode deixar uma vida madura muito mais rica que qualquer balanço. A casa grande está quieta há muito tempo; deixar alguém entrar nela, devagar, é o investimento de verdade."
       }
     }
   ]

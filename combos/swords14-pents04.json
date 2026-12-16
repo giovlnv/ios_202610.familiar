@@ -10,7 +10,8 @@
       "first": "swords14",
       "second": "pents04",
       "title": {
-        "en": "Rules that guard the purse"
+        "en": "Rules that guard the purse",
+        "pt": "Regras que guardam a carteira"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Control over spending",
           "Savings piling up",
           "Fear dressed as prudence"
+        ],
+        "pt": [
+          "Um orçamento doméstico rígido",
+          "Controle sobre os gastos",
+          "A poupança que só cresce",
+          "Medo vestido de prudência"
         ]
       },
       "summary": {
-        "en": "You manage your family's money with strict rules: every purchase over twenty pounds discussed, savings untouchable, no credit cards. It has kept you secure for twenty years, and now there is a healthy sum in the bank. But your partner wants to replace the rotting kitchen, and you refuse, and the refusal feels more like fear than sense."
+        "en": "You manage your family's money with strict rules: every purchase over twenty pounds discussed, savings untouchable, no credit cards. It has kept you secure for twenty years, and now there is a healthy sum in the bank. But your partner wants to replace the rotting kitchen, and you refuse, and the refusal feels more like fear than sense.",
+        "pt": "Você cuida do dinheiro da família com regras rígidas: toda compra acima de cem reais é discutida, a poupança é intocável, cartão de crédito nem pensar. Isso garantiu segurança por vinte anos, e hoje há uma boa quantia no banco. Mas a pessoa que vive com você quer trocar a cozinha, que está apodrecendo, e você recusa, e a recusa parece mais medo do que bom senso."
       },
       "negative": {
-        "en": "Strict control can become hoarding that serves nobody. If you keep the money for a crisis that never comes, the life you saved for passes by."
+        "en": "Strict control can become hoarding that serves nobody. If you keep the money for a crisis that never comes, the life you saved for passes by.",
+        "pt": "O controle rígido pode virar acúmulo que não serve a ninguém. Se você guarda o dinheiro para uma crise que nunca chega, a vida para a qual você poupou passa ao largo."
       },
       "advice": {
-        "en": "Look at the savings with your partner, decide together how much you need for safety, and spend some of the rest on the kitchen."
+        "en": "Look at the savings with your partner, decide together how much you need for safety, and spend some of the rest on the kitchen.",
+        "pt": "Olhe a poupança com a pessoa que vive com você, defina em conjunto quanto basta para a segurança e gaste parte do resto na cozinha."
       },
       "reversed": {
         "first": {
-          "en": "Your rules were looser than you claimed; you made exceptions for yourself. Be honest about that before you refuse others."
+          "en": "Your rules were looser than you claimed; you made exceptions for yourself. Be honest about that before you refuse others.",
+          "pt": "As suas regras eram mais frouxas do que você dizia; você abria exceções para si. Admita isso com honestidade antes de dizer não aos outros."
         },
         "second": {
-          "en": "You loosen your grip too far and agree to every request at once. Make one big decision together and keep the rest."
+          "en": "You loosen your grip too far and agree to every request at once. Make one big decision together and keep the rest.",
+          "pt": "Você afrouxa demais e aceita todos os pedidos de uma vez. Tome uma grande decisão em conjunto e segure o resto."
         },
         "both": {
-          "en": "Your rules and your savings both harden, and the kitchen rots while you argue. Ask a financial adviser for one session together."
+          "en": "Your rules and your savings both harden, and the kitchen rots while you argue. Ask a financial adviser for one session together.",
+          "pt": "As regras e a poupança endurecem ao mesmo tempo, e a cozinha apodrece enquanto a discussão continua. Marque uma sessão de consultoria financeira a dois."
         }
       },
       "jungian": {
-        "en": "An exacting mind can guard the purse well, and the danger comes when guarding becomes the purpose. Your rules carry a money complex, a knot of old fear from a childhood when every coin was counted, and it speaks before your sense does. Spending some of the savings on the kitchen lets the money serve the life you share rather than protect you against it."
+        "en": "An exacting mind can guard the purse well, and the danger comes when guarding becomes the purpose. Your rules carry a money complex, a knot of old fear from a childhood when every coin was counted, and it speaks before your sense does. Spending some of the savings on the kitchen lets the money serve the life you share rather than protect you against it.",
+        "pt": "Uma mente exigente sabe guardar a carteira, e o perigo surge quando guardar vira o objetivo. As suas regras carregam um complexo com o dinheiro, um nó de medo antigo de uma infância em que cada moeda era contada, e ele fala antes do seu bom senso. Gastar parte da poupança na cozinha deixa o dinheiro servir à vida em comum, em vez de proteger você contra ela."
       }
     },
     {
       "first": "pents04",
       "second": "swords14",
       "title": {
-        "en": "The farmland and the arbiter"
+        "en": "The farmland and the arbiter",
+        "pt": "A terra da família e o árbitro"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "An inheritance of land",
           "An arbiter called in",
           "Fairness over possession"
+        ],
+        "pt": [
+          "Um irmão que não divide",
+          "Uma herança de terras",
+          "Um árbitro chamado",
+          "Justiça acima da posse"
         ]
       },
       "summary": {
-        "en": "Your brother has held on to the family farmland since your father's death, refusing to sell or to share the rent. You ask your father's old land agent, known for straight dealing, to sit down with you both. He listens, reads the will and gives a clear view: the land is shared, and the rent should be too."
+        "en": "Your brother has held on to the family farmland since your father's death, refusing to sell or to share the rent. You ask your father's old land agent, known for straight dealing, to sit down with you both. He listens, reads the will and gives a clear view: the land is shared, and the rent should be too.",
+        "pt": "Desde a morte do seu pai, o seu irmão segura as terras da família e se recusa a vender ou a dividir o arrendamento. Você pede ao antigo administrador das terras do seu pai, conhecido pela retidão, que se sente com os dois. Ele escuta, lê o testamento e dá uma posição clara: a terra é de ambos, e o arrendamento também deve ser."
       },
       "negative": {
-        "en": "A fair ruling can harden your brother's grip if he feels shamed by it. If you push too hard, the land may be shared and the family lost."
+        "en": "A fair ruling can harden your brother's grip if he feels shamed by it. If you push too hard, the land may be shared and the family lost.",
+        "pt": "Uma decisão justa pode endurecer o apego do seu irmão se ele sentir vergonha. Se você pressiona demais, a terra pode ser dividida e a família, perdida."
       },
       "advice": {
-        "en": "Let your brother have time to accept the ruling, and offer a reasonable plan for sharing the rent over the next year."
+        "en": "Let your brother have time to accept the ruling, and offer a reasonable plan for sharing the rent over the next year.",
+        "pt": "Dê tempo ao seu irmão para aceitar a decisão e ofereça um plano razoável para dividir o arrendamento ao longo do próximo ano."
       },
       "reversed": {
         "first": {
-          "en": "Your brother's grip was looser than it seemed; he was afraid of losing the farm, not of sharing it. Talk to him about that."
+          "en": "Your brother's grip was looser than it seemed; he was afraid of losing the farm, not of sharing it. Talk to him about that.",
+          "pt": "O apego do seu irmão era menor do que parecia; ele tinha medo de perder a fazenda, não de dividi-la. Converse com ele sobre isso."
         },
         "second": {
-          "en": "The agent's view comes out cold and legalistic, and your brother walks out. Ask him to speak again, with more warmth."
+          "en": "The agent's view comes out cold and legalistic, and your brother walks out. Ask him to speak again, with more warmth.",
+          "pt": "A posição do administrador sai fria e cheia de juridiquês, e o seu irmão vai embora. Peça ao administrador que fale de novo, com mais calor."
         },
         "both": {
-          "en": "Your brother keeps the land and you keep your anger, and the family stops meeting. Invite him for lunch, without the will on the table."
+          "en": "Your brother keeps the land and you keep your anger, and the family stops meeting. Invite him for lunch, without the will on the table.",
+          "pt": "O seu irmão fica com a terra, você fica com a raiva, e a família para de se reunir. Convide o seu irmão para almoçar, sem o testamento na mesa."
         }
       },
       "jungian": {
-        "en": "Your brother has made the land carry your father: in his projection, sharing the rent would mean giving up the last of him. Fair judgement can name what is due, but it cannot heal the grief behind the grip. Patience with him is the part of fairness that sees the son behind the claim, and lunch without the will gives that grief somewhere to go."
+        "en": "Your brother has made the land carry your father: in his projection, sharing the rent would mean giving up the last of him. Fair judgement can name what is due, but it cannot heal the grief behind the grip. Patience with him is the part of fairness that sees the son behind the claim, and lunch without the will gives that grief somewhere to go.",
+        "pt": "O seu irmão fez a terra carregar o seu pai: na projeção dele, dividir o arrendamento seria entregar o que resta do pai. O julgamento justo pode dizer o que é devido, mas não cura o luto por trás do apego. A paciência com ele é a parte da justiça que vê o filho por trás da reivindicação, e um almoço sem testamento dá a esse luto um lugar para ir."
       }
     }
   ]

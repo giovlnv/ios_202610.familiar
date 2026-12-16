@@ -10,7 +10,8 @@
       "first": "cups03",
       "second": "pents09",
       "title": {
-        "en": "A table you paid for yourself"
+        "en": "A table you paid for yourself",
+        "pt": "Uma mesa paga do próprio bolso"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Independence",
           "Generosity",
           "Hard-won comfort"
+        ],
+        "pt": [
+          "Receber os amigos",
+          "Independência",
+          "Generosidade",
+          "Conforto conquistado a duras penas"
         ]
       },
       "summary": {
-        "en": "After a decade of renting rooms with strangers, you finally own a small flat with a kitchen big enough for six. The first Saturday, you cook a long lunch for the friends who helped you move, and the wine and laughter last until the street lamps come on."
+        "en": "After a decade of renting rooms with strangers, you finally own a small flat with a kitchen big enough for six. The first Saturday, you cook a long lunch for the friends who helped you move, and the wine and laughter last until the street lamps come on.",
+        "pt": "Depois de dez anos alugando quarto em casa dividida com desconhecidos, você finalmente tem um apartamento pequeno com uma cozinha onde cabem seis pessoas. No primeiro sábado, você prepara um almoço demorado para os amigos que ajudaram na mudança, e o vinho e as risadas duram até os postes da rua acenderem."
       },
       "negative": {
-        "en": "Pride in your new comfort can tip into showing off. If every toast turns back to your achievement, the friends may leave feeling like an audience rather than guests."
+        "en": "Pride in your new comfort can tip into showing off. If every toast turns back to your achievement, the friends may leave feeling like an audience rather than guests.",
+        "pt": "O orgulho do conforto novo pode virar exibição. Se todo brinde volta para a sua conquista, os amigos podem ir embora com a sensação de que foram plateia, e não convidados."
       },
       "advice": {
-        "en": "Let the lunch be about thanking them. Ask about their lives and keep the tour of the flat short."
+        "en": "Let the lunch be about thanking them. Ask about their lives and keep the tour of the flat short.",
+        "pt": "Faça do almoço um agradecimento. Pergunte sobre a vida de cada um e encurte o tour pelo apartamento."
       },
       "reversed": {
         "first": {
-          "en": "The friendships have thinned during the years of saving, and the table feels emptier than you hoped. Invite people back slowly, one at a time."
+          "en": "The friendships have thinned during the years of saving, and the table feels emptier than you hoped. Invite people back slowly, one at a time.",
+          "pt": "As amizades rarearam nos anos de economia, e a mesa parece mais vazia do que você esperava. Volte a chamar as pessoas aos poucos, uma de cada vez."
         },
         "second": {
-          "en": "The flat is yours, but you are anxious about spending on anything that is not the mortgage. A simple meal shared costs little and returns a great deal."
+          "en": "The flat is yours, but you are anxious about spending on anything that is not the mortgage. A simple meal shared costs little and returns a great deal.",
+          "pt": "O apartamento é seu, mas a aflição aperta na hora de gastar com qualquer coisa que não seja o financiamento. Uma refeição simples dividida custa pouco e devolve muito."
         },
         "both": {
-          "en": "You keep the flat to yourself, worried that guests will mark the floors or judge the furniture. A home that no one visits can start to feel like a safe with a bed in it."
+          "en": "You keep the flat to yourself, worried that guests will mark the floors or judge the furniture. A home that no one visits can start to feel like a safe with a bed in it.",
+          "pt": "Você guarda o apartamento só para si, com medo de que as visitas risquem o piso ou julguem os móveis. Uma casa que ninguém visita pode começar a parecer um cofre com uma cama dentro."
         }
       },
       "jungian": {
-        "en": "Independence and belonging are often set against each other, as if one must be bought at the price of the other. The psyche can hold both. A self-made comfort that is opened to others becomes a hearth rather than a fortress. Jung linked relatedness to Eros, the principle that joins people; a home built by one's own effort is a good place for it to work."
+        "en": "Independence and belonging are often set against each other, as if one must be bought at the price of the other. The psyche can hold both. A self-made comfort that is opened to others becomes a hearth rather than a fortress. Jung linked relatedness to Eros, the principle that joins people; a home built by one's own effort is a good place for it to work.",
+        "pt": "Independência e pertencimento costumam ser postos em lados opostos, como se um tivesse de ser comprado ao preço do outro. A psique consegue sustentar os dois. Um conforto construído por conta própria e aberto aos outros vira lareira, e não fortaleza. Jung ligava a capacidade de se relacionar a Eros, o princípio que une as pessoas; uma casa erguida com o próprio esforço é um bom lugar para ele agir."
       }
     },
     {
       "first": "pents09",
       "second": "cups03",
       "title": {
-        "en": "The quiz team next door"
+        "en": "The quiz team next door",
+        "pt": "O time de quiz da casa ao lado"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Opening up",
           "New circle",
           "Late friendship"
+        ],
+        "pt": [
+          "Solidão satisfeita",
+          "Abrir-se",
+          "Um círculo novo",
+          "Amizade tardia"
         ]
       },
       "summary": {
-        "en": "For years you have lived comfortably on your own: a paid-off cottage, a good pension, books and long walks with the dog. When the neighbour asks you to make up the numbers for the pub quiz, you go reluctantly. Six months later the team has a name, a winning streak and a standing Thursday you would not miss."
+        "en": "For years you have lived comfortably on your own: a paid-off cottage, a good pension, books and long walks with the dog. When the neighbour asks you to make up the numbers for the pub quiz, you go reluctantly. Six months later the team has a name, a winning streak and a standing Thursday you would not miss.",
+        "pt": "Há anos você vive bem por conta própria: uma casinha quitada, uma boa aposentadoria, livros e longas caminhadas com o cachorro. Quando o vizinho chama você para completar o time do quiz no bar, você vai sem muita vontade. Seis meses depois, o time tem nome, uma sequência de vitórias e uma quinta-feira fixa que você não perde por nada."
       },
       "negative": {
-        "en": "Independence can make it hard to accept invitations. If you keep refusing to protect your routine, the offers will stop and the comfort may quietly turn to isolation."
+        "en": "Independence can make it hard to accept invitations. If you keep refusing to protect your routine, the offers will stop and the comfort may quietly turn to isolation.",
+        "pt": "A independência pode dificultar aceitar convites. Se você continua recusando para proteger a rotina, os convites param e o conforto pode virar isolamento sem fazer barulho."
       },
       "advice": {
-        "en": "Say yes to the next invitation that mildly interests you, and give it three tries before you decide."
+        "en": "Say yes to the next invitation that mildly interests you, and give it three tries before you decide.",
+        "pt": "Diga sim ao próximo convite que despertar um pouco de interesse, e dê três chances antes de decidir."
       },
       "reversed": {
         "first": {
-          "en": "Your self-sufficiency has become a habit of keeping people at arm's length. Let the team see a little of your life beyond the quiz answers."
+          "en": "Your self-sufficiency has become a habit of keeping people at arm's length. Let the team see a little of your life beyond the quiz answers.",
+          "pt": "A autossuficiência virou o hábito de manter as pessoas à distância. Deixe o time ver um pouco da sua vida além das respostas do quiz."
         },
         "second": {
-          "en": "The new friendships are lively but you are unsure where you fit after so many years alone. Belonging takes time; keep turning up on Thursdays."
+          "en": "The new friendships are lively but you are unsure where you fit after so many years alone. Belonging takes time; keep turning up on Thursdays.",
+          "pt": "As amizades novas são animadas, mas depois de tantos anos por conta própria você não sabe bem onde se encaixa. Pertencer leva tempo; continue aparecendo às quintas."
         },
         "both": {
-          "en": "You stay at home with the books and the dog, and the evenings lengthen. One small outing a week can change the shape of a whole season."
+          "en": "You stay at home with the books and the dog, and the evenings lengthen. One small outing a week can change the shape of a whole season.",
+          "pt": "Você fica em casa com os livros e o cachorro, e as noites se alongam. Uma pequena saída por semana pode mudar a cara de uma estação inteira."
         }
       },
       "jungian": {
-        "en": "A person who has built a good life alone may treat friendship as an intrusion. Yet the psyche often keeps a part that longs for company, held back because solitude felt safer. Opening to a group in later life is a late flowering of relatedness. Individuation, in Jung's view, does not isolate a person; it makes room for more honest connection with others."
+        "en": "A person who has built a good life alone may treat friendship as an intrusion. Yet the psyche often keeps a part that longs for company, held back because solitude felt safer. Opening to a group in later life is a late flowering of relatedness. Individuation, in Jung's view, does not isolate a person; it makes room for more honest connection with others.",
+        "pt": "Quem construiu uma boa vida por conta própria pode tratar a amizade como intromissão. Mesmo assim, a psique muitas vezes guarda uma parte que deseja companhia, contida porque a solidão parecia mais segura. Abrir-se a um grupo mais tarde na vida é um florescimento tardio da capacidade de se relacionar. Para Jung, a individuação não isola a pessoa; ela abre espaço para laços mais sinceros com os outros."
       }
     }
   ]

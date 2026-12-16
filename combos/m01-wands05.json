@@ -10,7 +10,8 @@
       "first": "m01",
       "second": "wands05",
       "title": {
-        "en": "Skill entering the contest"
+        "en": "Skill entering the contest",
+        "pt": "A habilidade entra na disputa"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Talent meets friction",
           "The maker joins the game",
           "Sharpened by competition"
+        ],
+        "pt": [
+          "Medir-se com os rivais",
+          "O talento encontra atrito",
+          "Quem faz entra no jogo",
+          "A competição que afia"
         ]
       },
       "summary": {
-        "en": "You have built a real skill: a recipe people love, a coding talent, a solid five-a-side game. Now you take it where others are just as keen. You enter the cooking contest or the hackathon, and the friction with rivals wakes you up, showing you both your strengths and what you still need to learn."
+        "en": "You have built a real skill: a recipe people love, a coding talent, a solid five-a-side game. Now you take it where others are just as keen. You enter the cooking contest or the hackathon, and the friction with rivals wakes you up, showing you both your strengths and what you still need to learn.",
+        "pt": "Você construiu uma habilidade de verdade: uma receita que as pessoas adoram, um talento para programar, um bom jogo de futebol society. Agora você a leva para onde os outros têm a mesma garra. Entra no concurso de culinária ou na hackathon, e o atrito com os rivais acorda você, mostrando tanto suas forças quanto o que ainda precisa aprender."
       },
       "negative": {
-        "en": "Competition can tempt a capable person into tricks. Bending the rules or quietly undermining a rival turns a good game into a fight nobody enjoys, including you."
+        "en": "Competition can tempt a capable person into tricks. Bending the rules or quietly undermining a rival turns a good game into a fight nobody enjoys, including you.",
+        "pt": "A competição pode tentar quem é capaz a usar truques. Torcer as regras ou minar um rival por baixo dos panos transforma um bom jogo numa briga que ninguém curte, nem você."
       },
       "advice": {
-        "en": "Enter one contest or open challenge this month for the fun of testing yourself, and talk to at least one rival about how they work."
+        "en": "Enter one contest or open challenge this month for the fun of testing yourself, and talk to at least one rival about how they work.",
+        "pt": "Entre num concurso ou desafio aberto este mês pelo prazer de se testar, e converse com pelo menos um rival sobre como ele trabalha."
       },
       "reversed": {
         "first": {
-          "en": "Your confidence or focus is low, so you enter the fray badly prepared and take every defeat personally. Train before you compete again."
+          "en": "Your confidence or focus is low, so you enter the fray badly prepared and take every defeat personally. Train before you compete again.",
+          "pt": "A confiança ou o foco estão baixos, então você entra na briga com pouco preparo e leva cada derrota para o lado pessoal. Treine antes de competir de novo."
         },
         "second": {
-          "en": "You bring real skill, but the contest turns petty or the rules are dropped. Walk away from a game that has become a fight; find a fairer one."
+          "en": "You bring real skill, but the contest turns petty or the rules are dropped. Walk away from a game that has become a fight; find a fairer one.",
+          "pt": "Você traz habilidade de verdade, mas a disputa fica mesquinha ou as regras são deixadas de lado. Saia de um jogo que virou briga; procure um mais justo."
         },
         "both": {
-          "en": "The talent is unused and the competitive spark is gone, so you watch others play. Join something small and low-stakes, a quiz night or a club, to feel the friction again."
+          "en": "The talent is unused and the competitive spark is gone, so you watch others play. Join something small and low-stakes, a quiz night or a club, to feel the friction again.",
+          "pt": "O talento está parado e a faísca competitiva sumiu, então você assiste aos outros jogarem. Entre em algo pequeno e sem grandes riscos, uma noite de quiz ou um clube, para sentir o atrito de novo."
         }
       },
       "jungian": {
-        "en": "Jung saw the trickster as a part of the psyche that plays with rules, clever and sometimes disruptive. A skilled person here meets others in open competition and has to decide how to play. The gift is the trickster's quick wit used for fun. The shadow is the trickster used to win at any cost, where skill turns into cheating."
+        "en": "Jung saw the trickster as a part of the psyche that plays with rules, clever and sometimes disruptive. A skilled person here meets others in open competition and has to decide how to play. The gift is the trickster's quick wit used for fun. The shadow is the trickster used to win at any cost, where skill turns into cheating.",
+        "pt": "Jung via o trickster, o trapaceiro, como uma parte da psique que brinca com as regras, esperta e às vezes desordeira. Aqui quem tem habilidade encontra os outros numa competição aberta e precisa decidir como jogar. O dom é a esperteza rápida do trickster usada por diversão. A sombra é o trickster usado para vencer a qualquer custo, quando a habilidade vira trapaça."
       }
     },
     {
       "first": "wands05",
       "second": "m01",
       "title": {
-        "en": "Order made out of the scramble"
+        "en": "Order made out of the scramble",
+        "pt": "Ordem tirada do tumulto"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Arguments turned into a plan",
           "Finding your tools in the fray",
           "The one who makes it work"
+        ],
+        "pt": [
+          "O caos que ensina foco",
+          "Discussões que viram plano",
+          "Achar suas ferramentas no meio da briga",
+          "Quem faz a coisa funcionar"
         ]
       },
       "summary": {
-        "en": "You are in the middle of friction: a group project where everyone argues, a shared flat with five opinions about the kitchen, a team scrambling for the same budget. Out of the noise you find your own method. You build the prototype that settles the debate, or draw up the rota everyone actually follows."
+        "en": "You are in the middle of friction: a group project where everyone argues, a shared flat with five opinions about the kitchen, a team scrambling for the same budget. Out of the noise you find your own method. You build the prototype that settles the debate, or draw up the rota everyone actually follows.",
+        "pt": "Você está no meio do atrito: um trabalho em grupo em que todo mundo discute, um apartamento dividido com cinco opiniões sobre a cozinha, uma equipe disputando a mesma verba. No meio do barulho você encontra o seu próprio método. Monta o protótipo que encerra o debate, ou faz a escala que todo mundo de fato segue."
       },
       "negative": {
-        "en": "Winning the argument with skill can turn into manipulation. Steering a group to your plan by clever tricks rather than honest persuasion leaves quiet resentment behind."
+        "en": "Winning the argument with skill can turn into manipulation. Steering a group to your plan by clever tricks rather than honest persuasion leaves quiet resentment behind.",
+        "pt": "Ganhar a discussão pela habilidade pode virar manipulação. Levar o grupo para o seu plano com truques espertos, e não com persuasão honesta, deixa um ressentimento silencioso para trás."
       },
       "advice": {
-        "en": "Stop arguing for a day, make a small working version of your idea, and show it to the group without comment."
+        "en": "Stop arguing for a day, make a small working version of your idea, and show it to the group without comment.",
+        "pt": "Pare de discutir por um dia, faça uma pequena versão da sua ideia que funcione e mostre ao grupo sem comentar."
       },
       "reversed": {
         "first": {
-          "en": "The friction turns nasty or aimless, and you reach for your tools to defend yourself rather than to build. Cool the conflict down first, then make something."
+          "en": "The friction turns nasty or aimless, and you reach for your tools to defend yourself rather than to build. Cool the conflict down first, then make something.",
+          "pt": "O atrito fica feio ou sem rumo, e você pega as ferramentas para se defender, e não para construir. Esfrie o conflito primeiro, e depois faça algo."
         },
         "second": {
-          "en": "You come out of the scramble clear, but the will to act on it stalls. Use one free evening this week to produce the first draft."
+          "en": "You come out of the scramble clear, but the will to act on it stalls. Use one free evening this week to produce the first draft.",
+          "pt": "Você sai do tumulto com clareza, mas a vontade de agir sobre ela empaca. Use uma noite livre esta semana para produzir o primeiro rascunho."
         },
         "both": {
-          "en": "The fight has fizzled and nobody, including you, takes the lead. Offer one practical suggestion with a clear first step and see who joins."
+          "en": "The fight has fizzled and nobody, including you, takes the lead. Offer one practical suggestion with a clear first step and see who joins.",
+          "pt": "A briga murchou e ninguém, nem você, assume a frente. Ofereça uma sugestão prática com um primeiro passo claro e veja quem se junta."
         }
       },
       "jungian": {
-        "en": "In Jung's view, opposites in conflict create tension that can lead to something new, the transcendent function, a third way that neither side held. A person caught in group friction here finds that third way by making it. The gift is turning arguments into solutions. The shadow is enjoying being the clever one who outplays everyone."
+        "en": "In Jung's view, opposites in conflict create tension that can lead to something new, the transcendent function, a third way that neither side held. A person caught in group friction here finds that third way by making it. The gift is turning arguments into solutions. The shadow is enjoying being the clever one who outplays everyone.",
+        "pt": "Na visão de Jung, opostos em conflito criam uma tensão que pode levar a algo novo, a função transcendente, um terceiro caminho que nenhum dos lados tinha. Aqui, no meio do atrito do grupo, esse terceiro caminho aparece quando alguém o faz. O ganho é transformar discussões em soluções. A sombra é gostar demais do papel de quem passa a perna em todo mundo."
       }
     }
   ]

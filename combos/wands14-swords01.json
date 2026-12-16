@@ -10,7 +10,8 @@
       "first": "wands14",
       "second": "swords01",
       "title": {
-        "en": "The building's honest audit"
+        "en": "The building's honest audit",
+        "pt": "A auditoria honesta do prédio"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Zelda's ledger",
           "Truth that cuts",
           "Clarity used as a weapon"
+        ],
+        "pt": [
+          "Presidência da associação de moradores",
+          "O livro-caixa de Zelda",
+          "Uma verdade que corta",
+          "Clareza usada como arma"
         ]
       },
       "summary": {
-        "en": "As chair of your residents' association you lead with strong will and long-term plans for the building. When something in the accounts does not add up, you commission an honest audit, and Zelda, the treasurer, opens every ledger. The truth is uncomfortable, a contractor overpaid for years, and now you have to act on it clearly."
+        "en": "As chair of your residents' association you lead with strong will and long-term plans for the building. When something in the accounts does not add up, you commission an honest audit, and Zelda, the treasurer, opens every ledger. The truth is uncomfortable, a contractor overpaid for years, and now you have to act on it clearly.",
+        "pt": "Na presidência da associação de moradores, você conduz o prédio com vontade firme e planos de longo prazo. Quando algo nas contas não fecha, você encomenda uma auditoria honesta, e Zelda, a tesoureira, abre todos os livros. A verdade incomoda: uma empreiteira recebeu a mais durante anos, e agora você precisa agir com clareza."
       },
       "negative": {
-        "en": "Certainty that you are always right can turn the audit into a hunt, using the truth to punish rather than fix. Force without care will divide the residents."
+        "en": "Certainty that you are always right can turn the audit into a hunt, using the truth to punish rather than fix. Force without care will divide the residents.",
+        "pt": "A certeza de estar sempre com a razão pode transformar a auditoria numa caçada, que usa a verdade para punir em vez de consertar. Força sem cuidado vai dividir a vizinhança."
       },
       "advice": {
-        "en": "Share the audit findings with all residents in plain language. Ask Zelda to help you write a fair plan to recover the money."
+        "en": "Share the audit findings with all residents in plain language. Ask Zelda to help you write a fair plan to recover the money.",
+        "pt": "Apresente o resultado da auditoria ao prédio inteiro, em linguagem simples. Peça a Zelda que ajude você a escrever um plano justo para recuperar o dinheiro."
       },
       "reversed": {
         "first": {
-          "en": "Bluster covered a lack of vision in your years as chair, and the audit exposes your own oversights too. Own them before blaming others."
+          "en": "Bluster covered a lack of vision in your years as chair, and the audit exposes your own oversights too. Own them before blaming others.",
+          "pt": "Nos seus anos na presidência, a fanfarronice encobriu a falta de visão, e a auditoria expõe também os seus próprios descuidos. Assuma esses descuidos antes de culpar alguém."
         },
         "second": {
-          "en": "The truth comes out but you cannot see it clearly, clouded by anger. Wait a week before deciding what to do."
+          "en": "The truth comes out but you cannot see it clearly, clouded by anger. Wait a week before deciding what to do.",
+          "pt": "A verdade aparece, mas a raiva turva o que você enxerga. Espere uma semana antes de decidir o que fazer."
         },
         "both": {
-          "en": "The audit gathers dust and nobody, including you, wants to read it. Read the summary page with Zelda and agree on one action."
+          "en": "The audit gathers dust and nobody, including you, wants to read it. Read the summary page with Zelda and agree on one action.",
+          "pt": "A auditoria junta poeira, e ninguém, nem você, quer ler o documento. Leia a página de resumo com Zelda e combine com ela uma única ação."
         }
       },
       "jungian": {
-        "en": "Logos is the Jungian name for the principle of reason and clear distinction, the part of the mind that separates true from false. You have led the building with will; the audit adds Logos, cold and exact. Its danger is cutting people as well as problems, so that Zelda's ledger becomes a list of culprits. Let the clarity serve the residents rather than your wish to win."
+        "en": "Logos is the Jungian name for the principle of reason and clear distinction, the part of the mind that separates true from false. You have led the building with will; the audit adds Logos, cold and exact. Its danger is cutting people as well as problems, so that Zelda's ledger becomes a list of culprits. Let the clarity serve the residents rather than your wish to win.",
+        "pt": "Logos é o nome junguiano para o princípio da razão e da distinção clara, a parte da mente que separa o verdadeiro do falso. Você conduziu o prédio com vontade; a auditoria acrescenta o Logos, frio e exato. O perigo dele é cortar pessoas junto com os problemas, até o livro-caixa de Zelda virar uma lista de culpados. Deixe que a clareza sirva à vizinhança, e não à sua vontade de vencer."
       }
     },
     {
       "first": "swords01",
       "second": "wands14",
       "title": {
-        "en": "A clear choice to move"
+        "en": "A clear choice to move",
+        "pt": "Uma decisão clara de mudar"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Living by the sea",
           "Soren and a five-year plan",
           "Leading the family through change"
+        ],
+        "pt": [
+          "Um estalo de clareza repentino",
+          "Morar perto do mar",
+          "Soren e um plano de cinco anos",
+          "Conduzir a família pela mudança"
         ]
       },
       "summary": {
-        "en": "On a weekend away in Cornwall you suddenly see, with total clarity, that you want to live by the sea, and the thought does not fade. Back home, you and Soren draw up a five-year plan: savings, job searches, a house hunt. You take the lead, steering the family towards the move with steady will."
+        "en": "On a weekend away in Cornwall you suddenly see, with total clarity, that you want to live by the sea, and the thought does not fade. Back home, you and Soren draw up a five-year plan: savings, job searches, a house hunt. You take the lead, steering the family towards the move with steady will.",
+        "pt": "Num fim de semana na Cornualha, você vê de repente, com clareza total, que quer morar perto do mar, e a ideia não passa. De volta para casa, você e Soren montam um plano de cinco anos: economias, busca de emprego, procura de casa. Você toma a frente e conduz a família rumo à mudança com uma vontade firme."
       },
       "negative": {
-        "en": "Impatience can make you push the plan faster than Soren or the children can follow. Dominating the decision will turn a shared dream into your project."
+        "en": "Impatience can make you push the plan faster than Soren or the children can follow. Dominating the decision will turn a shared dream into your project.",
+        "pt": "A impaciência pode levar você a acelerar o plano mais do que Soren ou as crianças conseguem acompanhar. Dominar a decisão transforma um sonho comum num projeto só seu."
       },
       "advice": {
-        "en": "Write the plan with Soren and give each family member a say. Visit the area twice more before committing to a date."
+        "en": "Write the plan with Soren and give each family member a say. Visit the area twice more before committing to a date.",
+        "pt": "Escreva o plano com Soren e dê voz a cada pessoa da família. Visite a região mais duas vezes antes de marcar uma data."
       },
       "reversed": {
         "first": {
-          "en": "The clarity was more confusion than insight, a holiday mood rather than a real wish. Test it with a winter visit before making plans."
+          "en": "The clarity was more confusion than insight, a holiday mood rather than a real wish. Test it with a winter visit before making plans.",
+          "pt": "A clareza era mais confusão do que percepção, um clima de férias e não um desejo real. Teste a ideia com uma visita no inverno antes de fazer planos."
         },
         "second": {
-          "en": "You see clearly but cannot lead, waiting for Soren to take charge. Take one concrete step, such as a savings account, on your own."
+          "en": "You see clearly but cannot lead, waiting for Soren to take charge. Take one concrete step, such as a savings account, on your own.",
+          "pt": "Você enxerga com clareza, mas não consegue liderar e fica esperando que Soren assuma. Dê um passo concreto por conta própria, como abrir uma poupança."
         },
         "both": {
-          "en": "The insight fades into a holiday memory and no plan is made. Pin the photo on the fridge and agree to revisit it in six months."
+          "en": "The insight fades into a holiday memory and no plan is made. Pin the photo on the fridge and agree to revisit it in six months.",
+          "pt": "O estalo se apaga e vira lembrança de férias, e nenhum plano sai do papel. Prenda a foto na geladeira e combine de voltar ao assunto daqui a seis meses."
         }
       },
       "jungian": {
-        "en": "The Self is the deeper centre of the psyche that sometimes speaks in a flash of certainty. Your clear insight in Cornwall felt like that kind of message. Leading the move is how you take it seriously in the world. The risk is the ego taking credit and forcing the pace, instead of following the Self's quieter timing."
+        "en": "The Self is the deeper centre of the psyche that sometimes speaks in a flash of certainty. Your clear insight in Cornwall felt like that kind of message. Leading the move is how you take it seriously in the world. The risk is the ego taking credit and forcing the pace, instead of following the Self's quieter timing.",
+        "pt": "O Self é o centro mais fundo da psique, que às vezes fala num lampejo de certeza. O seu estalo na Cornualha pareceu uma mensagem desse tipo. Liderar a mudança é o modo de levar isso a sério no mundo. O risco é o ego ficar com o crédito e forçar o ritmo, em vez de seguir o tempo mais quieto do Self."
       }
     }
   ]

@@ -10,7 +10,8 @@
       "first": "cups02",
       "second": "swords10",
       "title": {
-        "en": "A bond that survives the worst"
+        "en": "A bond that survives the worst",
+        "pt": "Um laço que sobrevive ao pior"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A painful ending",
           "Standing together",
           "Love at the bottom"
+        ],
+        "pt": [
+          "Parceria",
+          "Um fim doloroso",
+          "Lado a lado",
+          "Afeto no fundo do poço"
         ]
       },
       "summary": {
-        "en": "The bakery you and your brother ran for twelve years closes after the supermarket opens across the road, and in one month you lose the business and the flat above it that came with the lease. On the last day you stand together in the empty shop, too tired to speak, shoulder to shoulder. Everything has gone except each other."
+        "en": "The bakery you and your brother ran for twelve years closes after the supermarket opens across the road, and in one month you lose the business and the flat above it that came with the lease. On the last day you stand together in the empty shop, too tired to speak, shoulder to shoulder. Everything has gone except each other.",
+        "pt": "A padaria que você e o seu irmão tocaram por doze anos fecha depois que o supermercado abre do outro lado da rua, e em um mês vocês perdem o negócio e o apartamento de cima, que vinha com o contrato. No último dia, vocês ficam na loja vazia, ombro a ombro, sem forças para falar. Tudo se foi, menos o laço entre vocês."
       },
       "negative": {
-        "en": "Shared disaster can turn siblings against each other, each blaming the other for decisions that went wrong. If that starts, you lose the one thing the closure did not take."
+        "en": "Shared disaster can turn siblings against each other, each blaming the other for decisions that went wrong. If that starts, you lose the one thing the closure did not take.",
+        "pt": "Um desastre compartilhado pode jogar irmãos um contra o outro, cada lado culpando o outro pelas decisões que deram errado. Se isso começar, vocês perdem a única coisa que o fechamento não levou."
       },
       "advice": {
-        "en": "Agree not to talk about blame for three months. Spend that time planning only the next small step together."
+        "en": "Agree not to talk about blame for three months. Spend that time planning only the next small step together.",
+        "pt": "Combinem não falar de culpa por três meses. Usem esse tempo para planejar a dois só o próximo passo pequeno."
       },
       "reversed": {
         "first": {
-          "en": "Things between you and your brother were strained long before the supermarket, and the closure exposes it. Talk about what you each need now."
+          "en": "Things between you and your brother were strained long before the supermarket, and the closure exposes it. Talk about what you each need now.",
+          "pt": "As coisas entre você e o seu irmão já estavam tensas muito antes do supermercado, e o fechamento expõe isso. Conversem sobre o que cada lado precisa agora."
         },
         "second": {
-          "en": "The ending is less final than it seems; a former customer offers a stall at the market. Consider it together."
+          "en": "The ending is less final than it seems; a former customer offers a stall at the market. Consider it together.",
+          "pt": "O fim é menos definitivo do que parece; uma antiga freguesa oferece uma barraca na feira. Pensem nisso a dois."
         },
         "both": {
-          "en": "You stop speaking and the loss doubles. Go for a long walk together and say one kind thing each."
+          "en": "You stop speaking and the loss doubles. Go for a long walk together and say one kind thing each.",
+          "pt": "Vocês param de se falar e a perda dobra. Façam uma longa caminhada a dois e digam, cada lado, uma coisa gentil."
         }
       },
       "jungian": {
-        "en": "Hitting bottom together can either break a bond or forge it. When everything external is gone, the relationship itself is what remains, and its quality becomes clear. People who survive such a time together often describe it as the moment they knew the bond was real."
+        "en": "Hitting bottom together can either break a bond or forge it. When everything external is gone, the relationship itself is what remains, and its quality becomes clear. People who survive such a time together often describe it as the moment they knew the bond was real.",
+        "pt": "Chegar ao fundo do poço lado a lado pode quebrar um vínculo ou forjá-lo. Quando tudo o que é externo se vai, a própria relação é o que resta, e a qualidade dela fica clara. Quem sobrevive a um tempo assim ao lado de alguém costuma descrevê-lo como o momento em que soube que o laço era real."
       }
     },
     {
       "first": "swords10",
       "second": "cups02",
       "title": {
-        "en": "From the ruins, a new partner"
+        "en": "From the ruins, a new partner",
+        "pt": "Das ruínas, uma parceria nova"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Starting again",
           "Meeting someone",
           "Love after loss"
+        ],
+        "pt": [
+          "Um fim duro",
+          "Recomeçar",
+          "Conhecer alguém",
+          "Afeto depois da perda"
         ]
       },
       "summary": {
-        "en": "After the business failed and you moved into a small rented room, you thought your life was over. At a job club in the library, you meet someone in the same position, and you start helping each other with applications and interviews. A friendship forms out of the ruins, and with it a sense that you can begin again."
+        "en": "After the business failed and you moved into a small rented room, you thought your life was over. At a job club in the library, you meet someone in the same position, and you start helping each other with applications and interviews. A friendship forms out of the ruins, and with it a sense that you can begin again.",
+        "pt": "Depois que o negócio quebrou e você se mudou para um quartinho alugado, você achou que a sua vida tinha acabado. Num grupo de apoio a quem procura emprego, na biblioteca, você conhece alguém na mesma situação, e vocês começam a se ajudar com candidaturas e entrevistas. Uma amizade nasce das ruínas, e com ela a sensação de que dá para recomeçar."
       },
       "negative": {
-        "en": "A bond formed in crisis can lean too hard on shared misfortune. If the friendship is only about getting through, it may fade once things improve."
+        "en": "A bond formed in crisis can lean too hard on shared misfortune. If the friendship is only about getting through, it may fade once things improve.",
+        "pt": "Um vínculo formado na crise pode se apoiar demais no infortúnio comum. Se a amizade for só sobre atravessar a fase ruim, pode se apagar quando as coisas melhorarem."
       },
       "advice": {
-        "en": "Celebrate small wins together, and talk about what you want beyond the next job."
+        "en": "Celebrate small wins together, and talk about what you want beyond the next job.",
+        "pt": "Comemorem a dois as pequenas vitórias, e conversem sobre o que querem além do próximo emprego."
       },
       "reversed": {
         "first": {
-          "en": "The ending still hurts more than you admit, and you push it away by focusing on your friend. Let yourself grieve."
+          "en": "The ending still hurts more than you admit, and you push it away by focusing on your friend. Let yourself grieve.",
+          "pt": "O fim ainda dói mais do que você admite, e você o afasta concentrando-se na outra pessoa. Permita-se viver o luto."
         },
         "second": {
-          "en": "Some weeks your friend from the job club does not turn up, and you take it personally. Do not ask the friendship to carry everything."
+          "en": "Some weeks your friend from the job club does not turn up, and you take it personally. Do not ask the friendship to carry everything.",
+          "pt": "Em algumas semanas a pessoa do grupo não aparece, e você leva para o lado pessoal. Não peça à amizade que carregue tudo."
         },
         "both": {
-          "en": "You withdraw and stop going to the job club. Go back next week, even just for coffee."
+          "en": "You withdraw and stop going to the job club. Go back next week, even just for coffee.",
+          "pt": "Você se retrai e para de ir ao grupo. Volte na semana que vem, nem que seja só pelo café."
         }
       },
       "jungian": {
-        "en": "The lowest point can strip away pride and open the psyche to new relationships. Meeting someone there, as an equal in difficulty, can be the first step of rebuilding. The friendship becomes part of the new life rather than a souvenir of the old one, and helping someone else through the same door often gives you the courage to walk through it yourself."
+        "en": "The lowest point can strip away pride and open the psyche to new relationships. Meeting someone there, as an equal in difficulty, can be the first step of rebuilding. The friendship becomes part of the new life rather than a souvenir of the old one, and helping someone else through the same door often gives you the courage to walk through it yourself.",
+        "pt": "O ponto mais baixo pode arrancar o orgulho e abrir a psique para relações novas. Conhecer alguém ali, de igual para igual na dificuldade, pode ser o primeiro passo da reconstrução. A amizade vira parte da vida nova, e não uma lembrança da antiga, e ajudar outra pessoa a passar pela mesma porta muitas vezes dá a coragem de passar por ela também."
       }
     }
   ]

@@ -10,7 +10,8 @@
       "first": "wands01",
       "second": "pents09",
       "title": {
-        "en": "A craft learnt, content alone"
+        "en": "A craft learnt, content alone",
+        "pt": "Um ofício e o contentamento a sós"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Evenings at the workbench",
           "Pleasure without an audience",
           "Notebooks given away"
+        ],
+        "pt": [
+          "A primeira lombada costurada",
+          "Noites na bancada",
+          "Prazer sem plateia",
+          "Cadernos dados de presente"
         ]
       },
       "summary": {
-        "en": "You signed up for a bookbinding class on impulse and came home with a crooked notebook and an itch to make another. The impulse ripens into a calmer pleasure: evenings alone with a bone folder and thread, no one watching, nothing to prove. By spring you are handing notebooks to your nephew and the woman at the post office, glad simply that they exist."
+        "en": "You signed up for a bookbinding class on impulse and came home with a crooked notebook and an itch to make another. The impulse ripens into a calmer pleasure: evenings alone with a bone folder and thread, no one watching, nothing to prove. By spring you are handing notebooks to your nephew and the woman at the post office, glad simply that they exist.",
+        "pt": "Você se inscreveu num curso de encadernação por impulso e voltou para casa com um caderno torto e uma vontade enorme de fazer outro. O impulso amadurece num prazer mais calmo: noites a sós com a dobradeira de osso e a linha, ninguém olhando, nada a provar. Na primavera você já está dando cadernos ao seu sobrinho e à moça dos Correios, com a alegria simples de que eles existam."
       },
       "negative": {
-        "en": "Contentment closes the door on growth. You keep making the same easy notebook because it pleases you, and turn down the advanced class out of comfort rather than choice."
+        "en": "Contentment closes the door on growth. You keep making the same easy notebook because it pleases you, and turn down the advanced class out of comfort rather than choice.",
+        "pt": "O contentamento fecha a porta para o crescimento. Você continua fazendo o mesmo caderno fácil porque ele agrada você, e recusa o curso avançado por comodidade, não por escolha."
       },
       "advice": {
-        "en": "Book the next level of the class before the pleasure settles into routine. Give away one notebook this week to someone who would never expect it."
+        "en": "Book the next level of the class before the pleasure settles into routine. Give away one notebook this week to someone who would never expect it.",
+        "pt": "Inscreva-se no próximo nível do curso antes que o prazer vire rotina. Dê um caderno nesta semana a alguém que nunca esperaria."
       },
       "reversed": {
         "first": {
-          "en": "The urge to learn is slow to catch, and you put off the first class twice. The quiet satisfaction is waiting on the other side of starting, so go once and decide afterwards."
+          "en": "The urge to learn is slow to catch, and you put off the first class twice. The quiet satisfaction is waiting on the other side of starting, so go once and decide afterwards.",
+          "pt": "A vontade de aprender demora a pegar, e você adia a primeira aula duas vezes. A satisfação tranquila espera do outro lado do começo, então vá uma vez e decida depois."
         },
         "second": {
-          "en": "You start eagerly, but solitude curdles into hiding, and the craft becomes a reason to skip every invitation. Take a finished notebook to a friend's house and stay for dinner."
+          "en": "You start eagerly, but solitude curdles into hiding, and the craft becomes a reason to skip every invitation. Take a finished notebook to a friend's house and stay for dinner.",
+          "pt": "Você começa com entusiasmo, mas a solidão azeda em esconderijo, e o ofício vira desculpa para recusar todo convite. Leve um caderno pronto à casa de uma pessoa amiga e fique para o jantar."
         },
         "both": {
-          "en": "The beginning and the pleasure both feel muted, and the materials sit in a drawer. Lay out thread and paper on the table tonight and fold one sheet, nothing more."
+          "en": "The beginning and the pleasure both feel muted, and the materials sit in a drawer. Lay out thread and paper on the table tonight and fold one sheet, nothing more.",
+          "pt": "O começo e o prazer parecem abafados, e o material fica numa gaveta. Espalhe linha e papel na mesa hoje à noite e dobre uma folha, nada mais."
         }
       },
       "jungian": {
-        "en": "Introversion, for Jung, is interest turning inwards, towards your own experience rather than the response of others; it is not shyness. Your evenings at the workbench are a healthy introversion, the spark from the first class now fed by the work itself. The gifts to your nephew show it is not closed off. It is centred on what you make rather than on what you are told."
+        "en": "Introversion, for Jung, is interest turning inwards, towards your own experience rather than the response of others; it is not shyness. Your evenings at the workbench are a healthy introversion, the spark from the first class now fed by the work itself. The gifts to your nephew show it is not closed off. It is centred on what you make rather than on what you are told.",
+        "pt": "Introversão, para Jung, é o interesse voltado para dentro, para a sua própria experiência e não para a resposta dos outros; não é timidez. As suas noites na bancada são uma introversão saudável, a faísca da primeira aula agora alimentada pelo próprio trabalho. Os presentes ao sobrinho mostram que não há fechamento aí. O centro está no que você faz, e não no que dizem a você."
       }
     },
     {
       "first": "pents09",
       "second": "wands01",
       "title": {
-        "en": "The comfortable desk gets shaken"
+        "en": "The comfortable desk gets shaken",
+        "pt": "A mesa confortável sacudida"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A new hire with appetite",
           "Credit you did not earn",
           "Friction that relights the work"
+        ],
+        "pt": [
+          "Conforto e projetos largados",
+          "Um recém-chegado com apetite",
+          "Crédito que você não mereceu",
+          "Atrito que reacende o trabalho"
         ]
       },
       "summary": {
-        "en": "At the logistics firm you have a good title, a corner desk and a drawer of projects dropped once the launch photo was taken. Then Femi joins the team, finds your old warehouse-routing plan and asks, in front of everyone, why it was never finished. The clash is uncomfortable, and it is also the first time in two years the work has excited you."
+        "en": "At the logistics firm you have a good title, a corner desk and a drawer of projects dropped once the launch photo was taken. Then Femi joins the team, finds your old warehouse-routing plan and asks, in front of everyone, why it was never finished. The clash is uncomfortable, and it is also the first time in two years the work has excited you.",
+        "pt": "Na transportadora você tem um bom cargo, uma mesa de canto e uma gaveta de projetos largados depois da foto de lançamento. Então o Femi entra na equipe, encontra o seu velho plano de roteirização do armazém e pergunta, na frente de todo mundo, por que ele nunca foi terminado. O choque incomoda, e é também a primeira vez em dois anos que o trabalho empolga você."
       },
       "negative": {
-        "en": "Pride turns the clash into a turf war. If you take Femi's question as an attack and claim the plan back without doing it, the spark becomes a feud."
+        "en": "Pride turns the clash into a turf war. If you take Femi's question as an attack and claim the plan back without doing it, the spark becomes a feud.",
+        "pt": "O orgulho transforma o choque numa disputa de território. Se você toma a pergunta do Femi como ataque e reivindica o plano sem fazê-lo, a faísca vira briga."
       },
       "advice": {
-        "en": "Invite Femi to finish the routing plan with you, and admit openly which parts you abandoned. Set the first milestone for next Friday."
+        "en": "Invite Femi to finish the routing plan with you, and admit openly which parts you abandoned. Set the first milestone for next Friday.",
+        "pt": "Convide o Femi para terminar o plano de roteirização com você e admita abertamente quais partes você abandonou. Marque a primeira etapa para a próxima sexta."
       },
       "reversed": {
         "first": {
-          "en": "Your comfort is not lazy but anxious, and the dropped projects are ones you feared would fail. Femi's appetite then feels threatening; ask your manager what support would let you try again."
+          "en": "Your comfort is not lazy but anxious, and the dropped projects are ones you feared would fail. Femi's appetite then feels threatening; ask your manager what support would let you try again.",
+          "pt": "O seu conforto não é preguiça, é ansiedade, e os projetos largados são os que você temia ver fracassar. Aí o apetite do Femi parece uma ameaça; pergunte a quem gerencia você que apoio permitiria tentar de novo."
         },
         "second": {
-          "en": "The old ease is shaken, but the friction goes cold instead of hot, and you both work round each other in silence. Book half an hour together this week before the distance sets."
+          "en": "The old ease is shaken, but the friction goes cold instead of hot, and you both work round each other in silence. Book half an hour together this week before the distance sets.",
+          "pt": "A velha comodidade balança, mas o atrito esfria em vez de esquentar, e cada lado contorna o outro em silêncio. Reserve meia hora com ele nesta semana antes que a distância se firme."
         },
         "both": {
-          "en": "The drawer stays shut and the new colleague stays polite, so nothing moves. Take out one dropped project, read it with fresh eyes, and email Femi a question about it."
+          "en": "The drawer stays shut and the new colleague stays polite, so nothing moves. Take out one dropped project, read it with fresh eyes, and email Femi a question about it.",
+          "pt": "A gaveta continua fechada e o colega novo continua educado, então nada anda. Tire de lá um projeto largado, leia com outros olhos e mande ao Femi uma pergunta sobre ele."
         }
       },
       "jungian": {
-        "en": "Projection is seeing in another person something that belongs to you and has not been recognised. Femi's question feels like an attack because it voices your own verdict on the drawer of dropped projects, the one you have kept quiet for two years. Once you own that verdict, Femi becomes an ally with appetite rather than a judge, and the routing plan can be finished by two people."
+        "en": "Projection is seeing in another person something that belongs to you and has not been recognised. Femi's question feels like an attack because it voices your own verdict on the drawer of dropped projects, the one you have kept quiet for two years. Once you own that verdict, Femi becomes an ally with appetite rather than a judge, and the routing plan can be finished by two people.",
+        "pt": "Projeção é ver em outra pessoa algo que é seu e ainda não foi reconhecido. A pergunta do Femi parece um ataque porque dá voz ao seu próprio veredito sobre a gaveta de projetos largados, aquele que você calou por dois anos. Quando você assume esse veredito, o Femi vira um aliado com apetite e não um juiz, e o plano de roteirização pode ser terminado por duas pessoas."
       }
     }
   ]

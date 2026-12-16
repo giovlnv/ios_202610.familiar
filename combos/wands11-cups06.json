@@ -10,7 +10,8 @@
       "first": "wands11",
       "second": "cups06",
       "title": {
-        "en": "New tune, old kitchen"
+        "en": "New tune, old kitchen",
+        "pt": "Música nova, cozinha antiga"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Grandfather's waltzes",
           "Calling cousin Bettina",
           "Learning that looks backwards"
+        ],
+        "pt": [
+          "Um acordeão de segunda mão",
+          "As valsas do avô",
+          "Uma ligação para a prima Bettina",
+          "Aprender olhando para trás"
         ]
       },
       "summary": {
-        "en": "You buy a second-hand accordion on a whim and start learning from online lessons, thrilled by every new chord. Within a month you are picking out the waltzes your grandfather played in the kitchen, and you phone your cousin Bettina to ask if she remembers the names. The new hobby becomes a door back into a childhood you had not thought about in years."
+        "en": "You buy a second-hand accordion on a whim and start learning from online lessons, thrilled by every new chord. Within a month you are picking out the waltzes your grandfather played in the kitchen, and you phone your cousin Bettina to ask if she remembers the names. The new hobby becomes a door back into a childhood you had not thought about in years.",
+        "pt": "Você compra um acordeão de segunda mão por impulso e começa a aprender com aulas online, vibrando a cada acorde novo. Em um mês você já está tirando de ouvido as valsas que seu avô tocava na cozinha, e liga para sua prima Bettina para perguntar se ela lembra os nomes. O passatempo novo vira uma porta de volta para uma infância em que você não pensava havia anos."
       },
       "negative": {
-        "en": "The beginner's appetite can get swallowed by nostalgia, so you only play the old songs and stop learning anything new. Bettina's memories will not match yours, and that can sting more than it should."
+        "en": "The beginner's appetite can get swallowed by nostalgia, so you only play the old songs and stop learning anything new. Bettina's memories will not match yours, and that can sting more than it should.",
+        "pt": "A fome de quem começa pode ser engolida pela nostalgia, e você passa a tocar só as músicas antigas e para de aprender coisas novas. As lembranças de Bettina não vão bater com as suas, e isso pode doer mais do que deveria."
       },
       "advice": {
-        "en": "Learn one waltz properly and one piece your grandfather never knew. Record both and send them to Bettina."
+        "en": "Learn one waltz properly and one piece your grandfather never knew. Record both and send them to Bettina.",
+        "pt": "Aprenda direito uma valsa e uma música que seu avô nunca conheceu. Grave as duas e mande para Bettina."
       },
       "reversed": {
         "first": {
-          "en": "You never quite admit to the new hobby, and the accordion lives under the bed when anyone visits. The memories then come back without an outlet, as a vague ache instead of music."
+          "en": "You never quite admit to the new hobby, and the accordion lives under the bed when anyone visits. The memories then come back without an outlet, as a vague ache instead of music.",
+          "pt": "Você nunca chega a assumir o passatempo novo, e o acordeão vai para debaixo da cama quando chega visita. Aí as lembranças voltam sem saída, como uma dor vaga em vez de música."
         },
         "second": {
-          "en": "The memories that return are not all warm, and the kitchen had arguments as well as waltzes. You stop playing when they surface; keep going, and let the song hold both."
+          "en": "The memories that return are not all warm, and the kitchen had arguments as well as waltzes. You stop playing when they surface; keep going, and let the song hold both.",
+          "pt": "Nem todas as lembranças que voltam são quentinhas, e a cozinha tinha brigas além de valsas. Você para de tocar quando elas aparecem; continue, e deixe a música segurar as duas coisas."
         },
         "both": {
-          "en": "The instrument stays in its case and the past stays closed. Ask Bettina for one photo of that kitchen and play a single scale while you look at it."
+          "en": "The instrument stays in its case and the past stays closed. Ask Bettina for one photo of that kitchen and play a single scale while you look at it.",
+          "pt": "O instrumento fica no estojo e o passado fica fechado. Peça a Bettina uma foto daquela cozinha e toque uma única escala enquanto olha para ela."
         }
       },
       "jungian": {
-        "en": "The child archetype is the part of the psyche that carries new beginnings and an untroubled pleasure in play. Learning an instrument as an adult wakes it, and it leads you straight to the child who sat listening by the stove. You can tend that child through practice instead of yearning, giving it a new skill rather than just old memories."
+        "en": "The child archetype is the part of the psyche that carries new beginnings and an untroubled pleasure in play. Learning an instrument as an adult wakes it, and it leads you straight to the child who sat listening by the stove. You can tend that child through practice instead of yearning, giving it a new skill rather than just old memories.",
+        "pt": "O arquétipo da criança é a parte da psique que carrega os começos e um prazer despreocupado em brincar. Aprender um instrumento na vida adulta o desperta, e ele leva você direto à criança que ficava ouvindo perto do fogão. Você pode cuidar dessa criança praticando, em vez de só sentir saudade, dando a ela uma habilidade nova além das velhas lembranças."
       }
     },
     {
       "first": "cups06",
       "second": "wands11",
       "title": {
-        "en": "A message from the schoolyard"
+        "en": "A message from the schoolyard",
+        "pt": "Uma mensagem do pátio da escola"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "The friend you remember",
           "A café meeting set",
           "Meeting who he is now"
+        ],
+        "pt": [
+          "Cosimo escreve depois de vinte anos",
+          "O amigo da lembrança",
+          "Um café marcado",
+          "Conhecer quem ele é hoje"
         ]
       },
       "summary": {
-        "en": "For years you have kept a soft memory of Cosimo, your best friend from primary school, the boy who shared his sandwiches and his secrets. Out of nowhere he sends a message saying he has moved back to the area. You reply within minutes, set a date for coffee, and feel eight years old and excited again."
+        "en": "For years you have kept a soft memory of Cosimo, your best friend from primary school, the boy who shared his sandwiches and his secrets. Out of nowhere he sends a message saying he has moved back to the area. You reply within minutes, set a date for coffee, and feel eight years old and excited again.",
+        "pt": "Há anos você guarda uma lembrança doce de Cosimo, seu melhor amigo do primário, o menino que dividia o lanche e os segredos com você. Do nada ele manda uma mensagem dizendo que voltou a morar na região. Você responde em minutos, marca um café e sente de novo a empolgação dos oito anos."
       },
       "negative": {
-        "en": "You meet the boy in your memory instead of the man at the table. When he turns out to have different views and a different life, disappointment makes you quietly drop the friendship."
+        "en": "You meet the boy in your memory instead of the man at the table. When he turns out to have different views and a different life, disappointment makes you quietly drop the friendship.",
+        "pt": "Você encontra o menino da lembrança em vez do homem à mesa. Quando ele se mostra com outras opiniões e outra vida, a decepção faz você deixar a amizade de lado sem alarde."
       },
       "advice": {
-        "en": "Take one question to the coffee about his life now, not only about the old days. Decide after a second meeting whether there is a friendship to build."
+        "en": "Take one question to the coffee about his life now, not only about the old days. Decide after a second meeting whether there is a friendship to build.",
+        "pt": "Leve ao café uma pergunta sobre a vida dele hoje, além dos velhos tempos. Decida depois de um segundo encontro se há uma amizade para construir."
       },
       "reversed": {
         "first": {
-          "en": "The past is idealised more than you admit, and what you are really hoping for is to feel how you felt then. Notice that wish before you meet him."
+          "en": "The past is idealised more than you admit, and what you are really hoping for is to feel how you felt then. Notice that wish before you meet him.",
+          "pt": "O passado está mais idealizado do que você admite, e o que você espera de verdade é sentir o que sentia naquela época. Repare nesse desejo antes de encontrá-lo."
         },
         "second": {
-          "en": "You draft a reply for days and never send it, unsure whether you are allowed to be this pleased. Send three plain lines today and let him answer."
+          "en": "You draft a reply for days and never send it, unsure whether you are allowed to be this pleased. Send three plain lines today and let him answer.",
+          "pt": "Você escreve e reescreve uma resposta por dias e nunca manda, sem saber se tem direito a tanta alegria. Mande hoje três linhas simples e deixe que ele responda."
         },
         "both": {
-          "en": "The memory stays sealed and so does the message. Reply with a single question about where he lives now, and leave the old stories for later."
+          "en": "The memory stays sealed and so does the message. Reply with a single question about where he lives now, and leave the old stories for later.",
+          "pt": "A lembrança continua lacrada, e a mensagem também. Responda com uma única pergunta sobre onde ele mora agora, e deixe as histórias antigas para depois."
         }
       },
       "jungian": {
-        "en": "Projection is when we see in someone an image we carry inside rather than the person themselves. Your picture of Cosimo is partly your own lost childhood, kept safe for decades. When you meet, you will feel the pull to make him play that part, and the friendship can only grow if you let the image go and get curious about the stranger he has become."
+        "en": "Projection is when we see in someone an image we carry inside rather than the person themselves. Your picture of Cosimo is partly your own lost childhood, kept safe for decades. When you meet, you will feel the pull to make him play that part, and the friendship can only grow if you let the image go and get curious about the stranger he has become.",
+        "pt": "Projeção é quando vemos em alguém uma imagem que carregamos por dentro, e não a própria pessoa. A sua imagem de Cosimo é em parte a sua infância perdida, guardada a salvo por décadas. Quando vocês se encontrarem, vai bater a vontade de pôr Cosimo nesse papel, e a amizade só cresce se você soltar a imagem e tiver curiosidade pelo desconhecido que ele se tornou."
       }
     }
   ]

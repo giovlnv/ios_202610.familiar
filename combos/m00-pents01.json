@@ -10,7 +10,8 @@
       "first": "m00",
       "second": "pents01",
       "title": {
-        "en": "The leap lands on solid ground"
+        "en": "The leap lands on solid ground",
+        "pt": "O salto cai em terra firme"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A first real opportunity",
           "Seed money after a risk",
           "Luck that needs tending"
+        ],
+        "pt": [
+          "A fé encontra a forma",
+          "Uma primeira oportunidade real",
+          "Capital inicial depois de um risco",
+          "Sorte que pede cuidado"
         ]
       },
       "summary": {
-        "en": "You take a chance with little security, and something solid appears. A job offer after you moved without one, a first paying client for a side project, a small grant for an idea you pitched on a whim. The open-ended start now has a foothold in the material world."
+        "en": "You take a chance with little security, and something solid appears. A job offer after you moved without one, a first paying client for a side project, a small grant for an idea you pitched on a whim. The open-ended start now has a foothold in the material world.",
+        "pt": "Você arrisca com pouca segurança, e algo sólido aparece. Uma oferta de emprego depois de se mudar sem nenhuma em vista, o primeiro cliente pagante de um projeto paralelo, um pequeno incentivo para uma ideia apresentada por capricho. O começo sem rumo definido agora tem um ponto de apoio no mundo material."
       },
       "negative": {
-        "en": "The first coin can feel like a fortune. You risk spending the opportunity before it has grown, or treating one lucky break as a business plan."
+        "en": "The first coin can feel like a fortune. You risk spending the opportunity before it has grown, or treating one lucky break as a business plan.",
+        "pt": "A primeira moeda pode parecer uma fortuna. O perigo é gastar a oportunidade antes que ela cresça, ou tratar um golpe de sorte como plano de negócios."
       },
       "advice": {
-        "en": "Take the offer, then give it structure: a budget, a weekly hour, a bank account for it alone."
+        "en": "Take the offer, then give it structure: a budget, a weekly hour, a bank account for it alone.",
+        "pt": "Aceite a oferta, depois dê estrutura a ela: um orçamento, uma hora por semana, uma conta bancária só para isso."
       },
       "reversed": {
         "first": {
-          "en": "You hesitate to take the step, so the practical opportunity passes or comes late. Act on the offer that is on the table, imperfect as it is."
+          "en": "You hesitate to take the step, so the practical opportunity passes or comes late. Act on the offer that is on the table, imperfect as it is.",
+          "pt": "Você hesita em dar o passo, e a oportunidade prática passa ou chega tarde. Aja a partir da oferta que está na mesa, imperfeita como é."
         },
         "second": {
-          "en": "You make the leap, but the material side is slow: the money is small or the contract keeps slipping. Keep a second income while it settles."
+          "en": "You make the leap, but the material side is slow: the money is small or the contract keeps slipping. Keep a second income while it settles.",
+          "pt": "Você salta, mas o lado material anda devagar: o dinheiro é pouco ou o contrato vive escorregando. Mantenha uma segunda renda enquanto isso assenta."
         },
         "both": {
-          "en": "The nerve and the means are both lacking for now. Start small and concrete, one sale or one class, and let the next step show itself."
+          "en": "The nerve and the means are both lacking for now. Start small and concrete, one sale or one class, and let the next step show itself.",
+          "pt": "Faltam, por enquanto, a coragem e os meios. Comece pequeno e concreto, uma venda ou uma aula, e deixe o próximo passo se mostrar."
         }
       },
       "jungian": {
-        "en": "The new start needs a body, and the psyche gives it one: an offer, a sum, a place to begin. Jung called sensation the function that grasps what is real and present. Here it catches the dream and anchors it. The shadow is grabbing the anchor so tightly that the curiosity which found it is forgotten."
+        "en": "The new start needs a body, and the psyche gives it one: an offer, a sum, a place to begin. Jung called sensation the function that grasps what is real and present. Here it catches the dream and anchors it. The shadow is grabbing the anchor so tightly that the curiosity which found it is forgotten.",
+        "pt": "O recomeço precisa de um corpo, e a psique dá um a ele: uma oferta, uma quantia, um lugar para começar. Jung chamava de sensação a função que capta o que é real e presente. Aqui ela pega o sonho e o ancora. A sombra é agarrar a âncora com tanta força que se esquece a curiosidade que a encontrou."
       }
     },
     {
       "first": "pents01",
       "second": "m00",
       "title": {
-        "en": "Security that buys freedom"
+        "en": "Security that buys freedom",
+        "pt": "Segurança que compra liberdade"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A stable base for risk",
           "Investing in the unknown",
           "Money that frees"
+        ],
+        "pt": [
+          "As economias como passagem",
+          "Uma base estável para arriscar",
+          "Investir no desconhecido",
+          "Dinheiro que liberta"
         ]
       },
       "summary": {
-        "en": "Savings, a trade, a steady job that taught you a skill: the base is already solid. Instead of guarding it, you use it to fund a leap, six months travelling or a course in something unrelated. Having a base makes the unknown less frightening."
+        "en": "Savings, a trade, a steady job that taught you a skill: the base is already solid. Instead of guarding it, you use it to fund a leap, six months travelling or a course in something unrelated. Having a base makes the unknown less frightening.",
+        "pt": "Economias, um ofício, um emprego estável que ensinou uma habilidade: a base já é sólida. Em vez de guardá-la, você a usa para bancar um salto, seis meses viajando ou um curso de algo que não tem nada a ver. Ter uma base deixa o desconhecido menos assustador."
       },
       "negative": {
-        "en": "The resource can become a reason not to move. Or you spend the whole cushion on a whim and land with nothing to fall back on."
+        "en": "The resource can become a reason not to move. Or you spend the whole cushion on a whim and land with nothing to fall back on.",
+        "pt": "O recurso pode virar motivo para não se mexer. Ou você gasta a reserva inteira num capricho e cai sem nada em que se apoiar."
       },
       "advice": {
-        "en": "Decide how much of your security you can afford to risk, set it apart, and use it. Keep the rest untouched."
+        "en": "Decide how much of your security you can afford to risk, set it apart, and use it. Keep the rest untouched.",
+        "pt": "Decida quanto da sua segurança você pode arriscar, separe essa parte e use. Não mexa no resto."
       },
       "reversed": {
         "first": {
-          "en": "The opportunity is there, but you do not see it as yours to use. Count what you have; it is more than you assume."
+          "en": "The opportunity is there, but you do not see it as yours to use. Count what you have; it is more than you assume.",
+          "pt": "A oportunidade está ali, mas você não a vê como sua para usar. Conte o que você tem; é mais do que você imagina."
         },
         "second": {
-          "en": "You start the adventure, but the money drains faster than expected. Check the budget every week and adjust the plan rather than the dream."
+          "en": "You start the adventure, but the money drains faster than expected. Check the budget every week and adjust the plan rather than the dream.",
+          "pt": "Você começa a aventura, mas o dinheiro escoa mais rápido do que o esperado. Confira o orçamento toda semana e ajuste o plano, não o sonho."
         },
         "both": {
-          "en": "You keep what you have and do not dare spend any of it on yourself. Book one small thing with a fixed price, and notice that the ground holds."
+          "en": "You keep what you have and do not dare spend any of it on yourself. Book one small thing with a fixed price, and notice that the ground holds.",
+          "pt": "Você guarda o que tem e não se atreve a gastar nada consigo. Reserve uma coisa pequena de preço fixo, e repare que o chão aguenta."
         }
       },
       "jungian": {
-        "en": "Security gives the ego a place to stand, and from there the Self can call it outward. The gift is a risk taken with eyes open, funded rather than reckless. The shadow is a belief that you must earn freedom completely before you can have any of it, which keeps the leap forever next year."
+        "en": "Security gives the ego a place to stand, and from there the Self can call it outward. The gift is a risk taken with eyes open, funded rather than reckless. The shadow is a belief that you must earn freedom completely before you can have any of it, which keeps the leap forever next year.",
+        "pt": "A segurança dá ao ego um lugar onde pisar, e dali o Self, a personalidade inteira, pode chamá-lo para fora. O presente é um risco assumido de olhos abertos, financiado e não imprudente. A sombra é a crença de que é preciso conquistar a liberdade por completo antes de ter qualquer pedaço dela, o que deixa o salto sempre para o ano que vem."
       }
     }
   ]

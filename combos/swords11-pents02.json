@@ -10,7 +10,8 @@
       "first": "swords11",
       "second": "pents02",
       "title": {
-        "en": "Watching every plate at once"
+        "en": "Watching every plate at once",
+        "pt": "Todos os pratos sob vigilância"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Two jobs, one phone",
           "Balancing by vigilance",
           "Letting some go"
+        ],
+        "pt": [
+          "Alerta constante",
+          "Dois trabalhos, um celular",
+          "Equilíbrio pela vigilância",
+          "Deixar algumas coisas cair"
         ]
       },
       "summary": {
-        "en": "You manage a chemist's counter by day and answer emails for a wedding-planning sideline by night, and your phone never leaves your hand. You notice everything: a late delivery, a bride's change of tone, a colleague's short temper. One Sunday you miss your nephew's christening because you were checking a seating plan."
+        "en": "You manage a chemist's counter by day and answer emails for a wedding-planning sideline by night, and your phone never leaves your hand. You notice everything: a late delivery, a bride's change of tone, a colleague's short temper. One Sunday you miss your nephew's christening because you were checking a seating plan.",
+        "pt": "De dia você cuida do balcão de uma farmácia e à noite responde e-mails de um bico organizando casamentos, e o celular nunca sai da sua mão. Você repara em tudo: uma entrega atrasada, uma mudança no tom de uma noiva, o pavio curto de alguém da equipe. Num domingo você perde o batizado do seu sobrinho porque estava conferindo um mapa de mesas."
       },
       "negative": {
-        "en": "Vigilance can become the whole job, so that watching everything feels like control while the things that matter most slip past."
+        "en": "Vigilance can become the whole job, so that watching everything feels like control while the things that matter most slip past.",
+        "pt": "A vigilância pode virar o trabalho inteiro, a ponto de observar tudo parecer controle enquanto as coisas que mais importam passam despercebidas."
       },
       "advice": {
-        "en": "Choose two hours each evening when the phone goes in a drawer, and tell the brides when you are reachable."
+        "en": "Choose two hours each evening when the phone goes in a drawer, and tell the brides when you are reachable.",
+        "pt": "Escolha duas horas toda noite em que o celular fica numa gaveta e avise às noivas em que horário você atende."
       },
       "reversed": {
         "first": {
-          "en": "You watch less than you think; the sideline has been running on luck. Write down what you have actually been tracking and what you have not."
+          "en": "You watch less than you think; the sideline has been running on luck. Write down what you have actually been tracking and what you have not.",
+          "pt": "Você observa menos do que pensa; o bico tem funcionado na sorte. Anote o que de fato você vem acompanhando e o que não vem."
         },
         "second": {
-          "en": "The balance tips into treadmill: every week you add a client and lose an evening. Turn down the next booking."
+          "en": "The balance tips into treadmill: every week you add a client and lose an evening. Turn down the next booking.",
+          "pt": "O equilíbrio vira esteira: toda semana você soma uma cliente e perde uma noite. Recuse a próxima reserva."
         },
         "both": {
-          "en": "Alert to nothing and handling everything badly, you drift from shift to inbox in a haze. Pick one evening a week as a real day off and protect it."
+          "en": "Alert to nothing and handling everything badly, you drift from shift to inbox in a haze. Pick one evening a week as a real day off and protect it.",
+          "pt": "Sem atenção para nada e lidando mal com tudo, você vaga do turno para a caixa de entrada numa névoa. Escolha uma noite por semana como folga de verdade e proteja essa noite."
         }
       },
       "jungian": {
-        "en": "When thinking is the leading function, feeling often becomes the inferior one, slow and easy to push aside. Your constant watching keeps you in control and keeps something else, tiredness or loneliness, out of reach. Missing the christening is the cost made visible. Putting the phone away lets that neglected feeling arrive, and with it a truer sense of what deserves your attention."
+        "en": "When thinking is the leading function, feeling often becomes the inferior one, slow and easy to push aside. Your constant watching keeps you in control and keeps something else, tiredness or loneliness, out of reach. Missing the christening is the cost made visible. Putting the phone away lets that neglected feeling arrive, and with it a truer sense of what deserves your attention.",
+        "pt": "Quando o pensamento é a função principal, o sentimento muitas vezes vira a função inferior, lenta e fácil de deixar de lado. A sua vigilância constante mantém o controle e mantém outra coisa, o cansaço ou a solidão, fora de alcance. Perder o batizado é o custo tornado visível. Guardar o celular deixa esse sentimento negligenciado chegar, e com ele uma noção mais verdadeira do que merece a sua atenção."
       }
     },
     {
       "first": "pents02",
       "second": "swords11",
       "title": {
-        "en": "A sideline worth a closer look"
+        "en": "A sideline worth a closer look",
+        "pt": "Um bico que merece um olhar mais atento"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A second skill",
           "Learning more",
           "Seeing the opportunity"
+        ],
+        "pt": [
+          "Equilibrar duas rendas",
+          "Uma segunda habilidade",
+          "Aprender mais",
+          "Enxergar a oportunidade"
         ]
       },
       "summary": {
-        "en": "For two years you have split your weeks between a shift job at the bus depot and a weekend trade mending vintage watches. Lately the weekends earn almost as much as the shifts. One evening you sit down with your bank statements and a notebook and study the watch trade properly for the first time: costs, parts, prices, buyers."
+        "en": "For two years you have split your weeks between a shift job at the bus depot and a weekend trade mending vintage watches. Lately the weekends earn almost as much as the shifts. One evening you sit down with your bank statements and a notebook and study the watch trade properly for the first time: costs, parts, prices, buyers.",
+        "pt": "Há dois anos você divide as semanas entre um emprego por turnos na garagem de ônibus e um ofício de fim de semana consertando relógios antigos. Ultimamente os fins de semana rendem quase tanto quanto os turnos. Uma noite você se senta com os extratos do banco e um caderno e estuda de verdade, pela primeira vez, o negócio dos relógios: custos, peças, preços, compradores."
       },
       "negative": {
-        "en": "Studying an opportunity can become a way of never taking it: more research, more spreadsheets, while the depot shifts go on and nothing changes."
+        "en": "Studying an opportunity can become a way of never taking it: more research, more spreadsheets, while the depot shifts go on and nothing changes.",
+        "pt": "Estudar uma oportunidade pode virar um jeito de nunca agarrá-la: mais pesquisa, mais planilhas, enquanto os turnos na garagem seguem e nada muda."
       },
       "advice": {
-        "en": "Give the research a deadline of one month, then decide whether to cut one shift and try the watches for a season."
+        "en": "Give the research a deadline of one month, then decide whether to cut one shift and try the watches for a season.",
+        "pt": "Dê à pesquisa um prazo de um mês e então decida se corta um turno para testar os relógios por uma temporada."
       },
       "reversed": {
         "first": {
-          "en": "The balance was shakier than you let on; the watch income came from two lucky sales. Look at the full year, not the last month."
+          "en": "The balance was shakier than you let on; the watch income came from two lucky sales. Look at the full year, not the last month.",
+          "pt": "O equilíbrio era mais frágil do que você deixava transparecer; a renda dos relógios veio de duas vendas de sorte. Olhe o ano inteiro em vez de olhar o último mês."
         },
         "second": {
-          "en": "The study turns obsessive: you track every watch auction worldwide and lose sleep. Keep to your own market."
+          "en": "The study turns obsessive: you track every watch auction worldwide and lose sleep. Keep to your own market.",
+          "pt": "O estudo vira obsessão: você acompanha todo leilão de relógios do mundo e perde o sono. Fique no seu próprio mercado."
         },
         "both": {
-          "en": "The figures stay in the shoebox and the double load stays the same. Spend one evening adding them up, and you will see whether the watches could carry a shift."
+          "en": "The figures stay in the shoebox and the double load stays the same. Spend one evening adding them up, and you will see whether the watches could carry a shift.",
+          "pt": "Os números continuam na caixa de sapatos e a carga dupla continua a mesma. Passe uma noite somando tudo, e você vai ver se os relógios conseguem substituir um turno."
         }
       },
       "jungian": {
-        "en": "Vocation is an inner call towards your own path, and it often speaks quietly, outside the official job. The weekend watches have been that call. Turning your curiosity onto your own bank statements shows what the busy weeks hid: a second calling growing in the gaps. Looking clearly is the first step towards giving it a proper place, as a choice rather than an accident."
+        "en": "Vocation is an inner call towards your own path, and it often speaks quietly, outside the official job. The weekend watches have been that call. Turning your curiosity onto your own bank statements shows what the busy weeks hid: a second calling growing in the gaps. Looking clearly is the first step towards giving it a proper place, as a choice rather than an accident.",
+        "pt": "A vocação é um chamado interior para o seu próprio caminho, e muitas vezes fala baixo, fora do emprego oficial. Os relógios de fim de semana têm sido esse chamado. Voltar a sua curiosidade para os seus próprios extratos mostra o que as semanas corridas escondiam: um segundo chamado crescendo nas brechas. Olhar com clareza é o primeiro passo para dar a ele um lugar de verdade, como escolha e não como acaso."
       }
     }
   ]

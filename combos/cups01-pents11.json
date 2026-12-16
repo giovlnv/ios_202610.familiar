@@ -10,7 +10,8 @@
       "first": "cups01",
       "second": "pents11",
       "title": {
-        "en": "Falling for a subject"
+        "en": "Falling for a subject",
+        "pt": "Apaixonar-se por um assunto"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Study",
           "Curiosity",
           "Joyful learning"
+        ],
+        "pt": [
+          "Paixão nova",
+          "Estudo",
+          "Curiosidade",
+          "Aprender com alegria"
         ]
       },
       "summary": {
-        "en": "A free lecture on Roman coins at your local museum lights something you have not felt since childhood. Within a month you have enrolled in an evening certificate in archaeology, and you spend Saturday mornings washing animal bones in a dig hut, absorbed and happy."
+        "en": "A free lecture on Roman coins at your local museum lights something you have not felt since childhood. Within a month you have enrolled in an evening certificate in archaeology, and you spend Saturday mornings washing animal bones in a dig hut, absorbed and happy.",
+        "pt": "Uma palestra gratuita sobre moedas romanas no museu do seu bairro acende algo que você não sentia desde a infância. Em um mês você faz a matrícula num curso noturno de arqueologia, e passa as manhãs de sábado lavando ossos de animais numa barraca de escavação, em plena felicidade."
       },
       "negative": {
-        "en": "A new passion can make you neglect practical needs. If you spend all your spare money on courses and books, the bills may pile up."
+        "en": "A new passion can make you neglect practical needs. If you spend all your spare money on courses and books, the bills may pile up.",
+        "pt": "Uma paixão nova pode fazer você descuidar das necessidades práticas. Se você gasta todo o dinheiro que sobra em cursos e livros, as contas podem se acumular."
       },
       "advice": {
-        "en": "Set a budget for your new interest, and keep track of your notes so that your learning builds steadily."
+        "en": "Set a budget for your new interest, and keep track of your notes so that your learning builds steadily.",
+        "pt": "Defina um orçamento para o seu novo interesse e organize as suas anotações para que o aprendizado avance com firmeza."
       },
       "reversed": {
         "first": {
-          "en": "The excitement is real but you doubt you are clever enough. Ask the tutor about your progress."
+          "en": "The excitement is real but you doubt you are clever enough. Ask the tutor about your progress.",
+          "pt": "A empolgação é real, mas você duvida da sua capacidade. Pergunte ao professor como anda o seu progresso."
         },
         "second": {
-          "en": "The course is slower and more technical than you hoped. Stay with it through the dull parts."
+          "en": "The course is slower and more technical than you hoped. Stay with it through the dull parts.",
+          "pt": "O curso é mais lento e mais técnico do que você esperava. Persista nas partes chatas."
         },
         "both": {
-          "en": "The spark fades and you stop going to lectures. Visit the museum again and see whether it rekindles."
+          "en": "The spark fades and you stop going to lectures. Visit the museum again and see whether it rekindles.",
+          "pt": "A faísca se apaga e você para de ir às palestras. Volte ao museu e veja se ela reacende."
         }
       },
       "jungian": {
-        "en": "A new passion can feel like falling in love. The psyche awakens to a subject that seems to promise meaning. Jung recognised that such enthusiasm often points towards a part of the self that has been waiting to grow. Feeding it with steady study, week after week, lets the passion become knowledge that stays with you after the first glow has faded."
+        "en": "A new passion can feel like falling in love. The psyche awakens to a subject that seems to promise meaning. Jung recognised that such enthusiasm often points towards a part of the self that has been waiting to grow. Feeding it with steady study, week after week, lets the passion become knowledge that stays with you after the first glow has faded.",
+        "pt": "Uma paixão nova pode parecer um apaixonar-se. A psique desperta para um assunto que parece prometer sentido. Jung reconhecia que esse entusiasmo muitas vezes aponta para uma parte da pessoa que estava esperando para crescer. Alimentá-lo com estudo constante, semana após semana, deixa a paixão virar um conhecimento que fica com você depois que o primeiro brilho passa."
       }
     },
     {
       "first": "pents11",
       "second": "cups01",
       "title": {
-        "en": "An apprentice finds their heart"
+        "en": "An apprentice finds their heart",
+        "pt": "Um aprendizado que encontra o coração"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Emotional discovery",
           "Vocation",
           "Joy"
+        ],
+        "pt": [
+          "Aprendizado prático",
+          "Descoberta emocional",
+          "Vocação",
+          "Alegria"
         ]
       },
       "summary": {
-        "en": "You started an apprenticeship as a plumber because the money was good and your uncle had a firm. Two years in, you are sent to fix the heating at a day centre for older people, and the residents' delight when the radiators come back on makes you grin all the way home."
+        "en": "You started an apprenticeship as a plumber because the money was good and your uncle had a firm. Two years in, you are sent to fix the heating at a day centre for older people, and the residents' delight when the radiators come back on makes you grin all the way home.",
+        "pt": "Você começou a aprender o ofício de encanamento porque o dinheiro era bom e o seu tio tinha uma empresa. Dois anos depois, mandam você consertar o aquecimento de um centro de convivência para idosos, e a alegria dos frequentadores quando os aquecedores voltam a funcionar deixa você sorrindo o caminho todo até em casa."
       },
       "negative": {
-        "en": "Discovering joy in your work can make you idealistic. If you expect every job to feel that good, the routine ones may disappoint."
+        "en": "Discovering joy in your work can make you idealistic. If you expect every job to feel that good, the routine ones may disappoint.",
+        "pt": "Descobrir alegria no trabalho pode deixar você idealista. Se você espera que todo serviço seja tão bom assim, os de rotina podem decepcionar."
       },
       "advice": {
-        "en": "Notice the kind of work that moves you, and talk to your uncle about doing more of it."
+        "en": "Notice the kind of work that moves you, and talk to your uncle about doing more of it.",
+        "pt": "Repare no tipo de trabalho que mexe com você, e converse com o seu tio sobre fazer mais desse tipo."
       },
       "reversed": {
         "first": {
-          "en": "You started for practical reasons and feel guilty for not being more passionate. Let the feeling grow naturally."
+          "en": "You started for practical reasons and feel guilty for not being more passionate. Let the feeling grow naturally.",
+          "pt": "Você começou por razões práticas e sente culpa por não ter mais paixão. Deixe o sentimento crescer naturalmente."
         },
         "second": {
-          "en": "The joy is real but the job still has hard, dirty days. Keep the good moments in mind on those days."
+          "en": "The joy is real but the job still has hard, dirty days. Keep the good moments in mind on those days.",
+          "pt": "A alegria é real, mas o trabalho ainda tem dias duros e sujos. Lembre-se dos bons momentos nesses dias."
         },
         "both": {
-          "en": "You brush off the feeling and treat it as just a job. Ask yourself what made you grin."
+          "en": "You brush off the feeling and treat it as just a job. Ask yourself what made you grin.",
+          "pt": "Você despacha o sentimento e trata aquilo como só um emprego. Pergunte a si o que fez você sorrir."
         }
       },
       "jungian": {
-        "en": "Practical learning can lead to emotional discovery. The psyche sometimes finds its vocation through the back door, through a job taken for money that turns out to serve others. Jung believed that meaning often appears unexpectedly in ordinary tasks, and a warm radiator in a cold room is not a small thing to the people sitting beside it."
+        "en": "Practical learning can lead to emotional discovery. The psyche sometimes finds its vocation through the back door, through a job taken for money that turns out to serve others. Jung believed that meaning often appears unexpectedly in ordinary tasks, and a warm radiator in a cold room is not a small thing to the people sitting beside it.",
+        "pt": "O aprendizado prático pode levar a uma descoberta emocional. A psique às vezes encontra a sua vocação pela porta dos fundos, num trabalho aceito pelo dinheiro que acaba servindo aos outros. Jung acreditava que o sentido muitas vezes aparece de surpresa nas tarefas comuns, e um aquecedor quente numa sala fria não é pouca coisa para quem senta ao lado dele."
       }
     }
   ]

@@ -10,7 +10,8 @@
       "first": "m18",
       "second": "swords05",
       "title": {
-        "en": "Suspicion that costs you the round"
+        "en": "Suspicion that costs you the round",
+        "pt": "A suspeita que custa a rodada"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Acting on a hunch",
           "A loss of standing",
           "Promises with nothing behind them"
+        ],
+        "pt": [
+          "Boatos de escritório alimentados pelo medo",
+          "Agir por palpite",
+          "Uma perda de prestígio",
+          "Promessas sem nada por trás"
         ]
       },
       "summary": {
-        "en": "For weeks you have lain awake convinced your manager plans to replace you, building a whole story from a closed door and a short email. Acting on that fear, you confront her in a meeting and lose face badly when the rumour turns out to be false. The lesson is bitter but useful: check what you know before you fight."
+        "en": "For weeks you have lain awake convinced your manager plans to replace you, building a whole story from a closed door and a short email. Acting on that fear, you confront her in a meeting and lose face badly when the rumour turns out to be false. The lesson is bitter but useful: check what you know before you fight.",
+        "pt": "Há semanas você perde o sono com a convicção de que a sua chefe planeja substituir você, montando uma história inteira a partir de uma porta fechada e de um e-mail curto. Com esse medo no comando, você a confronta numa reunião e passa um vexame quando o boato se revela falso. A lição é amarga, mas útil: confira o que você sabe antes de brigar."
       },
       "negative": {
-        "en": "Shame after the scene can feed the same fear that caused it. When you start believing reassurance from a colleague who just wants you on their side, empty promises replace the facts again."
+        "en": "Shame after the scene can feed the same fear that caused it. When you start believing reassurance from a colleague who just wants you on their side, empty promises replace the facts again.",
+        "pt": "A vergonha depois da cena pode alimentar o mesmo medo que a causou. Quando você passa a acreditar no consolo de um colega que só quer você do lado dele, promessas vazias tomam de novo o lugar dos fatos."
       },
       "advice": {
-        "en": "Apologise briefly to your manager, without a long explanation. Next time a worry grows, put one factual question to the person concerned before forming a view."
+        "en": "Apologise briefly to your manager, without a long explanation. Next time a worry grows, put one factual question to the person concerned before forming a view.",
+        "pt": "Peça desculpas à sua chefe em poucas palavras, sem uma longa explicação. Da próxima vez que uma preocupação crescer, faça uma pergunta objetiva à pessoa envolvida antes de formar opinião."
       },
       "reversed": {
         "first": {
-          "en": "The fear stays private and never reaches the meeting, so the loss happens inside: you quietly withdraw from projects you once wanted. Share one concern with a trusted colleague and test it against the facts."
+          "en": "The fear stays private and never reaches the meeting, so the loss happens inside: you quietly withdraw from projects you once wanted. Share one concern with a trusted colleague and test it against the facts.",
+          "pt": "O medo fica guardado e nunca chega à reunião, então a perda acontece por dentro: você se retira em silêncio de projetos que um dia quis. Divida uma preocupação com um colega de confiança e teste-a contra os fatos."
         },
         "second": {
-          "en": "The suspicion is there, but the clash is avoided or only half lost. You come away embarrassed rather than beaten, which is a cheaper lesson; take it now instead of holding out for a bigger fall."
+          "en": "The suspicion is there, but the clash is avoided or only half lost. You come away embarrassed rather than beaten, which is a cheaper lesson; take it now instead of holding out for a bigger fall.",
+          "pt": "A suspeita está ali, mas o confronto é evitado ou perdido só pela metade. Sobra mais constrangimento do que derrota, uma lição mais barata; aprenda agora em vez de esperar uma queda maior."
         },
         "both": {
-          "en": "Moods and old defeats keep you guarded and silent, and nothing moves at work. Request a short one-to-one about your role next week; a plain conversation dissolves more fear than another night of guessing."
+          "en": "Moods and old defeats keep you guarded and silent, and nothing moves at work. Request a short one-to-one about your role next week; a plain conversation dissolves more fear than another night of guessing.",
+          "pt": "Humores e derrotas antigas mantêm você na defensiva e em silêncio, e nada se mexe no trabalho. Peça uma conversa curta a sós sobre o seu papel na semana que vem; uma conversa franca desfaz mais medo do que outra noite de suposições."
         }
       },
       "jungian": {
-        "en": "Projection means seeing your own unacknowledged material in someone else. Your fear of being replaced, an old doubt about your worth, is cast onto your manager until she looks like a plotter. The public defeat is painful, yet it returns the projection to its owner: the doubt was yours, and now you can work on it directly."
+        "en": "Projection means seeing your own unacknowledged material in someone else. Your fear of being replaced, an old doubt about your worth, is cast onto your manager until she looks like a plotter. The public defeat is painful, yet it returns the projection to its owner: the doubt was yours, and now you can work on it directly.",
+        "pt": "Projeção é ver no outro o próprio material que não reconhecemos. O seu medo da substituição, uma velha dúvida sobre o próprio valor, é lançado sobre a sua chefe até ela parecer uma conspiradora. A derrota pública dói, mas devolve a projeção a quem ela pertence: a dúvida era sua, e agora dá para trabalhar nela diretamente."
       }
     },
     {
       "first": "swords05",
       "second": "m18",
       "title": {
-        "en": "Failed test, found rhythm"
+        "en": "Failed test, found rhythm",
+        "pt": "Da reprovação a um ritmo próprio"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Honest review of mistakes",
           "Studying to your own rhythm",
           "Instinct as a teacher"
+        ],
+        "pt": [
+          "Aprender com uma reprovação",
+          "Uma revisão honesta dos erros",
+          "Estudar no próprio ritmo",
+          "O instinto como professor"
         ]
       },
       "summary": {
-        "en": "You failed your driving theory test last month and, instead of hiding it, you went through every wrong answer until you understood why. That clear look shows something unexpected: you learn best late in the evening, in short bursts, trusting your gut on the patterns. The next round of study follows your own rhythm rather than the timetable your brother swore by."
+        "en": "You failed your driving theory test last month and, instead of hiding it, you went through every wrong answer until you understood why. That clear look shows something unexpected: you learn best late in the evening, in short bursts, trusting your gut on the patterns. The next round of study follows your own rhythm rather than the timetable your brother swore by.",
+        "pt": "A prova teórica do Detran terminou em reprovação no mês passado e, em vez de esconder, você repassou cada resposta errada até entender o porquê. Esse olhar claro revela algo inesperado: você aprende melhor tarde da noite, em sessões curtas, confiando no faro para os padrões. A próxima rodada de estudo segue o seu próprio ritmo, e não o cronograma que o seu irmão jurava ser o certo."
       },
       "negative": {
-        "en": "Analysing a defeat can slide into telling yourself half the story. If you blame only the questions and never your cramming, the instinct you follow next time will be the same old panic."
+        "en": "Analysing a defeat can slide into telling yourself half the story. If you blame only the questions and never your cramming, the instinct you follow next time will be the same old panic.",
+        "pt": "Analisar uma derrota pode escorregar para contar a si metade da história. Se você culpa só as perguntas e nunca a decoreba de véspera, o instinto que seguir da próxima vez vai ser o mesmo pânico de sempre."
       },
       "advice": {
-        "en": "Plan this week's study around the hours when you feel most awake. Run one practice test at that time and note which answers came from instinct."
+        "en": "Plan this week's study around the hours when you feel most awake. Run one practice test at that time and note which answers came from instinct.",
+        "pt": "Planeje o estudo desta semana em torno das horas em que a sua cabeça está mais desperta. Faça um simulado nesse horário e anote quais respostas vieram do instinto."
       },
       "reversed": {
         "first": {
-          "en": "The failure has not been looked at yet; it stings, and you avoid the book. Before following any rhythm, sit down once with the results and read them through calmly."
+          "en": "The failure has not been looked at yet; it stings, and you avoid the book. Before following any rhythm, sit down once with the results and read them through calmly.",
+          "pt": "A reprovação ainda não foi examinada; ela arde, e você evita a apostila. Antes de seguir qualquer ritmo, sente uma vez com o resultado e leia tudo com calma."
         },
         "second": {
-          "en": "The review was honest, but the new rhythm turns into moodiness: you study only when you feel like it, which is rarely. Keep the evening slot for a fortnight, even when your mood is low."
+          "en": "The review was honest, but the new rhythm turns into moodiness: you study only when you feel like it, which is rarely. Keep the evening slot for a fortnight, even when your mood is low.",
+          "pt": "A revisão foi honesta, mas o ritmo novo vira capricho de humor: você só estuda quando dá vontade, o que é raro. Mantenha o horário da noite por quinze dias, mesmo com o humor baixo."
         },
         "both": {
-          "en": "Old failure and restless moods feed each other, and the next attempt keeps sliding. Book the retake now for six weeks ahead; a fixed day gives both your head and your rhythm something to aim at."
+          "en": "Old failure and restless moods feed each other, and the next attempt keeps sliding. Book the retake now for six weeks ahead; a fixed day gives both your head and your rhythm something to aim at.",
+          "pt": "A reprovação antiga e os humores inquietos se alimentam, e a próxima tentativa vai escorregando. Marque agora a nova prova para daqui a seis semanas; um dia fixo dá à cabeça e ao ritmo um alvo."
         }
       },
       "jungian": {
-        "en": "Compensation is the unconscious balancing a lopsided conscious attitude. Your clear-headed review of the failure was all thinking, and the pull towards rhythm and instinct is the balancing answer, asking you to trust what your body notices about when you learn. Using both, the analysis and the gut, turns a defeat into a method that is truly yours."
+        "en": "Compensation is the unconscious balancing a lopsided conscious attitude. Your clear-headed review of the failure was all thinking, and the pull towards rhythm and instinct is the balancing answer, asking you to trust what your body notices about when you learn. Using both, the analysis and the gut, turns a defeat into a method that is truly yours.",
+        "pt": "A compensação é o inconsciente equilibrando uma atitude consciente desequilibrada. A sua revisão lúcida da reprovação foi só pensamento, e o puxão para o ritmo e o instinto é a resposta que equilibra, pedindo que você confie no que o corpo percebe sobre quando você aprende. Usar os dois, a análise e o faro, transforma uma derrota num método que é de fato seu."
       }
     }
   ]

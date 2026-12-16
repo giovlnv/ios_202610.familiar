@@ -10,7 +10,8 @@
       "first": "swords02",
       "second": "swords08",
       "title": {
-        "en": "Two flats, then none"
+        "en": "Two flats, then none",
+        "pt": "Dois apartamentos, depois nenhum"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Deadlines passing",
           "Back in the box room",
           "Feeling trapped"
+        ],
+        "pt": [
+          "Visitar sem escolher",
+          "Prazos passando",
+          "De volta ao quartinho",
+          "A sensação de prisão"
         ]
       },
       "summary": {
-        "en": "In spring you found two good flats to rent, one near work and one near friends, and you could not choose. You asked both agents for more time and lost both. Now you are back in your parents' box room, telling yourself the market is impossible, though you have not booked a single viewing since."
+        "en": "In spring you found two good flats to rent, one near work and one near friends, and you could not choose. You asked both agents for more time and lost both. Now you are back in your parents' box room, telling yourself the market is impossible, though you have not booked a single viewing since.",
+        "pt": "Na primavera você encontrou dois bons apartamentos para alugar, um perto do trabalho e outro perto dos amigos, e não conseguiu escolher. Pediu mais tempo às duas imobiliárias e perdeu os dois. Agora você está de volta ao quartinho na casa dos seus pais, dizendo a si que o mercado está impossível, embora não tenha marcado uma única visita desde então."
       },
       "negative": {
-        "en": "Believing you are trapped protects you from the risk of choosing wrong again. Left unchecked, the belief makes your plans as small as the box room."
+        "en": "Believing you are trapped protects you from the risk of choosing wrong again. Left unchecked, the belief makes your plans as small as the box room.",
+        "pt": "Acreditar que não há saída protege você do risco de escolher errado de novo. Sem freio, essa crença deixa os seus planos do tamanho do quartinho."
       },
       "advice": {
-        "en": "Write down three things a flat must have tonight, book two viewings, and take the first one that meets all three."
+        "en": "Write down three things a flat must have tonight, book two viewings, and take the first one that meets all three.",
+        "pt": "Anote hoje à noite três coisas que um apartamento precisa ter, marque duas visitas e fique com o primeiro que cumprir as três."
       },
       "reversed": {
         "first": {
-          "en": "The first hesitation was sound: one flat was overpriced and the other damp. Read the loss as information rather than failure, and the next search will feel less like a trap."
+          "en": "The first hesitation was sound: one flat was overpriced and the other damp. Read the loss as information rather than failure, and the next search will feel less like a trap.",
+          "pt": "A primeira hesitação tinha fundamento: um apartamento era caro demais e o outro, úmido. Leia a perda como informação e não como fracasso, e a próxima busca vai parecer menos uma armadilha."
         },
         "second": {
-          "en": "The trap is loosening already, because a friend has offered you her spare room. Say yes for three months and search from somewhere that is yours."
+          "en": "The trap is loosening already, because a friend has offered you her spare room. Say yes for three months and search from somewhere that is yours.",
+          "pt": "A armadilha já está afrouxando, porque uma amiga ofereceu o quarto vago da casa dela. Aceite por três meses e procure a partir de um lugar que seja seu."
         },
         "both": {
-          "en": "No viewings, no decisions and a quiet sense of being stuck for good. Ask your parents to help you set a moving-out date, and let that date make the choices."
+          "en": "No viewings, no decisions and a quiet sense of being stuck for good. Ask your parents to help you set a moving-out date, and let that date make the choices.",
+          "pt": "Nenhuma visita, nenhuma decisão e uma sensação quieta de estar sem saída para sempre. Peça aos seus pais ajuda para marcar uma data de mudança, e deixe essa data fazer as escolhas."
         }
       },
       "jungian": {
-        "en": "The puer in you, the part that will not be pinned to one life, keeps every option open: nothing is chosen because something better might come. Losing both flats is what that attitude produces. The way out is to choose something imperfect and let real life, with its limits, begin."
+        "en": "The puer in you, the part that will not be pinned to one life, keeps every option open: nothing is chosen because something better might come. Losing both flats is what that attitude produces. The way out is to choose something imperfect and let real life, with its limits, begin.",
+        "pt": "O puer em você, a parte que não aceita ficar presa a uma vida só, mantém todas as opções abertas: nada é escolhido porque algo melhor pode aparecer. Perder os dois apartamentos é o que essa atitude produz. A saída é escolher algo imperfeito e deixar a vida real, com os seus limites, começar."
       }
     },
     {
       "first": "swords08",
       "second": "swords02",
       "title": {
-        "en": "Unopened letters on the side"
+        "en": "Unopened letters on the side",
+        "pt": "Cartas fechadas no balcão"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "No visible way out",
           "Letters left sealed",
           "A truce with the post"
+        ],
+        "pt": [
+          "Dívida no cartão",
+          "Nenhuma saída à vista",
+          "Cartas sem abrir",
+          "Uma trégua com o correio"
         ]
       },
       "summary": {
-        "en": "Three credit cards have crept up to nine thousand pounds, and for months you have felt there is no way out. Lately the helplessness has turned into a guarded calm: the lenders' letters stay sealed on the kitchen side, and you neither pay more nor call anyone. It feels like peace, but it is a standoff with the post."
+        "en": "Three credit cards have crept up to nine thousand pounds, and for months you have felt there is no way out. Lately the helplessness has turned into a guarded calm: the lenders' letters stay sealed on the kitchen side, and you neither pay more nor call anyone. It feels like peace, but it is a standoff with the post.",
+        "pt": "Três cartões de crédito chegaram aos poucos a quarenta e cinco mil reais, e há meses você sente que não há saída. Ultimamente, o desamparo virou uma calma defensiva: as cartas dos credores continuam lacradas no balcão da cozinha, e você nem paga mais nem liga para ninguém. Parece paz, mas é um impasse com o correio."
       },
       "negative": {
-        "en": "The truce costs interest every day, and the fees grow faster than the fear fades. Sealed letters can hide offers of help as well as demands."
+        "en": "The truce costs interest every day, and the fees grow faster than the fear fades. Sealed letters can hide offers of help as well as demands.",
+        "pt": "A trégua custa juros todos os dias, e as tarifas crescem mais rápido do que o medo diminui. Cartas fechadas podem esconder ofertas de ajuda além de cobranças."
       },
       "advice": {
-        "en": "Open every letter in one sitting with a pot of tea, list the balances, and ring a free debt advice service the same afternoon."
+        "en": "Open every letter in one sitting with a pot of tea, list the balances, and ring a free debt advice service the same afternoon.",
+        "pt": "Abra todas as cartas de uma vez, com um bule de café do lado, liste os saldos e ligue no mesmo dia para um serviço gratuito de orientação sobre dívidas."
       },
       "reversed": {
         "first": {
-          "en": "The trap was looser than it felt; two cards have interest-free periods you never checked. Read the actual terms, and the standoff has much less to defend."
+          "en": "The trap was looser than it felt; two cards have interest-free periods you never checked. Read the actual terms, and the standoff has much less to defend.",
+          "pt": "A armadilha era mais frouxa do que parecia: dois cartões têm períodos sem juros que você nunca conferiu. Leia as condições de verdade, e o impasse tem muito menos a defender."
         },
         "second": {
-          "en": "The guard drops all at once and you open everything at midnight in a panic. Put the letters in a folder and deal with them in daylight, one lender at a time."
+          "en": "The guard drops all at once and you open everything at midnight in a panic. Put the letters in a folder and deal with them in daylight, one lender at a time.",
+          "pt": "A guarda cai de uma vez e você abre tudo à meia-noite, em pânico. Ponha as cartas numa pasta e trate delas à luz do dia, um credor de cada vez."
         },
         "both": {
-          "en": "You avoid the letters and the feeling of being trapped together, and the pile grows. Ask a friend to sit with you while you open the first one."
+          "en": "You avoid the letters and the feeling of being trapped together, and the pile grows. Ask a friend to sit with you while you open the first one.",
+          "pt": "Você evita as cartas e a sensação de estar sem saída ao mesmo tempo, e a pilha cresce. Peça a alguém de confiança que fique ao seu lado enquanto você abre a primeira."
         }
       },
       "jungian": {
-        "en": "A complex is a charged knot of feeling that takes over whenever it is touched, here an old shame around money. It explains why opening one envelope feels impossible: the feeling fires before any thought. Naming the shame aloud, and acting while it is present, slowly loosens its hold."
+        "en": "A complex is a charged knot of feeling that takes over whenever it is touched, here an old shame around money. It explains why opening one envelope feels impossible: the feeling fires before any thought. Naming the shame aloud, and acting while it is present, slowly loosens its hold.",
+        "pt": "Um complexo é um nó de sentimento carregado que assume o controle sempre que é tocado, aqui uma velha vergonha ligada a dinheiro. Ele explica por que abrir um envelope parece impossível: o sentimento dispara antes de qualquer pensamento. Dizer a vergonha em voz alta, e agir enquanto ela está presente, afrouxa aos poucos o seu domínio."
       }
     }
   ]

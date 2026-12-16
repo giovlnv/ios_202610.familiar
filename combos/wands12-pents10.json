@@ -10,7 +10,8 @@
       "first": "wands12",
       "second": "pents10",
       "title": {
-        "en": "The restless heir returns"
+        "en": "The restless heir returns",
+        "pt": "A volta de quem tinha partido"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "The family business",
           "Old roots, new speed",
           "Bringing the road home"
+        ],
+        "pt": [
+          "Quem foi embora",
+          "O negócio da família",
+          "Raízes antigas, velocidade nova",
+          "Trazer a estrada para casa"
         ]
       },
       "summary": {
-        "en": "You left your parents' hardware shop at eighteen, swearing you would never stack another shelf, and spent fifteen years running bars and hostels abroad. When your father announces he wants to retire, you surprise everyone, yourself included, by coming home to take it on. Within a month you have started a tool-hire service and a Saturday repair café in the back room."
+        "en": "You left your parents' hardware shop at eighteen, swearing you would never stack another shelf, and spent fifteen years running bars and hostels abroad. When your father announces he wants to retire, you surprise everyone, yourself included, by coming home to take it on. Within a month you have started a tool-hire service and a Saturday repair café in the back room.",
+        "pt": "Você saiu da loja de ferragens dos seus pais aos dezoito anos, jurando nunca mais arrumar uma prateleira, e passou quinze anos tocando bares e albergues no exterior. Quando o seu pai anuncia que quer se aposentar, você surpreende todo mundo, e a você também, ao voltar para assumir a loja. Em um mês você já criou um serviço de aluguel de ferramentas e um café de consertos aos sábados nos fundos."
       },
       "negative": {
-        "en": "Coming back with big ideas can trample what the family built. If you change everything at once, your father may feel his life's work is being thrown out."
+        "en": "Coming back with big ideas can trample what the family built. If you change everything at once, your father may feel his life's work is being thrown out.",
+        "pt": "Voltar com grandes ideias pode atropelar o que a família construiu. Se você mudar tudo de uma vez, o seu pai pode sentir que o trabalho de uma vida está indo para o lixo."
       },
       "advice": {
-        "en": "Ask your father to show you the parts of the shop he is proudest of, and keep them. Introduce one new idea at a time."
+        "en": "Ask your father to show you the parts of the shop he is proudest of, and keep them. Introduce one new idea at a time.",
+        "pt": "Peça ao seu pai que mostre as partes da loja de que ele mais se orgulha, e preserve-as. Apresente uma ideia nova de cada vez."
       },
       "reversed": {
         "first": {
-          "en": "You came home because the last hostel failed and you had nowhere else to go. Be honest with yourself about that before you commit for years."
+          "en": "You came home because the last hostel failed and you had nowhere else to go. Be honest with yourself about that before you commit for years.",
+          "pt": "Você voltou porque o último albergue faliu e não havia outro lugar para ir. Admita isso com franqueza antes de se comprometer por anos."
         },
         "second": {
-          "en": "The family legacy turns heavy, with relatives arguing over money and the old ways. Agree in writing who owns what before you invest your savings."
+          "en": "The family legacy turns heavy, with relatives arguing over money and the old ways. Agree in writing who owns what before you invest your savings.",
+          "pt": "O legado da família pesa, com parentes brigando por dinheiro e pelos velhos costumes. Deixe por escrito o que pertence a quem antes de você investir as suas economias."
         },
         "both": {
-          "en": "The shop drifts, you lose interest, and the family watches it fade. Sit down with your father this month and decide together what happens next."
+          "en": "The shop drifts, you lose interest, and the family watches it fade. Sit down with your father this month and decide together what happens next.",
+          "pt": "A loja fica à deriva, você perde o interesse, e a família assiste a ela minguar. Sente-se com o seu pai neste mês e decida com ele o que vem a seguir."
         }
       },
       "jungian": {
-        "en": "The prodigal child is an old image of someone who leaves home, wanders and returns with something new. In terms of individuation, becoming your own particular self, the hostels were the wandering away from the family pattern and the repair café is what you bring back to it. The task is to let the old shop and the new ideas shape each other, so neither swallows the other."
+        "en": "The prodigal child is an old image of someone who leaves home, wanders and returns with something new. In terms of individuation, becoming your own particular self, the hostels were the wandering away from the family pattern and the repair café is what you bring back to it. The task is to let the old shop and the new ideas shape each other, so neither swallows the other.",
+        "pt": "A volta do filho pródigo é uma imagem antiga, a de alguém que sai de casa, vagueia e retorna com algo novo. Em termos de individuação, o processo de se tornar quem você é em particular, os albergues foram o afastamento do padrão da família, e o café de consertos é o que você traz de volta para ele. O trabalho é deixar a loja antiga e as ideias novas moldarem uma à outra, sem que nenhuma engula a outra."
       }
     },
     {
       "first": "pents10",
       "second": "wands12",
       "title": {
-        "en": "A summer school at Grandma's"
+        "en": "A summer school at Grandma's",
+        "pt": "Uma escola de verão na casa da avó"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "An inheritance shared",
           "A bold proposal",
           "Old walls, new use"
+        ],
+        "pt": [
+          "A casa de todos os Natais",
+          "Uma herança dividida",
+          "Uma proposta ousada",
+          "Paredes antigas, uso novo"
         ]
       },
       "summary": {
-        "en": "Your grandparents' house has hosted every family Christmas for forty years, and now it has passed to you and your three cousins. Everyone assumes it will stay as it is; at the first meeting you propose turning it into a summer arts school. By June the barn has easels in it and the first twelve students are eating lunch at the old kitchen table."
+        "en": "Your grandparents' house has hosted every family Christmas for forty years, and now it has passed to you and your three cousins. Everyone assumes it will stay as it is; at the first meeting you propose turning it into a summer arts school. By June the barn has easels in it and the first twelve students are eating lunch at the old kitchen table.",
+        "pt": "A casa dos seus avós recebeu todos os Natais da família durante quarenta anos, e agora passou para você e mais três primos e primas. Todo mundo supõe que ela vai continuar como está; na primeira reunião você propõe transformá-la numa escola de artes de verão. Em junho o celeiro já tem cavaletes, e as doze primeiras pessoas inscritas almoçam na velha mesa da cozinha."
       },
       "negative": {
-        "en": "Taking a risk with what generations built can feel to others like gambling with their memories. If you push the plan through on enthusiasm, one cousin will feel the house was taken from under them."
+        "en": "Taking a risk with what generations built can feel to others like gambling with their memories. If you push the plan through on enthusiasm, one cousin will feel the house was taken from under them.",
+        "pt": "Arriscar o que gerações construíram pode parecer, para as outras pessoas, uma aposta com as memórias delas. Se você empurrar o plano só na base do entusiasmo, alguém da família vai sentir que lhe tiraram a casa."
       },
       "advice": {
-        "en": "Ask each cousin which room or ritual must stay untouched, and keep it. Agree in writing how any profit or loss is shared."
+        "en": "Ask each cousin which room or ritual must stay untouched, and keep it. Agree in writing how any profit or loss is shared.",
+        "pt": "Pergunte a cada pessoa herdeira qual cômodo ou ritual precisa ficar intocado, e respeite isso. Combine por escrito como lucros ou prejuízos serão divididos."
       },
       "reversed": {
         "first": {
-          "en": "The old Christmases had grown dutiful, each of you in your own corner, and the school is a way to wake the house up. Say that out loud to your cousins."
+          "en": "The old Christmases had grown dutiful, each of you in your own corner, and the school is a way to wake the house up. Say that out loud to your cousins.",
+          "pt": "Os Natais antigos tinham virado obrigação, cada pessoa no seu canto, e a escola é um jeito de acordar a casa. Diga isso em voz alta para os primos e primas."
         },
         "second": {
-          "en": "The school opens too fast, with no insurance and a leaking barn roof, and the first summer loses money. Close for a year and open again properly."
+          "en": "The school opens too fast, with no insurance and a leaking barn roof, and the first summer loses money. Close for a year and open again properly.",
+          "pt": "A escola abre depressa demais, sem seguro e com o telhado do celeiro vazando, e o primeiro verão dá prejuízo. Feche por um ano e reabra direito."
         },
         "both": {
-          "en": "The house sits empty while the cousins argue by email, and nobody visits. Invite everyone for one weekend there, with no agenda except dinner."
+          "en": "The house sits empty while the cousins argue by email, and nobody visits. Invite everyone for one weekend there, with no agenda except dinner.",
+          "pt": "A casa fica vazia enquanto a família discute por e-mail, e ninguém aparece por lá. Convide todo mundo para um fim de semana na casa, sem pauta além do jantar."
         }
       },
       "jungian": {
-        "en": "A mandala is a circle with a centre, an image of wholeness the psyche draws when it reorganises itself. For forty years the house was the family's circle, everyone round one table at Christmas. Your plan puts something new at its centre, and that only works if the circle still holds. Protect it from both the family's nostalgia and your own haste."
+        "en": "A mandala is a circle with a centre, an image of wholeness the psyche draws when it reorganises itself. For forty years the house was the family's circle, everyone round one table at Christmas. Your plan puts something new at its centre, and that only works if the circle still holds. Protect it from both the family's nostalgia and your own haste.",
+        "pt": "Uma mandala é um círculo com um centro, uma imagem de inteireza que a psique desenha quando se reorganiza. Por quarenta anos a casa foi o círculo da família, todo mundo em volta de uma mesa no Natal. O seu plano põe algo novo no centro, e isso só funciona se o círculo continuar de pé. Proteja-o tanto da nostalgia da família quanto da sua própria pressa."
       }
     }
   ]

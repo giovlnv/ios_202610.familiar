@@ -10,7 +10,8 @@
       "first": "m00",
       "second": "wands10",
       "title": {
-        "en": "A light start that grows heavy"
+        "en": "A light start that grows heavy",
+        "pt": "Um começo leve que fica pesado"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Saying yes to everything",
           "Impulse turning into duty",
           "Overloaded beginner"
+        ],
+        "pt": [
+          "Caminho novo, fardo rápido",
+          "Dizer sim a tudo",
+          "Impulso que vira dever",
+          "Carga demais para quem começa"
         ]
       },
       "summary": {
-        "en": "It begins with a light heart: a small business, a volunteer role, a new relationship with children in it. Within months you are carrying far more than you expected, orders, rotas, school runs. The joy of the start has become a load you never planned to lift."
+        "en": "It begins with a light heart: a small business, a volunteer role, a new relationship with children in it. Within months you are carrying far more than you expected, orders, rotas, school runs. The joy of the start has become a load you never planned to lift.",
+        "pt": "Começa com o coração leve: um pequeno negócio, um trabalho voluntário, um relacionamento novo com crianças na história. Em poucos meses você está carregando muito mais do que esperava: pedidos, escalas, levar e buscar na escola. A alegria do começo virou uma carga que você nunca planejou levantar."
       },
       "negative": {
-        "en": "You risk taking on every task simply because it is there, mistaking the momentum of the start for a clear direction."
+        "en": "You risk taking on every task simply because it is there, mistaking the momentum of the start for a clear direction.",
+        "pt": "Você corre o risco de assumir cada tarefa só porque ela está ali, confundindo o embalo do começo com uma direção clara."
       },
       "advice": {
-        "en": "Write down everything you are carrying. Give back or delegate one task this week that was never really yours."
+        "en": "Write down everything you are carrying. Give back or delegate one task this week that was never really yours.",
+        "pt": "Anote tudo o que você está carregando. Devolva ou delegue esta semana uma tarefa que nunca foi de fato sua."
       },
       "reversed": {
         "first": {
-          "en": "Old duties keep you from starting anything new. Set one down, and the leap becomes possible."
+          "en": "Old duties keep you from starting anything new. Set one down, and the leap becomes possible.",
+          "pt": "Deveres antigos impedem você de começar algo novo. Largue um deles, e o salto fica possível."
         },
         "second": {
-          "en": "The load turns out lighter than it looked, or you carry it well. Keep pacing yourself so it stays that way."
+          "en": "The load turns out lighter than it looked, or you carry it well. Keep pacing yourself so it stays that way.",
+          "pt": "A carga se revela mais leve do que parecia, ou você a carrega bem. Continue dosando o ritmo para que siga assim."
         },
         "both": {
-          "en": "You can neither start the new thing nor drop the old. Rest, then decide which one to put down first."
+          "en": "You can neither start the new thing nor drop the old. Rest, then decide which one to put down first.",
+          "pt": "Você não consegue começar o novo nem largar o antigo. Descanse e depois decida qual largar primeiro."
         }
       },
       "jungian": {
-        "en": "The ego tends to prove itself by carrying. A beginner who takes on too much early is often trying to earn a place. The gift is commitment. The shadow is building an identity out of the load, so that putting anything down feels like failure."
+        "en": "The ego tends to prove itself by carrying. A beginner who takes on too much early is often trying to earn a place. The gift is commitment. The shadow is building an identity out of the load, so that putting anything down feels like failure.",
+        "pt": "O ego costuma provar o seu valor carregando peso. Quem assume demais logo no começo muitas vezes está tentando merecer um lugar. O dom é o compromisso. A sombra é construir uma identidade a partir da carga, de modo que largar qualquer coisa pareça fracasso."
       }
     },
     {
       "first": "wands10",
       "second": "m00",
       "title": {
-        "en": "Dropping the load to wander"
+        "en": "Dropping the load to wander",
+        "pt": "Largar o fardo para vagar"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Freedom bought with effort",
           "The first light step",
           "Leaving the bundle behind"
+        ],
+        "pt": [
+          "Alívio depois da exaustão",
+          "Liberdade comprada com esforço",
+          "O primeiro passo leve",
+          "Deixar o feixe para trás"
         ]
       },
       "summary": {
-        "en": "Two jobs, a parent's care, a project that swallowed your evenings: the load has been too heavy for too long. One day you set it down, not because it is finished but because you must breathe. With empty hands you try something with no goal, a walk with no destination, a day with no list."
+        "en": "Two jobs, a parent's care, a project that swallowed your evenings: the load has been too heavy for too long. One day you set it down, not because it is finished but because you must breathe. With empty hands you try something with no goal, a walk with no destination, a day with no list.",
+        "pt": "Dois empregos, o cuidado com um pai ou uma mãe, um projeto que engoliu as suas noites: a carga foi pesada demais por tempo demais. Um dia você a põe no chão, não porque terminou, mas porque precisa respirar. De mãos vazias, você tenta algo sem objetivo, uma caminhada sem destino, um dia sem lista."
       },
       "negative": {
-        "en": "Dropping everything can feel like aimlessness. You risk leaving without arranging the handover, so the load lands on someone else."
+        "en": "Dropping everything can feel like aimlessness. You risk leaving without arranging the handover, so the load lands on someone else.",
+        "pt": "Largar tudo pode parecer falta de rumo. Você pode sair sem organizar a passagem das tarefas, e a carga cai nas costas de outra pessoa."
       },
       "advice": {
-        "en": "Hand over what you can properly, then leave the rest. Do one thing this week purely for the pleasure of it."
+        "en": "Hand over what you can properly, then leave the rest. Do one thing this week purely for the pleasure of it.",
+        "pt": "Passe adiante direito o que puder e deixe o resto. Faça esta semana uma coisa só pelo prazer de fazer."
       },
       "reversed": {
         "first": {
-          "en": "You hold on to duties out of habit, even as they ease. Let one go and notice nothing collapses."
+          "en": "You hold on to duties out of habit, even as they ease. Let one go and notice nothing collapses.",
+          "pt": "Você se agarra aos deveres por hábito, mesmo quando eles aliviam. Solte um e repare que nada desaba."
         },
         "second": {
-          "en": "You let go, but hesitate to start anything new, unsure you have dropped enough to be free. Start very small."
+          "en": "You let go, but hesitate to start anything new, unsure you have dropped enough to be free. Start very small.",
+          "pt": "Você solta, mas hesita em começar algo novo, sem certeza de ter largado o bastante para ter liberdade. Comece bem pequeno."
         },
         "both": {
-          "en": "You are in limbo, neither carrying nor free. Give yourself permission to rest before you leap."
+          "en": "You are in limbo, neither carrying nor free. Give yourself permission to rest before you leap.",
+          "pt": "Você está num limbo, sem carregar e sem liberdade. Permita-se descansar antes de saltar."
         }
       },
       "jungian": {
-        "en": "Individuation, in Jung's sense, needs both the strength to bear the world and the wisdom to set it down. Here the overloaded adult lets a younger, lighter part take the lead. The gift is freedom regained. The shadow is the eternal youth who swears never to carry anything again."
+        "en": "Individuation, in Jung's sense, needs both the strength to bear the world and the wisdom to set it down. Here the overloaded adult lets a younger, lighter part take the lead. The gift is freedom regained. The shadow is the eternal youth who swears never to carry anything again.",
+        "pt": "A individuação, no sentido de Jung o processo de se tornar quem se é por inteiro, pede tanto a força de carregar o mundo quanto a sabedoria de pô-lo no chão. Aqui o lado adulto, sob peso demais, deixa uma parte mais jovem e mais leve tomar a frente. O dom é a liberdade reconquistada. A sombra é o eterno jovem que jura nunca mais carregar nada."
       }
     }
   ]

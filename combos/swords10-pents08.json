@@ -10,7 +10,8 @@
       "first": "swords10",
       "second": "pents08",
       "title": {
-        "en": "The farm sold, a trade learnt"
+        "en": "The farm sold, a trade learnt",
+        "pt": "A fazenda vendida, um ofício aprendido"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Your father sells",
           "Reed by reed",
           "A late apprenticeship"
+        ],
+        "pt": [
+          "Uma sucessão que não veio",
+          "O seu pai vende",
+          "Feixe por feixe",
+          "Um aprendizado tardio"
         ]
       },
       "summary": {
-        "en": "You always expected to take over the family sheep farm, until your father sells it to a neighbour without asking you. The plan you built your twenties around is gone. That spring you start learning thatching from a master thatcher in the next valley, bundle by bundle, and find in the slow, exact work something the farm never gave you: a craft that is entirely yours."
+        "en": "You always expected to take over the family sheep farm, until your father sells it to a neighbour without asking you. The plan you built your twenties around is gone. That spring you start learning thatching from a master thatcher in the next valley, bundle by bundle, and find in the slow, exact work something the farm never gave you: a craft that is entirely yours.",
+        "pt": "Você sempre esperou assumir a fazenda de ovelhas da família, até o seu pai vendê-la a alguém da vizinhança sem perguntar nada a você. O plano em torno do qual você organizou os seus vinte e poucos anos acabou. Naquela primavera você começa a aprender a fazer telhados de sapê com um mestre no vale vizinho, feixe por feixe, e encontra no trabalho lento e exato algo que a fazenda nunca deu: um ofício inteiramente seu."
       },
       "negative": {
-        "en": "Throwing yourself into the new craft can become a way of never speaking to your father about the sale. Work cannot do the talking for you forever."
+        "en": "Throwing yourself into the new craft can become a way of never speaking to your father about the sale. Work cannot do the talking for you forever.",
+        "pt": "Mergulhar no ofício novo pode virar um jeito de nunca falar com o seu pai sobre a venda. O trabalho não pode falar por você para sempre."
       },
       "advice": {
-        "en": "Ask your father, once, why he sold, and listen without arguing; then go back to the roof with the answer, whatever it is."
+        "en": "Ask your father, once, why he sold, and listen without arguing; then go back to the roof with the answer, whatever it is.",
+        "pt": "Pergunte ao seu pai, uma vez, por que ele vendeu, e escute sem discutir; depois volte ao telhado com a resposta, seja ela qual for."
       },
       "reversed": {
         "first": {
-          "en": "You will not accept the sale and drive past the old fields every week. The thatching season starts without you; join it late and take a different road home."
+          "en": "You will not accept the sale and drive past the old fields every week. The thatching season starts without you; join it late and take a different road home.",
+          "pt": "Você não aceita a venda e passa de carro pelos antigos pastos toda semana. A temporada dos telhados começa sem você; entre no grupo mesmo com a temporada andando, e volte para casa por outra estrada."
         },
         "second": {
-          "en": "You throw yourself into thatching to prove a point, taking every roof and resting on none. Slow down and finish one small porch for the pleasure of doing it well."
+          "en": "You throw yourself into thatching to prove a point, taking every roof and resting on none. Slow down and finish one small porch for the pleasure of doing it well.",
+          "pt": "Você mergulha nos telhados para provar alguma coisa, pegando toda obra e não descansando em nenhuma. Vá mais devagar e termine uma pequena varanda pelo prazer de fazer bem."
         },
         "both": {
-          "en": "You take temporary jobs and tell everyone you are still deciding, with the farm unmourned and the trade untried. Spend one Saturday on a roof with the thatcher and see whether the work speaks to you."
+          "en": "You take temporary jobs and tell everyone you are still deciding, with the farm unmourned and the trade untried. Spend one Saturday on a roof with the thatcher and see whether the work speaks to you.",
+          "pt": "Você pega bicos temporários e diz a todo mundo que ainda está decidindo, sem chorar a fazenda nem experimentar o ofício. Passe um sábado num telhado com o mestre e veja se o trabalho fala com você."
         }
       },
       "jungian": {
-        "en": "In the psyche's old stories the hero has to lose the father's kingdom before finding a task of his own. The lost kingdom in your case is a farm, and the task is smaller and truer: learning a craft one bundle at a time, without anyone else's plan for you. The patience the work asks for is also the pace at which grief settles."
+        "en": "In the psyche's old stories the hero has to lose the father's kingdom before finding a task of his own. The lost kingdom in your case is a farm, and the task is smaller and truer: learning a craft one bundle at a time, without anyone else's plan for you. The patience the work asks for is also the pace at which grief settles.",
+        "pt": "Nas velhas histórias da psique, o herói precisa perder os domínios do pai antes de encontrar uma tarefa própria. No seu caso os domínios perdidos são uma fazenda, e a tarefa é menor e mais verdadeira: aprender um ofício um feixe por vez, sem o plano de outra pessoa para você. A paciência que o trabalho pede é também o ritmo em que o luto assenta."
       }
     },
     {
       "first": "pents08",
       "second": "swords10",
       "title": {
-        "en": "Twelve years of records lost"
+        "en": "Twelve years of records lost",
+        "pt": "Doze anos de registros perdidos"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A website of ancestors",
           "The host closes",
           "Cousins send what they kept"
+        ],
+        "pt": [
+          "Acréscimos toda noite",
+          "Um site de antepassados",
+          "O servidor fecha",
+          "Os primos mandam o que guardaram"
         ]
       },
       "summary": {
-        "en": "For twelve years you have added to your family-history website every night, transcribing parish registers, censuses and letters with meticulous care. The hosting company closes without warning, and the backups turn out to be corrupt: the whole site is gone. After a week of shock, emails start arriving from cousins in three countries, each with files they saved from your pages."
+        "en": "For twelve years you have added to your family-history website every night, transcribing parish registers, censuses and letters with meticulous care. The hosting company closes without warning, and the backups turn out to be corrupt: the whole site is gone. After a week of shock, emails start arriving from cousins in three countries, each with files they saved from your pages.",
+        "pt": "Por doze anos você acrescentou coisas ao seu site de história da família toda noite, transcrevendo registros de paróquia, censos e cartas com um cuidado minucioso. A empresa de hospedagem fecha sem aviso, e os backups se revelam corrompidos: o site inteiro se foi. Depois de uma semana de choque, começam a chegar e-mails de primos em três países, cada um com arquivos que salvou das suas páginas."
       },
       "negative": {
-        "en": "Rebuilding everything exactly as it was can trap you in the same nightly routine. The loss is also a chance to ask what the work was for."
+        "en": "Rebuilding everything exactly as it was can trap you in the same nightly routine. The loss is also a chance to ask what the work was for.",
+        "pt": "Reconstruir tudo exatamente como era pode prender você na mesma rotina noturna. A perda também é uma chance de perguntar para que servia o trabalho."
       },
       "advice": {
-        "en": "Collect what the cousins send into one shared folder, and decide which part of the history you want to tell rather than rebuilding all of it."
+        "en": "Collect what the cousins send into one shared folder, and decide which part of the history you want to tell rather than rebuilding all of it.",
+        "pt": "Reúna numa pasta compartilhada o que os primos mandarem, e decida que parte da história você quer contar, em vez de reconstruir tudo."
       },
       "reversed": {
         "first": {
-          "en": "The work had become routine years ago, adding entries without reading them. When the site goes, the boredom you had hidden comes out with the grief; notice both before you start again."
+          "en": "The work had become routine years ago, adding entries without reading them. When the site goes, the boredom you had hidden comes out with the grief; notice both before you start again.",
+          "pt": "O trabalho tinha virado rotina havia anos, com registros acrescentados sem leitura. Quando o site vai embora, o tédio escondido sai junto com o luto; repare nos dois antes de recomeçar."
         },
         "second": {
-          "en": "A technician recovers part of the data, and you set about rebuilding at once without changing anything. Make three backups in different places first, and only then go on."
+          "en": "A technician recovers part of the data, and you set about rebuilding at once without changing anything. Make three backups in different places first, and only then go on.",
+          "pt": "Um técnico recupera parte dos dados, e você parte para a reconstrução na hora, sem mudar nada. Faça antes três backups em lugares diferentes, e só então siga."
         },
         "both": {
-          "en": "The laptop stays closed and the cousins' emails stay unread, because you are afraid of what is missing. Open one, and save the attachment twice."
+          "en": "The laptop stays closed and the cousins' emails stay unread, because you are afraid of what is missing. Open one, and save the attachment twice.",
+          "pt": "O notebook fica fechado e os e-mails dos primos ficam sem ler, por medo do que está faltando. Abra um e salve o anexo duas vezes."
         }
       },
       "jungian": {
-        "en": "Careful, repeated work builds a kind of inner order, and losing its outer form shows where the meaning lived all along: in the ties between people, which the cousins prove by sending back what you gave them. A family's memory turns out to be held by many hands, not one. A smaller, shared archive suits the Self, the wider centre of you, better than a monument kept alone."
+        "en": "Careful, repeated work builds a kind of inner order, and losing its outer form shows where the meaning lived all along: in the ties between people, which the cousins prove by sending back what you gave them. A family's memory turns out to be held by many hands, not one. A smaller, shared archive suits the Self, the wider centre of you, better than a monument kept alone.",
+        "pt": "Um trabalho cuidadoso e repetido constrói uma espécie de ordem interior, e perder a forma externa dele mostra onde o sentido morava o tempo todo: nos laços entre as pessoas, que os primos provam ao devolver o que você deu a eles. A memória de uma família acaba se revelando guardada por muitas mãos, e não por uma. Um arquivo menor e compartilhado combina mais com o Self, o centro mais amplo de você, do que um monumento guardado sem ninguém."
       }
     }
   ]

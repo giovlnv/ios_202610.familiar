@@ -10,7 +10,8 @@
       "first": "wands14",
       "second": "pents14",
       "title": {
-        "en": "The escape room deal"
+        "en": "The escape room deal",
+        "pt": "Sociedade nas salas de escape"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Two leaders meet",
           "Ambition and stewardship",
           "Building something lasting"
+        ],
+        "pt": [
+          "Visão e riqueza",
+          "Duas lideranças se encontram",
+          "Ambição e zelo",
+          "Construir algo que dure"
         ]
       },
       "summary": {
-        "en": "You are a charismatic entrepreneur with a plan for a chain of escape rooms, and you meet a wealthy investor who has built a fortune slowly through careful property deals. Your drive and their caution sit across the table. Together you could build something lasting, if you can agree on the pace."
+        "en": "You are a charismatic entrepreneur with a plan for a chain of escape rooms, and you meet a wealthy investor who has built a fortune slowly through careful property deals. Your drive and their caution sit across the table. Together you could build something lasting, if you can agree on the pace.",
+        "pt": "Você tem carisma, faro empreendedor e um plano para uma rede de salas de escape, e conhece uma pessoa rica que fez fortuna devagar, com negócios imobiliários cuidadosos. O seu ímpeto e a cautela dela se sentam frente a frente à mesa. Lado a lado, vocês podem construir algo que dure, se chegarem a um acordo sobre o ritmo."
       },
       "negative": {
-        "en": "Two strong leaders can turn a partnership into a contest. If each of you wants the last word, the deal will fall apart over small things."
+        "en": "Two strong leaders can turn a partnership into a contest. If each of you wants the last word, the deal will fall apart over small things.",
+        "pt": "Duas lideranças fortes podem transformar uma sociedade numa disputa. Se cada lado quiser a última palavra, o acordo desmorona por causa de miudezas."
       },
       "advice": {
-        "en": "Agree in writing who decides what, and set a review date six months in."
+        "en": "Agree in writing who decides what, and set a review date six months in.",
+        "pt": "Combine por escrito quem decide o quê e marque uma revisão para seis meses depois."
       },
       "reversed": {
         "first": {
-          "en": "Your vision rests on assumptions you have not tested. Let the investor's questions sharpen it."
+          "en": "Your vision rests on assumptions you have not tested. Let the investor's questions sharpen it.",
+          "pt": "A sua visão se apoia em suposições que você nunca testou. Deixe que as perguntas de quem investe deem mais precisão a ela."
         },
         "second": {
-          "en": "The investor's wealth becomes a lever of control, and you find yourself answering to them. Keep a clear line on day-to-day decisions."
+          "en": "The investor's wealth becomes a lever of control, and you find yourself answering to them. Keep a clear line on day-to-day decisions.",
+          "pt": "O dinheiro da outra parte vira uma alavanca de controle, e de repente você está prestando contas a ela. Mantenha uma linha clara sobre as decisões do dia a dia."
         },
         "both": {
-          "en": "The deal collapses through pride on both sides. Ask a trusted adviser to mediate one more meeting."
+          "en": "The deal collapses through pride on both sides. Ask a trusted adviser to mediate one more meeting.",
+          "pt": "O acordo desaba pelo orgulho dos dois lados. Peça a alguém de confiança que faça a mediação de mais uma reunião."
         }
       },
       "jungian": {
-        "en": "Two strong egos meeting can each project power onto the other. Seeing the other as a rival or as a threat hides what they really bring. Withdrawing the projection lets you see a partner rather than an opponent, someone whose slower way with money might be exactly what your plans have always lacked."
+        "en": "Two strong egos meeting can each project power onto the other. Seeing the other as a rival or as a threat hides what they really bring. Withdrawing the projection lets you see a partner rather than an opponent, someone whose slower way with money might be exactly what your plans have always lacked.",
+        "pt": "Quando dois egos fortes se encontram, cada um pode projetar poder no outro, enxergando ali uma força que também é sua. Ver a outra pessoa como rival ou ameaça esconde o que ela de fato traz. Recolher a projeção deixa você enxergar uma parceria em vez de uma disputa, alguém cujo jeito mais lento de lidar com dinheiro pode ser justamente o que sempre faltou aos seus planos."
       }
     },
     {
       "first": "pents14",
       "second": "wands14",
       "title": {
-        "en": "Old money finds new fire"
+        "en": "Old money finds new fire",
+        "pt": "O dinheiro antigo encontra fogo novo"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A bold successor",
           "Passing on the business",
           "Stewardship and vision"
+        ],
+        "pt": [
+          "Riqueza consolidada",
+          "Uma sucessora ousada",
+          "Passar o negócio adiante",
+          "Zelo e visão"
         ]
       },
       "summary": {
-        "en": "You have run your family's wine import business for thirty years, steady and prosperous. Your niece, full of ideas and confidence, wants to modernise it and take it into new markets."
+        "en": "You have run your family's wine import business for thirty years, steady and prosperous. Your niece, full of ideas and confidence, wants to modernise it and take it into new markets.",
+        "pt": "Há trinta anos você toca a importadora de vinhos da família, com firmeza e prosperidade. A sua sobrinha, cheia de ideias e de confiança, quer modernizar a empresa e levá-la a novos mercados."
       },
       "negative": {
-        "en": "Long-held authority may resist new ideas. If you veto every change, your niece will leave and the business will lose its future."
+        "en": "Long-held authority may resist new ideas. If you veto every change, your niece will leave and the business will lose its future.",
+        "pt": "Uma autoridade de muitos anos tende a resistir às ideias novas. Se você vetar toda mudança, a sua sobrinha vai embora, e o negócio perde o futuro."
       },
       "advice": {
-        "en": "Give her one new market to develop on her own budget, and review it together after a year."
+        "en": "Give her one new market to develop on her own budget, and review it together after a year.",
+        "pt": "Dê a ela um mercado novo para desenvolver com orçamento próprio e revise o resultado com ela depois de um ano."
       },
       "reversed": {
         "first": {
-          "en": "Your caution has hardened into stubbornness over the years. Ask yourself honestly what you are afraid of losing."
+          "en": "Your caution has hardened into stubbornness over the years. Ask yourself honestly what you are afraid of losing.",
+          "pt": "Com os anos, a sua cautela endureceu e virou teimosia. Pergunte-se com franqueza o que você tem medo de perder."
         },
         "second": {
-          "en": "Your niece moves too fast and risks the business's reputation. Agree a few limits she must not cross."
+          "en": "Your niece moves too fast and risks the business's reputation. Agree a few limits she must not cross.",
+          "pt": "A sua sobrinha vai rápido demais e põe em risco a reputação da empresa. Combine com ela alguns limites que não podem ser ultrapassados."
         },
         "both": {
-          "en": "Trust runs out on both sides, and the business stagnates. Spend a week travelling together to visit suppliers."
+          "en": "Trust runs out on both sides, and the business stagnates. Spend a week travelling together to visit suppliers.",
+          "pt": "A confiança se esgota dos dois lados, e o negócio fica parado. Tire uma semana para viajar com ela e visitar os fornecedores."
         }
       },
       "jungian": {
-        "en": "The older ruler handing over to a new one is an old pattern in myth and in the psyche. Letting go of authority can feel like a small death, yet it allows the business, and you, to renew. The ego that can step back gains a different kind of dignity."
+        "en": "The older ruler handing over to a new one is an old pattern in myth and in the psyche. Letting go of authority can feel like a small death, yet it allows the business, and you, to renew. The ego that can step back gains a different kind of dignity.",
+        "pt": "Quem governa há muito tempo e passa o poder a quem chega repete um padrão antigo, nos mitos e na psique. Soltar a autoridade pode parecer uma pequena morte, mas permite que o negócio, e você, se renovem. O ego que consegue dar um passo atrás ganha outro tipo de dignidade."
       }
     }
   ]

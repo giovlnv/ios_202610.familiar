@@ -10,7 +10,8 @@
       "first": "cups03",
       "second": "swords13",
       "title": {
-        "en": "The holiday that should be cancelled"
+        "en": "The holiday that should be cancelled",
+        "pt": "A viagem que deveria ser cancelada"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Honesty",
           "Clear eyes",
           "A group that can take it"
+        ],
+        "pt": [
+          "Amizade",
+          "Honestidade",
+          "Olhar claro",
+          "Um grupo que aguenta"
         ]
       },
       "summary": {
-        "en": "Your group of six friends has been planning a joint holiday for months, and the arguments over dates and budgets have grown bitter. At the last meeting, the most clear-sighted of you says plainly that the trip is ruining the friendships and should be cancelled. There is a long silence, and then relief."
+        "en": "Your group of six friends has been planning a joint holiday for months, and the arguments over dates and budgets have grown bitter. At the last meeting, the most clear-sighted of you says plainly that the trip is ruining the friendships and should be cancelled. There is a long silence, and then relief.",
+        "pt": "O seu grupo de seis amigos planeja uma viagem em grupo há meses, e as discussões sobre datas e orçamento ficaram amargas. Na última reunião, a mais lúcida da turma diz com todas as letras que a viagem está estragando as amizades e deveria ser cancelada. Há um longo silêncio, e depois alívio."
       },
       "negative": {
-        "en": "Hard truths in a group can make the speaker unpopular. If the others resent her for saying it, she may withdraw."
+        "en": "Hard truths in a group can make the speaker unpopular. If the others resent her for saying it, she may withdraw.",
+        "pt": "Verdades duras num grupo podem tornar impopular quem as diz. Se os outros guardarem rancor dela, ela pode se afastar."
       },
       "advice": {
-        "en": "Thank her publicly, and plan something simpler that everyone can afford, like a weekend in a rented cottage."
+        "en": "Thank her publicly, and plan something simpler that everyone can afford, like a weekend in a rented cottage.",
+        "pt": "Agradeça a ela na frente de todos, e planejem algo mais simples que caiba no bolso de todo mundo, como um fim de semana numa casa alugada."
       },
       "reversed": {
         "first": {
-          "en": "The group's warmth had been covering resentments for longer than the holiday. Talk about them openly."
+          "en": "The group's warmth had been covering resentments for longer than the holiday. Talk about them openly.",
+          "pt": "O carinho do grupo vinha encobrindo ressentimentos mais antigos que a viagem. Falem deles abertamente."
         },
         "second": {
-          "en": "Her honesty comes out too sharp, and one friend leaves in tears. Talk to both of them separately afterwards."
+          "en": "Her honesty comes out too sharp, and one friend leaves in tears. Talk to both of them separately afterwards.",
+          "pt": "A franqueza dela sai afiada demais, e uma amiga vai embora chorando. Converse com as duas em separado depois."
         },
         "both": {
-          "en": "Nobody says anything and the holiday goes ahead, miserable for everyone. Have the honest conversation before booking."
+          "en": "Nobody says anything and the holiday goes ahead, miserable for everyone. Have the honest conversation before booking.",
+          "pt": "Ninguém diz nada e a viagem acontece, miserável para todo mundo. Tenham a conversa honesta antes de reservar."
         }
       },
       "jungian": {
-        "en": "A group sometimes needs one person to carry its clear sight, the function of judgement that others avoid. Her words act like Logos cutting through a tangle of feeling. When a group can take that kind of truth, it becomes more honest and more durable."
+        "en": "A group sometimes needs one person to carry its clear sight, the function of judgement that others avoid. Her words act like Logos cutting through a tangle of feeling. When a group can take that kind of truth, it becomes more honest and more durable.",
+        "pt": "Às vezes um grupo precisa que uma pessoa carregue a sua visão clara, a função de julgamento que os outros evitam. As palavras dela agem como o Logos cortando um emaranhado de sentimentos. Quando um grupo aguenta esse tipo de verdade, ele fica mais honesto e mais duradouro."
       }
     },
     {
       "first": "swords13",
       "second": "cups03",
       "title": {
-        "en": "A clear mind softens among friends"
+        "en": "A clear mind softens among friends",
+        "pt": "Uma mente afiada amolece entre amigos"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Sharp judgement",
           "Joining in",
           "Warmth returns"
+        ],
+        "pt": [
+          "Independência",
+          "Julgamento afiado",
+          "Entrar na roda",
+          "O calor volta"
         ]
       },
       "summary": {
-        "en": "Since you moved back from ten years abroad you have been self-sufficient and clear-headed, the colleague everyone trusts for honest feedback. When a neighbour invites you to her monthly games night, you go reluctantly and find yourself laughing at your own competitiveness. Over months, the group softens something in you that had grown hard."
+        "en": "Since you moved back from ten years abroad you have been self-sufficient and clear-headed, the colleague everyone trusts for honest feedback. When a neighbour invites you to her monthly games night, you go reluctantly and find yourself laughing at your own competitiveness. Over months, the group softens something in you that had grown hard.",
+        "pt": "Desde que voltou de dez anos no exterior, você vive de forma autossuficiente e com a cabeça fria, a pessoa do trabalho em quem todos confiam para um retorno sincero. Quando uma vizinha chama você para a noite mensal de jogos de tabuleiro, você vai sem muita vontade e se pega rindo da própria competitividade. Com os meses, o grupo amolece algo em você que tinha endurecido."
       },
       "negative": {
-        "en": "A sharp mind can make jokes that cut. If you mock the others' mistakes, the warmth may cool."
+        "en": "A sharp mind can make jokes that cut. If you mock the others' mistakes, the warmth may cool.",
+        "pt": "Uma mente afiada pode fazer piadas que cortam. Se você zomba dos erros dos outros, o calor pode esfriar."
       },
       "advice": {
-        "en": "Keep your wit for yourself, and praise someone else's good move each week."
+        "en": "Keep your wit for yourself, and praise someone else's good move each week.",
+        "pt": "Guarde a ironia para si, e elogie toda semana a boa jogada de outra pessoa."
       },
       "reversed": {
         "first": {
-          "en": "Your independence has been a way of avoiding being hurt again. Notice how much you hold back."
+          "en": "Your independence has been a way of avoiding being hurt again. Notice how much you hold back.",
+          "pt": "A independência tem sido um jeito de evitar se machucar de novo. Repare em quanto você se segura."
         },
         "second": {
-          "en": "The games nights are fun but shallow, and you want more. Suggest a weekend away."
+          "en": "The games nights are fun but shallow, and you want more. Suggest a weekend away.",
+          "pt": "As noites de jogos são divertidas, mas rasas, e você quer mais. Sugira um fim de semana fora."
         },
         "both": {
-          "en": "One bad loss sends you back into quiet evenings with a book. Go back for one more night."
+          "en": "One bad loss sends you back into quiet evenings with a book. Go back for one more night.",
+          "pt": "Uma derrota feia manda você de volta para noites quietas com um livro. Volte para mais uma noite."
         }
       },
       "jungian": {
-        "en": "A mind that has lived on its own judgement for years can forget the pleasure of company that asks nothing of it. A playful group offers a way back, through laughter rather than words. Play is one of the oldest ways the psyche renews itself, and losing at a board game with good grace can teach a sharp mind more than any argument it wins."
+        "en": "A mind that has lived on its own judgement for years can forget the pleasure of company that asks nothing of it. A playful group offers a way back, through laughter rather than words. Play is one of the oldest ways the psyche renews itself, and losing at a board game with good grace can teach a sharp mind more than any argument it wins.",
+        "pt": "Uma mente que viveu anos do próprio julgamento pode esquecer o prazer de uma companhia que não pede nada. Um grupo brincalhão oferece um caminho de volta, pelo riso e não pelas palavras. O jogo é um dos jeitos mais antigos de a psique se renovar, e perder uma partida de tabuleiro com elegância pode ensinar a uma mente afiada mais do que qualquer discussão que ela vença."
       }
     }
   ]

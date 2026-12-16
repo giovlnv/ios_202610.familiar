@@ -10,7 +10,8 @@
       "first": "cups14",
       "second": "swords11",
       "title": {
-        "en": "Calm host, sharp new eyes"
+        "en": "Calm host, sharp new eyes",
+        "pt": "Acolhida calma, olhar novo e afiado"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A watchful newcomer",
           "Questions welcomed",
           "Fresh scrutiny"
+        ],
+        "pt": [
+          "Coordenação paciente",
+          "Alguém novo e atento",
+          "Perguntas bem-vindas",
+          "Um escrutínio novo"
         ]
       },
       "summary": {
-        "en": "You coordinate volunteers at a food bank and pride yourself on a warm, unhurried welcome. A new volunteer fresh from university starts asking awkward questions: why do Saturday donations go unrecorded, and who checks the dates? Instead of bristling, you welcome the questions and ask the newcomer to redesign the stock sheet."
+        "en": "You coordinate volunteers at a food bank and pride yourself on a warm, unhurried welcome. A new volunteer fresh from university starts asking awkward questions: why do Saturday donations go unrecorded, and who checks the dates? Instead of bristling, you welcome the questions and ask the newcomer to redesign the stock sheet.",
+        "pt": "Você coordena voluntários num banco de alimentos e se orgulha de receber todos com calor e sem pressa. Uma voluntária recém-saída da faculdade começa a fazer perguntas incômodas: por que as doações de sábado não são registradas, e quem confere as validades? Em vez de se eriçar, você acolhe as perguntas e pede que ela refaça a planilha de estoque."
       },
       "negative": {
-        "en": "Your openness can turn into letting someone else's vigilance run the place. If every habit is questioned at once, older volunteers feel accused and start drifting away."
+        "en": "Your openness can turn into letting someone else's vigilance run the place. If every habit is questioned at once, older volunteers feel accused and start drifting away.",
+        "pt": "A sua abertura pode acabar deixando a vigilância de outra pessoa mandar na casa. Se todo hábito for questionado de uma vez, os voluntários mais antigos se sentem acusados e começam a se afastar."
       },
       "advice": {
-        "en": "Agree with the newcomer on one change to test for a month, and introduce it at the next volunteers' meeting yourself."
+        "en": "Agree with the newcomer on one change to test for a month, and introduce it at the next volunteers' meeting yourself.",
+        "pt": "Combine com a novata uma mudança para testar por um mês e apresente-a você na próxima reunião de voluntários."
       },
       "reversed": {
         "first": {
-          "en": "The calm welcome hides a wish to avoid trouble, and the unrecorded donations were something you already suspected. Say so at the next meeting, and own your part in letting it slide."
+          "en": "The calm welcome hides a wish to avoid trouble, and the unrecorded donations were something you already suspected. Say so at the next meeting, and own your part in letting it slide.",
+          "pt": "A acolhida calma esconde uma vontade de evitar problemas, e você já desconfiava das doações sem registro. Diga isso na próxima reunião e assuma a sua parte em ter deixado passar."
         },
         "second": {
-          "en": "The newcomer's questions turn into suspicion of everyone, and the atmosphere sours. Ask them to bring concerns to you privately first, with the evidence, before raising them in front of others."
+          "en": "The newcomer's questions turn into suspicion of everyone, and the atmosphere sours. Ask them to bring concerns to you privately first, with the evidence, before raising them in front of others.",
+          "pt": "As perguntas da novata viram desconfiança de todo mundo, e o clima azeda. Peça que ela traga as preocupações primeiro a você, em particular e com provas, antes de levantá-las na frente dos outros."
         },
         "both": {
-          "en": "The questions stop, the newcomer quietly drops out, and the stock sheet stays as it was. Inviting them back for a short chat about what they noticed would keep what was useful."
+          "en": "The questions stop, the newcomer quietly drops out, and the stock sheet stays as it was. Inviting them back for a short chat about what they noticed would keep what was useful.",
+          "pt": "As perguntas param, a novata some sem alarde e a planilha de estoque fica como estava. Convidá-la de volta para uma conversa curta sobre o que ela notou guardaria o que foi útil."
         }
       },
       "jungian": {
-        "en": "A calm leader can grow so settled that nothing gets examined. The newcomer stands for an inquisitive part of you that has gone quiet, the attention that checks how things actually run. Integration, taking a neglected side back into the whole personality, means welcoming that attention without letting it rule, so it becomes a tool in the hands of someone who cares about the place."
+        "en": "A calm leader can grow so settled that nothing gets examined. The newcomer stands for an inquisitive part of you that has gone quiet, the attention that checks how things actually run. Integration, taking a neglected side back into the whole personality, means welcoming that attention without letting it rule, so it becomes a tool in the hands of someone who cares about the place.",
+        "pt": "Uma liderança calma pode se acomodar tanto que nada mais é examinado. A novata representa uma parte curiosa de você que se calou, a atenção que confere como as coisas funcionam de fato. A integração, trazer de volta para a personalidade inteira um lado negligenciado, significa acolher essa atenção sem deixar que ela mande, para que vire uma ferramenta nas mãos de quem cuida do lugar."
       }
     },
     {
       "first": "swords11",
       "second": "cups14",
       "title": {
-        "en": "Wary newcomer finds ease"
+        "en": "Wary newcomer finds ease",
+        "pt": "Da desconfiança à calma no clube"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Suspicion at the club",
           "Settling in",
           "Trust earned"
+        ],
+        "pt": [
+          "Um começo vigilante",
+          "Suspeita no clube",
+          "Encontrar o seu lugar",
+          "Confiança conquistada"
         ]
       },
       "summary": {
-        "en": "When you join a chess club in your new town, you study every member as if they were opponents, noticing who sits together and who ignores you. For weeks you say little and leave early. Then a veteran player asks you to help run the junior session, and you find yourself relaxing, teaching ten-year-olds openings and laughing at their blunders."
+        "en": "When you join a chess club in your new town, you study every member as if they were opponents, noticing who sits together and who ignores you. For weeks you say little and leave early. Then a veteran player asks you to help run the junior session, and you find yourself relaxing, teaching ten-year-olds openings and laughing at their blunders.",
+        "pt": "Ao entrar num clube de xadrez na sua nova cidade, você estuda cada sócio como se fosse um adversário, notando quem senta junto e quem ignora você. Por semanas você fala pouco e sai cedo. Então um jogador veterano pede ajuda para tocar a turma infantil, e você se pega relaxando, ensinando aberturas a crianças de dez anos e rindo dos erros delas."
       },
       "negative": {
-        "en": "The watchfulness can return the moment anyone criticises you. If you take one sharp comment after a game as proof the club is against you, you will quit before you have properly arrived."
+        "en": "The watchfulness can return the moment anyone criticises you. If you take one sharp comment after a game as proof the club is against you, you will quit before you have properly arrived.",
+        "pt": "A vigilância pode voltar no instante em que alguém critica você. Se você tomar um comentário afiado depois de uma partida como prova de que o clube está contra você, vai desistir antes de ter chegado de verdade."
       },
       "advice": {
-        "en": "Commit to staying for the full evening for the next four club nights, and ask one member for a friendly game each time."
+        "en": "Commit to staying for the full evening for the next four club nights, and ask one member for a friendly game each time.",
+        "pt": "Assuma o compromisso de ficar a noite inteira nas próximas quatro noites de clube e chame um sócio para uma partida amistosa a cada vez."
       },
       "reversed": {
         "first": {
-          "en": "The suspicion was really fear of not being good enough, and you have avoided playing rated games. Enter one league match this month and accept whatever result comes."
+          "en": "The suspicion was really fear of not being good enough, and you have avoided playing rated games. Enter one league match this month and accept whatever result comes.",
+          "pt": "A desconfiança era, no fundo, medo de não estar à altura, e você tem fugido das partidas que valem rating. Entre numa partida da liga este mês e aceite o resultado que vier."
         },
         "second": {
-          "en": "You relax, but too much, and start agreeing to every job the club needs doing. Pick the junior session as your one role and say no to the next request politely."
+          "en": "You relax, but too much, and start agreeing to every job the club needs doing. Pick the junior session as your one role and say no to the next request politely.",
+          "pt": "Você relaxa, mas demais, e começa a aceitar toda tarefa de que o clube precisa. Fique com a turma infantil como o seu único papel e diga não, com educação, ao próximo pedido."
         },
         "both": {
-          "en": "You stop going after a month, unsure whether anyone noticed, and the club drifts out of your week. Emailing the secretary to ask about the junior session would give you a reason to go back."
+          "en": "You stop going after a month, unsure whether anyone noticed, and the club drifts out of your week. Emailing the secretary to ask about the junior session would give you a reason to go back.",
+          "pt": "Você para de ir depois de um mês, sem saber se alguém notou, e o clube vai saindo da sua semana. Mandar um e-mail ao secretário perguntando sobre a turma infantil daria um motivo para voltar."
         }
       },
       "jungian": {
-        "en": "Arriving somewhere new wakes the watchful part of the mind, the one that reads faces for danger. Introversion, a turning of attention towards the inner world, can protect you but also isolate you if it never relaxes. Teaching children turns the attention outwards again, and in that shift the calm of belonging begins."
+        "en": "Arriving somewhere new wakes the watchful part of the mind, the one that reads faces for danger. Introversion, a turning of attention towards the inner world, can protect you but also isolate you if it never relaxes. Teaching children turns the attention outwards again, and in that shift the calm of belonging begins.",
+        "pt": "Chegar a um lugar novo desperta a parte vigilante da mente, a que lê rostos em busca de perigo. A introversão, uma volta da atenção para o mundo interior, pode proteger, mas também isolar se nunca relaxa. Ensinar crianças vira a atenção para fora de novo, e nessa virada começa a calma de pertencer."
       }
     }
   ]

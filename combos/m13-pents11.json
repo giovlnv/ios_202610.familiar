@@ -10,7 +10,8 @@
       "first": "m13",
       "second": "pents11",
       "title": {
-        "en": "A student after the ending"
+        "en": "A student after the ending",
+        "pt": "Um aprendiz depois do fim"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Curiosity after loss",
           "A new subject, a new self",
           "First lessons in a new field"
+        ],
+        "pt": [
+          "Recomeçar do básico",
+          "Curiosidade depois da perda",
+          "Um assunto novo, um eu novo",
+          "Primeiras lições numa área nova"
         ]
       },
       "summary": {
-        "en": "The firm you worked for closes, or a long relationship ends and the life you shared goes with it. Left with an empty diary, you start to learn something practical you never had time for: bookkeeping, carpentry, a language. The ending makes you a beginner again, and the small, curious steps give the next chapter its first shape."
+        "en": "The firm you worked for closes, or a long relationship ends and the life you shared goes with it. Left with an empty diary, you start to learn something practical you never had time for: bookkeeping, carpentry, a language. The ending makes you a beginner again, and the small, curious steps give the next chapter its first shape.",
+        "pt": "A empresa onde você trabalhava fecha, ou uma relação longa termina e a vida a dois vai junto. Com a agenda vazia, você começa a aprender algo prático para o qual nunca teve tempo: contabilidade, marcenaria, um idioma. O fim faz de você principiante de novo, e os passos pequenos e curiosos dão ao próximo capítulo a sua primeira forma."
       },
       "negative": {
-        "en": "The new study can become a quick fix. You collect courses and starter kits to avoid feeling the loss, then drop each one when the grief catches up."
+        "en": "The new study can become a quick fix. You collect courses and starter kits to avoid feeling the loss, then drop each one when the grief catches up.",
+        "pt": "O estudo novo pode virar um remendo rápido. Você coleciona cursos e kits iniciais para não sentir a perda, e larga cada um quando o luto alcança você."
       },
       "advice": {
-        "en": "Choose one subject and one modest goal for the next month. Show up for it even on the days you feel low."
+        "en": "Choose one subject and one modest goal for the next month. Show up for it even on the days you feel low.",
+        "pt": "Escolha um assunto e uma meta modesta para o próximo mês. Compareça mesmo nos dias de desânimo."
       },
       "reversed": {
         "first": {
-          "en": "The old life is not yet released, so the new learning stays a hobby. Admit that part of you is still waiting before you commit."
+          "en": "The old life is not yet released, so the new learning stays a hobby. Admit that part of you is still waiting before you commit.",
+          "pt": "A vida antiga ainda não foi solta, então o aprendizado novo continua passatempo. Admita que uma parte sua ainda espera antes de se comprometer."
         },
         "second": {
-          "en": "Letting go has happened, but the curiosity to start again is missing. You browse courses and enrol in none; pick the cheapest and begin."
+          "en": "Letting go has happened, but the curiosity to start again is missing. You browse courses and enrol in none; pick the cheapest and begin.",
+          "pt": "O desapego aconteceu, mas falta curiosidade para recomeçar. Você olha cursos sem parar e não se inscreve em nenhum; escolha o mais barato e comece."
         },
         "both": {
-          "en": "Nothing has ended and nothing has started, and the days feel aimless. Learn one small practical thing this week, a recipe or a repair, to remind yourself you can."
+          "en": "Nothing has ended and nothing has started, and the days feel aimless. Learn one small practical thing this week, a recipe or a repair, to remind yourself you can.",
+          "pt": "Nada terminou e nada começou, e os dias parecem sem rumo. Aprenda uma coisinha prática esta semana, uma receita ou um conserto, para lembrar a si que consegue."
         }
       },
       "jungian": {
-        "en": "The beginner's mind, the part of us that can still be surprised and taught, often wakes after a loss. That young, curious figure carries libido, the life force, into new ground and gives you a fresh relationship to your own talents. If it never grows up, you stay forever a student so that you never have to commit to a new life."
+        "en": "The beginner's mind, the part of us that can still be surprised and taught, often wakes after a loss. That young, curious figure carries libido, the life force, into new ground and gives you a fresh relationship to your own talents. If it never grows up, you stay forever a student so that you never have to commit to a new life.",
+        "pt": "A mente de principiante, a parte de nós que ainda pode se surpreender e aprender, muitas vezes desperta depois de uma perda. Essa figura jovem e curiosa leva a libido, a força vital, para um terreno novo e dá a você uma relação fresca com os próprios talentos. Se ela nunca cresce, você continua para sempre estudante para nunca ter de se comprometer com uma vida nova."
       }
     },
     {
       "first": "pents11",
       "second": "m13",
       "title": {
-        "en": "The apprenticeship comes to an end"
+        "en": "The apprenticeship comes to an end",
+        "pt": "O aprendizado chega ao fim"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "The last exam",
           "From trainee to practitioner",
           "Study that has to stop"
+        ],
+        "pt": [
+          "Deixar o papel de aprendiz",
+          "A última prova",
+          "Do estágio à profissão",
+          "Um estudo que precisa parar"
         ]
       },
       "summary": {
-        "en": "For years you were the learner: the trainee post, the evening degree, the internship that kept being renewed. Now that role ends, the course is over, the training contract finishes, and you are no longer allowed to be new. The ending pushes you to stand up as someone who knows, with your own clients and your own name."
+        "en": "For years you were the learner: the trainee post, the evening degree, the internship that kept being renewed. Now that role ends, the course is over, the training contract finishes, and you are no longer allowed to be new. The ending pushes you to stand up as someone who knows, with your own clients and your own name.",
+        "pt": "Por anos você foi quem aprende: o cargo de trainee, a graduação noturna, o estágio que vivia sendo renovado. Agora esse papel termina, o curso acaba, o contrato de formação se encerra, e acabou a licença para ser novidade. O fim empurra você a se apresentar como alguém que sabe, com os próprios clientes e o próprio nome."
       },
       "negative": {
-        "en": "Clinging to the student role because it is safe. Signing up for one more qualification keeps you from facing the real work and its risks."
+        "en": "Clinging to the student role because it is safe. Signing up for one more qualification keeps you from facing the real work and its risks.",
+        "pt": "Agarrar-se ao papel de estudante porque ele é seguro. Inscrever-se em mais uma qualificação impede você de encarar o trabalho real e os seus riscos."
       },
       "advice": {
-        "en": "Name the thing you have learnt enough to do, and do it for pay or for someone who needs it. Stop waiting for one more certificate."
+        "en": "Name the thing you have learnt enough to do, and do it for pay or for someone who needs it. Stop waiting for one more certificate.",
+        "pt": "Dê nome ao que você já aprendeu o bastante para fazer, e faça, por dinheiro ou para alguém que precise. Pare de esperar mais um certificado."
       },
       "reversed": {
         "first": {
-          "en": "The study was scattered or never finished, so the ending comes before you feel ready. Fill the gaps in practice rather than starting another course."
+          "en": "The study was scattered or never finished, so the ending comes before you feel ready. Fill the gaps in practice rather than starting another course.",
+          "pt": "O estudo foi disperso ou nunca terminou, então o fim chega antes de você se sentir com preparo. Preencha as lacunas na prática em vez de começar outro curso."
         },
         "second": {
-          "en": "The training is done, but you will not step out of it. You stay in the junior post, putting off the jump that would make you a professional."
+          "en": "The training is done, but you will not step out of it. You stay in the junior post, putting off the jump that would make you a professional.",
+          "pt": "A formação acabou, mas você não sai dela. Você fica no cargo júnior, adiando o salto que faria de você um profissional."
         },
         "both": {
-          "en": "The learning has stalled and the change is postponed. Talk to someone a few years ahead of you and ask how they made the leap."
+          "en": "The learning has stalled and the change is postponed. Talk to someone a few years ahead of you and ask how they made the leap.",
+          "pt": "O aprendizado empacou e a mudança é adiada. Converse com alguém alguns anos à sua frente e pergunte como deu o salto."
         }
       },
       "jungian": {
-        "en": "The puer, the eternal youth of Jungian psychology, lives in possibility and avoids the commitment that would fix his shape. A long apprenticeship has kept this person in that provisional state, and its end asks them to grow into a real role where their skill finally gets used. Fear of being judged as an adult is what keeps people forever in training."
+        "en": "The puer, the eternal youth of Jungian psychology, lives in possibility and avoids the commitment that would fix his shape. A long apprenticeship has kept this person in that provisional state, and its end asks them to grow into a real role where their skill finally gets used. Fear of being judged as an adult is what keeps people forever in training.",
+        "pt": "O puer, o eterno jovem da psicologia junguiana, vive na possibilidade e foge do compromisso que fixaria a sua forma. Um longo aprendizado manteve esta pessoa nesse estado provisório, e o fim dele pede que ela cresça para um papel real em que a sua habilidade enfim seja usada. O medo do julgamento que recai sobre um adulto é o que mantém as pessoas para sempre em formação."
       }
     }
   ]

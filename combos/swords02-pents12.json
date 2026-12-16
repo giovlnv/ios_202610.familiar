@@ -10,7 +10,8 @@
       "first": "swords02",
       "second": "pents12",
       "title": {
-        "en": "One room a month"
+        "en": "One room a month",
+        "pt": "Um cômodo por mês"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Years undecided",
           "Steady progress",
           "A home slowly renewed"
+        ],
+        "pt": [
+          "Mudar ou reformar",
+          "Anos de indecisão",
+          "Progresso constante",
+          "Uma casa renovada aos poucos"
         ]
       },
       "summary": {
-        "en": "You spent years unable to decide whether to move house or redo the one you have, so the hall stayed scuffed and the kitchen stuck in another decade. This spring you choose to stay and commit to one room a month, with a budget for each. By midsummer the hall and the bathroom are done, and the house starts to feel chosen again."
+        "en": "You spent years unable to decide whether to move house or redo the one you have, so the hall stayed scuffed and the kitchen stuck in another decade. This spring you choose to stay and commit to one room a month, with a budget for each. By midsummer the hall and the bathroom are done, and the house starts to feel chosen again.",
+        "pt": "Por anos você não conseguiu decidir se mudava de casa ou reformava a atual, e o corredor ficou riscado e a cozinha parada em outra década. Nesta primavera você escolhe ficar e se compromete com um cômodo por mês, cada um com o seu orçamento. No meio do ano o corredor e o banheiro estão prontos, e a casa volta a parecer uma escolha."
       },
       "negative": {
-        "en": "Slow, regular progress can become a routine that hides the original doubt. If part of you still wants to move, each finished room starts to feel like a sentence."
+        "en": "Slow, regular progress can become a routine that hides the original doubt. If part of you still wants to move, each finished room starts to feel like a sentence.",
+        "pt": "Um progresso lento e regular pode virar uma rotina que esconde a dúvida original. Se uma parte de você ainda quer se mudar, cada cômodo pronto começa a parecer uma sentença."
       },
       "advice": {
-        "en": "Choose the first room tonight, set its budget, and finish it completely before you plan the second."
+        "en": "Choose the first room tonight, set its budget, and finish it completely before you plan the second.",
+        "pt": "Escolha o primeiro cômodo hoje à noite, defina o orçamento dele e termine tudo antes de planejar o segundo."
       },
       "reversed": {
         "first": {
-          "en": "The long indecision was a sign that you did want to move, and staying was a compromise. Be honest with yourself about that before you buy the paint."
+          "en": "The long indecision was a sign that you did want to move, and staying was a compromise. Be honest with yourself about that before you buy the paint.",
+          "pt": "A longa indecisão era sinal de que você queria mesmo se mudar, e ficar foi uma concessão. Fale com franqueza consigo sobre isso antes de comprar a tinta."
         },
         "second": {
-          "en": "The pace slips after two rooms, and the third sits half stripped for months. Ask a friend to give you two Saturdays, and keep the rhythm going."
+          "en": "The pace slips after two rooms, and the third sits half stripped for months. Ask a friend to give you two Saturdays, and keep the rhythm going.",
+          "pt": "O ritmo cai depois de dois cômodos, e o terceiro fica meio descascado por meses. Peça a uma pessoa amiga dois sábados de ajuda e mantenha o ritmo."
         },
         "both": {
-          "en": "Scuffs and doubts stay where they are, and you live around both. Paint one wall at the weekend, any wall, just to start."
+          "en": "Scuffs and doubts stay where they are, and you live around both. Paint one wall at the weekend, any wall, just to start.",
+          "pt": "Os riscos na parede e as dúvidas ficam onde estão, e você vive em volta dos dois. Pinte uma parede no fim de semana, qualquer uma, só para começar."
         }
       },
       "jungian": {
-        "en": "Among the four functions, sensation is the one that deals with what is real and in front of you. Your stalemate lived in intuition, imagining endless possible homes elsewhere. The room-by-room plan is sensation taking over: paint charts, measurements and a monthly budget that make the decision real one weekend at a time."
+        "en": "Among the four functions, sensation is the one that deals with what is real and in front of you. Your stalemate lived in intuition, imagining endless possible homes elsewhere. The room-by-room plan is sensation taking over: paint charts, measurements and a monthly budget that make the decision real one weekend at a time.",
+        "pt": "Entre as quatro funções, a sensação é a que lida com o que é real e está à sua frente. O seu impasse vivia na intuição, imaginando infinitas casas possíveis em outro lugar. O plano de um cômodo por vez é a sensação assumindo o comando: cartelas de cor, medidas e um orçamento mensal que tornam a decisão real, um fim de semana de cada vez."
       }
     },
     {
       "first": "pents12",
       "second": "swords02",
       "title": {
-        "en": "The steady worker's crossroads"
+        "en": "The steady worker's crossroads",
+        "pt": "A encruzilhada de quem nunca falha"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A restructure",
           "Supervisor or payout",
           "Shifts as a hiding place"
+        ],
+        "pt": [
+          "Doze anos no depósito",
+          "Uma reestruturação",
+          "Supervisão ou indenização",
+          "Os turnos como esconderijo"
         ]
       },
       "summary": {
-        "en": "For twelve years you have worked steadily in the same distribution warehouse, the person everyone relies on to train new starters. A restructure now offers you two paths: become night supervisor or take a generous payout. You refuse to choose, keep doing your shifts as if nothing had changed, and tell your manager you need more time."
+        "en": "For twelve years you have worked steadily in the same distribution warehouse, the person everyone relies on to train new starters. A restructure now offers you two paths: become night supervisor or take a generous payout. You refuse to choose, keep doing your shifts as if nothing had changed, and tell your manager you need more time.",
+        "pt": "Há doze anos você trabalha com constância no mesmo centro de distribuição, a pessoa com quem todos contam para treinar quem chega. Agora uma reestruturação oferece dois caminhos: assumir a supervisão do turno da noite ou aceitar uma indenização generosa. Você se recusa a escolher, segue fazendo os seus turnos como se nada tivesse mudado e diz à chefia que precisa de mais tempo."
       },
       "negative": {
-        "en": "Refusing to choose lets the company decide for you. Your famous steadiness can be read as lack of interest just when it should count in your favour."
+        "en": "Refusing to choose lets the company decide for you. Your famous steadiness can be read as lack of interest just when it should count in your favour.",
+        "pt": "Recusar a escolha deixa a empresa decidir por você. A sua famosa constância pode ser lida como desinteresse justo quando deveria contar a seu favor."
       },
       "advice": {
-        "en": "Write down what each option would mean for your weeks, talk it over with your family, and give your manager an answer before the deadline."
+        "en": "Write down what each option would mean for your weeks, talk it over with your family, and give your manager an answer before the deadline.",
+        "pt": "Escreva o que cada opção significaria para as suas semanas, converse com a família e dê uma resposta à chefia antes do prazo."
       },
       "reversed": {
         "first": {
-          "en": "Your steadiness was partly a fear of change dressed up as loyalty. Seeing that makes the payout look less frightening and the supervisor role less like a duty."
+          "en": "Your steadiness was partly a fear of change dressed up as loyalty. Seeing that makes the payout look less frightening and the supervisor role less like a duty.",
+          "pt": "A sua constância era em parte medo de mudança, disfarçado de lealdade. Ver isso deixa a indenização menos assustadora e a supervisão menos parecida com um dever."
         },
         "second": {
-          "en": "Pressured, you grab the payout without a plan for the months after. Ask for a week, sketch what you would do with the money and the time, and then sign."
+          "en": "Pressured, you grab the payout without a plan for the months after. Ask for a week, sketch what you would do with the money and the time, and then sign.",
+          "pt": "Sob pressão, você agarra a indenização sem plano para os meses seguintes. Peça uma semana, esboce o que faria com o dinheiro e o tempo, e só então assine."
         },
         "both": {
-          "en": "The deadline creeps closer while your shifts grow heavier, and you start dreading each one. Talk to your union rep about both options, and let a clear account of them restart your thinking."
+          "en": "The deadline creeps closer while your shifts grow heavier, and you start dreading each one. Talk to your union rep about both options, and let a clear account of them restart your thinking.",
+          "pt": "O prazo se aproxima enquanto os turnos pesam cada vez mais, e você começa a temer cada um deles. Converse com o sindicato sobre as duas opções e deixe que um retrato claro delas reabra o seu raciocínio."
         }
       },
       "jungian": {
-        "en": "The ego is the part of us that says 'I' and keeps life in order. Here it has grown into the role of the reliable worker, so any change to the role feels like a threat to who you are. Separating yourself from the job title, by asking what you would want if nobody needed you, makes it possible to choose freely."
+        "en": "The ego is the part of us that says 'I' and keeps life in order. Here it has grown into the role of the reliable worker, so any change to the role feels like a threat to who you are. Separating yourself from the job title, by asking what you would want if nobody needed you, makes it possible to choose freely.",
+        "pt": "O ego é a parte de nós que diz 'eu' e mantém a vida em ordem. Aqui ele se fundiu ao papel de quem nunca falha no trabalho, então qualquer mudança nesse papel parece uma ameaça a quem você é. Separar-se do cargo, perguntando o que você iria querer se ninguém precisasse de você, torna possível escolher com liberdade."
       }
     }
   ]

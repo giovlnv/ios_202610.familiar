@@ -10,7 +10,8 @@
       "first": "swords07",
       "second": "pents10",
       "title": {
-        "en": "An outsider reads the family books"
+        "en": "An outsider reads the family books",
+        "pt": "Um olhar de fora nos livros da família"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "The family furniture firm",
           "An adviser brought in",
           "Three siblings involved"
+        ],
+        "pt": [
+          "Questionar a tradição",
+          "A fábrica de móveis da família",
+          "Uma consultora de fora",
+          "Três irmãos envolvidos"
         ]
       },
       "summary": {
-        "en": "Your family's furniture business has been run the same way for forty years, and you quietly hired an outside adviser to review the books without asking your father. Her report showed the firm was losing money on custom orders. Now, a year on, it passes to you and your two brothers in better shape, with a plan all three of you signed."
+        "en": "Your family's furniture business has been run the same way for forty years, and you quietly hired an outside adviser to review the books without asking your father. Her report showed the firm was losing money on custom orders. Now, a year on, it passes to you and your two brothers in better shape, with a plan all three of you signed.",
+        "pt": "A fábrica de móveis da sua família funciona do mesmo jeito há quarenta anos, e você contratou em silêncio uma consultora de fora para revisar as contas sem perguntar ao seu pai. O relatório dela mostrou que a empresa perdia dinheiro com as encomendas sob medida. Agora, um ano depois, a fábrica passa para você e seus dois irmãos em melhor forma, com um plano que os três assinaram."
       },
       "negative": {
-        "en": "If your father learns the adviser was your secret move, the handover can feel like a takeover. Bad feeling in the family can outlast every improvement to the business."
+        "en": "If your father learns the adviser was your secret move, the handover can feel like a takeover. Bad feeling in the family can outlast every improvement to the business.",
+        "pt": "Se o seu pai descobrir que a consultora foi uma jogada secreta sua, a passagem pode parecer uma tomada de poder. O mal-estar na família pode durar mais que qualquer melhoria no negócio."
       },
       "advice": {
-        "en": "Explain the adviser to your father in person, thank him for what he built, and ask him to stay on as a guide in the new plan."
+        "en": "Explain the adviser to your father in person, thank him for what he built, and ask him to stay on as a guide in the new plan.",
+        "pt": "Explique a consultoria ao seu pai pessoalmente, agradeça pelo que ele construiu e peça que ele fique como conselheiro no plano novo."
       },
       "reversed": {
         "first": {
-          "en": "Your move was not as bold as it felt; your brothers already had doubts and would have backed you openly. Talk to them about why you acted alone."
+          "en": "Your move was not as bold as it felt; your brothers already had doubts and would have backed you openly. Talk to them about why you acted alone.",
+          "pt": "A sua jogada não foi tão ousada quanto pareceu; os seus irmãos já tinham dúvidas e teriam apoiado você às claras. Converse com eles sobre por que você agiu por conta própria."
         },
         "second": {
-          "en": "The firm passes on, but the three of you each run your own corner with no shared vision. Meet once a month and decide one thing together each time."
+          "en": "The firm passes on, but the three of you each run your own corner with no shared vision. Meet once a month and decide one thing together each time.",
+          "pt": "A fábrica muda de mãos, mas cada um de vocês toca o seu canto sem uma visão em comum. Marque uma reunião por mês com eles e decida em conjunto uma coisa a cada vez."
         },
         "both": {
-          "en": "Nobody questions the old ways and nobody plans the handover, so the business drifts. Ask your father for an hour to talk about the future."
+          "en": "Nobody questions the old ways and nobody plans the handover, so the business drifts. Ask your father for an hour to talk about the future.",
+          "pt": "Ninguém questiona os velhos hábitos e ninguém planeja a passagem, então o negócio vai à deriva. Peça ao seu pai uma hora para conversar sobre o futuro."
         }
       },
       "jungian": {
-        "en": "A complex is a cluster of charged feeling around one figure or theme. A father complex can make it hard to challenge a parent openly, so the challenge goes underground, as with the secret adviser. The healthier move is to keep the question and lose the secrecy, talking to your father as one adult to another about the firm you both care for."
+        "en": "A complex is a cluster of charged feeling around one figure or theme. A father complex can make it hard to challenge a parent openly, so the challenge goes underground, as with the secret adviser. The healthier move is to keep the question and lose the secrecy, talking to your father as one adult to another about the firm you both care for.",
+        "pt": "Um complexo é um aglomerado de sentimento carregado em torno de uma figura ou tema. Um complexo paterno pode dificultar desafiar o pai às claras, e o desafio vai para debaixo da terra, como na consultoria secreta. O caminho mais saudável é manter a pergunta e largar o segredo, conversando com o seu pai de igual para igual sobre a empresa que importa a vocês dois."
       }
     },
     {
       "first": "pents10",
       "second": "swords07",
       "title": {
-        "en": "Sundays at the gliding club"
+        "en": "Sundays at the gliding club",
+        "pt": "Domingos no clube de planadores"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A tradition of roasts",
           "Excuses invented",
           "A secret new sky"
+        ],
+        "pt": [
+          "Domingos em família",
+          "A tradição do almoço",
+          "Desculpas inventadas",
+          "Um céu novo e secreto"
         ]
       },
       "summary": {
-        "en": "Every Sunday for twenty years your whole family has gathered at your parents' house for lunch, three generations round one long table. This spring you began inventing excuses, a friend's move, a work deadline, so you could spend Sundays learning to fly gliders at an airfield an hour away. The tradition carries on without you, and nobody knows why you are missing."
+        "en": "Every Sunday for twenty years your whole family has gathered at your parents' house for lunch, three generations round one long table. This spring you began inventing excuses, a friend's move, a work deadline, so you could spend Sundays learning to fly gliders at an airfield an hour away. The tradition carries on without you, and nobody knows why you are missing.",
+        "pt": "Há vinte anos a família inteira se reúne todo domingo na casa dos seus pais para almoçar, três gerações em volta de uma mesa comprida. Nesta primavera você começou a inventar desculpas, a mudança de uma amiga, um prazo de trabalho, para passar os domingos aprendendo a pilotar planadores num aeródromo a uma hora de distância. A tradição continua sem você, e ninguém sabe o motivo da sua ausência."
       },
       "negative": {
-        "en": "The lies grow harder to keep straight, and your parents will hear the truth from someone else eventually. Your family can read the absence as rejection."
+        "en": "The lies grow harder to keep straight, and your parents will hear the truth from someone else eventually. Your family can read the absence as rejection.",
+        "pt": "As mentiras ficam cada vez mais difíceis de sustentar, e um dia os seus pais vão saber a verdade por outra pessoa. A família pode ler a ausência como rejeição."
       },
       "advice": {
-        "en": "Tell your family about the gliding, invite them to watch a flight, and agree which Sundays you will still come to lunch."
+        "en": "Tell your family about the gliding, invite them to watch a flight, and agree which Sundays you will still come to lunch.",
+        "pt": "Conte à família sobre os planadores, convide todos para assistir a um voo e combine em quais domingos você ainda vai ao almoço."
       },
       "reversed": {
         "first": {
-          "en": "The family tradition was already weakening, with siblings drifting away, and your excuses only hide that. Ask openly whether Sunday lunch still suits everyone."
+          "en": "The family tradition was already weakening, with siblings drifting away, and your excuses only hide that. Ask openly whether Sunday lunch still suits everyone.",
+          "pt": "A tradição da família já vinha enfraquecendo, com irmãos se afastando, e as suas desculpas só escondem isso. Pergunte abertamente se o almoço de domingo ainda serve para todo mundo."
         },
         "second": {
-          "en": "You invent the excuses but never actually go to the airfield, spending the time aimless and alone. Book your first lesson."
+          "en": "You invent the excuses but never actually go to the airfield, spending the time aimless and alone. Book your first lesson.",
+          "pt": "Você inventa as desculpas, mas nunca chega a ir ao aeródromo, e passa o tempo à toa, sem companhia. Marque a primeira aula."
         },
         "both": {
-          "en": "You go to neither the lunch nor the airfield and sit at home feeling guilty. Drive to the airfield, watch one launch, and tell a sibling about it afterwards."
+          "en": "You go to neither the lunch nor the airfield and sit at home feeling guilty. Drive to the airfield, watch one launch, and tell a sibling about it afterwards.",
+          "pt": "Você não vai nem ao almoço nem ao aeródromo, e fica em casa com culpa. Dirija até o aeródromo, assista a uma decolagem e conte depois a alguém da família."
         }
       },
       "jungian": {
-        "en": "Individuation is becoming the person you are, which sometimes means stepping out of the family's shape. The gliding lessons are that move, an hour away and a long way up. The secrecy, though, keeps it half done. Telling your family lets you grow beyond the role of dutiful child without breaking the bond that holds you all together."
+        "en": "Individuation is becoming the person you are, which sometimes means stepping out of the family's shape. The gliding lessons are that move, an hour away and a long way up. The secrecy, though, keeps it half done. Telling your family lets you grow beyond the role of dutiful child without breaking the bond that holds you all together.",
+        "pt": "Individuação é tornar-se a pessoa que você é, o que às vezes significa sair do molde da família. As aulas de planador são esse movimento, a uma hora de distância e bem lá no alto. O segredo, porém, deixa tudo pela metade. Contar à família permite crescer além do papel que ela espera de você sem romper o laço que mantém todo mundo unido."
       }
     }
   ]

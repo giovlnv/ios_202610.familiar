@@ -10,7 +10,8 @@
       "first": "m01",
       "second": "swords11",
       "title": {
-        "en": "Skill that starts asking questions"
+        "en": "Skill that starts asking questions",
+        "pt": "A habilidade começa a fazer perguntas"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "The maker turned watcher",
           "Checking what you built",
           "Curiosity after action"
+        ],
+        "pt": [
+          "Fazer, depois examinar",
+          "Quem fez agora vigia",
+          "Conferir o que você construiu",
+          "Curiosidade depois da ação"
         ]
       },
       "summary": {
-        "en": "You have the will and the know-how, and you set something going: a small online shop, a podcast, a new system at work. Once it runs, your mind turns sharp and watchful. You read every review, compare your prices with a rival's at midnight, and learn more in a month than in the year of planning."
+        "en": "You have the will and the know-how, and you set something going: a small online shop, a podcast, a new system at work. Once it runs, your mind turns sharp and watchful. You read every review, compare your prices with a rival's at midnight, and learn more in a month than in the year of planning.",
+        "pt": "Você tem vontade e saber, e coloca algo para andar: uma pequena loja online, um podcast, um sistema novo no trabalho. Quando a coisa funciona, a mente fica afiada e vigilante. Você lê cada avaliação, compara seus preços com os de um concorrente à meia-noite, e aprende mais num mês do que no ano inteiro de planejamento."
       },
       "negative": {
-        "en": "The watching can replace the doing. Checking the numbers and other people's moves every hour turns a confident start into nervous surveillance, and the next step never gets made."
+        "en": "The watching can replace the doing. Checking the numbers and other people's moves every hour turns a confident start into nervous surveillance, and the next step never gets made.",
+        "pt": "Vigiar pode tomar o lugar de fazer. Conferir os números e os passos dos outros de hora em hora transforma um começo confiante em vigilância nervosa, e o próximo passo nunca é dado."
       },
       "advice": {
-        "en": "Set two fixed times this week to review what you started, and spend the rest of the time building on it rather than monitoring it."
+        "en": "Set two fixed times this week to review what you started, and spend the rest of the time building on it rather than monitoring it.",
+        "pt": "Marque dois horários fixos esta semana para revisar o que você começou, e use o resto do tempo para construir em cima disso, e não para monitorar."
       },
       "reversed": {
         "first": {
-          "en": "Your confidence is low or your effort scattered, so the questions arrive before anything is built. Ask one useful question and then make one small thing, in that order."
+          "en": "Your confidence is low or your effort scattered, so the questions arrive before anything is built. Ask one useful question and then make one small thing, in that order.",
+          "pt": "A confiança está baixa ou o esforço anda disperso, então as perguntas chegam antes de qualquer coisa ser construída. Faça uma pergunta útil e depois crie uma coisa pequena, nessa ordem."
         },
         "second": {
-          "en": "You act with skill, but the curiosity that should follow turns suspicious. You start reading other people's messages for hidden meaning; ask them directly instead."
+          "en": "You act with skill, but the curiosity that should follow turns suspicious. You start reading other people's messages for hidden meaning; ask them directly instead.",
+          "pt": "Você age com habilidade, mas a curiosidade que deveria vir depois fica desconfiada. Você começa a ler as mensagens dos outros atrás de sentidos ocultos; pergunte diretamente."
         },
         "both": {
-          "en": "The drive to make and the wish to know are both asleep, and you drift between half-read articles and unopened tools. Pick the question that annoys you most and build a rough answer to it."
+          "en": "The drive to make and the wish to know are both asleep, and you drift between half-read articles and unopened tools. Pick the question that annoys you most and build a rough answer to it.",
+          "pt": "A vontade de fazer e o desejo de saber estão adormecidos, e você vagueia entre artigos lidos pela metade e ferramentas nem abertas. Escolha a pergunta que mais irrita você e construa uma resposta tosca para ela."
         }
       },
       "jungian": {
-        "en": "In Jung's terms the thinking function sorts and judges, while the will has already acted. Here a person who made something real hands it over to a quick, critical mind that wants to understand it. The gift is learning fast from your own work. The shadow is a mind that keeps watch on everything and trusts nothing, including what you made."
+        "en": "In Jung's terms the thinking function sorts and judges, while the will has already acted. Here a person who made something real hands it over to a quick, critical mind that wants to understand it. The gift is learning fast from your own work. The shadow is a mind that keeps watch on everything and trusts nothing, including what you made.",
+        "pt": "Nos termos de Jung, a função pensamento classifica e julga, enquanto a vontade já agiu. Aqui alguém que fez algo real entrega a obra a uma mente rápida e crítica que quer entendê-la. O ganho é aprender depressa com o próprio trabalho. A sombra é uma mente que vigia tudo e não confia em nada, nem no que você fez."
       }
     },
     {
       "first": "swords11",
       "second": "m01",
       "title": {
-        "en": "Questions that learn to build"
+        "en": "Questions that learn to build",
+        "pt": "Perguntas que aprendem a construir"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "From reading about to doing",
           "The student picks up tools",
           "Curiosity given hands"
+        ],
+        "pt": [
+          "Uma pergunta que vira habilidade",
+          "De ler sobre a fazer",
+          "Do caderno para a caixa de ferramentas",
+          "A curiosidade passa para as mãos"
         ]
       },
       "summary": {
-        "en": "For months you have been curious about something: how bikes work, how code runs, how your grandmother made bread. The watching and asking build up until you have enough to act on. You open the toolbox, fix the neighbour's bike, and find that the questions have quietly become a skill."
+        "en": "For months you have been curious about something: how bikes work, how code runs, how your grandmother made bread. The watching and asking build up until you have enough to act on. You open the toolbox, fix the neighbour's bike, and find that the questions have quietly become a skill.",
+        "pt": "Há meses você tem curiosidade sobre algo: como funciona uma bicicleta, como um código roda, como a sua avó fazia pão. O olhar e as perguntas vão se acumulando até haver o bastante para agir. Você abre a caixa de ferramentas, conserta a bicicleta do vizinho e descobre que as perguntas viraram, em silêncio, uma habilidade."
       },
       "negative": {
-        "en": "Curiosity can rush into power before it understands. Acting the expert after three videos, on someone's wiring or someone's feelings, turns a bright mind into a risky one."
+        "en": "Curiosity can rush into power before it understands. Acting the expert after three videos, on someone's wiring or someone's feelings, turns a bright mind into a risky one.",
+        "pt": "A curiosidade pode correr para o poder antes de entender. Agir como especialista depois de três vídeos, na fiação ou nos sentimentos de alguém, transforma uma mente brilhante numa mente perigosa."
       },
       "advice": {
-        "en": "Choose one thing you have been reading about and make or fix it this week with your own hands, asking for help where you are unsure."
+        "en": "Choose one thing you have been reading about and make or fix it this week with your own hands, asking for help where you are unsure.",
+        "pt": "Escolha uma coisa sobre a qual você vem lendo e faça ou conserte com as próprias mãos esta semana, pedindo ajuda onde houver dúvida."
       },
       "reversed": {
         "first": {
-          "en": "The curiosity is muted or anxious, more spying than learning, yet you still try to act. Clear your head first: ask what you really want to know before you build."
+          "en": "The curiosity is muted or anxious, more spying than learning, yet you still try to act. Clear your head first: ask what you really want to know before you build.",
+          "pt": "A curiosidade está abafada ou ansiosa, mais espionagem do que aprendizado, e mesmo assim você tenta agir. Primeiro clareie a cabeça: pergunte o que você quer mesmo saber antes de construir."
         },
         "second": {
-          "en": "The questions are sharp, but the will to use what you learnt is blocked. Notes pile up and nothing gets made; set yourself one small job with a deadline."
+          "en": "The questions are sharp, but the will to use what you learnt is blocked. Notes pile up and nothing gets made; set yourself one small job with a deadline.",
+          "pt": "As perguntas são afiadas, mas a vontade de usar o que aprendeu está travada. As anotações se acumulam e nada sai do papel; marque uma tarefa pequena com prazo."
         },
         "both": {
-          "en": "The asking and the making have both stalled, and you feel unprepared for everything. Talk your question through with someone who already does the thing, and let their example get you started."
+          "en": "The asking and the making have both stalled, and you feel unprepared for everything. Talk your question through with someone who already does the thing, and let their example get you started.",
+          "pt": "Perguntar e fazer empacaram juntos, e tudo parece exigir um preparo que você não tem. Converse sobre a sua pergunta com alguém que já faz a coisa, e deixe o exemplo dessa pessoa dar a partida."
         }
       },
       "jungian": {
-        "en": "Jung described the puer, the eternal youth, as quick, bright and reluctant to commit to any form. A young, alert mind here meets the will to make, and the person stops collecting ideas and starts testing them. The gift is curiosity that turns into competence. The shadow is staying the clever student forever, too sharp to risk getting anything wrong."
+        "en": "Jung described the puer, the eternal youth, as quick, bright and reluctant to commit to any form. A young, alert mind here meets the will to make, and the person stops collecting ideas and starts testing them. The gift is curiosity that turns into competence. The shadow is staying the clever student forever, too sharp to risk getting anything wrong.",
+        "pt": "Jung descrevia o puer, o eterno jovem (puer aeternus), como rápido, brilhante e relutante em se comprometer com qualquer forma. Aqui uma mente jovem e alerta encontra a vontade de fazer, e a pessoa para de colecionar ideias e começa a testá-las. O presente é a curiosidade que vira competência. A sombra é passar a vida no banco da escola, com a esperteza de quem nunca arrisca errar."
       }
     }
   ]

@@ -10,7 +10,8 @@
       "first": "m15",
       "second": "wands03",
       "title": {
-        "en": "Escape plans with old luggage"
+        "en": "Escape plans with old luggage",
+        "pt": "Planos de fuga com bagagem velha"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Leaving the habit, not facing it",
           "Fresh start, same patterns",
           "The pull to get away"
+        ],
+        "pt": [
+          "Correr para o horizonte",
+          "Largar o hábito sem encará-lo",
+          "Recomeço com os mesmos padrões",
+          "A vontade de ir embora"
         ]
       },
       "summary": {
-        "en": "You are tired of a home town where the same friends end every night at the same pub with the same arguments. So you plan your exit: a year abroad, a job in another city. The horizon is real, but part of the pull is the hope of leaving the habit behind without ever facing it."
+        "en": "You are tired of a home town where the same friends end every night at the same pub with the same arguments. So you plan your exit: a year abroad, a job in another city. The horizon is real, but part of the pull is the hope of leaving the habit behind without ever facing it.",
+        "pt": "A sua cidade natal já deu o que tinha que dar: os mesmos amigos terminam toda noite no mesmo bar com as mesmas discussões. Então você planeja a saída: um ano no exterior, um emprego em outra cidade. O horizonte é real, mas parte da atração é a esperança de deixar o hábito para trás sem nunca encará-lo."
       },
       "negative": {
-        "en": "Fleeing forward does not work. You change city and find the same nights waiting there, because a habit travels in the suitcase."
+        "en": "Fleeing forward does not work. You change city and find the same nights waiting there, because a habit travels in the suitcase.",
+        "pt": "Fugir para a frente não funciona. Você muda de cidade e encontra as mesmas noites à sua espera, porque o hábito viaja na mala."
       },
       "advice": {
-        "en": "Before you go, change one habit where you are, so you know you can. Then plan the move for what it offers, not only for what it lets you leave."
+        "en": "Before you go, change one habit where you are, so you know you can. Then plan the move for what it offers, not only for what it lets you leave.",
+        "pt": "Antes de ir, mude um hábito onde você está, para saber que consegue. Depois planeje a mudança pelo que ela oferece, mais do que pelo que permite deixar."
       },
       "reversed": {
         "first": {
-          "en": "The old pattern has already lost its hold, so the plan to leave comes from real curiosity. The horizon is a choice, not an escape route."
+          "en": "The old pattern has already lost its hold, so the plan to leave comes from real curiosity. The horizon is a choice, not an escape route.",
+          "pt": "O velho padrão já perdeu a força, então o plano de partir nasce de uma curiosidade verdadeira. O horizonte é uma escolha, e não uma rota de fuga."
         },
         "second": {
-          "en": "You feel the trap clearly, but the plans to go keep stalling, a form here, a doubt there. Use the waiting time to deal with the habit at home."
+          "en": "You feel the trap clearly, but the plans to go keep stalling, a form here, a doubt there. Use the waiting time to deal with the habit at home.",
+          "pt": "A armadilha está bem à vista, mas os planos de partir vivem emperrando, um formulário aqui, uma dúvida ali. Use a espera para lidar com o hábito em casa."
         },
         "both": {
-          "en": "The restlessness and the wish to leave both quieten, and life at home settles into a grey routine. Ask what you would want if leaving were not on the table."
+          "en": "The restlessness and the wish to leave both quieten, and life at home settles into a grey routine. Ask what you would want if leaving were not on the table.",
+          "pt": "A inquietação e a vontade de partir se aquietam, e a vida em casa se acomoda numa rotina cinzenta. Pergunte-se o que você iria querer se ir embora não fosse uma opção."
         }
       },
       "jungian": {
-        "en": "Projection works on places too: the shadow, the part of you that you would rather not own, gets pinned on a town or a crowd, and leaving seems to be the cure. The gift is vision and the nerve to set out. The shadow side is that the projection travels with you and waits in the next town."
+        "en": "Projection works on places too: the shadow, the part of you that you would rather not own, gets pinned on a town or a crowd, and leaving seems to be the cure. The gift is vision and the nerve to set out. The shadow side is that the projection travels with you and waits in the next town.",
+        "pt": "A projeção também funciona com lugares: a sombra, a parte de você que você prefere não assumir, é pregada numa cidade ou numa turma, e partir parece ser a cura. O dom é a visão e a coragem de partir. O lado sombrio é que a projeção viaja junto e espera na cidade seguinte."
       }
     },
     {
       "first": "wands03",
       "second": "m15",
       "title": {
-        "en": "The big plan starts to bind"
+        "en": "The big plan starts to bind",
+        "pt": "O grande plano começa a amarrar"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Growth with strings",
           "A venture that owns your time",
           "Horizons with a price"
+        ],
+        "pt": [
+          "A ambição contrai dívidas",
+          "Crescimento com condições",
+          "Um empreendimento dono do seu tempo",
+          "Horizontes com preço"
         ]
       },
       "summary": {
-        "en": "You set out with a wide plan, a course abroad or a business with a partner overseas, and the first steps go well. To keep it going you take on more: a big loan, a contract you do not fully understand, hours that leave no time for friends. The venture grows, and so does what it asks of you."
+        "en": "You set out with a wide plan, a course abroad or a business with a partner overseas, and the first steps go well. To keep it going you take on more: a big loan, a contract you do not fully understand, hours that leave no time for friends. The venture grows, and so does what it asks of you.",
+        "pt": "Você parte com um plano amplo, um curso no exterior ou um negócio com um sócio em outro país, e os primeiros passos vão bem. Para manter o ritmo, você assume mais: um empréstimo alto, um contrato que não entende por inteiro, horas que não deixam tempo para os amigos. O empreendimento cresce, e cresce junto o que ele cobra de você."
       },
       "negative": {
-        "en": "Saying yes to every condition because the dream feels worth any cost. Later you find that the loan or the contract decides the shape of your next years."
+        "en": "Saying yes to every condition because the dream feels worth any cost. Later you find that the loan or the contract decides the shape of your next years.",
+        "pt": "Aceitar cada condição porque o sonho parece valer qualquer preço. Mais tarde você descobre que o empréstimo ou o contrato decide o formato dos seus próximos anos."
       },
       "advice": {
-        "en": "Read every agreement before you sign and ask someone you trust to read it too. Keep one weekly commitment that has nothing to do with the plan."
+        "en": "Read every agreement before you sign and ask someone you trust to read it too. Keep one weekly commitment that has nothing to do with the plan.",
+        "pt": "Leia cada acordo antes de assinar e peça a alguém de confiança que leia também. Mantenha um compromisso semanal que não tenha nada a ver com o plano."
       },
       "reversed": {
         "first": {
-          "en": "The plan was shaky from the start, built on hope more than preparation, and the commitments fill the gap. Check the foundations before adding anything else."
+          "en": "The plan was shaky from the start, built on hope more than preparation, and the commitments fill the gap. Check the foundations before adding anything else.",
+          "pt": "O plano era frágil desde o início, feito mais de esperança do que de preparo, e os compromissos tapam o buraco. Confira os alicerces antes de acrescentar qualquer coisa."
         },
         "second": {
-          "en": "The venture grows without tying you down, because you keep the terms in view. You stay free to adjust the plan as it unfolds."
+          "en": "The venture grows without tying you down, because you keep the terms in view. You stay free to adjust the plan as it unfolds.",
+          "pt": "O empreendimento cresce sem amarrar você, porque as condições ficam sempre à vista. Sobra liberdade para ajustar o plano conforme ele se desenrola."
         },
         "both": {
-          "en": "The big plan has stalled and the commitments sit unpaid or unsigned. Lay out on one page what you owe and what you still want; the next step will be clearer."
+          "en": "The big plan has stalled and the commitments sit unpaid or unsigned. Lay out on one page what you owe and what you still want; the next step will be clearer.",
+          "pt": "O grande plano emperrou e os compromissos estão sem pagar ou sem assinar. Ponha numa página o que você deve e o que ainda quer; o próximo passo vai ficar mais claro."
         }
       },
       "jungian": {
-        "en": "Intuition, one of Jung's four functions, sees possibilities long before details. People led by it often neglect sensation, the function that reads contracts and counts money, and that blind spot is where the binding terms creep in. The gift is the vision to set out. The shadow is waking up one day owned by the small print you skipped."
+        "en": "Intuition, one of Jung's four functions, sees possibilities long before details. People led by it often neglect sensation, the function that reads contracts and counts money, and that blind spot is where the binding terms creep in. The gift is the vision to set out. The shadow is waking up one day owned by the small print you skipped.",
+        "pt": "A intuição, uma das quatro funções de Jung, enxerga possibilidades muito antes dos detalhes. Quem se guia por ela costuma negligenciar a sensação, a função que lê contratos e conta dinheiro, e é por esse ponto cego que as cláusulas que amarram entram. O dom é a visão para partir. A sombra é acordar um dia sob o domínio das letras miúdas que você pulou."
       }
     }
   ]

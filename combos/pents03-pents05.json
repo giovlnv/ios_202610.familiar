@@ -10,7 +10,8 @@
       "first": "pents03",
       "second": "pents05",
       "title": {
-        "en": "A skill without a contract"
+        "en": "A skill without a contract",
+        "pt": "Um ofício sem contrato"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Work that dries up",
           "Pride in the way",
           "Freelancers pulling together"
+        ],
+        "pt": [
+          "Um ofício que você ama",
+          "Trabalho que seca",
+          "O orgulho no caminho",
+          "Autônomos que se unem"
         ]
       },
       "summary": {
-        "en": "You are a map-maker, good at it and proud of the team you belong to at the county survey office. This spring the office loses its contract and your diary empties within weeks. The skill is intact but the income is gone, and you find yourself skipping meals rather than telling the others you are struggling."
+        "en": "You are a map-maker, good at it and proud of the team you belong to at the county survey office. This spring the office loses its contract and your diary empties within weeks. The skill is intact but the income is gone, and you find yourself skipping meals rather than telling the others you are struggling.",
+        "pt": "Você faz mapas, faz bem e tem orgulho da equipe de que faz parte no órgão de cartografia da região. Nesta primavera o órgão perde o contrato e a sua agenda se esvazia em poucas semanas. O talento continua intacto, mas a renda sumiu, e você se pega pulando refeições para não contar aos outros que está passando aperto."
       },
       "negative": {
-        "en": "Pride in your craft can stop you from admitting the money has run out, so you suffer alone while colleagues in the same position are organising together."
+        "en": "Pride in your craft can stop you from admitting the money has run out, so you suffer alone while colleagues in the same position are organising together.",
+        "pt": "O orgulho do ofício pode impedir você de admitir que o dinheiro acabou, e você sofre em silêncio enquanto colegas na mesma situação se organizam."
       },
       "advice": {
-        "en": "Message the other map-makers from the old team and suggest pooling freelance commissions through a shared calendar; ask for the help you would offer them."
+        "en": "Message the other map-makers from the old team and suggest pooling freelance commissions through a shared calendar; ask for the help you would offer them.",
+        "pt": "Mande mensagem para quem fazia mapas na antiga equipe e proponha reunir os trabalhos avulsos numa agenda compartilhada; peça a ajuda que você ofereceria a eles."
       },
       "reversed": {
         "first": {
-          "en": "You had already let your skills slide, taking the easy jobs and avoiding the hard ones. The lost contract shows you where to sharpen up first."
+          "en": "You had already let your skills slide, taking the easy jobs and avoiding the hard ones. The lost contract shows you where to sharpen up first.",
+          "pt": "Você já vinha deixando as habilidades enferrujarem, pegando os trabalhos fáceis e fugindo dos difíceis. O contrato perdido mostra por onde começar a se afiar."
         },
         "second": {
-          "en": "The hardship is real but you are getting used to it, treating short weeks as normal. Count what you are actually missing before it becomes your new baseline."
+          "en": "The hardship is real but you are getting used to it, treating short weeks as normal. Count what you are actually missing before it becomes your new baseline.",
+          "pt": "O aperto é real, mas você está se acostumando com ele e trata as semanas magras como normais. Conte o que de fato está faltando antes que isso vire o seu novo padrão."
         },
         "both": {
-          "en": "Months blur without practice or a single phone call to anyone. One refresher session with a former colleague would remind you of the trade and the people in it."
+          "en": "Months blur without practice or a single phone call to anyone. One refresher session with a former colleague would remind you of the trade and the people in it.",
+          "pt": "Os meses passam sem prática e sem um único telefonema para ninguém. Uma sessão de revisão com alguém da antiga equipe lembraria você do ofício e das pessoas que vivem dele."
         }
       },
       "jungian": {
-        "en": "When a calling is also your whole identity, losing the contract feels like losing yourself; this is identification with a role, where the job and the person have fused. The map-maker has gone quiet, so you think there is no one left. Separating the two lets you see that the skill and the person who carries it are still here, and both can ask for help."
+        "en": "When a calling is also your whole identity, losing the contract feels like losing yourself; this is identification with a role, where the job and the person have fused. The map-maker has gone quiet, so you think there is no one left. Separating the two lets you see that the skill and the person who carries it are still here, and both can ask for help.",
+        "pt": "Quando uma vocação também é a sua identidade inteira, perder o contrato parece uma perda de si; é a identificação com um papel, em que o trabalho e a pessoa se fundiram. A parte que faz mapas silenciou, e você acha que não sobrou ninguém. Separar as duas coisas mostra que o talento e a pessoa que o carrega continuam aqui, e ambos podem pedir ajuda."
       }
     },
     {
       "first": "pents05",
       "second": "pents03",
       "title": {
-        "en": "Fixing bikes after the eviction"
+        "en": "Fixing bikes after the eviction",
+        "pt": "Consertar bicicletas depois do despejo"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A repair café nearby",
           "Hands that know something",
           "Hardship that finds a team"
+        ],
+        "pt": [
+          "Dormir num sofá",
+          "Um café de reparos ali perto",
+          "Mãos que sabem algo",
+          "A dificuldade que encontra uma equipe"
         ]
       },
       "summary": {
-        "en": "Since the landlord sold up you have been sleeping on a friend's sofa, broke and embarrassed, avoiding everyone. A flyer for the Saturday repair café at the community centre catches your eye, and you go because it is warm and free. By the third week you are the one people queue for, because you can true a buckled bicycle wheel in ten minutes."
+        "en": "Since the landlord sold up you have been sleeping on a friend's sofa, broke and embarrassed, avoiding everyone. A flyer for the Saturday repair café at the community centre catches your eye, and you go because it is warm and free. By the third week you are the one people queue for, because you can true a buckled bicycle wheel in ten minutes.",
+        "pt": "Desde que o dono vendeu o imóvel, você dorme no sofá de um amigo, sem dinheiro e com vergonha, evitando todo mundo. Um panfleto do café de reparos de sábado no centro comunitário chama a sua atenção, e você vai porque lá é quente e de graça. Na terceira semana já se forma fila para falar com você, porque você desempena uma roda de bicicleta torta em dez minutos."
       },
       "negative": {
-        "en": "Hardship can make you believe you have nothing to offer, so you stay on the sofa and miss the place where your hands would have been welcome."
+        "en": "Hardship can make you believe you have nothing to offer, so you stay on the sofa and miss the place where your hands would have been welcome.",
+        "pt": "A dificuldade pode fazer você acreditar que não tem nada a oferecer, e você fica no sofá e perde o lugar onde as suas mãos seriam bem-vindas."
       },
       "advice": {
-        "en": "Go to one group where people make or mend things together, and offer the one skill you are sure of, even if it feels small."
+        "en": "Go to one group where people make or mend things together, and offer the one skill you are sure of, even if it feels small.",
+        "pt": "Vá a um grupo onde as pessoas fazem ou consertam coisas em conjunto e ofereça a única habilidade de que você tem certeza, mesmo que pareça pequena."
       },
       "reversed": {
         "first": {
-          "en": "The hardship is lighter than you thought, more embarrassment than real lack. Let the repair café be about the skill, not about rescue."
+          "en": "The hardship is lighter than you thought, more embarrassment than real lack. Let the repair café be about the skill, not about rescue.",
+          "pt": "A dificuldade é mais leve do que parecia, mais vergonha do que falta de verdade. Deixe que o café de reparos seja sobre a habilidade, não sobre resgate."
         },
         "second": {
-          "en": "You turn up, but you do the simplest jobs and hide what you can really do. Take the hardest wheel on the bench next Saturday."
+          "en": "You turn up, but you do the simplest jobs and hide what you can really do. Take the hardest wheel on the bench next Saturday.",
+          "pt": "Você aparece, mas faz os serviços mais simples e esconde o que sabe fazer de verdade. No sábado que vem, pegue a roda mais difícil da bancada."
         },
         "both": {
-          "en": "You stay away from people and from the tools that used to steady you. A friend walking with you to the first session would get you through the door."
+          "en": "You stay away from people and from the tools that used to steady you. A friend walking with you to the first session would get you through the door.",
+          "pt": "Você se afasta das pessoas e das ferramentas que antes davam firmeza. Um amigo que fosse com você à primeira sessão ajudaria a passar pela porta."
         }
       },
       "jungian": {
-        "en": "Shame tells you that you are only what you have lost: a flat, a wage, a plan. The Self, the wider centre of the psyche that knows more than the ego does, answers through the hands, which relax around a spoke key before you have decided anything. Following that small pull to a bench among strangers is how you start to rebuild from the inside out."
+        "en": "Shame tells you that you are only what you have lost: a flat, a wage, a plan. The Self, the wider centre of the psyche that knows more than the ego does, answers through the hands, which relax around a spoke key before you have decided anything. Following that small pull to a bench among strangers is how you start to rebuild from the inside out.",
+        "pt": "A vergonha diz que você é só o que perdeu: um apartamento, um salário, um plano. O Self, o centro mais amplo da psique, que sabe mais do que o ego, responde pelas mãos, que relaxam em volta de uma chave de raio antes de qualquer decisão. Seguir esse pequeno impulso até uma bancada entre estranhos é como a reconstrução começa, de dentro para fora."
       }
     }
   ]

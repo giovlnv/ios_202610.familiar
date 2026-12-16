@@ -10,7 +10,8 @@
       "first": "m09",
       "second": "cups03",
       "title": {
-        "en": "Coming back to the table"
+        "en": "Coming back to the table",
+        "pt": "De volta à mesa"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Friends after the quiet",
           "Wisdom shared in company",
           "A welcome reunion"
+        ],
+        "pt": [
+          "A volta do recolhimento",
+          "Amizades depois do silêncio",
+          "Sabedoria partilhada em companhia",
+          "Um reencontro bem-vindo"
         ]
       },
       "summary": {
-        "en": "You have been away from the crowd for a while, after a bereavement or months of focused study. Now you come back. A school reunion, a friend's wedding or a Sunday lunch puts you among people again, and you find you bring something new: you are calmer, and the one others seek out for a real talk."
+        "en": "You have been away from the crowd for a while, after a bereavement or months of focused study. Now you come back. A school reunion, a friend's wedding or a Sunday lunch puts you among people again, and you find you bring something new: you are calmer, and the one others seek out for a real talk.",
+        "pt": "Você ficou longe da multidão por um tempo, depois de um luto ou de meses de estudo concentrado. Agora você volta. Um reencontro da escola, o casamento de uma amiga ou um almoço de domingo põem você entre pessoas de novo, e você descobre que traz algo novo: mais calma, e os outros procuram você para uma conversa de verdade."
       },
       "negative": {
-        "en": "After solitude the noise can be too much. You sit at the edge of the party judging the small talk, and leave early feeling more alone than before."
+        "en": "After solitude the noise can be too much. You sit at the edge of the party judging the small talk, and leave early feeling more alone than before.",
+        "pt": "Depois da solidão, o barulho pode ser demais. Você fica na beira da festa julgando a conversa fiada, e vai embora cedo com mais solidão do que antes."
       },
       "advice": {
-        "en": "Accept one invitation this week and stay at least two hours. Talk properly with one person rather than trying to keep up with everyone."
+        "en": "Accept one invitation this week and stay at least two hours. Talk properly with one person rather than trying to keep up with everyone.",
+        "pt": "Aceite um convite nesta semana e fique pelo menos duas horas. Converse de verdade com uma pessoa em vez de tentar acompanhar todo mundo."
       },
       "reversed": {
         "first": {
-          "en": "The withdrawal was lonely rather than chosen, and returning feels awkward. Go anyway; old friends usually forgive the silence more easily than you expect."
+          "en": "The withdrawal was lonely rather than chosen, and returning feels awkward. Go anyway; old friends usually forgive the silence more easily than you expect.",
+          "pt": "O recolhimento foi solitário, e não escolhido, e voltar parece estranho. Vá mesmo assim; velhas amizades costumam perdoar o silêncio com mais facilidade do que você espera."
         },
         "second": {
-          "en": "You return, but the celebration falls flat or the group has moved on. It is a sign to find the people who fit who you are now."
+          "en": "You return, but the celebration falls flat or the group has moved on. It is a sign to find the people who fit who you are now.",
+          "pt": "Você volta, mas a celebração não acontece ou o grupo seguiu adiante. É sinal de procurar as pessoas que combinam com quem você é agora."
         },
         "both": {
-          "en": "You are not alone in a useful way and not with others either, and the days blur. Ring one old friend; a single good conversation can do what a party cannot."
+          "en": "You are not alone in a useful way and not with others either, and the days blur. Ring one old friend; a single good conversation can do what a party cannot.",
+          "pt": "A solidão não é útil e a companhia também não vem, e os dias se misturam. Ligue para uma velha amizade; uma única boa conversa faz o que uma festa não faz."
         }
       },
       "jungian": {
-        "en": "Jung distinguished the individual from the collective, the shared customs and moods of a group. The time alone has made you more of an individual, and now you rejoin the collective without dissolving into it. The gift is belonging with your own voice. The shadow is a quiet superiority, treating the group's simple joys as beneath you."
+        "en": "Jung distinguished the individual from the collective, the shared customs and moods of a group. The time alone has made you more of an individual, and now you rejoin the collective without dissolving into it. The gift is belonging with your own voice. The shadow is a quiet superiority, treating the group's simple joys as beneath you.",
+        "pt": "Jung distinguia o indivíduo do coletivo, os costumes e humores partilhados de um grupo. O tempo longe de todos deu a você mais individualidade, e agora você volta ao coletivo sem se dissolver nele. O dom é pertencer com a própria voz. A sombra é uma superioridade silenciosa, que trata as alegrias simples do grupo como coisa menor."
       }
     },
     {
       "first": "cups03",
       "second": "m09",
       "title": {
-        "en": "Leaving the party early"
+        "en": "Leaving the party early",
+        "pt": "Sair cedo da festa"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Stepping out of the circle",
           "Your own path after the group",
           "Quiet after the celebrations"
+        ],
+        "pt": [
+          "Um pertencimento barulhento demais",
+          "Sair do círculo",
+          "O próprio caminho depois do grupo",
+          "Silêncio depois das comemorações"
         ]
       },
       "summary": {
-        "en": "Life has been full of company: a tight group of friends, a summer of weddings, a band that rehearses three nights a week. Lately you feel lost in the crowd, laughing at jokes that are not yours. The direction is to step back for a while and find out what you think and want when nobody else is in the room."
+        "en": "Life has been full of company: a tight group of friends, a summer of weddings, a band that rehearses three nights a week. Lately you feel lost in the crowd, laughing at jokes that are not yours. The direction is to step back for a while and find out what you think and want when nobody else is in the room.",
+        "pt": "A vida tem sido cheia de companhia: uma turma unida, um verão de casamentos, uma banda que ensaia três noites por semana. Ultimamente você se perde na multidão, rindo de piadas que não são suas. O caminho é dar um passo atrás por um tempo e descobrir o que você pensa e quer quando não há mais ninguém na sala."
       },
       "negative": {
-        "en": "The group can take your withdrawal personally, and guilt tempts you to drop the plan. Or you vanish without a word and lose friendships you meant to keep."
+        "en": "The group can take your withdrawal personally, and guilt tempts you to drop the plan. Or you vanish without a word and lose friendships you meant to keep.",
+        "pt": "O grupo pode levar o seu afastamento para o lado pessoal, e a culpa tenta você a largar o plano. Ou você some sem uma palavra e perde amizades que queria manter."
       },
       "advice": {
-        "en": "Tell your friends you are taking some time for yourself and that it is not about them. Then spend one evening a week alone, on purpose."
+        "en": "Tell your friends you are taking some time for yourself and that it is not about them. Then spend one evening a week alone, on purpose.",
+        "pt": "Diga às suas amizades que vai tirar um tempo para si e que não tem nada a ver com elas. Depois passe uma noite por semana por conta própria, de propósito."
       },
       "reversed": {
         "first": {
-          "en": "The fun was partly a façade, and the retreat is overdue. Step back without blaming anyone; the group gave you what it could."
+          "en": "The fun was partly a façade, and the retreat is overdue. Step back without blaming anyone; the group gave you what it could.",
+          "pt": "A diversão era em parte fachada, e o recolhimento está atrasado. Afaste-se sem culpar ninguém; o grupo deu o que podia."
         },
         "second": {
-          "en": "You want time alone but fear missing out, so you keep saying yes. Notice how tired you are after each night out; that is your answer."
+          "en": "You want time alone but fear missing out, so you keep saying yes. Notice how tired you are after each night out; that is your answer.",
+          "pt": "Você quer se recolher, mas tem medo de ficar de fora, e continua dizendo sim. Repare no cansaço depois de cada noite fora; essa é a sua resposta."
         },
         "both": {
-          "en": "You have dropped the group without finding any inner direction, and loneliness sets in. Choose one reflective habit, a walk or a journal, and one friend to keep close."
+          "en": "You have dropped the group without finding any inner direction, and loneliness sets in. Choose one reflective habit, a walk or a journal, and one friend to keep close.",
+          "pt": "Você largou o grupo sem encontrar nenhum rumo interior, e a solidão se instala. Escolha um hábito de reflexão, uma caminhada ou um diário, e uma amizade para manter por perto."
         }
       },
       "jungian": {
-        "en": "Jung worried about mass-mindedness, the way a person can dissolve into the opinions and moods of a group. A happy circle of friends is not a mob, but even good company can quietly do your thinking for you. Withdrawing is how you hear your own voice again. The gift is clearer values; the shadow is a lonely pride in being different."
+        "en": "Jung worried about mass-mindedness, the way a person can dissolve into the opinions and moods of a group. A happy circle of friends is not a mob, but even good company can quietly do your thinking for you. Withdrawing is how you hear your own voice again. The gift is clearer values; the shadow is a lonely pride in being different.",
+        "pt": "Jung se preocupava com a mentalidade de massa, o modo como uma pessoa pode se dissolver nas opiniões e humores de um grupo. Uma roda alegre de amigos não é uma multidão cega, mas até a boa companhia pode pensar por você sem que se perceba. Recolher-se é o jeito de ouvir a própria voz de novo. O dom são valores mais claros; a sombra é um orgulho solitário de ser diferente."
       }
     }
   ]

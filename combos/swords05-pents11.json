@@ -10,7 +10,8 @@
       "first": "swords05",
       "second": "pents11",
       "title": {
-        "en": "Failed the exam, curious again"
+        "en": "Failed the exam, curious again",
+        "pt": "Reprovação, e a curiosidade de volta"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Embarrassment",
           "A new subject",
           "Fresh curiosity"
+        ],
+        "pt": [
+          "Uma recuperação perdida",
+          "Constrangimento",
+          "Um assunto novo",
+          "Curiosidade fresca"
         ]
       },
       "summary": {
-        "en": "You failed the second-year accounting exam twice and had to leave the course, and the humiliation took months to fade. Then, idly, you pick up a library book on bird migration and find yourself fascinated. By spring you are volunteering at the wetland centre, counting waders and asking questions you never asked in accounting."
+        "en": "You failed the second-year accounting exam twice and had to leave the course, and the humiliation took months to fade. Then, idly, you pick up a library book on bird migration and find yourself fascinated. By spring you are volunteering at the wetland centre, counting waders and asking questions you never asked in accounting.",
+        "pt": "Você levou bomba duas vezes na prova de contabilidade do segundo ano e teve de largar o curso, e a humilhação levou meses para passar. Então, sem compromisso, você pega na biblioteca um livro sobre a migração das aves e o assunto fascina você. Na primavera você já faz trabalho voluntário numa reserva de áreas alagadas, contando aves limícolas e fazendo perguntas que nunca fez na contabilidade."
       },
       "negative": {
-        "en": "New curiosity can become a way of never facing the old failure. If you call the exam irrelevant, you may miss what it taught you about how you learn."
+        "en": "New curiosity can become a way of never facing the old failure. If you call the exam irrelevant, you may miss what it taught you about how you learn.",
+        "pt": "A curiosidade nova pode virar um jeito de nunca encarar o fracasso antigo. Se você declarar que a prova não importa, pode perder o que ela ensinou sobre o seu jeito de aprender."
       },
       "advice": {
-        "en": "Write down what went wrong with the exam, honestly, and use what you learn to plan how you study the birds."
+        "en": "Write down what went wrong with the exam, honestly, and use what you learn to plan how you study the birds.",
+        "pt": "Anote com honestidade o que deu errado na prova e use isso para planejar como você vai estudar as aves."
       },
       "reversed": {
         "first": {
-          "en": "Half the year group failed that resit; the course was badly taught. Let that ease the shame without excusing everything."
+          "en": "Half the year group failed that resit; the course was badly taught. Let that ease the shame without excusing everything.",
+          "pt": "Metade da turma reprovou naquela prova; o curso era mal dado. Deixe isso aliviar a vergonha, sem desculpar tudo."
         },
         "second": {
-          "en": "Fascinated at first, you drift away from the wetland centre after a few weeks. Commit to one survey day a month for a year."
+          "en": "Fascinated at first, you drift away from the wetland centre after a few weeks. Commit to one survey day a month for a year.",
+          "pt": "No começo é fascínio, mas depois de algumas semanas você vai se afastando da reserva. Comprometa-se com um dia de contagem por mês durante um ano."
         },
         "both": {
-          "en": "The shame wins twice: the course is gone and the birds never start either, and the evenings fill with television. Go to one free talk at the wetland centre and see if the interest returns."
+          "en": "The shame wins twice: the course is gone and the birds never start either, and the evenings fill with television. Go to one free talk at the wetland centre and see if the interest returns.",
+          "pt": "A vergonha vence duas vezes: o curso acabou e as aves nunca começam, e as noites se enchem de televisão. Vá a uma palestra gratuita na reserva e veja se o interesse volta."
         }
       },
       "jungian": {
-        "en": "Failure in one field can free the puer, the young and curious part of the psyche, to wander into another. It brings wonder without the weight of the old marks. Its weakness is starting new things to avoid finishing old ones, so an honest look at why the exam went wrong is the anchor that keeps the birds from becoming an escape."
+        "en": "Failure in one field can free the puer, the young and curious part of the psyche, to wander into another. It brings wonder without the weight of the old marks. Its weakness is starting new things to avoid finishing old ones, so an honest look at why the exam went wrong is the anchor that keeps the birds from becoming an escape.",
+        "pt": "O fracasso num campo pode libertar o puer, a parte jovem e curiosa da psique (o puer aeternus), para passear por outro. Ele traz encantamento sem o peso das notas antigas. A sua fraqueza é começar coisas novas para não terminar as velhas, então um olhar honesto sobre por que a prova deu errado é a âncora que impede as aves de virarem fuga."
       }
     },
     {
       "first": "pents11",
       "second": "swords05",
       "title": {
-        "en": "A first pitch, crushed"
+        "en": "A first pitch, crushed",
+        "pt": "A primeira proposta, esmagada"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "An eager pitch",
           "A harsh editor",
           "Learning to survive rejection"
+        ],
+        "pt": [
+          "Um começo na escrita",
+          "Uma proposta cheia de vontade",
+          "Uma resposta impiedosa",
+          "Aprender a sobreviver ao não"
         ]
       },
       "summary": {
-        "en": "At twenty-two you send your first article pitch, on the history of your town's lido, to a magazine you have read since school. The editor's reply is three lines long and scathing. For three weeks you do not write a word, and you stop telling people you want to be a writer."
+        "en": "At twenty-two you send your first article pitch, on the history of your town's lido, to a magazine you have read since school. The editor's reply is three lines long and scathing. For three weeks you do not write a word, and you stop telling people you want to be a writer.",
+        "pt": "Aos vinte e dois anos você manda a sua primeira proposta de reportagem, sobre a história da piscina pública da sua cidade, a uma revista que você lê desde a escola. A resposta de quem edita tem três linhas e é arrasadora. Por três semanas você não escreve uma palavra, e para de contar às pessoas que quer viver de escrever."
       },
       "negative": {
-        "en": "A first defeat can become a story about your talent. If you decide you are not a writer after one reply, the editor's harshness has won."
+        "en": "A first defeat can become a story about your talent. If you decide you are not a writer after one reply, the editor's harshness has won.",
+        "pt": "Uma primeira derrota pode virar uma história sobre o seu talento. Se você concluir, depois de uma resposta, que escrever não é para você, a dureza daquela resposta venceu."
       },
       "advice": {
-        "en": "Rewrite the pitch, send it to a different magazine, and ask a writer you admire how they handled their first rejection."
+        "en": "Rewrite the pitch, send it to a different magazine, and ask a writer you admire how they handled their first rejection.",
+        "pt": "Reescreva a proposta, mande para outra revista e pergunte a alguém que escreve e que você admira como foi a primeira recusa dessa pessoa."
       },
       "reversed": {
         "first": {
-          "en": "The pitch was weaker than you thought; the research was good but the idea vague. See that clearly and improve it."
+          "en": "The pitch was weaker than you thought; the research was good but the idea vague. See that clearly and improve it.",
+          "pt": "A proposta era mais fraca do que você pensava; a pesquisa era boa, mas a ideia vaga. Veja isso com clareza e melhore."
         },
         "second": {
-          "en": "You fire off ten rushed pitches in a week to prove the editor wrong, and every one comes back. Slow down, polish one, and send it with care."
+          "en": "You fire off ten rushed pitches in a week to prove the editor wrong, and every one comes back. Slow down, polish one, and send it with care.",
+          "pt": "Você dispara dez propostas apressadas numa semana para provar que a revista errou, e todas voltam. Vá com calma, lapide uma e mande com cuidado."
         },
         "both": {
-          "en": "The notebook goes in a drawer, and with it the questions that made you want to write. Write one paragraph a day for a fortnight, just for yourself."
+          "en": "The notebook goes in a drawer, and with it the questions that made you want to write. Write one paragraph a day for a fortnight, just for yourself.",
+          "pt": "O caderno vai para a gaveta, e com ele as perguntas que deram vontade de escrever. Escreva um parágrafo por dia durante quinze dias, só para você."
         }
       },
       "jungian": {
-        "en": "A first rejection is a small initiation, the threshold every apprentice meets when an outside judge says no. Taken as a verdict, it shuts the young writer back inside the notebook; taken as a test, it shows which parts of the pitch hold up. Sending it again elsewhere is how you pass through the threshold rather than turn back from it."
+        "en": "A first rejection is a small initiation, the threshold every apprentice meets when an outside judge says no. Taken as a verdict, it shuts the young writer back inside the notebook; taken as a test, it shows which parts of the pitch hold up. Sending it again elsewhere is how you pass through the threshold rather than turn back from it.",
+        "pt": "Uma primeira recusa é uma pequena iniciação, o limiar que todo aprendiz encontra quando alguém de fora diz não. Tomada como veredito, ela tranca de novo dentro do caderno a parte jovem que escreve; tomada como prova, mostra quais partes da proposta se sustentam. Mandar de novo para outro lugar é como você atravessa o limiar em vez de dar meia-volta diante dele."
       }
     }
   ]

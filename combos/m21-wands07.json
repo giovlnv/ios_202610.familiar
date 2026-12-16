@@ -10,7 +10,8 @@
       "first": "m21",
       "second": "wands07",
       "title": {
-        "en": "Asking for the title you hold"
+        "en": "Asking for the title you hold",
+        "pt": "Pedir o cargo que você já ocupa"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "The finished, praised project",
           "Standing firm in the review",
           "A new level claimed"
+        ],
+        "pt": [
+          "Trabalho sênior, salário júnior",
+          "O projeto concluído e elogiado",
+          "Firmeza na avaliação",
+          "Um novo nível reivindicado"
         ]
       },
       "summary": {
-        "en": "In all but name you have done the senior analyst's job for eighteen months: you lead the client meetings, train the new starters and finished the big migration that everyone now praises. At the salary review your manager offers thanks and a small rise. You take a breath, say it out loud and keep your ground: you want the title and the pay that go with the work."
+        "en": "In all but name you have done the senior analyst's job for eighteen months: you lead the client meetings, train the new starters and finished the big migration that everyone now praises. At the salary review your manager offers thanks and a small rise. You take a breath, say it out loud and keep your ground: you want the title and the pay that go with the work.",
+        "pt": "Há dezoito meses você faz, menos no nome, o trabalho de analista sênior: conduz as reuniões com clientes, treina quem acaba de chegar e concluiu a grande migração que agora todo mundo elogia. Na revisão salarial, a sua gerente oferece agradecimentos e um aumento pequeno. Você respira, diz em voz alta e mantém a posição: quer o cargo e o salário que acompanham o trabalho."
       },
       "negative": {
-        "en": "Once you stand firm, you can start defending everything. If every remark in the review becomes a battle, you turn a fair claim into a grievance and your manager stops listening."
+        "en": "Once you stand firm, you can start defending everything. If every remark in the review becomes a battle, you turn a fair claim into a grievance and your manager stops listening.",
+        "pt": "Depois de firmar o pé, você pode começar a defender tudo. Se cada comentário na avaliação vira batalha, uma reivindicação justa se transforma em queixa e a sua gerente para de ouvir."
       },
       "advice": {
-        "en": "Bring a one-page list of what you have led since last year to the review, with dates and results, and name the title and figure you want."
+        "en": "Bring a one-page list of what you have led since last year to the review, with dates and results, and name the title and figure you want.",
+        "pt": "Leve à avaliação uma lista de uma página com o que você liderou desde o ano passado, com datas e resultados, e diga o cargo e o valor que quer."
       },
       "reversed": {
         "first": {
-          "en": "You know the work is yours but cannot quite believe you deserve the step. Before the meeting, read your own list aloud once, until it sounds like facts rather than a plea."
+          "en": "You know the work is yours but cannot quite believe you deserve the step. Before the meeting, read your own list aloud once, until it sounds like facts rather than a plea.",
+          "pt": "Você sabe que o trabalho é seu, mas não consegue acreditar que merece o degrau. Antes da reunião, leia a sua própria lista em voz alta uma vez, até ela soar como fatos e não como súplica."
         },
         "second": {
-          "en": "You claim your place, then hesitate when your manager pushes back and accept a vague promise for next year. Ask for that promise in writing, with a date for the next conversation."
+          "en": "You claim your place, then hesitate when your manager pushes back and accept a vague promise for next year. Ask for that promise in writing, with a date for the next conversation.",
+          "pt": "Você reivindica o seu lugar, depois hesita quando a gerente resiste e aceita uma promessa vaga para o ano que vem. Peça essa promessa por escrito, com data para a próxima conversa."
         },
         "both": {
-          "en": "Achievement and courage both stall, and you go on doing the senior job quietly. Book the meeting this week, even if all you say at first is that you want to talk about your role."
+          "en": "Achievement and courage both stall, and you go on doing the senior job quietly. Book the meeting this week, even if all you say at first is that you want to talk about your role.",
+          "pt": "Conquista e coragem emperram, e você continua fazendo o trabalho sênior em silêncio. Marque a reunião esta semana, mesmo que no começo você diga apenas que quer conversar sobre a sua função."
         }
       },
       "jungian": {
-        "en": "The ego, the part of you that says 'I', has to stand behind what the whole personality has already done. Your work has reached the next level, but your sense of yourself is still at the old one. Claiming the title closes that gap. It also costs the comfort of being the modest helper everyone likes, which is a role you no longer need."
+        "en": "The ego, the part of you that says 'I', has to stand behind what the whole personality has already done. Your work has reached the next level, but your sense of yourself is still at the old one. Claiming the title closes that gap. It also costs the comfort of being the modest helper everyone likes, which is a role you no longer need.",
+        "pt": "O ego, a parte de você que diz 'eu', precisa respaldar o que a personalidade inteira já fez. O seu trabalho chegou ao nível seguinte, mas a imagem que você tem de si ainda está no antigo. Reivindicar o cargo fecha essa distância. Isso também custa o conforto do papel de quem ajuda com modéstia e agrada a todos, um papel de que você não precisa mais."
       }
     },
     {
       "first": "wands07",
       "second": "m21",
       "title": {
-        "en": "When the organiser steps aside"
+        "en": "When the organiser steps aside",
+        "pt": "Quando quem organiza dá um passo atrás"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Defending old plans",
           "Knowing your limits in a group",
           "One off-script day"
+        ],
+        "pt": [
+          "O jogo virou",
+          "Defender planos antigos",
+          "Conhecer seus limites num grupo",
+          "Um dia fora do roteiro"
         ]
       },
       "summary": {
-        "en": "The friends' trips and restaurants were always yours to choose, and lately the tables have turned: a newer member of the group plans everything and you catch yourself defending your old ideas a little too hard. Stepping back shows you your limits. You let her plan the summer trip and suggest one off-script day of your own."
+        "en": "The friends' trips and restaurants were always yours to choose, and lately the tables have turned: a newer member of the group plans everything and you catch yourself defending your old ideas a little too hard. Stepping back shows you your limits. You let her plan the summer trip and suggest one off-script day of your own.",
+        "pt": "As viagens e os restaurantes da turma sempre foram escolha sua, e ultimamente o jogo virou: uma integrante mais recente planeja tudo, e você se pega defendendo as suas velhas ideias com força demais. Dar um passo atrás mostra os seus limites. Você deixa que ela planeje a viagem de verão e sugere um dia fora do roteiro, por sua conta."
       },
       "negative": {
-        "en": "Defensiveness can harden into rivalry. If every suggestion she makes becomes a contest, the group starts choosing sides and the trip turns into a test of loyalty."
+        "en": "Defensiveness can harden into rivalry. If every suggestion she makes becomes a contest, the group starts choosing sides and the trip turns into a test of loyalty.",
+        "pt": "A defensiva pode endurecer até virar rivalidade. Se cada sugestão dela vira disputa, a turma começa a escolher lados e a viagem se torna um teste de lealdade."
       },
       "advice": {
-        "en": "Message her today offering to help with whichever part of the plan she chooses, and keep your own idea small and optional."
+        "en": "Message her today offering to help with whichever part of the plan she chooses, and keep your own idea small and optional.",
+        "pt": "Mande hoje uma mensagem a ela oferecendo ajuda na parte do plano que ela escolher, e mantenha a sua ideia pequena e opcional."
       },
       "reversed": {
         "first": {
-          "en": "You never fought for your place and quietly withdrew instead. The group now thinks you have lost interest, so tell them plainly that you want to be part of the trip."
+          "en": "You never fought for your place and quietly withdrew instead. The group now thinks you have lost interest, so tell them plainly that you want to be part of the trip.",
+          "pt": "Você nunca lutou pelo seu lugar e se retirou em silêncio. A turma agora acha que você perdeu o interesse, então diga com clareza que quer fazer parte da viagem."
         },
         "second": {
-          "en": "You step back, but the group settles into a single format, the same resort and the same timetable every year. Your off-script idea is needed after all, so propose it."
+          "en": "You step back, but the group settles into a single format, the same resort and the same timetable every year. Your off-script idea is needed after all, so propose it.",
+          "pt": "Você dá um passo atrás, mas a turma se acomoda num formato único, o mesmo resort e o mesmo cronograma todo ano. A sua ideia fora do roteiro faz falta, afinal, então proponha."
         },
         "both": {
-          "en": "Resentment and drift keep the group's plans vague, and nobody books anything. Suggest a date and a budget in the group chat tonight, then let the others fill in the rest."
+          "en": "Resentment and drift keep the group's plans vague, and nobody books anything. Suggest a date and a budget in the group chat tonight, then let the others fill in the rest.",
+          "pt": "Ressentimento e deriva deixam os planos da turma vagos, e ninguém reserva nada. Sugira hoje à noite no grupo de mensagens uma data e um orçamento, e deixe o resto com os outros."
         }
       },
       "jungian": {
-        "en": "Your shadow here is the wish to stay in charge, a part of you that sits badly with the easy-going friend you think you are. You see it most clearly in the new organiser's efficiency, which irritates you more than it should. Admitting that you liked being needed takes the heat out of the rivalry and frees you to enjoy a trip you did not design."
+        "en": "Your shadow here is the wish to stay in charge, a part of you that sits badly with the easy-going friend you think you are. You see it most clearly in the new organiser's efficiency, which irritates you more than it should. Admitting that you liked being needed takes the heat out of the rivalry and frees you to enjoy a trip you did not design.",
+        "pt": "A sua sombra aqui é o desejo de continuar no comando, uma parte de você que não combina com a imagem de pessoa tranquila que você acredita ter. Você a vê com mais clareza na eficiência da nova organizadora, que irrita mais do que deveria. Admitir que gostava de ser indispensável tira o calor da rivalidade e deixa você livre para aproveitar uma viagem que não desenhou."
       }
     }
   ]

@@ -10,7 +10,8 @@
       "first": "cups03",
       "second": "pents12",
       "title": {
-        "en": "The steady friend at the party"
+        "en": "The steady friend at the party",
+        "pt": "Quem segura a festa todo ano"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Showing up",
           "Quiet loyalty",
           "Routine"
+        ],
+        "pt": [
+          "Amizade confiável",
+          "Comparecer",
+          "Lealdade discreta",
+          "Rotina"
         ]
       },
       "summary": {
-        "en": "Every year the same group of school friends gathers for a long weekend in a rented cottage. You are the one who books it in January, collects the deposits and arrives first with the shopping. Nobody thanks you much, but the weekend would not happen without you."
+        "en": "Every year the same group of school friends gathers for a long weekend in a rented cottage. You are the one who books it in January, collects the deposits and arrives first with the shopping. Nobody thanks you much, but the weekend would not happen without you.",
+        "pt": "Todo ano a mesma turma da escola se reúne para um fim de semana prolongado numa casa alugada no campo. É você quem reserva em janeiro, recolhe os sinais e chega primeiro com as compras. Ninguém agradece muito, mas sem você o fim de semana não aconteceria."
       },
       "negative": {
-        "en": "Doing the dull work can breed quiet resentment. If you never say you are tired of organising, you may end up dreading the weekend you made possible."
+        "en": "Doing the dull work can breed quiet resentment. If you never say you are tired of organising, you may end up dreading the weekend you made possible.",
+        "pt": "Fazer o trabalho chato pode gerar um ressentimento silencioso. Se você nunca diz que cansou de organizar, pode acabar temendo o fim de semana que só existe graças a você."
       },
       "advice": {
-        "en": "Ask someone else to book the cottage next year, and enjoy simply arriving as a guest."
+        "en": "Ask someone else to book the cottage next year, and enjoy simply arriving as a guest.",
+        "pt": "Peça a outra pessoa que reserve a casa no ano que vem, e aproveite o simples prazer de chegar como visita."
       },
       "reversed": {
         "first": {
-          "en": "The group takes your reliability for granted and lets you carry everything. Ask for help plainly."
+          "en": "The group takes your reliability for granted and lets you carry everything. Ask for help plainly.",
+          "pt": "O grupo trata a sua confiabilidade como garantida e deixa tudo nas suas costas. Peça ajuda com todas as letras."
         },
         "second": {
-          "en": "You plan so carefully that spontaneity has gone. Leave one evening open for whatever happens."
+          "en": "You plan so carefully that spontaneity has gone. Leave one evening open for whatever happens.",
+          "pt": "Você planeja com tanto cuidado que a espontaneidade sumiu. Deixe uma noite livre para o que acontecer."
         },
         "both": {
-          "en": "Nobody books the cottage and the weekend lapses. Notice whether you miss it or feel relieved."
+          "en": "Nobody books the cottage and the weekend lapses. Notice whether you miss it or feel relieved.",
+          "pt": "Ninguém reserva a casa e o fim de semana não acontece. Repare se o que vem é saudade ou alívio."
         }
       },
       "jungian": {
-        "en": "Every group needs a keeper of continuity, someone who does the dull work that lets the joy happen. Jung noted that the psyche often relies on such inner figures too, the parts of us that keep routines going while other parts celebrate. Valuing this steady function, in others and in oneself, keeps it from turning into silent martyrdom."
+        "en": "Every group needs a keeper of continuity, someone who does the dull work that lets the joy happen. Jung noted that the psyche often relies on such inner figures too, the parts of us that keep routines going while other parts celebrate. Valuing this steady function, in others and in oneself, keeps it from turning into silent martyrdom.",
+        "pt": "Todo grupo precisa de alguém que guarde a continuidade, que faça o trabalho chato que deixa a alegria acontecer. Jung observou que a psique também depende de figuras internas assim, as partes de nós que mantêm a rotina enquanto outras partes celebram. Valorizar essa função constante, nos outros e em si, impede que ela vire um martírio silencioso."
       }
     },
     {
       "first": "pents12",
       "second": "cups03",
       "title": {
-        "en": "Fun in its proper place"
+        "en": "Fun in its proper place",
+        "pt": "A diversão no lugar certo"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Balance",
           "Earning leisure",
           "Steady progress"
+        ],
+        "pt": [
+          "Disciplina",
+          "Equilíbrio",
+          "Merecer o lazer",
+          "Progresso constante"
         ]
       },
       "summary": {
-        "en": "You are halfway through an apprenticeship as an electrician, and your old friends still want you out every Friday. You start going once a month instead, and on the other Fridays you revise wiring regulations. When you pass the exam, the night out you finally take is the best in years."
+        "en": "You are halfway through an apprenticeship as an electrician, and your old friends still want you out every Friday. You start going once a month instead, and on the other Fridays you revise wiring regulations. When you pass the exam, the night out you finally take is the best in years.",
+        "pt": "Você está na metade de um curso técnico de eletricista, e os velhos amigos ainda querem você na rua toda sexta. Você passa a sair uma vez por mês, e nas outras sextas revisa as normas de instalação elétrica. Quando a aprovação na prova chega, a noitada que finalmente acontece é a melhor em anos."
       },
       "negative": {
-        "en": "Steady discipline can become rigidity. If you refuse every invitation, the friends may stop asking even when you are free."
+        "en": "Steady discipline can become rigidity. If you refuse every invitation, the friends may stop asking even when you are free.",
+        "pt": "A disciplina constante pode virar rigidez. Se você recusa todo convite, os amigos podem parar de chamar mesmo quando você tem a noite livre."
       },
       "advice": {
-        "en": "Plan your celebrations as part of the schedule rather than as interruptions, and tell your friends the plan."
+        "en": "Plan your celebrations as part of the schedule rather than as interruptions, and tell your friends the plan.",
+        "pt": "Planeje as comemorações como parte do cronograma, e não como interrupções, e conte o plano aos amigos."
       },
       "reversed": {
         "first": {
-          "en": "The friends tease you for being dull and you feel the pull to give in. Hold your course, kindly."
+          "en": "The friends tease you for being dull and you feel the pull to give in. Hold your course, kindly.",
+          "pt": "Os amigos zombam da sua chatice, e a vontade de ceder aparece. Mantenha o rumo, com gentileza."
         },
         "second": {
-          "en": "You have worked so steadily that you forget how to relax. When the chance comes, let go a little."
+          "en": "You have worked so steadily that you forget how to relax. When the chance comes, let go a little.",
+          "pt": "Você trabalhou com tanta constância que esqueceu como relaxar. Quando a chance vier, solte um pouco."
         },
         "both": {
-          "en": "You go out every week and the studying slips. A pass mark is worth one quiet month."
+          "en": "You go out every week and the studying slips. A pass mark is worth one quiet month.",
+          "pt": "Você sai toda semana e os estudos escorregam. Uma aprovação vale um mês de sossego."
         }
       },
       "jungian": {
-        "en": "The psyche needs both rhythm and release. Work without play turns grey, and play without work loses its meaning. The tension of opposites, in Jung's account, drives growth; holding steady effort and joyful company together is a small daily practice of that balance, and the night out after the exam is its reward."
+        "en": "The psyche needs both rhythm and release. Work without play turns grey, and play without work loses its meaning. The tension of opposites, in Jung's account, drives growth; holding steady effort and joyful company together is a small daily practice of that balance, and the night out after the exam is its reward.",
+        "pt": "A psique precisa tanto de ritmo quanto de descanso. Trabalho sem diversão fica cinzento, e diversão sem trabalho perde o sentido. Para Jung, a tensão dos opostos move o crescimento; sustentar ao mesmo tempo o esforço constante e a companhia alegre é uma pequena prática diária desse equilíbrio, e a noitada depois da prova é a recompensa."
       }
     }
   ]

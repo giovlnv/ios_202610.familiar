@@ -10,7 +10,8 @@
       "first": "pents04",
       "second": "pents13",
       "title": {
-        "en": "Three years of unused leave"
+        "en": "Three years of unused leave",
+        "pt": "Três anos de férias acumuladas"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Afraid to be away",
           "A month taken at last",
           "Care turned towards yourself"
+        ],
+        "pt": [
+          "Férias guardadas",
+          "Medo de se ausentar",
+          "Um mês tirado enfim",
+          "O cuidado voltado para si"
         ]
       },
       "summary": {
-        "en": "At the housing association you have carried over your annual leave for three years running, telling yourself the team cannot cope without you. When HR warns that the days will be lost, you take a whole month at once. You spend it cooking proper meals, repairing the balcony chairs and sleeping without an alarm, and slowly you start to trust your own rhythm again."
+        "en": "At the housing association you have carried over your annual leave for three years running, telling yourself the team cannot cope without you. When HR warns that the days will be lost, you take a whole month at once. You spend it cooking proper meals, repairing the balcony chairs and sleeping without an alarm, and slowly you start to trust your own rhythm again.",
+        "pt": "Na associação de moradia, você acumula as férias há três anos seguidos, com a ideia de que a equipe não dá conta sem você. Quando o RH avisa que os dias vão se perder, você tira um mês inteiro de uma vez. Passa esse tempo cozinhando refeições de verdade, consertando as cadeiras da varanda e dormindo sem despertador, e aos poucos volta a confiar no seu próprio ritmo."
       },
       "negative": {
-        "en": "Old control can follow you home, so you check work emails every morning of the leave and return as tired as you left."
+        "en": "Old control can follow you home, so you check work emails every morning of the leave and return as tired as you left.",
+        "pt": "O velho controle pode seguir você até em casa, e você confere os e-mails do trabalho toda manhã das férias e volta com o mesmo cansaço da partida."
       },
       "advice": {
-        "en": "Hand over properly before you go, switch off notifications, and plan one simple daily pleasure for every week of the break."
+        "en": "Hand over properly before you go, switch off notifications, and plan one simple daily pleasure for every week of the break.",
+        "pt": "Faça uma boa passagem de trabalho antes de sair, desligue as notificações e planeje um prazer simples por dia para cada semana de folga."
       },
       "reversed": {
         "first": {
-          "en": "You were holding on to the leave because you had nowhere you wanted to go. Let the month be ordinary rather than perfect."
+          "en": "You were holding on to the leave because you had nowhere you wanted to go. Let the month be ordinary rather than perfect.",
+          "pt": "Você segurava as férias porque não havia nenhum lugar aonde quisesse ir. Deixe o mês ser comum, e não perfeito."
         },
         "second": {
-          "en": "You take the leave but cannot settle, restless and second-guessing every plan. Start each day with one small necessary task and build from there."
+          "en": "You take the leave but cannot settle, restless and second-guessing every plan. Start each day with one small necessary task and build from there.",
+          "pt": "Você tira as férias, mas não sossega, com inquietação e dúvida sobre cada plano. Comece cada dia com uma pequena tarefa necessária e construa a partir daí."
         },
         "both": {
-          "en": "The days are lost and you stay at your desk, quietly worn down. Book one long weekend now and tell your manager it is not negotiable."
+          "en": "The days are lost and you stay at your desk, quietly worn down. Book one long weekend now and tell your manager it is not negotiable.",
+          "pt": "Os dias se perdem e você continua na mesa, com um desgaste silencioso. Reserve agora um fim de semana prolongado e diga à chefia que isso não está em negociação."
         }
       },
       "jungian": {
-        "en": "The Great Mother is the image of nourishment and shelter, and for years you gave it only to your job. Holding on to leave starved the part of you that needs feeding. The month off turns that care inward: meals, rest, mending small things, which is how you learn again that looking after yourself is part of being reliable."
+        "en": "The Great Mother is the image of nourishment and shelter, and for years you gave it only to your job. Holding on to leave starved the part of you that needs feeding. The month off turns that care inward: meals, rest, mending small things, which is how you learn again that looking after yourself is part of being reliable.",
+        "pt": "A Grande Mãe é a imagem do alimento e do abrigo, e durante anos você ofereceu isso só ao trabalho. Segurar as férias deixou com fome a parte de você que precisa ser alimentada. O mês de folga volta esse cuidado para dentro: refeições, descanso, pequenos consertos, e é assim que você reaprende que cuidar de si faz parte de ser confiável."
       }
     },
     {
       "first": "pents13",
       "second": "pents04",
       "title": {
-        "en": "Labels on every shelf"
+        "en": "Labels on every shelf",
+        "pt": "Etiquetas em cada prateleira"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Care becomes rules",
           "Locking the cupboard",
           "Generosity grown wary"
+        ],
+        "pt": [
+          "Quem cuida da cozinha da casa",
+          "O cuidado vira regra",
+          "Trancar o armário",
+          "Uma generosidade desconfiada"
         ]
       },
       "summary": {
-        "en": "In the shared house you have always been the one who keeps things going: bulk-buying oil and rice, cooking Sunday dinners, remembering birthdays. After a new housemate finished your rice twice without asking, you bought a lock for your cupboard and labels for everything in the fridge. The kitchen that once felt like yours to share now feels like yours to defend."
+        "en": "In the shared house you have always been the one who keeps things going: bulk-buying oil and rice, cooking Sunday dinners, remembering birthdays. After a new housemate finished your rice twice without asking, you bought a lock for your cupboard and labels for everything in the fridge. The kitchen that once felt like yours to share now feels like yours to defend.",
+        "pt": "Na casa compartilhada, você sempre foi quem mantém tudo funcionando: compra óleo e arroz no atacado, cozinha os almoços de domingo, lembra dos aniversários. Depois que alguém novo na casa acabou com o seu arroz duas vezes sem pedir, você comprou um cadeado para o seu armário e etiquetas para tudo na geladeira. A cozinha que antes era sua para dividir agora parece sua para defender."
       },
       "negative": {
-        "en": "When care turns into guarding, small thefts become proof that nobody can be trusted, and you lose the warmth that made the house a home."
+        "en": "When care turns into guarding, small thefts become proof that nobody can be trusted, and you lose the warmth that made the house a home.",
+        "pt": "Quando o cuidado vira vigilância, pequenos furtos viram prova de que ninguém merece confiança, e você perde o calor que fazia da casa um lar."
       },
       "advice": {
-        "en": "Talk to the new housemate directly, set up a shared basics shelf everyone pays into, and keep the Sunday dinners going."
+        "en": "Talk to the new housemate directly, set up a shared basics shelf everyone pays into, and keep the Sunday dinners going.",
+        "pt": "Converse direto com a pessoa nova, crie uma prateleira de itens básicos para a qual todo mundo contribui e mantenha os almoços de domingo."
       },
       "reversed": {
         "first": {
-          "en": "Your care had already turned anxious, a need to be in charge of the kitchen. The lock only made that visible; admit it to yourself."
+          "en": "Your care had already turned anxious, a need to be in charge of the kitchen. The lock only made that visible; admit it to yourself.",
+          "pt": "O seu cuidado já tinha ficado ansioso, uma necessidade de comandar a cozinha. O cadeado só tornou isso visível; admita isso para si."
         },
         "second": {
-          "en": "The lock never quite goes on; you buy it and leave it in the drawer. Use that hesitation to talk instead of guarding."
+          "en": "The lock never quite goes on; you buy it and leave it in the drawer. Use that hesitation to talk instead of guarding.",
+          "pt": "O cadeado nunca chega a ser usado: você compra e deixa na gaveta. Use essa hesitação para conversar em vez de vigiar."
         },
         "both": {
-          "en": "You stop cooking for anyone and the house goes quiet at meal times. Offer a Sunday dinner again, with a shopping rota attached."
+          "en": "You stop cooking for anyone and the house goes quiet at meal times. Offer a Sunday dinner again, with a shopping rota attached.",
+          "pt": "Você para de cozinhar para os outros e a casa fica em silêncio na hora das refeições. Ofereça de novo um almoço de domingo, com uma escala de compras junto."
         }
       },
       "jungian": {
-        "en": "Projection is seeing your own feeling in someone else. The new housemate becomes the careless taker, while the fear of being used, of giving more than you get back, is yours and older than this house. When you take that fear back, the rice is just rice, and you can set a fair rule without a lock."
+        "en": "Projection is seeing your own feeling in someone else. The new housemate becomes the careless taker, while the fear of being used, of giving more than you get back, is yours and older than this house. When you take that fear back, the rice is just rice, and you can set a fair rule without a lock.",
+        "pt": "Projeção é ver o próprio sentimento em outra pessoa. Quem chegou agora vira quem só pega sem cuidado, enquanto o medo de que abusem de você, de dar mais do que recebe, é seu e mais antigo que esta casa. Quando você recupera esse medo, o arroz volta a ser só arroz, e dá para criar uma regra justa sem cadeado."
       }
     }
   ]

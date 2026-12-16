@@ -10,7 +10,8 @@
       "first": "pents03",
       "second": "pents14",
       "title": {
-        "en": "From co-op rider to boss"
+        "en": "From co-op rider to boss",
+        "pt": "Da bicicleta à sala da diretoria"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A business that lasts",
           "Growth tests the old ideals",
           "Success that stays shared"
+        ],
+        "pt": [
+          "Fundada entre iguais",
+          "Um negócio que dura",
+          "O crescimento testa os velhos ideais",
+          "Um sucesso que continua dividido"
         ]
       },
       "summary": {
-        "en": "Ten years ago you and four friends started a bicycle courier co-operative with one shared phone and a rule that everyone earned the same. Now it has forty riders, contracts with the university and two law firms and a proper office, and you are the managing director. The business is solid, and you have started making the big decisions at your desk without asking anyone."
+        "en": "Ten years ago you and four friends started a bicycle courier co-operative with one shared phone and a rule that everyone earned the same. Now it has forty riders, contracts with the university and two law firms and a proper office, and you are the managing director. The business is solid, and you have started making the big decisions at your desk without asking anyone.",
+        "pt": "Há dez anos você e quatro amigos fundaram uma cooperativa de entregas de bicicleta com um telefone compartilhado e uma regra: todo mundo ganha igual. Hoje são quarenta ciclistas, contratos com a universidade e com dois escritórios de advocacia, uma sede de verdade, e a direção-geral está com você. O negócio é sólido, e você começou a tomar as grandes decisões na sua mesa sem consultar ninguém."
       },
       "negative": {
-        "en": "Success can tempt you to win contracts at any cost, cutting riders' rates quietly while you tell yourself it keeps the co-op alive."
+        "en": "Success can tempt you to win contracts at any cost, cutting riders' rates quietly while you tell yourself it keeps the co-op alive.",
+        "pt": "O sucesso pode tentar você a fechar contratos a qualquer custo, cortando sem alarde o valor pago aos ciclistas, com a desculpa de que isso mantém a cooperativa viva."
       },
       "advice": {
-        "en": "Bring one major decision to a full members' meeting this quarter, and let the riders vote on it as they did when there were five of you."
+        "en": "Bring one major decision to a full members' meeting this quarter, and let the riders vote on it as they did when there were five of you.",
+        "pt": "Leve uma decisão importante a uma assembleia geral neste trimestre e deixe os ciclistas votarem, como na época em que eram só cinco pessoas."
       },
       "reversed": {
         "first": {
-          "en": "The early co-op was less equal than the story says; you were always the one who decided. Owning that makes the next step honest."
+          "en": "The early co-op was less equal than the story says; you were always the one who decided. Owning that makes the next step honest.",
+          "pt": "A cooperativa do início era menos igualitária do que a história conta; quem decidia sempre era você. Assumir isso torna honesto o próximo passo."
         },
         "second": {
-          "en": "The business looks prosperous but you have cut yourself off, working evenings and never riding any more. Do one delivery shift a month to stay in touch."
+          "en": "The business looks prosperous but you have cut yourself off, working evenings and never riding any more. Do one delivery shift a month to stay in touch.",
+          "pt": "O negócio parece próspero, mas você se isolou, trabalhando à noite e sem nunca mais pedalar. Faça um turno de entregas por mês para não perder o contato."
         },
         "both": {
-          "en": "The founding spirit has faded and growth has stalled, and nobody says why. A day off the road for every member to talk about the next ten years would help."
+          "en": "The founding spirit has faded and growth has stalled, and nobody says why. A day off the road for every member to talk about the next ten years would help.",
+          "pt": "O espírito da fundação se apagou, o crescimento parou, e ninguém diz por quê. Um dia fora das ruas para todo mundo conversar sobre os próximos dez anos ajudaria."
         }
       },
       "jungian": {
-        "en": "Inflation is what happens when the ego swells to fill a role bigger than itself. The co-operative's success, made by forty people, starts to feel like your personal achievement, and your decisions grow quieter and larger. Deflating gently, by giving the vote back, keeps you the person who built something lasting rather than the one who forgot how."
+        "en": "Inflation is what happens when the ego swells to fill a role bigger than itself. The co-operative's success, made by forty people, starts to feel like your personal achievement, and your decisions grow quieter and larger. Deflating gently, by giving the vote back, keeps you the person who built something lasting rather than the one who forgot how.",
+        "pt": "A inflação do ego é o que acontece quando ele incha para ocupar um papel maior do que ele. O sucesso da cooperativa, feito por quarenta pessoas, começa a parecer conquista pessoal sua, e as suas decisões ficam mais silenciosas e maiores. Desinflar com delicadeza, devolvendo o voto, faz de você alguém que construiu algo duradouro, e não alguém que esqueceu como se faz."
       }
     },
     {
       "first": "pents14",
       "second": "pents03",
       "title": {
-        "en": "Restoring the village cinema"
+        "en": "Restoring the village cinema",
+        "pt": "Restaurar o cinema do vilarejo"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Comfort that feels empty",
           "Volunteering on a rebuild",
           "Rediscovering making with others"
+        ],
+        "pt": [
+          "Uma empresa bem vendida",
+          "Um conforto que soa vazio",
+          "Voluntariado numa reforma",
+          "Redescobrir o fazer com os outros"
         ]
       },
       "summary": {
-        "en": "Your accountancy firm runs smoothly without you now, the money is more than enough, and the comfort has started to feel like a waiting room. When the village forms a group to restore its shuttered cinema, you go along to offer money and stay to sand seats. Six months later you know every volunteer by name and have learnt to rewire a projector."
+        "en": "Your accountancy firm runs smoothly without you now, the money is more than enough, and the comfort has started to feel like a waiting room. When the village forms a group to restore its shuttered cinema, you go along to offer money and stay to sand seats. Six months later you know every volunteer by name and have learnt to rewire a projector.",
+        "pt": "O seu escritório de contabilidade agora funciona bem sem você, o dinheiro é mais que suficiente, e o conforto começou a parecer uma sala de espera. Quando o vilarejo forma um grupo para restaurar o cinema fechado, você vai oferecer dinheiro e fica para lixar poltronas. Seis meses depois, você sabe o nome de cada voluntário e aprendeu a refazer a fiação de um projetor."
       },
       "negative": {
-        "en": "Long success can make you want to run the volunteers like a firm, writing the cheque and the plan and leaving no room for anyone else's ideas."
+        "en": "Long success can make you want to run the volunteers like a firm, writing the cheque and the plan and leaving no room for anyone else's ideas.",
+        "pt": "Um sucesso longo pode dar vontade de gerir os voluntários como uma empresa, assinando o cheque e o plano sem deixar espaço para as ideias de mais ninguém."
       },
       "advice": {
-        "en": "Offer your skill with numbers where it is asked for, and spend at least as many hours on the practical jobs as on the spreadsheet."
+        "en": "Offer your skill with numbers where it is asked for, and spend at least as many hours on the practical jobs as on the spreadsheet.",
+        "pt": "Ofereça a sua habilidade com números onde ela for pedida e passe pelo menos tantas horas nos serviços práticos quanto na planilha."
       },
       "reversed": {
         "first": {
-          "en": "The sale left you less settled than the figure suggests, unsure who you are without the firm. Let the cinema be a place to find out."
+          "en": "The sale left you less settled than the figure suggests, unsure who you are without the firm. Let the cinema be a place to find out.",
+          "pt": "A venda trouxe menos sossego do que o valor sugere, e falta clareza sobre quem você é sem a empresa. Deixe o cinema ser o lugar para descobrir."
         },
         "second": {
-          "en": "You join the restoration but do the easy jobs half-heartedly, waiting to be asked to lead. Learn one new skill there, properly."
+          "en": "You join the restoration but do the easy jobs half-heartedly, waiting to be asked to lead. Learn one new skill there, properly.",
+          "pt": "Você entra na restauração, mas faz os serviços fáceis sem vontade, esperando o convite para liderar. Aprenda ali uma habilidade nova, direito."
         },
         "both": {
-          "en": "Distance from the village and from any real effort leaves the days comfortable and dull. Turn up to one working Saturday with no money and no plan."
+          "en": "Distance from the village and from any real effort leaves the days comfortable and dull. Turn up to one working Saturday with no money and no plan.",
+          "pt": "A distância do vilarejo e de qualquer esforço de verdade deixa os dias confortáveis e sem graça. Apareça num sábado de mutirão sem dinheiro e sem plano."
         }
       },
       "jungian": {
-        "en": "The senex is the part of the psyche that values order, duration and authority; it built your firm. Left alone, it grows dry and judging. Sanding cinema seats beside teenagers and retirees brings it back into contact with play and with other hands, so that the authority you earned becomes warmth rather than distance."
+        "en": "The senex is the part of the psyche that values order, duration and authority; it built your firm. Left alone, it grows dry and judging. Sanding cinema seats beside teenagers and retirees brings it back into contact with play and with other hands, so that the authority you earned becomes warmth rather than distance.",
+        "pt": "O senex é a parte da psique que valoriza a ordem, a duração e a autoridade; foi ele que construiu a sua empresa. Por conta própria, ele seca e vira juiz. Lixar poltronas de cinema ao lado de adolescentes e aposentados põe esse senex de novo em contato com o brincar e com outras mãos, e a autoridade conquistada vira calor em vez de distância."
       }
     }
   ]

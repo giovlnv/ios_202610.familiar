@@ -10,7 +10,8 @@
       "first": "m05",
       "second": "cups11",
       "title": {
-        "en": "A tender voice in the classroom"
+        "en": "A tender voice in the classroom",
+        "pt": "Uma voz terna na sala de aula"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "The pupil's first own idea",
           "Tradition hears something new",
           "Gentle message inside the rules"
+        ],
+        "pt": [
+          "A disciplina que liberta um sentimento",
+          "A primeira ideia própria de quem aprende",
+          "A tradição ouve algo novo",
+          "Uma mensagem suave dentro das regras"
         ]
       },
       "summary": {
-        "en": "You are inside a structured setting: music lessons, a training course, a choir with strict habits. The rules give you a safe frame, and within it something soft and personal starts to speak. A student who spent years copying scales writes a first song of her own; a trainee nurse notices a patient's fear before the chart does."
+        "en": "You are inside a structured setting: music lessons, a training course, a choir with strict habits. The rules give you a safe frame, and within it something soft and personal starts to speak. A student who spent years copying scales writes a first song of her own; a trainee nurse notices a patient's fear before the chart does.",
+        "pt": "Você está num ambiente estruturado: aulas de música, um curso de formação, um coral de hábitos rígidos. As regras dão uma moldura segura, e dentro dela algo suave e pessoal começa a falar. Uma aluna que passou anos copiando escalas escreve a primeira canção dela; uma estudante de enfermagem percebe o medo de um paciente antes do prontuário."
       },
       "negative": {
-        "en": "The structure can teach you to distrust your own small voice. If the idea does not fit the syllabus, you might throw it away before showing anyone."
+        "en": "The structure can teach you to distrust your own small voice. If the idea does not fit the syllabus, you might throw it away before showing anyone.",
+        "pt": "A estrutura pode ensinar você a desconfiar da própria voz miúda. Se a ideia não cabe no programa, você talvez a jogue fora antes de mostrar a alguém."
       },
       "advice": {
-        "en": "Write down the odd feeling or idea that came up in class or at work. Show it to one teacher or colleague you trust."
+        "en": "Write down the odd feeling or idea that came up in class or at work. Show it to one teacher or colleague you trust.",
+        "pt": "Anote o sentimento ou a ideia estranha que surgiu na aula ou no trabalho. Mostre a um professor ou colega de confiança."
       },
       "reversed": {
         "first": {
-          "en": "The teaching itself is rigid or poorly given, yet a gentle intuition gets through anyway. Keep it, even if it does not fit the official version."
+          "en": "The teaching itself is rigid or poorly given, yet a gentle intuition gets through anyway. Keep it, even if it does not fit the official version.",
+          "pt": "O ensino em si é rígido ou mal dado, e mesmo assim uma intuição delicada passa. Guarde-a, ainda que não caiba na versão oficial."
         },
         "second": {
-          "en": "The structure is there, but the tender part of you stays hidden, embarrassed to speak. Say the feeling once out loud, to someone safe."
+          "en": "The structure is there, but the tender part of you stays hidden, embarrassed to speak. Say the feeling once out loud, to someone safe.",
+          "pt": "A estrutura está lá, mas a sua parte terna fica escondida, com vergonha de falar. Diga o sentimento uma vez em voz alta, para alguém de confiança."
         },
         "both": {
-          "en": "The rules feel heavy and the imagination has gone quiet. Pick up something you loved making as a child, with no teacher and no grade."
+          "en": "The rules feel heavy and the imagination has gone quiet. Pick up something you loved making as a child, with no teacher and no grade.",
+          "pt": "As regras pesam e a imaginação silenciou. Retome algo que você amava fazer na infância, sem professor e sem nota."
         }
       },
       "jungian": {
-        "en": "Jung saw the child archetype as the new, vulnerable possibility in the psyche, the part that points to the future. Here it appears inside a tradition, a small fresh feeling the rules did not plan for. The gift is learning to protect it within the forms you respect. The shadow is letting authority mock it, so the inner child learns to go silent."
+        "en": "Jung saw the child archetype as the new, vulnerable possibility in the psyche, the part that points to the future. Here it appears inside a tradition, a small fresh feeling the rules did not plan for. The gift is learning to protect it within the forms you respect. The shadow is letting authority mock it, so the inner child learns to go silent.",
+        "pt": "Jung via o arquétipo da criança como a possibilidade nova e vulnerável na psique, a parte que aponta para o futuro. Aqui ela aparece dentro de uma tradição, um sentimento pequeno e fresco que as regras não previram. O dom é aprender a protegê-lo dentro das formas que você respeita. A sombra é deixar a autoridade zombar dele, até a criança interior aprender a se calar."
       }
     },
     {
       "first": "cups11",
       "second": "m05",
       "title": {
-        "en": "A daydream signs up for lessons"
+        "en": "A daydream signs up for lessons",
+        "pt": "Um devaneio se matricula em aulas"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Feeling that wants training",
           "Dreams brought to a tradition",
           "A message taken seriously"
+        ],
+        "pt": [
+          "Um talento tímido procura mestre",
+          "Um sentimento que quer formação",
+          "Sonhos levados a uma tradição",
+          "Uma mensagem levada a sério"
         ]
       },
       "summary": {
-        "en": "A soft new impulse arrives: poems written in a notebook, a sudden pull towards painting, a sense that you want to care for people. You look for someone who can teach it properly. You join a writing workshop, enrol in an evening art class, or ask the priest or elder you trust what to do with what you feel."
+        "en": "A soft new impulse arrives: poems written in a notebook, a sudden pull towards painting, a sense that you want to care for people. You look for someone who can teach it properly. You join a writing workshop, enrol in an evening art class, or ask the priest or elder you trust what to do with what you feel.",
+        "pt": "Chega um impulso novo e delicado: poemas escritos num caderno, uma atração súbita pela pintura, a sensação de querer cuidar de pessoas. Você procura alguém que saiba ensinar isso direito. Entra numa oficina de escrita, se matricula numa aula noturna de arte, ou pergunta ao padre ou a alguém mais velho de confiança o que fazer com o que sente."
       },
       "negative": {
-        "en": "The impulse can be smothered by too much instruction. If you hand it over to an expert too soon, the voice that made it yours fades."
+        "en": "The impulse can be smothered by too much instruction. If you hand it over to an expert too soon, the voice that made it yours fades.",
+        "pt": "O impulso pode ser sufocado por instrução demais. Se você o entrega a um especialista cedo demais, a voz que o fazia seu se apaga."
       },
       "advice": {
-        "en": "Find one teacher, not five. Take your rough work to them as it is, and keep a notebook just for yourself alongside the lessons."
+        "en": "Find one teacher, not five. Take your rough work to them as it is, and keep a notebook just for yourself alongside the lessons.",
+        "pt": "Ache um professor, e não cinco. Leve o seu trabalho cru do jeito que está, e mantenha um caderno só seu ao lado das aulas."
       },
       "reversed": {
         "first": {
-          "en": "The impulse is flighty or not quite yours, borrowed from someone else's dream. Test whether you still want it before committing to a course."
+          "en": "The impulse is flighty or not quite yours, borrowed from someone else's dream. Test whether you still want it before committing to a course.",
+          "pt": "O impulso é volúvel ou não é bem seu, emprestado do sonho de outra pessoa. Teste se ainda quer isso antes de se comprometer com um curso."
         },
         "second": {
-          "en": "You find a school or mentor, but their teaching is dry or dismissive. Look for a different tradition rather than giving up the feeling."
+          "en": "You find a school or mentor, but their teaching is dry or dismissive. Look for a different tradition rather than giving up the feeling.",
+          "pt": "Você encontra uma escola ou um mentor, mas o ensino é seco ou desdenhoso. Procure outra tradição em vez de abrir mão do sentimento."
         },
         "both": {
-          "en": "The feeling stays private and no teacher appears. Share one piece of your work with one person this week; that is enough to start."
+          "en": "The feeling stays private and no teacher appears. Share one piece of your work with one person this week; that is enough to start.",
+          "pt": "O sentimento fica guardado e nenhum professor aparece. Mostre um trabalho seu a uma pessoa nesta semana; isso basta para começar."
         }
       },
       "jungian": {
-        "en": "In Jung's terms the puer, the eternal youth, carries freshness and possibility but resists form. Here a sensitive, dreamy impulse seeks out an older figure who can give it discipline. The gift is talent that grows roots. The shadow is projecting all authority onto the teacher, so you never learn to judge your own work."
+        "en": "In Jung's terms the puer, the eternal youth, carries freshness and possibility but resists form. Here a sensitive, dreamy impulse seeks out an older figure who can give it discipline. The gift is talent that grows roots. The shadow is projecting all authority onto the teacher, so you never learn to judge your own work.",
+        "pt": "Nos termos de Jung, o puer, o eterno jovem, carrega frescor e possibilidade, mas resiste à forma. Aqui um impulso sensível e sonhador procura uma figura mais velha que possa lhe dar disciplina. O dom é um talento que cria raízes. A sombra é projetar toda a autoridade no professor, e assim você nunca aprende a julgar o próprio trabalho."
       }
     }
   ]

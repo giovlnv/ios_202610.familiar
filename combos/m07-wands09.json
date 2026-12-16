@@ -10,7 +10,8 @@
       "first": "m07",
       "second": "wands09",
       "title": {
-        "en": "Victory that leaves you guarded"
+        "en": "Victory that leaves you guarded",
+        "pt": "A vitória que deixa você em guarda"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Holding hard-won ground",
           "Tired but not giving up",
           "Defending what you achieved"
+        ],
+        "pt": [
+          "Depois da vitória, a vigília",
+          "Segurar o terreno suado",
+          "Cansaço, mas sem desistir",
+          "Defender o que você conquistou"
         ]
       },
       "summary": {
-        "en": "You pushed hard and got what you wanted: the promotion, the house, the place on the team. But the effort has left you tired and wary. You find yourself guarding the new position, checking for rivals and staying late to prove you deserve it, even though no one is actually attacking."
+        "en": "You pushed hard and got what you wanted: the promotion, the house, the place on the team. But the effort has left you tired and wary. You find yourself guarding the new position, checking for rivals and staying late to prove you deserve it, even though no one is actually attacking.",
+        "pt": "Você se esforçou muito e conseguiu o que queria: a promoção, a casa, a vaga no time. Mas o esforço deixou cansaço e desconfiança. Você se pega vigiando a posição nova, de olho em rivais, ficando até tarde para provar que merece, mesmo sem ninguém atacando de verdade."
       },
       "negative": {
-        "en": "Winning can turn you defensive. Living as if every colleague were a rival, you treat the success as a fortress instead of a home."
+        "en": "Winning can turn you defensive. Living as if every colleague were a rival, you treat the success as a fortress instead of a home.",
+        "pt": "Vencer pode deixar você na defensiva. Vivendo como se cada colega fosse rival, você trata o sucesso como fortaleza e não como casa."
       },
       "advice": {
-        "en": "Name one threat you fear and check whether it is real. If it is not, let your guard down for one evening."
+        "en": "Name one threat you fear and check whether it is real. If it is not, let your guard down for one evening.",
+        "pt": "Diga em voz alta uma ameaça que você teme e confira se ela é real. Se não for, baixe a guarda por uma noite."
       },
       "reversed": {
         "first": {
-          "en": "The victory was uncertain or borrowed, and your defensiveness is covering doubt. Admit what still feels shaky and ask for help with it."
+          "en": "The victory was uncertain or borrowed, and your defensiveness is covering doubt. Admit what still feels shaky and ask for help with it.",
+          "pt": "A vitória foi incerta ou emprestada, e a postura defensiva encobre a dúvida. Admita o que ainda parece frágil e peça ajuda com isso."
         },
         "second": {
-          "en": "You won, but instead of guarding it you let it slip through tiredness or lack of attention. Rest, then pick up the essentials again."
+          "en": "You won, but instead of guarding it you let it slip through tiredness or lack of attention. Rest, then pick up the essentials again.",
+          "pt": "Você venceu, mas em vez de cuidar da conquista deixa que ela escape, por cansaço ou distração. Descanse, depois retome o essencial."
         },
         "both": {
-          "en": "Both the drive and the guard have worn thin. Take a real rest; strength comes back, and with it a better sense of what is worth defending."
+          "en": "Both the drive and the guard have worn thin. Take a real rest; strength comes back, and with it a better sense of what is worth defending.",
+          "pt": "O ímpeto e a guarda se desgastaram. Descanse de verdade; a força volta, e com ela um senso melhor do que vale a pena defender."
         }
       },
       "jungian": {
-        "en": "Jung described the hero as the ego's push towards a goal, and he noticed that after the battle, heroes often cannot stop fighting. Here a person wins and stays braced. The gift is resilience. The shadow is a fighting habit that keeps you on alert, so you never enjoy what you achieved."
+        "en": "Jung described the hero as the ego's push towards a goal, and he noticed that after the battle, heroes often cannot stop fighting. Here a person wins and stays braced. The gift is resilience. The shadow is a fighting habit that keeps you on alert, so you never enjoy what you achieved.",
+        "pt": "Jung descrevia o herói como o impulso do ego rumo a uma meta, e notou que depois da batalha muitos heróis não conseguem parar de lutar. Aqui alguém vence e continua de prontidão. O dom é a resiliência. A sombra é o hábito de brigar que mantém você em alerta, e assim você nunca desfruta do que conquistou."
       }
     },
     {
       "first": "wands09",
       "second": "m07",
       "title": {
-        "en": "Battle-scarred, one last push"
+        "en": "Battle-scarred, one last push",
+        "pt": "Com cicatrizes, um último empurrão"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "The final stretch",
           "Gathering strength to finish",
           "Battered, then decisive"
+        ],
+        "pt": [
+          "A desconfiança vira resolução",
+          "A reta final",
+          "Juntar forças para terminar",
+          "Das feridas à decisão"
         ]
       },
       "summary": {
-        "en": "You have been through a long fight: a difficult renovation, a contested divorce, a thesis that dragged for years. You are bruised and suspicious, but not beaten. Now you gather yourself, decide on a clear goal and make one determined push to get across the line and finish."
+        "en": "You have been through a long fight: a difficult renovation, a contested divorce, a thesis that dragged for years. You are bruised and suspicious, but not beaten. Now you gather yourself, decide on a clear goal and make one determined push to get across the line and finish.",
+        "pt": "Você passou por uma luta longa: uma reforma difícil, um divórcio litigioso, uma tese que se arrastou por anos. Há hematomas e desconfiança, mas não derrota. Agora você se recompõe, define uma meta clara e dá um empurrão decidido para cruzar a linha e terminar."
       },
       "negative": {
-        "en": "Fighting from exhaustion can make you reckless. Pushing past every warning, you can win the last round and lose your health or relationships."
+        "en": "Fighting from exhaustion can make you reckless. Pushing past every warning, you can win the last round and lose your health or relationships.",
+        "pt": "Lutar a partir da exaustão pode trazer imprudência. Passando por cima de cada aviso, você pode ganhar o último round e perder a saúde ou as relações."
       },
       "advice": {
-        "en": "Set a firm finish date and arrange support for the last stretch. Plan a rest for the day after."
+        "en": "Set a firm finish date and arrange support for the last stretch. Plan a rest for the day after.",
+        "pt": "Marque uma data firme para terminar e garanta apoio para a reta final. Planeje um descanso para o dia seguinte."
       },
       "reversed": {
         "first": {
-          "en": "Your defences have collapsed and the push comes from desperation. Get support before you charge ahead; you do not have to do it alone."
+          "en": "Your defences have collapsed and the push comes from desperation. Get support before you charge ahead; you do not have to do it alone.",
+          "pt": "Suas defesas desabaram e o empurrão nasce do desespero. Busque apoio antes de disparar; não precisa fazer isso por conta própria."
         },
         "second": {
-          "en": "You have the resilience, but the will to finish is blocked or scattered. Break the final task into small steps and do the first."
+          "en": "You have the resilience, but the will to finish is blocked or scattered. Break the final task into small steps and do the first.",
+          "pt": "Você tem resiliência, mas a vontade de terminar está travada ou dispersa. Divida a tarefa final em passos pequenos e faça o primeiro."
         },
         "both": {
-          "en": "You are tired, wary and stuck. A short rest, then a plain list of what remains, can make the next move clearer."
+          "en": "You are tired, wary and stuck. A short rest, then a plain list of what remains, can make the next move clearer.",
+          "pt": "Há cansaço, desconfiança e nada sai do lugar. Um descanso curto, e depois uma lista simples do que falta, podem deixar o próximo passo mais claro."
         }
       },
       "jungian": {
-        "en": "Jung noticed that libido gathered in a hard struggle can be turned towards a new goal if the ego chooses it. Here a weary defender recovers the will to advance. The gift is resolve forged by difficulty. The shadow is treating every challenge as a war, so even finishing feels like defeating an enemy."
+        "en": "Jung noticed that libido gathered in a hard struggle can be turned towards a new goal if the ego chooses it. Here a weary defender recovers the will to advance. The gift is resolve forged by difficulty. The shadow is treating every challenge as a war, so even finishing feels like defeating an enemy.",
+        "pt": "Jung notou que a libido acumulada numa luta dura pode ser voltada para uma meta nova, se o ego escolher isso. Aqui quem defendeu até a exaustão recupera a vontade de avançar. O dom é a determinação forjada na dificuldade. A sombra é tratar cada desafio como guerra, a ponto de até terminar parecer derrotar um inimigo."
       }
     }
   ]

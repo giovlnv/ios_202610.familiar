@@ -10,7 +10,8 @@
       "first": "cups02",
       "second": "pents06",
       "title": {
-        "en": "Generosity between equals"
+        "en": "Generosity between equals",
+        "pt": "Generosidade entre iguais"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A loan between friends",
           "Fair exchange",
           "Trust and money"
+        ],
+        "pt": [
+          "Dar e receber",
+          "Um empréstimo entre amigos",
+          "Troca justa",
+          "Confiança e dinheiro"
         ]
       },
       "summary": {
-        "en": "Your closest friend needs three thousand pounds to cover a deposit on a new flat after her landlord sells up. You have it, and you lend it gladly. Months later she starts paying it back in small amounts, and each transfer arrives with a silly message that makes you laugh."
+        "en": "Your closest friend needs three thousand pounds to cover a deposit on a new flat after her landlord sells up. You have it, and you lend it gladly. Months later she starts paying it back in small amounts, and each transfer arrives with a silly message that makes you laugh.",
+        "pt": "A sua amiga mais próxima precisa de três mil reais para o depósito de um apartamento novo depois que o proprietário vende o imóvel. Você tem o dinheiro e empresta com alegria. Meses depois ela começa a devolver em parcelas pequenas, e cada transferência chega com uma mensagem boba que faz você rir."
       },
       "negative": {
-        "en": "Money between friends can tilt the balance. If you start to feel she owes you more than the money, or she starts to avoid you out of shame, the friendship will suffer."
+        "en": "Money between friends can tilt the balance. If you start to feel she owes you more than the money, or she starts to avoid you out of shame, the friendship will suffer.",
+        "pt": "Dinheiro entre amigos pode desequilibrar a balança. Se você começa a sentir que ela deve mais do que o dinheiro, ou se ela começa a evitar você por vergonha, a amizade vai sofrer."
       },
       "advice": {
-        "en": "Agree a simple repayment plan in writing, and make it clear the friendship does not depend on it."
+        "en": "Agree a simple repayment plan in writing, and make it clear the friendship does not depend on it.",
+        "pt": "Combinem por escrito um plano simples de pagamento, e deixe claro que a amizade não depende dele."
       },
       "reversed": {
         "first": {
-          "en": "Underneath your generosity there is a wish to be needed. Notice it, and let her be independent."
+          "en": "Underneath your generosity there is a wish to be needed. Notice it, and let her be independent.",
+          "pt": "Por baixo da sua generosidade há uma vontade de que precisem de você. Repare nisso e deixe que ela seja independente."
         },
         "second": {
-          "en": "The repayments stop and she goes quiet. Ask gently whether something has changed, before you assume the worst."
+          "en": "The repayments stop and she goes quiet. Ask gently whether something has changed, before you assume the worst.",
+          "pt": "As parcelas param e ela some. Pergunte com delicadeza se algo mudou, antes de pensar o pior."
         },
         "both": {
-          "en": "The loan becomes an unspoken weight between you. Talk about it openly over a drink, and agree how to clear it."
+          "en": "The loan becomes an unspoken weight between you. Talk about it openly over a drink, and agree how to clear it.",
+          "pt": "O empréstimo vira um peso não dito entre vocês. Falem disso abertamente tomando alguma coisa, e combinem como resolver."
         }
       },
       "jungian": {
-        "en": "Giving within a relationship of equals is different from charity. It asks both people to keep the balance, so that neither becomes the benefactor and neither the debtor. When that balance holds, money becomes another way of expressing trust, and the friendship grows stronger for being tested."
+        "en": "Giving within a relationship of equals is different from charity. It asks both people to keep the balance, so that neither becomes the benefactor and neither the debtor. When that balance holds, money becomes another way of expressing trust, and the friendship grows stronger for being tested.",
+        "pt": "Dar dentro de uma relação entre iguais é diferente de caridade. Pede às duas pessoas que mantenham o equilíbrio, para que nenhuma vire benfeitora e nenhuma vire devedora. Quando esse equilíbrio se mantém, o dinheiro vira mais um jeito de expressar confiança, e a amizade sai mais forte por ter passado pelo teste."
       }
     },
     {
       "first": "pents06",
       "second": "cups02",
       "title": {
-        "en": "Charity that becomes friendship"
+        "en": "Charity that becomes friendship",
+        "pt": "Uma caridade que vira amizade"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Receiving",
           "From help to friendship",
           "Mutual respect"
+        ],
+        "pt": [
+          "Dar",
+          "Receber",
+          "Da ajuda à amizade",
+          "Respeito mútuo"
         ]
       },
       "summary": {
-        "en": "Every Thursday you volunteer at a drop-in centre, serving lunches to people who have nowhere else to go. One regular, a former sailor with endless stories, starts saving you a seat after the service, and over months you become friends. The line between giver and receiver fades."
+        "en": "Every Thursday you volunteer at a drop-in centre, serving lunches to people who have nowhere else to go. One regular, a former sailor with endless stories, starts saving you a seat after the service, and over months you become friends. The line between giver and receiver fades.",
+        "pt": "Toda quinta-feira você faz trabalho voluntário num centro de acolhida, servindo almoço a pessoas que não têm outro lugar para ir. Um frequentador, um ex-marinheiro com histórias sem fim, começa a guardar um lugar para você depois do serviço, e ao longo dos meses vocês viram amigos. A linha entre quem dá e quem recebe se apaga."
       },
       "negative": {
-        "en": "A friendship that grows from charity can carry an unequal balance. If you keep treating him as someone you help, he may feel patronised."
+        "en": "A friendship that grows from charity can carry an unequal balance. If you keep treating him as someone you help, he may feel patronised.",
+        "pt": "Uma amizade que nasce da caridade pode carregar um desequilíbrio. Se você continua tratando o marinheiro como alguém que você ajuda, ele pode sentir condescendência no seu jeito."
       },
       "advice": {
-        "en": "Ask him to teach you something, perhaps one of the knots he keeps describing."
+        "en": "Ask him to teach you something, perhaps one of the knots he keeps describing.",
+        "pt": "Peça a ele que ensine algo a você, talvez um dos nós que ele vive descrevendo."
       },
       "reversed": {
         "first": {
-          "en": "Your volunteering has been partly about feeling good about yourself on Thursdays. Notice that without shame."
+          "en": "Your volunteering has been partly about feeling good about yourself on Thursdays. Notice that without shame.",
+          "pt": "O seu trabalho voluntário tem sido em parte um jeito de se sentir bem consigo às quintas. Repare nisso sem vergonha."
         },
         "second": {
-          "en": "He is wary of being pitied and turns down your offer of a coat. Make sure he knows you come for his company, not his gratitude."
+          "en": "He is wary of being pitied and turns down your offer of a coat. Make sure he knows you come for his company, not his gratitude.",
+          "pt": "Ele desconfia de pena e recusa o casaco que você oferece. Deixe claro que você vem pela companhia dele, e não pela gratidão."
         },
         "both": {
-          "en": "The friendship stays at the level of service and fades. Meet him outside the centre for a cup of tea."
+          "en": "The friendship stays at the level of service and fades. Meet him outside the centre for a cup of tea.",
+          "pt": "A amizade fica no nível do serviço e se apaga. Encontre o marinheiro fora do centro para um café."
         }
       },
       "jungian": {
-        "en": "Charity can create a hierarchy in which one person gives and the other receives. Friendship dissolves that hierarchy. When the giver learns to receive, the psyche discovers that generosity flows both ways, and both people are enlarged by the exchange. The sailor's stories are a gift too, and receiving them well is part of the friendship."
+        "en": "Charity can create a hierarchy in which one person gives and the other receives. Friendship dissolves that hierarchy. When the giver learns to receive, the psyche discovers that generosity flows both ways, and both people are enlarged by the exchange. The sailor's stories are a gift too, and receiving them well is part of the friendship.",
+        "pt": "A caridade pode criar uma hierarquia em que uma pessoa dá e a outra recebe. A amizade dissolve essa hierarquia. Quando quem dá aprende a receber, a psique descobre que a generosidade corre nos dois sentidos, e as duas pessoas crescem com a troca. As histórias do marinheiro também são um presente, e recebê-las bem faz parte da amizade."
       }
     }
   ]

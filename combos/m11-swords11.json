@@ -10,7 +10,8 @@
       "first": "m11",
       "second": "swords11",
       "title": {
-        "en": "A fair question, a curious mind"
+        "en": "A fair question, a curious mind",
+        "pt": "Uma pergunta justa, uma mente curiosa"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Questions after the verdict",
           "Investigating fairly",
           "The alert student"
+        ],
+        "pt": [
+          "A verdade desperta a curiosidade",
+          "Perguntas depois do veredito",
+          "Investigar com justiça",
+          "Um estudo atento"
         ]
       },
       "summary": {
-        "en": "A fair judgement starts it: a ruling, a decision, a report that settles one question. Then curiosity takes over, you want to know how it all works, so you read the law, ask questions, dig into the details. The verdict becomes a starting point for learning."
+        "en": "A fair judgement starts it: a ruling, a decision, a report that settles one question. Then curiosity takes over, you want to know how it all works, so you read the law, ask questions, dig into the details. The verdict becomes a starting point for learning.",
+        "pt": "Tudo começa com um julgamento justo: uma sentença, uma decisão, um relatório que resolve uma questão. Depois a curiosidade toma conta: você quer saber como tudo funciona, então lê a lei, faz perguntas, vai fundo nos detalhes. O veredito vira ponto de partida para aprender."
       },
       "negative": {
-        "en": "Curiosity sours into suspicion. You keep investigating until every person and every fact looks guilty."
+        "en": "Curiosity sours into suspicion. You keep investigating until every person and every fact looks guilty.",
+        "pt": "A curiosidade azeda em desconfiança. Você investiga até que cada pessoa e cada fato pareçam culpados."
       },
       "advice": {
-        "en": "Ask the questions that will help you understand, then stop digging. Use what you learn wisely."
+        "en": "Ask the questions that will help you understand, then stop digging. Use what you learn wisely.",
+        "pt": "Faça as perguntas que ajudam a entender, depois pare de cavar. Use com sabedoria o que aprender."
       },
       "reversed": {
         "first": {
-          "en": "The judgement was skewed, so your questions start from a false premise. Check the facts again."
+          "en": "The judgement was skewed, so your questions start from a false premise. Check the facts again.",
+          "pt": "O julgamento foi enviesado, e as suas perguntas partem de uma premissa falsa. Confira os fatos de novo."
         },
         "second": {
-          "en": "You want to know more, but the curiosity is turned inward. Write down your questions and ask one aloud."
+          "en": "You want to know more, but the curiosity is turned inward. Write down your questions and ask one aloud.",
+          "pt": "A vontade de saber mais existe, mas a curiosidade fica guardada para dentro. Anote as suas perguntas e faça uma em voz alta."
         },
         "both": {
-          "en": "Curiosity dulls and the ruling feels irrelevant. Read one article or talk to one expert about the topic; interest often revives understanding."
+          "en": "Curiosity dulls and the ruling feels irrelevant. Read one article or talk to one expert about the topic; interest often revives understanding.",
+          "pt": "A curiosidade murcha e a decisão parece irrelevante. Leia um artigo ou converse com um especialista sobre o assunto; o interesse muitas vezes reaviva a compreensão."
         }
       },
       "jungian": {
-        "en": "Jung's thinking function shows here as a young, alert mind eager for truth. Fair judgement gives that mind a solid starting point. The gift is learning grounded in facts. Turned sour, it becomes gossip and suspicion, using curiosity to collect evidence against others rather than to understand."
+        "en": "Jung's thinking function shows here as a young, alert mind eager for truth. Fair judgement gives that mind a solid starting point. The gift is learning grounded in facts. Turned sour, it becomes gossip and suspicion, using curiosity to collect evidence against others rather than to understand.",
+        "pt": "A função pensamento de Jung aparece aqui como uma mente jovem e alerta, ávida pela verdade. Um julgamento justo dá a essa mente um ponto de partida sólido. O dom é um aprendizado apoiado nos fatos. Quando azeda, vira fofoca e desconfiança, e a curiosidade passa a juntar provas contra os outros em vez de entender."
       }
     },
     {
       "first": "swords11",
       "second": "m11",
       "title": {
-        "en": "Curiosity meets the ruling"
+        "en": "Curiosity meets the ruling",
+        "pt": "A curiosidade encontra a sentença"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A young mind faces facts",
           "Investigation reviewed",
           "The truth of the matter"
+        ],
+        "pt": [
+          "Perguntas encontram respostas",
+          "Uma mente jovem encara os fatos",
+          "A investigação revista",
+          "A verdade dos fatos"
         ]
       },
       "summary": {
-        "en": "Curiosity comes first: you ask questions about your company's finances, investigate a rumour, or research a family secret. Then a fair verdict arrives, the facts are confirmed, the rumour is disproven, the matter is settled. Your investigation finds its answer, and you have to accept it."
+        "en": "Curiosity comes first: you ask questions about your company's finances, investigate a rumour, or research a family secret. Then a fair verdict arrives, the facts are confirmed, the rumour is disproven, the matter is settled. Your investigation finds its answer, and you have to accept it.",
+        "pt": "O ponto de partida é a curiosidade: você faz perguntas sobre as finanças da empresa, investiga um boato ou pesquisa um segredo de família. Depois chega um veredito justo: os fatos se confirmam, o boato cai, a questão se resolve. A sua investigação encontra a resposta, e você precisa aceitá-la."
       },
       "negative": {
-        "en": "The answer does not match your theory, so you refuse it. You keep investigating when the case is closed."
+        "en": "The answer does not match your theory, so you refuse it. You keep investigating when the case is closed.",
+        "pt": "A resposta não bate com a sua teoria, e você a recusa. Continua investigando com o caso já encerrado."
       },
       "advice": {
-        "en": "Accept the facts you found, even if they surprise you. Share them carefully with those who need to know."
+        "en": "Accept the facts you found, even if they surprise you. Share them carefully with those who need to know.",
+        "pt": "Aceite os fatos que encontrou, mesmo que surpreendam. Compartilhe-os com cuidado com quem precisa saber."
       },
       "reversed": {
         "first": {
-          "en": "The curiosity is scattered or half-hearted, so the verdict offers little. Focus your questions first."
+          "en": "The curiosity is scattered or half-hearted, so the verdict offers little. Focus your questions first.",
+          "pt": "A curiosidade está dispersa ou morna, e o veredito oferece pouco. Primeiro dê foco às suas perguntas."
         },
         "second": {
-          "en": "You found something, but no one has ruled on it yet. Keep your findings safe and wait for the right moment."
+          "en": "You found something, but no one has ruled on it yet. Keep your findings safe and wait for the right moment.",
+          "pt": "Você encontrou algo, mas ninguém decidiu nada a respeito ainda. Guarde as descobertas em segurança e espere o momento certo."
         },
         "both": {
-          "en": "Questions scatter and no answer lands. Narrow your search to one specific question; clarity often follows focus."
+          "en": "Questions scatter and no answer lands. Narrow your search to one specific question; clarity often follows focus.",
+          "pt": "As perguntas se espalham e nenhuma resposta pousa. Reduza a busca a uma pergunta específica; a clareza muitas vezes vem depois do foco."
         }
       },
       "jungian": {
-        "en": "The questioning mind is a bridge between conscious and unconscious knowledge. A fair verdict grounds that questioning. The gift is wisdom born of honest inquiry and a willingness to be surprised. The shadow is intellectual arrogance, believing that because you asked the question, you deserve a particular answer."
+        "en": "The questioning mind is a bridge between conscious and unconscious knowledge. A fair verdict grounds that questioning. The gift is wisdom born of honest inquiry and a willingness to be surprised. The shadow is intellectual arrogance, believing that because you asked the question, you deserve a particular answer.",
+        "pt": "A mente que pergunta é uma ponte entre o saber consciente e o inconsciente. Um veredito justo dá chão a esse questionamento. O dom é uma sabedoria nascida da investigação honesta e da disposição de se surpreender. A sombra é a arrogância intelectual: achar que, por ter feito a pergunta, você merece uma resposta específica."
       }
     }
   ]

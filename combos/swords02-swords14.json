@@ -10,7 +10,8 @@
       "first": "swords02",
       "second": "swords14",
       "title": {
-        "en": "The owner finally rules"
+        "en": "The owner finally rules",
+        "pt": "Enfim, quem manda decide"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Staying out of it",
           "Taking up authority",
           "A fair rota"
+        ],
+        "pt": [
+          "Uma briga no café",
+          "Ficar de fora",
+          "Assumir a autoridade",
+          "Uma escala justa"
         ]
       },
       "summary": {
-        "en": "Two of your café staff have feuded over the rota for months, and as the owner you kept saying you would not take sides. When a regular complains about the atmosphere, you finally act as the boss: you set a fair rotating rota, put it in writing and meet each of them separately."
+        "en": "Two of your café staff have feuded over the rota for months, and as the owner you kept saying you would not take sides. When a regular complains about the atmosphere, you finally act as the boss: you set a fair rotating rota, put it in writing and meet each of them separately.",
+        "pt": "Há meses duas pessoas da equipe do seu café brigam por causa da escala, e, sendo o café seu, você repetia que não ia tomar partido. Quando um cliente fiel reclama do clima, você enfim age como quem manda: monta uma escala justa e rotativa, põe por escrito e conversa com cada uma em separado."
       },
       "negative": {
-        "en": "Authority used late can feel heavy-handed. If the rule arrives cold, both staff can feel judged rather than helped."
+        "en": "Authority used late can feel heavy-handed. If the rule arrives cold, both staff can feel judged rather than helped.",
+        "pt": "Autoridade usada tarde pode parecer mão pesada. Se a regra chega fria, as duas podem sentir julgamento em vez de ajuda."
       },
       "advice": {
-        "en": "Explain the reasons for the new rota in person, listen to each of them, and review it together after a month."
+        "en": "Explain the reasons for the new rota in person, listen to each of them, and review it together after a month.",
+        "pt": "Explique pessoalmente os motivos da nova escala, escute cada uma e revise tudo com elas depois de um mês."
       },
       "reversed": {
         "first": {
-          "en": "Your neutrality hid a favourite, and one of them knows it. Be honest with yourself about that before you write the new rule, so that it is genuinely fair."
+          "en": "Your neutrality hid a favourite, and one of them knows it. Be honest with yourself about that before you write the new rule, so that it is genuinely fair.",
+          "pt": "A sua neutralidade escondia uma preferida, e uma delas sabe disso. Admita isso a si antes de escrever a nova regra, para que ela seja justa de verdade."
         },
         "second": {
-          "en": "The authority overshoots: you ban shift swaps and threaten formal warnings. Keep the rule simple and leave the staff room to sort small things out themselves."
+          "en": "The authority overshoots: you ban shift swaps and threaten formal warnings. Keep the rule simple and leave the staff room to sort small things out themselves.",
+          "pt": "A autoridade passa do ponto: você proíbe trocas de turno e ameaça com advertências formais. Mantenha a regra simples e deixe a equipe resolver sozinha as coisas pequenas."
         },
         "both": {
-          "en": "You avoid the café on their shared shifts and leave the atmosphere to the customers. Hold one short meeting with both of them and ask what would work."
+          "en": "You avoid the café on their shared shifts and leave the atmosphere to the customers. Hold one short meeting with both of them and ask what would work.",
+          "pt": "Você evita o café nos turnos que as duas dividem e deixa o clima por conta dos clientes. Faça uma reunião curta com as duas e pergunte o que funcionaria."
         }
       },
       "jungian": {
-        "en": "The senex in you is the part that keeps order and makes the unpopular call. You held it back while you tried to be everyone's friend. Taken up now, it brings the structure the café needs; held too tightly, it would turn you into the cold boss who rules by notice on the staff-room door."
+        "en": "The senex in you is the part that keeps order and makes the unpopular call. You held it back while you tried to be everyone's friend. Taken up now, it brings the structure the café needs; held too tightly, it would turn you into the cold boss who rules by notice on the staff-room door.",
+        "pt": "O senex em você é a parte que mantém a ordem e toma a decisão impopular. Você o segurou enquanto tentava agradar a todo mundo. Assumido agora, ele traz a estrutura de que o café precisa; segurado com força demais, faria de você a chefia fria que governa por avisos na porta da copa."
       }
     },
     {
       "first": "swords14",
       "second": "swords02",
       "title": {
-        "en": "A fair judge, stuck"
+        "en": "A fair judge, stuck",
+        "pt": "Juízo justo, travado"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Two strong teachers",
           "One class to give",
           "Feeling the cost"
+        ],
+        "pt": [
+          "Coordenação do departamento",
+          "Dois professores fortes",
+          "Uma turma para dar",
+          "Sentir o custo"
         ]
       },
       "summary": {
-        "en": "As head of the maths department, you are known for clear, fair rulings on timetables and budgets. This year two of your best teachers both want the new A-level class, and each has a strong case. For the first time you cannot decide, and you keep moving the timetable meeting back."
+        "en": "As head of the maths department, you are known for clear, fair rulings on timetables and budgets. This year two of your best teachers both want the new A-level class, and each has a strong case. For the first time you cannot decide, and you keep moving the timetable meeting back.",
+        "pt": "Na coordenação de matemática, você tem fama de decisões claras e justas sobre horários e verbas. Este ano dois dos seus melhores professores querem a nova turma de pré-vestibular, e cada um tem bons argumentos. Pela primeira vez você não consegue decidir, e vive adiando a reunião da grade de horários."
       },
       "negative": {
-        "en": "A judge who stalls loses the authority that made the role work. Both teachers start reading your delay as favouritism towards the other."
+        "en": "A judge who stalls loses the authority that made the role work. Both teachers start reading your delay as favouritism towards the other.",
+        "pt": "Quem julga e emperra perde a autoridade que fazia o papel funcionar. Os dois professores começam a ler a sua demora como favoritismo pelo outro."
       },
       "advice": {
-        "en": "Meet both teachers together, set out your criteria openly, and announce your decision within a week, with the reasons."
+        "en": "Meet both teachers together, set out your criteria openly, and announce your decision within a week, with the reasons.",
+        "pt": "Reúna os dois professores, exponha abertamente os seus critérios e anuncie a decisão em uma semana, com os motivos."
       },
       "reversed": {
         "first": {
-          "en": "Your authority had become habit, and this choice shows you have been ruling by policy without looking at people. Let this decision be slower and more personal."
+          "en": "Your authority had become habit, and this choice shows you have been ruling by policy without looking at people. Let this decision be slower and more personal.",
+          "pt": "A sua autoridade tinha virado hábito, e esta escolha mostra que você vinha decidindo por regra sem olhar as pessoas. Deixe esta decisão ser mais lenta e mais pessoal."
         },
         "second": {
-          "en": "You dodge the choice by splitting the class in two, which satisfies nobody. Make one clear decision and offer the other teacher something real in return."
+          "en": "You dodge the choice by splitting the class in two, which satisfies nobody. Make one clear decision and offer the other teacher something real in return.",
+          "pt": "Você foge da escolha dividindo a turma em duas, o que não satisfaz ninguém. Tome uma decisão clara e ofereça ao outro professor algo real em troca."
         },
         "both": {
-          "en": "Judgement and doubt both vanish from view because you hand the decision to the deputy head. Keep it yours, and ask the deputy only for a second opinion."
+          "en": "Judgement and doubt both vanish from view because you hand the decision to the deputy head. Keep it yours, and ask the deputy only for a second opinion.",
+          "pt": "O juízo e a dúvida somem de vista porque você passa a decisão à vice-direção. Mantenha a decisão com você e peça à vice-direção só uma segunda opinião."
         }
       },
       "jungian": {
-        "en": "The inferior function is the way of judging you use least, the one that feels clumsy. For someone who rules by thinking, it is feeling: the personal weight of disappointing a colleague you value. The stalemate comes from that unfamiliar side, and letting yourself feel the cost is what will make the decision fair."
+        "en": "The inferior function is the way of judging you use least, the one that feels clumsy. For someone who rules by thinking, it is feeling: the personal weight of disappointing a colleague you value. The stalemate comes from that unfamiliar side, and letting yourself feel the cost is what will make the decision fair.",
+        "pt": "A função inferior é o modo de julgar que você menos usa, aquele que parece desajeitado. Para quem decide pelo pensamento, é o sentimento: o peso pessoal de decepcionar um colega que você valoriza. O impasse vem desse lado pouco conhecido, e deixar-se sentir o custo é o que tornará a decisão justa."
       }
     }
   ]

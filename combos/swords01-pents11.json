@@ -10,7 +10,8 @@
       "first": "swords01",
       "second": "pents11",
       "title": {
-        "en": "A sharp mind starts to study"
+        "en": "A sharp mind starts to study",
+        "pt": "Uma mente afiada começa a estudar"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Study",
           "Patient learning",
           "Foundations first"
+        ],
+        "pt": [
+          "Interesse claro",
+          "Estudo",
+          "Aprender com paciência",
+          "Primeiro a base"
         ]
       },
       "summary": {
-        "en": "Reading a newspaper article about how bridges are designed, you feel a sudden, clear pull: you want to understand engineering properly. At forty-one, with no science since school, you sign up for an evening maths course as a first step, sitting at a desk with a calculator and a stack of worksheets every Tuesday and Thursday. Slowly, the numbers begin to make sense."
+        "en": "Reading a newspaper article about how bridges are designed, you feel a sudden, clear pull: you want to understand engineering properly. At forty-one, with no science since school, you sign up for an evening maths course as a first step, sitting at a desk with a calculator and a stack of worksheets every Tuesday and Thursday. Slowly, the numbers begin to make sense.",
+        "pt": "Lendo uma reportagem de jornal sobre como se projetam pontes, você sente um puxão repentino e claro: quer entender engenharia de verdade. Aos quarenta e um anos, sem ver ciências desde a escola, você se matricula num curso noturno de matemática como primeiro passo, numa carteira com uma calculadora e uma pilha de exercícios toda terça e quinta. Aos poucos, os números começam a fazer sentido."
       },
       "negative": {
-        "en": "Algebra worksheets can feel like a detour from bridges. Skipping ahead to the exciting parts would leave you lost by spring."
+        "en": "Algebra worksheets can feel like a detour from bridges. Skipping ahead to the exciting parts would leave you lost by spring.",
+        "pt": "Listas de álgebra podem parecer um desvio das pontes. Pular para as partes empolgantes deixaria você sem entender nada lá pela primavera."
       },
       "advice": {
-        "en": "Accept that the first year is foundations, and reward yourself with one engineering book a month alongside the maths."
+        "en": "Accept that the first year is foundations, and reward yourself with one engineering book a month alongside the maths.",
+        "pt": "Aceite que o primeiro ano é de base e se dê de presente um livro de engenharia por mês junto com a matemática."
       },
       "reversed": {
         "first": {
-          "en": "The pull was more romantic than practical, and the reality of algebra deflates it. Decide whether you love the subject or only the idea of it."
+          "en": "The pull was more romantic than practical, and the reality of algebra deflates it. Decide whether you love the subject or only the idea of it.",
+          "pt": "O puxão era mais romântico que prático, e a realidade da álgebra o esvazia. Decida se você ama a matéria ou só a ideia dela."
         },
         "second": {
-          "en": "The study becomes anxious and perfectionist, and every wrong answer feels like proof you are too old. Ask your tutor how others in your position have done."
+          "en": "The study becomes anxious and perfectionist, and every wrong answer feels like proof you are too old. Ask your tutor how others in your position have done.",
+          "pt": "O estudo fica ansioso e perfeccionista, e cada resposta errada parece prova de que já passou da idade. Pergunte no curso como se saíram outras pessoas na sua situação."
         },
         "both": {
-          "en": "The interest fades before the course begins, and the worksheets stay in their envelope. Reading one chapter of an engineering book for pleasure would remind you why you wanted this."
+          "en": "The interest fades before the course begins, and the worksheets stay in their envelope. Reading one chapter of an engineering book for pleasure would remind you why you wanted this.",
+          "pt": "O interesse se apaga antes de o curso começar, e as listas de exercício ficam no envelope. Ler um capítulo de um livro de engenharia por puro prazer lembraria você do motivo de querer isso."
         }
       },
       "jungian": {
-        "en": "Arriving at forty-one, the pull towards engineering is often a piece of unlived life asking for its turn. Study grounds it in practice, the slow work of foundations. Patience with yourself as a beginner is the price of growth, and it lets curiosity become knowledge that can one day stand as firmly as the bridges that started it."
+        "en": "Arriving at forty-one, the pull towards engineering is often a piece of unlived life asking for its turn. Study grounds it in practice, the slow work of foundations. Patience with yourself as a beginner is the price of growth, and it lets curiosity become knowledge that can one day stand as firmly as the bridges that started it.",
+        "pt": "Chegando aos quarenta e um, o puxão para a engenharia muitas vezes é um pedaço de vida não vivida pedindo a sua vez. O estudo o enraíza na prática, no trabalho lento das bases. A paciência consigo como iniciante é o preço do crescimento, e deixa a curiosidade virar um saber que um dia pode ficar tão firme quanto as pontes que começaram tudo."
       }
     },
     {
       "first": "pents11",
       "second": "swords01",
       "title": {
-        "en": "A careful student sees clearly"
+        "en": "A careful student sees clearly",
+        "pt": "Quem estuda com cuidado enxerga claro"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Learning",
           "Sudden understanding",
           "Clear purpose"
+        ],
+        "pt": [
+          "Estudo dedicado",
+          "Aprendizado",
+          "Compreensão repentina",
+          "Propósito claro"
         ]
       },
       "summary": {
-        "en": "Two years into a part-time law degree, you study diligently but without much passion. In a lecture on housing law, the tutor describes a family wrongly evicted, and suddenly you see exactly why you are doing this: you want to help tenants. The purpose changes how you study, and you start volunteering at a legal advice clinic."
+        "en": "Two years into a part-time law degree, you study diligently but without much passion. In a lecture on housing law, the tutor describes a family wrongly evicted, and suddenly you see exactly why you are doing this: you want to help tenants. The purpose changes how you study, and you start volunteering at a legal advice clinic.",
+        "pt": "Já no segundo ano de um curso de direito em meio período, você estuda com dedicação, mas sem muita paixão. Numa aula de direito da moradia, surge o caso de uma família despejada injustamente, e de repente você vê exatamente por que está ali: quer ajudar inquilinos. O propósito muda o seu jeito de estudar, e você começa a fazer trabalho voluntário num núcleo de assistência jurídica gratuita."
       },
       "negative": {
-        "en": "Purpose can narrow your sight, and contract law starts to feel like an obstacle rather than a tool you will one day use for tenants."
+        "en": "Purpose can narrow your sight, and contract law starts to feel like an obstacle rather than a tool you will one day use for tenants.",
+        "pt": "O propósito pode estreitar a sua visão, e o direito dos contratos passa a parecer um obstáculo, e não uma ferramenta que um dia você vai usar pelos inquilinos."
       },
       "advice": {
-        "en": "Keep studying the whole syllabus, and let the volunteering give it meaning."
+        "en": "Keep studying the whole syllabus, and let the volunteering give it meaning.",
+        "pt": "Continue estudando o programa inteiro e deixe o voluntariado dar sentido a ele."
       },
       "reversed": {
         "first": {
-          "en": "Two years of dutiful study have made you wary of enthusiasm, and you half dismiss the insight as a mood. Let it stay for a month and see whether it still feels true."
+          "en": "Two years of dutiful study have made you wary of enthusiasm, and you half dismiss the insight as a mood. Let it stay for a month and see whether it still feels true.",
+          "pt": "Dois anos de estudo cumpridor deixaram você desconfiando do entusiasmo, e você meio que descarta a percepção como um humor passageiro. Deixe-a ficar por um mês e veja se ainda parece verdadeira."
         },
         "second": {
-          "en": "The purpose fades when the exams arrive and the revision timetable takes over. Keep the eviction case written on a card above your desk, and do one clinic shift even in exam term."
+          "en": "The purpose fades when the exams arrive and the revision timetable takes over. Keep the eviction case written on a card above your desk, and do one clinic shift even in exam term.",
+          "pt": "O propósito some quando chegam as provas e o cronograma de revisão toma conta. Mantenha o caso do despejo escrito num cartão acima da mesa e faça um plantão no núcleo mesmo em época de provas."
         },
         "both": {
-          "en": "The study stays dutiful and no purpose emerges, each module ticked off like a chore. Sitting in on one morning at a housing advice clinic would show you what the law does to real lives."
+          "en": "The study stays dutiful and no purpose emerges, each module ticked off like a chore. Sitting in on one morning at a housing advice clinic would show you what the law does to real lives.",
+          "pt": "O estudo segue cumpridor e nenhum propósito aparece, cada disciplina riscada como uma tarefa. Acompanhar uma manhã de atendimento num núcleo de assistência à moradia mostraria o que a lei faz com vidas reais."
         }
       },
       "jungian": {
-        "en": "Learning without purpose can feel like carrying bricks for a building you cannot see. The eviction case gives you a vocation, the sense of being called to a task, and with it the same textbooks suddenly matter. The clinic is where that call will be tested against real lives, and where the dutiful student becomes someone with a reason."
+        "en": "Learning without purpose can feel like carrying bricks for a building you cannot see. The eviction case gives you a vocation, the sense of being called to a task, and with it the same textbooks suddenly matter. The clinic is where that call will be tested against real lives, and where the dutiful student becomes someone with a reason.",
+        "pt": "Aprender sem propósito pode parecer carregar tijolos para um prédio que você não enxerga. O caso do despejo traz uma vocação, a sensação de um chamado para uma tarefa, e com ela os mesmos livros de repente importam. O núcleo é onde esse chamado vai ser testado contra vidas reais, e onde o estudo cumpridor ganha uma razão de ser."
       }
     }
   ]

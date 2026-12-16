@@ -10,7 +10,8 @@
       "first": "m13",
       "second": "pents03",
       "title": {
-        "en": "A new craft after the old"
+        "en": "A new craft after the old",
+        "pt": "Um ofício novo depois do antigo"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Skills rebuilt",
           "Teamwork in the new life",
           "Vocation renewed"
+        ],
+        "pt": [
+          "Requalificar-se depois da perda",
+          "Habilidades reconstruídas",
+          "Trabalho em equipe na vida nova",
+          "A vocação renovada"
         ]
       },
       "summary": {
-        "en": "The trade you trained for has disappeared: the factory closed, the shop went online, the job was automated. After the shock, you sign up for a course or join a team in a new field. You are a beginner again, but your old skills are still useful, and working with others makes the start lighter."
+        "en": "The trade you trained for has disappeared: the factory closed, the shop went online, the job was automated. After the shock, you sign up for a course or join a team in a new field. You are a beginner again, but your old skills are still useful, and working with others makes the start lighter.",
+        "pt": "O ofício para o qual você se formou desapareceu: a fábrica fechou, a loja foi para a internet, o trabalho foi automatizado. Passado o choque, você se inscreve num curso ou entra numa equipe de outra área. Você volta a ser principiante, mas as suas habilidades antigas ainda servem, e trabalhar com outras pessoas deixa o começo mais leve."
       },
       "negative": {
-        "en": "Pride makes retraining harder. Dismiss the new craft as beneath you and the old one keeps its grip."
+        "en": "Pride makes retraining harder. Dismiss the new craft as beneath you and the old one keeps its grip.",
+        "pt": "O orgulho dificulta a requalificação. Quem trata o ofício novo como coisa menor deixa o antigo continuar mandando."
       },
       "advice": {
-        "en": "Enrol in one practical course or volunteer with one team this month. Let others teach you."
+        "en": "Enrol in one practical course or volunteer with one team this month. Let others teach you.",
+        "pt": "Inscreva-se num curso prático ou ofereça trabalho voluntário a uma equipe este mês. Deixe que os outros ensinem você."
       },
       "reversed": {
         "first": {
-          "en": "The old ending is not accepted, so the new work feels like a betrayal. Mourn the old craft properly, then begin."
+          "en": "The old ending is not accepted, so the new work feels like a betrayal. Mourn the old craft properly, then begin.",
+          "pt": "O fim antigo não foi aceito, então o trabalho novo parece traição. Chore direito o ofício antigo, depois comece."
         },
         "second": {
-          "en": "Starting over goes slowly: the course disappoints or the new team does not gel. It takes time to find the right people; keep going."
+          "en": "Starting over goes slowly: the course disappoints or the new team does not gel. It takes time to find the right people; keep going.",
+          "pt": "O recomeço vai devagar: o curso decepciona ou a equipe nova não se entrosa. Leva tempo para achar as pessoas certas; siga em frente."
         },
         "both": {
-          "en": "Old trade lost, new one not begun, and nobody knows how you are really doing. Talk to someone who has retrained and ask how they managed."
+          "en": "Old trade lost, new one not begun, and nobody knows how you are really doing. Talk to someone who has retrained and ask how they managed.",
+          "pt": "O ofício antigo se perdeu, o novo não começou, e ninguém sabe como você está de verdade. Converse com alguém que se requalificou e pergunte como fez."
         }
       },
       "jungian": {
-        "en": "Vocation, in Jung's sense, is the call of the Self to a particular work. When an old craft dies, the call can be heard again more clearly. The gift is work that fits who you are now. The shadow is resentment at being made to start over, which blocks learning."
+        "en": "Vocation, in Jung's sense, is the call of the Self to a particular work. When an old craft dies, the call can be heard again more clearly. The gift is work that fits who you are now. The shadow is resentment at being made to start over, which blocks learning.",
+        "pt": "A vocação, no sentido de Jung, é o chamado do Self para um trabalho específico. Quando um ofício antigo morre, o chamado pode ser ouvido de novo com mais clareza. O dom é um trabalho que combina com quem você é agora. A sombra é o ressentimento por ter de recomeçar, que bloqueia o aprendizado."
       }
     },
     {
       "first": "pents03",
       "second": "m13",
       "title": {
-        "en": "Work that has to end"
+        "en": "Work that has to end",
+        "pt": "Um trabalho que precisa terminar"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "The project is finished",
           "Team disbanded",
           "The craft transformed"
+        ],
+        "pt": [
+          "A colaboração se encerra",
+          "O projeto está concluído",
+          "A equipe se desfaz",
+          "O ofício transformado"
         ]
       },
       "summary": {
-        "en": "A long project with a good team has filled your days: a building, a book, a festival, a start-up. It went well, and now it ends: the final handover, the team scattering to other jobs. You feel the loss of the shared craft and the daily rhythm, and you know your work will take a new form from here."
+        "en": "A long project with a good team has filled your days: a building, a book, a festival, a start-up. It went well, and now it ends: the final handover, the team scattering to other jobs. You feel the loss of the shared craft and the daily rhythm, and you know your work will take a new form from here.",
+        "pt": "Um projeto longo com uma boa equipe encheu os seus dias: uma obra, um livro, um festival, uma startup. Deu certo, e agora termina: a entrega final, a equipe se espalhando por outros empregos. Você sente a perda do ofício compartilhado e do ritmo diário, e sabe que daqui em diante o seu trabalho vai ganhar outra forma."
       },
       "negative": {
-        "en": "No team will match the old one, and that becomes a reason to refuse new collaborators. The skills you built need new settings to grow."
+        "en": "No team will match the old one, and that becomes a reason to refuse new collaborators. The skills you built need new settings to grow.",
+        "pt": "Nenhuma equipe vai se igualar à antiga, e isso vira motivo para recusar novos colaboradores. As habilidades que você construiu precisam de cenários novos para crescer."
       },
       "advice": {
-        "en": "Mark the end of the project with the team. Then write down the skills you want to take into the next one."
+        "en": "Mark the end of the project with the team. Then write down the skills you want to take into the next one.",
+        "pt": "Marque o fim do projeto com a equipe. Depois escreva as habilidades que você quer levar para o próximo."
       },
       "reversed": {
         "first": {
-          "en": "The collaboration was already fraying, and the ending is a relief. Leave with gratitude rather than bitterness."
+          "en": "The collaboration was already fraying, and the ending is a relief. Leave with gratitude rather than bitterness.",
+          "pt": "A colaboração vinha se desfiando, e o ponto final chega como alívio. Saia com gratidão, e não com amargura."
         },
         "second": {
-          "en": "The project is finished, but you will not let it end. You keep tinkering; hand it over and move on."
+          "en": "The project is finished, but you will not let it end. You keep tinkering; hand it over and move on.",
+          "pt": "O projeto está concluído, mas você não deixa que ele acabe. Você continua mexendo; entregue e siga adiante."
         },
         "both": {
-          "en": "The project fizzles rather than ends, and you drift between jobs. Reach out to one former teammate and ask how they are getting on."
+          "en": "The project fizzles rather than ends, and you drift between jobs. Reach out to one former teammate and ask how they are getting on.",
+          "pt": "O projeto se apaga em vez de terminar, e você vai à deriva entre trabalhos. Procure um antigo colega de equipe e pergunte como ele está."
         }
       },
       "jungian": {
-        "en": "Shared work creates a collective identity, a group persona that each member wears. When the project ends, each person has to find their own place again, and on the last day they miss the team more than the task. Mature craft is the lasting part. The loss of the group self is felt as emptiness, and the risk is chasing any team that will have you."
+        "en": "Shared work creates a collective identity, a group persona that each member wears. When the project ends, each person has to find their own place again, and on the last day they miss the team more than the task. Mature craft is the lasting part. The loss of the group self is felt as emptiness, and the risk is chasing any team that will have you.",
+        "pt": "O trabalho compartilhado cria uma identidade coletiva, uma persona de grupo que cada membro veste. Quando o projeto termina, cada pessoa precisa reencontrar o seu lugar, e no último dia sente mais falta da equipe do que da tarefa. A parte que dura é um ofício maduro. A perda do eu do grupo é sentida como vazio, e o risco é correr atrás de qualquer equipe que aceite você."
       }
     }
   ]

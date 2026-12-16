@@ -10,7 +10,8 @@
       "first": "m10",
       "second": "wands14",
       "title": {
-        "en": "Luck meets the leader"
+        "en": "Luck meets the leader",
+        "pt": "O destino aposta em quem lidera"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Chance meeting will",
           "The right moment to lead",
           "Fate backing the plan"
+        ],
+        "pt": [
+          "Um momento que premia a ação",
+          "O acaso encontra a vontade",
+          "A hora certa de liderar",
+          "O destino apoia o plano"
         ]
       },
       "summary": {
-        "en": "A sudden turn brings a chance to lead: a founder steps down and asks you to take over, or a client trusts you with the biggest project of your career. Fortune favours your drive and your sense of direction. You step into the role with confidence and use the momentum to build something that lasts."
+        "en": "A sudden turn brings a chance to lead: a founder steps down and asks you to take over, or a client trusts you with the biggest project of your career. Fortune favours your drive and your sense of direction. You step into the role with confidence and use the momentum to build something that lasts.",
+        "pt": "Uma virada súbita traz a chance de liderar: um fundador se afasta e pede que você assuma, ou um cliente confia a você o maior projeto da sua carreira. A sorte favorece o seu impulso e o seu senso de direção. Você entra no papel com confiança e usa o embalo para construir algo que dure."
       },
       "negative": {
-        "en": "Success feels easy, so you mistake luck for skill. Impatience makes you rush the next step before the ground is steady, or push your will on people who are still adjusting."
+        "en": "Success feels easy, so you mistake luck for skill. Impatience makes you rush the next step before the ground is steady, or push your will on people who are still adjusting.",
+        "pt": "O sucesso parece fácil, e você confunde sorte com talento. A impaciência faz você apressar o próximo passo antes de o chão firmar, ou impor a sua vontade a quem ainda está se ajustando."
       },
       "advice": {
-        "en": "Take the lead while the wind is at your back. Make the call, sign the contract, or start the conversation, but keep an eye on the details so the win holds."
+        "en": "Take the lead while the wind is at your back. Make the call, sign the contract, or start the conversation, but keep an eye on the details so the win holds.",
+        "pt": "Assuma a liderança enquanto o momento ajuda. Faça a ligação, assine o contrato ou comece a conversa, mas fique de olho nos detalhes para que a vitória se sustente."
       },
       "reversed": {
         "first": {
-          "en": "Luck is slow or blocked, and your will has nowhere to go. Wait for the shift to settle before you commit your time and money to the new direction."
+          "en": "Luck is slow or blocked, and your will has nowhere to go. Wait for the shift to settle before you commit your time and money to the new direction.",
+          "pt": "A sorte anda lenta ou travada, e a sua vontade não tem para onde ir. Espere a mudança assentar antes de investir tempo e dinheiro na direção nova."
         },
         "second": {
-          "en": "You are ready to act, but luck has shifted against you. Things feel stalled or frustrating; do not force the door open while fortune runs the other way."
+          "en": "You are ready to act, but luck has shifted against you. Things feel stalled or frustrating; do not force the door open while fortune runs the other way.",
+          "pt": "A disposição para agir existe, mas a sorte virou contra você. As coisas parecem travadas ou frustrantes; não force a porta enquanto a sorte corre para o outro lado."
         },
         "both": {
-          "en": "The change and the lead role both hold back, and your impatience makes the wait worse. Use the time to sharpen your plan, and step forward when the post is really offered."
+          "en": "The change and the lead role both hold back, and your impatience makes the wait worse. Use the time to sharpen your plan, and step forward when the post is really offered.",
+          "pt": "A mudança e o papel de liderança ficam em suspenso, e a impaciência piora a espera. Use o tempo para afiar o plano e dê um passo à frente quando o posto for oferecido de verdade."
         }
       },
       "jungian": {
-        "en": "When fortune hands a strong will the leadership it wanted, the danger Jung called inflation is close: the ego swelling to fill a role that luck provided. The gift is a leader who builds with real authority. The safeguard is remembering that the timing was a gift, and leading for the project rather than for yourself."
+        "en": "When fortune hands a strong will the leadership it wanted, the danger Jung called inflation is close: the ego swelling to fill a role that luck provided. The gift is a leader who builds with real authority. The safeguard is remembering that the timing was a gift, and leading for the project rather than for yourself.",
+        "pt": "Quando a sorte entrega a uma vontade forte a liderança que ela queria, fica perto o perigo que Jung chamava de inflação: o ego inchando para ocupar um papel que a sorte forneceu. O dom é alguém que lidera e constrói com autoridade real. A proteção é lembrar que o momento foi um presente e liderar pelo projeto, não por si."
       }
     },
     {
       "first": "wands14",
       "second": "m10",
       "title": {
-        "en": "A leader's call starts the cycle"
+        "en": "A leader's call starts the cycle",
+        "pt": "A decisão de quem lidera abre um ciclo"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Boldness breaking the cycle",
           "Taking charge of the turn",
           "Circumstances bending to will"
+        ],
+        "pt": [
+          "Uma ação que muda o destino",
+          "A ousadia rompe o padrão",
+          "Assumir o comando da virada",
+          "As circunstâncias se dobram à vontade"
         ]
       },
       "summary": {
-        "en": "You have built something with your own drive: a firm, a team, a reputation for getting things done. From that position you make a bold call, expanding abroad or backing a risky new product, and the wider world starts to shift around it. A long-held vision, acted on with authority, sets a new cycle moving."
+        "en": "You have built something with your own drive: a firm, a team, a reputation for getting things done. From that position you make a bold call, expanding abroad or backing a risky new product, and the wider world starts to shift around it. A long-held vision, acted on with authority, sets a new cycle moving.",
+        "pt": "Você construiu algo com o próprio impulso: uma empresa, uma equipe, a fama de fazer as coisas acontecerem. Dessa posição você toma uma decisão ousada, expandir para o exterior ou apostar num produto novo e arriscado, e o mundo ao redor começa a se mexer. Uma visão antiga, posta em prática com autoridade, põe um ciclo novo em movimento."
       },
       "negative": {
-        "en": "Trying to bend events to your will and ignoring their timing. Others feel steamrolled, and circumstances that were not ready push back."
+        "en": "Trying to bend events to your will and ignoring their timing. Others feel steamrolled, and circumstances that were not ready push back.",
+        "pt": "Tentar dobrar os acontecimentos à sua vontade e ignorar o tempo deles. Os outros se sentem atropelados, e as circunstâncias que não estavam maduras reagem."
       },
       "advice": {
-        "en": "Make your move with clear eyes. Do not wait for perfect conditions; start with what you have, and listen to the people who will carry the change with you."
+        "en": "Make your move with clear eyes. Do not wait for perfect conditions; start with what you have, and listen to the people who will carry the change with you.",
+        "pt": "Faça o seu movimento de olhos abertos. Não espere condições perfeitas; comece com o que tem e escute as pessoas que vão carregar a mudança com você."
       },
       "reversed": {
         "first": {
-          "en": "Your will is turned inward or misdirected. You want to lead, but you are not sure where, so you hesitate or act impulsively without a clear goal. Clarify what you truly want before you start moving."
+          "en": "Your will is turned inward or misdirected. You want to lead, but you are not sure where, so you hesitate or act impulsively without a clear goal. Clarify what you truly want before you start moving.",
+          "pt": "A sua vontade está voltada para dentro ou mal direcionada. Você quer liderar, mas não sabe bem para onde, então hesita ou age por impulso sem meta clara. Esclareça o que você quer de verdade antes de se mexer."
         },
         "second": {
-          "en": "You take action, but the result is a surprise or a shift you did not plan. The cycle turns in an unexpected way; stay flexible and adapt your plan to the new reality."
+          "en": "You take action, but the result is a surprise or a shift you did not plan. The cycle turns in an unexpected way; stay flexible and adapt your plan to the new reality.",
+          "pt": "Você age, mas o resultado é uma surpresa ou uma mudança que você não planejou. O ciclo gira de um jeito inesperado; mantenha a flexibilidade e ajuste o plano à nova realidade."
         },
         "both": {
-          "en": "The will is blocked and nothing moves; you push without seeing the bigger picture. Step back, ask for one honest opinion, and look for the pattern before you move again."
+          "en": "The will is blocked and nothing moves; you push without seeing the bigger picture. Step back, ask for one honest opinion, and look for the pattern before you move again.",
+          "pt": "A vontade está bloqueada e nada se mexe; você empurra sem ver o quadro maior. Dê um passo atrás, peça uma opinião honesta e procure o padrão antes de se mexer de novo."
         }
       },
       "jungian": {
-        "en": "Earned authority carries the senex at its best, the archetype of the ruler who builds structures meant to last. When fortune moves, it tests whether that ruler can bend. The gift is leadership that steers change instead of fearing it. The shadow is the tyrant, fighting a losing battle against time and blaming everyone else for the tide."
+        "en": "Earned authority carries the senex at its best, the archetype of the ruler who builds structures meant to last. When fortune moves, it tests whether that ruler can bend. The gift is leadership that steers change instead of fearing it. The shadow is the tyrant, fighting a losing battle against time and blaming everyone else for the tide.",
+        "pt": "Uma autoridade conquistada traz o senex no seu melhor, o arquétipo do governante que constrói estruturas feitas para durar. Quando a sorte se move, ela testa se esse governante sabe se dobrar. O dom é uma liderança que conduz a mudança em vez de temê-la. A sombra é o tirano, travando uma batalha perdida contra o tempo e culpando todo mundo pela maré."
       }
     }
   ]

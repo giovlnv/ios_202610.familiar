@@ -10,7 +10,8 @@
       "first": "m04",
       "second": "pents08",
       "title": {
-        "en": "Rules that become daily practice"
+        "en": "Rules that become daily practice",
+        "pt": "Regras que viram prática diária"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A timetable for learning",
           "Discipline turned into skill",
           "Order, piece by piece"
+        ],
+        "pt": [
+          "Comando de si na bancada",
+          "Um cronograma para aprender",
+          "Disciplina que vira habilidade",
+          "Ordem, peça por peça"
         ]
       },
       "summary": {
-        "en": "You decide to take yourself in hand and set firm terms: three evenings of study a week, no excuses, a clear goal. The rule now turns into patient practice. You work through the accountancy modules one by one, wire practice boards in the garage, or rewrite the same chapter until it is right."
+        "en": "You decide to take yourself in hand and set firm terms: three evenings of study a week, no excuses, a clear goal. The rule now turns into patient practice. You work through the accountancy modules one by one, wire practice boards in the garage, or rewrite the same chapter until it is right.",
+        "pt": "Você decide tomar as rédeas de si e define condições firmes: três noites de estudo por semana, sem desculpas, um objetivo claro. Agora a regra vira prática paciente. Você avança pelos módulos de contabilidade um a um, monta circuitos de treino na garagem ou reescreve o mesmo capítulo até ficar certo."
       },
       "negative": {
-        "en": "Self-command can make the work joyless. When every hour is measured against a target, you stop learning from curiosity and start grinding to prove a point."
+        "en": "Self-command can make the work joyless. When every hour is measured against a target, you stop learning from curiosity and start grinding to prove a point.",
+        "pt": "O comando de si tira a alegria do trabalho. Quando cada hora é medida contra uma meta, você para de aprender por curiosidade e começa a ralar só para provar alguma coisa."
       },
       "advice": {
-        "en": "Keep the schedule, but end each session by noting one thing you enjoyed or understood better. Let that, not only the target, keep you going."
+        "en": "Keep the schedule, but end each session by noting one thing you enjoyed or understood better. Let that, not only the target, keep you going.",
+        "pt": "Mantenha o cronograma, mas termine cada sessão anotando uma coisa de que gostou ou que entendeu melhor. Deixe que isso, ao lado da meta, mantenha você em movimento."
       },
       "reversed": {
         "first": {
-          "en": "The discipline you set was too harsh or borrowed from someone else's expectations, so practice feels like punishment. Rewrite the rules so they fit your life."
+          "en": "The discipline you set was too harsh or borrowed from someone else's expectations, so practice feels like punishment. Rewrite the rules so they fit your life.",
+          "pt": "A disciplina que você definiu era dura demais ou emprestada das expectativas de outra pessoa, então a prática parece castigo. Reescreva as regras para que caibam na sua vida."
         },
         "second": {
-          "en": "The structure is there, but the practice stalls into routine without care or imagination. Change one thing about how you work, the place, the tools or the order."
+          "en": "The structure is there, but the practice stalls into routine without care or imagination. Change one thing about how you work, the place, the tools or the order.",
+          "pt": "A estrutura existe, mas a prática emperra numa rotina sem cuidado nem imaginação. Mude uma coisa no seu jeito de trabalhar: o lugar, as ferramentas ou a ordem."
         },
         "both": {
-          "en": "The plan is loose and the work half-hearted, and progress has stopped. Commit to fifteen focused minutes a day for a week; a small kept promise restores both."
+          "en": "The plan is loose and the work half-hearted, and progress has stopped. Commit to fifteen focused minutes a day for a week; a small kept promise restores both.",
+          "pt": "O plano está frouxo e o trabalho sai feito pela metade, e o progresso parou. Comprometa-se com quinze minutos de foco por dia durante uma semana; uma pequena promessa cumprida restaura as duas coisas."
         }
       },
       "jungian": {
-        "en": "Jung thought the drive in us can be channelled, through ritual and repeated work, away from raw impulse and into culture and skill. Firm self-rule is the channel here, and daily practice is the water running through it. The gift is mastery built slowly and owned fully. The shadow is ambition that has forgotten the love of the work and only counts results."
+        "en": "Jung thought the drive in us can be channelled, through ritual and repeated work, away from raw impulse and into culture and skill. Firm self-rule is the channel here, and daily practice is the water running through it. The gift is mastery built slowly and owned fully. The shadow is ambition that has forgotten the love of the work and only counts results.",
+        "pt": "Jung pensava que o impulso em nós pode ser canalizado, por meio do ritual e do trabalho repetido, para longe do instinto cru e na direção da cultura e da habilidade. O comando firme de si é o canal aqui, e a prática diária é a água que corre por ele. O dom é uma maestria construída devagar e possuída por inteiro. A sombra é a ambição que esqueceu o amor pelo trabalho e só conta resultados."
       }
     },
     {
       "first": "pents08",
       "second": "m04",
       "title": {
-        "en": "Craft that earns authority"
+        "en": "Craft that earns authority",
+        "pt": "O ofício conquista autoridade"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Setting your own standards",
           "The expert takes the chair",
           "From practice to precedent"
+        ],
+        "pt": [
+          "Maestria que vira autoridade",
+          "Definir os próprios padrões",
+          "O saber assume a cadeira",
+          "Da prática ao precedente"
         ]
       },
       "summary": {
-        "en": "You have put in years of careful, repetitive work: the bookkeeping, the joinery, the lab protocols nobody else had patience for. That craft now gives you standing. You are asked to write the department's procedures, sit on the exam board, or set the prices and standards for your own workshop."
+        "en": "You have put in years of careful, repetitive work: the bookkeeping, the joinery, the lab protocols nobody else had patience for. That craft now gives you standing. You are asked to write the department's procedures, sit on the exam board, or set the prices and standards for your own workshop.",
+        "pt": "Você dedicou anos a um trabalho cuidadoso e repetitivo: a contabilidade, a marcenaria, os protocolos de laboratório para os quais ninguém mais tinha paciência. Esse ofício agora lhe dá posição. Pedem que você escreva os procedimentos do departamento, integre a banca examinadora ou defina os preços e os padrões da sua própria oficina."
       },
       "negative": {
-        "en": "Expertise can harden into rigid rules. You insist things are done exactly your way and dismiss newer methods because they were not the ones you mastered."
+        "en": "Expertise can harden into rigid rules. You insist things are done exactly your way and dismiss newer methods because they were not the ones you mastered.",
+        "pt": "O saber endurece em regras rígidas. Você insiste que tudo seja feito exatamente do seu jeito e descarta métodos mais novos porque não foram os que você dominou."
       },
       "advice": {
-        "en": "Write down the standards that really matter in your work and explain the reasons behind each. Leave room for others to find their own way to them."
+        "en": "Write down the standards that really matter in your work and explain the reasons behind each. Leave room for others to find their own way to them.",
+        "pt": "Escreva os padrões que realmente importam no seu trabalho e explique o motivo de cada um. Deixe espaço para que os outros encontrem o próprio caminho até eles."
       },
       "reversed": {
         "first": {
-          "en": "Your craft has become routine without heart, and authority built on it feels empty. Rediscover what you loved about the work before you take on the title."
+          "en": "Your craft has become routine without heart, and authority built on it feels empty. Rediscover what you loved about the work before you take on the title.",
+          "pt": "O seu ofício virou rotina sem coração, e uma autoridade construída sobre ele parece vazia. Redescubra o que você amava no trabalho antes de assumir o título."
         },
         "second": {
-          "en": "Your work is excellent, but you shy away from the authority it has earned. Others make the rules badly while you keep quiet; speak up at the next meeting."
+          "en": "Your work is excellent, but you shy away from the authority it has earned. Others make the rules badly while you keep quiet; speak up at the next meeting.",
+          "pt": "O seu trabalho é excelente, mas você foge da autoridade que ele conquistou. Outras pessoas criam regras ruins enquanto você fica em silêncio; fale na próxima reunião."
         },
         "both": {
-          "en": "The skills have gone rusty and nobody listens, so you doubt both your craft and your voice. Do one piece of work to your best standard; quality speaks before titles do."
+          "en": "The skills have gone rusty and nobody listens, so you doubt both your craft and your voice. Do one piece of work to your best standard; quality speaks before titles do.",
+          "pt": "As habilidades enferrujaram e ninguém escuta, então você duvida do seu ofício e da sua voz. Faça um trabalho no seu melhor padrão; a qualidade fala antes dos títulos."
         }
       },
       "jungian": {
-        "en": "Jung's persona is the face we show in a role, and at best it fits the person underneath. A professional standing earned through years of craft is a persona that has grown honestly from the inside. The gift is authority that others trust because it rests on real skill. The shadow is identifying so fully with the expert role that you cannot be a beginner again."
+        "en": "Jung's persona is the face we show in a role, and at best it fits the person underneath. A professional standing earned through years of craft is a persona that has grown honestly from the inside. The gift is authority that others trust because it rests on real skill. The shadow is identifying so fully with the expert role that you cannot be a beginner again.",
+        "pt": "A persona, em Jung, é o rosto que mostramos num papel, e no melhor dos casos ela se ajusta à pessoa que está por baixo. Uma posição profissional conquistada com anos de ofício é uma persona que cresceu com honestidade de dentro para fora. O dom é uma autoridade em que os outros confiam porque se apoia numa habilidade real. A sombra é se identificar tanto com o papel de especialista que você não consegue mais ser iniciante."
       }
     }
   ]

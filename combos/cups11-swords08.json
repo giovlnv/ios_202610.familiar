@@ -10,7 +10,8 @@
       "first": "cups11",
       "second": "swords08",
       "title": {
-        "en": "A song you won't let out"
+        "en": "A song you won't let out",
+        "pt": "Uma canção que você não deixa sair"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Signing up",
           "Talking yourself out",
           "One song away from freedom"
+        ],
+        "pt": [
+          "Um desejo secreto de cantar",
+          "Pôr o nome na lista",
+          "Convencer-se a desistir",
+          "A uma canção da liberdade"
         ]
       },
       "summary": {
-        "en": "All year you have sung in the car and the shower, imagining a small stage and a room of strangers listening. You finally put your name down for an open-mic night at a bar near work, and as the date approaches you build a cage of reasons: your voice is untrained, colleagues might come, you would forget the words. The night before, you write a message cancelling."
+        "en": "All year you have sung in the car and the shower, imagining a small stage and a room of strangers listening. You finally put your name down for an open-mic night at a bar near work, and as the date approaches you build a cage of reasons: your voice is untrained, colleagues might come, you would forget the words. The night before, you write a message cancelling.",
+        "pt": "O ano inteiro você cantou no carro e no chuveiro, imaginando um palco pequeno e uma sala de estranhos ouvindo. Enfim põe o nome na lista de uma noite de microfone aberto num bar perto do trabalho, e conforme a data se aproxima constrói uma gaiola de motivos: a voz não tem técnica, colegas podem aparecer, a letra pode sumir da cabeça. Na véspera, você escreve uma mensagem cancelando."
       },
       "negative": {
-        "en": "Every time you talk yourself out of the wish, the reasons get more convincing and the next attempt harder, until you believe the cage is real."
+        "en": "Every time you talk yourself out of the wish, the reasons get more convincing and the next attempt harder, until you believe the cage is real.",
+        "pt": "Cada vez que você se convence a desistir do desejo, os motivos ficam mais convincentes e a próxima tentativa mais difícil, até você acreditar que a gaiola é real."
       },
       "advice": {
-        "en": "Do not send the cancellation; go and sing one song, even badly, and leave straight afterwards if you need to."
+        "en": "Do not send the cancellation; go and sing one song, even badly, and leave straight afterwards if you need to.",
+        "pt": "Não mande o cancelamento; vá e cante uma canção, mesmo que mal, e saia logo depois se precisar."
       },
       "reversed": {
         "first": {
-          "en": "The wish to sing came in a rush after a good evening and was never fully yours, so the fear is partly relief. Ask yourself, sober and on a weekday, whether you still want the stage."
+          "en": "The wish to sing came in a rush after a good evening and was never fully yours, so the fear is partly relief. Ask yourself, sober and on a weekday, whether you still want the stage.",
+          "pt": "A vontade de cantar veio num jorro depois de uma noite boa e nunca foi de todo sua, então o medo é em parte alívio. Pergunte-se, com a cabeça fria e num dia de semana, se ainda quer o palco."
         },
         "second": {
-          "en": "You go and sing, but tell yourself it was terrible before anyone has said a word, and refuse to go back. Ask one person who was there what they actually heard, and believe their answer."
+          "en": "You go and sing, but tell yourself it was terrible before anyone has said a word, and refuse to go back. Ask one person who was there what they actually heard, and believe their answer.",
+          "pt": "Você vai e canta, mas decide que foi horrível antes que alguém diga uma palavra e se recusa a voltar. Pergunte a uma pessoa que estava lá o que ela de fato ouviu e acredite na resposta."
         },
         "both": {
-          "en": "You neither cancel nor go; you simply do not turn up, and tell no one. Sing the song you chose to one friend in your kitchen; a small audience breaks the spell better than a big one."
+          "en": "You neither cancel nor go; you simply do not turn up, and tell no one. Sing the song you chose to one friend in your kitchen; a small audience breaks the spell better than a big one.",
+          "pt": "Você não cancela nem vai; simplesmente não aparece e não conta a ninguém. Cante a canção escolhida para uma amiga na sua cozinha; uma plateia pequena quebra o encanto melhor do que uma grande."
         }
       },
       "jungian": {
-        "en": "The voice that lists reasons not to sing belongs to a complex, a cluster of old shame (a teacher's remark, a family joke) that acts as if it were your own judgement. It speaks most loudly just before you act. Naming it as an old hurt rather than as the truth lets you walk past it and find out what your voice is really like."
+        "en": "The voice that lists reasons not to sing belongs to a complex, a cluster of old shame (a teacher's remark, a family joke) that acts as if it were your own judgement. It speaks most loudly just before you act. Naming it as an old hurt rather than as the truth lets you walk past it and find out what your voice is really like.",
+        "pt": "A voz que enumera motivos para não cantar pertence a um complexo, um aglomerado de vergonha antiga (o comentário de um professor, uma piada de família) que age como se fosse o seu próprio julgamento. Ele fala mais alto logo antes de você agir. Dar a ele o nome de mágoa antiga, e não de verdade, permite passar por ele e descobrir como a sua voz é de fato."
       }
     },
     {
       "first": "swords08",
       "second": "cups11",
       "title": {
-        "en": "The letter you dared to open"
+        "en": "The letter you dared to open",
+        "pt": "A carta que você ousou abrir"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Unopened envelopes",
           "Surprising news",
           "A way out appears"
+        ],
+        "pt": [
+          "Uma dívida evitada",
+          "Envelopes fechados",
+          "Uma notícia surpreendente",
+          "Uma saída aparece"
         ]
       },
       "summary": {
-        "en": "For months a pile of letters from your bank has sat unopened on the hall shelf, and the debt has grown into a story of total helplessness in your mind. One Sunday, almost by accident, you open the newest one. Inside is an offer of a payment plan with a frozen interest rate and a phone number to call, kinder news than anything you had imagined."
+        "en": "For months a pile of letters from your bank has sat unopened on the hall shelf, and the debt has grown into a story of total helplessness in your mind. One Sunday, almost by accident, you open the newest one. Inside is an offer of a payment plan with a frozen interest rate and a phone number to call, kinder news than anything you had imagined.",
+        "pt": "Há meses uma pilha de cartas do banco está fechada na prateleira da entrada, e a dívida cresceu na sua cabeça até virar uma história de impotência total. Num domingo, quase por acaso, você abre a mais recente. Dentro, há uma proposta de parcelamento com juros congelados e um telefone para ligar, uma notícia mais gentil do que qualquer coisa que você tinha imaginado."
       },
       "negative": {
-        "en": "Relief can make you swing from despair to carelessness, agreeing to the plan without reading it and then avoiding the next letters as you did before."
+        "en": "Relief can make you swing from despair to carelessness, agreeing to the plan without reading it and then avoiding the next letters as you did before.",
+        "pt": "O alívio pode fazer você pular do desespero para o descuido, aceitando o plano sem ler e depois evitando as próximas cartas como antes."
       },
       "advice": {
-        "en": "Open every other letter in the pile today, write down the totals, and ring the number on Monday morning with the list in front of you."
+        "en": "Open every other letter in the pile today, write down the totals, and ring the number on Monday morning with the list in front of you.",
+        "pt": "Abra hoje todas as outras cartas da pilha, anote os totais e ligue para o número na segunda de manhã com a lista na sua frente."
       },
       "reversed": {
         "first": {
-          "en": "The helplessness was real, but some of it was a way of not looking at spending you still enjoy. Make an honest list of what goes out each month before you agree to anything."
+          "en": "The helplessness was real, but some of it was a way of not looking at spending you still enjoy. Make an honest list of what goes out each month before you agree to anything.",
+          "pt": "A impotência era real, mas parte dela era um jeito de não olhar para gastos de que você ainda gosta. Faça uma lista honesta do que sai todo mês antes de aceitar qualquer coisa."
         },
         "second": {
-          "en": "The good news feels too good, and you suspect a trick, so the letter goes back on the pile. Ring a free debt advice service to check it; an outside voice can confirm what is real."
+          "en": "The good news feels too good, and you suspect a trick, so the letter goes back on the pile. Ring a free debt advice service to check it; an outside voice can confirm what is real.",
+          "pt": "A boa notícia parece boa demais, você desconfia de um golpe e a carta volta para a pilha. Ligue para um serviço gratuito de orientação sobre dívidas para conferir; uma voz de fora pode confirmar o que é real."
         },
         "both": {
-          "en": "The pile stays unopened and the dread stays vague. Ask a friend to sit with you while you open just the first envelope; company makes the first envelope far easier than courage alone."
+          "en": "The pile stays unopened and the dread stays vague. Ask a friend to sit with you while you open just the first envelope; company makes the first envelope far easier than courage alone.",
+          "pt": "A pilha continua fechada e o pavor continua vago. Peça a uma amiga que fique ao seu lado enquanto você abre só o primeiro envelope; companhia torna o primeiro envelope muito mais fácil do que a coragem sozinha."
         }
       },
       "jungian": {
-        "en": "Debt that grows in the imagination is often avoided by someone whose strongest functions are feeling and intuition, while sensation, the plain facts of numbers and dates, is the inferior function they neglect. The unopened letters hold exactly what that weak side needs. Facing the figures one by one is uncomfortable, but it is also where the way out appears."
+        "en": "Debt that grows in the imagination is often avoided by someone whose strongest functions are feeling and intuition, while sensation, the plain facts of numbers and dates, is the inferior function they neglect. The unopened letters hold exactly what that weak side needs. Facing the figures one by one is uncomfortable, but it is also where the way out appears.",
+        "pt": "Uma dívida que cresce na imaginação costuma ser evitada por quem tem sentimento e intuição como funções mais fortes, enquanto a sensação, os fatos simples de números e datas, é a função inferior deixada de lado. As cartas fechadas guardam exatamente aquilo de que esse lado fraco precisa. Encarar os números um a um é desconfortável, mas é também onde a saída aparece."
       }
     }
   ]

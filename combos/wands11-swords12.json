@@ -10,7 +10,8 @@
       "first": "wands11",
       "second": "swords12",
       "title": {
-        "en": "Petition turned crusade"
+        "en": "Petition turned crusade",
+        "pt": "Do abaixo-assinado à cruzada"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Iolanthe on the council",
           "Late-night emails",
           "Allies lost"
+        ],
+        "pt": [
+          "Salvar a piscina do bairro",
+          "Iolanthe na câmara",
+          "E-mails tarde da noite",
+          "Apoio perdido"
         ]
       },
       "summary": {
-        "en": "You start a petition to save the local swimming pool from closure, and the early enthusiasm is infectious, with two thousand signatures in a fortnight. Then you charge at the council, sending Iolanthe, the councillor, furious emails at midnight and calling her a liar at a public meeting. The cause is good, but the allies you need start to keep their distance."
+        "en": "You start a petition to save the local swimming pool from closure, and the early enthusiasm is infectious, with two thousand signatures in a fortnight. Then you charge at the council, sending Iolanthe, the councillor, furious emails at midnight and calling her a liar at a public meeting. The cause is good, but the allies you need start to keep their distance.",
+        "pt": "Você começa um abaixo-assinado para salvar do fechamento a piscina pública do bairro, e o entusiasmo do começo contagia: duas mil assinaturas em quinze dias. Aí você parte para cima da câmara municipal, mandando e-mails furiosos à meia-noite para Iolanthe, a vereadora, e chamando-a de mentirosa numa audiência pública. A causa é boa, mas as pessoas aliadas de que você precisa começam a manter distância."
       },
       "negative": {
-        "en": "The cause can turn into a war, so every setback becomes a betrayal and every councillor an enemy. People who agree with you will stop helping if you make it about winning."
+        "en": "The cause can turn into a war, so every setback becomes a betrayal and every councillor an enemy. People who agree with you will stop helping if you make it about winning.",
+        "pt": "A causa pode virar uma guerra, e cada revés vira traição e a câmara inteira vira inimiga. Quem concorda com você vai parar de ajudar se a questão passar a ser vencer."
       },
       "advice": {
-        "en": "Ask Iolanthe for a meeting and bring one practical proposal. Let someone calmer present the petition at the next council session."
+        "en": "Ask Iolanthe for a meeting and bring one practical proposal. Let someone calmer present the petition at the next council session.",
+        "pt": "Peça uma reunião a Iolanthe e leve uma proposta prática. Deixe alguém de cabeça mais fria apresentar o abaixo-assinado na próxima sessão da câmara."
       },
       "reversed": {
         "first": {
-          "en": "The petition started late, after the closure date was already set, and the rush to catch up feeds the fury. Check the real timetable with the council before the next email."
+          "en": "The petition started late, after the closure date was already set, and the rush to catch up feeds the fury. Check the real timetable with the council before the next email.",
+          "pt": "O abaixo-assinado começou tarde, quando a data do fechamento já estava marcada, e a correria para recuperar o tempo alimenta a fúria. Confira o calendário real com a câmara antes do próximo e-mail."
         },
         "second": {
-          "en": "The crusade stalls: you lose heart after one bad meeting and the petition goes quiet. Hand it to someone with fresh drive and stay on as a helper."
+          "en": "The crusade stalls: you lose heart after one bad meeting and the petition goes quiet. Hand it to someone with fresh drive and stay on as a helper.",
+          "pt": "A cruzada empaca: você desanima depois de uma reunião ruim e o abaixo-assinado silencia. Passe a causa para alguém com fôlego novo e continue por perto ajudando."
         },
         "both": {
-          "en": "The petition is abandoned and the anger stays. Write a calm letter to the local paper about what the pool means to the town, and leave it there."
+          "en": "The petition is abandoned and the anger stays. Write a calm letter to the local paper about what the pool means to the town, and leave it there.",
+          "pt": "O abaixo-assinado é abandonado e a raiva fica. Escreva uma carta calma ao jornal local sobre o que a piscina significa para a cidade, e pare por aí."
         }
       },
       "jungian": {
-        "en": "Possession by an archetype happens when a pattern like the righteous warrior takes over and the ordinary person disappears behind it. At the start you were a resident who cared about a pool; by the public meeting, the warrior was speaking. Stepping back into your own voice, persistent but not furious, makes you far more effective."
+        "en": "Possession by an archetype happens when a pattern like the righteous warrior takes over and the ordinary person disappears behind it. At the start you were a resident who cared about a pool; by the public meeting, the warrior was speaking. Stepping back into your own voice, persistent but not furious, makes you far more effective.",
+        "pt": "A possessão por um arquétipo acontece quando um padrão como o do guerreiro justiceiro toma conta e a pessoa comum some por trás dele. No começo, você era alguém do bairro que se importava com uma piscina; na audiência pública, quem falava era o guerreiro. Voltar à sua própria voz, persistente mas sem fúria, dá muito mais resultado."
       }
     },
     {
       "first": "swords12",
       "second": "wands11",
       "title": {
-        "en": "The charger becomes a student"
+        "en": "The charger becomes a student",
+        "pt": "Quem avança vira aprendiz"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Clashing with colleagues",
           "Joaquim asks for mentoring",
           "Learning by teaching"
+        ],
+        "pt": [
+          "Lutar muito por uma promoção",
+          "Atritos com colegas",
+          "Joaquim pede mentoria",
+          "Aprender ensinando"
         ]
       },
       "summary": {
-        "en": "You have spent a year pushing hard for promotion, challenging every decision in meetings and racing ahead of your team. Then Joaquim, a junior colleague, asks if you would mentor him. In your first session he asks why you argue with everyone, and for once you have no ready answer."
+        "en": "You have spent a year pushing hard for promotion, challenging every decision in meetings and racing ahead of your team. Then Joaquim, a junior colleague, asks if you would mentor him. In your first session he asks why you argue with everyone, and for once you have no ready answer.",
+        "pt": "Você passou um ano lutando muito por uma promoção, contestando cada decisão nas reuniões e correndo à frente da equipe. Aí Joaquim, um colega júnior, pergunta se você aceitaria fazer uma mentoria com ele. Na primeira sessão ele pergunta por que você discute com todo mundo, e desta vez você não tem uma resposta na ponta da língua."
       },
       "negative": {
-        "en": "Mentoring can become another arena to prove yourself, telling Joaquim how to win rather than listening. You can also take his question as an attack."
+        "en": "Mentoring can become another arena to prove yourself, telling Joaquim how to win rather than listening. You can also take his question as an attack.",
+        "pt": "A mentoria pode virar mais uma arena para provar o seu valor, ensinando Joaquim a vencer em vez de escutar. Você também pode receber a pergunta dele como um ataque."
       },
       "advice": {
-        "en": "In each session with Joaquim, ask more questions than you answer. Keep a note of what you learn from him as well as what you teach."
+        "en": "In each session with Joaquim, ask more questions than you answer. Keep a note of what you learn from him as well as what you teach.",
+        "pt": "Em cada sessão com Joaquim, faça mais perguntas do que dá respostas. Anote o que aprende com ele, além do que ensina."
       },
       "reversed": {
         "first": {
-          "en": "Your drive was already flagging, and you agreed to mentor as a distraction from not getting the promotion. Be honest with yourself about that."
+          "en": "Your drive was already flagging, and you agreed to mentor as a distraction from not getting the promotion. Be honest with yourself about that.",
+          "pt": "O seu ímpeto já vinha perdendo força, e você aceitou a mentoria para se distrair de não ter conseguido a promoção. Admita isso com franqueza."
         },
         "second": {
-          "en": "The new beginning is delayed: you agree to mentor Joaquim but keep cancelling sessions. Put the next three dates in the diary and keep them."
+          "en": "The new beginning is delayed: you agree to mentor Joaquim but keep cancelling sessions. Put the next three dates in the diary and keep them.",
+          "pt": "O recomeço atrasa: você aceita a mentoria de Joaquim, mas vive cancelando as sessões. Marque as próximas três datas na agenda e cumpra."
         },
         "both": {
-          "en": "You stop pushing and stop learning, and the year ends flat. Meet Joaquim for one coffee and simply ask what he wants from work."
+          "en": "You stop pushing and stop learning, and the year ends flat. Meet Joaquim for one coffee and simply ask what he wants from work.",
+          "pt": "Você para de forçar e para de aprender, e o ano termina morno. Tome um café com Joaquim e simplesmente pergunte o que ele quer do trabalho."
         }
       },
       "jungian": {
-        "en": "The hero is the inner figure who sets out to conquer and achieve. Your year of pushing was the hero in full charge. Joaquim's question invites a different stage, where the hero lays down the fight and learns from someone younger, and you find that the next step in your career needs listening more than charging."
+        "en": "The hero is the inner figure who sets out to conquer and achieve. Your year of pushing was the hero in full charge. Joaquim's question invites a different stage, where the hero lays down the fight and learns from someone younger, and you find that the next step in your career needs listening more than charging.",
+        "pt": "O herói é a figura interior que parte para conquistar e realizar. O seu ano de luta foi o herói no comando total. A pergunta de Joaquim abre outra etapa, em que o herói larga a briga e aprende com alguém mais novo, e você descobre que o próximo passo na carreira pede mais escuta do que investida."
       }
     }
   ]

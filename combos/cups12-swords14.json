@@ -10,7 +10,8 @@
       "first": "cups12",
       "second": "swords14",
       "title": {
-        "en": "The dream meets judgement"
+        "en": "The dream meets judgement",
+        "pt": "O café-livraria passa pelo auditor"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A proposal under scrutiny",
           "Romance meets realism",
           "Clarity after enchantment"
+        ],
+        "pt": [
+          "Sentimento testado pela razão",
+          "Uma proposta sob escrutínio",
+          "Romance encontra realismo",
+          "Clareza depois do encanto"
         ]
       },
       "summary": {
-        "en": "You come back from a summer course set on opening a bookshop café, and the idea glows in every conversation. Then you put it in front of someone who never softens a number: your brother-in-law the auditor, or your own sharp late-night self. What survives his questions about rent and margins is worth pursuing; what does not was a way out of a job you are bored of."
+        "en": "You come back from a summer course set on opening a bookshop café, and the idea glows in every conversation. Then you put it in front of someone who never softens a number: your brother-in-law the auditor, or your own sharp late-night self. What survives his questions about rent and margins is worth pursuing; what does not was a way out of a job you are bored of.",
+        "pt": "Você volta de um curso de férias com a ideia fixa de abrir um café-livraria, e a ideia brilha em cada conversa. Aí você a coloca diante de alguém que nunca amacia um número: o seu cunhado auditor, ou a sua própria voz afiada de madrugada. O que sobrevive às perguntas sobre aluguel e margem vale a pena perseguir; o que não sobrevive era uma saída de um emprego que entedia você."
       },
       "negative": {
-        "en": "Harsh judgement can kill something that only needed time. If the auditor's voice, his or your own, dismisses the plan because the first spreadsheet looks thin, you lose a real wish along with the illusions."
+        "en": "Harsh judgement can kill something that only needed time. If the auditor's voice, his or your own, dismisses the plan because the first spreadsheet looks thin, you lose a real wish along with the illusions.",
+        "pt": "Um julgamento duro pode matar algo que só precisava de tempo. Se a voz do auditor, a dele ou a sua, descartar o plano porque a primeira planilha parece magra, você perde um desejo real junto com as ilusões."
       },
       "advice": {
-        "en": "Put the dream on paper and ask it hard questions: what it costs, who it involves, what the first step is. Keep the wish and drop the parts that are only escape."
+        "en": "Put the dream on paper and ask it hard questions: what it costs, who it involves, what the first step is. Keep the wish and drop the parts that are only escape.",
+        "pt": "Ponha o sonho no papel e faça perguntas duras a ele: quanto custa, quem envolve, qual é o primeiro passo. Fique com o desejo e largue as partes que são só fuga."
       },
       "reversed": {
         "first": {
-          "en": "The plan is half escape, and some of it is flattery: a friend who wants your savings for 'our' café, or your own story that any change beats this job. A clear look sees through it; trust that judgement even when it stings."
+          "en": "The plan is half escape, and some of it is flattery: a friend who wants your savings for 'our' café, or your own story that any change beats this job. A clear look sees through it; trust that judgement even when it stings.",
+          "pt": "O plano é metade fuga, e parte dele é bajulação: um amigo de olho nas suas economias para o café 'nosso', ou a sua própria história de que qualquer mudança é melhor que esse emprego. Um olhar claro enxerga através disso; confie nesse julgamento mesmo quando ele arde."
         },
         "second": {
-          "en": "The dream meets someone who uses reason to control rather than to clarify: a partner who mocks every plan, or an inner critic that calls each wish childish. Separate the honest objections from the wish to keep you where you are."
+          "en": "The dream meets someone who uses reason to control rather than to clarify: a partner who mocks every plan, or an inner critic that calls each wish childish. Separate the honest objections from the wish to keep you where you are.",
+          "pt": "O sonho encontra alguém que usa a razão para controlar, e não para esclarecer: um par que debocha de cada plano, ou um crítico interior que chama todo desejo de infantil. Separe as objeções honestas da vontade de manter você onde está."
         },
         "both": {
-          "en": "A dreamy plan is met with cynicism, and you answer with clever arguments for the fantasy. Neither side is honest, so nothing moves. Name one plain fact both are avoiding, such as the savings figure, and start there."
+          "en": "A dreamy plan is met with cynicism, and you answer with clever arguments for the fantasy. Neither side is honest, so nothing moves. Name one plain fact both are avoiding, such as the savings figure, and start there.",
+          "pt": "Um plano sonhador recebe cinismo como resposta, e você rebate com argumentos espertos a favor da fantasia. Nenhum dos lados é honesto, então nada sai do lugar. Dê nome a um fato simples que os dois lados evitam, como o valor das economias, e comece por ele."
         }
       },
       "jungian": {
-        "en": "Of the four functions, the mind's four ways of meeting the world, feeling and thinking are the pair that sit least easily in one person. Here feeling leads with a wish and thinking rules on it. At its best you hold both until a third answer appears, a smaller café or a weekend trial that honours the wish and the numbers. At its worst the inner critic plays tyrant and the dreamer retreats into fantasy."
+        "en": "Of the four functions, the mind's four ways of meeting the world, feeling and thinking are the pair that sit least easily in one person. Here feeling leads with a wish and thinking rules on it. At its best you hold both until a third answer appears, a smaller café or a weekend trial that honours the wish and the numbers. At its worst the inner critic plays tyrant and the dreamer retreats into fantasy.",
+        "pt": "Das quatro funções, os quatro modos de a mente encontrar o mundo, sentimento e pensamento são o par que convive com menos facilidade numa mesma pessoa. Aqui o sentimento abre caminho com um desejo e o pensamento dá o veredito. No melhor caso, você sustenta os dois até surgir uma terceira resposta, um café menor ou um teste de fim de semana que respeite o desejo e os números. No pior, o crítico interior banca o tirano e quem sonha se refugia na fantasia."
       }
     },
     {
       "first": "swords14",
       "second": "cups12",
       "title": {
-        "en": "A clear mind opens its heart"
+        "en": "A clear mind opens its heart",
+        "pt": "Uma cabeça clara abre o coração"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Truth spoken kindly",
           "Authority showing feeling",
           "Thinking towards love"
+        ],
+        "pt": [
+          "A razão amolece",
+          "A verdade dita com gentileza",
+          "Autoridade que mostra sentimento",
+          "Pensar em direção ao amor"
         ]
       },
       "summary": {
-        "en": "Your life runs on clear decisions: you head the planning team, you settle family rows, and people bring you problems because you never flinch. Then something moves you that does not fit a spreadsheet, a choir you joined on a whim or someone you met there. Reason has cleared the ground, and now the heart asks to be heard as honestly."
+        "en": "Your life runs on clear decisions: you head the planning team, you settle family rows, and people bring you problems because you never flinch. Then something moves you that does not fit a spreadsheet, a choir you joined on a whim or someone you met there. Reason has cleared the ground, and now the heart asks to be heard as honestly.",
+        "pt": "A sua vida funciona à base de decisões claras: você chefia a equipe de planejamento, apazigua as brigas da família e as pessoas trazem problemas para você porque você nunca vacila. Aí algo comove você e não cabe numa planilha, um coral em que você entrou por capricho ou alguém que conheceu lá. A razão limpou o terreno, e agora o coração pede para ser ouvido com a mesma honestidade."
       },
       "negative": {
-        "en": "The head can still rule from behind the scenes. A declaration planned like a negotiation, or charm used to win a point, looks like feeling and leaves the other person managed rather than met."
+        "en": "The head can still rule from behind the scenes. A declaration planned like a negotiation, or charm used to win a point, looks like feeling and leaves the other person managed rather than met.",
+        "pt": "A cabeça ainda pode mandar dos bastidores. Uma declaração planejada como negociação, ou o charme usado para ganhar uma discussão, parece sentimento e deixa a outra pessoa com a sensação de ser gerida, e não encontrada."
       },
       "advice": {
-        "en": "Say the true thing, then say what you feel about it. Let your judgement serve the relationship instead of winning the argument."
+        "en": "Say the true thing, then say what you feel about it. Let your judgement serve the relationship instead of winning the argument.",
+        "pt": "Diga a coisa verdadeira e depois diga o que sente sobre ela. Deixe o seu julgamento servir à relação em vez de ganhar a discussão."
       },
       "reversed": {
         "first": {
-          "en": "A cold or controlling streak comes first, then a sudden romantic turn: flowers after a cutting remark, a holiday booked after a row. Ask whether the warmth repairs the hurt or only buys back influence."
+          "en": "A cold or controlling streak comes first, then a sudden romantic turn: flowers after a cutting remark, a holiday booked after a row. Ask whether the warmth repairs the hurt or only buys back influence.",
+          "pt": "Primeiro vem um traço frio ou controlador, depois uma virada romântica repentina: flores depois de um comentário cortante, uma viagem reservada depois de uma briga. Pergunte a si se o carinho repara a mágoa ou só compra de volta a influência."
         },
         "second": {
-          "en": "The mind is clear, but the feeling escapes into fantasy: you dream about the friend from the choir instead of speaking, or play the romantic to dodge a duty at home. Honest thinking deserves an honest feeling to go with it."
+          "en": "The mind is clear, but the feeling escapes into fantasy: you dream about the friend from the choir instead of speaking, or play the romantic to dodge a duty at home. Honest thinking deserves an honest feeling to go with it.",
+          "pt": "A mente está clara, mas o sentimento foge para a fantasia: você sonha com a pessoa do coral em vez de falar, ou banca o romance para escapar de uma obrigação em casa. Um pensamento honesto merece um sentimento honesto ao lado."
         },
         "both": {
-          "en": "A domineering mind and an evasive heart take turns: arguments by day, daydreams by night, and nothing gets decided. Step back until you can say in one sentence what you think and in another what you want."
+          "en": "A domineering mind and an evasive heart take turns: arguments by day, daydreams by night, and nothing gets decided. Step back until you can say in one sentence what you think and in another what you want.",
+          "pt": "Uma mente dominadora e um coração esquivo se revezam: discussões de dia, devaneios à noite, e nada se decide. Dê um passo atrás até conseguir dizer numa frase o que pensa e em outra o que quer."
         }
       },
       "jungian": {
-        "en": "For someone led by thinking, feeling is often the inferior function, the least practised side of the mind, clumsy but full of life. That is why the choir, or the person in it, hits you harder than you expected: the undeveloped side arrives all at once. The gift is a life that finally includes what you feel. The shadow is the intellect trying to manage the feeling instead of being changed by it."
+        "en": "For someone led by thinking, feeling is often the inferior function, the least practised side of the mind, clumsy but full of life. That is why the choir, or the person in it, hits you harder than you expected: the undeveloped side arrives all at once. The gift is a life that finally includes what you feel. The shadow is the intellect trying to manage the feeling instead of being changed by it.",
+        "pt": "Para quem se guia pelo pensamento, o sentimento muitas vezes é a função inferior, o lado menos treinado da mente, desajeitado, mas cheio de vida. Por isso o coral, ou a pessoa que está nele, atinge você com mais força do que o esperado: o lado pouco desenvolvido chega de uma vez. O presente é uma vida que enfim inclui o que você sente. A sombra é o intelecto tentando administrar o sentimento em vez de se deixar mudar por ele."
       }
     }
   ]

@@ -10,7 +10,8 @@
       "first": "wands09",
       "second": "cups03",
       "title": {
-        "en": "A party after the grant"
+        "en": "A party after the grant",
+        "pt": "Uma festa depois da verba"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "The grant comes through",
           "Phone checked at the party",
           "Joining the karaoke"
+        ],
+        "pt": [
+          "Um ano de briga por financiamento",
+          "A verba sai",
+          "O celular conferido na festa",
+          "Entrar no karaokê"
         ]
       },
       "summary": {
-        "en": "The shelter where you volunteer spent a year fighting for funding, and you were at every meeting with figures ready. When the grant finally comes through, Cleo throws a party in the back room. You arrive still checking your phone for problems, and by ten o'clock you are singing badly with people you have only ever seen across a desk."
+        "en": "The shelter where you volunteer spent a year fighting for funding, and you were at every meeting with figures ready. When the grant finally comes through, Cleo throws a party in the back room. You arrive still checking your phone for problems, and by ten o'clock you are singing badly with people you have only ever seen across a desk.",
+        "pt": "O abrigo onde você faz trabalho voluntário passou um ano lutando por financiamento, e você esteve em todas as reuniões com os números prontos. Quando a verba finalmente sai, Cleo dá uma festa na sala dos fundos. Você chega ainda conferindo o celular atrás de problemas, e às dez da noite está cantando mal com pessoas que só tinha visto do outro lado de uma mesa."
       },
       "negative": {
-        "en": "The vigilance that won the grant can keep you from enjoying it. If you treat the party as one more shift to supervise, you will miss the moment the work was for."
+        "en": "The vigilance that won the grant can keep you from enjoying it. If you treat the party as one more shift to supervise, you will miss the moment the work was for.",
+        "pt": "A vigilância que conquistou a verba pode impedir você de aproveitá-la. Se você tratar a festa como mais um turno para supervisionar, vai perder o momento para o qual o trabalho existia."
       },
       "advice": {
-        "en": "Leave your phone in your coat during the party. Thank Cleo and one other person by name for what they did this year."
+        "en": "Leave your phone in your coat during the party. Thank Cleo and one other person by name for what they did this year.",
+        "pt": "Deixe o celular no bolso do casaco durante a festa. Agradeça a Cleo e a mais uma pessoa, pelo nome, pelo que fizeram neste ano."
       },
       "reversed": {
         "first": {
-          "en": "You were more worn out by the year than you admit, and you want to skip the party to sleep. Go for an hour anyway; you need it more than anyone."
+          "en": "You were more worn out by the year than you admit, and you want to skip the party to sleep. Go for an hour anyway; you need it more than anyone.",
+          "pt": "O ano cansou você mais do que você admite, e a vontade é pular a festa para dormir. Vá por uma hora mesmo assim; você precisa disso mais do que qualquer pessoa."
         },
         "second": {
-          "en": "The celebration is thin: people come, but the talk keeps sliding back to the next funding round. Ask Cleo to ban work talk for the first hour."
+          "en": "The celebration is thin: people come, but the talk keeps sliding back to the next funding round. Ask Cleo to ban work talk for the first hour.",
+          "pt": "A comemoração é rala: as pessoas vêm, mas a conversa sempre volta para a próxima rodada de financiamento. Peça a Cleo que proíba assunto de trabalho na primeira hora."
         },
         "both": {
-          "en": "Too tired to celebrate and too wary to relax, the group lets the win pass unmarked. Book a table at a cafe next week for everyone who helped, and pay for the cake."
+          "en": "Too tired to celebrate and too wary to relax, the group lets the win pass unmarked. Book a table at a cafe next week for everyone who helped, and pay for the cake.",
+          "pt": "Sem forças para comemorar e com desconfiança demais para relaxar, o grupo deixa a vitória passar em branco. Reserve uma mesa num café na semana que vem para todo mundo que ajudou, e pague o bolo."
         }
       },
       "jungian": {
-        "en": "Extraversion is the turning of interest outward, towards people and the world. A year on guard drew all your attention into a tight, defensive focus on figures and threats. The party pulls it outward again, into song and talk with others. You don't have to choose for good between the watchful one and the one who sings; each can have its turn."
+        "en": "Extraversion is the turning of interest outward, towards people and the world. A year on guard drew all your attention into a tight, defensive focus on figures and threats. The party pulls it outward again, into song and talk with others. You don't have to choose for good between the watchful one and the one who sings; each can have its turn.",
+        "pt": "A extroversão é o movimento do interesse para fora, rumo às pessoas e ao mundo. Um ano de guarda puxou toda a sua atenção para um foco fechado e defensivo em números e ameaças. A festa a leva para fora de novo, para o canto e a conversa com os outros. Você não precisa escolher de vez entre a parte que vigia e a parte que canta; cada uma pode ter a sua vez."
       }
     },
     {
       "first": "cups03",
       "second": "wands09",
       "title": {
-        "en": "The friends' table splits"
+        "en": "The friends' table splits",
+        "pt": "A mesa das amizades se divide"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "A joke at the wedding",
           "Sides taken",
           "Careful in the group chat"
+        ],
+        "pt": [
+          "Quinze anos de sextas",
+          "Uma piada no casamento",
+          "Lados escolhidos",
+          "Cuidado no grupo de mensagens"
         ]
       },
       "summary": {
-        "en": "Your group of school friends has met every Friday for fifteen years. At Gwendolyn's wedding a speech made a joke about her new husband, and since then the group has split into sides. You find yourself weighing every word you write in the group chat and sitting at the pub with your back to the wall."
+        "en": "Your group of school friends has met every Friday for fifteen years. At Gwendolyn's wedding a speech made a joke about her new husband, and since then the group has split into sides. You find yourself weighing every word you write in the group chat and sitting at the pub with your back to the wall.",
+        "pt": "A sua turma de amizades da escola se encontra toda sexta há quinze anos. No casamento de Gwendolyn, um discurso fez uma piada sobre o novo marido dela, e desde então o grupo se dividiu em lados. Você se pega pesando cada palavra que escreve no grupo de mensagens e sentando no bar de costas para a parede."
       },
       "negative": {
-        "en": "Taking sides quietly is still taking sides. If you keep watching the group for the next offence, the friendships turn into alliances and Fridays stop being fun."
+        "en": "Taking sides quietly is still taking sides. If you keep watching the group for the next offence, the friendships turn into alliances and Fridays stop being fun.",
+        "pt": "Tomar partido em silêncio continua sendo tomar partido. Se você seguir vigiando o grupo à espera da próxima ofensa, as amizades viram alianças e as sextas deixam de ter graça."
       },
       "advice": {
-        "en": "Meet Gwendolyn on her own this week and ask how she is. Say in the group chat that you miss the old Fridays, without blaming anyone."
+        "en": "Meet Gwendolyn on her own this week and ask how she is. Say in the group chat that you miss the old Fridays, without blaming anyone.",
+        "pt": "Encontre Gwendolyn a sós nesta semana e pergunte como ela está. Diga no grupo que sente falta das sextas de antes, sem culpar ninguém."
       },
       "reversed": {
         "first": {
-          "en": "The group was never as close as the Fridays made it seem, and the wedding only showed the fault lines. Look at which friendships matter to you, one by one."
+          "en": "The group was never as close as the Fridays made it seem, and the wedding only showed the fault lines. Look at which friendships matter to you, one by one.",
+          "pt": "O grupo nunca foi tão próximo quanto as sextas faziam parecer, e o casamento só mostrou as rachaduras. Veja, uma por uma, quais amizades importam para você."
         },
         "second": {
-          "en": "You don't defend anything and drift away from the whole group to avoid the tension. Stay in touch with at least two of them, whatever happens to the Fridays."
+          "en": "You don't defend anything and drift away from the whole group to avoid the tension. Stay in touch with at least two of them, whatever happens to the Fridays.",
+          "pt": "Você não defende nada e se afasta do grupo inteiro para fugir da tensão. Mantenha contato com pelo menos duas pessoas da turma, aconteça o que acontecer com as sextas."
         },
         "both": {
-          "en": "The Fridays have stopped and nobody wants to be the one to call. Send the group a message suggesting one evening next month, somewhere neutral, with no speeches."
+          "en": "The Fridays have stopped and nobody wants to be the one to call. Send the group a message suggesting one evening next month, somewhere neutral, with no speeches.",
+          "pt": "As sextas pararam e ninguém quer ser quem liga. Mande ao grupo uma mensagem sugerindo uma noite no mês que vem, num lugar neutro, sem discursos."
         }
       },
       "jungian": {
-        "en": "A group has a shadow too: the things it can't admit about itself, which it often loads onto one member. The wedding joke gave your friends someone to blame for tensions that were there long before. Weighing your words in the chat keeps you out of the line of fire, but it also keeps the group from seeing its own part. Speaking plainly helps more."
+        "en": "A group has a shadow too: the things it can't admit about itself, which it often loads onto one member. The wedding joke gave your friends someone to blame for tensions that were there long before. Weighing your words in the chat keeps you out of the line of fire, but it also keeps the group from seeing its own part. Speaking plainly helps more.",
+        "pt": "Um grupo também tem sombra: as coisas que não consegue admitir sobre si, que muitas vezes joga sobre uma única pessoa. A piada do casamento deu à turma alguém para culpar por tensões que existiam muito antes. Pesar as palavras no grupo mantém você fora da linha de tiro, mas também impede o grupo de ver a própria parte. Falar com clareza ajuda mais."
       }
     }
   ]

@@ -10,7 +10,8 @@
       "first": "swords01",
       "second": "swords07",
       "title": {
-        "en": "Truth seen, plan kept quiet"
+        "en": "Truth seen, plan kept quiet",
+        "pt": "A verdade vista, o plano em silêncio"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Strategy",
           "Discretion",
           "Acting alone"
+        ],
+        "pt": [
+          "Percepção clara",
+          "Estratégia",
+          "Discrição",
+          "Agir por conta própria"
         ]
       },
       "summary": {
-        "en": "In your second month as treasurer of the sailing club, you spot that the previous treasurer's accounts do not add up: small sums missing every quarter for three years. You see it with total clarity. Instead of announcing it, you quietly gather every statement and receipt, building the case alone before anyone can cover their tracks."
+        "en": "In your second month as treasurer of the sailing club, you spot that the previous treasurer's accounts do not add up: small sums missing every quarter for three years. You see it with total clarity. Instead of announcing it, you quietly gather every statement and receipt, building the case alone before anyone can cover their tracks.",
+        "pt": "No seu segundo mês na tesouraria do clube de vela, você nota que as contas da gestão anterior não fecham: pequenas quantias somem todo trimestre há três anos. Você vê isso com total clareza. Em vez de anunciar, junta em silêncio cada extrato e cada recibo, montando o caso sem ajuda antes que alguém consiga apagar os rastros."
       },
       "negative": {
-        "en": "Investigating alone can tip into secrecy that isolates you. If the committee learns you kept it from them for months, they might question your motives too."
+        "en": "Investigating alone can tip into secrecy that isolates you. If the committee learns you kept it from them for months, they might question your motives too.",
+        "pt": "Investigar por conta própria pode virar um segredo que isola você. Se a diretoria souber que você escondeu isso por meses, pode questionar os seus motivos também."
       },
       "advice": {
-        "en": "Collect the evidence for a fortnight at most, then take it to the club's chair and its auditor together."
+        "en": "Collect the evidence for a fortnight at most, then take it to the club's chair and its auditor together.",
+        "pt": "Reúna as provas por duas semanas no máximo, depois leve tudo ao presidente do clube e ao auditor, aos dois ao mesmo tempo."
       },
       "reversed": {
         "first": {
-          "en": "Your certainty runs ahead of the books, and a few of the gaps turn out to be bank charges and refunds. Check each one before you call it theft."
+          "en": "Your certainty runs ahead of the books, and a few of the gaps turn out to be bank charges and refunds. Check each one before you call it theft.",
+          "pt": "A sua certeza corre na frente dos livros, e algumas lacunas acabam sendo tarifas bancárias e reembolsos. Confira cada uma antes de chamar de roubo."
         },
         "second": {
-          "en": "The quiet plan turns into cloak-and-dagger, and you start suspecting other committee members as well. Bring one trusted person in so your view stays balanced."
+          "en": "The quiet plan turns into cloak-and-dagger, and you start suspecting other committee members as well. Bring one trusted person in so your view stays balanced.",
+          "pt": "O plano silencioso vira capa e espada, e você começa a desconfiar de outros membros da diretoria também. Traga uma pessoa de confiança para que a sua visão continue equilibrada."
         },
         "both": {
-          "en": "You notice the gaps but neither raise them nor investigate, and the unease grows each quarter. Writing the figures out on one page, then deciding who to show, would break the paralysis."
+          "en": "You notice the gaps but neither raise them nor investigate, and the unease grows each quarter. Writing the figures out on one page, then deciding who to show, would break the paralysis.",
+          "pt": "Você nota as lacunas, mas não as levanta nem investiga, e o incômodo cresce a cada trimestre. Escrever os números numa página e depois decidir a quem mostrar quebraria a paralisia."
         }
       },
       "jungian": {
-        "en": "Seeing a wrong clearly and acting on it discreetly can be wise strategy. Its shadow is the lone investigator who trusts nobody and enjoys the secret a little too much. Bringing the truth into the open at the right time lets the clarity serve the club instead of your own sense of righteousness, and keeps you a treasurer rather than a detective."
+        "en": "Seeing a wrong clearly and acting on it discreetly can be wise strategy. Its shadow is the lone investigator who trusts nobody and enjoys the secret a little too much. Bringing the truth into the open at the right time lets the clarity serve the club instead of your own sense of righteousness, and keeps you a treasurer rather than a detective.",
+        "pt": "Ver um erro com clareza e agir com discrição pode ser uma estratégia sábia. A sombra disso é a figura do investigador solitário que não confia em ninguém e gosta um pouco demais do segredo. Trazer a verdade à luz na hora certa deixa a clareza servir ao clube, e não ao seu senso de retidão, e mantém você no papel de quem cuida das contas, e não no de detetive."
       }
     },
     {
       "first": "swords07",
       "second": "swords01",
       "title": {
-        "en": "A secret effort, a clear moment"
+        "en": "A secret effort, a clear moment",
+        "pt": "Um esforço secreto, um momento claro"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Working alone",
           "Sudden clarity",
           "Stepping into the open"
+        ],
+        "pt": [
+          "Esforço secreto",
+          "Trabalhar por conta própria",
+          "Clareza repentina",
+          "Sair para a luz"
         ]
       },
       "summary": {
-        "en": "For a year you have been learning Mandarin in secret, on your commute and late at night, hoping one day to speak to your partner's grandmother in Taipei without a translator. On the family video call at New Year she asks your partner about you, and you see that the moment is now. You answer her yourself, haltingly, and the whole screen goes quiet and then erupts."
+        "en": "For a year you have been learning Mandarin in secret, on your commute and late at night, hoping one day to speak to your partner's grandmother in Taipei without a translator. On the family video call at New Year she asks your partner about you, and you see that the moment is now. You answer her yourself, haltingly, and the whole screen goes quiet and then erupts.",
+        "pt": "Há um ano você aprende mandarim em segredo, no trajeto para o trabalho e tarde da noite, na esperança de um dia falar com a avó do seu par em Taipei sem intérprete. Na videochamada de Ano-Novo da família, ela pergunta de você ao seu par, e você vê que o momento é agora. Você responde por conta própria, aos tropeços, e a tela inteira fica em silêncio e depois explode."
       },
       "negative": {
-        "en": "After long secrecy, the rush of revealing it can make you overreach. You might insist on speaking Mandarin at every call and your partner could end up feeling shut out of their own family."
+        "en": "After long secrecy, the rush of revealing it can make you overreach. You might insist on speaking Mandarin at every call and your partner could end up feeling shut out of their own family.",
+        "pt": "Depois de um longo segredo, a pressa de revelar pode fazer você exagerar. Você pode insistir em falar mandarim em toda chamada, e o seu par pode acabar se sentindo de fora da própria família."
       },
       "advice": {
-        "en": "Tell your partner the whole story that evening, and agree together how to use the new language with the family."
+        "en": "Tell your partner the whole story that evening, and agree together how to use the new language with the family.",
+        "pt": "Conte a história inteira ao seu par naquela noite e combine com essa pessoa como usar a língua nova com a família."
       },
       "reversed": {
         "first": {
-          "en": "The secrecy was less strategy than fear of being laughed at, and it kept your partner out of something you could have shared. Notice that habit before the next private project."
+          "en": "The secrecy was less strategy than fear of being laughed at, and it kept your partner out of something you could have shared. Notice that habit before the next private project.",
+          "pt": "O segredo era menos estratégia do que medo de virar motivo de riso, e deixou o seu par de fora de algo que vocês podiam ter dividido. Repare nesse hábito antes do próximo projeto particular."
         },
         "second": {
-          "en": "The clear moment passes and doubt rushes in, so you go back to nodding through calls and saying nothing in Mandarin for months. Speak one sentence at the next call, however clumsy."
+          "en": "The clear moment passes and doubt rushes in, so you go back to nodding through calls and saying nothing in Mandarin for months. Speak one sentence at the next call, however clumsy.",
+          "pt": "O momento claro passa e a dúvida invade, e você volta a só acenar com a cabeça nas chamadas, sem dizer nada em mandarim por meses. Diga uma frase na próxima chamada, por mais desajeitada que seja."
         },
         "both": {
-          "en": "The study stalls, the flashcards stay in your bag and the surprise never happens. Booking one lesson with a tutor who can hear you speak would turn the secret effort back into progress."
+          "en": "The study stalls, the flashcards stay in your bag and the surprise never happens. Booking one lesson with a tutor who can hear you speak would turn the secret effort back into progress.",
+          "pt": "O estudo empaca, os flashcards ficam na bolsa e a surpresa nunca acontece. Marcar uma aula com um professor que possa ouvir você falar transformaria o esforço secreto de novo em progresso."
         }
       },
       "jungian": {
-        "en": "Work done in secret is often protected by the psyche until it is strong enough to be seen. The moment of clarity on the call is that readiness announcing itself, a decision taken before the ego has finished worrying. Stepping into the open with it is an act of Eros, effort turned into connection, and the grandmother's delight shows what the secret was for all along."
+        "en": "Work done in secret is often protected by the psyche until it is strong enough to be seen. The moment of clarity on the call is that readiness announcing itself, a decision taken before the ego has finished worrying. Stepping into the open with it is an act of Eros, effort turned into connection, and the grandmother's delight shows what the secret was for all along.",
+        "pt": "O trabalho feito em segredo muitas vezes é protegido pela psique até estar forte o bastante para ser visto. O momento de clareza na chamada é essa prontidão se anunciando, uma decisão tomada antes que o ego terminasse de se preocupar. Sair para a luz com ela é um ato de Eros, o esforço que vira vínculo, e a alegria da avó mostra para que servia o segredo desde o começo."
       }
     }
   ]

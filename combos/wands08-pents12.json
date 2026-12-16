@@ -10,7 +10,8 @@
       "first": "wands08",
       "second": "pents12",
       "title": {
-        "en": "A quick yes, a long wait"
+        "en": "A quick yes, a long wait",
+        "pt": "Um sim rápido, uma espera longa"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Wendy's first visit",
           "Forms, courses, home checks",
           "Steady patience after the rush"
+        ],
+        "pt": [
+          "Decidir adotar num fim de semana",
+          "A primeira visita de Wendy",
+          "Formulários, cursos, visitas à casa",
+          "Paciência firme depois da pressa"
         ]
       },
       "summary": {
-        "en": "After years of talking around it, you and your partner decide in one weekend to adopt, and send the enquiry on the Monday. Wendy, the social worker, visits a month later and explains the process: courses, references and home assessments over about eighteen months. The fast decision now needs a slow, steady rhythm to carry it."
+        "en": "After years of talking around it, you and your partner decide in one weekend to adopt, and send the enquiry on the Monday. Wendy, the social worker, visits a month later and explains the process: courses, references and home assessments over about eighteen months. The fast decision now needs a slow, steady rhythm to carry it.",
+        "pt": "Depois de anos rodeando o assunto, você e a pessoa com quem vive decidem num fim de semana adotar, e mandam o pedido de informações na segunda. Wendy, a assistente social, faz uma visita um mês depois e explica o processo: cursos, referências e avaliações da casa ao longo de uns dezoito meses. A decisão rápida agora precisa de um ritmo lento e firme para se sustentar."
       },
       "negative": {
-        "en": "The excitement of a fast decision can fade into frustration when every step takes weeks. If you treat the process as an obstacle, the waiting will strain you and your partner."
+        "en": "The excitement of a fast decision can fade into frustration when every step takes weeks. If you treat the process as an obstacle, the waiting will strain you and your partner.",
+        "pt": "A empolgação de uma decisão rápida pode murchar em frustração quando cada passo leva semanas. Se você tratar o processo como obstáculo, a espera vai desgastar você e a pessoa com quem vive."
       },
       "advice": {
-        "en": "Make a simple timeline with your partner and tick off each step. Plan one ordinary thing a week to enjoy together while you wait."
+        "en": "Make a simple timeline with your partner and tick off each step. Plan one ordinary thing a week to enjoy together while you wait.",
+        "pt": "Faça com a pessoa com quem você vive uma linha do tempo simples e vá marcando cada etapa. Planeje uma coisa comum por semana para curtir a dois enquanto esperam."
       },
       "reversed": {
         "first": {
-          "en": "The decision itself is still unsettled, and one of you is moving faster than the other. Take another month to talk before the paperwork."
+          "en": "The decision itself is still unsettled, and one of you is moving faster than the other. Take another month to talk before the paperwork.",
+          "pt": "A decisão em si ainda não assentou, e um dos lados anda mais rápido que o outro. Tire mais um mês para conversar antes da papelada."
         },
         "second": {
-          "en": "The process starts, but your patience hardens into a dutiful slog. Talk once a month about why you began, so the steps keep their meaning."
+          "en": "The process starts, but your patience hardens into a dutiful slog. Talk once a month about why you began, so the steps keep their meaning.",
+          "pt": "O processo começa, mas a paciência endurece numa obrigação arrastada. Reserve uma conversa por mês a dois sobre o motivo do começo, para que as etapas não percam o sentido."
         },
         "both": {
-          "en": "The enquiry is sent but nothing follows, and neither of you chases. Call Wendy this week and ask what the next step is."
+          "en": "The enquiry is sent but nothing follows, and neither of you chases. Call Wendy this week and ask what the next step is.",
+          "pt": "O pedido foi enviado, mas nada vem depois, e ninguém vai atrás. Ligue para Wendy nesta semana e pergunte qual é o próximo passo."
         }
       },
       "jungian": {
-        "en": "Incubation, in Jungian thought, means holding something in a protected space until it is ready to emerge. Your decision to adopt was quick; the eighteen months are its incubation. Courses, questions and visits are not delays but the time it takes for a family to form inside the two of you. Treat the waiting as part of becoming parents."
+        "en": "Incubation, in Jungian thought, means holding something in a protected space until it is ready to emerge. Your decision to adopt was quick; the eighteen months are its incubation. Courses, questions and visits are not delays but the time it takes for a family to form inside the two of you. Treat the waiting as part of becoming parents.",
+        "pt": "A incubação, no pensamento junguiano, é manter algo num espaço protegido até que esteja pronto para emergir. A decisão de adotar foi rápida; os dezoito meses são a incubação dela. Cursos, perguntas e visitas não são atrasos, e sim o tempo que uma família leva para se formar dentro de duas pessoas. Trate a espera como parte de formar essa família."
       }
     },
     {
       "first": "pents12",
       "second": "wands08",
       "title": {
-        "en": "The last mortgage payment goes"
+        "en": "The last mortgage payment goes",
+        "pt": "Sai a última parcela do financiamento"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Barnaby's teasing",
           "The final payment in March",
           "A home fully yours"
+        ],
+        "pt": [
+          "Doze anos de amortização extra",
+          "As provocações de Barnaby",
+          "A parcela final em março",
+          "Uma casa inteiramente sua"
         ]
       },
       "summary": {
-        "en": "Every month for twelve years you have paid an extra two hundred pounds off the mortgage, steady and unglamorous, while Barnaby next door teased you for never going abroad. In March the last payment goes out, and the bank's letter says the house is yours. The slow work arrives at its end all at once, and you stand in the kitchen not quite believing it."
+        "en": "Every month for twelve years you have paid an extra two hundred pounds off the mortgage, steady and unglamorous, while Barnaby next door teased you for never going abroad. In March the last payment goes out, and the bank's letter says the house is yours. The slow work arrives at its end all at once, and you stand in the kitchen not quite believing it.",
+        "pt": "Todo mês, durante doze anos, você pagou mil reais a mais no financiamento, com constância e sem glamour, enquanto Barnaby, o vizinho, zombava de você por nunca viajar para fora. Em março sai o último pagamento, e a carta do banco diz que a casa é sua. O trabalho lento chega ao fim de uma vez, e você fica ali na cozinha, sem acreditar direito."
       },
       "negative": {
-        "en": "After so long in one role, finishing can leave you unsure who you are without it. You might find a new debt to pay off just to keep the rhythm."
+        "en": "After so long in one role, finishing can leave you unsure who you are without it. You might find a new debt to pay off just to keep the rhythm.",
+        "pt": "Depois de tanto tempo num papel, terminar pode deixar você sem saber quem é sem ele. Talvez você arranje uma dívida nova para pagar só para manter o ritmo."
       },
       "advice": {
-        "en": "Mark the day with something you have put off, like a weekend away. Decide where the two hundred pounds goes now, before it disappears into spending."
+        "en": "Mark the day with something you have put off, like a weekend away. Decide where the two hundred pounds goes now, before it disappears into spending.",
+        "pt": "Marque o dia com algo que você vinha adiando, como um fim de semana fora. Decida agora para onde vão os mil reais, antes que eles sumam em gastos."
       },
       "reversed": {
         "first": {
-          "en": "The routine has become rigid, and the last payment brings no joy because you have forgotten why you started. Write down what you wanted from it twelve years ago."
+          "en": "The routine has become rigid, and the last payment brings no joy because you have forgotten why you started. Write down what you wanted from it twelve years ago.",
+          "pt": "A rotina ficou rígida, e o último pagamento não traz alegria porque você esqueceu por que começou. Anote o que você queria disso doze anos atrás."
         },
         "second": {
-          "en": "The last payment is close, but a paperwork delay holds the deeds back. Ring the bank, and let yourself celebrate anyway."
+          "en": "The last payment is close, but a paperwork delay holds the deeds back. Ring the bank, and let yourself celebrate anyway.",
+          "pt": "O último pagamento está perto, mas um atraso na papelada segura a escritura. Ligue para o banco, e comemore mesmo assim."
         },
         "both": {
-          "en": "The payments continue, but you no longer check how close you are. Look up the balance this week and see how near the end is."
+          "en": "The payments continue, but you no longer check how close you are. Look up the balance this week and see how near the end is.",
+          "pt": "Os pagamentos continuam, mas você já não confere quanto falta. Consulte o saldo nesta semana e veja como o fim está perto."
         }
       },
       "jungian": {
-        "en": "The senex is the old, patient side of the psyche that values duty, saving and the long view. For twelve years it set your pace, two hundred pounds at a time, while Barnaby teased you for never going abroad. With the last payment its task is done, and the younger, playful side it kept waiting wants a turn. Let that side choose what the first free month is for."
+        "en": "The senex is the old, patient side of the psyche that values duty, saving and the long view. For twelve years it set your pace, two hundred pounds at a time, while Barnaby teased you for never going abroad. With the last payment its task is done, and the younger, playful side it kept waiting wants a turn. Let that side choose what the first free month is for.",
+        "pt": "O senex é o lado velho e paciente da psique, que valoriza o dever, a poupança e a visão de longo prazo. Por doze anos ele ditou o seu ritmo, mil reais de cada vez, enquanto Barnaby zombava de você por nunca viajar. Com o último pagamento, a tarefa dele está cumprida, e o lado mais jovem e brincalhão que ele deixou esperando quer a sua vez. Deixe esse lado escolher para que serve o primeiro mês livre."
       }
     }
   ]
