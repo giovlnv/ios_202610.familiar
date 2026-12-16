@@ -301,6 +301,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 143 | 14 | wands12 cups03–14, pents01–02; lead drafted, helper reviewed, 31 fixes (mostly calqued phrasing; pents01 £15,000 as setenta e cinco mil reais) |
 | 144 | 14 | wands12 pents03–14, swords01–02; lead drafted, helper reviewed, 19 fixes (mostly awkward phrasing; pents04 £20,000 as cem mil reais) |
 | 145 | 14 | wands12 swords03–14, wands13, wands14; helper drafted, lead reviewed, 7 fixes (masculine generics, landlord as a imobiliária/administradora; swords09 £400 as dois mil reais) |
+| 146 | 14 | wands13 cups01–14; lead drafted, helper reviewed, 36 fixes (mostly calqued or stiff wording, e.g. Cortejo to Galanteio) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
