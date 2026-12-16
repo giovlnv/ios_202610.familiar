@@ -108,7 +108,7 @@ export default function Onboarding() {
       case 'paths':
         return (
           <>
-            <Head title={tr("What do you study?")} sub={tr("Pick the paths your familiar will walk with you. You can change this later.")} />
+            <Head title={tr("What do you study?")} sub={tr("Pick the paths your familiar will walk with you. You can change them later in Settings → Paths.")} />
             {allPaths().map((p) => {
               const on = paths.includes(p.id);
               return (

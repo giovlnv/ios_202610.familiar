@@ -4,7 +4,7 @@ import { useCallback, useState } from 'react';
 import { Linking, Text, View } from 'react-native';
 import { useFocusEffect } from 'expo-router';
 import { getProfile } from '../../../../tracker';
-import { getOnboarding } from '../../../../familiar';
+import { allPaths, getOnboarding } from '../../../../familiar';
 import { activeSystem, SYSTEM_NAME } from '../../../../numerology';
 import { HOUSES } from '../../../../astrology';
 import { PALETTES, paletteId } from '../../../../theme';
@@ -29,6 +29,7 @@ export default function Settings() {
       </View>
       <Text style={ss.label}>{tr("Paths")}</Text>
       <View style={[ss.menu, { marginTop: 6 }]}>
+        <MenuRow icon="trail-sign-outline" title={tr("Your paths")} sub={allPaths().filter((x) => (getOnboarding().paths ?? []).includes(x.id)).map((x) => x.name).join(' · ')} to="/settings/paths" />
         <MenuRow icon="albums-outline" title={tr("Tarot")} sub={tr("Decks: default deck, custom decks")} to="/settings/configuration" />
         <MenuRow icon="albums-outline" title={tr("Lenormand")} sub={tr("Decks, card names, significator")} to="/settings/decks/lenormand" />
         <MenuRow icon="albums-outline" title={tr("Make your own")} sub={tr("Your own systems and decks")} to="/settings/decks/custom" />
