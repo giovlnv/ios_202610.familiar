@@ -32,6 +32,7 @@ export default function TabStack({ segment }: { segment: string }) {
       <Stack.Screen name="stats" options={{ title: tr("Stats") }} />
       <Stack.Screen name="journal-stats" options={{ title: tr("Journal stats") }} />
       <Stack.Screen name="card-study/index" options={{ title: tr("Card study") }} />
+      <Stack.Screen name="cigano/index" options={{ title: tr("Baralho cigano") }} />
       <Stack.Screen name="combos" options={{ title: tr("Card combinations") }} />
       <Stack.Screen name="numerology" options={{ title: tr("Numerology") }} />
       <Stack.Screen name="astrology" options={{ title: tr("Birth chart") }} />
@@ -50,6 +51,7 @@ export default function TabStack({ segment }: { segment: string }) {
       <Stack.Screen name="settings/astrology" options={{ title: tr("Astrology") }} />
       <Stack.Screen name="settings/development" options={{ title: tr("Development") }} />
       <Stack.Screen name="settings/study" options={{ title: tr("Study subjects") }} />
+      <Stack.Screen name="settings/paths" options={{ title: tr("Your paths") }} />
       <Stack.Screen name="book-items/[id]" options={{ title: "" }} />
       <Stack.Screen name="study/review" options={{ title: tr("Review") }} />
       <Stack.Screen name="book/[id]" options={{ title: "" }} />

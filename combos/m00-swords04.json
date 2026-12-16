@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m00",
+    "swords04"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m00",
+      "second": "swords04",
+      "title": {
+        "en": "A bold start, then a rest",
+        "pt": "Um começo ousado, depois o descanso"
+      },
+      "keywords": {
+        "en": [
+          "Rest after the risk",
+          "Recovery from the leap",
+          "Stillness in the unknown",
+          "Sleep after the move"
+        ],
+        "pt": [
+          "Descanso depois do risco",
+          "Recuperação depois do salto",
+          "Quietude no desconhecido",
+          "Sono depois da mudança"
+        ]
+      },
+      "summary": {
+        "en": "You take a leap, a new job, a move, a launch, and the rush soon leaves you drained. A few days in bed, a quiet weekend with the phone off, an early night every night. Your body insists on a pause before the next step.",
+        "pt": "Você dá um salto, um emprego novo, uma mudança, um lançamento, e a euforia logo cobra o preço em cansaço. Alguns dias de cama, um fim de semana quieto com o celular desligado, dormir cedo todas as noites. O corpo exige uma pausa antes do próximo passo."
+      },
+      "negative": {
+        "en": "Rest can become a hiding place. You risk staying quiet so long that the new situation moves on without you.",
+        "pt": "O descanso pode virar esconderijo. O perigo é sumir por tanto tempo que a situação nova siga em frente sem você."
+      },
+      "advice": {
+        "en": "Take a proper pause, with a set end. Sleep, walk, sit in silence, and then go back in on the day you chose.",
+        "pt": "Faça uma pausa de verdade, com data para acabar. Durma, caminhe, fique em silêncio e volte no dia que você escolheu."
+      },
+      "reversed": {
+        "first": {
+          "en": "You start half-heartedly, so the rest feels like limbo rather than recovery. Decide whether you are pausing or retreating.",
+          "pt": "Você começa sem vontade de verdade, e o descanso parece um limbo, não uma recuperação. Decida se isso é uma pausa ou uma retirada."
+        },
+        "second": {
+          "en": "You stop, but cannot rest: your mind replays every risk you took. Write the worries down before bed and leave them on the page.",
+          "pt": "Você para, mas não descansa: a mente repassa cada risco que você correu. Anote as preocupações antes de dormir e deixe-as no papel."
+        },
+        "both": {
+          "en": "You are neither starting nor recovering, just running on low-grade worry. A short walk outside each day helps break the loop.",
+          "pt": "Você nem começa nem se recupera, só funciona à base de uma preocupação de fundo. Uma caminhada curta ao ar livre todo dia ajuda a quebrar o ciclo."
+        }
+      },
+      "jungian": {
+        "en": "Introversion of libido, interest pulled inward from the world, is how the psyche digests a big change. After a leap it is healthy, not a failure. The gift is integration: the new life settling in. The shadow is the youth who leaps and then hides from the responsibilities the leap created.",
+        "pt": "A introversão da libido, o interesse puxado do mundo para dentro, é como a psique digere uma grande mudança. Depois de um salto, ela é saudável, não um fracasso. O dom é a integração: a vida nova se assentando. A sombra é o jovem que salta e depois se esconde das responsabilidades que o salto criou."
+      }
+    },
+    {
+      "first": "swords04",
+      "second": "m00",
+      "title": {
+        "en": "Rested enough to try again",
+        "pt": "Descanso que devolve a coragem"
+      },
+      "keywords": {
+        "en": [
+          "Waking to start",
+          "Recovery turning into risk",
+          "Quiet before the leap",
+          "Strength coming back"
+        ],
+        "pt": [
+          "Acordar para começar",
+          "Recuperação que vira risco",
+          "Silêncio antes do salto",
+          "A força que volta"
+        ]
+      },
+      "summary": {
+        "en": "A long rest comes first: a sick leave, a quiet month after a break-up, a holiday with no plans. The stillness does its slow work. One morning you wake with appetite again, and you step into something new with a lighter heart.",
+        "pt": "Primeiro vem um longo descanso: uma licença médica, um mês quieto depois de um término, férias sem planos. A quietude faz o seu trabalho lento. Uma manhã você acorda com apetite de novo e entra em algo novo com o coração mais leve."
+      },
+      "negative": {
+        "en": "Returning strength is not the same as returning wisdom. You risk leaping back into the same trouble that wore you out.",
+        "pt": "Força recuperada não é o mesmo que sabedoria recuperada. Fica fácil pular de volta no mesmo problema que tirou as suas forças."
+      },
+      "advice": {
+        "en": "Before you jump, write down what exhausted you last time. Build one safeguard against it into the new plan.",
+        "pt": "Antes de pular, anote o que esgotou você da última vez. Inclua no plano novo uma proteção contra isso."
+      },
+      "reversed": {
+        "first": {
+          "en": "The rest was cut short, so you go back before you are ready. Protect what is left of your recovery while you start.",
+          "pt": "O descanso foi interrompido, e você volta antes da hora. Proteja o que resta da recuperação enquanto começa."
+        },
+        "second": {
+          "en": "You are rested, but the fear of the unknown keeps you in bed a little longer. Start small, a walk or a call, and let the courage grow.",
+          "pt": "O corpo já descansou, mas o medo do desconhecido segura você na cama mais um pouco. Comece pequeno, uma caminhada ou um telefonema, e deixe a coragem crescer."
+        },
+        "both": {
+          "en": "The rest has gone stale and nothing new starts. One concrete action, like a phone call or a booked class, can get you going.",
+          "pt": "O descanso ficou parado demais e nada novo começa. Uma ação concreta, como um telefonema ou uma aula marcada, pode pôr você em movimento."
+        }
+      },
+      "jungian": {
+        "en": "Jung saw the psyche move in rhythms: withdrawal to gather strength, then a new outward turn. Here the quiet retreat ends in a spontaneous beginning. The gift is appetite that comes back on its own. The shadow is staying in the safe quiet too long, mistaking avoidance for recovery.",
+        "pt": "Jung via a psique se mover em ritmos: recolher-se para juntar forças e depois voltar-se de novo para fora. Aqui o retiro silencioso termina num começo espontâneo. O dom é o apetite que volta sozinho. A sombra é ficar tempo demais no silêncio seguro, confundindo evitação com recuperação."
+      }
+    }
+  ]
+}

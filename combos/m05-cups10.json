@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m05",
+    "cups10"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m05",
+      "second": "cups10",
+      "title": {
+        "en": "Custom that keeps a family warm",
+        "pt": "O costume que aquece a família"
+      },
+      "keywords": {
+        "en": [
+          "Rituals that gather everyone",
+          "Faith turned into a home",
+          "Belonging before happiness",
+          "The long table on Sundays"
+        ],
+        "pt": [
+          "Rituais que reúnem todo mundo",
+          "A fé que virou lar",
+          "Pertencer antes de ser feliz",
+          "A mesa comprida aos domingos"
+        ]
+      },
+      "summary": {
+        "en": "You grow up inside a set of customs: Sunday lunch at your grandmother's, the same songs at every birthday, a shared faith or a family code. Kept with care, those habits turn into a home people want to come back to. Years later the whole family still crowds round one table, and the joy feels earned rather than lucky.",
+        "pt": "Você cresce dentro de um conjunto de costumes: o almoço de domingo na casa da avó, as mesmas músicas em todo aniversário, uma fé compartilhada ou um código de família. Mantidos com cuidado, esses hábitos viram uma casa para onde as pessoas querem voltar. Anos depois, a família inteira ainda se aperta em volta de uma mesa, e a alegria parece conquistada, e não sorte."
+      },
+      "negative": {
+        "en": "Custom can be kept for its own sake. When smiling at the table matters more than what anyone actually feels, the family looks happy and is quietly tense.",
+        "pt": "O costume pode ser mantido só por ele mesmo. Quando sorrir à mesa importa mais do que o que cada um sente de verdade, a família parece feliz e vive numa tensão calada."
+      },
+      "advice": {
+        "en": "Keep the ritual that still brings people together and drop one that only survives out of duty. Ask the youngest at the table what they would change.",
+        "pt": "Mantenha o ritual que ainda junta as pessoas e largue um que só sobrevive por obrigação. Pergunte a quem é mais jovem à mesa o que mudaria."
+      },
+      "reversed": {
+        "first": {
+          "en": "The customs have gone stiff or empty, yet the affection between you holds anyway. Let the family invent a new habit that fits who you are now.",
+          "pt": "Os costumes ficaram duros ou vazios, mas o afeto entre vocês resiste mesmo assim. Deixe a família inventar um hábito novo que combine com quem vocês são agora."
+        },
+        "second": {
+          "en": "The rituals are kept, but the warmth is missing or forced. Talk about the strain directly rather than hoping one more celebration will fix it.",
+          "pt": "Os rituais são mantidos, mas o calor falta ou sai forçado. Fale da tensão abertamente em vez de esperar que mais uma comemoração resolva."
+        },
+        "both": {
+          "en": "Old customs have lapsed and the family rarely meets, each in their own corner. One unforced invitation, a meal with no occasion, can start something again.",
+          "pt": "Os costumes antigos se perderam e a família quase não se encontra, cada um no seu canto. Um convite sem pressão, uma refeição sem motivo, pode recomeçar alguma coisa."
+        }
+      },
+      "jungian": {
+        "en": "Jung wrote about the archetype of the family as something larger than its members, carried in rituals that hold feeling across generations. A person here finds that inherited forms, kept alive, give love somewhere to live. The gift is belonging that does not have to be earned. The shadow is conformity: playing a role at the table so the picture stays intact while your own truth goes unsaid.",
+        "pt": "Jung escreveu sobre o arquétipo da família como algo maior do que os seus membros, carregado em rituais que guardam o sentimento de uma geração para outra. Aqui, as formas herdadas, mantidas vivas, dão ao amor um lugar para morar. O dom é um pertencimento que não precisa ser conquistado. A sombra é o conformismo: representar um papel à mesa para o retrato ficar intacto enquanto a sua verdade fica por dizer."
+      }
+    },
+    {
+      "first": "cups10",
+      "second": "m05",
+      "title": {
+        "en": "Happiness asks for a vow",
+        "pt": "A felicidade pede um voto"
+      },
+      "keywords": {
+        "en": [
+          "Joy that wants to be witnessed",
+          "Making a happy home official",
+          "A ceremony for what is true",
+          "Love seeking a shape"
+        ],
+        "pt": [
+          "A alegria que quer testemunhas",
+          "Oficializar um lar feliz",
+          "Uma cerimônia para o que é verdade",
+          "O amor procura uma forma"
+        ]
+      },
+      "summary": {
+        "en": "Life at home is good: you and your partner have built something warm, the children are thriving, friends drop by. That fullness wants to be marked and shared. You decide to marry after ten years together, name godparents, or start a yearly gathering so the happiness has a form others can witness and keep.",
+        "pt": "A vida em casa vai bem: você e a pessoa com quem vive construíram algo quente, as crianças crescem bem, os amigos aparecem. Essa plenitude quer ser marcada e partilhada. Você decide casar depois de dez anos de vida em comum, escolher padrinhos, ou começar um encontro anual, para que a felicidade tenha uma forma que os outros possam testemunhar e guardar."
+      },
+      "negative": {
+        "en": "Making it official can bring in other people's rules. Family or community expectations can start telling you how your happy home ought to look.",
+        "pt": "Oficializar pode trazer as regras dos outros. As expectativas da família ou da comunidade começam a dizer como o seu lar feliz deveria ser."
+      },
+      "advice": {
+        "en": "Choose a ritual that says something true about your life together. Write your own words for it, and invite only people who know you as you are.",
+        "pt": "Escolha um ritual que diga algo verdadeiro sobre a vida de vocês. Escreva as suas próprias palavras para ele e convide só quem conhece vocês como são."
+      },
+      "reversed": {
+        "first": {
+          "en": "The happiness is shaky or partly pretend, and a ceremony is being asked to fix it. Look at what is wrong at home before making any vow about it.",
+          "pt": "A felicidade está frágil ou é em parte fingida, e se pede a uma cerimônia que conserte isso. Olhe o que está errado em casa antes de fazer qualquer voto."
+        },
+        "second": {
+          "en": "The love is real, but the institution does not welcome it: a family that disapproves, a church that will not bless it. Find or build the circle that does.",
+          "pt": "O amor é real, mas a instituição não o acolhe: uma família que desaprova, uma igreja que se recusa a abençoar. Encontre ou construa o círculo que acolhe."
+        },
+        "both": {
+          "en": "The joy has dimmed and no form fits it, so you put off every decision. Start with a small private ritual of your own, a dinner or a walk, before anything formal.",
+          "pt": "A alegria esmaeceu e nenhuma forma serve, então você adia toda decisão. Comece com um pequeno ritual particular, um jantar ou uma caminhada, antes de qualquer coisa formal."
+        }
+      },
+      "jungian": {
+        "en": "A ritual, for Jung, was a way of giving an inner experience a shared form so it could be held and remembered. Here a person feels the Self, the sense of wholeness, in an ordinary family life and looks for a way to honour it. The gift is joy anchored in something lasting. The shadow is handing the meaning over to an institution and forgetting that you were the ones who made it.",
+        "pt": "Para Jung, um ritual era um jeito de dar a uma experiência interior uma forma compartilhada, para que ela pudesse ser guardada e lembrada. Aqui o Self, a sensação de inteireza, aparece numa vida familiar comum, e surge a vontade de honrá-lo. O ganho é uma alegria ancorada em algo duradouro. A sombra é entregar o sentido a uma instituição e esquecer que foram vocês que o criaram."
+      }
+    }
+  ]
+}

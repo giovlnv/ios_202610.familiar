@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "cups04",
+    "pents11"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups04",
+      "second": "pents11",
+      "title": {
+        "en": "A course you nearly skip",
+        "pt": "Um curso que você quase perde"
+      },
+      "keywords": {
+        "en": [
+          "Apathy",
+          "New study",
+          "Reluctant start",
+          "Curiosity returning"
+        ],
+        "pt": [
+          "Apatia",
+          "Estudo novo",
+          "Um começo relutante",
+          "A curiosidade volta"
+        ]
+      },
+      "summary": {
+        "en": "Your manager at the logistics firm has put your name down for a fully funded evening diploma in supply-chain management, and the first session is on Tuesday. You feel no spark and spend Monday night drafting an email to pull out. In the end you go, sit at the back and are surprised when the tutor's first case study, about a single container stuck in Felixstowe, makes you laugh.",
+        "pt": "A sua gerente na empresa de logística inscreveu você num curso noturno de gestão da cadeia de suprimentos, todo pago, e a primeira aula é na terça. Você não sente faísca nenhuma e passa a segunda à noite rascunhando um e-mail para desistir. No fim você vai, senta no fundo e se surpreende quando o primeiro estudo de caso do professor, sobre um único contêiner preso em Felixstowe, faz você rir."
+      },
+      "negative": {
+        "en": "Starting something new while feeling flat can make you look for reasons to quit before you have given it a chance. If you drop out in week one, you will never know whether the interest would have grown.",
+        "pt": "Começar algo novo sem ânimo pode fazer você procurar motivos para largar antes de dar uma chance. Se você desiste na primeira semana, nunca vai saber se o interesse teria crescido."
+      },
+      "advice": {
+        "en": "Commit to the first six sessions before judging the course, and ask one question in each, however small.",
+        "pt": "Comprometa-se com as seis primeiras aulas antes de julgar o curso, e faça uma pergunta em cada uma, por menor que seja."
+      },
+      "reversed": {
+        "first": {
+          "en": "The flatness is partly resentment at being sent rather than choosing. Find one part of the subject you would have chosen anyway.",
+          "pt": "O desânimo é em parte ressentimento por terem mandado você em vez de você escolher. Encontre uma parte do assunto que você teria escolhido de qualquer jeito."
+        },
+        "second": {
+          "en": "The course is dry in places and the reading list long. Focus on the case studies, where the subject comes alive.",
+          "pt": "O curso é árido em alguns trechos e a lista de leitura é longa. Concentre-se nos estudos de caso, onde o assunto ganha vida."
+        },
+        "both": {
+          "en": "You send the withdrawal email and spend Tuesday evenings at home feeling no better. Ask whether the next intake has space.",
+          "pt": "Você manda o e-mail de desistência e passa as noites de terça em casa sem se sentir melhor. Pergunte se a próxima turma tem vaga."
+        }
+      },
+      "jungian": {
+        "en": "The humble act of beginning can loosen apathy. The psyche does not always need enthusiasm before it acts; sometimes enthusiasm follows the action. Jung valued the attitude of the beginner, open and unknowing, as a way of letting new interests take root. A shipping container stuck in Felixstowe can be the unlikely door.",
+        "pt": "O ato humilde de começar pode afrouxar a apatia. A psique nem sempre precisa de entusiasmo antes de agir; às vezes o entusiasmo vem depois da ação. Jung valorizava a atitude de quem começa, aberta e sem saber, como um jeito de deixar interesses novos criarem raiz. Um contêiner preso em Felixstowe pode ser a porta improvável."
+      }
+    },
+    {
+      "first": "pents11",
+      "second": "cups04",
+      "title": {
+        "en": "An eager student goes quiet",
+        "pt": "O entusiasmo dos estudos silencia"
+      },
+      "keywords": {
+        "en": [
+          "Early enthusiasm",
+          "Waning interest",
+          "Plateau",
+          "Renewing commitment"
+        ],
+        "pt": [
+          "Entusiasmo inicial",
+          "Interesse que diminui",
+          "Platô",
+          "Renovar o compromisso"
+        ]
+      },
+      "summary": {
+        "en": "You began your Open University degree in geology with great zeal, filling notebooks and joining every field trip. Halfway through the second year, the modules have become technical and the field trips cancelled, and you find yourself skipping tutorials and staring at the textbooks without taking anything in.",
+        "pt": "Você começou a sua graduação a distância em geologia com muito fervor, enchendo cadernos e indo a todas as saídas de campo. Na metade do segundo ano, as disciplinas ficaram técnicas e as saídas de campo foram canceladas, e você se pega faltando às tutorias e olhando os livros sem absorver nada."
+      },
+      "negative": {
+        "en": "The middle of a long course can feel like a desert. If you drift away now, the effort of the first year may be wasted.",
+        "pt": "O meio de um curso longo pode parecer um deserto. Se você se afasta agora, o esforço do primeiro ano pode se perder."
+      },
+      "advice": {
+        "en": "Talk to your tutor about the slump, and plan one field trip of your own to remind you why you started.",
+        "pt": "Converse com o seu tutor sobre a queda, e planeje uma saída de campo por conta própria para lembrar por que começou."
+      },
+      "reversed": {
+        "first": {
+          "en": "Your early excitement was partly novelty, and now the real work begins. Find a slower, steadier reason to continue, such as the rocks on your own coastline.",
+          "pt": "A empolgação do começo era em parte novidade, e agora começa o trabalho de verdade. Encontre um motivo mais lento e mais firme para continuar, como as rochas do seu próprio litoral."
+        },
+        "second": {
+          "en": "The course has lost its practical side, and you miss being outdoors. Join a local geology society for field walks.",
+          "pt": "O curso perdeu o lado prático, e você sente falta do ar livre. Entre num grupo local de geologia para fazer caminhadas de campo."
+        },
+        "both": {
+          "en": "You defer the course indefinitely and the books gather dust on the landing. Set a date to decide properly, rather than letting the drift decide.",
+          "pt": "Você adia o curso sem data e os livros juntam poeira no corredor. Marque uma data para decidir de verdade, em vez de deixar a deriva decidir."
+        }
+      },
+      "jungian": {
+        "en": "Early enthusiasm often fades when study becomes difficult and the novelty wears thin. Jung recognised that the psyche needs a deeper motive than novelty to sustain long effort. Reconnecting with the original wonder, the first time a cliff face read like a history book, can turn a tired student back into a curious one.",
+        "pt": "O entusiasmo inicial muitas vezes se apaga quando o estudo fica difícil e a novidade se desgasta. Jung reconhecia que a psique precisa de um motivo mais fundo do que a novidade para sustentar um esforço longo. Reencontrar o encanto original, a primeira vez que um paredão de rocha pareceu um livro de história, pode devolver a curiosidade a quem estuda com cansaço."
+      }
+    }
+  ]
+}

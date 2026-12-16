@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "m15",
+    "pents05"
+  ],
+  "by": "qwen",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "m15",
+      "second": "pents05",
+      "title": {
+        "en": "The habit that costs the coat",
+        "pt": "O hábito que custa o agasalho"
+      },
+      "keywords": {
+        "en": [
+          "Secret spending, empty fridge",
+          "Pride locks the door",
+          "Dependence leads to the cold",
+          "Help is closer than it looks"
+        ],
+        "pt": [
+          "Gasto secreto, geladeira vazia",
+          "O orgulho tranca a porta",
+          "A dependência leva ao frio",
+          "A ajuda está mais perto do que parece"
+        ]
+      },
+      "summary": {
+        "en": "A dependency has quietly eaten the reserves: the betting app, the friend you keep bailing out, the shopping that soothes on a bad day. One month the rent is short and you are outside in the cold, too ashamed to say how it happened. The light from a neighbour's window is right there, but asking feels impossible.",
+        "pt": "Uma dependência foi comendo as reservas em silêncio: o aplicativo de apostas, o amigo que você vive tirando do aperto, as compras que consolam num dia ruim. Num mês falta o aluguel e você fica do lado de fora, no frio, com vergonha demais para contar como aconteceu. A luz da janela de um vizinho está logo ali, mas pedir parece impossível."
+      },
+      "negative": {
+        "en": "Shame keeps the habit and the hardship sealed together. You would rather struggle alone than admit what drained the account, so the hole grows deeper in silence.",
+        "pt": "A vergonha mantém o hábito e a dificuldade lacrados juntos. Sofrer na solidão parece melhor do que admitir o que esvaziou a conta, então o buraco cresce em silêncio."
+      },
+      "advice": {
+        "en": "Tell one person the whole story, numbers included. Then take the practical help they offer, a debt adviser, a lift, a meal, without arguing that you do not deserve it.",
+        "pt": "Conte a história inteira a uma pessoa, com os números. Depois aceite a ajuda prática que ela oferecer, um orientador de dívidas, uma carona, uma refeição, sem discutir se você merece."
+      },
+      "reversed": {
+        "first": {
+          "en": "The habit is hidden even from you, so the hardship seems to come from nowhere. Tracing where the money or the time actually went shows you what the cold is made of.",
+          "pt": "O hábito está escondido até de você, então a dificuldade parece vir do nada. Rastrear para onde o dinheiro ou o tempo de fato foram mostra do que o frio é feito."
+        },
+        "second": {
+          "en": "The habit has cost you, but the loss stays mostly private: a lean month, a worn-out feeling. You can still turn it round before it becomes a crisis anyone else sees.",
+          "pt": "O hábito cobrou o seu preço, mas a perda fica quase toda no privado: um mês apertado, uma sensação de desgaste. Ainda dá para virar o jogo antes que vire uma crise que os outros vejam."
+        },
+        "both": {
+          "en": "The pull is fading and the lack is easing, yet you stay braced for the worst. Let one good week count; a small celebration teaches the body that the winter is over.",
+          "pt": "A tentação está sumindo e a falta está aliviando, mas você continua de guarda para o pior. Deixe uma semana boa valer; uma pequena comemoração ensina ao corpo que o inverno acabou."
+        }
+      },
+      "jungian": {
+        "en": "Shadow material that is never faced tends to arrive as fate. The person who would not look at the craving finds it again as an empty purse and a cold doorstep. Shame is the guard here: it insists the outcast must stay outside. Grace starts when they knock on the lit door and let someone see them.",
+        "pt": "O material da sombra que nunca é encarado costuma chegar como destino. Quem não quis olhar para a fissura a reencontra como uma carteira vazia e uma soleira fria. A vergonha é a sentinela aqui: ela insiste que quem está excluído deve ficar do lado de fora. A graça começa quando a pessoa bate na porta iluminada e se deixa ver."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "m15",
+      "title": {
+        "en": "Hardship that sells you cheap",
+        "pt": "Uma dificuldade que vende você barato"
+      },
+      "keywords": {
+        "en": [
+          "Desperate bargains",
+          "Relief that turns into a trap",
+          "Need opens the door",
+          "Survival mode as a cage"
+        ],
+        "pt": [
+          "Acordos desesperados",
+          "Um alívio que vira armadilha",
+          "A necessidade abre a porta",
+          "O modo sobrevivência como gaiola"
+        ]
+      },
+      "summary": {
+        "en": "The loss comes first: redundancy, a breakup that takes half the furniture, a long illness that eats the savings. From inside that cold, any warmth looks good, and you sign up for the payday loan, the job with the bullying manager, the person who comforts you on their terms. Need, not desire, writes the deal.",
+        "pt": "A perda vem antes: uma demissão, um término que leva metade dos móveis, uma doença longa que come as economias. De dentro desse frio, qualquer calor parece bom, e você assina o empréstimo rápido, aceita o emprego com o chefe que humilha, a pessoa que consola você nos termos dela. É a necessidade, não o desejo, que escreve o acordo."
+      },
+      "negative": {
+        "en": "Short-term relief hides long-term cost. The thing that rescued you in a bad month quietly becomes the thing you cannot leave once the month is over.",
+        "pt": "O alívio de curto prazo esconde o custo de longo prazo. O que salvou você num mês ruim vira, em silêncio, aquilo que você não consegue deixar quando o mês passa."
+      },
+      "advice": {
+        "en": "Before you accept any rescue this week, read the terms twice and ask what it will cost in a year. Look for help from people or services that want nothing back.",
+        "pt": "Antes de aceitar qualquer resgate esta semana, leia os termos duas vezes e pergunte quanto ele vai custar daqui a um ano. Busque ajuda de pessoas ou serviços que não querem nada em troca."
+      },
+      "reversed": {
+        "first": {
+          "en": "The hardship is felt more inside than in the bank: a sense of not being enough. That inner poverty, more than any real lack, is what makes the bad bargain tempting.",
+          "pt": "A dificuldade é sentida mais por dentro do que no banco: uma sensação de não ser suficiente. Essa pobreza interior, mais do que qualquer falta real, é o que torna tentador o mau negócio."
+        },
+        "second": {
+          "en": "You are struggling, but the pull towards a quick fix stays weak. You notice the tempting offer and walk past it, which keeps the hard time from turning into a trap.",
+          "pt": "Você está com dificuldade, mas a atração por uma solução rápida continua fraca. Você nota a oferta tentadora e passa reto, o que impede que o tempo difícil vire armadilha."
+        },
+        "both": {
+          "en": "For now the lack is bearable and the temptation weak. Use the lull to build a small cushion and a list of honest people to call before the next cold spell.",
+          "pt": "Por ora a falta é suportável e a tentação é fraca. Use a trégua para juntar uma pequena reserva e uma lista de pessoas honestas para ligar antes da próxima onda de frio."
+        }
+      },
+      "jungian": {
+        "en": "The ego in survival mode narrows its sight to the next meal, and in that narrowing the shadow's offers look like kindness. This is how a frightened person ends up in a bargain they would never make in daylight. Their task is to widen the view again. With food and warmth secured, they can choose freely.",
+        "pt": "O ego em modo sobrevivência estreita a visão até a próxima refeição, e nesse estreitamento as ofertas da sombra parecem gentileza. É assim que uma pessoa assustada acaba num acordo que nunca faria à luz do dia. A tarefa dela é alargar a visão de novo. Com comida e abrigo garantidos, ela pode escolher livremente."
+      }
+    }
+  ]
+}

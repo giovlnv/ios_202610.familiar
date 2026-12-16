@@ -1,0 +1,114 @@
+{
+  "pair": [
+    "cups06",
+    "pents05"
+  ],
+  "by": "claude",
+  "reviewed": true,
+  "readings": [
+    {
+      "first": "cups06",
+      "second": "pents05",
+      "title": {
+        "en": "Better days, harder now",
+        "pt": "Dias melhores, agora mais difíceis"
+      },
+      "keywords": {
+        "en": [
+          "Remembering better times",
+          "Pride refusing help",
+          "Present hardship",
+          "Solidarity within reach"
+        ],
+        "pt": [
+          "Lembrar tempos melhores",
+          "O orgulho que recusa ajuda",
+          "Um aperto no presente",
+          "Solidariedade ao alcance"
+        ]
+      },
+      "summary": {
+        "en": "You grew up in a house where money was never discussed because it was never short. Now, with your hours cut and the rent rising, you keep picturing those easy Christmases and feel too ashamed to tell anyone how tight things have become.",
+        "pt": "Você cresceu numa casa onde nunca se falava de dinheiro porque ele nunca faltava. Agora, com as suas horas cortadas e o aluguel subindo, você não para de imaginar aqueles Natais tranquilos, e a vergonha impede você de contar a alguém o quanto as coisas apertaram."
+      },
+      "negative": {
+        "en": "Comparing now with a comfortable past makes the hardship feel like failure. Pride keeps you from help that is close by.",
+        "pt": "Comparar o agora com um passado confortável faz o aperto parecer fracasso. O orgulho afasta você de uma ajuda que está perto."
+      },
+      "advice": {
+        "en": "Tell one friend plainly what is going on, and book an appointment with a free debt advice service.",
+        "pt": "Conte com clareza a um amigo o que está acontecendo, e marque um horário num serviço gratuito de orientação sobre dívidas."
+      },
+      "reversed": {
+        "first": {
+          "en": "The past was less comfortable than you remember, and nostalgia hides lessons from leaner times. Ask an older relative how they managed.",
+          "pt": "O passado foi menos confortável do que você lembra, e a nostalgia esconde lições de tempos mais magros. Pergunte a um parente mais velho como ele se virava."
+        },
+        "second": {
+          "en": "A neighbour or friend holds out help, but you refuse it out of habit. Accept one small thing and notice that it does not diminish you.",
+          "pt": "Um vizinho ou um amigo estende a mão, mas você recusa por hábito. Aceite uma coisa pequena e repare que isso não diminui você."
+        },
+        "both": {
+          "en": "Silence and cutting back alone become the plan, and no one notices. A single honest phone call would break the isolation.",
+          "pt": "O silêncio e os cortes sem ajuda de ninguém viram o plano, e ninguém percebe. Um único telefonema honesto quebraria o isolamento."
+        }
+      },
+      "jungian": {
+        "en": "Identification with a role, mistaking yourself for a part you play, here means being the one from the comfortable family. Hardship strips that role away. You find that you are still you without it, and that asking for help is a human act rather than a fall.",
+        "pt": "Identificação com um papel, confundir-se com um personagem que você representa, aqui significa ser a pessoa da família confortável. O aperto arranca esse papel. Você descobre que continua sendo você sem ele, e que pedir ajuda é um gesto humano, e não uma queda."
+      }
+    },
+    {
+      "first": "pents05",
+      "second": "cups06",
+      "title": {
+        "en": "Hard times, a familiar face",
+        "pt": "Tempos duros, um rosto conhecido"
+      },
+      "keywords": {
+        "en": [
+          "Hardship shared",
+          "Kindness from your past",
+          "Accepting help",
+          "Warmth in a lean winter"
+        ],
+        "pt": [
+          "Um aperto compartilhado",
+          "A bondade vinda do seu passado",
+          "Aceitar ajuda",
+          "Calor num inverno magro"
+        ]
+      },
+      "summary": {
+        "en": "Money is tight this winter and you finally walk into the community pantry at the church hall, cheeks burning. The volunteer behind the table turns out to be your old childminder, who greets you by your childhood nickname and sends you home with a bag of food and an invitation to tea.",
+        "pt": "O dinheiro está curto neste inverno e você finalmente entra na despensa comunitária do salão da paróquia, com o rosto ardendo. A voluntária atrás da mesa é a sua antiga babá, que cumprimenta você pelo apelido de infância e manda você para casa com uma sacola de comida e um convite para um chá."
+      },
+      "negative": {
+        "en": "Old comfort can make you feel small again, a child being fed rather than an adult in a hard patch. Shame can keep you from going back.",
+        "pt": "O conforto antigo pode fazer você voltar a ser criança, alguém que recebe comida, em vez de uma pessoa adulta numa fase difícil. A vergonha pode impedir você de voltar."
+      },
+      "advice": {
+        "en": "Accept the tea, and when things ease, offer an afternoon of your own time at the pantry.",
+        "pt": "Aceite o chá, e quando as coisas melhorarem, ofereça uma tarde do seu tempo à despensa."
+      },
+      "reversed": {
+        "first": {
+          "en": "You will not admit the hardship, and the friendly face makes it harder to hide. Let her see the truth, since she has seen worse.",
+          "pt": "Você não admite o aperto, e o rosto amigo torna mais difícil esconder. Deixe que ela veja a verdade, já que ela já viu coisa pior."
+        },
+        "second": {
+          "en": "The kindness reopens painful memories of a childhood that was also lean. Notice the old fear, then remind yourself what has changed.",
+          "pt": "A bondade reabre memórias dolorosas de uma infância que também foi magra. Repare no medo antigo, e depois lembre a si o que mudou."
+        },
+        "both": {
+          "en": "You walk past the hall twice and go home empty-handed. Going in with a friend next time would make it easier.",
+          "pt": "Você passa duas vezes pela porta do salão e volta para casa de mãos vazias. Entrar com um amigo da próxima vez facilitaria."
+        }
+      },
+      "jungian": {
+        "en": "Kinship libido, the instinct that binds people into families and tribes, is what pulls you towards that familiar face. In hardship it reminds you that you belong somewhere. You let yourself be recognised and fed, and the belonging becomes something you can later give back.",
+        "pt": "A libido de parentesco, o instinto que une as pessoas em famílias e tribos, é o que puxa você para aquele rosto conhecido. No aperto, ela lembra que você pertence a algum lugar. Você se deixa reconhecer e alimentar, e o pertencimento vira algo que mais tarde você pode devolver."
+      }
+    }
+  ]
+}
