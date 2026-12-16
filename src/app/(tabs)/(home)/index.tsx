@@ -31,6 +31,7 @@ import { streaks } from '../../../streaks';
 import { BookletCover } from '../../../components/CardStudy';
 import { ComboCover } from '../../../components/ComboCover';
 import { intro, lx, studyCount } from '../../../cardStudy';
+import { ciganoIntro } from '../../../cigano';
 import { Marquee } from '../../../components/Marquee';
 
 export default function Home() {
@@ -296,27 +297,37 @@ export default function Home() {
         onPick={(id, rev) => sysPick && logSys(sysPick, id, rev)}
       />
 
+      {(tarotOn || lenOn) && <Text accessibilityRole="header" style={s.h2}>{tr("Booklet")}</Text>}
       {tarotOn && (
-        <>
-          <Text accessibilityRole="header" style={s.h2}>{tr("Booklet")}</Text>
-          <Pressable style={s.booklet} onPress={() => router.push('/card-study')}>
-            <BookletCover size={110} />
-            <View style={{ flex: 1, gap: 2 }}>
-              <Text accessibilityRole="header" style={s.bookletTitle}>{lx(intro.title)}</Text>
-              <Text style={s.bookletTag}>{lx(intro.tagline)}</Text>
-              <Text style={s.dim}>{tr("{0} of 78 cards", { 0: studyCount() })}</Text>
-            </View>
-            <Ionicons name="chevron-forward" size={18} color={c.dim} />
-          </Pressable>
-          <Pressable style={[s.booklet, { marginTop: 8 }]} onPress={() => router.push('/combos')}>
-            <ComboCover size={110} />
-            <View style={{ flex: 1, gap: 2 }}>
-              <Text accessibilityRole="header" style={s.bookletTitle}>{tr("Card combinations")}</Text>
-              <Text style={s.bookletTag}>{tr("Two cards, in the order they came out")}</Text>
-            </View>
-            <Ionicons name="chevron-forward" size={18} color={c.dim} />
-          </Pressable>
-        </>
+        <Pressable style={[s.booklet, { marginBottom: 8 }]} onPress={() => router.push('/card-study')}>
+          <BookletCover size={110} />
+          <View style={{ flex: 1, gap: 2 }}>
+            <Text accessibilityRole="header" style={s.bookletTitle}>{lx(intro.title)}</Text>
+            <Text style={s.bookletTag}>{lx(intro.tagline)}</Text>
+            <Text style={s.dim}>{tr("{0} of 78 cards", { 0: studyCount() })}</Text>
+          </View>
+          <Ionicons name="chevron-forward" size={18} color={c.dim} />
+        </Pressable>
+      )}
+      {lenOn && (
+        <Pressable style={[s.booklet, { marginBottom: 8 }]} onPress={() => router.push('/cigano')}>
+          <BookletCover size={110} />
+          <View style={{ flex: 1, gap: 2 }}>
+            <Text accessibilityRole="header" style={s.bookletTitle}>{lx(ciganoIntro.title)}</Text>
+            <Text style={s.bookletTag}>{lx(ciganoIntro.tagline)}</Text>
+          </View>
+          <Ionicons name="chevron-forward" size={18} color={c.dim} />
+        </Pressable>
+      )}
+      {tarotOn && (
+        <Pressable style={s.booklet} onPress={() => router.push('/combos')}>
+          <ComboCover size={110} />
+          <View style={{ flex: 1, gap: 2 }}>
+            <Text accessibilityRole="header" style={s.bookletTitle}>{tr("Card combinations")}</Text>
+            <Text style={s.bookletTag}>{tr("Two cards, in the order they came out")}</Text>
+          </View>
+          <Ionicons name="chevron-forward" size={18} color={c.dim} />
+        </Pressable>
       )}
 
       {listening.length > 0 && (
