@@ -295,6 +295,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 137 | 14 | wands10-cups10..14 and wands10-pents01..09; helper drafted, lead reviewed: 11 fixes (masculine generics for unknown or mixed people, one stiff verb). Note: wands10-cups13 keeps participation mystique in French with its gloss; pents01 turns a £12,000 inheritance into sessenta mil reais |
 | 138 | 14 | wands10-pents10..14 and wands10-swords01..09; lead drafted, helper reviewed: 29 fixes (stiff or calqued phrasing, plural imperatives with no couple addressed, one participle agreeing with the reader) |
 | 139 | 14 | wands10-swords10..14, wands10-wands11..14 and wands11-cups01..05; helper drafted, lead reviewed: no fixes needed (the drafter had already neutralised a mixed pair of mechanics and an unspecified first baby) |
+| 140 | 14 | wands11-cups06..14 and wands11-pents01..05; lead drafted, helper reviewed: 42 fixes (stiff or calqued wording, a few masculine generics, 'ansiosa' read as anxious). Note: wands11-cups07 turns houses in Portugal and Portuguese lessons into Rome and Italian lessons |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 

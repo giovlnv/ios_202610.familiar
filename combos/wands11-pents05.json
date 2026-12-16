@@ -10,7 +10,8 @@
       "first": "wands11",
       "second": "pents05",
       "title": {
-        "en": "The first winter of the stall"
+        "en": "The first winter of the stall",
+        "pt": "O primeiro inverno da barraca"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Takings drop with the cold",
           "Help from the café",
           "Keenness tested by lack"
+        ],
+        "pt": [
+          "Uma barraca de molho de pimenta",
+          "As vendas caem com o frio",
+          "Ajuda do café",
+          "Empolgação testada pela falta"
         ]
       },
       "summary": {
-        "en": "You started a market stall selling your own hot sauce last spring, full of plans and photos. Now the winter market is half empty, the takings barely cover the pitch fee, and you go over the bills every night. Vesna, who runs the café beside the market, has offered you a shelf by her till, and pride is stopping you from saying yes."
+        "en": "You started a market stall selling your own hot sauce last spring, full of plans and photos. Now the winter market is half empty, the takings barely cover the pitch fee, and you go over the bills every night. Vesna, who runs the café beside the market, has offered you a shelf by her till, and pride is stopping you from saying yes.",
+        "pt": "Você abriu na primavera passada uma barraca na feira vendendo o seu próprio molho de pimenta, com muitos planos e fotos. Agora a feira de inverno está meio vazia, as vendas mal cobrem a taxa do ponto, e você repassa as contas toda noite. Vesna, que toca o café ao lado da feira, ofereceu uma prateleira perto do caixa dela, e o orgulho está impedindo você de dizer sim."
       },
       "negative": {
-        "en": "Hardship can make you feel you have to prove the stall alone. Refusing Vesna's shelf because it feels like charity keeps you out in the cold for no good reason."
+        "en": "Hardship can make you feel you have to prove the stall alone. Refusing Vesna's shelf because it feels like charity keeps you out in the cold for no good reason.",
+        "pt": "O aperto pode dar a sensação de que você precisa provar sem ajuda que a barraca dá certo. Recusar a prateleira de Vesna por parecer caridade deixa você no frio sem motivo."
       },
       "advice": {
-        "en": "Accept Vesna's offer and agree a fair cut for her. Use the quiet weeks to cost each bottle properly."
+        "en": "Accept Vesna's offer and agree a fair cut for her. Use the quiet weeks to cost each bottle properly.",
+        "pt": "Aceite a oferta de Vesna e combine uma porcentagem justa para ela. Use as semanas paradas para calcular direito o custo de cada garrafa."
       },
       "reversed": {
         "first": {
-          "en": "The start was shakier than you let on, and the stall never had a clear plan. The lean months expose that; write the plan now, so the shelf at Vesna's is a step and not a rescue."
+          "en": "The start was shakier than you let on, and the stall never had a clear plan. The lean months expose that; write the plan now, so the shelf at Vesna's is a step and not a rescue.",
+          "pt": "O começo foi mais bambo do que você deixou ver, e a barraca nunca teve um plano claro. Os meses magros expõem isso; escreva o plano agora, para que a prateleira no café de Vesna seja um passo, e não um resgate."
         },
         "second": {
-          "en": "Money is tight, but not as bad as the fear says. You are counting losses that have not happened yet; check the real figures before you decide anything about the stall."
+          "en": "Money is tight, but not as bad as the fear says. You are counting losses that have not happened yet; check the real figures before you decide anything about the stall.",
+          "pt": "O dinheiro está curto, mas não tanto quanto o medo diz. Você está contando prejuízos que ainda não aconteceram; confira os números reais antes de decidir qualquer coisa sobre a barraca."
         },
         "both": {
-          "en": "You stop going to the market and tell nobody why. Message Vesna, say plainly that things are hard, and ask what has worked for her in slow months."
+          "en": "You stop going to the market and tell nobody why. Message Vesna, say plainly that things are hard, and ask what has worked for her in slow months.",
+          "pt": "Você para de ir à feira e não conta a ninguém por quê. Mande uma mensagem a Vesna, diga com clareza que as coisas estão difíceis e pergunte o que funcionou para ela nos meses fracos."
         }
       },
       "jungian": {
-        "en": "The hero in myth sets out eagerly and then meets a first ordeal that tests whether the quest was real. Your stall is in that ordeal now. The young hero's mistake is to think that accepting help means failing the test, when in most stories the helper is part of it. Taking Vesna's shelf is the hero accepting a guide, not giving up."
+        "en": "The hero in myth sets out eagerly and then meets a first ordeal that tests whether the quest was real. Your stall is in that ordeal now. The young hero's mistake is to think that accepting help means failing the test, when in most stories the helper is part of it. Taking Vesna's shelf is the hero accepting a guide, not giving up.",
+        "pt": "O herói do mito parte cheio de vontade e logo encontra uma primeira provação que testa se a busca era real. A sua barraca está nessa provação agora. O erro do herói jovem é achar que aceitar ajuda é falhar no teste, quando na maioria das histórias quem ajuda faz parte dele. Aceitar a prateleira de Vesna é o herói aceitando um guia, não desistindo."
       }
     },
     {
       "first": "pents05",
       "second": "wands11",
       "title": {
-        "en": "A letter after the lean year"
+        "en": "A letter after the lean year",
+        "pt": "Uma carta depois do ano magro"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Help you nearly missed",
           "A free evening course",
           "Saying yes out loud"
+        ],
+        "pt": [
+          "Um ano de orçamento apertado",
+          "Uma ajuda quase perdida",
+          "Um curso noturno gratuito",
+          "Dizer sim em voz alta"
         ]
       },
       "summary": {
-        "en": "After a year of debt repayments and cutting back on everything, you have grown used to expecting nothing. Then a letter arrives: the free bookkeeping course you applied for at the library has a place for you. Your friend Seraphine, who told you about it, is already planning to celebrate, and the hard stretch opens onto a small, eager beginning."
+        "en": "After a year of debt repayments and cutting back on everything, you have grown used to expecting nothing. Then a letter arrives: the free bookkeeping course you applied for at the library has a place for you. Your friend Seraphine, who told you about it, is already planning to celebrate, and the hard stretch opens onto a small, eager beginning.",
+        "pt": "Depois de um ano pagando dívidas e cortando tudo, você se acostumou a não esperar nada. Então chega uma carta: o curso gratuito de contabilidade básica para o qual você se inscreveu na biblioteca tem uma vaga para você. Sua amiga Seraphine, que falou do curso, já está planejando comemorar, e o trecho difícil se abre para um começo pequeno e animado."
       },
       "negative": {
-        "en": "After so long without, good news can feel suspicious. You could talk yourself out of the course, telling yourself it is too late or that people like you do not get places."
+        "en": "After so long without, good news can feel suspicious. You could talk yourself out of the course, telling yourself it is too late or that people like you do not get places.",
+        "pt": "Depois de tanto tempo sem, uma boa notícia pode parecer suspeita. Você pode se convencer a desistir do curso, repetindo que é tarde demais ou que gente como você não consegue vaga."
       },
       "advice": {
-        "en": "Reply to accept straight away. Tell Seraphine and let her celebrate with you, even if you feel awkward about it."
+        "en": "Reply to accept straight away. Tell Seraphine and let her celebrate with you, even if you feel awkward about it.",
+        "pt": "Responda aceitando na hora. Conte a Seraphine e deixe que ela comemore com você, mesmo com algum constrangimento."
       },
       "reversed": {
         "first": {
-          "en": "The hard year is still pressing on you, and the course arrives before you have room to think. Start it anyway, and ask the tutor how to keep the first month manageable."
+          "en": "The hard year is still pressing on you, and the course arrives before you have room to think. Start it anyway, and ask the tutor how to keep the first month manageable.",
+          "pt": "O ano difícil ainda pesa, e o curso chega antes que haja espaço para pensar. Comece mesmo assim, e pergunte a quem dá a aula como manter o primeiro mês administrável."
         },
         "second": {
-          "en": "The place is offered, but you hesitate and the start date slips by. Ring the library and ask about the next intake, so the chance does not close for good."
+          "en": "The place is offered, but you hesitate and the start date slips by. Ring the library and ask about the next intake, so the chance does not close for good.",
+          "pt": "A vaga é oferecida, mas você hesita e a data de início passa. Ligue para a biblioteca e pergunte sobre a próxima turma, para que a chance não se feche de vez."
         },
         "both": {
-          "en": "Money is still tight and the letter sits unopened in a drawer. Open it with Seraphine beside you and read it together."
+          "en": "Money is still tight and the letter sits unopened in a drawer. Open it with Seraphine beside you and read it together.",
+          "pt": "O dinheiro ainda está curto e a carta fica fechada numa gaveta. Abra a carta com Seraphine ao seu lado e leia junto com ela."
         }
       },
       "jungian": {
-        "en": "Introversion of libido is Jung's term for interest that withdraws from the outer world into the inner one, often in hard times. For a year your attention has been turned inward, counting and coping. The letter marks the moment that interest begins to flow outward again, towards learning and people. Let it go: the inward time did its work, and staying there now would only keep you small."
+        "en": "Introversion of libido is Jung's term for interest that withdraws from the outer world into the inner one, often in hard times. For a year your attention has been turned inward, counting and coping. The letter marks the moment that interest begins to flow outward again, towards learning and people. Let it go: the inward time did its work, and staying there now would only keep you small.",
+        "pt": "Introversão da libido é o termo de Jung para o interesse que se retira do mundo de fora para o de dentro, muitas vezes em tempos difíceis. Durante um ano a sua atenção esteve voltada para dentro, contando e dando conta. A carta marca o momento em que esse interesse começa a fluir para fora de novo, rumo ao estudo e às pessoas. Deixe que ele vá: o tempo de recolhimento fez o seu trabalho, e ficar ali agora só encolheria a sua vida."
       }
     }
   ]
