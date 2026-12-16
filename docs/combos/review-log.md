@@ -300,6 +300,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 142 | 14 | wands11-swords06..14, wands11-wands12..14 and wands12-cups01..02; helper drafted, lead reviewed: 3 fixes (two masculine generics, a title that named a role differently from the summary). Note: miles become km, August loses 'summer', a British council becomes a câmara municipal |
 | 143 | 14 | wands12 cups03–14, pents01–02; lead drafted, helper reviewed, 31 fixes (mostly calqued phrasing; pents01 £15,000 as setenta e cinco mil reais) |
 | 144 | 14 | wands12 pents03–14, swords01–02; lead drafted, helper reviewed, 19 fixes (mostly awkward phrasing; pents04 £20,000 as cem mil reais) |
+| 145 | 14 | wands12 swords03–14, wands13, wands14; helper drafted, lead reviewed, 7 fixes (masculine generics, landlord as a imobiliária/administradora; swords09 £400 as dois mil reais) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
