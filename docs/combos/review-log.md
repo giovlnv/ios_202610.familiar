@@ -298,6 +298,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 140 | 14 | wands11-cups06..14 and wands11-pents01..05; lead drafted, helper reviewed: 42 fixes (stiff or calqued wording, a few masculine generics, 'ansiosa' read as anxious). Note: wands11-cups07 turns houses in Portugal and Portuguese lessons into Rome and Italian lessons |
 | 141 | 14 | wands11-pents06..14 and wands11-swords01..05; lead drafted, helper reviewed: 41 fixes (stiff or ambiguous phrasing, a few words agreeing with the reader, an accountant given a gender). Note: wands11-pents11 turns Portuguese study into Italian study |
 | 142 | 14 | wands11-swords06..14, wands11-wands12..14 and wands12-cups01..02; helper drafted, lead reviewed: 3 fixes (two masculine generics, a title that named a role differently from the summary). Note: miles become km, August loses 'summer', a British council becomes a câmara municipal |
+| 143 | 14 | wands12 cups03–14, pents01–02; lead drafted, helper reviewed, 31 fixes (mostly calqued phrasing; pents01 £15,000 as setenta e cinco mil reais) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
