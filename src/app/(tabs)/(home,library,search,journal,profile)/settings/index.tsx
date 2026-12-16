@@ -1,4 +1,4 @@
-import { isPublic } from '../../../../variant';
+import { isPublic, isTester } from '../../../../variant';
 import { t as tr, uiLang } from '../../../../i18n';
 import { useCallback, useState } from 'react';
 import { Linking, Text, View } from 'react-native';
@@ -44,6 +44,7 @@ export default function Settings() {
       <Text style={ss.label}>{tr("Account")}</Text>
       <View style={[ss.menu, { marginTop: 6 }]}>
         {!isPublic && <MenuRow icon="key-outline" title={tr("Keys")} sub={tr("Claude chat")} to="/settings/account" />}
+        {isTester && <MenuRow icon="library-outline" title={tr("Books")} sub={tr("Address and token, books to get")} to="/settings/calliope" />}
         <MenuRow icon="cloud-upload-outline" title={tr("Backups")} sub={isPublic ? tr("Backup file") : tr("Last ares backup: {0}", { 0: when(sync.lastAres) })} to="/settings/backups" />
       </View>
       <Text style={ss.label}>{tr("App")}</Text>

@@ -48,6 +48,7 @@ export function openEpub(bytes: Uint8Array) {
   if (!opfPath) throw new Error('Not an EPUB file');
   const opf = text(opfPath);
   const title = clean(opf.match(/<dc:title[^>]*>([\s\S]*?)<\/dc:title>/i)?.[1] ?? '') || 'Untitled';
+  const lang = clean(opf.match(/<dc:language[^>]*>([\s\S]*?)<\/dc:language>/i)?.[1] ?? '').toLowerCase().slice(0, 2);
   const items: Record<string, { href: string; props?: string; type?: string }> = {};
   for (const tag of opf.match(/<item\s[^>]*>/gi) ?? [])
     items[attr(tag, 'id') ?? ''] = { href: join(opfPath, attr(tag, 'href') ?? ''), props: attr(tag, 'properties'), type: attr(tag, 'media-type') };
@@ -72,11 +73,11 @@ export function openEpub(bytes: Uint8Array) {
     const it = items[attr(ref, 'idref') ?? ''];
     if (it) spine.push({ href: it.href, named: names[it.href] });
   }
-  return { zip, text, title, spine };
+  return { zip, text, title, lang, spine };
 }
 
-export function readEpub(bytes: Uint8Array): { title: string; drafts: Draft[] } {
-  const { text, title, spine } = openEpub(bytes);
+export function readEpub(bytes: Uint8Array): { title: string; lang?: string; drafts: Draft[] } {
+  const { text, title, lang, spine } = openEpub(bytes);
   const drafts: Draft[] = [];
   for (const it of spine) {
     const ps = paragraphs(text(it.href));
@@ -93,7 +94,7 @@ export function readEpub(bytes: Uint8Array): { title: string; drafts: Draft[] } 
     const words = wordCount(body);
     drafts.push({ title: head, text: body, words, keep: words >= 25 });
   }
-  return { title, drafts };
+  return { title, lang, drafts };
 }
 
 const root = () => new Directory(Paths.document, 'books');
