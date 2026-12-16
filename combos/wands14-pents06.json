@@ -10,7 +10,8 @@
       "first": "wands14",
       "second": "pents06",
       "title": {
-        "en": "Generosity with strings attached"
+        "en": "Generosity with strings attached",
+        "pt": "Generosidade que cobra o seu preço"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Giving and control",
           "Grants and gratitude",
           "Fair exchange"
+        ],
+        "pt": [
+          "O poder de quem dá",
+          "Dar e controlar",
+          "Bolsas e gratidão",
+          "Troca justa"
         ]
       },
       "summary": {
-        "en": "Your company is doing well and you set up a fund for young designers, choosing the winners yourself and mentoring each of them. You enjoy the role and they are grateful, but you notice you expect them to follow your advice, and one who did not has stopped calling."
+        "en": "Your company is doing well and you set up a fund for young designers, choosing the winners yourself and mentoring each of them. You enjoy the role and they are grateful, but you notice you expect them to follow your advice, and one who did not has stopped calling.",
+        "pt": "A sua empresa vai bem, e você cria um fundo para jovens designers, escolhe pessoalmente quem ganha e orienta cada pessoa. Você gosta do papel e há gratidão, mas percebe que espera ver os seus conselhos seguidos, e uma das pessoas que não os seguiu parou de ligar."
       },
       "negative": {
-        "en": "Generosity from a strong leader can turn into a quiet debt. If help must be repaid in loyalty, it stops being help."
+        "en": "Generosity from a strong leader can turn into a quiet debt. If help must be repaid in loyalty, it stops being help.",
+        "pt": "A generosidade de uma liderança forte pode virar uma dívida silenciosa. Se a ajuda precisa ser paga com lealdade, ela deixa de ser ajuda."
       },
       "advice": {
-        "en": "Hand the choice of winners to an independent panel and make clear that mentoring is optional."
+        "en": "Hand the choice of winners to an independent panel and make clear that mentoring is optional.",
+        "pt": "Passe a escolha de quem ganha para uma banca independente e deixe claro que a mentoria é opcional."
       },
       "reversed": {
         "first": {
-          "en": "You give to be seen as generous. Make one gift this year that no one will know came from you."
+          "en": "You give to be seen as generous. Make one gift this year that no one will know came from you.",
+          "pt": "Você dá para ganhar fama de generosidade. Faça este ano uma doação que ninguém saiba que veio de você."
         },
         "second": {
-          "en": "The fund grows but becomes a tool for your reputation. Ask past winners how it felt to receive it."
+          "en": "The fund grows but becomes a tool for your reputation. Ask past winners how it felt to receive it.",
+          "pt": "O fundo cresce, mas vira uma ferramenta para a sua reputação. Pergunte a quem já ganhou como foi receber a bolsa."
         },
         "both": {
-          "en": "The giving dries up or sours into control. Talk to the designer who stopped calling and listen without defending yourself."
+          "en": "The giving dries up or sours into control. Talk to the designer who stopped calling and listen without defending yourself.",
+          "pt": "As doações secam ou azedam e viram controle. Converse com a pessoa que parou de ligar e escute sem se defender."
         }
       },
       "jungian": {
-        "en": "Giving can carry the shadow of power; the benefactor rises as the receiver bows. Where love leads, power has little room, and where power leads, love tends to thin out. Noticing which of the two is driving your giving, honestly and without blame, changes how it lands for the people who receive it."
+        "en": "Giving can carry the shadow of power; the benefactor rises as the receiver bows. Where love leads, power has little room, and where power leads, love tends to thin out. Noticing which of the two is driving your giving, honestly and without blame, changes how it lands for the people who receive it.",
+        "pt": "Dar pode carregar a sombra do poder, o lado que não se quer ver: quem dá se eleva enquanto quem recebe se curva. Onde o amor conduz, o poder tem pouco espaço, e onde o poder conduz, o amor tende a minguar. Perceber qual dos dois move as suas doações, com honestidade e sem culpa, muda o jeito como elas chegam a quem recebe."
       }
     },
     {
       "first": "pents06",
       "second": "wands14",
       "title": {
-        "en": "Help received becomes a mission"
+        "en": "Help received becomes a mission",
+        "pt": "A ajuda recebida vira missão"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Paying it forward",
           "Leading from gratitude",
           "A cause takes shape"
+        ],
+        "pt": [
+          "Bondade recebida",
+          "Passar a gentileza adiante",
+          "Liderar pela gratidão",
+          "Uma causa ganha forma"
         ]
       },
       "summary": {
-        "en": "When you lost your job, a local business owner gave you a part-time role and taught you the trade. Five years on you own a small print shop and decide to run an apprenticeship scheme of your own."
+        "en": "When you lost your job, a local business owner gave you a part-time role and taught you the trade. Five years on you own a small print shop and decide to run an apprenticeship scheme of your own.",
+        "pt": "Quando você perdeu o emprego, alguém que tinha um negócio no bairro lhe deu um trabalho de meio período e lhe ensinou o ofício. Cinco anos depois, você tem uma pequena gráfica e decide criar o seu próprio programa de aprendizes."
       },
       "negative": {
-        "en": "Gratitude can become a burden if you try to repay it endlessly. If you run the scheme to settle a debt, you may push yourself past what the shop can carry."
+        "en": "Gratitude can become a burden if you try to repay it endlessly. If you run the scheme to settle a debt, you may push yourself past what the shop can carry.",
+        "pt": "A gratidão pode virar um fardo se você tentar pagá-la sem fim. Se tocar o programa para quitar uma dívida, pode se exigir além do que a gráfica aguenta."
       },
       "advice": {
-        "en": "Start with one apprentice and plan their year properly before you take on more."
+        "en": "Start with one apprentice and plan their year properly before you take on more.",
+        "pt": "Comece com uma vaga só de aprendiz e planeje direito o ano de quem entrar antes de receber mais gente."
       },
       "reversed": {
         "first": {
-          "en": "You feel you never deserved the help and lead from guilt. Thank your old mentor in person and let that be enough."
+          "en": "You feel you never deserved the help and lead from guilt. Thank your old mentor in person and let that be enough.",
+          "pt": "Você sente que nunca mereceu a ajuda e lidera pela culpa. Agradeça pessoalmente a quem ensinou você e deixe que isso baste."
         },
         "second": {
-          "en": "The scheme grows faster than the shop and the apprentices learn little. Cap the numbers until you have a second trainer."
+          "en": "The scheme grows faster than the shop and the apprentices learn little. Cap the numbers until you have a second trainer.",
+          "pt": "O programa cresce mais rápido que a gráfica, e quem chega aprende pouco. Limite as vagas até ter uma segunda pessoa para ensinar."
         },
         "both": {
-          "en": "The kindness does not get passed on, and the chance fades. Write to the local college this month about a placement."
+          "en": "The kindness does not get passed on, and the chance fades. Write to the local college this month about a placement.",
+          "pt": "A gentileza não é passada adiante, e a chance se apaga. Escreva este mês para a escola técnica da cidade sobre uma vaga de estágio."
         }
       },
       "jungian": {
-        "en": "Gratitude can be a living bond in the psyche, a way the ego stays connected to something larger than its own effort. Turning it into action gives it a form. Done freely, it becomes part of your own story rather than a debt you carry, and the apprentice inherits a kindness instead of an obligation."
+        "en": "Gratitude can be a living bond in the psyche, a way the ego stays connected to something larger than its own effort. Turning it into action gives it a form. Done freely, it becomes part of your own story rather than a debt you carry, and the apprentice inherits a kindness instead of an obligation.",
+        "pt": "A gratidão pode ser um laço vivo na psique, um jeito de o ego continuar ligado a algo maior que o próprio esforço. Transformá-la em ação dá forma a ela. Feito com liberdade, isso vira parte da sua própria história em vez de uma dívida que você carrega, e quem aprende herda uma gentileza em vez de uma obrigação."
       }
     }
   ]
