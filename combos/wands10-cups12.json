@@ -10,7 +10,8 @@
       "first": "wands10",
       "second": "cups12",
       "title": {
-        "en": "Rescued by a romantic offer"
+        "en": "Rescued by a romantic offer",
+        "pt": "Resgate por um convite romântico"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Someone offers escape",
           "A trip abroad",
           "Escaping or choosing"
+        ],
+        "pt": [
+          "Um fardo pesado demais",
+          "Alguém oferece uma saída",
+          "Uma viagem ao exterior",
+          "Fugir ou escolher"
         ]
       },
       "summary": {
-        "en": "Ever since your father retired you have run the family restaurant, working seven days and never taking a holiday. Then Elodie, whom you met at a wine fair, invites you to come with her to her village in France for two weeks. The offer is tempting, and it raises the question of whether you are allowed to leave the restaurant at all."
+        "en": "Ever since your father retired you have run the family restaurant, working seven days and never taking a holiday. Then Elodie, whom you met at a wine fair, invites you to come with her to her village in France for two weeks. The offer is tempting, and it raises the question of whether you are allowed to leave the restaurant at all.",
+        "pt": "Desde que seu pai se aposentou, você toca o restaurante da família, trabalhando sete dias por semana e sem nunca tirar férias. Então Elodie, que você conheceu numa feira de vinhos, convida você para passar duas semanas com ela no vilarejo dela, na França. O convite é tentador, e levanta a pergunta: você tem mesmo permissão para sair do restaurante?"
       },
       "negative": {
-        "en": "An escape offer can be a fantasy that solves nothing. If you go without arranging the restaurant, you will spend the two weeks on the phone and come back to chaos."
+        "en": "An escape offer can be a fantasy that solves nothing. If you go without arranging the restaurant, you will spend the two weeks on the phone and come back to chaos.",
+        "pt": "Um convite de fuga pode ser uma fantasia que não resolve nada. Se você vai sem organizar o restaurante, passa as duas semanas ao telefone e volta para o caos."
       },
       "advice": {
-        "en": "Arrange cover for the restaurant first, then accept the invitation. Treat the trip as a test of whether the business can run without you."
+        "en": "Arrange cover for the restaurant first, then accept the invitation. Treat the trip as a test of whether the business can run without you.",
+        "pt": "Primeiro organize quem cuida do restaurante, depois aceite o convite. Trate a viagem como um teste para ver se o negócio anda sem você."
       },
       "reversed": {
         "first": {
-          "en": "The restaurant could spare you more than you admit; you hide behind it to avoid deciding what you want. Ask yourself honestly whether you want to stay."
+          "en": "The restaurant could spare you more than you admit; you hide behind it to avoid deciding what you want. Ask yourself honestly whether you want to stay.",
+          "pt": "O restaurante dispensaria você mais do que você admite; você se esconde atrás dele para não decidir o que quer. Pergunte com honestidade se quer ficar."
         },
         "second": {
-          "en": "Elodie's invitation is less solid than it sounds, and she changes plans twice. Do not drop everything for an offer that has not settled."
+          "en": "Elodie's invitation is less solid than it sounds, and she changes plans twice. Do not drop everything for an offer that has not settled.",
+          "pt": "O convite de Elodie é menos firme do que parece, e ela muda os planos duas vezes. Não largue tudo por uma oferta que ainda não se firmou."
         },
         "both": {
-          "en": "The trip never happens and nothing changes; you stay at the restaurant out of habit. Take one long weekend off this month, alone or with someone you choose."
+          "en": "The trip never happens and nothing changes; you stay at the restaurant out of habit. Take one long weekend off this month, alone or with someone you choose.",
+          "pt": "A viagem nunca acontece e nada muda; você fica no restaurante por hábito. Tire um fim de semana prolongado neste mês, sem companhia ou com alguém que você escolher."
         }
       },
       "jungian": {
-        "en": "Libido, in Jung's sense, is the whole of your desire and attention; for years all of it has gone into the restaurant, and the part of you that wanted to wander was shut in the cellar. It knocks now from outside, in the shape of an invitation. If you go only to run away, that wanderer takes over; if you arrange cover and go on purpose, the duty-bound part of you learns it can rest without the world ending."
+        "en": "Libido, in Jung's sense, is the whole of your desire and attention; for years all of it has gone into the restaurant, and the part of you that wanted to wander was shut in the cellar. It knocks now from outside, in the shape of an invitation. If you go only to run away, that wanderer takes over; if you arrange cover and go on purpose, the duty-bound part of you learns it can rest without the world ending.",
+        "pt": "Libido, no sentido de Jung, é o conjunto do seu desejo e da sua atenção; por anos ela foi toda para o restaurante, e a parte sua que queria vagar ficou trancada no porão. Agora ela bate de fora, na forma de um convite. Se você vai só para fugir, esse andarilho toma conta; se organiza quem cuida da casa e vai por escolha, a parte presa ao dever aprende que pode descansar sem que o mundo acabe."
       }
     },
     {
       "first": "cups12",
       "second": "wands10",
       "title": {
-        "en": "Romance that becomes a load"
+        "en": "Romance that becomes a load",
+        "pt": "Romance que vira fardo"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Taking on someone's problems",
           "Rescuing a partner",
           "Love and limits"
+        ],
+        "pt": [
+          "Um começo sonhador",
+          "Assumir os problemas de alguém",
+          "Resgatar quem você ama",
+          "Amor e limites"
         ]
       },
       "summary": {
-        "en": "You fell for Matteo because of his poetry and his plans to open a little bookshop. Within a year you are paying half the rent on the shop, doing his accounts and soothing his worries late at night. The romantic adventure has turned into a job you never applied for."
+        "en": "You fell for Matteo because of his poetry and his plans to open a little bookshop. Within a year you are paying half the rent on the shop, doing his accounts and soothing his worries late at night. The romantic adventure has turned into a job you never applied for.",
+        "pt": "Você se apaixonou por Matteo pela poesia dele e pelos planos de abrir uma livrariazinha. Em um ano você paga metade do aluguel da loja, faz as contas dele e acalma as aflições dele tarde da noite. A aventura romântica virou um emprego para o qual você nunca se candidatou."
       },
       "negative": {
-        "en": "Rescuing a partner can feel like love and slowly become a burden. If you keep covering for Matteo, he will never learn to carry his own dream."
+        "en": "Rescuing a partner can feel like love and slowly become a burden. If you keep covering for Matteo, he will never learn to carry his own dream.",
+        "pt": "Resgatar quem você ama pode parecer amor e aos poucos virar um fardo. Se você continuar cobrindo Matteo, ele nunca vai aprender a carregar o próprio sonho."
       },
       "advice": {
-        "en": "Agree with Matteo which parts of the bookshop are his to manage. Stop doing the accounts by the end of the month."
+        "en": "Agree with Matteo which parts of the bookshop are his to manage. Stop doing the accounts by the end of the month.",
+        "pt": "Combine com Matteo que partes da livraria ficam por conta dele. Pare de fazer as contas até o fim do mês."
       },
       "reversed": {
         "first": {
-          "en": "From the first evening you loved Matteo as a poet who needed saving, and you never asked what he could do alone. Let him run the shop for one week without your help."
+          "en": "From the first evening you loved Matteo as a poet who needed saving, and you never asked what he could do alone. Let him run the shop for one week without your help.",
+          "pt": "Desde a primeira noite você amou Matteo como um poeta que precisava ser salvo, e nunca perguntou o que ele dava conta de fazer por conta própria. Deixe que ele toque a loja por uma semana sem a sua ajuda."
         },
         "second": {
-          "en": "You stop helping overnight after one argument, and the shop is left in chaos. Hand the accounts back properly, with a month's notice and a clear list."
+          "en": "You stop helping overnight after one argument, and the shop is left in chaos. Hand the accounts back properly, with a month's notice and a clear list.",
+          "pt": "Você para de ajudar de um dia para o outro depois de uma briga, e a loja fica no caos. Devolva as contas direito, com um mês de aviso e uma lista clara."
         },
         "both": {
-          "en": "The romance is fading and the load stays heavy. Talk honestly this week about what each of you wants from the shop and from each other."
+          "en": "The romance is fading and the load stays heavy. Talk honestly this week about what each of you wants from the shop and from each other.",
+          "pt": "O romance está apagando e o fardo continua pesado. Converse com franqueza nesta semana sobre o que cada lado quer da loja e da relação."
         }
       },
       "jungian": {
-        "en": "Projection means seeing in someone else a part of yourself. You projected your own longing for a creative life onto Matteo and then carried his dream to keep it alive. Taking back that projection means finding your own creative project, and letting his be his."
+        "en": "Projection means seeing in someone else a part of yourself. You projected your own longing for a creative life onto Matteo and then carried his dream to keep it alive. Taking back that projection means finding your own creative project, and letting his be his.",
+        "pt": "Projeção é ver em outra pessoa uma parte de si. Você projetou em Matteo o seu próprio desejo de uma vida criativa e depois carregou o sonho dele para mantê-lo vivo. Recolher essa projeção é achar um projeto criativo seu e deixar que o dele seja dele."
       }
     }
   ]
