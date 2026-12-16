@@ -5,8 +5,27 @@ import { L, lx } from '../cardStudy';
 import { CiganoStudy, ciganoReading, DONDORF_RATIO, dondorfUri, hasDondorf } from '../cigano';
 import { useDecks } from './Cards';
 import { CardStudyView, s as cs } from './CardStudy';
+import { FamiliarArt } from './Familiar';
 import { Pressable } from './Pressable';
+import { SHADOW } from '../familiar';
 import { c, F, themed } from '../theme';
+
+/** The printed cover: Shadow reading on a framed cream page, the same in light and dark palettes. */
+export function CiganoCover({ size }: { size: number }) {
+  const h = size * 1.05;
+  const w = h / Math.SQRT2;
+  const f = w * 0.05;
+  return (
+    <View style={[s.paper, { width: w, height: h, borderRadius: w * 0.03 }]}>
+      <View style={[s.frame, { inset: f, borderWidth: Math.max(1, w * 0.004), borderRadius: w * 0.02 }]} />
+      <View style={[s.frame, { inset: f * 1.3, opacity: 0.5, borderRadius: w * 0.014 }]} />
+      <Text style={[s.word, { marginTop: h * 0.1, fontSize: w * 0.05, letterSpacing: w * 0.02 }]}>FAMILIAR</Text>
+      <View style={{ marginTop: h * 0.03 }}>
+        <FamiliarArt familiar={SHADOW} pose="reading" size={w} alive />
+      </View>
+    </View>
+  );
+}
 
 /** Quiet line when the Dondorf deck the study is drawn on isn't on the phone. */
 export function DondorfNote() {
@@ -77,6 +96,9 @@ export function ReadingList() {
 }
 
 const s = themed(() => ({
+  paper: { backgroundColor: '#FBF7EF', alignItems: 'center', overflow: 'hidden', borderWidth: 1, borderColor: c.line },
+  frame: { position: 'absolute', borderWidth: 1, borderColor: '#D9B45B' },
+  word: { color: '#9A7420', fontFamily: F.heading },
   note: { alignItems: 'center', gap: 4, paddingVertical: 10 },
   noteText: { color: c.dim, fontSize: 14, textAlign: 'center' },
   link: { color: c.gold, fontSize: 15, fontWeight: '600' },

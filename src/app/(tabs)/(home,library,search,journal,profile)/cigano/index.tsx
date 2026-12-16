@@ -6,7 +6,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import { lx } from '../../../../cardStudy';
 import { ciganoIntro, ciganoOrder, ciganoStudy, dondorfUri, pageId } from '../../../../cigano';
 import { BookletHead } from '../../../../components/CardStudy';
-import { DondorfNote, ReadingList } from '../../../../components/cigano';
+import { CiganoCover, DondorfNote, ReadingList } from '../../../../components/cigano';
 import { Page } from '../../../../components/settings-ui';
 import { c, F, themed } from '../../../../theme';
 
@@ -17,7 +17,7 @@ export default function CiganoBooklet() {
   return (
     <Page>
       <DondorfNote />
-      <BookletHead title={ciganoIntro.title} tagline={ciganoIntro.tagline} onStart={() => open(pageId(0))} onCards={() => open(cards[0])} />
+      <BookletHead cover={<CiganoCover size={260} />} title={ciganoIntro.title} tagline={ciganoIntro.tagline} onStart={() => open(pageId(0))} onCards={() => open(cards[0])} />
 
       <Text accessibilityRole="header" style={s.h2}>{tr("Introduction")}</Text>
       {ciganoIntro.pages.map((p, i) => (

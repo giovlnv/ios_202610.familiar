@@ -166,10 +166,10 @@ export function BookletCover({ size }: { size: number }) {
 }
 
 /** Cover, title, tagline and the two ways in, at the top of a booklet's list page. */
-export function BookletHead({ title, tagline, count, onStart, onCards }: { title: L; tagline: L; count?: string; onStart: () => void; onCards?: () => void }) {
+export function BookletHead({ cover, title, tagline, count, onStart, onCards }: { cover?: ReactNode; title: L; tagline: L; count?: string; onStart: () => void; onCards?: () => void }) {
   return (
     <View style={s.top}>
-      <BookletCover size={260} />
+      {cover ?? <BookletCover size={260} />}
       <Text style={[s.title, { marginTop: 4 }]}>{lx(title)}</Text>
       <Text style={s.tag}>{lx(tagline)}</Text>
       {!!count && <Text style={s.count}>{count}</Text>}

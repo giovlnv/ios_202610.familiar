@@ -32,6 +32,7 @@ import { BookletCover } from '../../../components/CardStudy';
 import { ComboCover } from '../../../components/ComboCover';
 import { intro, lx, studyCount } from '../../../cardStudy';
 import { ciganoIntro } from '../../../cigano';
+import { CiganoCover } from '../../../components/cigano';
 import { Marquee } from '../../../components/Marquee';
 
 export default function Home() {
@@ -311,7 +312,9 @@ export default function Home() {
       )}
       {lenOn && (
         <Pressable style={[s.booklet, { marginBottom: 8 }]} onPress={() => router.push('/cigano')}>
-          <BookletCover size={110} />
+          <View style={{ paddingLeft: 14, paddingVertical: 10 }}>
+            <CiganoCover size={96} />
+          </View>
           <View style={{ flex: 1, gap: 2 }}>
             <Text accessibilityRole="header" style={s.bookletTitle}>{lx(ciganoIntro.title)}</Text>
             <Text style={s.bookletTag}>{lx(ciganoIntro.tagline)}</Text>
