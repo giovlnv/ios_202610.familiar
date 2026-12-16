@@ -306,6 +306,9 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 148 | 14 | wands13 swords01–14; lead drafted, helper reviewed (same helper as 147), 28 fixes (mostly calques; two titles changed) |
 | 149 | 14 | wands13-wands14 and wands14-cups01–13; lead drafted in an earlier run, helper reviewed: 64 fixes (mostly calques such as 'A direção é' for 'The direction is', a few masculine generics, 'a peça' for playfulness) |
 | 150 | 14 | wands14-cups14 and wands14-pents01–13; lead drafted, helper reviewed: 52 fixes (mostly calques such as 'cordinhas presas', 'fazer falta' misused for being needed, a few words agreeing with the reader). Note: pents01 £80,000 as quatrocentos mil reais |
+| 151 | 15 | wands14-pents14 and wands14-swords01–14; helper drafted, lead reviewed: 6 fixes (an English loanword, an unclear pronoun, a masculine generic, a calque). Note: British councils and societies as prefeitura, Câmara de Vereadores, cooperativa de crédito |
+
+The pt pass finished with batch 151 (16/12/2026): all 3,003 combo files carry `pt` and pass `validate_combos.py --require-pt`.
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
@@ -315,4 +318,4 @@ What the review reads fixed most often in the pt drafts (lead and helpers alike)
 - **Translationese and drift.** Calques ("ligação" for connection), garbled idioms, and a few meaning slips ("early train" read as "último ônibus"). Rewritten from the English meaning.
 - **Adapted places.** One helper swapped British places for Brazilian ones; reverted, since pt.md keeps concrete examples unless they make no sense in Brazil. (Happened again in batch 132: Recife reverted to Glasgow.)
 - **Masculine generics for groups.** "Voluntários", "vizinhos", "funcionários", "os dois" for mixed or unknown people, and "Si-mesmo" where the files use "Self" (batches 134 and 135). Rewritten as "a equipe", "a vizinhança", "quem…" and so on.
-- **Stiff wording and broken joins (batches 136–148).** Calques and stiff phrasing ("Cortejo" for courting, "Tenha a conversa", "se assenta", "Dê a si"), plus sentences garbled where a draft was pieced together. Smaller groups: reader-gendered words hidden in reversals ("sem ser visto", "você mesmo"), "proprietário" for an unknown landlord (now "a imobiliária"), and named £ sums not yet in reais (about ×5).
+- **Stiff wording and broken joins (batches 136–151).** Calques and stiff phrasing ("Cortejo" for courting, "Tenha a conversa", "se assenta", "Dê a si"), plus sentences garbled where a draft was pieced together. Smaller groups: reader-gendered words hidden in reversals ("sem ser visto", "você mesmo"), "proprietário" for an unknown landlord (now "a imobiliária"), and named £ sums not yet in reais (about ×5).

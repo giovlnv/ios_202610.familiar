@@ -10,7 +10,8 @@
       "first": "wands14",
       "second": "swords14",
       "title": {
-        "en": "Two rulers at one table"
+        "en": "Two rulers at one table",
+        "pt": "Dois comandos na mesma mesa"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "A cold, exacting partner",
           "Will against judgement",
           "Sharing authority"
+        ],
+        "pt": [
+          "Visão de fogo",
+          "Um sócio frio e exigente",
+          "Vontade contra julgamento",
+          "Dividir a autoridade"
         ]
       },
       "summary": {
-        "en": "You and Malachy co-founded the design agency eight years ago: you bring the ideas and the drive, he brings the contracts and the rules. This year he wants to cut the creative budget and enforce strict timesheets, and you want to open a second office. Every board meeting turns into a duel between your vision and his judgement."
+        "en": "You and Malachy co-founded the design agency eight years ago: you bring the ideas and the drive, he brings the contracts and the rules. This year he wants to cut the creative budget and enforce strict timesheets, and you want to open a second office. Every board meeting turns into a duel between your vision and his judgement.",
+        "pt": "Você e Malachy fundaram a agência de design há oito anos: você traz as ideias e o ímpeto, ele traz os contratos e as regras. Este ano ele quer cortar a verba criativa e impor folhas de ponto rígidas, e você quer abrir um segundo escritório. Toda reunião de diretoria vira um duelo entre a sua visão e o julgamento dele."
       },
       "negative": {
-        "en": "Two strong wills can lock the business in a standoff. If you keep trying to win every argument, the staff will learn to take sides and the agency will split along the line between you."
+        "en": "Two strong wills can lock the business in a standoff. If you keep trying to win every argument, the staff will learn to take sides and the agency will split along the line between you.",
+        "pt": "Duas vontades fortes podem travar o negócio num impasse. Se você continuar tentando ganhar toda discussão, a equipe aprende a tomar partido e a agência racha bem na linha que separa vocês."
       },
       "advice": {
-        "en": "Bring in a neutral adviser for one strategy day and agree beforehand to accept their recommendation on one issue."
+        "en": "Bring in a neutral adviser for one strategy day and agree beforehand to accept their recommendation on one issue.",
+        "pt": "Traga uma consultoria neutra para um dia de estratégia e combine de antemão que a recomendação dela vale em um ponto."
       },
       "reversed": {
         "first": {
-          "en": "Your vision has become impatience, and you dismiss Malachy's caution without reading his figures. Read them properly before the next meeting."
+          "en": "Your vision has become impatience, and you dismiss Malachy's caution without reading his figures. Read them properly before the next meeting.",
+          "pt": "A sua visão virou impaciência, e você descarta a cautela de Malachy sem ler os números dele. Leia tudo com atenção antes da próxima reunião."
         },
         "second": {
-          "en": "Malachy's judgement turns into control, and he blocks any spending he did not propose. Ask him to put his limits in writing so you both know the rules."
+          "en": "Malachy's judgement turns into control, and he blocks any spending he did not propose. Ask him to put his limits in writing so you both know the rules.",
+          "pt": "O julgamento de Malachy vira controle, e ele barra qualquer gasto que não tenha sido ideia dele. Peça que ele ponha os limites por escrito, para as regras ficarem claras dos dois lados."
         },
         "both": {
-          "en": "Both of you dig in and nothing moves. Agree on one small project you will both back, and use it to rebuild trust."
+          "en": "Both of you dig in and nothing moves. Agree on one small project you will both back, and use it to rebuild trust.",
+          "pt": "Cada lado finca o pé, e nada anda. Escolha com ele um projeto pequeno que os dois apoiem e use-o para reconstruir a confiança."
         }
       },
       "jungian": {
-        "en": "Enantiodromia, the swing of one extreme into its opposite, can happen inside a partnership too: the more you push vision, the more Malachy hardens into control. Each of you carries what the other lacks. Seeing that lets you stop fighting the other half and start using it."
+        "en": "Enantiodromia, the swing of one extreme into its opposite, can happen inside a partnership too: the more you push vision, the more Malachy hardens into control. Each of you carries what the other lacks. Seeing that lets you stop fighting the other half and start using it.",
+        "pt": "A enantiodromia, a virada de um extremo no seu oposto, também acontece dentro de uma sociedade: quanto mais você empurra a visão, mais Malachy endurece no controle. Cada lado carrega o que falta ao outro. Enxergar isso deixa você parar de brigar com a outra metade e começar a usá-la."
       }
     },
     {
       "first": "swords14",
       "second": "wands14",
       "title": {
-        "en": "A cold mind warms into leadership"
+        "en": "A cold mind warms into leadership",
+        "pt": "Uma mente fria se aquece para liderar"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Rules above all",
           "A spark of enthusiasm",
           "Leading with heart"
+        ],
+        "pt": [
+          "Uma autoridade rígida",
+          "Regras acima de tudo",
+          "Uma faísca de entusiasmo",
+          "Liderar com o coração"
         ]
       },
       "summary": {
-        "en": "For fifteen years you have been the head of compliance at a building society, known for strict rules and little warmth. This year you are asked to lead a new community project, giving small loans to local start-ups, and to your surprise you love it. Meeting young founders, you find a passion you had forgotten you had."
+        "en": "For fifteen years you have been the head of compliance at a building society, known for strict rules and little warmth. This year you are asked to lead a new community project, giving small loans to local start-ups, and to your surprise you love it. Meeting young founders, you find a passion you had forgotten you had.",
+        "pt": "Há quinze anos você chefia a área de compliance de uma cooperativa de crédito, com fama de regras rígidas e pouco calor. Este ano pedem que você lidere um projeto comunitário novo, de pequenos empréstimos para negócios nascentes da região, e para sua surpresa você adora. Nos encontros com quem está começando um negócio, você reencontra uma paixão que tinha esquecido."
       },
       "negative": {
-        "en": "A sudden enthusiasm in a cautious person can overshoot. If you approve every loan because the founders are charming, the project may fail."
+        "en": "A sudden enthusiasm in a cautious person can overshoot. If you approve every loan because the founders are charming, the project may fail.",
+        "pt": "Um entusiasmo repentino numa pessoa cautelosa pode passar do ponto. Se você aprovar todo empréstimo porque quem pede tem charme, o projeto pode fracassar."
       },
       "advice": {
-        "en": "Keep your usual checks for every loan, and add one meeting with each founder to hear their story."
+        "en": "Keep your usual checks for every loan, and add one meeting with each founder to hear their story.",
+        "pt": "Mantenha as suas conferências de sempre em cada empréstimo e acrescente uma conversa com cada pessoa empreendedora para ouvir a história dela."
       },
       "reversed": {
         "first": {
-          "en": "Your strictness has become a wall, and you doubt you can lead with any warmth. Let one meeting run without notes."
+          "en": "Your strictness has become a wall, and you doubt you can lead with any warmth. Let one meeting run without notes.",
+          "pt": "A sua rigidez virou um muro, e você duvida que consiga liderar com algum calor. Deixe uma reunião correr sem anotações."
         },
         "second": {
-          "en": "Your enthusiasm fades the week the first loan defaults, and you want to shut the scheme. Keep going; the project was always planned over five years."
+          "en": "Your enthusiasm fades the week the first loan defaults, and you want to shut the scheme. Keep going; the project was always planned over five years.",
+          "pt": "O entusiasmo murcha na semana em que o primeiro empréstimo fica inadimplente, e você quer encerrar o programa. Siga em frente; o projeto sempre foi pensado para cinco anos."
         },
         "both": {
-          "en": "Cold and uninspired, you run the project like another audit. Visit one funded business this month."
+          "en": "Cold and uninspired, you run the project like another audit. Visit one funded business this month.",
+          "pt": "Sem calor e sem inspiração, você conduz o projeto como mais uma auditoria. Visite este mês um dos negócios financiados."
         }
       },
       "jungian": {
-        "en": "The inferior function, the one we use least, often bursts out late in life with surprising force. For someone who has lived by rules and figures for fifteen years, it can arrive as warmth and passion for a stranger's plan. Welcoming it, while keeping the judgement that made you good at your job, lets you lead the project as a whole person rather than as an auditor with a new title."
+        "en": "The inferior function, the one we use least, often bursts out late in life with surprising force. For someone who has lived by rules and figures for fifteen years, it can arrive as warmth and passion for a stranger's plan. Welcoming it, while keeping the judgement that made you good at your job, lets you lead the project as a whole person rather than as an auditor with a new title.",
+        "pt": "A função inferior, a que menos usamos, muitas vezes irrompe tarde na vida com uma força surpreendente. Para quem viveu de regras e números por quinze anos, ela pode chegar como calor e paixão pelo plano de alguém desconhecido. Acolher essa função, sem perder o julgamento que fez de você uma referência no trabalho, deixa você liderar o projeto por inteiro, e não como alguém que só audita, de crachá novo."
       }
     }
   ]
