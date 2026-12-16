@@ -304,6 +304,7 @@ Mars asked for the 2,772 pairs outside the majors in Brazilian Portuguese. Claud
 | 146 | 14 | wands13 cups01–14; lead drafted, helper reviewed, 36 fixes (mostly calqued or stiff wording, e.g. Cortejo to Galanteio) |
 | 147 | 14 | wands13 pents01–14; lead drafted, helper reviewed, 25 fixes (mostly stiff or calqued phrasing; estranhos to gente desconhecida) |
 | 148 | 14 | wands13 swords01–14; lead drafted, helper reviewed (same helper as 147), 28 fixes (mostly calques; two titles changed) |
+| 149 | 14 | wands13-wands14 and wands14-cups01–13; lead drafted in an earlier run, helper reviewed: 64 fixes (mostly calques such as 'A direção é' for 'The direction is', a few masculine generics, 'a peça' for playfulness) |
 
 What the review reads fixed most often in the pt drafts (lead and helpers alike):
 
