@@ -10,7 +10,8 @@
       "first": "wands11",
       "second": "swords07",
       "title": {
-        "en": "The side project nobody knows"
+        "en": "The side project nobody knows",
+        "pt": "O projeto paralelo que ninguém conhece"
       },
       "keywords": {
         "en": [
@@ -18,37 +19,51 @@
           "Keeping it from Kofi",
           "Secret bank account",
           "Pride over openness"
+        ],
+        "pt": [
+          "Um negócio paralelo de madrugada",
+          "Esconder de Kofi",
+          "Conta bancária secreta",
+          "Orgulho acima da franqueza"
         ]
       },
       "summary": {
-        "en": "You start a small online shop selling refurbished cameras, thrilled by the first sales, and you run it late at night after Kofi, your partner, has gone to bed. Weeks pass, then months, and you open a separate bank account so he will not see the transactions. The business grows, but so does the distance between you."
+        "en": "You start a small online shop selling refurbished cameras, thrilled by the first sales, and you run it late at night after Kofi, your partner, has gone to bed. Weeks pass, then months, and you open a separate bank account so he will not see the transactions. The business grows, but so does the distance between you.",
+        "pt": "Você abre uma pequena loja on-line de câmeras recondicionadas, vibra com as primeiras vendas e cuida dela tarde da noite, depois que Kofi, seu companheiro, vai dormir. Passam semanas, depois meses, e você abre uma conta separada para que ele não veja as transações. O negócio cresce, mas a distância entre vocês também."
       },
       "negative": {
-        "en": "The secrecy can take over, so that hiding the shop becomes more important than the shop. When Kofi finds out, the question will be why you hid it, not what you sold."
+        "en": "The secrecy can take over, so that hiding the shop becomes more important than the shop. When Kofi finds out, the question will be why you hid it, not what you sold.",
+        "pt": "O segredo pode tomar conta, e esconder a loja fica mais importante do que a própria loja. Quando Kofi descobrir, a pergunta vai ser por que você escondeu, e não o que vendia."
       },
       "advice": {
-        "en": "Tell Kofi about the shop soon, show him the first camera you sold, and explain why you kept it quiet."
+        "en": "Tell Kofi about the shop soon, show him the first camera you sold, and explain why you kept it quiet.",
+        "pt": "Conte logo a Kofi sobre a loja, mostre a primeira câmera que vendeu e explique por que guardou segredo."
       },
       "reversed": {
         "first": {
-          "en": "The shop is hidden less from Kofi than from your own fear of declaring it, as if saying it aloud would make it fail. Say that fear to him first."
+          "en": "The shop is hidden less from Kofi than from your own fear of declaring it, as if saying it aloud would make it fail. Say that fear to him first.",
+          "pt": "A loja está escondida menos de Kofi do que do seu próprio medo de assumi-la, como se dizer em voz alta fosse fazê-la fracassar. Conte esse medo a ele primeiro."
         },
         "second": {
-          "en": "The secrecy is half-hearted, and Kofi has already noticed the parcels. Tell him before he asks."
+          "en": "The secrecy is half-hearted, and Kofi has already noticed the parcels. Tell him before he asks.",
+          "pt": "O segredo é feito pela metade, e Kofi já reparou nas encomendas. Conte antes que ele pergunte."
         },
         "both": {
-          "en": "The shop stays small and hidden, and you feel neither proud nor honest. Pick a calm evening to show him the website and ask what he thinks."
+          "en": "The shop stays small and hidden, and you feel neither proud nor honest. Pick a calm evening to show him the website and ask what he thinks.",
+          "pt": "A loja continua pequena e escondida, e não há nem orgulho nem franqueza no que você faz. Escolha uma noite tranquila para mostrar o site a ele e perguntar o que ele acha."
         }
       },
       "jungian": {
-        "en": "Dissociation is the splitting off of one part of life so that it runs on its own, out of contact with the rest. The night-time shop began as a private space to play and has become a separate self with its own account. Telling Kofi brings that split-off part back into your shared life, where it can grow without costing you the closeness."
+        "en": "Dissociation is the splitting off of one part of life so that it runs on its own, out of contact with the rest. The night-time shop began as a private space to play and has become a separate self with its own account. Telling Kofi brings that split-off part back into your shared life, where it can grow without costing you the closeness.",
+        "pt": "Dissociação é a separação de uma parte da vida, que passa a andar por si, sem contato com o resto. A loja noturna começou como um espaço particular para brincar e virou um eu à parte, com conta própria. Contar a Kofi traz essa parte separada de volta à vida a dois, onde ela pode crescer sem custar a proximidade."
       }
     },
     {
       "first": "swords07",
       "second": "wands11",
       "title": {
-        "en": "Asking your sister at last"
+        "en": "Asking your sister at last",
+        "pt": "Enfim pedir ajuda à irmã"
       },
       "keywords": {
         "en": [
@@ -56,30 +71,43 @@
           "Hiding a missed deadline",
           "Linnea learns of it",
           "Learning to share the load"
+        ],
+        "pt": [
+          "A papelada da mãe sem ajuda",
+          "Esconder um prazo perdido",
+          "Linnea fica sabendo",
+          "Aprender a dividir a carga"
         ]
       },
       "summary": {
-        "en": "For three years you have quietly handled your mother's tax and pension paperwork alone, not wanting to bother your sister Linnea. This spring you missed a deadline and paid a fine, and you kept that to yourself too. When Linnea finally asks how things are, you tell her everything and ask her to learn the system with you."
+        "en": "For three years you have quietly handled your mother's tax and pension paperwork alone, not wanting to bother your sister Linnea. This spring you missed a deadline and paid a fine, and you kept that to yourself too. When Linnea finally asks how things are, you tell her everything and ask her to learn the system with you.",
+        "pt": "Há três anos você cuida discretamente, sem ajuda, da papelada de imposto e aposentadoria da sua mãe, para não incomodar sua irmã Linnea. Neste ano você perdeu um prazo e pagou uma multa, e também guardou isso para si. Quando Linnea enfim pergunta como estão as coisas, você conta tudo e pede que ela aprenda o sistema junto com você."
       },
       "negative": {
-        "en": "Opening up can turn into dumping the whole load on Linnea in one go. She may feel blamed for not helping sooner, when she never knew."
+        "en": "Opening up can turn into dumping the whole load on Linnea in one go. She may feel blamed for not helping sooner, when she never knew.",
+        "pt": "Abrir o jogo pode virar despejar a carga inteira em Linnea de uma vez. Ela pode sentir que está levando a culpa por não ter ajudado antes, quando nem sabia."
       },
       "advice": {
-        "en": "Sit down with Linnea and go through the paperwork together, sharing out specific tasks. Tell your mother what you are both doing."
+        "en": "Sit down with Linnea and go through the paperwork together, sharing out specific tasks. Tell your mother what you are both doing.",
+        "pt": "Sente com Linnea, repasse a papelada com ela e combine quem faz cada tarefa. Conte à sua mãe o que vocês estão fazendo."
       },
       "reversed": {
         "first": {
-          "en": "Your secrecy was driven more by pride than by kindness to Linnea. Admit that to yourself before you ask for help."
+          "en": "Your secrecy was driven more by pride than by kindness to Linnea. Admit that to yourself before you ask for help.",
+          "pt": "O segredo vinha mais do orgulho do que da gentileza com Linnea. Reconheça isso por dentro antes de pedir ajuda."
         },
         "second": {
-          "en": "You ask Linnea, then take the work back as soon as she offers. Let her handle one task completely, even if she does it differently."
+          "en": "You ask Linnea, then take the work back as soon as she offers. Let her handle one task completely, even if she does it differently.",
+          "pt": "Você pede ajuda a Linnea e toma o trabalho de volta assim que ela se oferece. Deixe que ela cuide de uma tarefa inteira, mesmo que faça de outro jeito."
         },
         "both": {
-          "en": "The paperwork stays a solitary burden and the fine stays secret. Phone Linnea and simply tell her about the missed deadline."
+          "en": "The paperwork stays a solitary burden and the fine stays secret. Phone Linnea and simply tell her about the missed deadline.",
+          "pt": "A papelada continua um fardo solitário e a multa continua em segredo. Ligue para Linnea e simplesmente conte do prazo perdido."
         }
       },
       "jungian": {
-        "en": "The relativisation of the ego means the ego accepting that it is not the whole show, that it cannot and need not carry everything. For three years you acted as if only you could manage the paperwork. Asking Linnea to help is that lesson in practice, and you find relief in being one part of a family instead of its only support."
+        "en": "The relativisation of the ego means the ego accepting that it is not the whole show, that it cannot and need not carry everything. For three years you acted as if only you could manage the paperwork. Asking Linnea to help is that lesson in practice, and you find relief in being one part of a family instead of its only support.",
+        "pt": "A relativização do ego é o ego aceitar que não é o espetáculo inteiro, que não pode nem precisa carregar tudo. Por três anos você agiu como se só você desse conta da papelada. Pedir ajuda a Linnea é essa lição na prática, e o alívio vem de ser uma parte da família, e não o seu único apoio."
       }
     }
   ]
