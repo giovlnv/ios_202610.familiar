@@ -44,4 +44,4 @@ jobs:
       - if: steps.ready.outputs.ok == '1'
         env:
           MSG: ${{ github.event.head_commit.message || 'manual update' }}
-        run: npx eas-cli@latest update --channel production --platform ios --non-interactive --message "$(echo "$MSG" | head -1)"
+        run: npx eas-cli@latest update --channel production --platform ios --non-interactive --upload-source-maps --message "$(echo "$MSG" | head -1)"

@@ -26,7 +26,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Leave error reports out of the public app
-        if: env.APP_VARIANT == 'public'
+        if: env.APP_VARIANT != 'personal'
         run: npm pkg set --json 'expo.autolinking.exclude=["expo-observe","expo-app-metrics"]'
       - run: npx expo prebuild --platform ios --clean --non-interactive
       - name: Build unsigned app
