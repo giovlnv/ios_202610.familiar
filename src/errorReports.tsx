@@ -27,6 +27,8 @@ if (observe && !__DEV__) {
   });
 }
 
+let reported = false;
+
 /** React sends render errors past the global handler, so they are caught here, reported, and thrown on. */
 export class ErrorReports extends Component<{ children: ReactNode }, { error: Error | null }> {
   state = { error: null };
@@ -34,7 +36,8 @@ export class ErrorReports extends Component<{ children: ReactNode }, { error: Er
   static getDerivedStateFromError(e: unknown) {
     if (!observe || __DEV__) return { error: e };
     const error = scrubError(e);
-    report(error, 'errorBoundary', true);
+    if (!reported) report(error, 'errorBoundary', true); // React renders twice before giving up
+    reported = true;
     return { error };
   }
 
