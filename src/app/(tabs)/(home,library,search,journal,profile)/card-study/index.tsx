@@ -5,7 +5,7 @@ import { router } from 'expo-router';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { CARDS, cardName } from '../../../../decks';
 import { hasStudy, intro, lx, PAGES, rwsUri, studyCount } from '../../../../cardStudy';
-import { BookletHead } from '../../../../components/CardStudy';
+import { BookletHead, TarotCover } from '../../../../components/CardStudy';
 import { PhotosNote } from '../../../../components/PhotosNote';
 import { Page } from '../../../../components/settings-ui';
 import { c, F, themed } from '../../../../theme';
@@ -20,6 +20,7 @@ export default function Booklet() {
     <Page>
       <PhotosNote />
       <BookletHead
+        cover={<TarotCover size={260} />}
         title={intro.title}
         tagline={intro.tagline}
         count={tr("{0} of 78 cards", { 0: studyCount() })}

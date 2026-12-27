@@ -31,7 +31,7 @@ export default function TabStack({ segment }: { segment: string }) {
       <Stack.Screen name="settings/index" options={{ title: tr("Settings") }} />
       <Stack.Screen name="stats" options={{ title: tr("Stats") }} />
       <Stack.Screen name="journal-stats" options={{ title: tr("Journal stats") }} />
-      <Stack.Screen name="card-study/index" options={{ title: tr("Card study") }} />
+      <Stack.Screen name="card-study/index" options={{ title: tr("Tarot") }} />
       <Stack.Screen name="cigano/index" options={{ title: tr("Baralho cigano") }} />
       <Stack.Screen name="combos" options={{ title: tr("Card combinations") }} />
       <Stack.Screen name="numerology" options={{ title: tr("Numerology") }} />

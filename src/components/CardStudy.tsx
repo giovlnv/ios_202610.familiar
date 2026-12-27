@@ -152,24 +152,47 @@ export function IntroView({ page }: { page: IntroPage }) {
   );
 }
 
-/** Cover B: the familiar with you in front of a golden moon. */
-export function BookletCover({ size }: { size: number }) {
+/** A booklet's printed cover: gold double frame, the FAMILIAR word, art inside. The same in light and dark palettes. */
+export function CoverPage({ size, paper, word, children }: { size: number; paper: string; word: string; children: ReactNode }) {
+  const h = size * 1.05;
+  const w = h / Math.SQRT2;
+  const f = w * 0.05;
   return (
-    <View style={[s.cover, { height: size * 1.05 }]}>
-      <View style={[s.glow, { width: size * 0.82, height: size * 0.82, borderRadius: size, top: size * 0.08 }]} />
-      <View style={[s.moon, { width: size * 0.7, height: size * 0.7, borderRadius: size, top: size * 0.14 }]} />
-      <View style={{ position: 'absolute', top: size * 0.22 }}>
-        <FamiliarArt familiar={withYou()} size={size * 0.72} alive />
-      </View>
+    <View style={[s.paper, { width: w, height: h, borderRadius: w * 0.03, backgroundColor: paper }]}>
+      <View style={[s.frame, { inset: f, borderWidth: Math.max(1, w * 0.004), borderRadius: w * 0.02 }]} />
+      <View style={[s.frame, { inset: f * 1.3, opacity: 0.5, borderRadius: w * 0.014 }]} />
+      <Text style={[s.word, { color: word, marginTop: h * 0.1, fontSize: w * 0.05, letterSpacing: w * 0.02 }]}>FAMILIAR</Text>
+      {children}
     </View>
   );
 }
 
+const STARS = [[0.17, 0.27, 0.07], [0.78, 0.22, 0.09], [0.84, 0.36, 0.05], [0.14, 0.76, 0.05], [0.8, 0.8, 0.07]];
+
+/** Tarot: the familiar with you in front of a golden moon, on a night page. */
+export function TarotCover({ size }: { size: number }) {
+  const h = size * 1.05;
+  const w = h / Math.SQRT2;
+  const moon = w * 0.66;
+  return (
+    <CoverPage size={size} paper="#241A3A" word="#D9B45B">
+      <View style={[s.moon, { width: moon * 1.14, height: moon * 1.14, borderRadius: moon, top: h * 0.52 - moon * 0.57, opacity: 0.16 }]} />
+      <View style={[s.moon, { width: moon, height: moon, borderRadius: moon, top: h * 0.52 - moon / 2 }]} />
+      {STARS.map(([x, y, r]) => (
+        <Text key={x} style={[s.coverStar, { left: w * x, top: h * y, fontSize: w * r, lineHeight: w * r * 1.2 }]}>✦</Text>
+      ))}
+      <View style={{ position: 'absolute', top: h * 0.54 - w * 0.34 }}>
+        <FamiliarArt familiar={withYou()} size={w * 0.68} alive />
+      </View>
+    </CoverPage>
+  );
+}
+
 /** Cover, title, tagline and the two ways in, at the top of a booklet's list page. */
-export function BookletHead({ cover, title, tagline, count, onStart, onCards }: { cover?: ReactNode; title: L; tagline: L; count?: string; onStart: () => void; onCards?: () => void }) {
+export function BookletHead({ cover, title, tagline, count, onStart, onCards }: { cover: ReactNode; title: L; tagline: L; count?: string; onStart: () => void; onCards?: () => void }) {
   return (
     <View style={s.top}>
-      {cover ?? <BookletCover size={260} />}
+      {cover}
       <Text style={[s.title, { marginTop: 4 }]}>{lx(title)}</Text>
       <Text style={s.tag}>{lx(tagline)}</Text>
       {!!count && <Text style={s.count}>{count}</Text>}
@@ -230,9 +253,11 @@ export const s = themed(() => ({
   challenge: { backgroundColor: c.raised, borderLeftColor: c.gold },
   q: { color: c.dim, fontFamily: F.headingItalic, fontSize: 15, lineHeight: 21, marginTop: 6 },
   part: { borderTopWidth: 1, borderTopColor: c.line, paddingTop: 10 },
-  cover: { alignItems: 'center', overflow: 'hidden' },
-  glow: { position: 'absolute', backgroundColor: c.gold, opacity: 0.12 },
-  moon: { position: 'absolute', backgroundColor: c.gold },
+  paper: { alignItems: 'center', overflow: 'hidden', borderWidth: 1, borderColor: c.line },
+  frame: { position: 'absolute', borderWidth: 1, borderColor: '#D9B45B' },
+  word: { fontFamily: F.heading },
+  moon: { position: 'absolute', backgroundColor: '#D9B45B' },
+  coverStar: { position: 'absolute', color: '#D9B45B' },
   credit: { color: c.dim, fontSize: 13, lineHeight: 18, textAlign: 'center', marginTop: 6 },
   top: { alignItems: 'center', gap: 4, marginBottom: 8 },
   tag: { color: c.gold, fontFamily: F.headingItalic, fontSize: 17 },

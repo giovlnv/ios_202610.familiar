@@ -1216,7 +1216,7 @@ export const PT: Record<string, string> = {
   "Hold a passage while listening → Ask Claude.": "Segure um trecho ao ouvir → Perguntar ao Claude.",
   "Hold a passage while listening → Add note.": "Segure um trecho ao ouvir → Adicionar nota.",
   "Card study": "Estudo da carta",
-  "Booklet": "Livreto",
+  "Studies": "Estudos",
   "{0} of 78 cards": "{0} de 78 cartas",
   "Start reading": "Começar a ler",
   "Go to the cards": "Ir para as cartas",
