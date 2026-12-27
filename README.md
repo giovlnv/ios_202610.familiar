@@ -43,7 +43,7 @@ The mascot is the point of view: *becoming familiar* is learning. Your familiar 
 | 📚 **Tracker** | Statuses, half-star ratings, relistens, diary, shelves, Top 4, ranked lists, genres, stats, streaks, year in review, share images |
 | 🐈‍⬛ **Familiars** | Cat (6 coats, 2 builds, stripe and mark colours), bat, crow, spider; idle, reading, sleeping and walking poses; blinking, tail swish, petting with haptics; link a familiar to a path |
 | 🌗 **Look** | Plum and gold plus four element themes, dark and light; six app icons; home-screen widget; Siri shortcuts; English and Portuguese |
-| ☁️ **Your data** | Everything stays on the phone, with file backups, automatic backups to your home server (ares, personal build) and a storage screen |
+| ☁️ **Your data** | Everything stays on the phone, with file backups, automatic backups to your home server (ares, personal build) and a storage screen. The personal build also sends error reports to Expo Observe, with every error message removed first |
 
 <div align="center">
 <img src="assets/icons/classic.png" width="64" alt="Classic icon" />&nbsp;

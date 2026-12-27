@@ -1,3 +1,4 @@
+import { ErrorReports } from "../errorReports";
 import { useEffect, useRef, useState } from "react";
 import { Appearance, AppState, View } from "react-native";
 import { router, Stack, usePathname } from "expo-router";
@@ -15,7 +16,15 @@ import { getOnboarding } from "../familiar";
 import { applyTheme, c, F, mode, onThemeChange, scheme } from "../theme";
 import { useFonts, PlayfairDisplay_500Medium, PlayfairDisplay_500Medium_Italic } from "@expo-google-fonts/playfair-display";
 
-export default function RootLayout() {
+export default function Root() {
+  return (
+    <ErrorReports>
+      <RootLayout />
+    </ErrorReports>
+  );
+}
+
+function RootLayout() {
   const [fontsLoaded] = useFonts({ PlayfairDisplay_500Medium, PlayfairDisplay_500Medium_Italic });
   const [themeKey, setThemeKey] = useState(0);
   const pathname = usePathname();
