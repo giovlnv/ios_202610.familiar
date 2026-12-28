@@ -65,7 +65,7 @@ changes:
 ### open proposals
 
 - check on the iPhone: Playfair's `lining-nums` on the big figures (Chrome honours it; iOS should, since the font has `lnum`), the wrapped day-card buttons with long Portuguese labels, and VoiceOver order.
-- card study opens on a tall empty band above the title in the web build (the cover image needs the network there); check it on the device, and if it's empty, the cover could be shorter.
+- ~~card study opens on a tall empty band above the title~~: fixed 27/12/2026, the cover had no width.
 - the tab bar shows "Home" as active on shared routes reached from another tab (settings, your familiars) in the web build; check on iOS.
 - the settings rows are 17pt 700. With the new scale, 600 would be enough and match the other list titles.
 

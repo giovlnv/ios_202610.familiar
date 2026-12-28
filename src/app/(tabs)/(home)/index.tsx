@@ -28,7 +28,7 @@ import { currentGuide, moonPhase } from '../../../guide';
 import MoonIcon from '../../../components/MoonIcon';
 import { ShareFrame, useShareCard } from '../../../components/ShareCard';
 import { streaks } from '../../../streaks';
-import { BookletCover } from '../../../components/CardStudy';
+import { TarotCover } from '../../../components/CardStudy';
 import { ComboCover } from '../../../components/ComboCover';
 import { intro, lx, studyCount } from '../../../cardStudy';
 import { ciganoIntro } from '../../../cigano';
@@ -298,10 +298,12 @@ export default function Home() {
         onPick={(id, rev) => sysPick && logSys(sysPick, id, rev)}
       />
 
-      {(tarotOn || lenOn) && <Text accessibilityRole="header" style={s.h2}>{tr("Booklet")}</Text>}
+      {(tarotOn || lenOn) && <Text accessibilityRole="header" style={s.h2}>{tr("Studies")}</Text>}
       {tarotOn && (
         <Pressable style={[s.booklet, { marginBottom: 8 }]} onPress={() => router.push('/card-study')}>
-          <BookletCover size={110} />
+          <View style={s.cover}>
+            <TarotCover size={96} />
+          </View>
           <View style={{ flex: 1, gap: 2 }}>
             <Text accessibilityRole="header" style={s.bookletTitle}>{lx(intro.title)}</Text>
             <Text style={s.bookletTag}>{lx(intro.tagline)}</Text>
@@ -312,7 +314,7 @@ export default function Home() {
       )}
       {lenOn && (
         <Pressable style={[s.booklet, { marginBottom: 8 }]} onPress={() => router.push('/cigano')}>
-          <View style={{ paddingLeft: 14, paddingVertical: 10 }}>
+          <View style={s.cover}>
             <CiganoCover size={96} />
           </View>
           <View style={{ flex: 1, gap: 2 }}>
@@ -515,6 +517,7 @@ const s = themed(() => ({
   dotChip: { borderRadius: 12, paddingVertical: 3, paddingHorizontal: 10, borderWidth: 1, borderColor: 'transparent' },
   dotText: { fontSize: 13, fontWeight: '600' },
   booklet: { flexDirection: 'row', alignItems: 'center', gap: 12, backgroundColor: c.panel, borderRadius: 14, paddingRight: 14, overflow: 'hidden' },
+  cover: { paddingLeft: 14, paddingVertical: 10 },
   bookletTitle: { color: c.text, fontFamily: F.heading, fontSize: 22 },
   bookletTag: { color: c.gold, fontFamily: F.headingItalic, fontSize: 13 },
   h2: { color: c.text, fontSize: 22, marginTop: 24, marginBottom: 10, fontFamily: F.heading },
