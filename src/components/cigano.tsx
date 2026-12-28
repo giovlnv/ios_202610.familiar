@@ -1,8 +1,8 @@
-import { Text, View } from 'react-native';
+import { Linking, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { t as tr } from '../i18n';
 import { L, lx } from '../cardStudy';
-import { CiganoStudy, ciganoReading, DONDORF_RATIO, dondorfUri, hasDondorf } from '../cigano';
+import { CiganoStudy, ciganoReading, ReadingGroup, DONDORF_RATIO, dondorfUri, hasDondorf } from '../cigano';
 import { useDecks } from './Cards';
 import { CardStudyView, CoverPage, s as cs } from './CardStudy';
 import { FamiliarArt } from './Familiar';
@@ -40,9 +40,9 @@ export function CiganoStudyView({ d }: { d: CiganoStudy }) {
   const r = d.reading;
   const t = r.tradition;
   const trad = [
-    t?.entity && lx(t.entity),
-    t?.herbs && `${tr("herbs")}: ${lx(t.herbs)}`,
-    t?.florals && `${tr("flower remedies")}: ${lx(t.florals)}`,
+    t.entity && lx(t.entity),
+    t.herbs && `${tr("herbs")}: ${lx(t.herbs)}`,
+    t.florals && `${tr("flower remedies")}: ${lx(t.florals)}`,
   ].filter(Boolean);
   const rows: [string, L][] = [
     [tr("Polarity"), r.polarity],
@@ -63,30 +63,44 @@ export function CiganoStudyView({ d }: { d: CiganoStudy }) {
           <Text style={cs.text}>{lx(text)}</Text>
         </View>
       ))}
-      {!!trad.length && (
-        <Text style={[cs.text, s.trad]}>
+      <View style={s.trad}>
+        <Text style={cs.text}>
           <Text style={s.label}>{tr("In the Brazilian tradition:")} </Text>
-          {trad.join(' · ')}
+          {lx(t.text)}
         </Text>
-      )}
+        {!!trad.length && <Text style={s.links}>{trad.join(' · ')}</Text>}
+      </View>
     </CardStudyView>
   );
 }
 
-export function ReadingList() {
-  const r = ciganoReading;
+function Reading({ g }: { g: ReadingGroup }) {
   return (
     <View style={{ gap: 10 }}>
-      <Text accessibilityRole="header" style={s.h2}>{lx(r.title)}</Text>
-      <Text style={cs.text}>{lx(r.lead)}</Text>
-      {r.books.map((b) => (
+      <Text accessibilityRole="header" style={s.h2}>{lx(g.title)}</Text>
+      <Text style={cs.text}>{lx(g.lead)}</Text>
+      {g.books.map((b) => (
         <View key={b.title} style={cs.part}>
           <Text style={cs.h4}>{b.title}</Text>
           <Text style={s.by}>{b.author}</Text>
           <Text style={cs.text}>{lx(b.note)}</Text>
+          {!!b.url && (
+            <Pressable accessibilityRole="link" accessibilityLabel={tr("Read online") + ': ' + b.title} onPress={() => Linking.openURL(b.url!)}>
+              <Text style={[s.link, { marginTop: 6 }]}>{tr("Read online")}</Text>
+            </Pressable>
+          )}
         </View>
       ))}
     </View>
+  );
+}
+
+export function ReadingList() {
+  return (
+    <>
+      <Reading g={ciganoReading} />
+      <Reading g={ciganoReading.online} />
+    </>
   );
 }
 
@@ -96,7 +110,8 @@ const s = themed(() => ({
   link: { color: c.gold, fontSize: 15, fontWeight: '600' },
   verse: { color: c.text, fontFamily: F.headingItalic, fontSize: 15, lineHeight: 21, marginTop: 4 },
   label: { color: c.gold, fontFamily: F.heading, fontStyle: 'normal' },
-  trad: { backgroundColor: c.panel, borderRadius: 12, padding: 14 },
+  trad: { backgroundColor: c.panel, borderRadius: 12, padding: 14, gap: 8 },
+  links: { color: c.dim, fontSize: 14, lineHeight: 20 },
   h2: { color: c.text, fontSize: 22, marginTop: 24, fontFamily: F.heading },
   by: { color: c.gold, fontFamily: F.headingItalic, fontSize: 15, marginBottom: 2 },
 }));

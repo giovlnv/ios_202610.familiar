@@ -5,11 +5,12 @@ import type { L, Study } from './cardStudy';
 
 export type CiganoStudy = Study & {
   verse?: L;
-  reading: { polarity: L; person: L; pair: L; tradition?: { entity?: L; herbs?: L; florals?: L } };
+  reading: { polarity: L; person: L; pair: L; tradition: { text: L; entity?: L; herbs?: L; florals?: L } };
 };
 export type CiganoPage = { title: L; lead: L; parts: { title: L; text: L }[]; dash?: L; credit?: L };
 export type CiganoIntro = { title: L; tagline: L; pages: CiganoPage[] };
-export type CiganoReading = { title: L; lead: L; books: { title: string; author: string; note: L }[] };
+export type ReadingGroup = { title: L; lead: L; books: { title: string; author: string; note: L; url?: string }[] };
+export type CiganoReading = ReadingGroup & { online: ReadingGroup };
 
 export const ciganoIntro = INTRO as CiganoIntro;
 export const ciganoReading = READING as CiganoReading;

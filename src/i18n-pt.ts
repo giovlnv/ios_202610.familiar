@@ -1230,6 +1230,7 @@ export const PT: Record<string, string> = {
   "As a person": "Como pessoa",
   "In a pair": "Em par",
   "In the Brazilian tradition:": "Na tradição brasileira:",
+  "Read online": "Ler na internet",
   "herbs": "ervas",
   "flower remedies": "florais",
   "The Dondorf (1910) card photos are not on this phone yet.": "As fotos das cartas Dondorf (1910) ainda não estão neste celular.",
