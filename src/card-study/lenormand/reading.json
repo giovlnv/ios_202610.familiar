@@ -4,8 +4,8 @@
     "en": "further reading"
   },
   "lead": {
-    "pt": "Os livros por trás deste guia. Todos estão na biblioteca do Familiar.",
-    "en": "The books behind this guide. All of them are in Familiar's library."
+    "pt": "Os livros por trás deste guia. Os cinco primeiros estão na biblioteca do Familiar.",
+    "en": "The books behind this guide. The first five are in Familiar's library."
   },
   "books": [
     {
@@ -47,6 +47,71 @@
         "pt": "Um guia brasileiro do baralho cigano.",
         "en": "A Brazilian guide to the baralho cigano."
       }
+    },
+    {
+      "title": "Mitologia dos Orixás",
+      "author": "Reginaldo Prandi",
+      "note": {
+        "pt": "Os mitos dos orixás, contados um a um; a base da página sobre os orixás nas cartas.",
+        "en": "The myths of the orixás, told one by one; the basis of the page on the orixás in the cards."
+      }
     }
-  ]
+  ],
+  "online": {
+    "title": {
+      "pt": "para ler de graça",
+      "en": "free to read"
+    },
+    "lead": {
+      "pt": "Textos brasileiros abertos na internet. As leituras \"na tradição brasileira\" vêm das duas apostilas, resumidas com outras palavras.",
+      "en": "Brazilian texts open on the web. The \"in the Brazilian tradition\" readings come from the two course booklets, summed up in other words."
+    },
+    "books": [
+      {
+        "title": "Baralho Cigano: História, Métodos e Vivências",
+        "author": "Rose de Souza, 2012",
+        "url": "https://carmemromanionline.com/wp-content/uploads/2018/05/Apostila-de-Baralho-Cigano-Final.pdf",
+        "note": {
+          "pt": "Apostila de umbanda: as 36 cartas, os orixás e os verbos de cada um, e tiragens.",
+          "en": "An umbanda course booklet: the 36 cards, the orixás with their verbs, and spreads."
+        }
+      },
+      {
+        "title": "Apostila de Baralho Cigano",
+        "author": "Augusto G. Henriques, AstroMilenio",
+        "url": "https://astromilenio.yolasite.com/resources/Apostila%20Baralho%20Cigano%20AstroMilenio.pdf",
+        "note": {
+          "pt": "As 36 cartas em poucas linhas, com pares e a mesa de 36 cartas.",
+          "en": "The 36 cards in a few lines, with pairs and the 36-card spread."
+        }
+      },
+      {
+        "title": "Baralho Cigano: a experiência mágico-religiosa umbandista através da cartomancia",
+        "author": "Ava Cruz, UFMG, 2021",
+        "url": "https://www.academia.edu/91104567/Baralho_Cigano_a_experi%C3%AAncia_m%C3%A1gico_religiosa_umbandista_atrav%C3%A9s_da_cartomancia",
+        "note": {
+          "pt": "Como o Lenormand virou baralho cigano no Brasil.",
+          "en": "How the Lenormand became the baralho cigano in Brazil."
+        }
+      },
+      {
+        "title": "O Oriente Cigano na Umbanda",
+        "author": "Lívia Macedo e José F. M. H. Bairrão, 2021",
+        "url": "https://periodicos.ufmg.br/index.php/memorandum/article/view/26330",
+        "note": {
+          "pt": "Quem são os ciganos na umbanda. Licença CC BY 4.0.",
+          "en": "Who the ciganos are in umbanda. CC BY 4.0 licence."
+        }
+      },
+      {
+        "title": "Entre ramos e cartas",
+        "author": "Daianne Melo de Santana, UFPB, 2020",
+        "url": "https://repositorio.ufpb.br/jspui/handle/123456789/17538",
+        "note": {
+          "pt": "Para ir além deste guia: o ofício de uma benzedeira da Paraíba que lê as cartas.",
+          "en": "To go beyond this guide: the craft of a folk healer in Paraíba who reads the cards."
+        }
+      }
+    ]
+  }
 }
