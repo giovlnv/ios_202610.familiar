@@ -4,7 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       variant:
-        description: personal or public
+        description: personal, public or tester
+        type: choice
+        options: [personal, public, tester]
         default: personal
   push:
     tags: ['v*']

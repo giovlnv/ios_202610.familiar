@@ -1,7 +1,7 @@
 import { Directory, File, Paths } from 'expo-file-system';
 import { ImageManipulator, SaveFormat } from 'expo-image-manipulator';
 import { clean, join, openEpub } from './ownBooks';
-import { idOf, loadConnection, originalUrl, remoteRead } from './calliope';
+import { idOf, loadConnection, originalUrl, remoteRead, SETUP } from './calliope';
 import { blockOf, newest, paraOf, stamp, xpointerOf } from './positions';
 import { share } from './shared';
 import { Book } from './types';
@@ -35,7 +35,7 @@ export async function fetchSource(folder: string) {
   if (!id) throw new Error('This book has no original on ares.');
   await loadConnection();
   const src = originalUrl(id);
-  if (!src) throw new Error('Add the ares address and token in Settings → Backups.');
+  if (!src) throw new Error(SETUP);
   const r = await fetch(src.uri, { headers: src.headers });
   if (r.status === 401) throw new Error('ares refused the token');
   if (!r.ok) throw new Error('The original file is not on ares.');

@@ -48,7 +48,7 @@ export function getBook(folder: string): LibraryItem | null {
 export const remoteAudio = (folder: string, name: string) => {
   const b = readJson<Book | null>(new File(root(), folder, 'book.json'), null);
   const n = b?.sections.findIndex((x) => x.audio === name) ?? -1;
-  return b?.calibre_id && n >= 0 ? audioUrl(b.calibre_id, n + 1) : null;
+  return b?.calibre_id && n >= 0 ? audioUrl(b.calibre_id, n + 1, name) : null;
 };
 
 /** the personal build plays calliope's audio only (Mars 2026-11-30): GitHub-era books without it are text only */

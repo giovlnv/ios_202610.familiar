@@ -68,7 +68,7 @@ export default function ImportScreen() {
 
   const fail = (e: unknown) => Alert.alert(e instanceof DrmError ? tr('This book is locked') : tr('Import failed'), e instanceof DrmError ? drmMessage() : errorText(e));
 
-  const { file } = useLocalSearchParams<{ file?: string }>();
+  const { file, title: named, calliope } = useLocalSearchParams<{ file?: string; title?: string; calliope?: string }>();
 
   const startEpub = async (pick = () => pickEpub(onScan)) => {
     try {
@@ -77,7 +77,8 @@ export default function ImportScreen() {
       const r = await pick();
       if (!r) return;
       if (!r.drafts.length) throw new Error(tr('No text found in this book.'));
-      setTitle(r.title);
+      setTitle(named || r.title);
+      if (calliope && 'lang' in r && bookLangChoices().some((l) => l.book === r.lang)) setLang(r.lang!);
       setDrafts(r.drafts);
       setEpub({ uri: r.uri, name: r.name });
     } catch (e) {

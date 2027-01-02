@@ -3,6 +3,7 @@ import { Text, View } from 'react-native';
 import { router } from 'expo-router';
 import * as Updates from 'expo-updates';
 import Constants from 'expo-constants';
+import { isTester } from '../../../../variant';
 import { Btn, Page, ss } from '../../../../components/settings-ui';
 
 export default function Development() {
@@ -10,7 +11,7 @@ export default function Development() {
   return (
     <Page>
       <Text accessibilityRole="header" style={ss.h2}>{tr("Setup")}</Text>
-      <Text style={ss.p}>{tr("Walk through the first-launch setup again: paths, your familiar, Claude and backups.")}</Text>
+      <Text style={ss.p}>{isTester ? tr("Walk through the first-launch setup again: paths, your familiar, voices and books.") : tr("Walk through the first-launch setup again: paths, your familiar, Claude and backups.")}</Text>
       <View style={ss.row}>
         <Btn label={tr("Run setup again")} onPress={() => router.push('/onboarding')} />
       </View>

@@ -1,4 +1,4 @@
-import { isPublic } from '../variant';
+import { isPublic, isTester } from '../variant';
 import * as Updates from 'expo-updates';
 import { getLangPrefs, setLangPrefs } from '../languages';
 import { t as tr, uiLang, errorText } from '../i18n';
@@ -13,16 +13,17 @@ import { addSubject } from '../study';
 import { EYES, Familiar, getOnboarding, allPaths, saveFamiliar, setOnboarding, setWithYou, withYou } from '../familiar';
 import { EyesMarkStep, FamiliarArt, Label, NameStep, ShapeCoatStep, SpeciesStep, s as fs } from '../components/Familiar';
 import { getClaudeLink, setClaudeLink } from '../components/Consults';
-import { backupToFile, getState } from '../sync';
+import { backupToFile, getState, setAres } from '../sync';
+import { refreshStreamingBooks } from '../storage';
 import { getProfile, setProfile } from '../tracker';
 import { parseDate, showDate } from '../journal';
 import { c, F, themed } from '../theme';
 import { DateInput, TimeInput } from '../components/SplitInput';
 import { Place, PlaceField } from '../components/PlaceField';
 
-const ALL = ['welcome', 'paths', 'species', 'shape', 'eyes', 'name', 'claude', 'voice', 'about', 'backups', 'data', 'book'] as const;
+const ALL = ['welcome', 'paths', 'species', 'shape', 'eyes', 'name', 'claude', 'voice', 'calliope', 'about', 'backups', 'data', 'book'] as const;
 type Step = (typeof ALL)[number];
-const STEPS: Step[] = ALL.filter((x) => (isPublic ? x !== 'claude' && x !== 'backups' : x !== 'voice' && x !== 'data'));
+const STEPS: Step[] = ALL.filter((x) => (x === 'calliope' ? isTester : isPublic ? x !== 'claude' && x !== 'backups' : x !== 'voice' && x !== 'data'));
 const HELP: Step = isPublic ? 'voice' : 'claude';
 const GOALS = ['Learn the cards', 'Read for others', 'Know myself', 'Daily practice', 'Go deeper'];
 
@@ -36,6 +37,7 @@ export default function Onboarding() {
   const [f, setF] = useState<Familiar>(withYou);
   const [paths, setPaths] = useState<string[]>(saved.paths ?? ['tarot']);
   const [link, setLink] = useState(getClaudeLink());
+  const [conn, setConn] = useState({ url: '', token: '' });
   const [dob, setDob] = useState(showDate(getProfile().dob));
   const [birthTime, setBirthTime] = useState(saved.birthTime ?? '');
   const [place, setPlace] = useState<Place | undefined>(saved.birthPlace ? { label: saved.birthPlace, lat: saved.birthLat ?? 0, lon: saved.birthLon ?? 0, timezone: saved.birthTz } : undefined);
@@ -55,6 +57,8 @@ export default function Onboarding() {
     if (step === 'claude') {
       if (link.trim()) setClaudeLink(link.trim());
     }
+    if (step === 'calliope' && conn.url.trim() && conn.token.trim())
+      void setAres(conn.url, conn.token, 'calliope').then(() => refreshStreamingBooks().catch(() => 0));
     if (step === 'about') {
       const iso = parseDate(dob);
       if (dob.trim() && iso) setProfile({ dob: iso });
@@ -64,7 +68,7 @@ export default function Onboarding() {
     setI(Math.min(i + 1, STEPS.length - 1));
   };
   const back = () => (step === 'eyes' && f.species !== 'cat' ? go('species') : setI(Math.max(0, i - 1)));
-  const finish = (to: '/add' | '/import' | '/') => {
+  const finish = (to: '/add' | '/import' | '/settings/calliope' | '/') => {
     setOnboarding({ done: Date.now() });
     router.replace(to);
     if (language !== uiLang()) {
@@ -184,6 +188,17 @@ export default function Onboarding() {
             <Note text={tr("Your tarot books and their audio come from calliope on ares: add its address and token in Settings → Backups.")} />
           </>
         );
+      case 'calliope':
+        return (
+          <>
+            <Head title={tr("Your books")} sub={tr("Paste the address and token you were given: tarot and baralho cigano books come from there. Your notes and readings stay on this iPhone.")} />
+            <Label>{tr("Address")}</Label>
+            <TextInput style={fs.input} value={conn.url} onChangeText={(url) => setConn((x) => ({ ...x, url }))} placeholder="https://…" placeholderTextColor={c.dim} autoCapitalize="none" autoCorrect={false} keyboardType="url" />
+            <Label>{tr("Token")}</Label>
+            <TextInput style={fs.input} value={conn.token} onChangeText={(token) => setConn((x) => ({ ...x, token }))} placeholderTextColor={c.dim} autoCapitalize="none" autoCorrect={false} secureTextEntry />
+            <Note text={tr("You can add or change them later in Settings → Books.")} />
+          </>
+        );
       case 'about':
         return (
           <>
@@ -266,14 +281,14 @@ export default function Onboarding() {
       <View style={[st.pad, { paddingBottom: insets.bottom + 12, gap: 6 }]}>
         {step === 'book' ? (
           <>
-            <Primary label={tr("Add a book")} onPress={() => finish(isPublic ? '/import' : '/add')} />
+            <Primary label={tr("Add a book")} onPress={() => finish(isTester ? '/settings/calliope' : isPublic ? '/import' : '/add')} />
             <Link label={tr("Explore first")} onPress={() => finish('/')} />
           </>
         ) : (
           <>
             <Primary label={tr("Continue")} onPress={next} />
             {familiarStep && <Link label={tr("Skip — keep {0}", { 0: withYou().name })} onPress={() => (setF(withYou()), go(HELP))} />}
-            {(step === 'about' || step === 'claude') && <Link label={tr("Skip")} onPress={() => setI(i + 1)} />}
+            {(step === 'about' || step === 'claude' || step === 'calliope') && <Link label={tr("Skip")} onPress={() => setI(i + 1)} />}
           </>
         )}
       </View>
